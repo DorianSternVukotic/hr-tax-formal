@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G80-00",
+  "bylaw": "2025/64/839",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/64/839",
+   "title": "Pravila korištenja terminala za UPP",
+   "id": "2025/64/839#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 4 t. 1",
+   "bylaw_quote": "podnositelj zahtjeva nije registriran kao pravna osoba u Republici Hrvatskoj ili nije ovlašten za zastupanje i/ili nema važeću dozvolu za obavljanje energetske djelatnosti",
+   "law_provision": "Zakon o tržištu plina (NN 18/18, 23/20), čl. 9 st. 1 (2018/18/372); čl. 79 st. 1; čl. 33 st. 1 t. 7; čl. 81 st. 2",
+   "law_quote": "Agencija će opskrbljivaču plinom ili trgovcu plinom iz države članice Europske unije izdati dozvolu za obavljanje energetske djelatnosti opskrbe plinom ili trgovine plinom ako je:",
+   "explanation": "Čl. 9 st. 1 Pravila makes a registration contract a precondition for taking part in the auction, and st. 4 t. 1 obliges the operator to refuse every applicant that is not registered as a legal person in Croatia. The Zakon, čl. 9, expressly lets a supplier or trader seated in another EU Member State obtain a Croatian licence on the basis of its home-state registration, and čl. 79 st. 1 and čl. 33 st. 1 t. 7 require non-discriminatory access to the LNG terminal; čl. 81 st. 2 lists only lack of capacity, public-service obligation and take-or-pay as grounds for refusing access. A requirement of a Croatian legal person therefore adds a ground of refusal that the Zakon does not contain and shuts out licensed EU suppliers/traders from the terminal (free movement of services and establishment, and the third-party-access rules of the Gas Directive 2009/73/EC, not checked against EUR-Lex here). The sister storage rules (NN 50/18, 1006, čl. 40 st. 7) accept applicants seated abroad, which shows the restriction is not needed. Searched the whole Zakon for 'sjedište', 'registrira', 'poslovni nastan': nothing allows national-seat conditions for access.",
+   "defence": "A Croatian legal person (or branch/subsidiary) makes enforcement of guarantees and the joint-use contract easier, and the foreign supplier can simply set up a subsidiary; the operator must assess applicants 'na objektivan i ne diskriminirajući način' (st. 3). The wording 'pravna osoba u RH ili ...' could also be read narrowly as covering a registered branch.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G80-01",
+  "bylaw": "2025/64/839",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/64/839",
+   "title": "Pravila korištenja terminala za UPP",
+   "id": "2025/64/839#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 64 st. 8 i 12",
+   "bylaw_quote": "Korisnik terminala dužan je podnijeti operatoru terminala prigovor u pisanom obliku, najkasnije u roku od tri dana, od dana kada mu je operator terminala dostavio pisanu obavijest o utvrđenoj odgovornosti.",
+   "law_provision": "Zakon o tržištu plina (NN 18/18, 23/20), čl. 88 st. 1 i 4 (2018/18/372)",
+   "law_quote": "u pisanom obliku, sve dok traje radnja ili propuštanje radnje",
+   "explanation": "Čl. 64 st. 6 makes the user liable for all damage and costs of removing non-standard LNG, st. 8 gives three days to object, and st. 12 says the operator takes the 'konačnu odluku o odgovornosti' after the laboratory analysis. The operator thus decides its own claim against the user with a three-day preclusive objection period and no mention of the Agency. Čl. 88 st. 1 and 4 of the Zakon give a party dissatisfied with an operator's act a prigovor 'sve dok traje radnja ili propuštanje radnje', first to the operator and then to the Agencija, and čl. 88 st. 5-7 give a binding decision and an administrative dispute. A bylaw issued by the operator itself cannot shorten that period to three days or declare its own decision final; at least the text should say that čl. 88 remains available. Searched čl. 88-93 and the rest of the Zakon for a basis to shorten the time: none.",
+   "defence": "Čl. 64 st. 7-13 is a contractual quality/liability complaint, separate from the statutory čl. 88 prigovor, which remains available regardless; 'konačna' means final within the operator's procedure only.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G80-05",
+  "bylaw": "2018/50/1007",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/50/1007",
+   "title": "Pravila o organizaciji tržišta plina",
+   "id": "2018/50/1007#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 st. 9",
+   "bylaw_quote": "Operator tržišta plina ima pravo onemogućiti pristup trgovinskoj platformi onom voditelju bilančne skupine koji krši odredbe ovih Pravila.",
+   "law_provision": "Zakon o tržištu plina (NN 18/18, 23/20), čl. 50 t. 5; čl. 73 t. 2 (2018/18/372)",
+   "law_quote": "organizirati i voditi trgovinsku platformu, odnosno ispunjavati ulogu operatora trgovinske platforme te omogućiti voditelju bilančne skupine pristup trgovinskoj platformi",
+   "explanation": "The Zakon obliges the operator of the market to enable every balancing-group leader to access the trading platform (čl. 50 t. 5, and a failure to do so is a prekršaj in the list that includes 'ne omogući voditelju bilančne skupine pristup trgovinskoj platformi'), while čl. 73 t. 2 obliges the leader to balance the group daily, which in practice requires the platform. The Pravila give the operator an unconditional right to cut off access for any breach of the Pravila, with no gravity threshold, procedure, notice, time limit or remedy (the čl. 88 prigovor is not mentioned). A sanction that removes access to a service the Zakon says must be provided, and so makes statutory balancing duty impossible, is not set by the Zakon. Searched čl. 50, 72-74, 89 and the prekršaj provisions for a ground of exclusion: none found.",
+   "defence": "Čl. 50 t. 5 says access is to be given 'u skladu s aktom iz članka 89.', so access conditions are left to the Pravila, which the Agency approved; suspension for violating the rules is a normal market-rule device and the leader can use the čl. 88 prigovor.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G80-06",
+  "bylaw": "2018/50/1007",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/50/1007",
+   "title": "Pravila o organizaciji tržišta plina",
+   "id": "2018/50/1007#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20 st. 3-5",
+   "bylaw_quote": "Iznos koji se obračunava za odstupanje od nominacija za plinski dan jednak je umnošku 3% prosječne primjenjive cijene i odstupanja od nominacije.",
+   "law_provision": "Zakon o tržištu plina (NN 18/18, 23/20), čl. 50 t. 7; čl. 89 st. 2 (2018/18/372)",
+   "law_quote": "obračunavati naknadu za dnevna odstupanja zasebno za svaku bilančnu skupinu na temelju podataka koje mu dostavlja operator transportnog sustava",
+   "explanation": "Čl. 20 introduces a separate monetary charge, 3% of the average applicable price per unit of deviation of the balancing group's actual flows from its nominations, invoiced by the market operator, with the proceeds paid to 'predviđajuća strana' (st. 5). The Zakon's basis is the calculation of the daily imbalance charge (čl. 50 t. 7), the neutrality charge (t. 8) and the list in čl. 89 st. 2 (responsibility for 'odstupanja', defined in čl. 3 as the difference between delivered and taken quantities). A nomination-deviation charge is a different measure (nominated vs. actual), is a payment duty and sits close to a sanction, and the Zakon names no such charge. Caveat: čl. 20 took effect on 1 July 2018 (čl. 26 Pravila); the later amending acts (NN 154/22, 123/25) are not in the local cache, so I could not check whether this article is still in this form. EU Reg. 312/2014 not checked against EUR-Lex.",
+   "defence": "Čl. 89 st. 2 lets the Pravila regulate 'odgovornost sudionika ... za njihova odstupanja' and 'ostala pravila nužna za organiziranje i rad tržišta plina'; the Agency approved the charge and a nomination-deviation incentive is common in balancing regimes.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G80-08",
+  "bylaw": "2018/50/1006",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/50/1006",
+   "title": "Pravila korištenja sustava skladišta plina",
+   "id": "2018/50/1006#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 40 st. 7 i 9; čl. 42 st. 5",
+   "bylaw_quote": "Operator će odbaciti zahtjeve za rezervaciju SBU-a kojima nisu priloženi dokumenti iz stavka 7. ovog članka ili zahtjeve koji su dostavljeni nakon propisanog roka.",
+   "law_provision": "Zakon o tržištu plina (NN 18/18, 23/20), čl. 81 st. 2 i 4 (2018/18/372)",
+   "law_quote": "u slučaju odbijanja pristupa mreži proizvodnih plinovoda ili sustavu, dostaviti stranci rješenje s razlozima odbijanja pristupa",
+   "explanation": "Čl. 40 st. 7 makes a long list of documents and a deposit/guarantee of 10% of the service value (min. 100,000, max. 1,300,000 kn, or a promissory note only with the operator's prior consent) a condition of a reservation request, and st. 9 and čl. 42 st. 5 require the operator to dismiss ('odbaciti') requests without them or after the deadline, with no cure period, no reasons and no mention of a remedy. The Zakon allows an operator of a storage system to refuse third-party access only for lack of capacity, public-service obligations or take-or-pay contracts (čl. 81 st. 2) and requires a decision with reasons (st. 4) challengeable before the Agency (st. 5, čl. 88). Searched the Zakon (čl. 30, 32, 79-83, 92) for deposit/financial-capacity conditions: only čl. 92 st. 2 ('rezervacija i korištenje kapaciteta') and čl. 30 t. 6-7 (notices of non-payment) exist, so the basis for additional refusal grounds is thin. Caveat: later amending acts of the Pravila (NN 26/20, 58/21, 111/22) are not in the local cache.",
+   "defence": "Deadlines and documentary requirements are procedural rules for 'rezervacija kapaciteta' within čl. 92 st. 2; dismissal of an incomplete request is not a refusal of access, and the applicant can re-apply or use čl. 88.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

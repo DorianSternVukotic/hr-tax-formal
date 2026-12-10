@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G80-00",
+  "bylaw": "2025/64/839",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 9 st. 4 t. 1 (read with st. 1 and st. 2 t. 2)",
+  "bylaw_quote": "podnositelj zahtjeva nije registriran kao pravna osoba u Republici Hrvatskoj ili nije ovlašten za zastupanje i/ili nema važeću dozvolu za obavljanje energetske djelatnosti",
+  "law_provision": "Zakon o tržištu plina čl. 79 st. 1; also čl. 33 st. 1 t. 7, čl. 9 st. 1, čl. 81 st. 2 (2018/18/372; these articles not changed by 2020/23/560)",
+  "law_quote": "operator terminala za UPP i operator mjesta za opskrbu UPP-om i/ili SPP-om dužni su osigurati učinkovit i nediskriminirajući pristup mreži proizvodnih plinovoda, transportnom sustavu, distribucijskom sustavu, sustavu skladišta plina, terminalu za UPP",
+  "reason": "The Pravila make a registration contract the precondition for any terminal service and require a licence issued by HERA (čl. 9 st. 1, st. 2 t. 2), then oblige the operator to refuse every applicant that is not 'registriran kao pravna osoba u Republici Hrvatskoj'. The Zakon itself lets a supplier or trader seated in another EU Member State obtain that HERA licence on the basis of its home-state registration (čl. 9 st. 1; Pravilnik o dozvolama 2022/44/534 čl. 4 st. 4 and čl. 16), defines an energetski subjekt as a legal or natural person (čl. 3 st. 2 t. 8), and binds the terminal operator to non-discriminatory access on 'objektivne, jednake i transparentne uvjete pristupa terminalu za UPP' (čl. 79 st. 1, čl. 33 st. 1 t. 7), with refusal allowed only for lack of capacity, public-service obligations or take-or-pay contracts (čl. 81 st. 2). A Croatian-legal-person condition therefore adds a refusal ground the Zakon does not contain and excludes licensed EU traders (and Croatian branches, which are not legal persons) purely by seat or legal form; čl. 93 lets the operator set contractual terms, not such grounds. Reading 'ili' as an alternative to a notarised power of attorney (st. 2 t. 1) does not save it: in a list of refusal grounds each failed condition triggers refusal, and the previous Pravila (2021/87/1620) still provided for users not registered in Croatia. No later act amends 2025/64/839 in the cache; Dir. 2009/73/EC and the TFEU freedoms were not checked.",
+  "one_line": "The LNG terminal rules turn away gas traders that hold a Croatian licence but are based elsewhere in the EU unless they set up a Croatian company, although the gas law requires equal, non-discriminatory access to the terminal."
+ },
+ {
+  "key": "G80-01",
+  "bylaw": "2025/64/839",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "remedies",
+  "bylaw_provision": "čl. 64 st. 8 and 12; Prilog I. (Opći uvjeti) čl. 50",
+  "bylaw_quote": "Korisnik terminala dužan je podnijeti operatoru terminala prigovor u pisanom obliku, najkasnije u roku od tri dana, od dana kada mu je operator terminala dostavio pisanu obavijest o utvrđenoj odgovornosti.",
+  "law_provision": "Zakon o tržištu plina čl. 93 st. 2 al. 8; čl. 88 (2018/18/372)",
+  "law_quote": "naknada štete",
+  "reason": "Čl. 93 st. 2 expressly lets the Pravila regulate 'naknada štete', so a contractual procedure for attributing liability for non-standard LNG (notice, three-day objection, jointly chosen accredited laboratory) is within the authorisation. The čl. 64 objection is a contractual step, not the statutory čl. 88 prigovor, and the Pravila do not exclude the latter: Prilog I. čl. 50 st. 1 sends every dispute from the terminal-use contract to ICC arbitration, and st. 3 provides 'Ništa u ovom članku neće onemogućiti ili spriječiti korisnika terminala da koristi pravne lijekove koje predviđa hrvatsko prisilno pravo', naming the remedies of the gas-market and energy-regulation laws. The operator's 'konačnu odluku o odgovornosti' is thus final only within its own procedure; liability stays open before the arbitral tribunal, and missing the three days loses only the laboratory step. Damage liability is moreover not among the matters for a prigovor to the Agency listed in čl. 88 st. 5, so no statutory route is cut off.",
+  "one_line": "The three-day complaint window for disputes over off-spec LNG is only a contractual step; the rules themselves keep arbitration and the statutory complaint routes open, so no remedy is taken away."
+ },
+ {
+  "key": "G80-05",
+  "bylaw": "2018/50/1007",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 11 st. 9",
+  "bylaw_quote": "Operator tržišta plina ima pravo onemogućiti pristup trgovinskoj platformi onom voditelju bilančne skupine koji krši odredbe ovih Pravila.",
+  "law_provision": "Zakon o tržištu plina čl. 50 t. 5; čl. 89 st. 2 (2018/18/372)",
+  "law_quote": "organizirati i voditi trgovinsku platformu, odnosno ispunjavati ulogu operatora trgovinske platforme te omogućiti voditelju bilančne skupine pristup trgovinskoj platformi u skladu s aktom iz članka 89. ovoga Zakona i Uredbom (EU) br. 312/2014",
+  "reason": "The reviewer's quote stops before the decisive words: čl. 50 t. 5 requires access to the trading platform 'u skladu s aktom iz članka 89. ovoga Zakona', and čl. 89 st. 2 lets these Pravila regulate 'pravila na trgovinskoj platformi'; a right to suspend a participant who breaks the platform rules is such an access rule, and the prekršaj in čl. 104 likewise refers to access 'sukladno članku 50. točki 5. ovoga Zakona'. Suspension does not make the čl. 73 t. 2 balancing duty impossible, since leaders can still trade bilaterally at the virtual trading point (Pravila čl. 10). The operator stays bound by čl. 50 t. 3 (non-discrimination, objectivity, Agency supervision), and its act is open to the čl. 88 prigovor, which expressly covers the operator tržišta plina. The amending acts 2022/154/2432 and 2025/123/1773 are not in the cache; the rejection does not depend on them.",
+  "one_line": "The gas law itself leaves access to the gas trading platform to these market rules, so letting the market operator suspend a trader who breaks them is within its powers."
+ },
+ {
+  "key": "G80-06",
+  "bylaw": "2018/50/1007",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 20 st. 3-5",
+  "bylaw_quote": "Iznos koji se obračunava za odstupanje od nominacija za plinski dan jednak je umnošku 3% prosječne primjenjive cijene i odstupanja od nominacije.",
+  "law_provision": "Zakon o tržištu plina čl. 89 st. 2; čl. 50 t. 6-8; čl. 73 t. 6; čl. 3 st. 2 t. 28 (2018/18/372)",
+  "law_quote": "odgovornost sudionika na tržištu plina za njihova odstupanja",
+  "reason": "As published, čl. 20 makes each balancing-group leader pay 3% of the average applicable price per kWh of difference between nominated and actual flows at transmission exits to directly connected customers and at production entries, the money going to the 'predviđajuća strana'. The Zakon names only the trading settlement and the daily imbalance charge as amounts the leader pays the market operator (čl. 50 t. 6-7, čl. 73 t. 6), and its defined 'odstupanje' is 'razlika između predanih i preuzetih količina plina iz transportnog sustava' (čl. 3 st. 2 t. 28), not a nomination deviation; against that, čl. 89 st. 2 lets the Pravila set the market model, the participants' liability 'za njihova odstupanja' and 'ostala pravila nužna za organiziranje i rad tržišta plina'. The forecasting-party concept comes from Reg. (EU) 312/2014, which the Zakon incorporates (čl. 47 t. 28, čl. 50 t. 5) and which was not checked, and the amending acts 2022/154/2432 and 2025/123/1773, which may have changed or removed čl. 20, are not in the local cache. The verdict depends on those two texts.",
+  "one_line": "A 3% charge on traders whose actual gas flows differ from what they announced has no express basis in the gas law, but it may rest on the EU balancing regulation, and later amendments that may have changed it could not be read."
+ },
+ {
+  "key": "G80-08",
+  "bylaw": "2018/50/1006",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "čl. 40 st. 7 and 9; čl. 42 st. 5",
+  "bylaw_quote": "Operator će odbaciti zahtjeve za rezervaciju SBU-a kojima nisu priloženi dokumenti iz stavka 7. ovog članka ili zahtjeve koji su dostavljeni nakon propisanog roka.",
+  "law_provision": "Zakon o tržištu plina čl. 92 st. 2; čl. 81 st. 2-5 (2018/18/372)",
+  "law_quote": "postupci raspodjele skladišnih kapaciteta",
+  "reason": "Čl. 92 st. 2 expressly authorises the Pravila to regulate 'rezervacija i korištenje kapaciteta sustava skladišta plina', 'ugovorni odnosi i opći uvjeti' and 'postupci raspodjele skladišnih kapaciteta'. A fixed annual application window, a list of supporting documents and a bid bond securing a binding offer (čl. 40 st. 5 and 7) are ordinary conditions of such an allocation procedure, and dismissing a late or incomplete request is a procedural consequence, not a refusal of access on the substantive grounds of čl. 81 st. 2. The Pravila do not exclude a reasoned decision (čl. 81 st. 4), the prigovor to the Agency on 'uvjete pristupa' (čl. 81 st. 5) or the čl. 88 prigovor, and they expressly accept applicants seated outside Croatia (čl. 40 st. 7, fourth indent). The amending acts 2020/26/630, 2021/58/1131 and 2022/111/1638 are not in the cache; the rejection does not depend on them.",
+  "one_line": "Asking for documents and a deposit with a storage booking request, and turning away late or incomplete requests, is a procedural rule the gas law lets the storage operator set."
+ }
+]
