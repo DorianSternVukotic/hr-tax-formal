@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G63-04",
+  "bylaw": "2025/157/2369",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/157/2369",
+   "title": "Pravilnik o zaštiti imovine klijenata pružatelja usluga povezanih s kriptoimovinom",
+   "id": "2025/157/2369#1",
+   "category": "eu",
+   "bylaw_provision": "čl. 9. st. 1. i 2.",
+   "bylaw_quote": "Društvo ne smije koristiti kriptoimovinu klijenata za vlastiti račun ili za račun bilo koje druge osobe ili drugog klijenta Društva, osim ako su ispunjeni sljedeći uvjeti:",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 35. st. 3. (NN 85/24); Uredba (EU) 2023/1114, čl. 70. (tekst nije u lokalnom cacheu, citiran po sjećanju, NIJE provjeren)",
+   "law_quote": "Agencija pravilnikom detaljnije uređuje obveze pružatelja usluga povezanih s kriptoimovinom u vezi sa zaštitom imovine klijenata, uključujući i zahtjeve za segregacijom",
+   "explanation": "Art. 9 allows a CASP to use clients' crypto-assets for its own account or for others when the client gives express prior consent (MiFID-style securities-financing rule). Art. 35 st. 3 of the Zakon only authorises the Agency to detail \"obveze\" for protection of client assets, not to create exceptions. As I recall art. 70 of the directly applicable Uredba (EU) 2023/1114, a CASP holding clients' crypto-assets must make arrangements \"to prevent the use of a client's crypto-assets for the CASP's own account\", without a consent exception. If that is right, the bylaw permits what the Uredba prohibits, and a national bylaw cannot add an exception to a directly applicable regulation (also Zakon art. 35 st. 1: client assets are not the CASP's property). I could not verify the text of the Uredba (only EUR-Lex metadata is cached); the finding depends on that wording.",
+   "defence": "The consent exception may be read as the client's own disposition of his assets (e.g. staking or lending at the client's instruction), which the Uredba does not forbid; ESMA statements on staking could support that. The bylaw lists strict conditions (express prior consent, records, loss allocation).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-06",
+  "bylaw": "2025/157/2370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/157/2370",
+   "title": "Pravilnik o sadržaju revizije pružatelja usluga povezanih s kriptoimovinom",
+   "id": "2025/157/2370#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 3. (u vezi sa st. 7.)",
+   "bylaw_quote": "ako bi takvi financijski izvještaji mogli korisnika navesti na pogrešnu poslovnu odluku, ili ako postoje značajna odstupanja između prihoda utvrđenih revidiranim računom dobiti i gubitka i stanja koje je utvrdila Hanfa",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 33. st. 2. i st. 10. (NN 85/24)",
+   "law_quote": "sastavljeni suprotno propisima ili da oni ne pružaju istinit i fer prikaz financijskog položaja i uspješnosti poslovanja",
+   "explanation": "Art. 33 st. 2 of the Zakon sets the grounds on which the Agency rejects (\"odbit će\") annual statements: drawn up contrary to regulations or not giving a true and fair view. Art. 33 st. 10 lets the bylaw \"pobliže\" regulate the reasons. Art. 9 st. 3 creates two further, open-textured grounds (\"mogli korisnika navesti na pogrešnu poslovnu odluku\"; deviations from figures \"koje je utvrdila Hanfa\"). By art. 9 st. 7 each triggers the duties of art. 33 st. 3 and 7 (redo the statements, re-audit, no publication), which are sanction-like consequences. Searched the whole Zakon (arts. 27-34) and the audit provisions: no other ground.",
+   "defence": "Art. 33 st. 10 expressly delegates the \"razloge za odbijanje\", and the two grounds can be read as concretisations of \"no true and fair view\"; art. 33 st. 6 also lets the Agency reject on the auditor-supervisor's finding.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-07",
+  "bylaw": "2025/157/2370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/157/2370",
+   "title": "Pravilnik o sadržaju revizije pružatelja usluga povezanih s kriptoimovinom",
+   "id": "2025/157/2370#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 2.-5.",
+   "bylaw_quote": "Novu reviziju po zahtjevu Hanfe ne smije obaviti revizor čiji je revizorski izvještaj odbijen.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 30. st. 3. i čl. 28. st. 3. (NN 85/24)",
+   "law_quote": "Reviziju godišnjih financijskih izvještaja pružatelja usluga povezanih s kriptoimovinom kojem je Agencija izdala odobrenje za rad u skladu s odredbama ovoga Zakona i Uredbe (EU) 2023/1114 i druge revizije za potrebe Agencije za jednu poslovnu godinu mora obavljati isto revizorsko društvo.",
+   "explanation": "Art. 28 st. 3 of the Zakon authorises the bylaw to regulate only the \"opseg i sadržaj revizije za potrebe Agencije\". Art. 8 creates a new decision (rješenje o odbijanju revizorskog izvješća), obliges the CASP to commission a new audit within a deadline set by Hanfa, and bars the auditor whose report was rejected. The Zakon provides such a rejection and auditor bar only for the annual statutory audit (art. 33 st. 1-4), not for the audit for the Agency's purposes. In addition art. 30 st. 3 requires the same audit firm to carry out the annual audit and \"druge revizije za potrebe Agencije\" for a business year, which conflicts with art. 8 st. 5 when the rejected report is the one for the Agency (the bar also removes a firm from work, Ustav čl. 49 and 54). Searched art. 27-34 and the penal provisions for any basis of rejecting the Hanfa-purpose report.",
+   "defence": "Art. 28 st. 3 is read broadly as covering the consequences of a defective Hanfa audit; art. 33 st. 4 shows the legislator's model, and art. 8 st. 5 speaks of a \"revizor\" (individual) rather than the firm of art. 30 st. 3.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-09",
+  "bylaw": "2025/95/1300",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/95/1300",
+   "title": "Pravilnik o izdavanju odobrenja za rad pružatelju usluga povezanih s kriptoimovinom, procjeni stjecanja kvalificiranog udjela i izdavanju suglasnosti za imenovanje člana uprave",
+   "id": "2025/95/1300#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6., 8. i 9. (Registar pružatelja usluga povezanih s kriptoimovinom)",
+   "bylaw_quote": "Pružatelj usluga povezanih s kriptoimovinom dužan je u roku od 30 dana od dana izdavanja odobrenja za rad, Hanfi dostaviti podatke iz članka 6. ovoga Pravilnika",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 14. st. 7., čl. 17. st. 5. i čl. 26. st. 2. (NN 85/24); Zakon o Hrvatskoj agenciji za nadzor financijskih usluga, čl. 15. (NN 2012/12/333)",
+   "law_quote": "voditi knjige, evidencije i registre u skladu s odredbama ovoga Zakona i posebnih propisa iz točke 1. ovoga članka",
+   "explanation": "The bylaw invents a Hanfa Register of CASPs with personal data of board members, prokuristi, supervisory board members and shareholders (OIB, residence, date of birth, phone, e-mail), and imposes duties on CASPs: deliver data within 30 days (art. 8) and report any change or error within three days (art. 9). The preamble cites arts. 14 st. 7 (content of the application), 17 st. 5 (conditions for board members) and 26 st. 2 t. 2 (acquirer data); none authorises a register or such duties. I searched the whole Zakon for \"registar\" and found only the commercial register (art. 14 st. 5), ESMA reporting (art. 14 st. 3) and the ZSPNFT register (art. 65). ZoHanfa art. 15 t. 5 lets Hanfa keep registers only under that Act \"i posebnih propisa iz točke 1\", which list does not include this Zakon. Ustav čl. 37 (personal data only under conditions set by law) and čl. 16/49 (duties on entrepreneurs) require a statutory basis; a 3-day duty is a new duty without law.",
+   "defence": "Uredba art. 109 (as I recall, the ESMA register is fed by the competent authorities) and ZoHanfa art. 20 (Agency financing) imply a register; Hanfa publishes only five non-personal fields, and the duty to report changes is a technical detail of the \"sadržaj\" of what must be submitted.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-10",
+  "bylaw": "2025/95/1300",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/95/1300",
+   "title": "Pravilnik o izdavanju odobrenja za rad pružatelju usluga povezanih s kriptoimovinom, procjeni stjecanja kvalificiranog udjela i izdavanju suglasnosti za imenovanje člana uprave",
+   "id": "2025/95/1300#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 23. st. 1.",
+   "bylaw_quote": "dužan je Hanfu obavijestiti o tome najmanje 15 radnih dana prije namjeravanog otpuštanja",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 26. st. 2. t. 2. i čl. 60. st. 1. t. 2. (NN 85/24)",
+   "law_quote": "podatke koje namjeravani stjecatelj pružatelja usluga povezanih s kriptoimovinom kojem je Agencija izdala odobrenje za rad u skladu s odredbama ovoga Zakona i Uredbe (EU) 2023/1114 dostavlja Agenciji za potrebe procjene namjeravanih stjecanja",
+   "explanation": "Art. 26 st. 2 t. 2 (the only provision on qualified holdings cited in the preamble) authorises the Agency to prescribe data supplied by an intended ACQUIRER. Art. 23 of the bylaw regulates DISPOSAL of a qualifying holding and sets a new minimum notice period of 15 working days. The Zakon punishes disposal without prior notification under art. 83 st. 2 of the Uredba (art. 60 st. 1 t. 2), so the bylaw's deadline defines when the misdemeanour-backed duty is met. As I recall, art. 83 st. 2 of the Uredba requires prior notice but sets no minimum period; I could not check the text. I searched the Zakon (arts. 14-26, 60) for another delegation on disposal and found none.",
+   "defence": "Art. 83 of the Uredba is directly applicable and the Agency may specify \"prior\" so that it can assess the effect on sound management; the period is an implementation detail and the misdemeanour in art. 60 attaches to the Uredba, not to the 15 days.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-11",
+  "bylaw": "2025/95/1300",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/95/1300",
+   "title": "Pravilnik o izdavanju odobrenja za rad pružatelju usluga povezanih s kriptoimovinom, procjeni stjecanja kvalificiranog udjela i izdavanju suglasnosti za imenovanje člana uprave",
+   "id": "2025/95/1300#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17. st. 1.",
+   "bylaw_quote": "politiku za izbor i procjenu ispunjenja uvjeta za članove uprave i nadzornog odbora",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 17. st. 2. (NN 85/24)",
+   "law_quote": "Članovi društva, nadzorni odnosno upravni odbor pružatelja usluga povezanih s kriptoimovinom dužni su donijeti i primjenjivati primjerenu politiku za izbor i procjenu ispunjenja uvjeta za članove uprave",
+   "explanation": "Art. 17 st. 2 of the Zakon obliges the company to adopt a selection and suitability policy for members of the UPRAVA, and art. 17 st. 5 t. 4 authorises the bylaw to regulate the content of that policy. Art. 17 st. 1 of the bylaw extends the duty to members of the nadzorni odbor. Art. 23 of the Zakon sets conditions for supervisory-board members but no policy duty. The extension adds a duty beyond the law. I searched art. 17-23 for a policy duty regarding the supervisory board and found none.",
+   "defence": "The Joint ESMA/EBA Guidelines to which the bylaw refers cover the whole management body including supervisory function, so the extension may only reflect the Guidelines.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-14",
+  "bylaw": "2026/10/70",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/10/70",
+   "title": "Pravilnik o kvalifikacijama i kadrovskim uvjetima te obrazovnom programu i ispitima za provjeru znanja i stjecanje kvalifikacija za pružatelje usluga povezanih s kriptoimovinom",
+   "id": "2026/10/70#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1. t. 3. b), čl. 2. st. 1. t. 3. b), čl. 4. i čl. 5. (osobe koje pružaju informacije o kriptoimovini)",
+   "bylaw_quote": "pružanje informacija o kriptoimovini ili uslugama povezanim s kriptoimovinom.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 25. st. 2. i st. 7. (NN 85/24)",
+   "law_quote": "pružaju savjete o kriptoimovini klijentima ili donose investicijske odluke u sklopu usluge upravljanja portfeljem kriptoimovine",
+   "explanation": "Art. 25 st. 2 of the Zakon applies the knowledge requirement, and st. 7 (the sole preamble basis) the bylaw powers (criteria, recognition, exams), only to persons who advise or take investment decisions in portfolio management. The bylaw extends the whole regime (art. 4 st. 1: only \"ovlaštene osobe\" may perform the function; art. 5 six months' experience plus a recognised qualification; art. 6 register; art. 17-24 exam for information providers) to persons who merely give information, including those who draft website information and general recommendations (art. 2 st. 1 t. 3 b). That restricts who may do the work (Ustav čl. 16, 54) without a law. I searched the Zakon for any other basis for information-givers (arts. 24-26, 58) and found only art. 24 (content of information). Art. 81 st. 7 of the Uredba (not in cache, from memory) may itself require knowledge of persons \"giving information\", but it creates a duty of the CASP, not an authorisation scheme or exam.",
+   "defence": "The Zakon art. 25 st. 1 itself invokes art. 81 st. 7 of the Uredba and the ESMA guidelines on knowledge and competence cover persons giving information; a bylaw fills the gap and the Agency recognises qualifications under st. 4.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-15",
+  "bylaw": "2026/10/70",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/10/70",
+   "title": "Pravilnik o kvalifikacijama i kadrovskim uvjetima te obrazovnom programu i ispitima za provjeru znanja i stjecanje kvalifikacija za pružatelje usluga povezanih s kriptoimovinom",
+   "id": "2026/10/70#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13. st. 5.-7., čl. 11. i čl. 6. (obveze društva)",
+   "bylaw_quote": "najmanje 20 sati godišnje kontinuiranog stručnog usavršavanja za osoblje koje savjetuje o kriptoimovini ili uslugama povezanim s kriptoimovinom",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 25. st. 7. (NN 85/24)",
+   "law_quote": "kriterije za procjenu znanja i sposobnosti za fizičke osobe iz stavka 2. ovoga članka",
+   "explanation": "Art. 25 st. 7 authorises three subjects only: (1) criteria for assessing knowledge of the natural persons, (2) criteria for recognising qualifications, (3) the way exams are conducted. The bylaw also imposes continuing duties on the company: minimum yearly CPD hours (art. 13), an annual audit of qualifications reported to management (art. 11), a register of persons with OIB and 5-year retention (art. 6), certificates to clients on request (art. 7 st. 1) and mentoring ratios (art. 9 st. 6 t. 3). None is within the three delegated matters, and they bind firms with misdemeanour-backed obligations. I searched the Zakon (arts. 24-26, 58) for another basis and found none; art. 25 st. 1 only requires \"dostatan broj osoba\" with knowledge.",
+   "defence": "Maintenance of knowledge is part of the \"criteria for assessing knowledge and ability\", the ESMA guidelines require continuing training, and art. 25 st. 1 imposes the duty to have competent persons at all times.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-16",
+  "bylaw": "2026/10/70",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/10/70",
+   "title": "Pravilnik o kvalifikacijama i kadrovskim uvjetima te obrazovnom programu i ispitima za provjeru znanja i stjecanje kvalifikacija za pružatelje usluga povezanih s kriptoimovinom",
+   "id": "2026/10/70#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 24. st. 7.",
+   "bylaw_quote": "Smatra se da je kandidat uspješno položio ispit ako je ostvario postotak za prolaznost u skladu s uvjetima propisanim člankom 21. ovoga Pravilnika.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 25. st. 7. t. 3. (NN 85/24)",
+   "law_quote": "način provođenja stručnih ispita iz stavka 5. ovoga članka",
+   "explanation": "The passing mark is defined by reference to art. 21 of the bylaw, which only concerns fees (\"naknade\"). No article of the bylaw states a pass percentage (checked arts. 17-25 in the NN HTML text; the topic tables of art. 22 st. 1-2 are also not present in the text, which may be a loss in HTML conversion, but this cannot explain a missing percentage). The criterion that decides the outcome of the exam, a precondition of access to the function, is therefore not determinable from the bylaw, which the Zakon charges with regulating how the exams are conducted.",
+   "defence": "The percentage may be set in an annex or in the Hanfa instructions (art. 24 st. 4), and the reference is a drafting slip for art. 22.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G63-17",
+  "bylaw": "2026/10/70",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/10/70",
+   "title": "Pravilnik o kvalifikacijama i kadrovskim uvjetima te obrazovnom programu i ispitima za provjeru znanja i stjecanje kvalifikacija za pružatelje usluga povezanih s kriptoimovinom",
+   "id": "2026/10/70#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20. st. 2. i st. 5.",
+   "bylaw_quote": "Ispitu iz članka 17. točke b) ovoga Pravilnika može pristupiti osoba koja se prijavila putem online prijave na internetskim stranicama Hanfe i podmirila naknadu za pristupanje ispitu.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 25. st. 5. i st. 7. t. 3. (NN 85/24)",
+   "law_quote": "Agencija je ovlaštena provoditi stručne ispite za provjeru znanja i sposobnosti za obavljanje poslova iz stavka 2. ovoga članka.",
+   "explanation": "Art. 25 st. 7 t. 3 authorises the bylaw to regulate the \"način provođenja\" of exams. Art. 20 st. 2 adds entry conditions: a first-cycle degree of 180 ECTS, or other schooling plus 1 to 2 years of experience in supervised crypto services, for the advisory exam. Entry conditions for an exam that opens access to a function are a limit on the choice of work (Ustav čl. 54), and they are not \"način provođenja\"; the Zakon itself sets the knowledge level (art. 25 st. 3: comparable to an investment adviser) but no education or experience prerequisite for sitting the exam.",
+   "defence": "Art. 25 st. 7 t. 1 allows criteria for the knowledge and abilities, and prerequisites for the harder exam are such criteria; the preamble itself lists \"uvjeti za pristup ispitu\".",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
