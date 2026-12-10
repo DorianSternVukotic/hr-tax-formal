@@ -208,3 +208,7 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   zračnom prometu čl. 39 st. 5, 143; bylaw 2020/118/2297 (NN 5/2023 not applied); Pomorski zakonik čl. 66 st. 1;
   ZoR (provisions repealed for hydrocarbons by 2018/52/1024 čl. 201(2) still shown); 2017/105/2413 čl. 6, 6a;
   2017/41/933 (repealed čl. 9-12 still shown); 2023/154/2321 (NN 129/2024 not applied).
+- Follow-up done (task fix-652-efiling): 2026/52/652 čl. 23 st. 1 (request for payment "isključivo elektronički
+  putem AGRONET-a") vs Zakon o poljoprivredi čl. 8.a st. 9 (NN 152/2024): row written by the maintainer
+  (J_G01q.json, key G01-25), Opus adjudicator CONFIRMED high (argument; EU rules not checked). Report now 776 bylaw
+  findings (245/341/190) in 308 bylaws; private doc updated (All findings rev 76, main tab rev 117).
