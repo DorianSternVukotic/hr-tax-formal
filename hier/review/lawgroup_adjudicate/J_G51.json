@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G51-02",
+  "bylaw": "2019/67/1351",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/67/1351",
+   "title": "Pravilnik o sadržaju i obliku obrazaca na kojima se podnose podnesci u predstečajnom i stečajnom postupku",
+   "id": "2019/67/1351#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1. st. 4. (added by NN 39/24, 2024/39/706, čl. 1.)",
+   "bylaw_quote": "Navedeni podaci moraju se unijeti u tablicu najkasnije do zaključenja stečajnog postupka.",
+   "law_provision": "Stečajni zakon, čl. 13. st. 2. (NN 71/15)",
+   "law_quote": "Sadržaj i oblik obrazaca iz stavka 1. ovoga članka propisat će pravilnikom ministar nadležan za poslove pravosuđa.",
+   "explanation": "The only delegation (art. 13(2) ZSZ, the sole basis cited in the preamble of NN 39/24) lets the minister prescribe the content and form of the forms in art. 13(1). The 2024 supplement creates a new duty for stečajni upravitelji: to enter eleven categories of financial data (collected and unpaid claims by rank, costs of proceedings, disputed claims) into a separate electronic table through the information system, by a deadline (before the proceedings are closed). Neither art. 13 nor art. 89(2)/289(6) ZSZ (reports 'na propisanom obrascu') imposes a duty to supply this additional data set or sets a deadline; the data are statistics for art. 20b ZSZ, whose delegation (st. 6) is used by a different Pravilnik (NN 40/22) that sets a different procedure and deadline. A duty with a deadline for private office-holders without legal basis is ultra vires (Ustav čl. 16, 90).",
+   "defence": "Obrasci 18-20 are forms the law already requires; adding data fields to the form is 'sadržaj obrasca', and the table is only an electronic part of the form. The duty to report is in art. 89(2) and the law's duty to provide statistics under Directive (EU) 2019/1023 art. 29.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-03",
+  "bylaw": "2019/67/1351",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/67/1351",
+   "title": "Pravilnik o sadržaju i obliku obrazaca na kojima se podnose podnesci u predstečajnom i stečajnom postupku",
+   "id": "2019/67/1351#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1. st. 1. (list of obrasci 1-20)",
+   "bylaw_quote": "Ovim Pravilnikom se propisuje oblik i sadržaj sljedećih obrazaca za podnošenje podnesaka u predstečajnom i stečajnom postupku:",
+   "law_provision": "Stečajni zakon, čl. 24. st. 1. t. 11. i čl. 13. st. 1.-2. (NN 71/15)",
+   "law_quote": "podnositi na propisanom obrascu izvješća sudu o tijeku predstečajnoga postupka",
+   "explanation": "Art. 24(1)(11) ZSZ obliges the povjerenik to report to the court 'na propisanom obrascu' on the course of the predstečajni postupak, and art. 13(2) makes the minister responsible for prescribing the form. The 20 forms listed in art. 1 (and the 20 forms in the NN text, which I searched for 'povjerenik' reports) contain no form for the povjerenik's report; obrasci 5 (očitovanje o tražbinama) and 18 (report of the stečajni upravitelj) are different. Art. 430 ZSZ also calls for a 'popis imovine i obveza' in skraćeni stečajni postupak 'na propisanom obrascu'; it exists only as a section inside obrasci 1 and 12, not as its own form. Mandatory prescribed content is therefore missing.",
+   "defence": "The report form may be issued elsewhere (e.g. published by the court system) and art. 13(4) saves submissions with all required data; the Pravilnik need not list every form.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-05",
+  "bylaw": "2022/40/496",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/40/496",
+   "title": "Pravilnik o načinu prikupljanja podataka o postupcima koji se odnose na restrukturiranje, nesolventnost i otpust duga",
+   "id": "2022/40/496#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1. (and čl. 3.)",
+   "bylaw_quote": "Stečajni upravitelji, povjerenici i izvanredni povjerenici dužni su u postupcima u kojima su imenovani za stečajnog upravitelja, povjerenika ili izvanrednog povjerenika u roku od 15 dana od zaključenja postupaka",
+   "law_provision": "Stečajni zakon, čl. 20.b st. 1. i 6. (NN 36/22)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa propisat će pravilnikom način i kriterije prikupljanja podataka o postupcima koji se odnose na restrukturiranje, nesolventnost i otpust duga.",
+   "explanation": "Art. 20.b ZSZ puts the duty to collect and generate statistics on the Ministry (st. 1-5) and authorises a pravilnik only on the 'način i kriterije prikupljanja'. The Pravilnik goes further: it creates a duty with a hard deadline (15 days from closure) for private office-holders (stečajni upravitelji, povjerenici) to deliver five data items, including the debtor's OIB and costs, and extends it to 'izvanredni povjerenici' appointed under a different law (Zakon o postupku izvanredne uprave, NN 32/17), a procedure the ZSZ does not regulate and which art. 20.b does not name. I searched the whole ZSZ (art. 20.b, 89, 94-95, 289) and found no duty of the upravitelj to report such data to the Ministry; art. 89(1) lists general duties only. A duty on third persons needs a statute (Ustav čl. 16, 90).",
+   "defence": "Art. 20.b(6) lets the minister regulate the 'način' of collection, which naturally includes who supplies data and when; Directive (EU) 2019/1023 art. 29 requires the data; and art. 89(1) 'osobito' makes the upravitelj's duties non-exhaustive.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-06",
+  "bylaw": "2022/40/496",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/40/496",
+   "title": "Pravilnik o načinu prikupljanja podataka o postupcima koji se odnose na restrukturiranje, nesolventnost i otpust duga",
+   "id": "2022/40/496#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 1.-2. (and čl. 6.-7., 9.)",
+   "bylaw_quote": "Ministarstvo nadležno za financije dostavit će podatke iz stavka 1. ovoga članka u roku od 15 dana od zaprimanja zahtjeva.",
+   "law_provision": "Stečajni zakon, čl. 20.b st. 3. i 6. (NN 36/22)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa propisat će pravilnikom način i kriterije prikupljanja podataka o postupcima koji se odnose na restrukturiranje, nesolventnost i otpust duga.",
+   "explanation": "Arts. 6-9 provide that the Ministry of Justice requests, per debtor and by OIB, data from the pension fund and from the Ministry of Finance (e.g. whether the debtor is registered in the Registar poreznih obveznika as earning income from self-employment, and since when), and art. 8(2) sets a 15-day deadline for the Ministry of Finance. A pravilnik of the justice minister cannot impose a duty and deadline on another ministry, and linking tax-register data to individual debtors is processing of personal data (and tax-secret data) for which Ustav čl. 37 requires a statutory basis. Art. 20.b ZSZ asks only for aggregate national statistics (and sampling, st. 5) and says nothing about obtaining individual-level data from other bodies; I found no such basis in the ZSZ.",
+   "defence": "The data exchange is limited to what is needed to produce the aggregate statistics art. 20.b(3) requires (new-business and job-loss figures), done through the state data bus; art. 20.b(6) covers the 'način prikupljanja'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-07",
+  "bylaw": "2022/40/496",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/40/496",
+   "title": "Pravilnik o načinu prikupljanja podataka o postupcima koji se odnose na restrukturiranje, nesolventnost i otpust duga",
+   "id": "2022/40/496#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 5. st. 1. (15-day deadline) v. Pravilnik o sadržaju i obliku obrazaca, čl. 1. st. 4. (NN 39/24)",
+   "bylaw_quote": "Podaci iz stavaka 1. i 3. ovoga članka dostavljaju se elektroničkim putem u strojno čitljivom obliku strukturirani u skladu s Obrascem za prikupljanje podataka koji je sastavni dio ovoga Pravilnika na elektroničku adresu: podaci.nesolventnost@mpu.hr.",
+   "law_provision": "Pravilnik o sadržaju i obliku obrazaca (NN 67/19, 54/22, 39/24), čl. 1. st. 4.",
+   "law_quote": "Navedeni podaci moraju se unijeti u tablicu najkasnije do zaključenja stečajnog postupka.",
+   "explanation": "The same data (costs of proceedings, collected and disputed claims) must, under this Pravilnik, be e-mailed to the Ministry within 15 days after closure on the 'Obrazac za prikupljanje podataka', while the 2024 supplement to the forms Pravilnik requires the same figures to be entered into an electronic table in the court information system 'do zaključenja'. The deadline (before v. after closure) and the channel (e-mail form v. information system) conflict, so upravitelji cannot tell which applies; one of them falls.",
+   "defence": "The two instruments could be read as complementary: the table (to closure) feeds the form delivered within 15 days after closure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-09",
+  "bylaw": "2022/51/643",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/51/643",
+   "title": "Pravilnik o utvrđivanju lista stečajnih upravitelja",
+   "id": "2022/51/643#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 2. t. 4.",
+   "bylaw_quote": "koja je razriješena dužnosti stečajnoga upravitelja zbog neurednog obavljanja dužnosti u više od dva stečajna postupka u tijeku tri godine, dok ne prođu tri godine od dana brisanja i ponovno ne položi ispit za stečajnoga upravitelja",
+   "law_provision": "Stečajni zakon, čl. 79. st. 2.-3. i čl. 81. st. 1. (NN 71/15, 36/22, 27/24)",
+   "law_quote": "ne može se ponovno upisati na listu stečajnih upravitelja dok ne prođe šest mjeseci od dana pravomoćnosti rješenja o brisanju.",
+   "explanation": "Art. 79(2) ZSZ lists the cases in which a person 'smatra se' not worthy (pending/finished criminal case, deletion for non-compliance with a court order, insolvency, over-indebtedness). Deletion after dismissal for poor performance in more than two proceedings is a ground for deletion (art. 81(1) point 3), and art. 79(3) bars re-entry only for the deletions under art. 81(1) points 5 and 6 (no insurance / no training), for six months. The Pravilnik adds a new deemed-unworthy ground for point-3 deletions with a three-year bar and an obligation to pass the professional exam again. That limits the right to exercise a profession (Ustav čl. 54-55) by a rule the law does not set; čl. 16 requires limitations by law.",
+   "defence": "Dostojnost is an open legal concept and art. 79(2) says 'smatrat će se', not an exhaustive list; the Pravilnik only concretises it for the poorest performers, and the delegation covers 'uvjete za upis' in the pravilnik's own scope clause.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-10",
+  "bylaw": "2022/51/643",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/51/643",
+   "title": "Pravilnik o utvrđivanju lista stečajnih upravitelja",
+   "id": "2022/51/643#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12. st. 1.-2., 5.-6.",
+   "bylaw_quote": "Trošak izrade službene iskaznice snosi stečajni upravitelj.",
+   "law_provision": "Stečajni zakon, čl. 78. st. 7. (NN 71/15)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa propisat će pravilnikom podatke koji se upisuju na listu stečajnih upravitelja i popis stečajnih upravitelja te način vođenja i objave popisa stečajnih upravitelja na mrežnoj stranici e-Oglasna ploča sudova.",
+   "explanation": "The two delegations cited in the preamble (art. 78(7) and 79.a(4) ZSZ) cover only the data entered on the lists and the manner of keeping and publishing them. Art. 12 creates an official ID card for every stečajni upravitelj, with an application duty, a duty to return it on deletion, and a cost borne by the upravitelj. I searched the whole ZSZ for 'iskaznic' and found nothing; no other law is named in the preamble. A fee or cost burden on a person, and a related duty, without a legal basis.",
+   "defence": "The card is an administrative convenience that identifies the office-holder (cf. its text with the Republic's coat of arms); the Ministry may issue it under its general powers (ZSDU) and recover its production cost.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-11",
+  "bylaw": "2022/51/643",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/51/643",
+   "title": "Pravilnik o utvrđivanju lista stečajnih upravitelja",
+   "id": "2022/51/643#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 3.",
+   "bylaw_quote": "te potvrdu Financijske agencije iz koje proizlazi da nije nesposoban za plaćanje, koji ne mogu biti stariji od osam dana.",
+   "law_provision": "Stečajni zakon, čl. 78. st. 7. i čl. 79. st. 1.-2. (NN 71/15)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa propisat će pravilnikom podatke koji se upisuju na listu stečajnih upravitelja i popis stečajnih upravitelja te način vođenja i objave popisa stečajnih upravitelja na mrežnoj stranici e-Oglasna ploča sudova.",
+   "explanation": "The delegation does not cover the procedure for entry or the evidence an applicant must supply. Art. 7(3) obliges the applicant to submit a certificate on the absence of criminal proceedings and a certificate of the Financijska agencija, each not older than eight days, and so imposes a duty and a validity period not found in art. 79 ZSZ (which only sets the conditions, and in st. 4 only demands proof of insurance and training on re-entry). The Pravilnik also asks for no proof of over-indebtedness although art. 79(2) lists it.",
+   "defence": "Evidence of the conditions in art. 79 is a natural part of the 'postupak upisa', which ZSDU lets a minister regulate to implement a law; eight days is a modest freshness rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-12",
+  "bylaw": "2022/51/643",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/51/643",
+   "title": "Pravilnik o utvrđivanju lista stečajnih upravitelja",
+   "id": "2022/51/643#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 1. i 3., čl. 11. st. 2.-3.",
+   "bylaw_quote": "OIB stečajnog upravitelja",
+   "law_provision": "Stečajni zakon, čl. 78. st. 4.-5. i 7. (NN 71/15); Ustav čl. 37",
+   "law_quote": "Ministarstvo nadležno za poslove pravosuđa dužno je voditi i na mrežnoj stranici e-Oglasna ploča sudova objaviti popis stečajnih upravitelja s naznakom predstečajnih i stečajnih postupaka",
+   "explanation": "Art. 78(5) ZSZ lists what the published popis contains (case numbers, mode of selection, debtor, judge, dismissals and fines). The Pravilnik also publishes each upravitelj's OIB (popis, art. 11(3)) and, on the published lista, his address, telephone/mobile number and e-mail address (art. 10(1) and (3)). Publication of a personal identification number and private contact data on a public website is processing of personal data that must be set by law (Ustav čl. 37); the delegation in art. 78(7) mentions 'podatke' but does not say that OIB or private contact data are published, and the purpose (identifying the upravitelj) is met without OIB.",
+   "defence": "Art. 78(7) expressly delegates 'podatke koji se upisuju na ... popis'; OIB is the unique identifier of a person holding a public office-like function.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-14",
+  "bylaw": "2022/51/644",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/51/644",
+   "title": "Pravilnik o polaganju stručnog ispita, obuci i usavršavanju stečajnih upravitelja",
+   "id": "2022/51/644#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 1. i 3., čl. 21. st. 5., čl. 30., čl. 43., čl. 47.",
+   "bylaw_quote": "Troškove polaganja stručnog ispita snosi kandidat.",
+   "law_provision": "Stečajni zakon, čl. 82. st. 1., 3., 5. i 6. (NN 36/22)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa propisat će pravilnikom program i trajanje obvezne pripreme za polaganje stručnog ispita za stečajnog upravitelja, program, pretpostavke i način polaganja stručnoga ispita za stečajne upravitelje",
+   "explanation": "Art. 82 ZSZ says the Ministry organises and conducts the exam, the preparation, the training and the continuing education, and lets the minister prescribe the programme, duration, preconditions and manner. It sets no fee. The Pravilnik makes candidates and upravitelji pay the costs of exam, preparation, training and workshops (art. 8, 21(5), 30, 40(2), 43), and leaves the amounts to 'posebne odluke' of the minister, which art. 47 only requires to be adopted within 30 days and no act requires to be published. Fees that condition access to a profession, without a legal basis and in amounts set by an unpublished decision, are a burden that needs a law (Ustav čl. 16, 51, 90). I searched the ZSZ for fee or cost provisions concerning the exam and found none; the preamble names no other law.",
+   "defence": "The Ministry may recover the real cost of services it provides under budget rules (vlastiti prihodi), and art. 82 gives it the organisation of the exam; the Pravilnik only passes on cost.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-15",
+  "bylaw": "2022/51/644",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/51/644",
+   "title": "Pravilnik o polaganju stručnog ispita, obuci i usavršavanju stečajnih upravitelja",
+   "id": "2022/51/644#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. st. 2.",
+   "bylaw_quote": "Ako kandidat bez opravdanog razloga ne pristupi polaganju stručnog ispita, uplaćeni iznos na ime troškova stručnog ispita se ne vraća kandidatu, nego se raspodjeljuje sukladno odluci iz članka 8. stavka 3. ovoga Pravilnika.",
+   "law_provision": "Stečajni zakon, čl. 82. st. 6. (NN 36/22)",
+   "law_quote": "program, pretpostavke i način polaganja stručnoga ispita za stečajne upravitelje",
+   "explanation": "A forfeiture of the fee when the candidate fails to appear, with the money distributed under the minister's decision (the members' remuneration), is a sanction-like loss of property. Art. 82(6) authorises the programme, preconditions and manner of taking the exam, not sanctions or the use of the funds. No law sets forfeiture.",
+   "defence": "A no-show fee is an ordinary cancellation rule that follows from the cost-bearing rule of art. 8 and 'način polaganja'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-16",
+  "bylaw": "2022/51/644",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/51/644",
+   "title": "Pravilnik o polaganju stručnog ispita, obuci i usavršavanju stečajnih upravitelja",
+   "id": "2022/51/644#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 1. t. 2.",
+   "bylaw_quote": "koja ima najmanje tri godine radnog iskustva u pravnoj odnosno ekonomskoj struci nakon završenog studija odnosno obrazovanja iz stavka 1. točke 1. ovoga članka",
+   "law_provision": "Stečajni zakon, čl. 82. st. 2. t. 2. (NN 36/22)",
+   "law_quote": "koja ima najmanje tri godine radnog iskustava u pravnoj i/ili ekonomskoj struci i",
+   "explanation": "The law requires three years of work experience in the legal and/or economic profession. The Pravilnik adds that the experience must be gained after completing the degree, which the law does not say, and replaces 'i/ili' by 'odnosno' (legal or economic), so that a mixed legal-economic career may be read as insufficient. A condition for access to the exam that is narrower than the statute.",
+   "defence": "Experience 'in the profession' can only be gained after qualifying, so the addition is an interpretation; 'odnosno' can be read as 'and/or'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G51-18",
+  "bylaw": "2023/116/1649",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/116/1649",
+   "title": "Pravilnik o pretpostavkama i načinu izbora stečajnoga upravitelja metodom slučajnoga odabira",
+   "id": "2023/116/1649#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 2. t. 2. i 4., čl. 7. st. 1., čl. 9. st. 1.",
+   "bylaw_quote": "Ručni odabir je način izbora obnašatelja dužnosti prilikom otvaranja predstečajnog postupka, prethodnog postupka i stečajnog postupka u kojem sud ručnim odabirom u sustavu eSpis određuje obnašatelja dužnosti s liste stečajnih upravitelja",
+   "law_provision": "Stečajni zakon, čl. 84. st. 1.-2. (NN 71/15)",
+   "law_quote": "Ako sud smatra da stečajni upravitelj izabran metodom slučajnoga odabira ne raspolaže potrebnom stručnošću ili poslovnim iskustvom potrebnim za vođenje stečajnoga postupka, za stečajnoga upravitelja može izabrati drugu osobu s liste",
+   "explanation": "Art. 84(1) ZSZ requires random selection 'ako ovim Zakonom nije drukčije određeno', and the only departure for the court is art. 84(2): choosing another person when the randomly chosen one lacks the needed expertise or experience. The Pravilnik creates two further ways to bypass chance: 'slučajni odabir uz iznimku' (art. 7: excluding persons or 'odabirom određene osobe s liste') and 'ručni odabir' (art. 9: the court picks anyone from the list), each requiring only a reason entered in eSpis, not the statutory finding of lacking expertise. The delegation (art. 84(5)) covers the 'pretpostavke i način' of random selection, not the creation of non-random selection.",
+   "defence": "Art. 84(5) delegates the 'način izbora', art. 84(2) already allows manual choice, and the Pravilnik adds transparency (reason entered and published) to what the court may do anyway; art. 85(2) and 87 give further exceptions.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
