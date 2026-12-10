@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G77-00",
+  "bylaw": "2021/6/124",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/6/124",
+   "title": "Pravilnik o načinu provjere poznavanja hrvatskog jezika i latiničnog pisma, hrvatske kulture i društvenog uređenja u postupcima stjecanja hrvatskog državljanstva",
+   "id": "2021/6/124#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 1",
+   "bylaw_quote": "poznavanje hrvatskog jezika i latiničnog pisma u postupcima stjecanja hrvatskog državljanstva dokazuju popunjavanjem obrasca zahtjeva za stjecanje hrvatskog državljanstva prirođenjem",
+   "law_provision": "Zakon o hrvatskom državljanstvu, čl. 8 st. 5 (NN 130/11, 2011/130/2609 čl. 2)",
+   "law_quote": "Osobe starije od 60 godina ne moraju ispunjavati pretpostavke iz stavka 1. točke 4. ovoga članka.",
+   "explanation": "Čl. 8 st. 1. t. 4 ZHD makes knowledge of the language a condition of naturalisation and st. 4 says it is established by a check (provjera); the only statutory exemption from the language condition in the general naturalisation route is age over 60 (st. 5), plus the specific routes in čl. 9-12 and 15, none of which covers refugees or beneficiaries of return/reconstruction/housing programmes. Čl. 3 of the Pravilnik lets two new groups (refugees of at least 10 years; residents on 8 Oct 1991 who are beneficiaries of such programmes) prove the language merely by filling in the application form, i.e. no check at all. The authorisation is for the 'način provjere', not for creating categories excused from the check. I searched the whole consolidated law (and the 2011, 2015, 2019, 2021 amending acts) for izbjeglic-/povratak and found no such exemption; čl. 19 of the 2011 amending act only deems the residence condition met for persons with residence on 8 Oct 1991 and permanent stay, which is a different condition.",
+   "defence": "The rule favours applicants, can be read as a simplified 'način provjere' (the form is signed in front of a police officer), and čl. 19 of 130/11 shows the legislator's intent to ease naturalisation for these groups; a court would hardly annul a favourable rule at the instance of an applicant, and an equality challenge by a non-exempt applicant is the realistic route.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G77-01",
+  "bylaw": "2021/6/124",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/6/124",
+   "title": "Pravilnik o načinu provjere poznavanja hrvatskog jezika i latiničnog pisma, hrvatske kulture i društvenog uređenja u postupcima stjecanja hrvatskog državljanstva",
+   "id": "2021/6/124#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 6 st. 6 i 7",
+   "bylaw_quote": "službena osoba može, na njegov zahtjev, dati na uvid ocijenjeni upitnik",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 84 st. 1 (NN 47/09; in force today as amended by NN 110/21)",
+   "law_quote": "Stranke i druge osobe koje dokažu pravni interes imaju pravo obavijestiti se o tijeku postupka i razgledati spis predmeta te o svom trošku umnožiti akte iz spisa",
+   "explanation": "The completed and marked questionnaire is a document in the naturalisation file, and the result of the test decides whether the condition in čl. 8 st. 1 t. 4 ZHD is met. ZUP čl. 84 st. 1 gives the party a right (not a discretion) to inspect the file and to copy documents at own cost, with the exceptions listed there (classified acts, interests of the party or third parties), and čl. 84 st. 4 requires a rješenje when a request is refused. Čl. 6 st. 6 makes inspection something the official 'može' grant, only to a failed applicant, and čl. 6 st. 7 forbids taking the questionnaire out of the premises or making it available to others, which excludes copying. ZHD does not derogate from ZUP on this point (searched čl. 8, 24-27, 36 of ZHD and the amending acts), and a ministerial pravilnik cannot (ZUP čl. 3 st. 1 allows derogation only by law).",
+   "defence": "The test questions are in a published annex and the protection of test integrity is a legitimate aim; 'može' may be read as 'may, as ZUP requires', and the questionnaire may be viewed as not part of the file; refusal is then still decided by rješenje under ZUP čl. 84 st. 4.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G77-04",
+  "bylaw": "2021/108/1890",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/108/1890",
+   "title": "Pravilnik o načinu i postupku davanja svečane prisege",
+   "id": "2021/108/1890#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1 st. 2",
+   "bylaw_quote": "Svečanu prisegu iz stavka 1. ovog članka daje samo punoljetna osoba.",
+   "law_provision": "Zakon o hrvatskom državljanstvu, čl. 24.b st. 1 (2019/102/2050 čl. 14)",
+   "law_quote": "Osoba koja stječe hrvatsko državljanstvo prirođenjem daje svečanu prisegu.",
+   "explanation": "Čl. 24.b st. 1 ZHD obliges every person who acquires citizenship by naturalisation to take the oath, without age limit, and minors do acquire citizenship by naturalisation (čl. 13 ZHD). The Pravilnik, issued to regulate only the 'način i postupak' of taking the oath (st. 3), narrows the duty to adults, so for minors the statutory duty is left with no procedure and the bylaw removes it. I searched ZHD for any age exception to the oath and found none.",
+   "defence": "A child cannot meaningfully swear an oath; the exception is favourable and is a reasonable reading of 'način i postupak', and no sanction attaches to missing the oath in ZHD.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
