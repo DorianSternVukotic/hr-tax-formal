@@ -1,10 +1,10 @@
 id: data-bundle
 title: Data bundle for collaborators (maintainer only)
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-10T13:11Z
+heartbeat: 2026-12-10T13:11Z
+expires: 2026-12-10T17:11Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ Package data/ (NN cache), hier/bylaw_corpus/, sweep/corpus/, corpus/ and the bul
 
 ## Log
 - 2026-12-10T12:00Z dorian/claude-code: created
+- 2026-12-10T13:11Z dorian/claude-code: claimed
