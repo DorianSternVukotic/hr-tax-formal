@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G68-00",
+  "bylaw": "2004/71/1467",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/71/1467",
+   "title": "Uredba o jediničnim naknadama ... naknade na emisiju u okoliš SO2 i NO2",
+   "id": "2004/71/1467#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. podstavak 2. i 3. (praga od 100 kg SO2 / 30 kg NO2 godišnje; podignut na 3.000 / 600 kg uredbom NN 115/2015)",
+   "bylaw_quote": "Pojedinačni izvori emisije SO2 u zrak su tehnološki procesi, industrijski pogoni, uređaji i objekti iz kojih se ispušta SO2 u zrak u količini većoj od 100 kg godišnje",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 13. st. 2. (NN 107/03, 144/12), uz čl. 17. st. 1.",
+   "law_quote": "pravne i fizičke osobe koje u okviru svoje djelatnosti imaju u vlasništvu ili koriste pojedinačni izvor emisije CO2, SO2 i NO2",
+   "explanation": "Čl. 13. st. 2. Zakona o Fondu čini obveznikom svaku osobu koja ima ili koristi 'pojedinačni izvor emisije' SO2/NO2 i ne postavlja donji prag količine. Uredba definira 'pojedinačni izvor' tek iznad 100 kg SO2 odnosno 30 kg NO2 godišnje, a uredbom NN 115/2015 (čl. 1.) prag je podignut na 3.000 odnosno 600 kg. Time se uredbom sužava krug obveznika koje je odredio zakon (izvori ispod praga ne plaćaju), a čl. 17. st. 1. daje Vladi samo jedinične naknade, korektivne koeficijente i 'pobliže kriterije i mjerila', ne izuzeća. Pretražen je cijeli zakon (čl. 12.-16., 26., 28.) i izmjena 144/12: nigdje nema praga ni ovlasti da se odredi.",
+   "defence": "Zakon ne definira 'pojedinačni izvor'; Vlada ga može pobliže odrediti kao 'kriterij i mjerilo' (čl. 17. st. 1.), a prag je tehnička definicija koja ne izuzima obveznika nego određuje što je mjerljiv izvor. Pogoduje obveznicima, pa ih nitko ne pobija.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-01",
+  "bylaw": "2004/71/1467",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/71/1467",
+   "title": "Uredba o jediničnim naknadama ... naknade na emisiju u okoliš SO2 i NO2",
+   "id": "2004/71/1467#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 2. i čl. 8. (koeficijent k3 ovisan o graničnoj vrijednosti emisije i o kontinuiranom mjerenju)",
+   "bylaw_quote": "k3 – korektivni poticajni koeficijent ovisan o graničnoj vrijednosti emisije (GVE)",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 13. st. 6. (prije izmjene 144/12 st. 4.)",
+   "law_quote": "kk – korektivni poticajni koeficijent ovisan o količini i podrijetlu emisije",
+   "explanation": "Zakon određuje da kk ovisi o dva čimbenika: količini i podrijetlu emisije. Uredba kk dijeli na k1 (količina), k2 (podrijetlo) i k3, treći čimbenik koji zakon ne spominje: udovoljava li emisija GVE i je li dobivena kontinuiranim mjerenjem (0,8) ili nije (1,0). Obveznik bez kontinuiranog mjerenja plaća zato 25 % više, iako je količina i podrijetlo emisije isti. Obveza plaćanja veće naknade uvedena je podzakonskim aktom bez oslonca u zakonskoj formuli. Pretražen je čl. 13., 17. i 28. zakona: nema drugog čimbenika.",
+   "defence": "Čl. 17. st. 1. ovlašćuje Vladu za 'pobliže kriterije i mjerila' i za korektivne koeficijente; k3 je poticaj za mjerenje i usklađenost, pa je to 'poticajni' koeficijent iz čl. 13.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-08",
+  "bylaw": "2004/71/1468",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/71/1468",
+   "title": "Uredba o jediničnim naknadama ... naknada na opterećivanje okoliša otpadom",
+   "id": "2004/71/1468#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 2. (skupine otrova prema Zakonu o otrovima i pravilnicima NN 27/99, 47/99) i čl. 7. (koeficijenti 3, 2, 1)",
+   "bylaw_quote": "Skupine otrova sadržane u otpadu su opasne tvari razvrstane u skupine otrova (I. II. i III. skupina) sukladno odredbama Zakona o otrovima",
+   "law_provision": "Zakon o kemikalijama (NN 150/05), čl. 74.: 'prestaje važiti ... Zakon o otrovima' (NN 27/99, 37/99, 55/99)",
+   "law_quote": "Na dan stupanja na snagu ovoga Zakona prestaje važiti Zakon o kemikalijama (»Narodne novine«, br. 173/03., 187/04. i 79/05.) i Zakon o otrovima",
+   "explanation": "Korektivni koeficijent za opasni otpad (3, 2 ili 1, čl. 7. i 8.) ovisi o razvrstavanju tvari u I., II. i III. skupinu otrova, a ta su razvrstavanja uređena Zakonom o otrovima i dvama pravilnicima koji su prestali važiti 2005. (NN 150/05, čl. 74.). Koeficijent se od tada ne može primijeniti na temelju samoga teksta uredbe bez nadomještanja razvrstavanja (danas EU pravila o razvrstavanju i označavanju, Uredba 1272/2008, citirana po sjećanju i nije provjerena). Posljedica je pravna nesigurnost pri određivanju iznosa novčane obveze. Nije pronađena izmjena uredbe.",
+   "defence": "Upućivanje se može tumačiti kao upućivanje na propise koji danas uređuju razvrstavanje opasnih tvari; koeficijent 1 (čl. 8.) djeluje kao rezidualan.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-11",
+  "bylaw": "2004/95/1809",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/95/1809",
+   "title": "Pravilnik o načinu i rokovima obračunavanja i plaćanja naknada na opterećivanje okoliša otpadom",
+   "id": "2004/95/1809#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 6. st. 2. i 4. (zahtjev za povrat preplaćene naknade u roku 15 dana; inače prijeboj u sljedećoj godini)",
+   "bylaw_quote": "Ako obveznik plaćanja ne podnese zahtjev za povrat sredstava u roku iz stavka 2. ovoga članka, Fond će za više uplaćeni iznos umanjiti naknadu obvezniku plaćanja za sljedeću kalendarsku godinu.",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 28. st. 2. (NN 144/12, čl. 4.) i čl. 17. st. 2.",
+   "law_quote": "u pogledu prekršaja i zastare te ovršnog postupka radi naplate duga, odgovarajuće se primjenjuju odredbe Općega poreznog zakona",
+   "explanation": "Pravilnik pravo na povrat preplaćene naknade veže uz prekluzivni rok od 15 dana od dostave rješenja o konačnom obračunu (st. 2.); nakon toga novac se ne vraća nego se može samo prebiti sa sljedećom godinom. Obveznik koji prestane poslovati ili više ne odlaže otpad (čl. 5. pravilnika) ostaje bez povrata. Zakon (čl. 17. st. 2.) ovlašćuje pravilnik samo za 'način i rokove obračunavanja i plaćanja', a za zastaru upućuje na Opći porezni zakon (čl. 28. st. 2.), koji za zahtjev za povrat ima znatno dulji rok. Rok od 15 dana kraćom prekluzijom ukida zahtjev bez zakonske osnove.",
+   "defence": "Preplata se ne gubi nego se prebija sa sljedećom godinom; rok od 15 dana uređuje 'način plaćanja', a ovlast iz čl. 17. st. 2. pokriva i povrat kao dio obračuna.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-13",
+  "bylaw": "2011/153/3182",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/153/3182",
+   "title": "Pravilnik o postupku objavljivanja natječaja i o odlučivanju o odabiru korisnika sredstava Fonda",
+   "id": "2011/153/3182#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 8. (dodan čl. 3. Pravilnika NN 155/2014) i čl. 3. st. 4. (dodan NN 29/2014): javni poziv za neposredno sufinanciranje",
+   "bylaw_quote": "Ponude pristigle na javni poziv otvaraju se i ocjenjuju pojedinačno, redoslijedom kako su zaprimljene u Fond.",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 20. st. 1. i 2.",
+   "law_quote": "Sredstva Fonda daju se pravnim i fizičkim osobama, korisnicima sredstava, radi financiranja namjena utvrđenih člankom 19. ovoga Zakona, putem zajmova, subvencija, pomoći i donacija na temelju javnog natječaja koji objavljuje Fond.",
+   "explanation": "Zakon traži da se sredstva dodjeljuju na temelju javnog natječaja, a javni natječaj Fond izuzima samo kad 'kao ugovorna strana neposredno sufinancira i sudjeluje u realizaciji' programa (čl. 20. st. 2.). Izmjene pravilnika iz 2014. uvele su javni poziv za neposredno sufinanciranje kao opći drugi put dodjele: otvoren do isteka kalendarske godine ili iskorištenja sredstava, s ocjenjivanjem prema redoslijedu zaprimanja, dakle bez usporedbe ponuda. To nije izuzeće iz st. 2. nego paralelan postupak za dodjelu bespovratnih sredstava drugim osobama. Pretražen je cijeli čl. 20. i čl. 19.: drugog izuzeća nema.",
+   "defence": "Čl. 20. st. 2. čita se široko: Fond kao ugovorna strana izravno sufinancira projekt, pa javni natječaj nije potreban; čl. 20. st. 3. prepušta općim aktima 'način dodjeljivanja'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-15",
+  "bylaw": "2014/114/2168",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/114/2168",
+   "title": "Uredba o jediničnim naknadama ... posebne naknade za okoliš na vozila na motorni pogon",
+   "id": "2014/114/2168#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. i čl. 8. (jedinična naknada No = no x ko; ko ovisan o godišnje prijeđenim kilometrima; ko = 1,5 kad podatak o putomjeru nije dostupan)",
+   "bylaw_quote": "Jedinična naknada (No) za pojedine vrste vozila ovisna je o vrsti vozila (kategoriji) i broju prijeđenih kilometara",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 16. st. 3. i 4.",
+   "law_quote": "Posebna naknada određuje se i plaća prema vrsti vozila, vrsti motora i pogonskoga goriva, radnom obujmu ili snazi motora i starosti vozila.",
+   "explanation": "Zakon iscrpno nabraja mjerila posebne naknade: vrsta vozila, vrsta motora i goriva, radni obujam ili snaga i starost; jedinična naknada No je 'osnovna naknada za pojedinu vrstu vozila' (čl. 16. st. 4.). Uredba uvodi novo mjerilo, godišnje prijeđene kilometre, kojim se naknada množi do 2 puta (ko 1, 1,5 ili 2), a kad podatak o putomjeru nije dostupan ili je neupotrebljiv ('negativna razlika', čl. 8. st. 2. i 4.) automatski je 1,5, što je presumpcija na štetu obveznika. Obveza plaćanja veće naknade nije utemeljena zakonom, pa je to bitan zahvat u imovinu bez zakonske osnove (Ustav čl. 16. i 50.). Pretražen je čl. 16. i 17. te cijeli zakon (i izmjena 144/12 te zakoni koji ga spominju): nema mjerila kilometara.",
+   "defence": "Čl. 17. st. 1. daje Vladi 'jedinične naknade, korektivne koeficijente i pobliže kriterije i mjerila'; ko je korektivni koeficijent, a kilometraža je mjerilo trošenja okoliša; popis u čl. 16. st. 3. je primjerice.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-16",
+  "bylaw": "2014/114/2168",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/114/2168",
+   "title": "Uredba o jediničnim naknadama ... posebne naknade za okoliš na vozila na motorni pogon",
+   "id": "2014/114/2168#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4., čl. 9. st. 2.-3. i čl. 12. (Kk za M1 vozila proizvedena nakon 1. 1. 2010. određen isključivo emisijom CO2)",
+   "bylaw_quote": "Korektivni koeficijent Kk za vozila iz članka 9. stavka 3. ove Uredbe određen je na temelju podatka o emisiji CO2 za pojedino vozilo",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 16. st. 4.",
+   "law_quote": "kk – korektivni koeficijent ovisan o vrsti motora i pogonskoga goriva, radnom obujmu ili snazi motora i starosti vozila",
+   "explanation": "Prema zakonu kk ovisi o vrsti motora i goriva, radnom obujmu/snazi i starosti. Za osobne automobile (M1) proizvedene nakon 1. 1. 2010. uredba kk određuje isključivo prema emisiji CO2 (0,5 do 15), bez obujma, goriva i starosti, a to mjerilo zakon ne poznaje. Time se naknada od 0,5 do 15 puta osnovne uređuje mjerilom bez zakonske osnove; čl. 4. uredbe i sam dodaje 'emisiju CO2' u opis zakonskog koeficijenta.",
+   "defence": "CO2 emisija je pokazatelj motora, goriva i obujma pa je 'pobliže mjerilo' iz čl. 17. st. 1.; vozila s podatkom o CO2 imaju točniju osnovicu.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-18",
+  "bylaw": "2024/88/1546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/88/1546",
+   "title": "Pravilnik o uvjetima i načinu dodjeljivanja sredstava Fonda za zaštitu okoliša i energetsku učinkovitost",
+   "id": "2024/88/1546#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 4.-7. (natječaji i javni pozivi za neposredno sufinanciranje; neposredni zahtjevi)",
+   "bylaw_quote": "Fond objavljuje javne pozive radi pozivanja javnosti vezano uz programe, projekte i slične aktivnosti za koje se dodjeljuju sredstva Fonda",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 20. st. 1. i 2.",
+   "law_quote": "Fond neće raspisati javni natječaj kad kao ugovorna strana neposredno sufinancira i sudjeluje u realizaciji programa, projekata i sličnih aktivnosti sukladno ovom Zakonu.",
+   "explanation": "Zakon traži javni natječaj i dopušta izuzeće samo kad Fond kao ugovorna strana neposredno sufinancira i sudjeluje u realizaciji. Pravilnik uz natječaje uvodi javne pozive i 'neposredne zahtjeve' (st. 4., 6., 7.; čl. 11. st. 2.; čl. 21. st. 3.; čl. 22. st. 3.) kao redovan način dodjele subvencija, pomoći i donacija, uz ocjenjivanje bez natječaja. Time se zakonsko pravilo o natječaju pretvara u mogućnost. Isto kao u pravilniku NN 153/11 (izmjene 2014.).",
+   "defence": "Čl. 3. st. 7. predviđa neposredne zahtjeve samo 'u iznimnim slučajevima', a čl. 20. st. 2. se tumači kao dopuštanje izravnog sufinanciranja programa koje Fond podupire.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G68-19",
+  "bylaw": "2024/88/1546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/88/1546",
+   "title": "Pravilnik o uvjetima i načinu dodjeljivanja sredstava Fonda za zaštitu okoliša i energetsku učinkovitost",
+   "id": "2024/88/1546#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 25. st. 3. (nenamjenski utrošena sredstva vraćaju se uz zakonsku zateznu kamatu)",
+   "bylaw_quote": "dužan je nenamjenski utrošena sredstva zajedno sa zakonskom zateznom kamatom vratiti Fondu",
+   "law_provision": "Zakon o Fondu za zaštitu okoliša i energetsku učinkovitost, čl. 20. st. 6.",
+   "law_quote": "dužan je nenamjenski utrošena sredstva vratiti Fondu, a za štetu nanesenu Fondu odgovara na način utvrđen ugovorom o korištenju sredstava i zakonom",
+   "explanation": "Zakon za nenamjensko korištenje propisuje povrat sredstava i odgovornost za štetu prema ugovoru i zakonu; zatezna kamata nije predviđena. Pravilnik svim korisnicima nameće kamatu na povrat kao zakonsku posljedicu. Kamata je novčana obveza koja se ne može uvesti općim aktom bez zakona ili ugovora. Pretražen je čl. 20. i 28.: nema kamate na povrat nenamjenski utrošenih sredstava.",
+   "defence": "Zatezna kamata nastaje po sili Zakona o obveznim odnosima kad dužnik zakasni s ispunjenjem novčane obveze, a čl. 20. st. 6. upućuje na ugovor i zakon, pa pravilnik samo ponavlja.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
