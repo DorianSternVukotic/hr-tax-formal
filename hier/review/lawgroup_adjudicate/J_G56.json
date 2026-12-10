@@ -1,0 +1,362 @@
+[
+ {
+  "key": "G56-00",
+  "bylaw": "2019/70/1471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/70/1471",
+   "title": "Ineligibility for aid after any final conviction, without time limit",
+   "id": "2019/70/1471#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 5. (zadnja alineja)",
+   "bylaw_quote": "ako je podnositelju i osobi ovlaštenoj po zakonu za zastupanje izrečena pravomoćna osuđujuća presuda za jedno ili više sljedećih kaznenih djela",
+   "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji, čl. 2. st. 1. i 3. (NN 143/12, 2012/143/3030; not amended on this point by 2015/105/2039, 2017/32/708 or 2022/53/682)",
+   "law_quote": "Pravne posljedice osude zbog počinjenog kaznenog djela mogu se propisati samo zakonom.",
+   "explanation": "The bylaw bars an applicant (and its legal representative) from state aid because of a final conviction for listed offences, with no time limit and no basis in the Zakon o audiovizualnim djelatnostima. The Zakon o pravnim posljedicama osude says legal consequences of a conviction may be prescribed only by statute and lapse at the latest ten years after the sentence is served, so an open-ended exclusion in a pravilnik cannot stand. I searched the whole audiovisual law (čl. 8, 12-13a, 38 and the preamble-cited articles) and found no conviction-based ineligibility; čl. 38 deals only with conflicts of interest of Centar officials. The ten-year lapse rule in čl. 2 st. 3 is ignored, so even a long-rehabilitated conviction blocks the applicant.",
+   "defence": "Eligibility for a discretionary subsidy is arguably not a 'pravna posljedica osude' but a reliability condition of the aid scheme (similar to public-procurement exclusion grounds), and the law lets the pravilnik set 'uvjete' and 'kriterije'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-01",
+  "bylaw": "2019/70/1471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/70/1471",
+   "title": "Applicant must prove that no criminal proceedings are pending",
+   "id": "2019/70/1471#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 1. t. 3. (as amended by 2024/9/173)",
+   "bylaw_quote": "uvjerenje da se protiv podnositelja zahtjeva (pravne osobe) i odgovorne osobe u pravnoj osobi koja potpisuje zahtjev ne vodi kazneni postupak za kaznena djela iz članka 4. stavka 5. ovoga Pravilnika, ne starije od 30 dana",
+   "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji, čl. 14. st. 1. (NN 143/12, 2012/143/3030)",
+   "law_quote": "Nitko nema pravo zahtijevati od građana da podnesu dokaze o svojoj osuđivanosti ili neosuđivanosti.",
+   "explanation": "The bylaw makes a certificate about the criminal record/pending proceedings of the legal person and its responsible individual a mandatory attachment. The kaznena-evidencija law forbids anyone to demand such proof from citizens, with a narrow exception (child-contact jobs, čl. 14 st. 2) that does not cover aid applicants. It also goes beyond the bylaw's own ground in čl. 4 st. 5 (a final conviction): a pending proceeding is not a ground, yet the applicant who cannot obtain the certificate is excluded in practice (presumption of innocence). The audiovisual law contains no authorisation for such proof (searched čl. 13, 13a, 38).",
+   "defence": "The certificate concerns a legal person and is a standard anti-fraud document for state aid; the individual signs voluntarily.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-02",
+  "bylaw": "2019/70/1471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/70/1471",
+   "title": "Preamble omits the proposal of the Centar required by the law",
+   "id": "2019/70/1471#3",
+   "category": "procedure",
+   "bylaw_provision": "uvodna rečenica (pravni temelj)",
+   "bylaw_quote": "ministrica kulture, nakon pribavljene suglasnosti ministra financija donosi",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 13. st. 8. (NN 61/18, 2018/61/1266; unchanged since)",
+   "law_quote": "pravilnikom propisuje ministar nadležan za poslove kulture na prijedlog Centra, uz prethodnu suglasnost ministra nadležnog za poslove financija",
+   "explanation": "The law requires the pravilnik to be issued 'na prijedlog Centra' as well as with the finance minister's consent. The preamble (contrast the 2026 pravilnik under čl. 13.a st. 11, which recites 'na prijedlog Hrvatskog audiovizualnog centra') records only the finance minister's consent. If no proposal was made the act was issued in breach of a mandatory procedural step; the file is not available to check.",
+   "defence": "A recital is not evidence; the proposal may well have been made and the preamble merely shortened.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-03",
+  "bylaw": "2019/70/1471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/70/1471",
+   "title": "Bylaw declares assignment of the claims void",
+   "id": "2019/70/1471#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 5.",
+   "bylaw_quote": "Tražbine iz Rješenja o jamstvu te Rješenja o isplati iz stavaka 1. i 4. ovoga članka ne mogu se ustupiti trećoj osobi, a svaki takav ustup ne proizvodi pravne učinke.",
+   "law_provision": "Zakon o obveznim odnosima, čl. 80. st. 1. (NN 35/05, 2005/35/707; not amended)",
+   "law_quote": "Vjerovnik može ugovorom sklopljenim s trećim prenijeti na ovoga svoju tražbinu, osim one čiji je prijenos zabranjen zakonom",
+   "explanation": "A claim to a granted aid payment is a property-law asset (Ustav čl. 48). Under ZOO čl. 80 only a statute can forbid assignment; the audiovisual law (čl. 12-13, 24, 34) says nothing on assignability. The bylaw therefore both removes a civil-law power and prescribes the civil-law invalidity of an assignment (e.g. to a bank financing the production) without a legal basis.",
+   "defence": "The guarantee decision is a public-law act and the claim arguably 'strogo osobne naravi' or against its nature to assign, so ZOO itself excludes it; many funding rules bar assignment.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-06",
+  "bylaw": "2021/40/809",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/40/809",
+   "title": "Deemed approval and 'final' decision of a private-association commission displace the Centar's statutory power",
+   "id": "2021/40/809#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 7. i st. 10.",
+   "bylaw_quote": "U slučaju da se HAVC putem elektronski potpisane elektroničke pošte ne očituje u roku od 8 dana po primitku obavijesti iz stavka 2. ovog članka smatrat će se da je potvrdio predloženu kategorizaciju filma.",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 19. st. 3.",
+   "law_quote": "Centar ima pravo zatražiti promjenu dodijeljene kategorizacije ako ona nije dodijeljena sukladno ovomu Zakonu i pravilniku iz stavka 1. ovoga članka.",
+   "explanation": "The law gives the Centar a standing right to demand a change of any category not assigned in accordance with the law; it sets no deadline. The bylaw converts eight days of silence into a deemed confirmation, and čl. 5 st. 10 makes the decision of a three-member commission (one HAVC delegate, two appointed by HGK trade associations) 'konačna' and binding on the distributor, with no remedy. A pravilnik cannot time-bar a statutory power or vest a binding decision in a body of private associations; the law mentions no such commission.",
+   "defence": "Čl. 19 st. 1 lets the pravilnik regulate categorisation, and the deemed approval is a procedural rule protecting distributors; the commission only resolves disputes inside the self-categorisation scheme.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-07",
+  "bylaw": "2021/40/809",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/40/809",
+   "title": "Whole categories of public screenings exempted from categorisation",
+   "id": "2021/40/809#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1. st. 3.",
+   "bylaw_quote": "Ovaj Pravilnik se ne primjenjuje na filmove koji se prikazuju u okviru smotri, sajmova, nacionalnih revija, retrospektiva, festivala, edukativnih programa, internih zatvorenih projekcija sudionika audiovizualne industrije, te prigodnih projekcija u okviru međunarodne suradnje.",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 19. st. 1.",
+   "law_quote": "Osobe iz članaka 17. i 18. ovoga Zakona dužne su prije prvoga stavljanja u promet audiovizualnog djela ili njegova javnog prikazivanja na odgovarajući i jasno vidljiv način istaknuti kategorizaciju audiovizualnog djela",
+   "explanation": "The law imposes the duty to display a category before any public showing without exception; the only exceptions in the law (čl. 21 st. 2-3) concern the Croatian-language requirement, not categorisation. By excluding festivals, retrospectives and educational programmes from the only instrument that defines categories and their marking, the bylaw in effect dispenses those screenings from a statutory child-protection duty (which is also sanctioned in čl. 42 st. 1).",
+   "defence": "The exemption benefits regulated persons and mirrors the festival exception in čl. 21 of the law; child protection is served by the festivals' own age ratings.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-10",
+  "bylaw": "2022/23/300",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/23/300",
+   "title": "Deadlines, correction duty and wider circle of persons imposed without an authorisation to issue a pravilnik",
+   "id": "2022/23/300#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1. i 3. (te čl. 4. st. 2.)",
+   "bylaw_quote": "Obavijest o snimanju audiovizualnog djela na području Republike Hrvatske dostavlja se Centru najkasnije u roku od 8 (osam) dana prije početka snimanja audiovizualnog djela.",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 16. (i čl. 44. st. 2.)",
+   "law_quote": "Producenti su obvezni radi statističkog praćenja djelatnosti dostaviti Centru obavijest o snimanju audiovizualnog djela na području Republike Hrvatske u skladu s obrascem koji utvrđuje Centar.",
+   "explanation": "Čl. 16 gives the Centar only the power to 'utvrditi obrazac' of the notice; it sets no deadline and does not authorise a pravilnik (čl. 44 st. 2 lists the pravilnici the ravnatelj must issue: čl. 8 st. 6, 19 st. 1 and 24 - not čl. 16; čl. 34 covers only propisi 'za čije je donošenje ovlašten ovim Zakonom'). The bylaw nevertheless fixes an 8-day (3-day for promo videospots) advance deadline, a further 8-day duty to correct data after shooting (čl. 5 st. 3) and extends the duty to 'servisni producent odnosno izvršitelj usluge organizacije snimanja' (čl. 4 st. 2) although čl. 16 binds 'producenti'. These duties are sanctioned as a misdemeanour (čl. 42 st. 1), so the lack of statutory basis is serious. I searched the whole law for 'snimanj' and 'evidencij'; only čl. 16 and 42 appear.",
+   "defence": "Čl. 16 is headed 'Vođenje evidencije snimanja' and the Centar's power to fix the form and manage the register implicitly includes procedure and deadlines; čl. 34 lets the ravnatelj issue regulations.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-11",
+  "bylaw": "2022/23/300",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/23/300",
+   "title": "Misdemeanour liability for any breach of the pravilnik",
+   "id": "2022/23/300#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 1.",
+   "bylaw_quote": "Producent koji ne postupi prema odredbama ovoga Pravilnika odgovarat će za prekršaj sukladno članku 42. Zakona o audiovizualnim djelatnostima.",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 42. st. 1. (2. alineja)",
+   "law_quote": "ne dostavi Centru obavijest o snimanju audiovizualnog djela na području Republike Hrvatske prema članku 16. ovoga Zakona",
+   "explanation": "Čl. 42 makes it a misdemeanour only not to deliver the notice under čl. 16. The bylaw declares liable anyone who 'does not act according to the provisions of this Pravilnik', which would include late notices, failure to deliver the 8-day post-shooting correction (čl. 5 st. 3), incomplete data or the unsanctioned 'točnost podataka' duty. A bylaw cannot extend misdemeanour liability beyond the statute (Ustav čl. 31 nullum crimen; Zakon o prekršajima).",
+   "defence": "The clause only refers to čl. 42 'sukladno', so liability is limited to what čl. 42 covers; a court would read it that way.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-13",
+  "bylaw": "2022/2/15",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/2/15",
+   "title": "Deadlines and update duties for the Očevidnik prikazivača beyond 'sadržaj i način vođenja'",
+   "id": "2022/2/15#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 3., čl. 7. st. 8., čl. 8.",
+   "bylaw_quote": "Prijava za upis u Očevidnik podnosi se najkasnije u roku od 15 dana prije početka obavljanja djelatnosti javnog prikazivanja audiovizualnih djela.",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 24.",
+   "law_quote": "Sadržaj i način vođenja očevidnika u elektroničkom obliku iz članaka 15., 17. i 18. ovoga Zakona pravilnikom propisuje ravnatelj Centra.",
+   "explanation": "Čl. 24 authorises the ravnatelj to regulate the content and the manner of keeping the register. The bylaw adds duties with deadlines on exhibitors: registration 15 days before starting, notifying every change within 15 days (čl. 7 st. 8) and updating existing entries within 60 days of publication (čl. 8). Čl. 18 st. 1 only requires registration in the register as a condition of exhibiting; it sets no deadlines. The duties are backed by čl. 10 of the bylaw (misdemeanour), so they affect legal position. Čl. 1 of the bylaw itself claims power over 'postupak i rokove upisa'.",
+   "defence": "'Način vođenja' naturally includes procedure and time limits for entries; the deadlines are short administrative ones.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-14",
+  "bylaw": "2022/2/15",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/2/15",
+   "title": "Misdemeanour liability for any breach of the pravilnik",
+   "id": "2022/2/15#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10.",
+   "bylaw_quote": "Podnositelj prijave koji ne postupi prema odredbama ovoga Pravilnika odgovarat će za prekršaj sukladno članku 42. Zakona o audiovizualnim djelatnostima.",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 42. st. 1. (1. alineja)",
+   "law_quote": "nije registrirana za proizvodnju, promet ili javno prikazivanje audiovizualnih djela i obavlja navedene djelatnosti, prema člancima 15. i 17. te članku 18. stavku 1. ovoga Zakona",
+   "explanation": "The only misdemeanour connected with the register is carrying on exhibition without being registered (čl. 18 st. 1 / čl. 42 st. 1). The bylaw would punish any breach of its own provisions - a late application, a late report of a change, an incomplete form - which the statute does not penalise. The extension of misdemeanour liability by a pravilnik lacks a legal basis (Ustav čl. 31; the same clause appears in 2022/23/300 čl. 8).",
+   "defence": "The reference 'sukladno čl. 42' confines liability to what the law punishes.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-15",
+  "bylaw": "2023/95/1429",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/95/1429",
+   "title": "Decisions on allocation declared 'akt poslovanja Centra'; no remedy for any applicant",
+   "id": "2023/95/1429#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 11. st. 6. (te čl. 5. st. 6.)",
+   "bylaw_quote": "Odluke o raspodjeli sredstava predstavljaju akt poslovanja Centra.",
+   "law_provision": "Ustav Republike Hrvatske, čl. 19. st. 2.",
+   "law_quote": "Zajamčuje se sudska kontrola zakonitosti pojedinačnih akata upravnih vlasti i tijela koja imaju javne ovlasti.",
+   "explanation": "The Centar is a public-law body and the AV Vijeće decision rejects or grants public funds to a named applicant. The law itself provides rješenje and žalba for the two other aid measures (čl. 13 st. 4 and 6; čl. 13.a st. 7-8) but is silent on čl. 8 grants, and says nothing that would make the decision a mere business act. The bylaw by its own declaration characterises the decision as a business act and, together with čl. 5 st. 6 (incomplete/late applications 'neće biti razmatrane') and čl. 18 st. 6 ('konačna odluka'), provides no objection, appeal or review at all, whereas the characterisation of the legal nature of an act is for the law. I searched the bylaw for 'prigovor', 'žalb', 'upravni spor': none appear.",
+   "defence": "Grants awarded by public call under a state-aid programme are usually seen as a contractual (civil-law) relationship (Ugovor o sufinanciranju, čl. 9 of the law), so the characterisation only restates the law and courts decide on contract.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-16",
+  "bylaw": "2023/95/1429",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/95/1429",
+   "title": "Bylaw vests exclusive exploitation rights in the Centar for advisers' reviews",
+   "id": "2023/95/1429#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 5.",
+   "bylaw_quote": "Recenzije su autorsko djelo umjetničkog savjetnika koji ih je izradio, a Centar ima isključivo pravo iskorištavanja djela bez ograničenja s obzirom na svrhu, prostor i vrijeme.",
+   "law_provision": "Zakon o autorskom pravu i srodnim pravima, čl. 65. (NN 111/21, 2021/111/1941)",
+   "law_quote": "Ugovor na temelju kojeg se stječe pravo iskorištavanja autorskog prava (u daljnjem tekstu: autorskopravni ugovor) mora biti sklopljen u pisanom obliku",
+   "explanation": "Exclusive exploitation rights in a copyright work can be acquired only by a written author's-rights contract, or by the statute (e.g. employee works). A pravilnik of the Centar cannot itself transfer the authors' rights. The audiovisual law (čl. 36-37) says nothing on copyright in reviews. A related restriction in čl. 10 st. 4 forbids anyone to publish a review without the Centar's permission, which also limits the applicant's own freedom of expression (Ustav čl. 38) about its own review.",
+   "defence": "The adviser's appointment and fee are agreed by contract, so the clause can be read as a term announced in advance that the adviser accepts in writing.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-17",
+  "bylaw": "2023/95/1429",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/95/1429",
+   "title": "Ineligibility after any final conviction (also by association of owners), without time limit",
+   "id": "2023/95/1429#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 77. st. 1. (6. alineja)",
+   "bylaw_quote": "podnositelji prijave, pojedinačni vlasnici podnositelja prijave ili osobe ovlaštene za zastupanje podnositelja prijave kojima je izrečena pravomoćna osuđujuća presuda za jedno ili više sljedećih kaznenih djela",
+   "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji, čl. 2. st. 1. i 3. (NN 143/12, 2012/143/3030; not amended on this point by 2015/105/2039, 2017/32/708 or 2022/53/682)",
+   "law_quote": "Pravne posljedice osude zbog počinjenog kaznenog djela mogu se propisati samo zakonom.",
+   "explanation": "The bylaw bars an applicant (and its legal representative) from state aid because of a final conviction for listed offences, with no time limit and no basis in the Zakon o audiovizualnim djelatnostima. The Zakon o pravnim posljedicama osude says legal consequences of a conviction may be prescribed only by statute and lapse at the latest ten years after the sentence is served, so an open-ended exclusion in a pravilnik cannot stand. I searched the whole audiovisual law (čl. 8, 12-13a, 38 and the preamble-cited articles) and found no conviction-based ineligibility; čl. 38 deals only with conflicts of interest of Centar officials. Here the ban even reaches 'pojedinačni vlasnici' of the applicant. Čl. 8 st. 5 of the law allows only 'posebni propisi doneseni na temelju ovoga Zakona' to bar applicants, which does not override the statutory reservation in the conviction law.",
+   "defence": "Eligibility for a discretionary subsidy is arguably not a 'pravna posljedica osude' but a reliability condition of the aid scheme (similar to public-procurement exclusion grounds), and the law lets the pravilnik set 'uvjete' and 'kriterije'. Čl. 8 st. 6 of the law lets the pravilnik regulate 'uvjete' and 'obveze korisnika'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-18",
+  "bylaw": "2023/95/1429",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/95/1429",
+   "title": "Payment of a tranche conditional on 60% of crew belonging to trade associations",
+   "id": "2023/95/1429#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 27. st. 1. t. a) (3. alineja)",
+   "bylaw_quote": "od čega 60 % članova ekipe moraju biti članovi audiovizualnih strukovnih udruga s popisa umjetničkih strukovnih udruga Ministarstva kulture i medija",
+   "law_provision": "Ustav Republike Hrvatske, čl. 55. st. 2.",
+   "law_quote": "Svatko slobodno bira poziv i zaposlenje i svakomu je pod jednakim uvjetima dostupno svako radno mjesto i dužnost.",
+   "explanation": "A 60% association-membership quota for a feature film's crew effectively makes work on publicly funded films depend on membership of listed associations, and the list is a Ministry list not published in the act. The audiovisual law (čl. 8 st. 6: 'obveze korisnika sredstava') contains nothing on crew composition. The rule also disadvantages crew from other EU states who cannot be members of Croatian associations. I searched čl. 8-9, 13, 36-38 of the law.",
+   "defence": "It is a condition of a discretionary subsidy that the producer chooses to accept; čl. 8 st. 6 of the law delegates the obligations of beneficiaries, and quality/professionalism is a legitimate aim.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-21",
+  "bylaw": "2026/118/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/118/1408",
+   "title": "Ineligibility after any final conviction, without time limit",
+   "id": "2026/118/1408#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 2. (5. alineja)",
+   "bylaw_quote": "ako je podnositelju i osobi ovlaštenoj po zakonu za zastupanje, izrečena pravomoćna osuđujuća presuda za jedno ili više sljedećih kaznenih djela",
+   "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji, čl. 2. st. 1. i 3. (NN 143/12, 2012/143/3030; not amended on this point by 2015/105/2039, 2017/32/708 or 2022/53/682)",
+   "law_quote": "Pravne posljedice osude zbog počinjenog kaznenog djela mogu se propisati samo zakonom.",
+   "explanation": "The bylaw bars an applicant (and its legal representative) from state aid because of a final conviction for listed offences, with no time limit and no basis in the Zakon o audiovizualnim djelatnostima. The Zakon o pravnim posljedicama osude says legal consequences of a conviction may be prescribed only by statute and lapse at the latest ten years after the sentence is served, so an open-ended exclusion in a pravilnik cannot stand. I searched the whole audiovisual law (čl. 8, 12-13a, 38 and the preamble-cited articles) and found no conviction-based ineligibility; čl. 38 deals only with conflicts of interest of Centar officials. Čl. 13.a st. 2 of the law grants the right to all producers who are 'neovisni proizvođači'; the pravilnik only has the power to regulate 'ostvarivanje' of the incentive, the list of fiscal duties and the form (st. 11), with 'kriteriji' in st. 4 relating to the works.",
+   "defence": "Eligibility for a discretionary subsidy is arguably not a 'pravna posljedica osude' but a reliability condition of the aid scheme (similar to public-procurement exclusion grounds), and the law lets the pravilnik set 'uvjete' and 'kriterije'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-22",
+  "bylaw": "2026/118/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/118/1408",
+   "title": "Application window narrower than the law's 'prije početka snimanja'",
+   "id": "2026/118/1408#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 1. (2. alineja)",
+   "bylaw_quote": "za mjeru potpore proizvodnji: najranije 120 dana, a najkasnije 15 dana prije početka snimanja djela/prvog dana animacije",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 13.a st. 6. (NN 123/24, 2024/123/2052)",
+   "law_quote": "Korisnik mjere dužan je podnijeti zahtjev za korištenje financijskog poticaja iz stavka 2. ovoga članka prije započinjanja svakog pojedinog projekta",
+   "explanation": "The law itself fixes the time limit: before the start of shooting ('prije početka snimanja djela'). The bylaw adds both a lower limit (not earlier than 120 days) and an upper cut-off of 15 days, so a producer who applies 10 days before shooting, which the law permits, is out of time (and čl. 11 st. 3-4 lead to rejection/dismissal). A time-bar that cuts the statutory right is a limitation of the right by a bylaw. The finance minister's consent does not cure it.",
+   "defence": "Čl. 13.a st. 11 delegates 'ostvarivanje' of the incentive, including practical lead times needed to process the request and issue the privremeno rješenje.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-23",
+  "bylaw": "2026/118/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/118/1408",
+   "title": "Per-work caps and cost-percentage limits below the law's formula",
+   "id": "2026/118/1408#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10. st. 1.",
+   "bylaw_quote": "za mjeru potpore razvoju: najmanje 10.000,00 EUR, a najviše 50.000,00 EUR, ali ne više od 80 % prihvatljivih troškova razvoja",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 13.a st. 5. (NN 123/24)",
+   "law_quote": "a u najnižem iznosu od 10.000,00 € za pojedino audiovizualno djelo te najvišem do ukupno 132.000,00 € godišnje",
+   "explanation": "The law defines the entitlement as the value of the applicant's fiscal duties of the last five years minus earlier aid, with a minimum EUR 10,000 per work and a maximum EUR 132,000 per year, applying the state-aid rules. The bylaw adds a EUR 50,000 cap per development project and for production a cap of 30% of eligible costs (80% for development), which can reduce the aid below what the formula gives and the law's own limits allow. These limits are not state-aid intensity rules (GBER allows 50%/80% as the bylaw itself says in čl. 10 st. 4).",
+   "defence": "The law says the formula applies 'primjenjujući ... pravila o državnim potporama' and čl. 13.a st. 4 refers to 'kriteriji definirani Pravilnikom'; per-project caps are a budgetary criterion.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G56-24",
+  "bylaw": "2026/118/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/118/1408",
+   "title": "Bank guarantee-type security (bjanko zadužnica) required before payment",
+   "id": "2026/118/1408#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12. st. 1. (te čl. 14. st. 5.)",
+   "bylaw_quote": "nakon što korisnik dostavi bjanko zadužnicu na iznos odobrenog financijskog poticaja",
+   "law_provision": "Zakon o audiovizualnim djelatnostima, čl. 13.a st. 7. (NN 123/24)",
+   "law_quote": "Centar će po primitku urednog zahtjeva provjeriti ispunjava li korisnik kriterije predviđene ovim Zakonom i Pravilnikom iz stavka 11. ovoga članka",
+   "explanation": "Payment of an already granted aid is made conditional on handing over a blank promissory note for the full amount and čl. 14 st. 5 lets the Centar collect directly with it. The law provides a two-step decision (privremeno rješenje, then rješenje o korištenju) and a žalba but no security instrument; čl. 9 of the law, which does provide for repayment obligations, concerns contracts under čl. 8 (Nacionalni program), not the čl. 13.a measure. I searched čl. 13.a and the whole law for 'zadužnic', 'jamstv', 'osiguranj': none.",
+   "defence": "'Ostvarivanje financijskoga poticaja' (čl. 13.a st. 11) is wide enough to include protective conditions for payment in advance; the Ovršni zakon recognises zadužnica.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
