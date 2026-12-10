@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G46-00",
+  "bylaw": "2013/141/3030",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/141/3030",
+   "title": "Pravilnik o uvjetima za oslobađanje od plaćanja doprinosa za obvezno zdravstveno osiguranje osiguranika poljoprivrednika starijih od 65 godina",
+   "id": "2013/141/3030#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 3.",
+   "bylaw_quote": "Pravo na oslobađanje od plaćanja doprinosa ostvaruje se za razdoblje od godine dana računajući od dana podnošenja zahtjeva",
+   "law_provision": "čl. 78. ZOZO",
+   "law_quote": "oslobađa se plaćanja doprinosa za obvezno zdravstveno osiguranje ako ispunjava uvjete koje pravilnikom utvrđuje ministar nadležan za zdravlje",
+   "explanation": "Art. 78 ZOZO exempts a farmer over 65 from contributions as long as he meets the conditions set by the pravilnik. The delegation covers 'uvjeti' (conditions), not a time limit on the right itself. Art. 5(3) of the bylaw limits the exemption to one year from the application, so the law's open-ended exemption lapses and the farmer must reapply, which narrows the right beyond a condition. Not checked: whether a renewal procedure in the bylaw makes this a purely procedural matter in practice.",
+   "defence": "The ministry may argue that periodic reapplication is a way of checking the conditions (e.g. income tax status), which is a condition of the exemption.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G46-02",
+  "bylaw": "2014/135/2569",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/135/2569",
+   "title": "Pravilnik o načinu obračunavanja i plaćanja te izvješćivanja o prihodu obveznog zdravstvenog osiguranja po osnovi obveznog osiguranja od automobilske odgovornosti",
+   "id": "2014/135/2569#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10.",
+   "bylaw_quote": "Obračun zatezne kamate na iznos obveze koja nije plaćena u roku, utvrđivanje zastare prava na utvrđivanje i naplatu prihoda od obveznog osiguranja od automobilske odgovornosti",
+   "law_provision": "čl. 72. st. 7. ZOZO (izmjena 2023/33/583, čl. 34.)",
+   "law_quote": "Način plaćanja i izvješćivanja, kao i postupak nadzora nad provedbom odredbi stavaka 3. i 4. ovoga članka utvrđuje pravilnikom ministar nadležan za financije",
+   "explanation": "The 2014 bylaw (as amended, last by NN 38/2024) still states in art. 10 that the Porezna uprava applies the Opći porezni zakon to default interest, limitation, refund and the misdemeanour procedure. Those matters were regulated in the old art. 72 st. 9-10 ZOZO, which the 2023 amendment deleted. The new st. 7 delegates only the manner of payment and reporting and the supervision procedure. The preamble also still cites art. 72 st. 8. This text of art. 10 is taken from the base act; I could not check what exactly the 2024 amendment left of it (no consolidation provided; the amendment only deleted the words 'prema članku 72. stavcima 9. i 10. Zakona').",
+   "defence": "Art. 10 may merely restate the general rule that the OPZ applies to public revenues collected by the Porezna uprava; if so it is a restatement and the delegation of 'postupak nadzora' still covers part of it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G46-03",
+  "bylaw": "2013/146/3119",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/146/3119",
+   "title": "Pravilnik o dentalnoj zdravstvenoj zaštiti iz obveznog zdravstvenog osiguranja",
+   "id": "2013/146/3119#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10. st. 4.",
+   "bylaw_quote": "ne smije za dentalna pomagala osiguranih osoba od 18. do 65. godina starosti iznositi manje od 30,07 % proračunske osnovice, odnosno osiguranih osoba starijih od 65 godina manje od 15,03 % proračunske osnovice",
+   "law_provision": "čl. 19. st. 3. t. 7. i 8. ZOZO (izmjena 2023/33/583, čl. 9.)",
+   "law_quote": "dentalna pomagala utvrđena osnovnom listom dentalnih pomagala Zavoda za odrasle osobe u dobi od 18 do 65 godina ‒ 40,09 % proračunske osnovice",
+   "explanation": "The law now fixes the insured person's participation in the price of dental aids at 40,09 % (ages 18-65) and 20,04 % (over 65) of the budget base. The bylaw still states minimum participation of 30,07 % and 15,03 %, i.e. lower figures, and it was not changed by the 2022 euro amendment or the 2026 amendment (NN 68/2026) as far as I could see. This is a direct numerical conflict affecting the amount the insured pays. No consolidation was given, so I rebuilt the bylaw from the amending acts and could not verify the post-2023 text of art. 10(4) beyond the amendments I read.",
+   "defence": "The law prevails and Zavod probably applies the law's percentages in practice; the bylaw figure is then a dead letter, which would make this a low-impact inconsistency.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G46-05",
+  "bylaw": "2019/69/1438",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/69/1438",
+   "title": "Pravilnik o postupku stavljanja ortopedskih i drugih pomagala na osnovnu i dodatnu listu pomagala Hrvatskog zavoda za zdravstveno osiguranje te određivanja cijena",
+   "id": "2019/69/1438#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1. st. 1.",
+   "bylaw_quote": "propisuje se postupak stavljanja ortopedskih i drugih pomagala",
+   "law_provision": "čl. 22. st. 3. ZOZO",
+   "law_quote": "Način uvrštenja pomagala na osnovnu i dodatnu listu pomagala Zavoda te način utvrđivanja cijena pomagala propisuje pravilnom ministar nadležan za zdravlje, sukladno posebnom zakonu.",
+   "explanation": "Art. 22(3) ZOZO assigns to the health minister the regulation of how aids are placed on the lists and how their prices are set. The bylaw is an act of the Zavod (Upravni odbor) that regulates the listing procedure and price setting itself, relying on a sub-delegation in the minister's own pravilnik (NN 5/19). A minister's delegation to Zavod is not mentioned in the law, so the bylaw's authority rests on a chain of delegation the law did not provide for.",
+   "defence": "Art. 56 of the Zakon o medicinskim proizvodima gives Zavod the power to adopt the lists, and the ministerial pravilnik (NN 5/19, art. 7(5), 11(2), 19) leaves the procedure to Zavod's general act; the minister set the 'mjerila' and the procedure is a detail.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G46-07",
+  "bylaw": "2026/37/449",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/37/449",
+   "title": "Pravilnik o kriterijima i načinu ostvarivanja prava iz obveznoga zdravstvenog osiguranja",
+   "id": "2026/37/449#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 44. st. 10. (i st. 8.; čl. 42. st. 4.)",
+   "bylaw_quote": "nema pravo na naknadu plaće, a pravo na naknadu plaće te njena isplata uspostavlja se u slučaju da privremena nesposobnost još uvijek traje",
+   "law_provision": "čl. 53. st. 1. ZOZO",
+   "law_quote": "Osiguranik nema pravo na naknadu plaće prema ovome Zakonu ako:",
+   "explanation": "Art. 53(1) ZOZO lists the cases in which an insured person has no right to a wage compensation (nine points). Unpaid contributions are not among them, and I found no other provision in ZOZO (art. 38-57) that links the right to paid contributions; the Zakon o doprinosima has none either. The bylaw (art. 42(4), 44(8) and 44(10)) makes the right conditional on proof that all due contributions were paid, and removes the right for self-paying insured persons with a debt of 30 days. This removes a statutory right by a general act of Zavod, with no authority in the law (Ustav art. 16 requires a law for limits on rights). Not checked: the repealed Pravilnik NN 49/14 (presumably the rule was already there).",
+   "defence": "Art. 54(3) and art. 132(3) ZOZO tie the base to contributions paid; Zavod could argue art. 54(7) (osnovica is detailed by general act) and art. 8, 57-60 (cash benefits depend on contributions) and the general power in art. 103(1)(4).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G46-09",
+  "bylaw": "2026/37/449",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/37/449",
+   "title": "Pravilnik o kriterijima i načinu ostvarivanja prava iz obveznoga zdravstvenog osiguranja",
+   "id": "2026/37/449#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 104.",
+   "bylaw_quote": "u roku od tri godine od isteka roka za podnošenje prijave o ozljedi na radu odnosno profesionalnoj bolesti iz članka 130. stavka 2. Zakona gubi pravo na pokretanje ovoga postupka",
+   "law_provision": "čl. 130. st. 2. ZOZO",
+   "law_quote": "Osigurana osoba za koju Zavodu nije podnesena prijava o ozljedi na radu, odnosno profesionalnoj bolesti u roku od tri godine od isteka rokova iz stavka 1. ovoga članka gubi pravo na pokretanje postupka utvrđivanja i priznavanja ozljede na radu, odnosno profesionalne bolesti od strane Zavoda.",
+   "explanation": "Art. 130(2) ZOZO provides a three-year preclusive period only for the first report of an injury or occupational disease. Art. 104 of the bylaw adds a new preclusive period of three years for requesting recognition of a consequence (posljedica) of an already recognised injury, a time limit that results in loss of a right and that the law does not provide for. Not checked: whether art. 131 (Zavod regulates the details by general act) is wide enough to cover it.",
+   "defence": "Art. 131 ZOZO lets Zavod regulate recognition by general act, and a time limit for the procedure for consequences is a procedural detail by analogy with art. 130(2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G46-10",
+  "bylaw": "2026/50/634",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/50/634",
+   "title": "Pravilnik o prekograničnoj zdravstvenoj zaštiti",
+   "id": "2026/50/634#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 2. t. 2.-4.",
+   "bylaw_quote": "termin o zakazanom liječenju kod nekog od ugovornih subjekata Zavoda ili ugovornih isporučitelja pomagala u Republici Hrvatskoj",
+   "law_provision": "čl. 28. st. 4. ZOZO",
+   "law_quote": "ovlaštena osoba Zavoda, koja provodi postupak, obvezna je provjeriti da li podnositelj zahtjeva udovoljava uvjetima za davanje prethodnoga odobrenja sukladno propisima Europske unije",
+   "explanation": "Art. 28(4) ZOZO puts the duty to verify the conditions for prior authorisation on the Zavod's official, and gives the authorisation according to EU rules (Reg. 883/2004 art. 20: unavailable domestically within a medically justified time). The bylaw makes the applicant prove an appointment date with a Croatian contracted provider and an available date abroad as part of a 'uredno podnesen zahtjev' (para 3 decides only on a properly documented request). That shifts the burden of proof to the insured person and adds documents as a condition. I did not check Directive 2011/24 text (not verified by script).",
+   "defence": "The documents help the commission assess whether care can be received domestically in time (para 4 of the same article); the application can still be completed afterwards.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
