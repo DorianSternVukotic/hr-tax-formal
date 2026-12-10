@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G54-00",
+  "bylaw": "2016/110/2428",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/110/2428",
+   "title": "Pravilnik o dozvoljenim ulaganjima i ograničenjima ulaganja UCITS fonda",
+   "id": "2016/110/2428#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 2.",
+   "bylaw_quote": "Društvo za upravljanje dužno je prilikom upravljanja imovinom UCITS fonda poduzeti sve potrebne aktivnosti radi usklađenja sa Smjernicama o investicijskim fondovima čijim se dionicama trguje na burzi (ETF-ovima)",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 3. st. 2. (NN 126/19, 2019/126/2526 čl. 2.)",
+   "law_quote": "Smjernice koje europska nadzorna tijela donose u skladu sa svojim ovlastima obvezujuće su za Agenciju i osobe čije su obveze definirane odredbama ovoga Zakona i relevantnih propisa, i to u opsegu koji je određen očitovanjem Agencije",
+   "explanation": "Čl. 4. st. 2. makes ESMA/2014/937 and CESR/07-044b binding on every management company without qualification, as a duty to take 'sve potrebne aktivnosti' to comply, with the texts 'dostupne na mrežnim stranicama'. Since the 2019 rewrite, čl. 3. st. 2.-4. of the Law makes ESA guidelines binding only to the extent of the Agency's declaration under the ESA regulations and its published notice. CESR is not a European supervisory authority and its 2007 guidelines fall outside that mechanism. The bylaw preamble still relies on čl. 3. st. 1., which in the 2016 text empowered the Agency to adopt acts implementing guidelines; that power was removed in 2019 (čl. 3. st. 1. now only states competence). Searched the whole Law for another basis (čl. 3, 252-260, 108): none for CESR guidelines.",
+   "defence": "The Agency probably did declare compliance with ESMA/2014/937, so čl. 3. st. 4. (duty to comply within the declared scope) yields the same result for that guideline; the bylaw merely names it. The CESR guideline can be defended as a clarification aid.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-01",
+  "bylaw": "2016/110/2428",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/110/2428",
+   "title": "Pravilnik o dozvoljenim ulaganjima i ograničenjima ulaganja UCITS fonda",
+   "id": "2016/110/2428#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16. st. 1.-3.",
+   "bylaw_quote": "Društvu za upravljanje dozvoljeno je sklapati dogovorne transakcije kupnje i prodaje imovine UCITS fonda izvan burze ili uređenog javnog tržišta (OTC transakcije) samo s osobama koje se smatraju profesionalnim ulagateljima",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 252. st. 5. (NN 44/16)",
+   "law_quote": "Agencija će pravilnikom detaljnije odrediti dozvoljena ulaganja UCITS fondova, tržišta koja smatra uređenima te institucije koje se smatraju drugom ugovornom stranom iz stavka 1. točke 5. podtočke b) ovoga članka",
+   "explanation": "Čl. 16. st. 1.-3. bars every OTC purchase and sale of fund assets with non-professional counterparties, with a narrow exception conditioned on internal acts, documented reasons and evidence (a duty with record-keeping). The Law delegates counterparty categories only for OTC derivatives (čl. 252. st. 1. t. 5. b, st. 5.) and 'uvjete i ograničenja' for efficient-portfolio-management techniques (čl. 253. st. 9., 108. st. 7.). I searched the whole Law for OTC, 'izvan burze' and 'profesionaln' (only čl. 252-254, 57, 253 hits); čl. 107 prohibits off-market pricing but contains no counterparty restriction for ordinary asset trades. So the general rule in st. 1.-3. has no basis in the delegations cited in the preamble.",
+   "defence": "Čl. 108. st. 7. and čl. 260 let the Agency detail 'način ulaganja' and limits; a counterparty-quality condition for off-exchange trades can be read as part of the manner of investing, and it protects the fund.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-02",
+  "bylaw": "2016/110/2428",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/110/2428",
+   "title": "Pravilnik o dozvoljenim ulaganjima i ograničenjima ulaganja UCITS fonda",
+   "id": "2016/110/2428#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16. st. 4.",
+   "bylaw_quote": "mogu biti samo osobe koje se smatraju profesionalnim ulagateljima u smislu zakona kojim se uređuje tržište kapitala, a koji podliježu obvezi odobrenja ili/i nadzora nadležnog regulatornog tijela",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 252. st. 1. t. 5. b) (NN 44/16)",
+   "law_quote": "druge ugovorne strane u transakcijama s OTC izvedenicama su institucije koje podliježu bonitetnom nadzoru te pripadaju kategorijama koje propiše Agencija",
+   "explanation": "The Law requires OTC-derivative counterparties to be institutions subject to prudential supervision (bonitetni nadzor) in categories the Agency prescribes. The bylaw defines the category as any professional investor subject to 'odobrenja ili/i nadzora' of some regulator, which drops the prudential element and widens the circle (an entity merely licensed or supervised for conduct, not prudentially, qualifies). Quoted text of Directive 2009/65/EZ not checked from the EU source here (EU provision not verified), but the Law's own wording is enough for the conflict.",
+   "defence": "'Nadzor nadležnog regulatornog tijela' can be read as covering prudential supervision of banks and investment firms, which are the usual counterparties; the Agency decides the categories.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-03",
+  "bylaw": "2016/110/2428",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/110/2428",
+   "title": "Pravilnik o dozvoljenim ulaganjima i ograničenjima ulaganja UCITS fonda",
+   "id": "2016/110/2428#4",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1. (predmet pravilnika)",
+   "bylaw_quote": "uvjeti i ograničenja vezani za tehnike i instrumente za efikasno upravljanje imovinom UCITS fonda",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 253. st. 9. (NN 44/16)",
+   "law_quote": "pravila koja se odnose na sadržaj i postupak koji se primjenjuje za obavještavanje Agencije u skladu sa stavkom 3. ovoga članka",
+   "explanation": "The preamble cites čl. 253. st. 9., which tells the Agency to prescribe by pravilnik the content and procedure of the management company's regular notification to the Agency on derivative types, underlying risks, quantitative limits and risk-measurement methods (čl. 253. st. 3.). The bylaw regulates valuation of OTC derivatives and techniques but has no provision on that notification. I checked the other UCITS pravilnici in this batch and the organisational-requirements pravilnik 2017/41/936 for 'članka 253. stavka 3.': no hit. The duty therefore exists in the Law without the implementing rules the Law orders.",
+   "defence": "The content may sit in another pravilnik or in Agency forms that I could not locate in the cache; the preamble cites čl. 253. st. 9. only as the general basis, not for every item.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-05",
+  "bylaw": "2017/105/2413",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/105/2413",
+   "title": "Pravilnik o strukturi i sadržaju godišnjih i polugodišnjih izvještaja i drugih izvještaja UCITS fonda",
+   "id": "2017/105/2413#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 3. st. 6. (preamble: čl. 206. st. 2. Zakona)",
+   "bylaw_quote": "Godišnji izvještaji iz stavka 1. ovoga članka moraju biti revidirani od strane neovisnog vanjskog ovlaštenog revizora",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 206. st. 2. (NN 44/16)",
+   "law_quote": "Agencija će detaljnije pravilnikom propisati opseg i sadržaj revizije, odnosno revizijskih postupaka i revizorskog izvješća o obavljenoj reviziji godišnjih izvještaja UCITS fonda",
+   "explanation": "The preamble invokes čl. 206. st. 2., under which the Agency must prescribe the scope and content of the audit and of the auditor's report on annual UCITS fund reports. The bylaw only says that annual reports must be audited and filed with the auditor's report; it contains no rule on audit scope, procedures or report content. The only audit-scope rules the Agency issued under this Law were in the depositary pravilnik (čl. 9.-12. of 2017/41/933, on auditing the depositary, since deleted by 2026/66/809). I searched the cached index of pravilnici by title for audit rules of UCITS funds and found none. The mandatory content of čl. 206. st. 2. is therefore unimplemented.",
+   "defence": "Čl. 206. st. 1. sends the audit to the accounting and audit laws and professional standards 'ako ovim Zakonom i propisima ... nije drugačije određeno', so audit scope may be intentionally left to those; the mandate is read as discretionary by the preamble citing it only for the report structure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-15",
+  "bylaw": "2017/41/933",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/933",
+   "title": "Pravilnik o obavljanju poslova depozitara UCITS fonda",
+   "id": "2017/41/933#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 1. (as amended by 2026/66/809)",
+   "bylaw_quote": "društvo za upravljanje će obustaviti izdavanje i otkup udjela UCITS fonda do:",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 177. st. 1.-2. (NN 13/26, 2026/13/119)",
+   "law_quote": "Društvo za upravljanje može koristiti obustavu izdavanja, otkupa i isplate udjela UCITS fonda ili račune za odvajanje nelikvidne imovine samo u iznimnim slučajevima kada to okolnosti zahtijevaju i kada je to opravdano s obzirom na interese ulagatelja UCITS fonda.",
+   "explanation": "Since 2026/66/809 the bylaw makes suspension of issue and redemption automatic ('će obustaviti') whenever depositary approval lapses under čl. 237., until the deadline or the new approval. Čl. 177. makes suspension a discretionary tool ('može'), usable only in exceptional cases that the circumstances require and the investors' interest justifies, with immediate notice to the Agency (st. 3.). The bylaw turns an optional, case-by-case measure into a rule and removes the former 'može', and with it the line to the Law's conditions. Čl. 237. st. 7. authorises rules on how the management company and depositary act, but not a different test for suspension.",
+   "defence": "Without a depositary the fund cannot lawfully continue to issue or redeem units (čl. 216. st. 1.), so suspension follows from the Law and is exceptional by nature; 'će' can be read as 'is to'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-16",
+  "bylaw": "2017/41/933",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/933",
+   "title": "Pravilnik o obavljanju poslova depozitara UCITS fonda",
+   "id": "2017/41/933#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 2.",
+   "bylaw_quote": "O drugim izmjenama odredbi ugovora o obavljanju poslova depozitara, društvo za upravljanje će obavijestiti Agenciju, bez koje obavijesti iste ne mogu stupiti na snagu.",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 217. st. 2.-3. (NN 44/16)",
+   "law_quote": "Za promjenu depozitara, kao i bitne izmjene ugovora o obavljanju poslova depozitara, potrebno je ishoditi odobrenje Agencije.",
+   "explanation": "The Law requires the Agency's approval only for a change of depositary and for essential changes of the depositary contract, and čl. 217. st. 3. lets the pravilnik regulate exactly those. For all other contract changes the bylaw adds a duty to notify the Agency and makes the change ineffective until notice is given. A rule on validity of a private-law contract and a new duty not found in the Law (searched čl. 216-238 for notice of contract amendments: none).",
+   "defence": "Čl. 217. st. 3. lets the bylaw define what is an essential change; a notification condition for the remainder is the lesser measure and aids supervision.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-17",
+  "bylaw": "2017/41/933",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/933",
+   "title": "Pravilnik o obavljanju poslova depozitara UCITS fonda",
+   "id": "2017/41/933#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2. st. 2.",
+   "bylaw_quote": "upravitelj depozitara mora imati završen diplomski studij u skladu s propisima kojima se uređuje znanstvena djelatnost i visoko obrazovanje",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 216. st. 7. (NN 44/16)",
+   "law_quote": "Upravitelji depozitara UCITS fonda moraju imati dobar ugled i odgovarajuće iskustvo u odnosu na UCITS fond za koji se obavljaju poslovi depozitara.",
+   "explanation": "The Law sets two conditions for depositary managers: good repute and 'odgovarajuće iskustvo' in relation to the UCITS fund. The bylaw defines 'odgovarajuće iskustvo' as a completed graduate degree plus qualifications and at least three years of depositary-type work; since 2025 čl. 4.d st. 1. applies it also to investment-firm depositaries. A formal education requirement is not experience, and excludes experienced persons without a degree from a function, which limits access to an occupation (Ustav čl. 54.) by a bylaw. Čl. 217. st. 3. and 216.a st. 8. delegate conditions for the approval procedure, not additional personal qualifications.",
+   "defence": "Čl. 217. st. 3. lets the Agency regulate the 'uvjete' for approval and 'odgovarajuće' invites specification; a degree is a standard proxy for suitability, as in čl. 36. st. 2. of the Law for management board members.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-18",
+  "bylaw": "2017/41/933",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/933",
+   "title": "Pravilnik o obavljanju poslova depozitara UCITS fonda",
+   "id": "2017/41/933#4",
+   "category": "internal",
+   "bylaw_provision": "čl. 18.",
+   "bylaw_quote": "na odgovarajući se način primjenjuju odredbe zakona kojima se uređuje prikupljanje, korištenje i zaštita podataka za potrebe kaznenog postupka",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 238. st. 8. (NN 44/16)",
+   "law_quote": "Agencija će s osobnim podacima iz obavijesti iz stavka 4. ovoga članka odnosno iz stavka 5. ovoga članka postupati u skladu s propisima kojima se regulira zaštita osobnih podataka.",
+   "explanation": "Čl. 18. sends the personal data of the reporting person and the reported person to the data-protection rules for criminal proceedings, whereas čl. 238. st. 8. of the Law (and čl. 19. st. 1. of the bylaw itself) apply the general personal-data protection regime, with criminal-process use reserved for the exception in čl. 238. st. 9. The bylaw therefore contradicts both the Law and its own next article on which regime governs; the supervisory authority is not acting as a criminal-law authority when it receives a breach notice.",
+   "defence": "'Na odgovarajući način' signals a loose analogy; čl. 238. st. 9. allows use of data in criminal investigations, so the criminal-procedure rules are relevant to that scenario.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G54-22",
+  "bylaw": "2017/41/935",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/935",
+   "title": "Pravilnik o likvidaciji i prestanku UCITS fondova",
+   "id": "2017/41/935#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 3. st. 3. i 4. (as amended by 2026/77/922)",
+   "bylaw_quote": "osim odredaba stavka 1. točke 8. i stavka 2. i 4. članka 36. Zakona",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 36. st. 1. t. 7. i 8. (NN 126/19, 13/26)",
+   "law_quote": "Dosadašnja točka 9., koja postaje točka 8., mijenja se i glasi: »8. ispunjava uvjete iz članka 37. ovoga Zakona«.",
+   "explanation": "In 2017 the carve-out 'stavka 1. točke 8.' disapplied the condition that the person is not a board member or prokurist of another company (čl. 36. st. 1. t. 8. of NN 44/16), which a liquidator of several funds cannot meet. The 2019 rewrite moved it to t. 9. and 2026/13/119 čl. 16. now makes it t. 8: 'ispunjava uvjete iz članka 37.' (no board/supervisory/prokurist roles at other managers, depositaries, banks etc.). Pravilnik 2026/77/922 changed the reference to 't. 7.', which today is the company-law condition for board members. The carve-out now exempts the wrong condition and leaves the čl. 37 incompatibility rule applying to liquidators, a requirement the Agency apparently meant to exclude.",
+   "defence": "The 2026 amendment was a deliberate renumbering; whichever point is excluded, the choice is within the Agency's power over 'uvjete' for liquidators (čl. 341. t. 3.).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
