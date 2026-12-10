@@ -224,3 +224,29 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Cost (lawgroup_eval_G55_G56.json): review 16.9M, adjudication 24.0M = 3.40M per bylaw.
 - Consolidation error: Zakon o audiovizualnim djelatnostima text omits transitional čl. 7 of 2024/123/2052.
   Not cached: 2025/30/322 (correction to the 2025 wine amendment).
+
+## Round 8 (2026-12-10; user: "more batches. do 5 this time. Usage check for 70%")
+- plan-r8: select_lawgroup.py new 27 6 (target 30 gave 6 batches) -> G57 (Zakon o poljoprivredi), G58 (Zakon o
+  strancima), G59 (Zakon o sustavu unutarnjih kontrola u javnom sektoru), G60 (Zakon o reguliranim profesijama),
+  G61 (Zakon o zaštiti prijavitelja nepravilnosti); 27 bylaws. Usage cron da16353a (70% cap); weekly usage 53% -> 55%.
+- Results: 71 rows adjudicated: 50 confirmed (46 findings + 4 lapsed aid pravilnici in G57), 20 rejected, 1 unsure.
+  19 bylaws with a confirmed defect; report +44 rows (30 high, 9 medium, 5 low; 2 merged as duplicates): now 833
+  bylaw findings (285/353/195) in 336 bylaws. Law-group final 335 (215/108/12).
+  Strongest: chamber sets recognition fees by its own odluka although the law reserves them to a ministry pravilnik,
+  plus a procedure fee with no legal basis, in five recognition pravilnici (G60-00/01 and repeats); compensation
+  measures imposed in the recognition decision without the applicant's choice (G60-17/27/37/47); bar on emotional
+  support for whistleblowers after any conviction or pending proceedings (ZPPO čl. 2, G61-17); unfinished reports
+  "not considered a report" in three ministries' whistleblowing pravilnici (G61-01/07/13); ministerial prior consent
+  to how towns, universities and hospitals set up internal audit (G59-09/10); auditor training: fee, no-proceedings
+  certificate, permanent-contract proof (G59-13/14/15); annual irregularity reports abolished by NN 105/2025 still
+  required (G59-00); legal-aid costs reclaimed from foreigners against Zakon o strancima čl. 198 st. 10 (G58-06);
+  forced removal for "non-cooperation" (G58-16); unpaid debts as entry-refusal ground (G58-17); researcher-hosting
+  approval, 5-year ban and name publication (G58-12/13/14); filing only by registered post (G57-08).
+- G60 adjudicator rated the deemed-withdrawal rows (čl. 10 st. 7) as lawful under ZUP čl. 46 st. 3 and kept them only
+  as low wrong-cross-reference defects (category internal).
+- Cost (lawgroup_eval_G57_G61.json): review 33.4M, adjudication 49.2M = 3.06M per bylaw.
+- Consolidation errors: Zakon o sustavu unutarnjih kontrola u javnom sektoru misses NN 105/2025 changes to čl. 27
+  st. 2 a) and čl. 40 st. 10, has two points "g" in čl. 45 st. 1 and garbled čl. 4 numbering; Zakon o strancima text
+  lacks NN 40/2025 and NN 55/2026 for the SHAKY articles; bylaw 2023/135/1844 consolidation omits 2023/141/1924.
+  Not available: NN 79/2026 Odluka on health checks and vaccination of foreigners (in the index, not cached); the
+  Vlada aid programme decisions behind the G57 pravilnici (not published in NN).

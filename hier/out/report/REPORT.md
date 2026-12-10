@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 298 bylaws in 56 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 268 were new. Of the new ones, 36 turned out repealed or lapsed; of the 232 in force, 149 have a confirmed defect (109 a high one): 177 high and 94 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
+- **Law-grouped review, 325 bylaws in 61 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 295 were new. Of the new ones, 40 turned out repealed or lapsed; of the 255 in force, 168 have a confirmed defect (125 a high one): 207 high and 103 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -112,13 +112,13 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-10T16:23:32+00:00: **3,534,224,480 tokens** in 19,481 model requests: 3,422,442,698 read from the prompt cache, 89,383,387 new input, 22,398,395 output (of which 13,660,139 thinking). Main session 333,277,885; 247 sub-agents 3,200,946,595. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-10T18:08:39+00:00: **3,627,494,065 tokens** in 20,040 model requests: 3,512,119,026 read from the prompt cache, 92,320,617 new input, 23,054,422 output (of which 14,051,885 thinking). Main session 341,726,699; 258 sub-agents 3,285,767,366. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
-| Adjudicate law-group | 61 | 804,688,191 | 5,793,904 |
+| Adjudicate law-group | 66 | 853,843,607 | 6,181,744 |
 | Scale review | 36 | 660,745,308 | 3,988,123 |
-| Law-group review | 56 | 420,503,253 | 3,011,447 |
+| Law-group review | 61 | 453,888,844 | 3,237,285 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
 | Adjudicate pilot batch | 6 | 69,557,054 | 495,900 |
@@ -128,7 +128,7 @@ From 2026-12-04T13:36:25Z to 2026-12-10T16:23:32+00:00: **3,534,224,480 tokens**
 | Verify orphan bylaws pack H2-2 | 1 | 39,394,809 | 210,915 |
 | Verify orphan bylaws pack H2-0 | 1 | 29,920,704 | 135,308 |
 | Verify retroactive/basis pack HX-0 | 1 | 29,804,580 | 135,578 |
-| other verification (24 kinds) | 24 | 299,215,976 | 1,717,876 |
+| other verification (25 kinds) | 25 | 301,495,740 | 1,738,143 |
 
 ## Appendices
 
