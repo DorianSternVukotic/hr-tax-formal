@@ -27,4 +27,11 @@ are marked unsure where the EU texts were not checked.
 
 Read [`AGENTS.md`](AGENTS.md) first: it has the rules (no outreach to authorities, cache-only access to Narodne
 novine, standard-library Python) and the task board in `tasks/`, where work is claimed before it starts. It
-applies to people and to AI agents alike. The NN cache and built corpora (about 6 GB) are not in the repository.
+applies to people and to AI agents alike.
+
+## Data
+
+The laws and bylaws under review are a separate public download (0.75 GB, 6.4 GB unpacked): run
+`python -I -X utf8 tools/get_data.py` in the repository root. It fetches the Narodne novine cache and the
+consolidated texts built from it from this repository's release, checks them and unpacks them in place. Source:
+Narodne novine (narodne-novine.nn.hr), official texts; EUR-Lex data (c) European Union.

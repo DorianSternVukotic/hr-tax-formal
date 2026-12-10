@@ -81,7 +81,7 @@ If `new` reports a conflict, someone selected at the same time: run
 
 1. `task.py claim G44`
 2. `NN_OFFLINE=1 python -I -X utf8 hier/review/make_group_texts.py G44` builds `hier/review/lawgroup/G44/` (local
-   only; needs the data bundle, section 5) including `law_<slug>_SHAKY.txt`.
+   only; needs the data, section 5) including `law_<slug>_SHAKY.txt`.
 3. Reviewer run (prompt in `hier/review/PROMPTS.md`) writes `hier/review/lawgroup_out/G44.json`.
    Then `task.py beat G44 "review: ..." --add hier/review/lawgroup_out/G44.json`.
 4. `python -I -X utf8 hier/review/make_group_adjudication.py G44` writes `lawgroup_adjudicate/J_G44.json`.
@@ -115,13 +115,26 @@ Then add a short round section to `hier/review/STATUS.md` (what changed, counts,
 - **Everyone:** stay inside your batch's files. Read the briefs (`LAWGROUP_BRIEF.md`, `ADJ_BRIEF.md`, `BRIEF.md`);
   they hold the legal method, the severity scale and the lessons from earlier rounds.
 
-## 5. What is in git, and the data bundle
+## 5. What is in git, and the data
 
-In git: code, briefs, the task board, review and adjudication outputs, reports. Not in git (see `.gitignore`):
-the NN cache `data/` (about 6 GB), the built corpora `hier/bylaw_corpus/`, `sweep/corpus/`, `corpus/`, the bulk
-JSON in `hier/out/`, per-batch text bundles, agents' scratch folders, court material and third-party texts.
-Collaborators get the data bundle from the maintainer privately and unpack it at the same paths; it is not
-distributed publicly. Never commit any of it.
+In git: code, briefs, the task board, review and adjudication outputs, reports. The texts themselves are a public
+download, not in git, because of their size:
+
+```
+python -I -X utf8 tools/get_data.py      # both bundles, checked by SHA-256, unpacked in place
+```
+
+- `nn-cache.zip`: `data/raw/` (every Narodne novine act and its ELI metadata as fetched), `data/nn_index.jsonl`
+  (the index of NN entries), `data/eurlex/` (cached EUR-Lex SPARQL results).
+- `corpora.zip`: what was built from the cache: consolidated laws `sweep/corpus/<law>/`, consolidated bylaws
+  `hier/bylaw_corpus/<eli>/`, the tax corpus `corpus/`, and the catalogues in `hier/out/*.json` (bylaws,
+  authorisations, what is in force).
+
+Acts are read through `ingest/nn.py` (`nn.html(eli)`); per batch, `make_group_texts.py` copies the relevant texts
+into `hier/review/lawgroup/<batch>/`. The bundles are a snapshot (the tag and cut-off are in
+`tools/data_manifest.json`); the maintainer refreshes them with `tools/make_data_bundle.py` after a `fetch-*` task.
+Never commit data files; `.gitignore` keeps them out. Source: Narodne novine (narodne-novine.nn.hr), official
+texts; EUR-Lex data (c) European Union. Copies of zakon.hr texts and court material are not distributed.
 
 ## 6. Git conventions
 

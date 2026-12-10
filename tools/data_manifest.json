@@ -1,0 +1,31 @@
+{
+ "tag": "data-2026-12-10",
+ "repo": "DorianSternVukotic/hr-tax-formal",
+ "created_utc": "2026-12-10T13:11Z",
+ "source": "Narodne novine (narodne-novine.nn.hr), official texts; EUR-Lex SPARQL results (c) European Union",
+ "bundles": {
+  "nn-cache.zip": {
+   "sha256": "a1c1846b15c351e4044bdd2a67afb49d71e766fa5ddce7f095b725b323ee6df6",
+   "bytes": 637738267,
+   "files": 47573,
+   "unpacked_bytes": 5838390234,
+   "folders": [
+    "data/raw",
+    "data",
+    "data/eurlex"
+   ]
+  },
+  "corpora.zip": {
+   "sha256": "934a5aac050baa38553a1802cbde0e5cb8fbcea84d51ff32db8e8e8487d9ef08",
+   "bytes": 114716200,
+   "files": 15622,
+   "unpacked_bytes": 529762537,
+   "folders": [
+    "sweep/corpus",
+    "hier/bylaw_corpus",
+    "corpus",
+    "hier/out"
+   ]
+  }
+ }
+}
