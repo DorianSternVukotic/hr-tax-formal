@@ -212,3 +212,15 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   putem AGRONET-a") vs Zakon o poljoprivredi čl. 8.a st. 9 (NN 152/2024): row written by the maintainer
   (J_G01q.json, key G01-25), Opus adjudicator CONFIRMED high (argument; EU rules not checked). Report now 776 bylaw
   findings (245/341/190) in 308 bylaws; private doc updated (All findings rev 76, main tab rev 117).
+
+## Round 7 (2026-12-10; user: "start next 2 batches")
+- plan-r7: select_lawgroup.py new 12 6 -> G55 (Zakon o poljoprivredi), G56 (Zakon o audiovizualnim djelatnostima);
+  12 bylaws. Usage cron c5ce87b0 (70% cap); weekly usage 52% -> 53%.
+- Results: 28 rows adjudicated: 14 confirmed (incl. lapse of 2022/118/1822), 12 rejected, 2 unsure. 9 bylaws with a
+  confirmed defect; report +13 rows (10 high, 3 medium): now 789 bylaw findings (255/344/190) in 317 bylaws.
+  Strongest: aid bans after any conviction in three HAVC/ministry pravilnici (ZPPO čl. 2, G56-00/17/21); grant
+  decisions labelled "akt poslovanja" (G56-15); misdemeanours created by pravilnik (G56-11/14); paper-only filing for
+  grain-storage aid (G55-17); soup kitchens still listed as food-donation recipients (G55-02).
+- Cost (lawgroup_eval_G55_G56.json): review 16.9M, adjudication 24.0M = 3.40M per bylaw.
+- Consolidation error: Zakon o audiovizualnim djelatnostima text omits transitional čl. 7 of 2024/123/2052.
+  Not cached: 2025/30/322 (correction to the 2025 wine amendment).
