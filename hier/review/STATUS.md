@@ -250,3 +250,40 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   lacks NN 40/2025 and NN 55/2026 for the SHAKY articles; bylaw 2023/135/1844 consolidation omits 2023/141/1924.
   Not available: NN 79/2026 Odluka on health checks and vaccination of foreigners (in the index, not cached); the
   Vlada aid programme decisions behind the G57 pravilnici (not published in NN).
+
+## Round 9 (2026-12-10; user: "start 20", 70% usage cap)
+- plan-r9: select_lawgroup.py new 110 6 -> G62-G81 (20 batches, 113 bylaws): poljoprivreda, kriptoimovina, proračun,
+  šume, revizija, dobrovoljno zdravstveno osiguranje, Fond za zaštitu okoliša, obvezni mirovinski fondovi, osiguranje,
+  Obiteljski zakon, morsko ribarstvo, vode, sigurnost prometa na cestama, turistička pristojba, vatrogastvo,
+  državljanstvo, trgovina, policija, tržište plina, socijalna skrb. Reviewers ran in two waves of ten, each
+  adjudication started as its review landed. Usage cron eae0f39b; weekly usage 55% -> 62%.
+- Results: 221 rows adjudicated: 116 confirmed (115 findings + lapse of 2023/141/1922), 97 rejected, 8 unsure.
+  68 bylaws with a confirmed defect; report +114 rows (65 high, 46 medium, 3 low): now 947 bylaw findings
+  (350/399/198) in 404 bylaws. Law-group final 449 (280/154/15) over 438 bylaws.
+  Strongest: donor data published online without consent in four own-revenue pravilnici (G64-02/08/11/14); ministry
+  consent over universities' own-revenue acts (G64-09); vehicle fee based on mileage and CO2 only (G68-15/16); owners
+  made income-tax payers by registration (G65-01); notaries ordered to send anticipated directives to social welfare
+  against ZJB čl. 37 (G71-14); mediators' reports to courts (G71-20); reserve-police selection "nije upravna stvar"
+  (G79-16) and appeal excluded by pravilnik (G76-12); 15-day court deadline set by pravilnik (G76-07); life bans from
+  timber auctions after any offence (G78-16); State liability excluded by uredba (G78-13); training-licence pravilnik
+  left without basis since ZSS čl. 263 st. 4-5 was deleted (G81-09); EU traders shut out of the LNG terminal
+  (G80-00); HANFA board-member ban the law dropped in 2018 (G70-15/16).
+- Lapse claims rejected: 2026/4/19 and 2026/60/740 (one-off 2026 fishing suspensions) are in force and still
+  unreviewed; both were published after their own application deadline (Ustav čl. 90 question).
+- Cost (lawgroup_eval_G62_G81.json): review 138.5M, adjudication 246.1M = 384.6M, 3.40M per bylaw.
+- Consolidation errors: ZHD čl. 26 st. 3 annulled by USRH 1993/113/2186 still shown; Zakon o osiguranju čl. 93 st. 5
+  stale and čl. 220 st. 4 / 222 st. 6 missing; bylaw 2019/68/1385 misses 2020/15/321 ("1 %" vs "1‰"); Zakon o šumama
+  čl. 51 stale (2024/36/576) and čl. 43 st. 2 "Služba"/"Ministarstvo"; bylaw 2019/20/418 omits čl. 7 (2024/119/1970);
+  bylaw 2020/2/20 misses 2026/46/560; bylaw 2015/123/2346 omits 2022/87/1351 changes; bylaw 2021/19/432 rename partly
+  applied; ZoP čl. 105 st. 1 and čl. 102 st. 22 stale (2022/152/2374); tuna pravilnik 2022/63/916 prints "ICCAT
+  Preporuka 22-08" for "Narodne novine" and still shows čl. 11 st. 3 deleted by 2025/66/853; 2020/9/171 garbled;
+  Zakon o sigurnosti prometa čl. 216 st. 1 t. 4 missing, čl. 222 st. 3 wrong, čl. 262 (NN 108/17) not applied
+  ("redovni"/"redoviti"); Zakon o policiji ignores 2023/155/2359 čl. 52 (čl. 43, 78-83 ended 1.3.2024); bylaw
+  2018/79/1604 misses 2024/117/1932 čl. 1; ZSS consolidation treats čl. 263 as unaffected by 2025/61/800 čl. 41;
+  bylaw 2022/110/1624 mis-applies 2026/123/1476. In the laws themselves: Zakon o vodama čl. 211 st. 1 t. 3 cites a
+  non-existent čl. 210 st. 8; MiCA implementing law čl. 33 st. 1 cites čl. 32 (probably čl. 30).
+- Not cached: 2020/26/630, 2021/58/1131, 2022/111/1638 (amendments of 2018/50/1006), 2022/154/2432, 2025/123/1773
+  (of 2018/50/1007; G80-06 left unsure), 2018/42/821, 2021/30/664, 2019/26/547, 2025/89/1246, 2017/20/490, NN 29/2026
+  Vlada zaključak, fee rješenja 2009/55/1272, 2024/107/1833, 2009/33/745, 2022/139/2111.
+- Side findings noticed by adjudicators, not reviewed: 2024/63/1110 čl. 2 st. 2 (own vs earmarked revenue, Zakon o
+  vatrogastvu čl. 10 st. 5-6); 2025/95/1300 čl. 9 st. 1 (3-day deadline shorter than the law's own).

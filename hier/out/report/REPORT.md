@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 325 bylaws in 61 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 295 were new. Of the new ones, 40 turned out repealed or lapsed; of the 255 in force, 168 have a confirmed defect (125 a high one): 207 high and 103 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
+- **Law-grouped review, 438 bylaws in 81 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 408 were new. Of the new ones, 41 turned out repealed or lapsed; of the 367 in force, 236 have a confirmed defect (167 a high one): 272 high and 149 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -52,18 +52,18 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
 
 ## The most serious confirmed defects (one per bylaw)
 
+- **Pravilnik o minimalnim tehničkim i drugim uvjetima koji se odnose na prodajne objekte, opremu i sredstva u prodajnim objektima i uvjetima za prodaju robe izvan prodavaonica** (NN 2009/66/1534, čl. 41): The rulebook makes shop operators bring court- and trade-register decisions that, by law, the office must look up itself.
 - **Pravilnik o dobivanju odobrenja (licencije) za rad u casinu** (NN 2010/78/2246, čl. 12. st. 3.-5.): A ministry rulebook lets the state take away a casino worker's licence for workplace misconduct and bars the worker from re-qualifying for three years, although the law only allows rules on how the licence is obtained.
 - **Pravilnik o kućnom redu u zatvorima za izvršavanje istražnog zatvora** (NN 2010/8/174, čl. 29 st. 2): The remand-prison rulebook says a prisoner cannot challenge a decision moving him to another prison, although the law lets remand prisoners complain and go to court against any decision that unlawfully restricts their rights.
 - **Uredba o osnivanju sigurnosnog fonda za žitarice i industrijsko bilje** (NN 2010/83/2364, čl. 5 st. 2): A government decree forbids warehouse receipts for lots under 100 tonnes of grain, although the law lets a farmer demand a receipt for any part of his stored grain.
+- **Pravila uspostavljanja i provođenja dodatnog zdravstvenog osiguranja Hrvatskog zavoda za zdravstveno osiguranje** (NN 2011/1/26, čl. 6. st. 4. i čl. 7. st. 3.): The health insurance fund's own rules order it to turn away anyone who owes it premiums, although the law says it must sign an additional-insurance contract with every insured person who asks.
 - **Pravilnik o načinu prikupljanja podataka te sadržaju i načinu vođenja zbirke podataka** (NN 2011/121/2415, čl. 4): The ministry's rule lets private detectives publish photos and information in the media, although the law forbids detectives to publish anything they learn on a job and revokes the licence of those who do.
 - **Pravilnik o ovlaštenjima za izradu elaborata zaštite od požara** (NN 2011/141/2825, čl. 5 st. 1): The rulebook refuses a fire-safety study licence to anyone with a fire-related conviction, a bar the law does not contain.
 - **Pravilnik o načinu obavljanja i organiziranja vozačkih ispita te načinu izdavanja i oduzimanja dopuštenja ovlaštenom ispitivaču** (NN 2011/141/2829, čl. 6 st. 1 t. 1): The law only bars an examiner who fails or misses a competence check from working until he passes, but the rulebook takes his licence away altogether.
 - **Pravilnik o načinu izvršavanja sigurnosne mjere obveznog psihijatrijskog liječenja i obveznog liječenja od ovisnosti izrečene maloljetnicima** (NN 2013/150/3177, čl. 9): A health-ministry rulebook lets a treatment team decide how long a minor's court-ordered compulsory psychiatric or addiction treatment lasts, though the law gives that decision to the juvenile court.
 - **Pravilnik o bitnim zahtjevima, razvrstavanju, upisu proizvođača u očevidnik proizvođača, upisu medicinskih proizvoda u očevidnik medicinskih proizvoda te ocjenjivanju sukladnosti medicinskih proizvoda** (NN 2013/84/1875, čl. 12): To register as a medical-device maker, the rulebook demands proof of 'enough' qualified staff and of owned or rented production premises, conditions the law never set and did not let the minister add.
+- **Uredba o jediničnim naknadama ... posebne naknade za okoliš na vozila na motorni pogon** (NN 2014/114/2168, čl. 6. i čl. 8.): The car environmental fee is raised by up to 100% based on kilometres driven, a factor the law does not list as a basis for the fee.
 - **Pravilnik o financijsko-materijalnom poslovanju sudova sa strankama** (NN 2016/58/1489, čl. 22 st. 1-3): The court-finance rulebook lets a court take an unclaimed deposit for the State once a court-set deadline passes, whereas the law requires five years and a formal call first.
-- **Pravilnik o porezu na dohodak** (NN 2017/10/289, čl. 5 st. 3): The law exempts lump-sum court compensation for workplace accidents from income tax, but the rulebook taxes part of it when the payer spreads payment over more than 12 instalments.
-- **Pravilnik o priznavanju inozemnih stručnih kvalifikacija o stečenom majstorskom zvanju i njezinih pojedinih dijelova radi obavljanja regulirane profesije u području vezanih obrta** (NN 2017/90/2122, čl. 2 st. 3 with čl. 4 st. 1 and čl. 5 st. 3): The crafts rulebook declares every licensed craft a 'law-heavy' profession so that the ministry, not the foreign craftsman, chooses between a trial period and an exam, removing a choice the law and the EU directive give the applicant.
-- **Pravilnik o uvjetima, kriterijima i načinu dodjele potpore u okviru mjere »Ribarske luke, iskrcajna mjesta, burze riba i zakloništa«** (NN 2018/3/117, čl. 23 st. 1, 2, 5 i 14): The rules for EU fishing-port grants still say the ministry's decisions are not administrative acts and allow only an internal objection, although since 2023 the law makes them formal decisions that can be challenged in the administrative court.
 
 ## Laws in force: what the detectors found and how precise they were
 
@@ -112,13 +112,13 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-10T18:08:39+00:00: **3,627,494,065 tokens** in 20,040 model requests: 3,512,119,026 read from the prompt cache, 92,320,617 new input, 23,054,422 output (of which 14,051,885 thinking). Main session 341,726,699; 258 sub-agents 3,285,767,366. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-10T19:07:53+00:00: **4,050,844,504 tokens** in 22,407 model requests: 3,921,170,229 read from the prompt cache, 103,602,776 new input, 26,071,499 output (of which 15,892,392 thinking). Main session 376,263,804; 299 sub-agents 3,674,580,700. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
-| Adjudicate law-group | 66 | 853,843,607 | 6,181,744 |
+| Adjudicate law-group | 86 | 1,099,930,444 | 8,010,218 |
 | Scale review | 36 | 660,745,308 | 3,988,123 |
-| Law-group review | 61 | 453,888,844 | 3,237,285 |
+| Law-group review | 81 | 592,411,577 | 4,318,106 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
 | Adjudicate pilot batch | 6 | 69,557,054 | 495,900 |
@@ -128,7 +128,7 @@ From 2026-12-04T13:36:25Z to 2026-12-10T18:08:39+00:00: **3,627,494,065 tokens**
 | Verify orphan bylaws pack H2-2 | 1 | 39,394,809 | 210,915 |
 | Verify orphan bylaws pack H2-0 | 1 | 29,920,704 | 135,308 |
 | Verify retroactive/basis pack HX-0 | 1 | 29,804,580 | 135,578 |
-| other verification (25 kinds) | 25 | 301,495,740 | 1,738,143 |
+| other verification (26 kinds) | 26 | 305,699,504 | 1,780,318 |
 
 ## Appendices
 
