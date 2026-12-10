@@ -1,0 +1,22 @@
+[
+ {
+  "key": "G01-25",
+  "bylaw": "2026/52/652",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/52/652",
+   "title": "Pravilnik o provedbi podintervencije 76.01.01. »Osiguranje poljoprivredne proizvodnje«",
+   "id": "2026/52/652#7",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 23 st. 1",
+   "bylaw_quote": "Korisnik podnosi zahtjev za isplatu potpore Agenciji za plaćanja isključivo elektronički putem AGRONET-a u razdoblju propisanim natječajem.",
+   "law_provision": "Zakon o poljoprivredi čl. 8.a st. 9 (as replaced by NN 152/2024, 2024/152/2517 čl. 6)",
+   "law_quote": "Zahtjev za potporu i zahtjev za isplatu Agenciji za plaćanja podnosi korisnik na jedan od sljedećih načina: – dostavom prijave u izvorniku preporučenom pošiljkom ili neposredno u Agenciju za plaćanja",
+   "explanation": "Follow-up finding added by the maintainer after round 6 (not from a blind reviewer). Since NN 152/2024 the Zakon itself lists three ways for a beneficiary to file a request for payment: the original by registered post or in person; AGRONET plus a signed Potvrda o podnošenju delivered in original; or AGRONET submitted through NIAS. This 2026 pravilnik, adopted after that change, allows filing 'isključivo elektronički putem AGRONET-a' and so removes at least the statutory paper channel. The same pattern was assessed for other pravilnici under this Zakon in batch G44 (78.A.01 čl. 12; dairy equipment 2025 čl. 8). The bylaw's own čl. 31 st. 2 keeps paper filing for appeals.",
+   "defence": "'Elektronički putem AGRONET-a' may be read as covering both AGRONET channels of čl. 8.a st. 9 (with or without a mailed Potvrda), so only the pure paper channel is excluded; the request for payment may be governed by the natječaj or by a special rule elsewhere in the Zakon; EU rules (Reg. 2021/2116, 2022/127) encourage electronic aid applications.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]

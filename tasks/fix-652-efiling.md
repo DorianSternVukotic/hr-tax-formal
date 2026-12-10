@@ -4,10 +4,11 @@ status: claimed
 owner: dorian/claude-code
 claimed: 2026-12-10T15:44Z
 heartbeat: 2026-12-10T15:44Z
-expires: 2026-12-10T19:44Z
+expires: 2026-12-11T03:44Z
 depends: 
 tokens: 
 ---
 
 ## Log
 - 2026-12-10T15:44Z dorian/claude-code: created and claimed
+- 2026-12-10T15:44Z dorian/claude-code: beat: finding row written (J_G01q.json, key G01-25, quotes checked); Opus adjudicator next
