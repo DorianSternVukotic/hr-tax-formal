@@ -1,0 +1,242 @@
+[
+ {
+  "key": "G49-01",
+  "bylaw": "2011/118/2280",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/118/2280",
+   "title": "Pravilnik o priznatim organizacijama za nadzor, pregled i certifikaciju brodova",
+   "id": "2011/118/2280#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 1",
+   "bylaw_quote": "Brodovi koji viju zastavu Republike Hrvatske moraju biti projektirani, građeni, opremljeni i održavani u skladu s pravilima i postupcima priznate organizacije koji se odnose na trup, strojni i električni uređaj i uređaj za upravljanje.",
+   "law_provision": "Pomorski zakonik, čl. 77 st. 11 (numbered st. 4 in the 2011 text; 2013/56/1141 renumbered) [quote verified in NN act 2019/17/360]",
+   "law_quote": "Prava i obveze priznatih organizacija u odnosu na Ministarstvo, način i postupak ovlašćivanja te obavljanje tehničkog nadzora propisuje ministar.",
+   "explanation": "The authorisation (PZ čl. 77 st. 11, cited via the 2007 transitional clause) covers the rights and duties of recognised organisations towards the Ministry, the authorisation procedure and the conduct of technical supervision. Čl. 9 st. 1 instead imposes a duty on every ship under the Croatian flag (owners, builders) to be designed, built and maintained according to the rules of a recognised organisation, i.e. documents that are not published in Narodne novine; the Zakonik itself ties technical supervision to the 'Tehnička pravila' that the minister issues (čl. 77 st. 1, 9). The duty addresses third parties and is not the 'prava i obveze ... u odnosu na Ministarstvo'. Searched: PZ čl. 76-78, 77 and the preamble clause; no other paragraph makes class rules binding on owners.",
+   "defence": "The rule restates the Directive 2009/15/EZ and the IMO/IACS model (statutory certification relies on class rules), and the Tehnička pravila themselves probably refer to class rules; a technical-supervision rule can be read as part of 'obavljanje tehničkog nadzora'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-05",
+  "bylaw": "2011/39/928",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/39/928",
+   "title": "Pravilnik o obavljanju inspekcijskog nadzora sigurnosti plovidbe",
+   "id": "2011/39/928#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 44 st. 1-3 and Dodatak XXIV (also čl. 71; čl. 52 st. 8 as inserted by 2020/32/712)",
+   "bylaw_quote": "Mjera zabrane isplovljenja broda neće se ukinuti dok odgovorna osoba ne podnese dokaz o podmirenju troškova iz stavka 1. ovog članka.",
+   "law_provision": "Pomorski zakonik, čl. 166 st. 3 (and čl. 1021 st. 3 al. 10) [quote verified in NN act 2004/181/3142]",
+   "law_quote": "Način i postupke obavljanja inspekcijskog nadzora sigurnosti plovidbe u obavljanju inspekcijskog nadzora utvrđuje ministar posebnim propisom.",
+   "explanation": "Čl. 44 and Dodatak XXIV make the company pay fixed amounts into the State budget (e.g. 1.500,00 kn before a re-inspection and 700,00 kn for each further visit for domestic ships; 5.000,00 / 2.000,00 kn for international and foreign ships) and keep the detention in force until paid; čl. 71 makes the owner bear all inspection and port costs and keeps the detention until they are paid; the 2020 amendment adds inspector travel costs. The Zakonik authorises the minister only to regulate the manner and procedure of inspection, the inspector's qualifications and ID forms (čl. 165 st. 4, 166 st. 3, 1021 st. 3). Where the Zakonik wants a fee it says so and authorises the pravilnik expressly (čl. 9 st. 4, čl. 51 st. 10, čl. 93.a st. 2, čl. 132 st. 10); I searched the whole Zakonik for 'naknad', 'troškov' with 'inspekcij', 'ponovn' and found no inspection-cost or re-inspection fee. A public levy and a lever to prolong a detention need a law (Ustav čl. 16, 49, 51).",
+   "defence": "Directive 2009/16/EZ requires costs of detention-related inspections to be borne by the owner, so the duty may be 'required by EU law'; the Zakonik čl. 169 st. 2 sends foreign-ship measures to the Paris MoU. That covers PSC inspections of foreign ships (čl. 71), but not the flat budget payments by domestic companies and domestic floating objects in Dodatak XXIV.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-06",
+  "bylaw": "2011/39/928",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/39/928",
+   "title": "Pravilnik o obavljanju inspekcijskog nadzora sigurnosti plovidbe",
+   "id": "2011/39/928#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 46 st. 3-4, čl. 50 st. 4-5, čl. 69 st. 1 (as amended by 2020/32/712)",
+   "bylaw_quote": "Na rješenje iz stavka 1. ovoga članka vlasnik broda, kompanija, brodar ili njezin ovlašteni predstavnik imaju pravo žalbe u roku od 15 dana.",
+   "law_provision": "Pomorski zakonik, čl. 178 [quote verified in NN act 2019/17/360]",
+   "law_quote": "Protiv rješenja inspektora sigurnosti plovidbe žalba nije dopuštena, ali se može pokrenuti upravni spor.",
+   "explanation": "The Zakonik excludes an appeal against any rješenje of the inspector of navigation safety (administrative dispute only). The bylaw gives a 15-day appeal to the Ministry against the inspector's rješenje on removal of defects (čl. 46), the detention order (čl. 50) and, after the 2020 amendment, the refusal of entry (čl. 69). A bylaw cannot create an appeal that the law excludes, and it names the appellate body and deadline itself, so the owner may lose time or be sent to the wrong body. Direct conflict between two texts; the bylaw is more favourable to the owner.",
+   "defence": "Directive 2009/16/EZ requires an appeal against PSC detention and refusal of access, and the bylaw implements it; ZUP čl. 12 gives an appeal unless a law excludes it and the pravilnik only fills the gap. But čl. 178 PZ is the exclusion; the Zakonik would have to be amended.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-10",
+  "bylaw": "2013/130/2834",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/130/2834",
+   "title": "Pravilnik o zvanjima i svjedodžbama o osposobljenosti pomoraca",
+   "id": "2013/130/2834#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 94 st. 3 and čl. 117 st. 4 (as amended by 2024/77/1320 čl. 9-10)",
+   "bylaw_quote": "Protiv rješenja iz stavaka 1. i 2. ovoga članka nije dopuštena žalba, ali se može pokrenuti upravni spor.",
+   "law_provision": "ZUP (NN 47/09) čl. 12 st. 1; Ustav čl. 18 st. 2 [quote verified in NN act 2009/47/1065]",
+   "law_quote": "Protiv prvostupanjske odluke, odnosno ako javnopravno tijelo nije o upravnoj stvari riješilo u propisanom roku, stranka ima pravo žalbe, ako zakonom nije drukčije propisano.",
+   "explanation": "Čl. 94 st. 1-2 lets 'Ministarstvo ili nadležna lučka kapetanija' decide on issuing a certificate, and čl. 117 st. 3 lets either declare a lost certificate void and issue a new one. Until 2024 the pravilnik gave a 15-day appeal to the Ministry; the 2024 amendment removed it. An appeal may be excluded only by law (ZUP čl. 12 st. 1; Ustav čl. 18 st. 2: 'u slučajevima određenima zakonom'). I searched the Pomorski zakonik (čl. 131-132, 176c-178) and found no exclusion of appeal for certificate decisions; čl. 178 covers only inspector decisions. Where the lučka kapetanija decides, the person loses the second-instance review of a decision on the right to practise as a seafarer.",
+   "defence": "Lučke kapetanije are units of the Ministry and, if the Ministry has no higher body, ZUP čl. 12 st. 2 gives only the administrative dispute; the clause then restates the law. It matters only for decisions of lučka kapetanija, and only if it counts as a separate first-instance body.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-11",
+  "bylaw": "2013/130/2834",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/130/2834",
+   "title": "Pravilnik o zvanjima i svjedodžbama o osposobljenosti pomoraca",
+   "id": "2013/130/2834#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 112 st. 3-4",
+   "bylaw_quote": "Troškove ispita snose kandidati, a visinu naknade za članove ispitnog povjerenstva i naknade iz stavka 3.ovoga članka utvrđuje ministar.",
+   "law_provision": "Pomorski zakonik, čl. 132 st. 10 [quote verified in NN act 2015/26/540]",
+   "law_quote": "Uvjete i način stjecanja svjedodžbi o osposobljenosti i dopunskoj osposobljenosti pomoraca, uvjete za povjeravanje izobrazbe ili izdavanja suglasnosti pomorskim učilištima za obrazovanje pomoraca, kao i visinu te raspodjelu naknade propisuje ministar pravilnikom.",
+   "explanation": "The Zakonik requires the amount and distribution of the fee for administrative work and exams to be prescribed by the minister 'pravilnikom'. Čl. 112 makes candidates pay a fee 'za obrasce' and a 'naknada za unapređenje službe' and exam-commission fees, but gives no amount and only says the minister 'utvrđuje' it, in no published act (I searched data/nn_index.jsonl for a pravilnik on these fees and the later amendments of the pravilnik: none). So the fee debtor and amount are fixed outside NN. 'Naknada za unapređenje službe' is also not one of the heads in čl. 132 st. 5 PZ (administrative work, issuing certificates, organising exams).",
+   "defence": "The Zakonik's čl. 132 st. 5-6 already creates the fee and says candidates pay it; the minister's amount may be set by a decision that I could not find in the cache (not every internal decision is published).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-12",
+  "bylaw": "2013/130/2834",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/130/2834",
+   "title": "Pravilnik o zvanjima i svjedodžbama o osposobljenosti pomoraca",
+   "id": "2013/130/2834#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 60 and čl. 61 (certificates for security officers of company and port); preamble",
+   "bylaw_quote": "Svjedodžbu o dopunskoj osposobljenosti – Osoba odgovorna za sigurnosnu zaštitu u luci stječe osoba koja:",
+   "law_provision": "Zakon o sigurnosnoj zaštiti pomorskih brodova i luka (NN 108/17), čl. 55; Pomorski zakonik čl. 132 st. 10 [quote verified in NN act 2017/108/2490]",
+   "law_quote": "Na dan stupanja na snagu ovoga Zakona prestaje važiti Zakon o sigurnosnoj zaštiti pomorskih brodova i luka (»Narodne novine«, br. 124/09. i 59/12.).",
+   "explanation": "The preamble rests the pravilnik partly on čl. 56 st. 1 al. 1 ZSZPBL 2009 (regulations on training and certificates of persons responsible for security). That law was repealed in 2017; the new law (čl. 12, 29-30, 31) gives duties to the port security officer and company security officer but no ministerial authorisation to regulate their training or certificates (I read the whole text). The Zakonik čl. 132 st. 10 covers certificates 'pomoraca'; a port security officer (čl. 61) is not a seafarer. So the PFSO/PSO certificate (and, for non-seafarer company officers, čl. 60) has lost its legal basis, and the preamble cites a repealed law.",
+   "defence": "The ISPS Code and Reg. 725/2004 require trained officers and the PZ čl. 132 st. 10 and 1021 st. 3 al. 8 give a broad certificate power; the pravilnik is read as grounded in the PZ. 'Pomorac' might be read broadly to include port security staff.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-13",
+  "bylaw": "2013/70/1380",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1380",
+   "title": "Pravilnik o ispravama, dokumentima i podacima o pomorskom prometu, te o njihovoj dostavi, prikupljanju i razmjeni, kao i o načinu i uvjetima izdavanja odobrenja za slobodan promet s obalom",
+   "id": "2013/70/1380#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 35 st. 2-3; čl. 10 st. 6; čl. 11 st. 6",
+   "bylaw_quote": "Sustav iz stavka 1. ovog članka koriste se sukladno korisničkim uputama, tehničkoj dokumentaciji i specifikacijama koje donosi NCA te koje imaju obvezujuću snagu.",
+   "law_provision": "Ustav čl. 90 st. 1 [quote verified against ustav_excerpt.txt]",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "Binding user instructions, technical documentation and message specifications are issued by the NCA, a unit of the Ministry, and published only on the CIMIS portal (čl. 35 st. 3); čl. 10 st. 6 and 11 st. 6 leave 'detaljnu specifikaciju podataka' that ships must file to a portal publication, and čl. 38 forces users to conform to them. Duties of ships and agents thus rest on a document outside Narodne novine and not issued by the minister. PZ čl. 60 st. 5 authorises 'ministar' to prescribe the documents and data, not a unit.",
+   "defence": "Ustav čl. 90 st. 2 requires only 'dostupan način' for bodies with public powers, technical file formats are not regulations in the sense of čl. 90, and the data content is in Prilozi I-III published in NN.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-14",
+  "bylaw": "2013/70/1380",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1380",
+   "title": "Pravilnik o ispravama, dokumentima i podacima o pomorskom prometu, te o njihovoj dostavi, prikupljanju i razmjeni, kao i o načinu i uvjetima izdavanja odobrenja za slobodan promet s obalom",
+   "id": "2013/70/1380#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22-24 (evidencija osoba na putničkim brodovima), esp. čl. 23 st. 1",
+   "bylaw_quote": "Kompanija je dužna prikupiti sljedeće podatke o osobama na svakom putničkom brodu koji isplovljava iz hrvatske luke, kada je luka odredišta udaljena više od 20 nautičkih milja od luke polazišta:",
+   "law_provision": "Ustav čl. 37 st. 1 [quote verified against ustav_excerpt.txt]",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "Companies must collect name, sex, age group and (voluntary) needs for special care of every person on board and store them with a passenger recorder; this is personal data, partly about health. The only authorisation is PZ čl. 60 st. 5 (the minister regulates documents, data and their submission in maritime traffic). I searched the Zakonik for 'evidencija/popis putnika/osoba', 'podaci o osobama', 'evidentičar' and 'osobni podaci': nothing on collection of passenger data. Ustav čl. 37 requires that the conditions for processing be set by law; here the whole content (which data, storage, retention in čl. 24 st. 3) comes from the pravilnik, which says it transposes Directive 98/41/EZ.",
+   "defence": "Čl. 60 st. 5 PZ is a data-submission authorisation, the Directive is binding and a pravilnik issued on a statutory authorisation can be 'law' for GDPR art. 6(3) purposes; voluntary health data are given with the passenger's consent.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-15",
+  "bylaw": "2013/70/1380",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1380",
+   "title": "Pravilnik o ispravama, dokumentima i podacima o pomorskom prometu, te o njihovoj dostavi, prikupljanju i razmjeni, kao i o načinu i uvjetima izdavanja odobrenja za slobodan promet s obalom",
+   "id": "2013/70/1380#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 3",
+   "bylaw_quote": "Odobrenje za slobodni promet s obalom moraju tražiti i brodovi u nacionalnoj plovidbi ako su tijekom putovanja došli u fizičku vezu s pomorskim objektom u međunarodnoj plovidbi.",
+   "law_provision": "Pomorski zakonik, čl. 66 st. 1 (2004/181/3142; 2019/17/360 čl. 19 inserted 'osim brodice i jahte,' before the quoted words) [quote verified in NN act 2004/181/3142]",
+   "law_quote": "koji dolazi iz inozemstva ne smije prometovati s drugim brodovima, tijelima, organizacijama i osobama na obali prije nego što od nadležne",
+   "explanation": "Čl. 66 PZ imposes the duty to obtain the approval only on a vessel that 'dolazi iz inozemstva'; čl. 60 st. 5 authorises the pravilnik to regulate 'način i uvjete izdavanja odobrenja' under čl. 66, not to widen the group of persons who need it. Čl. 7 st. 3 extends the duty to national-voyage ships that merely touched an international vessel, a group the Zakonik does not name, and the Zakonik attaches a misdemeanour to trading without approval.",
+   "defence": "Contact with an international vessel can import health or customs risk, and 'dolazi iz inozemstva' can be read functionally (cargo or persons come from abroad). Only the modest extension for a ship that touched an international ship.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-18",
+  "bylaw": "2017/42/972",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/42/972",
+   "title": "Pravilnik o uvjetima za obavljanje djelatnosti iznajmljivanja plovila sa ili bez posade i pružanje usluge smještaja gostiju na plovilu",
+   "id": "2017/42/972#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20 st. 3-4",
+   "bylaw_quote": "Ministar može ograničiti godišnji broj odobrenja iz stavka 1. ovog članka vodeći računa da ne nastupi značajniji poremećaj unutar pojedinog segmenta ponude na tržištu charter djelatnosti",
+   "law_provision": "Pomorski zakonik, čl. 9 st. 3 [quote verified in NN act 2013/56/1141]",
+   "law_quote": "Iznimno, ministar može odobriti plovnom objektu treće države obavljanje kabotaže u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske.",
+   "explanation": "PZ čl. 9 st. 3 gives the minister a discretion to approve cabotage of a third-country vessel; čl. 9.a lets the pravilnik regulate 'uvjete i način' of charter. Čl. 20 st. 3-4 add an economic-needs test: a cap on the yearly number of approvals and a three-month stop on issuing them whenever the market segment is 'disturbed', which protects incumbent charter companies. A market-entry quota is neither a condition for the activity nor a way of exercising the approval; limits on entrepreneurship need a law (Ustav čl. 16, 49). Searched the whole Zakonik for 'kabotaž', 'charter', 'iznajmljivanj': nothing on quotas.",
+   "defence": "The discretion to approve implies the discretion to refuse and therefore to cap; the pravilnik only states criteria for exercising it; the quota concerns only third-country vessels (no EU right).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-19",
+  "bylaw": "2017/42/972",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/42/972",
+   "title": "Pravilnik o uvjetima za obavljanje djelatnosti iznajmljivanja plovila sa ili bez posade i pružanje usluge smještaja gostiju na plovilu",
+   "id": "2017/42/972#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 34 st. 2-3",
+   "bylaw_quote": "Ministarstvo će elektronskim putom dostavljati Poreznoj upravi najkasnije do prvog dana u mjesecu za prethodni mjesec podatke o:",
+   "law_provision": "Pomorski zakonik, čl. 9.a; Ustav čl. 37 st. 1 [quote verified in NN act 2013/56/1141]",
+   "law_quote": "može se obavljati uz uvjete i na način uređen posebnim propisom koji donosi ministar uz suglasnost ministra nadležnog za turizam.",
+   "explanation": "Čl. 9.a authorises conditions and manner of the charter activity. Čl. 34 creates a standing monthly transfer to the tax administration of contract data (company and owner names, OIB/VAT ID, vessel, guest embarkation/disembarkation data, 'vrijednost i valutu ugovora', route) from the central database, i.e. personal and commercial data used for a purpose (tax control) other than the maritime registration for which it is collected. Ustav čl. 37 requires the conditions for processing to be set by law. Searched the Zakonik for provisions on data exchange with the tax authority: čl. 60 st. 4 (collecting and exchanging maritime-traffic data) only; none for charter contract values.",
+   "defence": "Tax law (Opći porezni zakon) obliges state bodies to supply data to the Porezna uprava and the pravilnik only schedules it; the data are business data of legal persons for the most part.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G49-00",
+  "bylaw": "2007/5/277",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2007/5/277",
+   "title": "Naredba o mjesečnoj osnovici za obračun doprinosa za sva obvezna osiguranja člana posade broda u međunarodnoj plovidbi",
+   "id": "2007/5/277#1",
+   "category": "none",
+   "bylaw_provision": "cijela naredba",
+   "bylaw_quote": "Stupanjem na snagu ove Naredbe prestaje važiti Naredba o mjesečnoj osnovici za obračun doprinosa za sva obvezna osiguranja člana posade broda u međunarodnoj plovidbi",
+   "law_provision": "Naredba o mjesečnoj osnovici ... (NN 10/08), čl. 3 (2008/10/301) [quote verified in NN act 2008/10/301]",
+   "law_quote": "Stupanjem na snagu ove Naredbe prestaje važiti Naredba o mjesečnoj osnovici za obračun doprinosa za sva obvezna osiguranja člana posade broda u međunarodnoj plovidbi (»Narodne novine« br. 5 od 12. 1. 2007.).",
+   "explanation": "Repealed by 2008/10/301 (čl. 3, applies from 1 Jan 2008); the series continues with year-specific naredbe up to 2025/156/2357 (for 2026). The 2007 naredba was also spent by its own terms (čl. 5: applies from 1 January 2007; the base in its table is superseded yearly under čl. 2). Not reviewed further.",
+   "defence": "n/a",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
