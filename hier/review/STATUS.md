@@ -184,3 +184,27 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   čl. 221.a-p, 18.a, 88 (NN 151/22); Zakon o službi u OSRH čl. 87, 88 st. 2 (NN 125/19 čl. 58-59 misapplied);
   ZAIF 2020/2022 renumberings in bylaws 2019/26/541 and 2019/28/598.
 - Repo: git initialised (main), allowlist .gitignore, AGENTS.md (rules + task board), tools/task.py, PROMPTS.md.
+
+## Round 6 (2026-12-10; user: "start plan-r6 and run the next round")
+- Cap: 70% weekly usage again (cron cf715c63, 20 min; stop launching at 65%, stop all at 69%); start 47%.
+- Procedure (now via the task board, owner dorian/claude-code): claim plan-r6; select_lawgroup.py new 60 6; add a
+  one-bylaw batch for 2026/52/652 (task review-2026-52-652); task.py new <ids> --claim --add selection files;
+  make_group_texts.py; Sonnet reviewers (PROMPTS.md) -> task.py beat <id> --add lawgroup_out/<id>.json;
+  make_group_adjudication.py; Opus adjudicators -> task.py done <id> --add J/out files --tokens N;
+  then integrate-r6 (AGENTS.md section 3), doc update via subagent, STATUS, report.
+- Batch: select_lawgroup.py new 60 6 -> G44-G54 (11 batches, 61 bylaws). review-2026-52-652 closed without a batch:
+  that bylaw was already in G01 (G01-21, G01-22 confirmed).
+- Results: 11 reviewers (Sonnet), 140 rows adjudicated (Opus): 77 confirmed, 59 rejected, 4 unsure (55%).
+  Not in force: 2021/100/1802, 2022/119/1843, 2023/115/1642 (lapsed), 2007/5/277 (repealed), 2011/91/1945 (orphan:
+  basis deleted by 2018/94/1820). 38 bylaws with a confirmed defect; report +71 rows (35 high, 34 medium, 2 low):
+  now 775 bylaw findings (244/341/190).
+- Cost (lawgroup_eval_G44_G54.json): review 86.3M, adjudication 167.0M = 4.15M per bylaw (round 5: 3.43M); about
+  3.3M per confirmed row. Weekly usage 47% -> about 52%.
+- Follow-ups: Zakon o poljoprivredi čl. 8.a st. 9 (NN 152/2024, from 2025-01-01) gives three filing channels; NIAS-only
+  rules adopted later were confirmed high (G44-03, G44-12): 2026/52/652 čl. 23 st. 1 (electronic-only) is a likely
+  same defect, not yet adjudicated. Not cached (fetch-* candidates): 2024/124/2079, 2026/56/707, 2018/77/1574,
+  2011/27/570. Consolidation errors: Stečajni zakon čl. 84 st. 2 ("ko sud"); Ovršni zakon čl. 99 st. 1, 102, 170
+  st. 1; Uredba 2018/116/2298 (expired 2025 temporary rates shown as permanent, čl. 3 st. 4 missing); Zakon o
+  zračnom prometu čl. 39 st. 5, 143; bylaw 2020/118/2297 (NN 5/2023 not applied); Pomorski zakonik čl. 66 st. 1;
+  ZoR (provisions repealed for hydrocarbons by 2018/52/1024 čl. 201(2) still shown); 2017/105/2413 čl. 6, 6a;
+  2017/41/933 (repealed čl. 9-12 still shown); 2023/154/2321 (NN 129/2024 not applied).
