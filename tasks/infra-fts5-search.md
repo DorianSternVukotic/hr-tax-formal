@@ -1,0 +1,14 @@
+id: infra-fts5-search
+title: Full-text search over the NN cache (SQLite FTS5) for reviewers
+status: open
+owner: 
+claimed: 
+heartbeat: 
+expires: 
+depends: 
+tokens: 
+---
+35% of rejections in rounds 3-4 were an authorisation the reviewer missed elsewhere in the law or another law. Build a stdlib sqlite3 FTS5 index of the cached acts (article-level rows: eli, article, text; prefix queries for Croatian endings) and a search script agents can call. Measure first: for the 91 'authorisation elsewhere' rejections (scratch/method_review.py), how many would a search have surfaced? Decide on wider use (or embeddings / ClickHouse) from that number.
+
+## Log
+- 2026-12-10T12:00Z dorian/claude-code: created
