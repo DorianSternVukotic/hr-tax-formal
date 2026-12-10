@@ -1,0 +1,194 @@
+{
+ "A CIT nonexistent-issue": {
+  "fault": 7
+ },
+ "A F3 target absent from the article": {
+  "artefact": 180,
+  "fault": 56,
+  "unclear": 9
+ },
+ "A REF dangling": {
+  "artefact": 232,
+  "fault": 114,
+  "unclear": 31
+ },
+ "A REF deleted": {
+  "fault": 44,
+  "artefact": 11
+ },
+ "A REF misplaced": {
+  "fault": 30,
+  "artefact": 24
+ },
+ "B CIT misnamed-law": {
+  "artefact": 20,
+  "fault": 6,
+  "unclear": 3
+ },
+ "B CIT omits-earlier-amendment": {
+  "artefact": 10,
+  "fault": 5
+ },
+ "B F3 not parsed by the consolidator (unverifi": {
+  "artefact": 11
+ },
+ "B F3 target absent from the article": {
+  "fault": 5,
+  "artefact": 10
+ },
+ "B F3 target found outside the stated unit (wr": {
+  "artefact": 13,
+  "fault": 2
+ },
+ "B F3 target present elsewhere in the article ": {
+  "artefact": 15
+ },
+ "B F3 target present up to spacing/punctuation": {
+  "fault": 6,
+  "artefact": 7,
+  "unclear": 2
+ },
+ "B F3 verified: operative verb misspelt 'zamje": {
+  "fault": 1
+ },
+ "B F3 verified: quoted amount '10,000.000,00 k": {
+  "fault": 1
+ },
+ "B F3 verified: quoted text capitalised »Člank": {
+  "fault": 2
+ },
+ "B F3 verified: the new text of čl. 193 st. 3 ": {
+  "fault": 1
+ },
+ "B F3 verified: wrong level word: 'dosadašnjeg": {
+  "fault": 1
+ },
+ "B F4 dup-article": {
+  "artefact": 13,
+  "fault": 2
+ },
+ "B F4 dup-stavak": {
+  "artefact": 11,
+  "fault": 4
+ },
+ "B F4 dup-tocka": {
+  "fault": 2,
+  "artefact": 13
+ },
+ "B F4 skip-tocka": {
+  "artefact": 13,
+  "unclear": 2
+ },
+ "B F4 stavak-order": {
+  "artefact": 14,
+  "fault": 1
+ },
+ "B F5 paren": {
+  "artefact": 11,
+  "unclear": 2,
+  "fault": 2
+ },
+ "B F5 quote": {
+  "artefact": 4,
+  "fault": 11
+ },
+ "B F5 quote-closed-mid-insertion": {
+  "fault": 6
+ },
+ "B F5 unclosed-quote-in-amending-act": {
+  "artefact": 3,
+  "fault": 9,
+  "unclear": 3
+ },
+ "B META ELI metadata lists this act as amending ": {
+  "fault": 9,
+  "artefact": 1
+ },
+ "B META amends the base act (by its title and fi": {
+  "fault": 4
+ },
+ "B REF dangling": {
+  "artefact": 15
+ },
+ "B REF deleted": {
+  "artefact": 12,
+  "fault": 3
+ },
+ "B REF misplaced": {
+  "artefact": 12,
+  "fault": 3
+ },
+ "B+ CIT issue-without-act (no act in the issue names the law)": {
+  "fault": 39,
+  "artefact": 46
+ },
+ "C CIT issue-without-act (an act in the issue names the law)": {
+  "artefact": 7,
+  "fault": 1
+ },
+ "C F3 not parsed by the consolidator (unverifi": {
+  "artefact": 8
+ },
+ "C F3 target absent from the article": {
+  "fault": 2,
+  "artefact": 5,
+  "unclear": 1
+ },
+ "C F3 target found outside the stated unit (wr": {
+  "artefact": 6,
+  "fault": 2
+ },
+ "C F3 target present elsewhere in the article ": {
+  "fault": 3,
+  "artefact": 5
+ },
+ "C F3 target present up to spacing/punctuation": {
+  "fault": 8
+ },
+ "C F3 verified: quoted text ends in 'kuna', bu": {
+  "fault": 1
+ },
+ "C F4 dup-stavak": {
+  "fault": 3,
+  "artefact": 5
+ },
+ "C F4 dup-tocka": {
+  "fault": 1,
+  "artefact": 7
+ },
+ "C F4 skip-tocka": {
+  "unclear": 2,
+  "artefact": 6
+ },
+ "C F4 stavak-order": {
+  "artefact": 8
+ },
+ "C F5 paren": {
+  "fault": 2,
+  "artefact": 6
+ },
+ "C F5 quote": {
+  "fault": 8
+ },
+ "C REF dangling": {
+  "artefact": 7,
+  "fault": 1
+ },
+ "C REF deleted": {
+  "artefact": 6,
+  "fault": 2
+ },
+ "C REF misplaced": {
+  "artefact": 8
+ },
+ "C STALE mixed-list": {
+  "artefact": 5,
+  "fault": 3
+ },
+ "C STALE operative": {
+  "artefact": 8
+ },
+ "C STALE transitional": {
+  "artefact": 8
+ }
+}

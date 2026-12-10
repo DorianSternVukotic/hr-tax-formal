@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G03-03",
+  "bylaw": "1999/115/1848",
+  "kind": "single",
+  "a": {
+   "bylaw": "1999/115/1848",
+   "title": "Uredba o osnivanju Hrvatske knjižnice za slijepe",
+   "id": "1999/115/1848#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 1 al. 4",
+   "bylaw_quote": "imenuje i razrješava ravnatelja Knjižnice",
+   "law_provision": "Zakon o knjižnicama i knjižničnoj djelatnosti, čl. 20 st. 2 (NN 17/19, 2019/17/356)",
+   "law_quote": "Ako je Republika Hrvatska suosnivač javne knjižnice, ravnatelja imenuje i razrješuje ministar u čijem je djelokrugu rad knjižnice, uz prethodno pribavljeno mišljenje suosnivača, a sukladno aktu o osnivanju.",
+   "explanation": "Today's Zakon names the competent appointing body for a public library in which the Republic is (co-)founder: the minister, after the opinion of the co-founder (here Hrvatski savez slijepih). The Uredba gives appointment and dismissal to the Upravno vijeće, with no ministerial role and no co-founder opinion. The older Zakon (NN 105/97) was silent, so under Zakon o ustanovama čl. 38 st. 1 the UV appointed; since NN 17/19 the specific statutory rule applies.",
+   "defence": "Čl. 20 st. 2 ends 'a sukladno aktu o osnivanju', so the founding act may arguably shape the procedure; and Zakon o ustanovama čl. 38 st. 2 lets the founding act give the power to Vlada/minister, which suggests flexibility. Also čl. 20 st. 6 gives the UV the conduct of the competition, matching Uredba čl. 10/13.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G03-06",
+  "bylaw": "1999/115/1848",
+  "kind": "single",
+  "a": {
+   "bylaw": "1999/115/1848",
+   "title": "Uredba o osnivanju Hrvatske knjižnice za slijepe",
+   "id": "1999/115/1848#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18 st. 1, čl. 19",
+   "bylaw_quote": "Stupanjem na snagu ove Uredbe, Knjižnica preuzima zaposlene u Hrvatskom savezu slijepih koji su zatečeni u radnom odnosu na poslovima ustrojbene jedinice Knjižnica.",
+   "law_provision": "Zakon o ustanovama, čl. 11 (NN 76/93 i izmjene); Ustav čl. 5 st. 1, čl. 113 al. 4",
+   "law_quote": "Na radnopravni status zaposlenih u ustanovama primjenjuju se opći propisi o radu ako zakonom nije drukčije određeno.",
+   "explanation": "The Uredba transfers employees of a private association to a new institution by operation of the Uredba. Employment status is governed by general labour law (Zakon o ustanovama čl. 11) and no law authorises a Vlada uredba to move employees of a private employer. Ustav čl. 113 limits Vlada uredbe to execution of laws. There is also an internal contradiction: the transfer takes effect on entry into force of the Uredba (eight days after publication, čl. 19), while the Library begins work only on registration in the court register (čl. 16).",
+   "defence": "Čl. 18 st. 2 preserves their rights under labour regulations and collective agreement, and the Savez and workers presumably consented, so it reads as a transitional arrangement agreed by the founders. The employment transfer rules (prijenos ugovora o radu) may be satisfied by the underlying business transfer.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G03-11",
+  "bylaw": "2007/94/2822",
+  "kind": "single",
+  "a": {
+   "bylaw": "2007/94/2822",
+   "title": "Uredba o osnivanju Hrvatskog muzeja turizma",
+   "id": "2007/94/2822#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 1, 3, čl. 5, čl. 6 st. 4, čl. 7 st. 2",
+   "bylaw_quote": "U ime Grada Opatije osnivačka prava ostvaruje Gradsko poglavarstvo Grada Opatije.",
+   "law_provision": "Zakon o ustanovama, čl. 12 st. 3 i 6 (NN 76/93 i izmjene); Zakon o muzejima, čl. 17 st. 5 (NN 61/18)",
+   "law_quote": "ustanovu osniva odlukom.",
+   "explanation": "A Vlada Uredba sets out what the city will fund (50% of resources, čl. 2, čl. 5 'iz svojih proračuna'), provides the premises free of charge (čl. 6 st. 4), makes the city jointly and unlimitedly liable (čl. 7) and names the city organ (Gradsko poglavarstvo, replaced by gradonačelnik in NN 110/2009, 2009/110/2805) that exercises founder rights. Zakon o ustanovama čl. 12 st. 3 and 6 require the city to found by its own odluka, with a contract of founding after that, and Ustav čl. 133 protects local self-government; the Vlada cannot assign duties or internal competence to a city. The condition in čl. 2 st. 2 (museum founded only when a contract is concluded) is the only safeguard.",
+   "defence": "Čl. 2 st. 2 makes the Museum 'osnovan' only when the co-founders conclude a contract, so the city's duties arise by its own consent; the Uredba then only states what the Republic is willing to agree to. Naming the 'gradonačelnik' follows ZoU čl. 35 st. 3 t. 2 (executive body appoints the founder's representatives).",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

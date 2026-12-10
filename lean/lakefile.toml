@@ -1,0 +1,6 @@
+name = "hrtax"
+version = "0.1.0"
+defaultTargets = ["HrTax"]
+
+[[lean_lib]]
+name = "HrTax"

@@ -1,0 +1,210 @@
+[
+ {
+  "cid": "Cf07f796a",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'u dinarskoj protuvrijednosti od 70 do 200 DEM' but article 26 stavak 2 reads '...protuvrijednosti 70 do 200 DEM' without 'od'; near-miss quote, clearly meant that unit.",
+  "evidence": {
+   "citing_eli": "1998/164/2020",
+   "citing_quote": "U stavku 2. riječi: \"u dinarskoj protuvrijednosti od 70 do 200 DEM\" zamjenjuju se riječima: \"u kunskoj protuvrijednosti od 200 do 350 DEM\".",
+   "target_eli": "1993/76/1550",
+   "target_quote": "Za prekršaj iz stavka 1. ovoga članka kaznit će se novčanom kaznom u dinarskoj protuvrijednosti 70 do 200 DEM i odgovorna osoba političke stranke."
+  }
+ },
+ {
+  "cid": "C4bfdb40b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: same-act renumbering mishandled",
+  "explanation": "The act itself renumbers the points (g deleted, h-m become g-l, ... t becomes s) before 'Iza točke s)' adds t), u), v); the instruction is consistent with the new numbering, our consolidator did not follow the sequence."
+ },
+ {
+  "cid": "C54aac761",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 115/16 (2016/115/2526) added podstavci 4 and 5 to čl. 2; our consolidation lacks them, so podstavak 4 appears missing. The published texts are consistent."
+ },
+ {
+  "cid": "C4081779e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Podstavak 5 (Directive 2016/1065, SL L 177) was added by NN 115/16 čl. 2, which our consolidation did not apply; instruction is valid on the published text."
+ },
+ {
+  "cid": "Cc4aa37d3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Točka f) of čl. 75 st. 3 was added by NN 115/16 čl. 15 (2016/115/2526), not applied in our consolidation; the 2018 instruction is valid."
+ },
+ {
+  "cid": "Cd6b0058b",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 94 st. 2 as published reads '...stopom predujma poreza na dohodak od 12%' and contains no 'od 10 %' (no amendment ever changed it to 10); the replacement of 'od 10 %' with 'od 12 %' cannot be carried out. Possibly čl. 18 of NN 138/20 (10%) was meant.",
+  "evidence": {
+   "citing_eli": "2023/114/1609",
+   "citing_quote": "U članku 94. stavku 2. riječi: »od 10 %« zamjenjuju se riječima: »od 12 %«.",
+   "target_eli": "2016/115/2525",
+   "target_quote": "te se oporezuju stopom predujma poreza na dohodak od 12%."
+  }
+ },
+ {
+  "cid": "C1ec0095f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavak 2 replacement mishandled",
+  "explanation": "Čl. 1 of base law has (1) and (2); the preceding instruction replaces stavak 2 and the next adds stavak 3 after it. Instruction is valid; our consolidator lost stavak 2 after the first step."
+ },
+ {
+  "cid": "C1e8a5105",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'organizaciju sastanka' but čl. 3 st. 1 reads 'organizaciju sastanaka'; near-miss quote, the words to be deleted were clearly meant.",
+  "evidence": {
+   "citing_eli": "2013/22/362",
+   "citing_quote": "U članku 3. stavku 1. iza riječi: »pravo« dodaju se riječi: »na ured«, a riječi: »na korištenje opremljenih uredskih prostorija, primjerenih za obavljanje aktivnosti i organizaciju sastanka« brišu se.",
+   "target_eli": "2004/105/2022",
+   "target_quote": "Predsjednik Republike Hrvatske po prestanku obnašanja dužnosti ima pravo na korištenje opremljenih uredskih prostorija, primjerenih za obavljanje aktivnosti i organizaciju sastanaka."
+  }
+ },
+ {
+  "cid": "C18c62390",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 3 of the 2004 act has three unlabelled paragraphs, so stavak 3 exists in the published text; the consolidator did not find it."
+ },
+ {
+  "cid": "Ceb6101fa",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 118/18 čl. 12 (2018/118/2350) added stavak 2 to čl. 22 (labelling the first as (1)); our consolidation missed it, so the 2019 insertion after stavak 2 is valid."
+ },
+ {
+  "cid": "Caeb471a1",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 17 st. 4 reads 'ministra za obrt, malo i srednje poduzetništvo, ministra financija, ministra rada i socijalne skrbi, ...'; the instruction omits 'ministra financija,' so the quoted string does not occur. Clearly the quote should include 'ministra financija'.",
+  "evidence": {
+   "citing_eli": "2007/63/1961",
+   "citing_quote": "U stavku 4. riječi: »ministra za obrt, malo i srednje poduzetništvo, ministra rada i socijalne skrbi, ministra turizma",
+   "target_eli": "2002/29/630",
+   "target_quote": "(4) Članove Upravnog odbora imenuje Vlada Republike Hrvatske i to po jednog na prijedlog ministra za obrt, malo i srednje poduzetništvo, ministra financija, ministra rada i socijalne skrbi"
+  }
+ },
+ {
+  "cid": "C2a3d2142",
+  "verdict": "artefact",
+  "artefact_cause": "parser: line-broken OCR text of base act",
+  "explanation": "Čl. 14 of the 1994 base act is printed with broken lines; stavak 4 contains the dash list ('- HRVI ..., - članovi obitelji poginuloga ...'), so alineja 2 exists. Parser did not split it."
+ },
+ {
+  "cid": "Cf9d14688",
+  "verdict": "artefact",
+  "artefact_cause": "parser: line-broken OCR text of base act",
+  "explanation": "Alineja 3 ('- članovi obitelji zatočenog i nestaloga hrvatskog branitelja') exists in čl. 14 st. 4 of the published base act; parser failed to split the inline dash list."
+ },
+ {
+  "cid": "C9b875b9e",
+  "verdict": "artefact",
+  "artefact_cause": "parser: line-broken OCR text of base act",
+  "explanation": "Čl. 20 of the base act has the dash list with alineja 2 ('- HRVI ... 90%, 80% i 70% i obiteljima zatočenih i nestalih hrvatskih branitelja'); the instruction is valid, parser failed."
+ },
+ {
+  "cid": "C435922eb",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: same-act renumbering not followed",
+  "explanation": "The act first inserts stavak 3 and renumbers the old 3 as 4 in čl. 61, then adds stavci 5 to 12 after stavak 4; consistent with itself, our consolidator failed the earlier step."
+ },
+ {
+  "cid": "C1c7129a1",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over federal law",
+  "explanation": "Čl. 3b amends article 25 of the Zakon o kontroli predmeta od dragocjenih kovina (SFRJ), which is the taken-over law, not an article of the takeover law whose text we hold."
+ },
+ {
+  "cid": "C7f5a9cf0",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over federal law",
+  "explanation": "Čl. 3c amends article 27 of the taken-over federal law (Službeni list SFRJ), which is not part of the takeover law text in our data."
+ },
+ {
+  "cid": "C82cfc607",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over federal law",
+  "explanation": "Čl. 3c/3d amends article 31 of the taken-over federal law, not in the takeover law text we hold."
+ },
+ {
+  "cid": "C58a564c6",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over Zakon o upravnim sporovima",
+  "explanation": "The article cites a numbered article of the taken-over Zakon o upravnim sporovima (arts 66-80), not an article of the takeover law whose own text has only a few articles; target is outside our consolidated text."
+ },
+ {
+  "cid": "C3b5bde98",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over Zakon o upravnim sporovima",
+  "explanation": "The article cites a numbered article of the taken-over Zakon o upravnim sporovima (arts 66-80), not an article of the takeover law whose own text has only a few articles; target is outside our consolidated text."
+ },
+ {
+  "cid": "C8d1dd145",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over Zakon o upravnim sporovima",
+  "explanation": "The article cites a numbered article of the taken-over Zakon o upravnim sporovima (arts 66-80), not an article of the takeover law whose own text has only a few articles; target is outside our consolidated text."
+ },
+ {
+  "cid": "C9e379784",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over Zakon o upravnim sporovima",
+  "explanation": "The article cites a numbered article of the taken-over Zakon o upravnim sporovima (arts 66-80), not an article of the takeover law whose own text has only a few articles; target is outside our consolidated text."
+ },
+ {
+  "cid": "Cf4920da3",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over Zakon o upravnim sporovima",
+  "explanation": "The article cites a numbered article of the taken-over Zakon o upravnim sporovima (arts 66-80), not an article of the takeover law whose own text has only a few articles; target is outside our consolidated text."
+ },
+ {
+  "cid": "C34ceca5d",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over Zakon o upravnim sporovima",
+  "explanation": "The article cites a numbered article of the taken-over Zakon o upravnim sporovima (arts 66-80), not an article of the takeover law whose own text has only a few articles; target is outside our consolidated text."
+ },
+ {
+  "cid": "C04e7552e",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends the taken-over Zakon o upravnim sporovima",
+  "explanation": "The article cites a numbered article of the taken-over Zakon o upravnim sporovima (arts 66-80), not an article of the takeover law whose own text has only a few articles; target is outside our consolidated text."
+ },
+ {
+  "cid": "C6da60340",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Čl. 47 had 22 stavci; the act itself inserts 8 and 9 and renumbers 8-20 to 10-22, 21 to 23, 22 to 24, so stavak 24 exists when stavak 25 is added; consistent, our consolidator failed an earlier step."
+ },
+ {
+  "cid": "C1b8b2bc6",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 18/92 (1992/18/405) čl. 2 replaced čl. 14 st. 2 and added the following paragraph ('Iznimno ... do visine od 10.000 dinara ... 1%') as stavak 3; our consolidation missed that, so čl. 14 st. 2 appeared absent."
+ },
+ {
+  "cid": "C2c96ea6a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Stavak 3 of čl. 14 ('Iznimno, od odredbe iz stavka 2. ... do visine od 10.000 dinara plaća se po stopi od 1%') was added by NN 18/92 čl. 2, which our consolidation did not apply."
+ },
+ {
+  "cid": "C11ee9f22",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 152/14 čl. 3 added stavci 7 to 11 to čl. 10; the 2018 act is internally consistent (old 7 becomes 6, new 7 inserted, old 8-11 keep their numbers). Our consolidation lacked stavak 7."
+ },
+ {
+  "cid": "Cb5bb645e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 173/03 replaced čl. 3 with six (unlabelled) stavci; the 2008 instructions (3 replaced, 4 deleted, 5 becomes 4, 6 becomes 5) are consistent with that. Our consolidation lacked stavak 5."
+ }
+]

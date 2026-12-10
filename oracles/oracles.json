@@ -1,0 +1,44 @@
+{
+ "fetched": "2026-12-03",
+ "note": "Each oracle is reproduced to the cent by a theorem in lean/HrTax/Oracles.lean.",
+ "oracles": [
+  {
+   "id": "PU-T",
+   "theorems": [
+    "allowance_table",
+    "allowance_annual"
+   ],
+   "url": "https://porezna-uprava.gov.hr/hr/tablica-osobnih-odbitaka-za-2024-g-i-2025-g/4689",
+   "what": "Table of allowance coefficients and monthly/annual amounts, 2024 (osnovni 560,00) and 2025 (osnovni 600,00), all 12 increment rows.",
+   "remarks": "The page prints the 7th–9th child rows as '(D1)' and repeats the statute's doubled 'se' (HR-F5-11)."
+  },
+  {
+   "id": "PU-W",
+   "theorems": [
+    "pu_2025_single_2000",
+    "pu_2025_average_wage"
+   ],
+   "url": "https://porezna-uprava.gov.hr/hr/oporezivanje-r-ada/4747",
+   "what": "2025 tax-wedge examples: single person at 2.000,00 €/month (contributions 4.800,00, employer 3.960,00, tax 2.544,00 at 21,2 %), and the average wage at 21.479,76 €/year (neto 15.067,20).",
+   "remarks": "The page's figures came through a fetch summary. Each one was cross-checked arithmetically and is consistent."
+  },
+  {
+   "id": "PU-B",
+   "theorems": [
+    "pu_2024_relief_examples"
+   ],
+   "url": "https://porezna-uprava.gov.hr/hr/brosura-umanjenje-mjesecne-osnovice/7618",
+   "what": "Brochure on the low-wage pension-basis reduction (Zakon o doprinosima čl. 21.a), Primjer 1: four JOPPD rows for January 2024 at a lower rate of 17,5 %.",
+   "remarks": "Row 3 shows health contribution 0,00 (an employer exemption code), so it is not compared."
+  },
+  {
+   "id": "PU-S",
+   "theorems": [
+    "pu_dependant_limit_2025"
+   ],
+   "url": "https://porezna-uprava.gov.hr/hr/studenti-ucenici-7911/7911",
+   "what": "Dependant receipts limit 3.600,00 € a year; student-work receipts count towards it.",
+   "remarks": "The same page gives 12.000,00 € as the student's own tax-free amount (no year stated). NN 16/2025 set the coefficient at 6,0 × osnovni. Neither figure affects the cliff analysis, because the child owes no own tax in the cliff zone."
+  }
+ ]
+}

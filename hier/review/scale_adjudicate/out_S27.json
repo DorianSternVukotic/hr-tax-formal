@@ -1,0 +1,44 @@
+[
+ {
+  "key": "S27-00",
+  "bylaw": "2024/2/49",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 17 st. 2",
+  "bylaw_quote": "Ukoliko veće oštećenje ili potpuno uništenje dijela odore iz stavka 1. ovoga članka i pripadajućih oznaka nije nastalo kao posljedica nošenja za vrijeme obnašanja službene dužnosti, odnosno obavljanja posebnih zadataka službenika, izdat će se novi dio odore na trošak službenika.",
+  "law_provision": "Zakon o državnim službenicima čl. 129 st. 3, with čl. 130 and 134 (2023/155/2358, in force 1.1.2024; 2024/85/1477 did not touch these articles); Zakon o lučkim kapetanijama čl. 72 st. 3 (2018/118/2338, unamended on this point); Zakon o obveznim odnosima čl. 1045 st. 4 (2005/35/707)",
+  "law_quote": "Propisima za pojedine službe mogu se propisati i posebni slučajevi odgovornosti za štetu nanesenu u službi ili u svezi sa službom, ali se odgovornost mora temeljiti na namjeri ili krajnjoj nepažnji.",
+  "reason": "Čl. 17 st. 2 charges the officer the full cost of a replacement part whenever the damage did not arise from wearing the uniform on duty, with no fault test and no procedure. The uniform stays state property (čl. 18 st. 1 return duty), so this is in substance liability for damage to the employer's property: ZDS čl. 129 st. 3 lets sector rules create special liability cases only if liability rests on intent or gross negligence, ZDS čl. 130 and 134 require a decision after hearing the servant (restoration at his cost only at his own request), and if the damage is purely private ZOO čl. 1045 still requires fault and allows no-fault liability only 'u drugim slučajevima predviđenim zakonom'. ZLK čl. 72 st. 3 authorises only 'izgled, vrsta, rok i način uporabe', not cost-shifting. The defence (a condition on early replacement before the 5-year period of Prilog 2) fails because officers must wear the prescribed uniform (ZLK čl. 72 st. 2) and the text imposes the cost unconditionally; the same wording was already in the 2017 Pravilnik, and the correction 2024/10/200 is not in the local cache, so its content could not be checked. [Re-checked after the missing act was cached: 2024/10/200. The correction (2024/10/200) changes only Prilog 2, Tablica 3: for five items (polo shirts and work trousers) the wear period becomes 2 years instead of 5. Čl. 17 st. 2, which charges the officer for a replacement part damaged off duty without any fault test or ZDS čl. 130 procedure, is untouched, and the NN index lists no other amendment of 2024/2/49. The shorter periods only narrow the 'early replacement' window the defence relied on, so the finding stands; severity is kept as in out_S27 (medium), although the recheck (recheck/out_RC1.json, same key, same caveat now resolved) rated it high.]",
+  "one_line": "The harbour-master uniform rules make officers pay for a replacement uniform part whenever it was damaged off duty, even without any fault, although the civil-service law lets the state charge servants only for intentional or grossly negligent damage."
+ },
+ {
+  "key": "S27-05",
+  "bylaw": "2025/153/2284",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "medium",
+  "category": "web_only",
+  "bylaw_provision": "čl. 8 st. 2 (with čl. 4 st. 2)",
+  "bylaw_quote": "Obrasci za dostavu izvještaja iz članka 4. ovoga Pravilnika, koji čine sastavni dio ovoga Pravilnika, objavljuju se na internetskim stranicama Hanfe te se iz tehničkih razloga ne objavljuju u »Narodnim novinama«.",
+  "law_provision": "Zakon o Hrvatskoj agenciji za nadzor financijskih usluga čl. 8 st. 3 first sentence (2005/140/2639; 2012/12/333 changed only the second sentence; no later amendment found); Ustav čl. 90 st. 2 (2010/85/2422); Zakon o provedbi Uredbe (EU) 2023/1114 čl. 26 st. 2 t. 1 and čl. 58 st. 1 t. 87 (2024/85/1473)",
+  "law_quote": "Opći akti Agencije prije stupanja na snagu objavljuju se u »Narodnim novinama«.",
+  "reason": "The law (čl. 26 st. 2 t. 1) requires Hanfa to set the 'sadržaj, oblik, način i rokove' of supervisory reports by pravilnik, and the Pravilnik puts the whole content and form of the four reports in forms that it declares an integral part (čl. 4 st. 2, čl. 8 st. 2) and expressly does not publish in NN; the NN HTML has no annex. Zakon o Hanfi čl. 8 st. 3 requires Hanfa's general acts to be published in NN before entry into force; this is the 'zakon' to which Ustav čl. 90 st. 2 refers for bodies with public authority, and the crypto law contains no exception allowing web-only publication. The gap has consequences: not submitting a report 'u roku ili obliku koji propiše Agencija pravilnikom' is a misdemeanour with fines up to EUR 5 million (čl. 58 st. 1 t. 87). The defence (technical templates, small professional audience) does not displace an express statutory publication rule; the Pravilnik has not been amended or repealed.",
+  "one_line": "Hanfa's crypto-reporting rulebook puts the actual report forms, which it calls part of the rulebook, only on Hanfa's website and not in the Official Gazette, although the Hanfa Act requires its general acts to be published there, and firms can be fined for not using those forms."
+ },
+ {
+  "key": "S27-09",
+  "bylaw": "2026/38/455",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "internal",
+  "bylaw_provision": "čl. 8 st. 4",
+  "bylaw_quote": "Vlasnici plovila iz stavka 3. ovoga članka imaju rok od sedam (7) dana od dana stupanja na snagu raspodjele individualnih kvota za tekuću godinu iz stavka 3. ovoga članka Ministarstvu dostaviti Iskaz interesa",
+  "law_provision": "same Pravilnik, čl. 8 st. 3 (2026/38/455)",
+  "law_quote": "Popis plovila koja ispunjavaju uvjete iz stavka 2. ovoga članka nalazi se u Prilogu 5. ovoga Pravilnika.",
+  "reason": "In čl. 8 st. 4 the 7-day deadline for the olympic (odmet/panula) segment runs from the entry into force of the 'raspodjele individualnih kvota za tekuću godinu iz stavka 3.', but čl. 8 st. 3 is only the list of eligible vessels in Prilog 5, which allocates no individual quotas (this segment shares one olympic quota, čl. 8 st. 1 and 9). The wording was copied from čl. 6 st. 4, where st. 3 is the individual-quota list (Prilog 2); the previous Pravilnik (as amended by 2025/68/875) used a fixed date instead. Both possible intended targets (the Prilog 5 list, or the čl. 6 st. 3 distribution) enter into force with the Pravilnik (čl. 20), so the deadline start is the same day and a reader can resolve it; it would bite only if later amendments replace Prilog 2 and Prilog 5 at different times. The Pravilnik has not been amended since.",
+  "one_line": "The swordfish rulebook starts a 7-day deadline for small hand-line boats from the 'distribution of individual quotas in paragraph 3', but that paragraph only lists boats and gives them no individual quotas (the wording was copied from the longline article), although in practice both lists took effect the same day."
+ }
+]

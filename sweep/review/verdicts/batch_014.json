@@ -1,0 +1,294 @@
+[
+ {
+  "cid": "C0840746b",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Article 58 has four stavci about programmes; the monthly EKO fee is in article 59 stavak 7 podstavak 2, so 'članka 58.' should be 'članka 59.'.",
+  "evidence": {
+   "citing_eli": "2021/138/2272",
+   "citing_quote": "mjesečne naknade iz članka 58. stavka 7. podstavka 2. ovoga Zakona koju plaćaju članovi EKO bilančne grupe",
+   "target_eli": "2021/138/2272",
+   "target_quote": "– mjesečne naknade koju plaćaju članovi EKO bilančne grupe čija priključna snaga proizvodnog postrojenja prelazi 50 kW."
+  }
+ },
+ {
+  "cid": "C35349424",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "The balancing-cost provision is in article 59 stavak 7 (EKO bilančna grupa), not article 58, which has only four stavci on programmes.",
+  "evidence": {
+   "citing_eli": "2021/138/2272",
+   "citing_quote": "plaćanje troškova uravnoteženja elektroenergetskog sustava iz članka 58. stavka 7. ovoga Zakona",
+   "target_eli": "2021/138/2272",
+   "target_quote": "(7) Troškove nastale obračunom energije uravnoteženja EKO bilančne grupe podmiruje operator tržišta energije iz:"
+  }
+ },
+ {
+  "cid": "C4835825a",
+  "verdict": "fault",
+  "fault_type": "skipped-label",
+  "severity": "clerical",
+  "explanation": "Article 83 as published begins with stavak (2); there is no stavak (1), so the reference to 'stavka 1.' points at nothing (stavak 1 apparently omitted from the printed text).",
+  "evidence": {
+   "citing_eli": "2014/19/361",
+   "citing_quote": "(3) Obavijest o odluci iz stavka 1. ovoga članka Agencija će dostaviti Središnjem registru osiguranika.",
+   "target_eli": "2014/19/361",
+   "target_quote": "(2) Ako je uredno dostavljena sva dokumentacija i informacije u skladu s člankom 82. ovoga Zakona"
+  }
+ },
+ {
+  "cid": "Caa30c280",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (stavak attached to wrong article)",
+  "explanation": "Article 58 is cited whole; stavci 3 and 4 belong to article 64, and the other cited units (66/3, 139/1, 141/3, 143/3, 146/2, 172/2) exist."
+ },
+ {
+  "cid": "C7ed36686",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Original article 63 had točke 1-3 (točka 3 = exit fee; 'stavkom 3' was already a level slip). NN 156/2023 replaced article 63 with stavci 1-2, exit fee now in stavak 1 točka 2; article 94(2) was not updated.",
+  "evidence": {
+   "citing_eli": "2014/19/361",
+   "citing_quote": "U slučaju promjene iz stavka 1. ovoga članka naplaćuje se naknada za izlaz u skladu s člankom 63. stavkom 3. ovoga Zakona.",
+   "target_eli": "2023/156/2392",
+   "target_quote": "2. naknada za izlaz iz mirovinskog fonda u prve tri godine članstva, ako se istodobno radi o promjeni mirovinskog društva"
+  }
+ },
+ {
+  "cid": "Cf162aa56",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 127 as replaced by NN 156/2023 has stavak 1 as a single sentence without točke; the cited 'stavka 1. točke 6.' does not exist (probably stavak 6, the 5% limit per investment fund, was meant).",
+  "evidence": {
+   "citing_eli": "2023/156/2392",
+   "citing_quote": "b) iznimno od odredbe članka 127. stavka 1. točke 6. ovoga Zakona, najviše 7 % neto imovine mirovinskog fonda kategorija B",
+   "target_eli": "2023/156/2392",
+   "target_quote": "(6) Najviše 5 % neto imovine mirovinskog fonda može biti uloženo u pojedini investicijski fond iz članka 125. stavka 1. točaka 11. i 12. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "Caf2dfd5d",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 127 as replaced has stavci 1-10 only; 'stavaka 2., 3. i 11.' cites a nonexistent stavak 11 (probably stavak 10 or a stavak from an earlier draft).",
+  "evidence": {
+   "citing_eli": "2023/156/2392",
+   "citing_quote": "(4) Neovisno o pojedinačnim ograničenima iz stavaka 2., 3. i 11. ovoga članka, ista se neće kombinirati",
+   "target_eli": "2023/156/2392",
+   "target_quote": "(10) Najviše 5 % neto vrijednosti imovine fonda ukupno može biti uloženo u depozite iz članka 125. stavka 1. točaka 13. i 14."
+  }
+ },
+ {
+  "cid": "C287073cc",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 230 cites 'članka 63. točkama 1. do 3.'; NN 156/2023 replaced article 63 by a text with only two točke in stavak 1, and the offence provision was not updated.",
+  "evidence": {
+   "citing_eli": "2018/64/1308",
+   "citing_quote": "ako radi pokrića troškova mirovinskog društva, za mirovinsko društvo zaračunava naknade koje nisu propisane člankom 63. točkama 1. do 3. ovoga Zakona",
+   "target_eli": "2023/156/2392",
+   "target_quote": "2. naknada za izlaz iz mirovinskog fonda u prve tri godine članstva"
+  }
+ },
+ {
+  "cid": "Cdf3326b8",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (točka belongs to art. 9 only)",
+  "explanation": "The cited 'stavka 1. točke 1.' belongs to članak 9 of the 2004 Zakon o kamatama, which has stavak 1 točka 1; other cited articles are cited whole."
+ },
+ {
+  "cid": "C50bebe74",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 30 is a single paragraph of five sentences; 'stavka 5.' presumably means the fifth sentence (improper wearing of decorations).",
+  "evidence": {
+   "citing_eli": "1995/20/377",
+   "citing_quote": "u slučaju iz članka 30. stavka 5. ovoga Zakona",
+   "target_eli": "1995/20/377",
+   "target_quote": "Odlikovanja se ne smiju nositi i isticati na način i u prigodama u kojima bi se vrijeđali ugled i dostojanstvo Republike Hrvatske"
+  }
+ },
+ {
+  "cid": "C2c5da827",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Article 15 stavak 2 has two dash podstavci, the second being followed by numbered točke 1-10; the cited 'podstavka 10.' is in fact točka 10 of the second podstavak.",
+  "evidence": {
+   "citing_eli": "2022/46/573",
+   "citing_quote": "koje proizlaze iz članka 15. stavka 2. podstavka 10. ovoga Zakona",
+   "target_eli": "2022/46/573",
+   "target_quote": "10. da ne ispunjava ili je prestao ispunjavati obveze koje proizlaze iz odredbi članaka 10., 12., 13., 14."
+  }
+ },
+ {
+  "cid": "C56cf989d",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "No article 34.b exists; the Imenik stranih odvjetnika is regulated in article 36.a (inserted by the same act), which was probably meant.",
+  "evidence": {
+   "citing_eli": "2008/117/3374",
+   "citing_quote": "koji je upisan u imenik stranih odvjetnika u skladu sa člankom 34.b ovoga Zakona",
+   "target_eli": "2008/117/3374",
+   "target_quote": "(1) Odvjetnik iz države članice Europske unije upisuje se u Imenik stranih odvjetnika"
+  }
+ },
+ {
+  "cid": "C1c6d73a6",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (točka belongs to art. 33)",
+  "explanation": "'točkom 9.' belongs to članak 33 stavak 1, which has točka 9; articles 31(3),(4), 168(2), 334(2) exist."
+ },
+ {
+  "cid": "Cc914ff00",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (stavci belong to art. 131)",
+  "explanation": "Article 130 is cited whole; stavci 1 and 3 belong to article 131, which has them."
+ },
+ {
+  "cid": "C76fd9bef",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (stavci belong to art. 131)",
+  "explanation": "Article 130 is cited whole; stavci 1 and 3 belong to article 131, which has them."
+ },
+ {
+  "cid": "Cdb373ab6",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (točke belong to art. 432)",
+  "explanation": "Točke 4 and 5 belong to article 432 stavak 1, which has them (also stavak 4); articles 380, 381 are cited whole."
+ },
+ {
+  "cid": "Cc85d2768",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "This transitional provision cites article 417 stavak 2 točka 3 (education requirement) of the 2015 text; NN 112/2018 replaced article 417 with a freedom-of-services provision and left the transitional reference untouched.",
+  "evidence": {
+   "citing_eli": "2015/30/611",
+   "citing_quote": "(6) Prilikom ocjene zadovoljavanja uvjeta iz članka 417. stavka 2. točke 3. ovoga Zakona primjenjuju se odredbe zakona",
+   "target_eli": "2018/112/2170",
+   "target_quote": "Članak 417. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C01b352d1",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "The transitional provision cites article 419 stavak 10 (vehicle-inspection-station agency); NN 112/2018 replaced article 419 with a four-stavak provision on competence division, leaving the reference dangling.",
+  "evidence": {
+   "citing_eli": "2015/30/611",
+   "citing_quote": "(7) Društvo za zastupanje u osiguranju i obrt za zastupanje u osiguranju koji na dan stupanja na snagu ovoga Zakona",
+   "target_eli": "2018/112/2170",
+   "target_quote": "Članak 419. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C18a232f7",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 2 is a single unnumbered paragraph of five sentences; 'stavka 2.' presumably means the second sentence (museum activity in Staro selo).",
+  "evidence": {
+   "citing_eli": "1991/27/755",
+   "citing_quote": "Sredstva za rad iz stavka 2. ovoga članka osiguravaju se u proračunu Republike putem Republičkog fonda za kulturu",
+   "target_eli": "1991/27/755",
+   "target_quote": "Muzejska djelatnost u Poduzeću organizira se i ostvaruje u radnoj jedinici Staro selo"
+  }
+ },
+ {
+  "cid": "Cb55a0040",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (točke belong to art. 5)",
+  "explanation": "'točaka 7. do 10.' belongs to članak 5 (15 točaka); all other cited articles/stavci exist."
+ },
+ {
+  "cid": "C3fbdf0fd",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 335 stavak 1 has only točke 1-3; the cited točka 4 does not exist (točka 3, content of the auditors' information-exchange agreement under article 306, was probably meant).",
+  "evidence": {
+   "citing_eli": "2016/44/1135",
+   "citing_quote": "ili pravilnika iz članka 335. stavka 1. točke 4. ovoga Zakona",
+   "target_eli": "2016/44/1135",
+   "target_quote": "3. sadržaj sporazuma o razmjeni informacija između revizora iz članka 306. stavka 1. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "C05bca4e3",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 335 stavak 1 has only točke 1-3; the cited točka 4 does not exist (točka 3, content of the auditors' information-exchange agreement under article 306, was probably meant).",
+  "evidence": {
+   "citing_eli": "2016/44/1135",
+   "citing_quote": "ili pravilnika iz članka 335. stavka 1. točke 4. ovoga Zakona",
+   "target_eli": "2016/44/1135",
+   "target_quote": "3. sadržaj sporazuma o razmjeni informacija između revizora iz članka 306. stavka 1. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "C06695c50",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendment applied to point label instead of text",
+  "explanation": "NN 126/2019 art. 66 changed the number '3.' inside točka 3 (reference to članak 3.) to '4.'; our consolidator renumbered the label instead, wrongly deleting točka 3 of članak 252 stavak 1. Published točka 3 (fund units) exists."
+ },
+ {
+  "cid": "C99474f77",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendment applied to point label instead of text",
+  "explanation": "NN 126/2019 art. 66 changed the number '3.' inside točka 3 (reference to članak 3.) to '4.'; our consolidator renumbered the label instead, wrongly deleting točka 3 of članak 252 stavak 1. Published točka 3 (fund units) exists."
+ },
+ {
+  "cid": "C03400f9a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendment applied to point label instead of text",
+  "explanation": "NN 126/2019 art. 66 changed the number '3.' inside točka 3 (reference to članak 3.) to '4.'; our consolidator renumbered the label instead, wrongly deleting točka 3 of članak 252 stavak 1. Published točka 3 (fund units) exists."
+ },
+ {
+  "cid": "C4285e2d3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendment applied to point label instead of text",
+  "explanation": "NN 126/2019 art. 66 changed the number '3.' inside točka 3 (reference to članak 3.) to '4.'; our consolidator renumbered the label instead, wrongly deleting točka 3 of članak 252 stavak 1. Published točka 3 (fund units) exists."
+ },
+ {
+  "cid": "Ca70d6851",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendment applied to point label instead of text",
+  "explanation": "NN 126/2019 art. 66 changed the number '3.' inside točka 3 (reference to članak 3.) to '4.'; our consolidator renumbered the label instead, wrongly deleting točka 3 of članak 252 stavak 1. Published točka 3 (fund units) exists."
+ },
+ {
+  "cid": "C551dc775",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendment applied to point label instead of text",
+  "explanation": "NN 126/2019 art. 66 changed the number '3.' inside točka 3 (reference to članak 3.) to '4.'; our consolidator renumbered the label instead, wrongly deleting točka 3 of članak 252 stavak 1. Published točka 3 (fund units) exists."
+ },
+ {
+  "cid": "C2c64eac7",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 110/2021 deleted stavak 2 of article 141 and renumbered 3-5 to 2-4, but article 148(2) still cites 'stavaka 2. do 5.' (now stavci 2 to 4).",
+  "evidence": {
+   "citing_eli": "2016/44/1135",
+   "citing_quote": "na odgovarajući se način primjenjuju odredbe članka 141. stavaka 2. do 5. ovoga Zakona",
+   "target_eli": "2021/110/1927",
+   "target_quote": "Dosadašnji stavak 5. postaje stavak 4."
+  }
+ },
+ {
+  "cid": "Cd4cae7b1",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parse (točka belongs to art. 346 st. 5)",
+  "explanation": "'točkom 6.' belongs to članak 346 stavak 5, which has točka 6; članak 381 stavak 2 and članak 391 exist."
+ }
+]

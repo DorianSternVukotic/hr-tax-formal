@@ -1,0 +1,350 @@
+[
+ {
+  "cid": "Ce5aee848",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '(5)' without space",
+  "explanation": "Article 147 of the base law has a stavak (5) with points 1-5 (printed '(5)Kazne ...'), so the instruction is applicable; our parser did not recognise the label.",
+  "evidence": {
+   "citing_eli": "2007/16/652",
+   "citing_quote": "U točki 2. riječi: »plaće sudačkog suradnika« zamjenjuju se riječima: »plaće sudskog savjetnika«.",
+   "target_eli": "1993/78/1599",
+   "target_quote": "2) novčana kazna do tri osnovne mjesečne plaće sudačkog suradnika odnosno vježbenika"
+  }
+ },
+ {
+  "cid": "C399218a8",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '(5)' without space",
+  "explanation": "Točka 3. of stavak 5 exists in the published article (produljenje vremena vježbeničke vježbe) and the following instruction renumbers 4. and 5. consistently; our parser missed stavak 5.",
+  "evidence": {
+   "citing_eli": "2007/16/652",
+   "citing_quote": "Točka 3. briše se."
+  }
+ },
+ {
+  "cid": "C29eaeb64",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Podstavak 6 of article 11(1) was added by NN 90/05 and again by NN 150/05, so it existed when NN 78/12 amended it; our consolidation lacks it.",
+  "evidence": {
+   "citing_eli": "2012/78/1835",
+   "citing_quote": "U Zakonu o javnom okupljanju (»Narodne novine«, br. 128/99., 90/05., 139/05., 150/05. i 82/11.) u članku 11. stavku 1. podstavak 6. mijenja se i glasi:",
+   "target_eli": "2005/150/2904",
+   "target_quote": "U novom podstavku 5. točka se zamjenjuje zarezom, a iza novog podstavka 5. dodaje se podstavak 6. koji glasi:"
+  }
+ },
+ {
+  "cid": "C65862b29",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »Ustavnog suda Republike Hrvatske,« with a comma, but article 346(1) reads '...suca Ustavnog suda Republike Hrvatske u izvršavanju...' with no comma after those words; the insertion cannot be carried out as worded.",
+  "evidence": {
+   "citing_eli": "2012/144/3076",
+   "citing_quote": "U članku 346. stavku 1. iza riječi: »Ustavnog suda Republike Hrvatske,« stavlja se zarez",
+   "target_eli": "2011/125/2498",
+   "target_quote": "predsjednika ili suca Ustavnog suda Republike Hrvatske u izvršavanju njihove dužnosti"
+  }
+ },
+ {
+  "cid": "C5bbe66ec",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The words to be deleted are quoted as 'obveznog liječenje od ovisnosti' but article 383 point 2 reads 'obveznog liječenja od ovisnosti'; near-miss quotation, so the deletion cannot be applied as worded.",
+  "evidence": {
+   "citing_eli": "2012/144/3076",
+   "citing_quote": "listu terapijskih zajednica licenciranih za provođenje sigurnosne mjere obveznog liječenje od ovisnosti (članak 69.)",
+   "target_eli": "2011/125/2498",
+   "target_quote": "listu terapijskih zajednica licenciranih za provođenje sigurnosne mjere obveznog liječenja od ovisnosti (članak 69.)"
+  }
+ },
+ {
+  "cid": "C019ed602",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "In the act's own numbering the old točka 2 becomes točka 4, so 'iza točke 4.' is consistent; our pipeline did not complete the preceding instruction (a near-miss quote fault reported separately), so točka 4 was missing for this step.",
+  "evidence": {
+   "citing_eli": "2012/144/3076",
+   "citing_quote": "Iza točke 4. dodaje se točka 5. koja glasi:"
+  }
+ },
+ {
+  "cid": "Cefd7ce8d",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words '28. studenog 2002.' do not occur in article 386 točka 1, which reads '28. studenoga 2002.'; near-miss word form.",
+  "evidence": {
+   "citing_eli": "2012/144/3076",
+   "citing_quote": "U članku 386. točki 1. riječi: »28. studenog 2002.« zamjenjuju se riječima: »19. studenog 2008.«.",
+   "target_eli": "2011/125/2498",
+   "target_quote": "1. Direktivom 2008/99/EZ Europskog parlamenta i Vijeća od 28. studenoga 2002. godine o zaštiti okoliša putem kaznenog prava,"
+  }
+ },
+ {
+  "cid": "Ce1b0a23a",
+  "verdict": "fault",
+  "fault_type": "unappliable-unit-missing",
+  "severity": "substantive",
+  "explanation": "Article 38 of the Zakon o kaznenom postupku has only stavci 1 and 2 and the words 'zločinačke organizacije' do not occur in it, so 'stavak 4' cannot be located (probably another article, e.g. art. 212, was meant). The quotation also opens with « instead of ».",
+  "evidence": {
+   "citing_eli": "2012/143/3031",
+   "citing_quote": "U stavku 4. iza riječi: »zločinačke organizacije« dodaju se riječi: «, odnosno zločinačkog udruženja«.",
+   "target_eli": "2011/121/2386",
+   "target_quote": "(2) U predmetima kaznenih djela za koja se progoni po službenoj dužnosti državni odvjetnik ima pravo i dužnost:"
+  }
+ },
+ {
+  "cid": "C1dba628a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replaced unit left old sub-items",
+  "explanation": "The instruction replacing točka 1 (with its own podtočke 1-7) left the old podtočke in our consolidation, mislabelling the numbering; the published točka 2 has podtočka 8 (institucije iz članka 2. Direktive 2006/48/EZ).",
+  "evidence": {
+   "citing_eli": "2016/44/1136",
+   "citing_quote": "U točki 2. podtočka 8. mijenja se i glasi:",
+   "target_eli": "2012/59/1456",
+   "target_quote": "8. institucije iz članka 2. Direktive 2006/48/EZ Europskog parlamenta i Vijeća od 14. lipnja 2006. koja se odnosi na osnivanje i poslovanje kreditnih institucija;"
+  }
+ },
+ {
+  "cid": "Ca4cf1b2c",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled definition items parsed as headings",
+  "explanation": "The published article 2(1) lists 15 unlabelled definition items (the 15th is 'procjena zdravstvenih tehnologija'); our parser dropped them.",
+  "evidence": {
+   "citing_eli": "2025/40/543",
+   "citing_quote": "U članku 2. stavku 1. podstavak 15. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C64675ea2",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Article 19 of the published law consists of 11 unlabelled paragraphs, so stavak 11 exists (the hitni postupak povlačenja paragraph); our parser did not number them.",
+  "evidence": {
+   "citing_eli": "2004/177/3081",
+   "citing_quote": "U članku 19. stavku 11., članku 24., članku 62. stavku 1., članku 72. stavku 1., članku 76., članku 78. stavku 2. i članku 121. riječ: »Agencija« u odgovarajućem padežu zamjenjuje se riječima: »ministarstvo nadležno za zdravstvo« u odgovarajućem padežu."
+  }
+ },
+ {
+  "cid": "C9a8c1057",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Article 40b has five paragraphs, the fifth being 'Referendum za opoziv ... ne smije se raspisati prije proteka roka od 12 mjeseci'; our parser did not number the stavci.",
+  "evidence": {
+   "citing_eli": "2017/123/2800",
+   "citing_quote": "U dosadašnjem stavku 5., koji postaje stavak 6., brojka: »12« zamjenjuje se brojkom: »6«."
+  }
+ },
+ {
+  "cid": "Cdde7c646",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Article 48 stavak 1 has točke 1-7 and točka 5 contains 'samouprave i raspolaganju ostalom imovinom'; the instruction is applicable, our parser failed to number the stavci.",
+  "evidence": {
+   "citing_eli": "2017/123/2800",
+   "citing_quote": "U članku 48. stavku 1. točki 5. iza riječi: »samouprave i« dodaje se riječ: »drugom«, a riječ: »ostalom« briše se."
+  }
+ },
+ {
+  "cid": "Cda4a8ffe",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Article 53.a has unlabelled stavci; stavak 2 has točke 1-4 and točka 2 contains 'radni odnosi'/'radnog odnosa'; the instruction is applicable.",
+  "evidence": {
+   "citing_eli": "2017/123/2800",
+   "citing_quote": "U članku 53.a stavku 2. točki 2. riječ: »radni« zamjenjuje se riječju: »službenički«, a riječi: »radnog odnosa« zamjenjuju se riječju: »službe«."
+  }
+ },
+ {
+  "cid": "C93258560",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Article 2 stavak 2 lists five dash items (podstavak 5 is the Uredba (EU) 2021/2303 item, printed with a different dash character); citing it as podstavak 5 is common practice.",
+  "evidence": {
+   "citing_eli": "2025/17/161",
+   "citing_quote": "U Zakonu o međunarodnoj i privremenoj zaštiti (»Narodne novine«, br. 70/15., 127/17. i 33/23.) u članku 2. stavku 2. podstavku 5. briše se točka na kraju rečenice te se iza podstavka 5. dodaju podstavci 6. i 7. koji glase:"
+  }
+ },
+ {
+  "cid": "C104e3769",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words '»ili/i pravila o prenisko oporezivanoj dobiti«' differ from article 13(3), which reads 'ili /i pravila o prenisko oporezovanoj dobiti' (spacing and 'oporezovanoj'); near-miss quote.",
+  "evidence": {
+   "citing_eli": "2025/151/2260",
+   "citing_quote": "U članku 13. stavku 3. riječi: »ili/i pravila o prenisko oporezivanoj dobiti« brišu se.",
+   "target_eli": "2023/155/2362",
+   "target_quote": "na temelju pravila o uključivanju dobiti ili /i pravila o prenisko oporezovanoj dobiti."
+  }
+ },
+ {
+  "cid": "C34048e0d",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article number printed oddly",
+  "explanation": "The base act prints the article heading as 'Članka 49.' (typo for 'Članak'), so our parser did not find article 49; the article and the heading 'Plaćanje kvalificiranog domaćeg dopunskog poreza' exist.",
+  "evidence": {
+   "citing_eli": "2025/151/2260",
+   "citing_quote": "Naslov iznad članka 49. mijenja se i glasi: »Prijava i plaćanje kvalificiranog domaćeg dopunskog poreza«."
+  }
+ },
+ {
+  "cid": "C9da061c6",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The deletion quotes 'iz članka 28. i 29.' but article 33(1) reads 'iz članaka 28. i 29.'; near-miss word form, deletion cannot be applied as worded.",
+  "evidence": {
+   "citing_eli": "2018/115/2239",
+   "citing_quote": "U članku 33. stavku 1. riječi: »Osim dokumentacije iz članka 28. i 29. ovoga Zakona« brišu se.",
+   "target_eli": "2014/22/399",
+   "target_quote": "Osim dokumentacije iz članaka 28. i 29. ovoga Zakona Agencija može zatražiti i druge podatke"
+  }
+ },
+ {
+  "cid": "C18f27893",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words 'a nakon odobrenja od Europske komisije,' do not occur in article 8(7), which reads 'a nakon odobrenja Europske komisije,' (extra 'od' in the quotation).",
+  "evidence": {
+   "citing_eli": "2019/14/282",
+   "citing_quote": "U stavku 7. riječi: »a nakon odobrenja od Europske komisije,« brišu se.",
+   "target_eli": "2017/62/1429",
+   "target_quote": "(7) U skladu s Uredbom Vijeća (EZ) br. 1967/2006, a nakon odobrenja Europske komisije, ministar donosi planove upravljanja ribolovom."
+  }
+ },
+ {
+  "cid": "Cc69ad9c7",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words 'koji su korisnici odobrenih objekata' do not occur in article 43(2) first dash item, which reads 'koji su korisnici odobrenih objekta'; near-miss word form.",
+  "evidence": {
+   "citing_eli": "2019/14/282",
+   "citing_quote": "U članku 43. stavku 2. podstavku 1. riječi: »koji su korisnici odobrenih objekata« zamjenjuju se riječima:",
+   "target_eli": "2017/62/1429",
+   "target_quote": "– subjekti u poslovanju s hranom koji su korisnici odobrenih objekta"
+  }
+ },
+ {
+  "cid": "C4c70911a",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "The published base article 10 is labelled (1), (3), (3): label (2) is skipped and (3) is duplicated. The 2009 amendment positionally corrects the second paragraph's label '(3)' to '(2)'; the instruction itself is workable by position but the numbering fault is in the published base text.",
+  "evidence": {
+   "citing_eli": "2009/45/1032",
+   "citing_quote": "U stavku 2. broj stavka (3) zamjenjuje se brojem (2).",
+   "target_eli": "2001/117/1956",
+   "target_quote": "(3) Imovinu iz stavka 1. ovoga članka osigurava osnivač Zaklade."
+  }
+ },
+ {
+  "cid": "C50250e73",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 6 of the 1991 law is a single unnumbered paragraph; 'stavak 3' can only mean its third sentence, which is the one containing 'Sabor Republike Hrvatske'.",
+  "evidence": {
+   "citing_eli": "2009/149/3638",
+   "citing_quote": "U članku 6. stavku 3. riječi: »Sabor Republike Hrvatske« zamjenjuju se riječima: »Hrvatski sabor«.",
+   "target_eli": "1991/61/1599",
+   "target_quote": "Predsjednika i članove Odbora imenuje Sabor Republike Hrvatske na vrijeme od dvije godine."
+  }
+ },
+ {
+  "cid": "C8391bada",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 7 is a single unnumbered paragraph; 'stavak 2' can only mean its second sentence (containing 'Sabora Republike Hrvatske').",
+  "evidence": {
+   "citing_eli": "2009/149/3638",
+   "citing_quote": "U stavku 2. riječi: »Sabora Republike Hrvatske« zamjenjuju se riječima: »Hrvatskoga sabora«.",
+   "target_eli": "1991/61/1599",
+   "target_quote": "Prijedlog pravilnika utvrđuje Odbor po prethodno pribavljenom mišljenju nadležnog radnog tijela Sabora Republike Hrvatske."
+  }
+ },
+ {
+  "cid": "Cfa95cfe8",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 9 is a single unnumbered paragraph; 'stavak 2' can only mean its second sentence (the one with 'Ministarstvu prosvjete, kulture i športa').",
+  "evidence": {
+   "citing_eli": "2009/149/3638",
+   "citing_quote": "U stavku 2. riječi: »Ministarstvu prosvjete, kulture i športa« zamjenjuju se riječima: »ministarstvu nadležnom za obrazovanje (u daljnjem tekstu: Ministarstvo)«.",
+   "target_eli": "1991/61/1599",
+   "target_quote": "Sredstva za Nagradu vode se na posebnom računu pri Ministarstvu prosvjete, kulture i športa."
+  }
+ },
+ {
+  "cid": "C5d27c3e5",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 9 is a single unnumbered paragraph; 'stavak 3' can only mean its third sentence (containing 'ministra prosvjete, kulture i športa').",
+  "evidence": {
+   "citing_eli": "2009/149/3638",
+   "citing_quote": "U stavku 3. iza riječi: »ministra« riječi: »prosvjete, kultura i športa« brišu se.",
+   "target_eli": "1991/61/1599",
+   "target_quote": "Financijshi plan donosi Odbor uz suglasnost ministra prosvjete, kulture i športa."
+  }
+ },
+ {
+  "cid": "C93370163",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 9 is a single unnumbered paragraph; 'stavak 5' can only mean its fifth sentence (containing 'ministar prosvjete, kulture i športa').",
+  "evidence": {
+   "citing_eli": "2009/149/3638",
+   "citing_quote": "U stavku 5. iza riječi: »ministar« riječi: »prosvjete, kultura i športa« brišu se.",
+   "target_eli": "1991/61/1599",
+   "target_quote": "Naredbodavac za izvršenje financijskog plana je ministar prosvjete, kulture i športa."
+  }
+ },
+ {
+  "cid": "Cbfcabffb",
+  "verdict": "artefact",
+  "artefact_cause": "detector: multi-unit locator",
+  "explanation": "The instruction covers stavci 1, 2 and 4 of article 215, each of which contains 'rođenih' ('U maticu rođenih'); the units exist and the instruction is applicable.",
+  "evidence": {
+   "citing_eli": "2023/156/2385",
+   "citing_quote": "U članku 215. stavku 1., stavku 2. i stavku 4. iza riječi: »rođenih« dodaju se riječi: »i evidenciju o državljanstvu«."
+  }
+ },
+ {
+  "cid": "C9e5950a3",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '(1).' with period",
+  "explanation": "Article 5 of the 1996 law has stavak (1) with točke 1-5 (the stavak label is printed '(1).' with a full stop, which our parser did not recognise); the target unit exists.",
+  "evidence": {
+   "citing_eli": "2000/57/1260",
+   "citing_quote": "U članku 5. stavku 1. točka 1. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "Ce2ad073e",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '(1).' with period",
+  "explanation": "Article 5 of the 1996 law has stavak (1) with točke 1-5 (the stavak label is printed '(1).' with a full stop, which our parser did not recognise); the target unit exists.",
+  "evidence": {
+   "citing_eli": "2000/57/1260",
+   "citing_quote": "Točka 5. briše se."
+  }
+ },
+ {
+  "cid": "Cd5d9dd64",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '(1).' with period",
+  "explanation": "Article 5 of the 1996 law has stavak (1) with točke 1-5 (the stavak label is printed '(1).' with a full stop, which our parser did not recognise); the target unit exists.",
+  "evidence": {
+   "citing_eli": "2000/57/1260",
+   "citing_quote": "Iza stavka 1. dodaju se novi stavci 2., 3. i 4. koji glase:"
+  }
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "cid": "C1692ba20",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering/deletion of podtočke not applied",
+  "explanation": "Published čl. 16 has podtočka 4 under a) and the act deletes 3 then renumbers 4 to 3 consistently; our consolidator failed to locate it."
+ },
+ {
+  "cid": "C3c87b620",
+  "verdict": "artefact",
+  "artefact_cause": "source OCR: base text misspelt (pravomočne)",
+  "explanation": "Base text in cache reads 'pravomočne' (OCR damage of a 1993 scan); the instruction's 'pravomoćne' is the correct wording, so no real mismatch."
+ },
+ {
+  "cid": "Cad1d0720",
+  "verdict": "artefact",
+  "artefact_cause": "source OCR: base text damaged ('til dana')",
+  "explanation": "Base text reads 'u roku od til dana' (OCR damage for 'tri'); the instruction is fine against the real text."
+ },
+ {
+  "cid": "Cf3c8806f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavci renumbered on deletion before 'dosadašnji stavak 4.'",
+  "explanation": "Čl. 28 has four stavci; the act deletes stavak 3 and then amends the former stavak 4, consistently. Our consolidator had already shifted numbering."
+ },
+ {
+  "cid": "Cb6881329",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavci renumbered on deletion before 'dosadašnji stavak 4.'",
+  "explanation": "Čl. 42 has four stavci; the act deletes stavak 3 then amends the former stavak 4 consistently; pipeline artefact."
+ },
+ {
+  "cid": "C08159a6d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier renumbering in same article not applied",
+  "explanation": "Čl. 7 had five stavci, two are inserted and 4-5 renumbered to 6-7, so 'iza stavka 7' is consistent; our consolidator did not reach seven stavci."
+ },
+ {
+  "cid": "C52ede0c2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier renumbering in same article not applied",
+  "explanation": "Čl. 8 had four stavci; a new stavak 2 is inserted and 2-4 become 3-5, so 'iza stavka 5' is consistent."
+ },
+ {
+  "cid": "Cbbfd6d5c",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction for stavci 2 and 3 quotes 'integrirani prijediplomski i diplomski', but the base text of both stavci reads 'integrirani preddiplomski i diplomski' (the stavak 1 instruction of the same act uses 'preddiplomski'). Near-miss quote, so the words cannot be found.",
+  "evidence": {
+   "citing_eli": "2023/67/1102",
+   "citing_quote": "ima završen preddiplomski i diplomski sveučilišni studij ili integrirani prijediplomski i diplomski sveučilišni studij",
+   "target_eli": "2018/115/2243",
+   "target_quote": "ima završen preddiplomski i diplomski sveučilišni studij ili integrirani preddiplomski i diplomski sveučilišni studij"
+  }
+ },
+ {
+  "cid": "C7aceae5a",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavak 1 (single stavak before labelled stavak 2)",
+  "explanation": "Čl. 42 has an unlabelled first stavak with dash items, into which the 2011 amendment inserted podstavak 3 ('odlučuje o imunitetu sudaca'); the instruction is valid."
+ },
+ {
+  "cid": "C872c47fd",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 62 stavak 3 reads 'iz stavka 2. točke ...' (genitive), as the 2011 amendment's own instruction confirms, but the 2013 instruction quotes 'točka 2.' (nominative). Near-miss quote; evidently 'točke 2.' to 'točke 1.' was meant.",
+  "evidence": {
+   "citing_eli": "2013/28/474",
+   "citing_quote": "U stavku 3. riječi: »točka 2.« zamjenjuju se riječima: »točka 1.«.",
+   "target_eli": "2011/57/1257",
+   "target_quote": "U stavku 3. riječi: »točke 1.« zamjenjuju se riječima: »točke 2.«"
+  }
+ },
+ {
+  "cid": "C4bcf358e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert after replaced stavak not applied",
+  "explanation": "The act amends čl. 50, which has two stavci; stavak 2 is replaced and a stavak 3 added after it. Valid instruction (locator mix-up with čl. 21 in our log)."
+ },
+ {
+  "cid": "C5cd7c053",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 8 of the base law has five unlabelled paragraphs, so 'Stavci 3., 4. i 5. brišu se' is valid."
+ },
+ {
+  "cid": "C29918b1a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier renumbering of letter points not applied",
+  "explanation": "The act inserts new n), renumbers the old n) to o) and then adds p) after o); consistent. Our consolidator did not apply the renumbering."
+ },
+ {
+  "cid": "C7c25ccb4",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction deletes 'za dostignuća znanstvenih novaka', but the text of čl. 7 stavak 2 reads 'za dostignuće znanstvenih novaka'. Near-miss quote.",
+  "evidence": {
+   "citing_eli": "1997/104/1609",
+   "citing_quote": "od kojih po jedna može biti podijeljena za dostignuća znanstvenih novaka",
+   "target_eli": "1995/108/1779",
+   "target_quote": "od kojih po jedna može biti podijeljena za dostignuće znanstvenih novaka"
+  }
+ },
+ {
+  "cid": "Ca3289bc5",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction deletes words with 'najmanje 5 godina', but čl. 9 reads 'najmanje pet godina' (figure vs word). Near-miss quote.",
+  "evidence": {
+   "citing_eli": "1992/28/675",
+   "citing_quote": "a do podnošenja zahtjeva ima u Republici Hrvatskoj uredno prijavljeno prebivalište najmanje 5 godina",
+   "target_eli": "1991/53/1272",
+   "target_quote": "uredno prijavljeno prebivalište najmanje pet godina"
+  }
+ },
+ {
+  "cid": "C59ef019b",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'obavljaju policijska uprava odnosno policijska stanica' (singular), but čl. 25 reads 'obavljaju policijske uprave odnosno policijske stanice' (plural). Near-miss quote.",
+  "evidence": {
+   "citing_eli": "1992/28/675",
+   "citing_quote": "obavljaju policijska uprava odnosno policijska stanica",
+   "target_eli": "1991/53/1272",
+   "target_quote": "Poslove državljanstva obavljaju policijske uprave odnosno policijske stanice"
+  }
+ },
+ {
+  "cid": "C0320cf8a",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'u trajanju u najmanje 10 godina', but čl. 30 stavak 2 reads 'u trajanju od najmanje 10 godina'. Near-miss quote.",
+  "evidence": {
+   "citing_eli": "1992/28/675",
+   "citing_quote": "u trajanju u najmanje 10 godina",
+   "target_eli": "1991/53/1272",
+   "target_quote": "prijavljeno prebivalište u trajanju od najmanje 10 godina u Republici Hrvatskoj"
+  }
+ },
+ {
+  "cid": "C7f529b7f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Čl. 10 stavak 1 has seventeen unlabelled dash items, so 'podstavak 17.' exists by position and the renumbering instructions are consistent."
+ },
+ {
+  "cid": "Cb122f8d2",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 45 of the base law has three unlabelled paragraphs, so stavak 3 exists."
+ },
+ {
+  "cid": "C4de52406",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 16 of the base law has six unlabelled paragraphs, so stavci 5 and 6 exist."
+ },
+ {
+  "cid": "C5197e07d",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 34 is a single stavak of three sentences, yet the act cites 'stavku 3.'; the third sentence (Birači koji su lišeni slobode ... ministar pravosuđa i uprave) was evidently meant.",
+  "evidence": {
+   "citing_eli": "1997/71/1221",
+   "citing_quote": "U stavku 3. riječi: \"ministar pravosuđa i uprave\", zamjenjuju se riječima: \"ministar pravosuđa\".",
+   "target_eli": "1992/22/488",
+   "target_quote": "Birači koji su lišeni slobode glasuju na biračkim mjestima koja će odrediti ministar pravosuđa i uprave."
+  }
+ },
+ {
+  "cid": "C45277b85",
+  "verdict": "fault",
+  "fault_type": "unappliable-unit-missing",
+  "severity": "clerical",
+  "explanation": "Čl. 4 of the law has only two stavci, yet the act deletes 'stavci 2. i 3.'. Stavak 3 does not exist; presumably only stavak 2 (or both paragraphs) was meant.",
+  "evidence": {
+   "citing_eli": "1995/74/1246",
+   "citing_quote": "U članku 4. stavci 2. i 3. brišu se.",
+   "target_eli": "1994/72/1249",
+   "target_quote": "Iznosi pristojbi izražavaju se u bodovima. Vrijednost boda iznosi 10,00 kuna."
+  }
+ },
+ {
+  "cid": "Cb117a131",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '( 1 )' with spaces",
+  "explanation": "Base čl. 6 labels its first stavak '( 1 )' with inner spaces (OCR), which the parser did not recognise."
+ },
+ {
+  "cid": "C00b7ef6c",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '( 1 )' with spaces",
+  "explanation": "Base čl. 6 labels its first stavak '( 1 )' with inner spaces (OCR), which the parser did not recognise."
+ },
+ {
+  "cid": "C0de4970f",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '( 1)' with space",
+  "explanation": "Base čl. 59 labels its first stavak '( 1)' with a space (OCR), not recognised by the parser."
+ },
+ {
+  "cid": "C79e039dc",
+  "verdict": "artefact",
+  "artefact_cause": "source OCR: 'ovaga' in base text",
+  "explanation": "Base text reads 'propisima članka 69. ovaga Zakona' (OCR damage of 'ovoga'), so the quoted words differ only by OCR error."
+ },
+ {
+  "cid": "Cdff146f3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier renumbering in same article not applied",
+  "explanation": "Čl. 74 has seven stavci; the act deletes stavak 6, renumbers 7 to 6 and then adds a new stavak 7, consistently."
+ },
+ {
+  "cid": "C441a97f9",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction deletes 'i točka' after '4.', but čl. 128 stavak 2 reads '... točka 1. do 4. i točke 6.', so 'i točka' is not there (it is 'i točke'). Near-miss quote.",
+  "evidence": {
+   "citing_eli": "2007/16/652",
+   "citing_quote": "U stavku 2. iza brojke: »4.« stavlja se zarez, riječi: »i točka« brišu se, a iza brojke: »6.« dodaju se riječi: »i točka 8.«.",
+   "target_eli": "1993/78/1599",
+   "target_quote": "Zamjenik javnog bilježnika može biti samo osoba koja ispunjava uvjete iz članka 13. stavka 1. točka 1. do 4. i točke 6. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "C78de395b",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction deletes 'i pripada mu pravo na nagradu za obavljeni posao', but čl. 130 stavak 3 reads '... za obavljen posao'. Near-miss quote.",
+  "evidence": {
+   "citing_eli": "2007/16/652",
+   "citing_quote": "U stavku 3. riječi: »za njegov« zamjenjuju se riječima: »za svoj«, a riječi: »i pripada mu pravo na nagradu za obavljeni posao« brišu se.",
+   "target_eli": "1993/78/1599",
+   "target_quote": "On nastavlja i vodi javnobilježničke poslove za njegov račun i pripada mu pravo na nagradu za obavljen posao."
+  }
+ },
+ {
+  "cid": "C69352801",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label '(5)Kazne' without space",
+  "explanation": "Čl. 147 stavak 5 exists with an introductory sentence ('Kazne zbog disciplinskih prijestupa javnobilježničkih prisjednika i vježbenika jesu:'); the parser missed the label '(5)Kazne'."
+ }
+]

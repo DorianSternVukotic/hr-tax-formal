@@ -1,0 +1,222 @@
+[
+ {
+  "key": "S15-01",
+  "bylaw": "2018/46/889",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/46/889",
+   "title": "Pravilnik o stručnom nadzoru nad radom stanica za tehnički pregled vozila",
+   "id": "2018/46/889#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 3",
+   "bylaw_quote": "Osobama iz ovoga članka neće se izdati službena iskaznica kojom dokazuju pravo obavljanja stručnog nadzora nad radom stanice, ako su pravomoćno osuđene za kaznena djela protiv života i tijela",
+   "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji čl. 2 st. 1 (NN 2012/143/3030); cf. ZSPC čl. 273 (NN 2008/67/2224)",
+   "law_quote": "Pravne posljedice osude zbog počinjenog kaznenog djela mogu se propisati samo zakonom.",
+   "explanation": "The bylaw bars anyone convicted of a long list of offence groups from receiving the official card needed to work as a supervisor. That is a legal consequence of conviction, which ZPPOKER čl. 2 st. 1 reserves to statute. ZSPC čl. 273 is the only provision the bylaw cites, and it says nothing about conditions for supervisors. Where ZSPC does impose conviction bars, for example in čl. 206 st. 9 and čl. 260 st. 5, it does so in the law itself. The bar also has no time limit, unlike the 10-year cap on conviction consequences in ZPPOKER čl. 2 st. 3. A private-law stručna organizacija therefore created a conviction-based professional exclusion without statutory basis.",
+   "defence": "The supervisor card is an internal authorisation of the stručna organizacija, not a public-law profession. The bar can be read as an organisational suitability criterion within čl. 273 st. 5 (\"uređuje ... druge poslove\"), comparable to employer vetting.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-02",
+  "bylaw": "2018/46/889",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/46/889",
+   "title": "Pravilnik o stručnom nadzoru nad radom stanica za tehnički pregled vozila",
+   "id": "2018/46/889#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 4 st. 1-2",
+   "bylaw_quote": "Pravne osobe iz stavka 1. ovog članka odgovorne su ako u obavljanju poslova ne postupaju u skladu sa Zakonom, podzakonskim propisima, općim aktima, te uputama koje donose Centar za vozila Hrvatske i Hrvatski autoklub.",
+   "law_provision": "Zakon o sigurnosti prometa na cestama čl. 273 st. 5 (NN 2008/67/2224); Ustav čl. 90 st. 2",
+   "law_quote": "Opći akti objavljuju se u »Narodnim novinama«.",
+   "explanation": "Čl. 4 makes station operators bound by, and liable for breaching, both general acts and unpublished \"upute\" issued by CVH and HAK. ZSPC čl. 273 st. 5 lets the stručna organizacija regulate this field only through general acts, and requires those acts to be published in Narodne novine. Ustav čl. 90 st. 2 likewise requires rules of bodies with public authority to be published. Instructions that are never published but carry liability work as binding rules outside the publication requirement. This matters because ZSPC čl. 274 lets the Ministry temporarily ban a station that does not follow the \"općim aktima iz članka 273\".",
+   "defence": "\"Upute\" may be read as non-normative technical guidance addressed to the authorised operators, who are in a contractual or authorisation relationship and receive the instructions directly. The statutory sanction in čl. 274 refers only to published general acts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-03",
+  "bylaw": "2018/46/889",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/46/889",
+   "title": "Pravilnik o stručnom nadzoru nad radom stanica za tehnički pregled vozila",
+   "id": "2018/46/889#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 6 st. 5",
+   "bylaw_quote": "Pod pojmom »informatička baza podataka tehničkih pregleda, registracije vozila i produženja važenja prometnih dozvola« iz stavka 1. ovog članka podrazumijeva se informatička baza podataka koju izgrađuje i strukturira Hrvatski autoklub",
+   "law_provision": "n/a – internal cross-reference; the term actually appears in Pravilnik čl. 6 st. 4 (NN 2018/46/889)",
+   "law_quote": "kontrolu rada stanica pretraživanjem informatičke baze podataka tehničkih pregleda, registracije vozila i produženja važenja prometnih dozvola",
+   "explanation": "Čl. 6 st. 5 defines the database term \"iz stavka 1.\", but stavak 1 only says supervision is regular or extraordinary. The term is in stavak 4. This is a drafting error in the cross-reference. It does not change the substance, but it makes the definition point to the wrong stavak.",
+   "defence": "The intended reference is obvious from context.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-06",
+  "bylaw": "2020/145/2804",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/145/2804",
+   "title": "Pravilnik o poticajima pri zapošljavanju osoba s invaliditetom",
+   "id": "2020/145/2804#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 52 st. 1",
+   "bylaw_quote": "na dan 31. prosinca 2014. godine, bez obzira jesu li te osobe upisane u očevidnik zaposlenih osoba s invaliditetom kod Hrvatskog zavoda za mirovinsko osiguranje.",
+   "law_provision": "Zakon o profesionalnoj rehabilitaciji i zapošljavanju osoba s invaliditetom čl. 29 st. 1, as replaced by čl. 22 ZID (NN 2018/39/742)",
+   "law_quote": "može ostvariti poticaje koje osigurava Zavod za vještačenje, profesionalnu rehabilitaciju i zapošljavanje osoba s invaliditetom, pod uvjetom da je osoba s invaliditetom upisana u očevidnik zaposlenih osoba s invaliditetom.",
+   "explanation": "Since the 2018 amendment, the law makes entry in the register of employed persons with disabilities an express condition for every Zavod incentive. Čl. 52 nevertheless grants incentives to legacy workshops and institutions for persons on the 2014 list \"bez obzira\" whether they are registered. Neither the 2013 law nor the 2018 or 2020 amendments contains a transitional exception. The 2025 amendment (2025/110/1576) restated the registration requirement in general terms but left čl. 52 untouched. The bylaw therefore directly sets aside a statutory condition for paying public funds.",
+   "defence": "It could be argued that this protects acquired rights of long-standing workshop employees. It could also be argued that \"bez obzira\" was meant to cover persons whose status was established under the old 2002 law. Neither argument rests on statutory text.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-07",
+  "bylaw": "2020/145/2804",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/145/2804",
+   "title": "Pravilnik o poticajima pri zapošljavanju osoba s invaliditetom",
+   "id": "2020/145/2804#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 36 st. 3; čl. 37 st. 2",
+   "bylaw_quote": "Uvjete i način dodjele posebnih sredstava iz stavka 1. ovoga članka određuje Upravno vijeće Zavoda.",
+   "law_provision": "Zakon o profesionalnoj rehabilitaciji i zapošljavanju osoba s invaliditetom čl. 29 st. 2 (NN 2013/157/3292)",
+   "law_quote": "Ministar nadležan za rad pravilnikom će propisati vrstu, visinu, uvjete i način ostvarivanja poticaja",
+   "explanation": "The law tells the minister to set, by pravilnik, the type, amount, conditions and manner of the incentives. For the two \"posebna sredstva\" incentives (new technologies and business processes), the pravilnik sets no amount or conditions. It hands \"uvjete i način\" to the Zavod's Upravno vijeće. This is sub-delegation of a power the law gave to the minister personally, and \"visina\" is not regulated anywhere. The resulting conditions appear only in tender documents, not in NN.",
+   "defence": "The pravilnik defines the type of incentive and the eligible recipients, and leaves only tender-specific details to the Zavod, which manages the funds. Tenders are public.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-13",
+  "bylaw": "2020/145/2804",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/145/2804",
+   "title": "Pravilnik o poticajima pri zapošljavanju osoba s invaliditetom",
+   "id": "2020/145/2804#8",
+   "category": "internal",
+   "bylaw_provision": "čl. 48 st. 3",
+   "bylaw_quote": "kvalificirani certifikat kojim se potvrđuje napredni elektronički potpis, u skladu s odredbama Zakona o elektroničkom potpisu",
+   "law_provision": "Zakon o provedbi Uredbe (EU) br. 910/2014 (NN 2017/62/1430), repealing clause",
+   "law_quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o elektroničkom potpisu (»Narodne novine«, br. 10/02., 80/08. i 30/14.).",
+   "explanation": "When the bylaw was adopted in December 2020, it required e-applicants to have certificates in accordance with the Zakon o elektroničkom potpisu. That law had been repealed in 2017 by the act implementing the eIDAS Regulation. The reference points to a law that no longer existed. FIXED_LATER: Pravilnik NN 110/2025 (2025/110/1576) čl. 22 replaced the reference with \"posebnog propisa\".",
+   "defence": "The reference can be read as pointing to the eIDAS successor regime, and the substantive requirement (a qualified certificate) is unchanged.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-14",
+  "bylaw": "2020/145/2804",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/145/2804",
+   "title": "Pravilnik o poticajima pri zapošljavanju osoba s invaliditetom",
+   "id": "2020/145/2804#9",
+   "category": "internal",
+   "bylaw_provision": "čl. 12 st. 2 t. 2; čl. 41 st. 2-3",
+   "bylaw_quote": "u međugradskom prijevozu ako je obrazovna ustanova u istom mjestu",
+   "law_provision": "n/a – internal error; corrected by Pravilnik o izmjenama i dopunama čl. 7 (NN 2025/110/1576)",
+   "law_quote": "riječ: »međugradskom« zamjenjuje se riječju: »mjesnom«",
+   "explanation": "The bylaw reimbursed \"intercity\" transport where the school (čl. 12) or the place of work (čl. 41) is in the same town. That is self-contradictory, and it mirrors the separate \"međumjesni\" rule for other towns. The intended word was \"mjesni\" (local). FIXED_LATER: corrected by 2025/110/1576 čl. 7 (čl. 12) and čl. 17 (čl. 41).",
+   "defence": "An obvious drafting slip; the Zavod presumably applied local fares.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-15",
+  "bylaw": "2026/4/18",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/4/18",
+   "title": "Pravilnik o provedbi državne potpore za štete na uzgajalištima dagnji",
+   "id": "2026/4/18#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5 st. 4",
+   "bylaw_quote": "Pravila prihvatljivosti i sukladnosti zahtjeva za potporu u okviru Europskog fonda za pomorstvo, ribarstvo i akvakulturu dostupna su na mrežnim stranicama Uprave ribarstva (https://euribarstvo.hr/propisi-smjernice/).",
+   "law_provision": "Zakon o akvakulturi čl. 28 st. 7 (originally st. 6, NN 2017/130/2983, renumbered by 2020/144/2765); Ustav čl. 90 st. 1",
+   "law_quote": "Uvjete, kriterije i način dodjele potpora u akvakulturi iz stavka 1. ovoga članka propisat će ministar pravilnikom.",
+   "explanation": "The law requires the minister to set the conditions and criteria for aquaculture aid in a pravilnik, and Ustav čl. 90 requires rules to be published in NN. Čl. 5 st. 4 instead refers to the detailed rules applying the exclusion conditions (environmental crimes, EMFAF fraud) to a document available only on a ministry website. Those rules decide whether an application is inadmissible and for how long. A binding admissibility condition is therefore set outside NN.",
+   "defence": "The substantive exclusion grounds come from directly applicable EU law (Reg. 2021/1139 art. 11 and Delegated Reg. 2022/2181), and the website document only restates them for the EMFAF context.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-16",
+  "bylaw": "2026/4/18",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/4/18",
+   "title": "Pravilnik o provedbi državne potpore za štete na uzgajalištima dagnji",
+   "id": "2026/4/18#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 8 st. 2-3 (with čl. 10)",
+   "bylaw_quote": "korisnik uz obrazac Zahtjeva za potporu obavezno prilaže dokumentaciju koja je propisana Prilogom Zahtjeva za potporu i njegov je sastavni dio.",
+   "law_provision": "Ustav Republike Hrvatske čl. 90 st. 1 (pročišćeni tekst NN 2010/85/2422); Zakon o akvakulturi čl. 28 st. 7 (NN 2017/130/2983)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«",
+   "explanation": "The application form, and the Prilog listing the mandatory documentation, exist only on the ministry's website (čl. 8 st. 2). The NN text contains only Prilog I, the damage calculation. Under čl. 9-10, missing documentation leads to a request to complete the application and then to rejection. The list of required documents is a binding condition of the procedure, yet it is not published in NN.",
+   "defence": "Application forms are often published only online. The essential conditions (čl. 5) are in the NN text, and the applicant is given a chance to complete the file before rejection.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-20",
+  "bylaw": "2021/36/756",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/36/756",
+   "title": "Pravilnik o izdavanju suglasnosti za imenovanje članova uprave te za stjecanje kvalificiranog odnosno kontrolnog udjela i kriterijima za procjenu primjerenosti članova nadzornog odbora, nositelja ključnih funkcija i višeg rukovodstva",
+   "id": "2021/36/756#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 t. 5; čl. 15 st. 2; čl. 19; čl. 20 st. 1 (SB members); čl. 21 st. 1",
+   "bylaw_quote": "U smislu članka 34. stavka 3., članka 289. stavka 3. Zakona smatra se da član nadzornog odbora značajnog investicijskog društva djeluje neovisno:",
+   "law_provision": "Zakon o tržištu kapitala čl. 34 st. 9 (NN 2018/65/1329; text at the bylaw's date, NN 65/18 and 17/20)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje ovlasti i dužnosti iz stavaka 2. i 5. ovoga članka.",
+   "explanation": "For investment-firm supervisory boards, the only authorisation in ZTK čl. 34 lets Hanfa detail the board's collective \"powers and duties\" in st. 2 and st. 5. It does not cover the member conditions in st. 4 or the independence duty in st. 3. The bylaw nonetheless sets detailed fitness criteria, a 12-year and other per se independence tests, and conflict tests for these board members. By contrast, ZTK does authorise exactly this for the exchange (čl. 289 st. 17, \"pojmove otvorenosti, poštenja i neovisnosti\"), the CCP (čl. 550 st. 9) and the CSD (čl. 570 st. 7), and for management boards (čl. 28 st. 11). The gap later widened. ZID ZTK 2021/83/1515 rewrote čl. 34 without any authorising stavak, the 2022 amending pravilnik (2022/48/614) dropped čl. 34 from its legal basis, and the 2022 and 2025 amendments nonetheless extended these rules to all investment firms.",
+   "defence": "The criteria can be read as interpretation of statutory conditions in čl. 34 st. 4 that bind firms directly, aligned with the EBA/ESMA suitability guidelines that Hanfa follows on a comply-or-explain basis. Čl. 28 st. 11 and čl. 289 st. 17 refer to a single pravilnik. Hanfa's general power to adopt bylaws under the Zakon o Hanfi may also be invoked.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S15-24",
+  "bylaw": "2021/36/756",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/36/756",
+   "title": "Pravilnik o izdavanju suglasnosti za imenovanje članova uprave te za stjecanje kvalificiranog odnosno kontrolnog udjela i kriterijima za procjenu primjerenosti članova nadzornog odbora, nositelja ključnih funkcija i višeg rukovodstva",
+   "id": "2021/36/756#5",
+   "category": "internal",
+   "bylaw_provision": "čl. 28 st. 1; čl. 17 st. 2; čl. 21 st. 1 t. 6; čl. 11 st. 3",
+   "bylaw_quote": "ciljanom strukturom uprave i nadzornog odbora utvrđenu politikom iz članka 31. ovog Pravilnika",
+   "law_provision": "n/a – internal; the suitability policy is in Pravilnik čl. 25 st. 1 (NN 2021/36/756)",
+   "law_quote": "Društvo je dužno usvojiti i primjenjivati politiku za izbor i procjenu ispunjenja uvjeta za članove uprave, članove nadzornog odbora i nositelje ključnih funkcija.",
+   "explanation": "The bylaw contains several cross-reference and copy-paste errors. Čl. 28 st. 1 refers to the policy \"iz članka 31.\", but čl. 31 is the business programme and the policy is in čl. 25. Čl. 17 st. 2 refers to \"stavka 1. točke 1. alineje d) i e)\", but st. 1 has only items a)-e). Čl. 21 st. 1 t. 6 speaks of fees \"od kreditne institucije\" in an investment-firm rule. Čl. 11 st. 3 (the CSD article) speaks of a qualifying holding \"u središnjoj drugoj ugovornoj strani\". FIXED_LATER: čl. 11 was deleted by 2025/155/2337; the other errors remain after the 2022 and 2025 amendments.",
+   "defence": "The intended meaning can be inferred from context.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

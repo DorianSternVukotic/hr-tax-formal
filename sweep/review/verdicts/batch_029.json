@@ -1,0 +1,257 @@
+[
+ {
+  "cid": "C2914cf64",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The amending act quotes '1.000.000,00 kuna' but the base text of čl. 98 st. 1 prints '1,000.000,00' (comma for dot); the instruction cannot be applied as worded, though the intended amount is clear.",
+  "evidence": {
+   "citing_eli": "2022/114/1727",
+   "citing_quote": "U članku 98. stavku 1. riječi: »od 100.000,00 do 1.000.000,00 kuna« zamjenjuju se riječima: »od 13.270,00 do 132.720,00 eura«.",
+   "target_eli": "2021/111/1942",
+   "target_quote": "(1) Novčanom kaznom u iznosu od 100.000,00 do 1,000.000,00 kuna kaznit će se za prekršaj pravna osoba koja:"
+  }
+ },
+ {
+  "cid": "C26f23262",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested quotation marks (single quotes in instruction vs » « in text)",
+  "explanation": "detector: nested quotation marks (single quotes in instruction vs » « in text)"
+ },
+ {
+  "cid": "C6b8049d8",
+  "verdict": "unclear",
+  "artefact_cause": "digitisation: 1993 base text has transcription slips",
+  "explanation": "The quoted '(članak 74. stavak 6., ...)' differs from the cached 1993 text only by a missing dot after 74 (the same line has the OCR slip 'Zaknna'); this is probably a transcription slip, not settled by the cache."
+ },
+ {
+  "cid": "C0ffb0d77",
+  "verdict": "unclear",
+  "artefact_cause": "digitisation: 1993 base text has transcription slips",
+  "explanation": "The instruction quotes '(članak 140.)' while the cached 1993 text reads '(članak 140)' without the dot; likely a digitisation slip in the old text, not settled by the cache."
+ },
+ {
+  "cid": "C24a23bb4",
+  "verdict": "artefact",
+  "artefact_cause": "detector: whitespace-only mismatch (', uključivanjem' vs ',uključivanjem')",
+  "explanation": "detector: whitespace-only mismatch (', uključivanjem' vs ',uključivanjem')"
+ },
+ {
+  "cid": "Cbb09a770",
+  "verdict": "artefact",
+  "artefact_cause": "detector: quoted words end with a full stop that the point text lacks",
+  "explanation": "detector: quoted words end with a full stop that the point text lacks"
+ },
+ {
+  "cid": "Cf53e49eb",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'od 5000 do 15.000 DEM' but the article prints '5.000 do 15.000 DEM'; the quoted words do not occur as worded.",
+  "evidence": {
+   "citing_eli": "2008/117/3374",
+   "citing_quote": "U članku 80. stavku 1. riječi: »u protuvrijednosti domaće valute od 5000 do 15.000 DEM« zamjenjuju se riječima: »u iznosu od 35.000,00 do 350.000,00 kuna«.",
+   "target_eli": "1994/9/157",
+   "target_quote": "novčanom kaznom u protuvrijednosti domaće valute od 5.000 do 15.000 DEM."
+  }
+ },
+ {
+  "cid": "C16d4506d",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'od 1000 do 5000 DEM' but the article prints '1.000 do 5.000 DEM'; the quoted words do not occur as worded.",
+  "evidence": {
+   "citing_eli": "2008/117/3374",
+   "citing_quote": "U članku 81. stavku 1. riječi: »protuvrijednosti domaće valute od 1000 do 5000 DEM« zamjenjuju se riječima: »iznosu od 8.000,00 do 50.000,00 kuna«.",
+   "target_eli": "1994/9/157",
+   "target_quote": "novčanom kaznom u protuvrijednosti domaće valute od 1.000 do 5.000 DEM."
+  }
+ },
+ {
+  "cid": "Ce13629d9",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'br. ... 116/10 i 130/11.)' without the dot after 116/10, whereas the article prints '116/10. i 130/11.)'; a near-miss quote.",
+  "evidence": {
+   "citing_eli": "2014/93/1877",
+   "citing_quote": "te prema članku 20. točki 6. Zakona o sudovima (»Narodne novine«, br. 150/05., 16/07., 113/08., 153/09., 116/10 i 130/11.).«",
+   "target_eli": "2012/112/2421",
+   "target_quote": "prema članku 20. točki 6. Zakona o sudovima (»Narodne novine«, br. 150/05., 16/07., 113/08., 153/09., 116/10. i 130/11.)."
+  }
+ },
+ {
+  "cid": "C9c2eb99b",
+  "verdict": "artefact",
+  "artefact_cause": "detector: whitespace-only mismatch ('1.500, 00' with a space in the text)",
+  "explanation": "detector: whitespace-only mismatch ('1.500, 00' with a space in the text)"
+ },
+ {
+  "cid": "Cebad8fcf",
+  "verdict": "artefact",
+  "artefact_cause": "digitisation: quoted words span hard-wrapped lines of the 1991 text",
+  "explanation": "digitisation: quoted words span hard-wrapped lines of the 1991 text"
+ },
+ {
+  "cid": "C94d06b8f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: whitespace-only mismatch (', upravitelj' vs ',upravitelj')",
+  "explanation": "detector: whitespace-only mismatch (', upravitelj' vs ',upravitelj')"
+ },
+ {
+  "cid": "C70faf89e",
+  "verdict": "artefact",
+  "artefact_cause": "detector: whitespace-only mismatch ('1. – 5.' vs '1.-5.')",
+  "explanation": "detector: whitespace-only mismatch ('1. – 5.' vs '1.-5.')"
+ },
+ {
+  "cid": "C8cd490d0",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "The amending instruction contains a misspelt operative verb 'zamjenuju' and the first replacement text '4. i 5' lacks its final dot; it is still evidently applicable.",
+  "evidence": {
+   "citing_eli": "2012/22/572",
+   "citing_quote": "a riječi: »točke 4.« zamjenuju se riječima: »točke 6.«."
+  }
+ },
+ {
+  "cid": "C41da0024",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'iznos od 10,000.000,00 kuna' (comma as thousands separator) but čl. 132 st. 3 reads 10.000.000,00 kuna; the quoted words do not occur as worded.",
+  "evidence": {
+   "citing_eli": "2022/114/1677",
+   "citing_quote": "U stavku 3. riječi: »iznos od 10,000.000,00 kuna« zamjenjuju se riječima: »iznos od 1.327.228,08 eura«.",
+   "target_eli": "2016/115/2519",
+   "target_quote": "ne prelazi iznos od 10.000.000,00 kuna"
+  }
+ },
+ {
+  "cid": "Ca01c4b82",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'Članka 248.a' with a capital Č, but čl. 252.a reads 'iz članka 248.a' in lower case; a near-miss quote.",
+  "evidence": {
+   "citing_eli": "2013/148/3140",
+   "citing_quote": "U točki 2. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«.",
+   "target_eli": "2012/22/572",
+   "target_quote": "2. obveznik izvješćivanja koji ne podnese izvješće sukladno Uredbi iz članka 248.a ovoga Zakona."
+  }
+ },
+ {
+  "cid": "C7097fc5c",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'Članka 248.a' with a capital Č, but čl. 252.a reads 'iz članka 248.a' in lower case; a near-miss quote.",
+  "evidence": {
+   "citing_eli": "2013/148/3140",
+   "citing_quote": "U točki 2. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«.",
+   "target_eli": "2012/22/572",
+   "target_quote": "2. obveznik izvješćivanja koji ne podnese izvješće sukladno Uredbi iz članka 248.a ovoga Zakona."
+  }
+ },
+ {
+  "cid": "C9b7f8f71",
+  "verdict": "fault",
+  "fault_type": "skipped-label",
+  "severity": "clerical",
+  "explanation": "The act says 'Stavak 3. mijenja se i glasi:' but prints the new text without the paragraph label '(3)', unlike every other inserted paragraph in the act.",
+  "evidence": {
+   "citing_eli": "2018/106/2065",
+   "citing_quote": "»Novčanom kaznom u iznosu od 500,00 do 30.000,00 kuna za prekršaj iz stavka 1. točaka 6., 7., 8., 9., 10., 11., 12., 13. i 14. ovoga članka kaznit će se fizička osoba.«.",
+   "target_eli": "2016/115/2519",
+   "target_quote": "(3) Novčanom kaznom u iznosu od 500,00 do 30.000,00 kuna za prekršaj iz stavka 1. točke 4., 5., 6., 7., 8., 9., 10., 11. i 12. ovoga članka kaznit će se fizička osoba."
+  }
+ },
+ {
+  "cid": "C6451ee73",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "The instruction speaks of 'dosadašnjeg članka 17., koji postaje stavak 18.' within čl. 66, where a stavak (17) is meant; moreover the preceding renumbering 'stavci 3. do 16. postaju 4. do 17.' leaves old stavak 17 unaccounted for.",
+  "evidence": {
+   "citing_eli": "2018/106/2065",
+   "citing_quote": "Iza dosadašnjeg članka 17., koji postaje stavak 18., dodaje se stavak 19. koji glasi:",
+   "target_eli": "2016/115/2519",
+   "target_quote": "(17) Evidencije i isprave o dnevnom gotovinskom prometu"
+  }
+ },
+ {
+  "cid": "Cd6436ab3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted articles 70.a-70.d of NN 136/2025 mis-numbered as a second Članak 18",
+  "explanation": "consolidation: inserted articles 70.a-70.d of NN 136/2025 mis-numbered as a second Članak 18"
+ },
+ {
+  "cid": "Cca7e24e1",
+  "verdict": "artefact",
+  "artefact_cause": "scope: transitional articles of amending acts appended in the pročišćeni tekst",
+  "explanation": "scope: transitional articles of amending acts appended in the pročišćeni tekst"
+ },
+ {
+  "cid": "Cfbdc2c48",
+  "verdict": "artefact",
+  "artefact_cause": "scope: transitional articles of amending acts appended in the pročišćeni tekst",
+  "explanation": "scope: transitional articles of amending acts appended in the pročišćeni tekst"
+ },
+ {
+  "cid": "Ccbce1105",
+  "verdict": "artefact",
+  "artefact_cause": "scope: transitional articles of amending acts appended in the pročišćeni tekst",
+  "explanation": "scope: transitional articles of amending acts appended in the pročišćeni tekst"
+ },
+ {
+  "cid": "C19a31837",
+  "verdict": "artefact",
+  "artefact_cause": "scope: transitional articles of amending acts appended in the pročišćeni tekst",
+  "explanation": "scope: transitional articles of amending acts appended in the pročišćeni tekst"
+ },
+ {
+  "cid": "Ca74c8963",
+  "verdict": "artefact",
+  "artefact_cause": "scope: transitional articles of amending acts appended in the pročišćeni tekst",
+  "explanation": "scope: transitional articles of amending acts appended in the pročišćeni tekst"
+ },
+ {
+  "cid": "C5e001d8e",
+  "verdict": "artefact",
+  "artefact_cause": "scope: transitional articles of amending acts appended in the pročišćeni tekst",
+  "explanation": "scope: transitional articles of amending acts appended in the pročišćeni tekst"
+ },
+ {
+  "cid": "C4a268bad",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amending act's own final article appended as a second Članak 9",
+  "explanation": "consolidation: amending act's own final article appended as a second Članak 9"
+ },
+ {
+  "cid": "C299dab3a",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "The base act prints two articles numbered 41; the second one (lučke pristojbe) comes after Članak 46 and before Članak 48, so it should be Članak 47.",
+  "evidence": {
+   "citing_eli": "1995/108/1777",
+   "citing_quote": "U lukama otvorenim za javni promet plaćaju se lučke pristojbe.",
+   "target_eli": "1995/108/1777",
+   "target_quote": "Ravnatelj predlaže Upravnom vijeću lučke uprave ustroj, potreban broj i sastav stručno-tehničkog osoblja."
+  }
+ },
+ {
+  "cid": "Ce7a4d49d",
+  "verdict": "artefact",
+  "artefact_cause": "scope: transitional articles of amending acts appended in the pročišćeni tekst",
+  "explanation": "scope: transitional articles of amending acts appended in the pročišćeni tekst"
+ },
+ {
+  "cid": "C9578c9a3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amending act's own final article appended as a second Članak 4",
+  "explanation": "consolidation: amending act's own final article appended as a second Članak 4"
+ }
+]

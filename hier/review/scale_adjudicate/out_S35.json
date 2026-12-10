@@ -1,0 +1,30 @@
+[
+ {
+  "key": "S35-04",
+  "bylaw": "2009/91/2302",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "low",
+  "category": "wrong_cross_reference",
+  "bylaw_provision": "uvodna rečenica (legal-basis preamble) of the amending Pravilnik 2017/21/501",
+  "bylaw_quote": "Na temelju članka 40. stavka 12. Zakona o šumskom reprodukcijskom materijalu (»Narodne novine« broj 75/09, 61/11, 56/13, 14/14), ministar poljoprivrede donosi",
+  "law_provision": "Zakon o šumskom reprodukcijskom materijalu (2009/75/1784), čl. 40 st. 12 as inserted by 2011/61/1365 čl. 1; the authorisation became st. 17 by the same article and is now st. 10 after 2019/32/659 čl. 1",
+  "law_quote": "(12) Povjerenstvo iz stavka 10. ovoga članka (u daljnjem tekstu ovoga članka: Povjerenstvo) čine tri člana.",
+  "reason": "The 2009 Pravilnik correctly cited čl. 40 st. 12 of 2009/75/1784, which then read \"Sadržaj i način obavljanja pregleda šumskog reprodukcijskog materijala ... propisuje ministar\". 2011/61/1365 čl. 1 inserted a new st. 12-16 on the appeals Povjerenstvo and states \"Dosadašnji stavak 12. postaje stavak 17.\"; 2013/56/1150 (only st. 14 changed) and 2014/14/285 left this numbering unchanged. So when the 2017 amending Pravilnik (in force 18 March 2017) cited čl. 40 st. 12 \"as amended by 61/11, 56/13, 14/14\", that paragraph only set the size of the appeals Povjerenstvo and authorised nothing, while the intended basis (st. 17, same subject matter and same minister) is unambiguous. A valid authorisation existed, so this is only a wrong cross-reference: low. The bylaw is still in force: no repealing act or replacement was found in the NN index or the cache, the Act has not been replaced, and the mandate continues as čl. 40 st. 10 after 2019/32/659.",
+  "one_line": "The 2017 amendment to this import-inspection rulebook names the wrong paragraph of the law as its legal basis (paragraph 12, which by then only set the size of an appeals board, instead of paragraph 17); the minister did have the power, so this is a citation error, not a lack of authority."
+ },
+ {
+  "key": "S35-05",
+  "bylaw": "2009/91/2302",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "contra_legem (not aligned after law amendment)",
+  "bylaw_provision": "čl. 4 st. 1 podst. 3",
+  "bylaw_quote": "prati li šumski reprodukcijski materijal, koji se uvozi, dokument koji je izdalo nadležno službeno tijelo u državi izvoznici, a kojim se jamči da je šumski reprodukcijski materijal jednakovaljan kao šumski reprodukcijski materijal proizveden na teritoriju Republike Hrvatske",
+  "law_provision": "Zakon o šumskom reprodukcijskom materijalu, čl. 38 st. 3 as substituted by 2013/56/1150 čl. 15 (in force on accession, 1 July 2013, per čl. 25)",
+  "law_quote": "Kad se uvozi šumski reprodukcijski materijal iz stavka 1. ovoga članka mora ga pratiti dokument koji je izdalo nadležno službeno tijelo u državi izvoznici, a kojim se jamči da je šumski reprodukcijski materijal jednakovaljan kao šumski reprodukcijski materijal proizveden na teritoriju Europske unije",
+  "reason": "Podst. 3 copies the 2009 wording of čl. 38 st. 2 of 2009/75/1784. Since 1 July 2013, čl. 38 as substituted by 2013/56/1150 čl. 15 requires the accompanying document to guarantee equivalence with material produced on the territory of the European Union, with equivalence set by the Council of the EU (st. 1-2), and the 2017 amendment (2017/21/501) rewrote only čl. 4 st. 2 and left podst. 3 unchanged, so the bylaw describes the same document differently from the law. Refutation attempts only reduce the weight: the Act's own čl. 37 st. 2 t. 1, never amended, still allows import \"ako je jednakovaljan kao šumski reprodukcijski materijal proizveden na teritoriju Republike Hrvatske\", so the law itself is partly unaligned; and čl. 4 st. 2 deems the listed certificates (\"Dokumentom iz stavka 1. podstavka 3. ovoga članka smatra se\") to be that document, so in practice the inspector checks for those certificates. This is a real but reader-resolvable divergence from the provision that governs this exact document (the law prevails, and Croatian material meets the EU standard): low, confidence argument.",
+  "one_line": "The rulebook still tells border inspectors to check for a foreign certificate showing the material is equivalent to material produced in Croatia, but since EU accession the law requires equivalence with material produced in the EU; this rarely matters in practice because the rulebook also lists which certificates count."
+ }
+]

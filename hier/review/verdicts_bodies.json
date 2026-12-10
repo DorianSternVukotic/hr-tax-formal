@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "BZ001",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2004/30/822",
+  "article": "čl. 3 (adds čl. 2.a, toč. 3)",
+  "quote": "3. Središnji državni ured za upravljanje državnom imovinom,",
+  "fixed_by": "2011/150/3085",
+  "explanation": "Wording added by NN 30/04 to the Zakon o ustrojstvu i djelokrugu ministarstava i državnih upravnih organizacija (NN 199/03). The same act (čl. 1) renamed it »Zakon o ustrojstvu i djelokrugu središnjih tijela državne uprave«. The provisions naming the office (the čl. 2.a point and čl. 17.c) ceased on 31.3.2011 (2010/145/3669 čl. 61 st. 3). The whole law was repealed by 2011/150/3085 čl. 43 (»prestaje važiti Zakon o ustrojstvu i djelokrugu središnjih tijela državne uprave (NN 199/03 ... 77/09)«). So the host law is not in force. The cited abolition 2016/104/2200 concerns a later office of the same name. Catalogue error: slug ...-or-2003 is marked in force because the rename hid the repeal.",
+  "fix_suggestion": "Drop candidate; mark ustrojstvu-i-djelokrugu-ministarstava-i-drzavnih-upravnih-or-2003 as repealed by 2011/150/3085 (čl. 43).",
+  "host_law_repealed_by": "2011/150/3085"
+ },
+ {
+  "id": "BZ002",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2004/30/822",
+  "article": "čl. 18 (adds čl. 17.c)",
+  "quote": "Središnji državni ured za upravljanje državnom imovinom obavlja upravne i stručne poslove koji se odnose na upravljanje nekretninama i pokretninama, te udjelima u trgovačkim društvima u vlasništvu Republike Hrvatske, predlaganje imenovanje članova nadzornih odbora ukoliko to nije određeno posebnim",
+  "fixed_by": "2011/150/3085",
+  "explanation": "Wording added by NN 30/04 to the Zakon o ustrojstvu i djelokrugu ministarstava i državnih upravnih organizacija (NN 199/03). The same act (čl. 1) renamed it »Zakon o ustrojstvu i djelokrugu središnjih tijela državne uprave«. The provisions naming the office (the čl. 2.a point and čl. 17.c) ceased on 31.3.2011 (2010/145/3669 čl. 61 st. 3). The whole law was repealed by 2011/150/3085 čl. 43 (»prestaje važiti Zakon o ustrojstvu i djelokrugu središnjih tijela državne uprave (NN 199/03 ... 77/09)«). So the host law is not in force. The cited abolition 2016/104/2200 concerns a later office of the same name. Catalogue error: slug ...-or-2003 is marked in force because the rename hid the repeal.",
+  "fix_suggestion": "Drop candidate; mark ustrojstvu-i-djelokrugu-ministarstava-i-drzavnih-upravnih-or-2003 as repealed by 2011/150/3085 (čl. 43).",
+  "host_law_repealed_by": "2011/150/3085"
+ },
+ {
+  "id": "BZ003",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2006/71/1704",
+  "article": "čl. 73 st. 1",
+  "quote": "(1) Hrvatska agencija za borbu protiv dopinga u športu (u daljnjem tekstu: Agencija) specijalizirana je ustanova zadužena za praćenje i provođenje međunarodnih konvencija protiv dopinga u športu u Republici Hrvatskoj.",
+  "fixed_by": "2010/124/3209",
+  "explanation": "The act that merged HADA into the Hrvatski zavod za toksikologiju i antidoping (2010/124/3209 čl. 5 st. 1: »... pripaja se Hrvatskom zavodu za toksikologiju«) also deleted this provision (čl. 2: »Naslov ispred članka 73. ... i članak 73. brišu se.«). So the reference never outlived the abolition; our corpus missed the deletion. In addition, 2022/141/2135 čl. 128 repealed the whole Zakon o sportu (NN 71/06 ... 77/20). Catalogue error: sportu-2006 is still marked in force. The repeal clause uses the later title »Zakon o sportu«, the catalogue the original »Zakon o športu«.",
+  "fix_suggestion": "Drop candidate; mark sportu-2006 as repealed by 2022/141/2135 (čl. 128).",
+  "host_law_repealed_by": "2022/141/2135"
+ },
+ {
+  "id": "BZ004",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2006/71/1704",
+  "article": "čl. 91 st. 1",
+  "quote": "Vlada Republike Hrvatske će donijeti Uredbu o osnivanju Hrvatske agencije za borbu protiv dopinga u športu u roku od dva mjeseca od dana stupanja na snagu ovoga Zakona.",
+  "fixed_by": null,
+  "explanation": "A transitional deadline (Prijelazne i završne odredbe): the Government had two months from 2006 to adopt the founding Uredba. It assigns no continuing task and was spent in 2006. The Uredba (NN 18/07) was itself repealed by 2010/124/3209 čl. 6. The whole host law was repealed by 2022/141/2135 čl. 128.",
+  "fix_suggestion": "Drop candidate; mark sportu-2006 as repealed by 2022/141/2135.",
+  "host_law_repealed_by": "2022/141/2135"
+ },
+ {
+  "id": "BZ005",
+  "verdict": "FIXED_LATER",
+  "severity": "low",
+  "eli_source": "2011/57/1261",
+  "article": "čl. 9.b st. 9 (renumbered st. 10 by 2014/147/2753 čl. 2)",
+  "quote": "(9) Zemljište iz stavka 8. ovoga članka koje je u naravi poljoprivredno zemljište ne ulazi u Zemljišni fond Agencije za poljoprivredno zemljište i za otkup predmetnog zemljišta nije potrebna suglasnost spomenute Agencije.",
+  "fixed_by": "2018/106/2057",
+  "explanation": "NN 57/11 introduced this wording into the Zakon o područjima posebne državne skrbi. The Agencija za poljoprivredno zemljište ceased under the Zakon o poljoprivrednom zemljištu (2018/20/402 čl. 105 st. 1), and the Ministarstvo took over its tasks (čl. 106 st. 1). The reference was therefore briefly stale in 2018. It went when 2018/106/2057 čl. 51 st. 1 repealed »svi članci Zakona o područjima posebne državne skrbi ... osim članaka 3., 4., 5. i 6.«; čl. 9.b is not in force today.",
+  "fix_suggestion": "None needed; corpus should apply 2018/106/2057 čl. 51 (only čl. 3-6 remain)."
+ },
+ {
+  "id": "BZ006",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2014/71/1334",
+  "article": "čl. 83 st. 1",
+  "quote": "(1) Za praćenje stanja u zaštiti na radu osniva se Zavod za unapređivanje zaštite na radu (u daljnjem tekstu: Zakon).",
+  "fixed_by": "2018/94/1819",
+  "explanation": "The act that abolished the Zavod (2018/94/1819 čl. 33 st. 1: »Na dan 1. siječnja 2019. Zavod za unapređivanje zaštite na radu prestaje s radom«; under st. 4 the Ministarstvo rada i mirovinskoga sustava takes over) also deleted čl. 83-88 (čl. 24: »Članci 83. – 88. i naslovi iznad njih brišu se.«), effective 1.1.2019 (čl. 38). Only the spent transitional čl. 102 still names the Zavod. The odd »(u daljnjem tekstu: Zakon)« was a print error, corrected by Ispravak 2014/118/2233 (»U članku 83. stavku 1. umjesto riječi: »Zakon« treba stajati riječ: »Zavod«.«). Our corpus kept čl. 83 for two reasons: it ignored the deferred entry into force of 2018/94/1819 čl. 24, and it does not apply ispravci.",
+  "fix_suggestion": "Drop candidate; corpus must apply deferred provisions (»osim odredaba članka 5., 23. i 24. ... 1. siječnja 2019.«) and the 2014 Ispravak."
+ },
+ {
+  "id": "BZ007",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2018/20/402",
+  "article": "čl. 105 st. 2",
+  "quote": "(2) S danom prestanka rada Agencije prestaje važiti Uredba o osnivanju Agencije za poljoprivredno zemljište (»Narodne novine«, br. 39/09., 33/10., 109/11., 66/13., 141/13. i 93/15.).",
+  "fixed_by": null,
+  "explanation": "Čl. 105 is the abolition clause itself, in the PRIJELAZNE I ZAVRŠNE ODREDBE of the Zakon o poljoprivrednom zemljištu. St. 1: the Agencija »prestaje s radom s upisom brisanja u registar Trgovačkog suda«; under čl. 106 the Ministarstvo and the Hrvatski centar za poljoprivredu, hranu i selo take over. St. 2 repeals the founding Uredba and gives the Agencija no task: a handover provision, not an operative reference.",
+  "fix_suggestion": "Drop candidate (transitional/handover provision)."
+ },
+ {
+  "id": "BZ008",
+  "verdict": "CONFIRMED",
+  "severity": "low",
+  "eli_source": "2018/29/584",
+  "article": "čl. 10 st. 9",
+  "quote": "(9) Administrativne poslove za Povjerenstvo iz stavka 1. ovoga članka obavljaju, sukladno djelokrugu utvrđenom ovim Zakonom, središnje tijelo državne uprave nadležno za gospodarstvo ili Agencija za investicije i konkurentnost, a u suradnji sa središnjim tijelima državne uprave za koja je utvrđeno da",
+  "fixed_by": null,
+  "explanation": "The Agencija za investicije i konkurentnost ceased on 1.1.2019 (2018/115/2242 čl. 2), and its tasks passed to the ministry for the economy (čl. 3: »ministarstvo nadležno za poslove gospodarstva preuzima poslove Agencije«). The companion amendment 2018/114/2216, also in force 1.1.2019 and the last amendment of this law in the NN index, removed the Agency from the law. But its čl. 3 deletes »ili Agenciji za investicije i konkurentnost, a« (dative), while čl. 10 st. 9 reads »ili Agencija za investicije i konkurentnost, a« (nominative). The instruction does not match the text, so on a literal reading the abolished Agency still does the Commission's administrative work. The intent and the general transfer clause make this resolvable, hence low.",
+  "fix_suggestion": "Correct čl. 10 st. 9 by deleting »ili Agencija za investicije i konkurentnost, a«; consolidations should apply 2018/114/2216 čl. 3 by intent."
+ },
+ {
+  "id": "BZ009",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "1993/116/2267",
+  "article": "čl. 101",
+  "quote": "Zakon o financiranju javnih potreba (\"Narodne novine\", br. 58/90.), osim u dijelu što se odnosi na proračun Republike, Uredba o privremenom financiranju jedinica lokalne samouprave i uprave (\"Narodne novine\", br. 22/93., 42/93. i 100/93.) i Uredba o financiranju jedinica lokalne samouprave i uprave",
+  "fixed_by": null,
+  "explanation": "The clause expressly keeps the law »u dijelu što se odnosi na proračun Republike«; the detector missed the »osim« exception. No later act in the cache expressly repeals that remainder (the Zakon o proračunu 1994/92/1571 does not name it). The budget part is therefore formally unrepealed, though superseded in substance.",
+  "fix_suggestion": "Drop as whole-law repeal; record partial repeal from 1.1.1994 and flag the remainder as obsolete (superseded by later budget laws) for manual review.",
+  "slug": "financiranju-javnih-potreba-1990"
+ },
+ {
+  "id": "BZ010",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1996/48/918",
+  "article": "čl. 73",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o inozemnim poslovima (\"Narodne novine\", br. 53/91.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the Zakon o vanjskim poslovima; the citation (NN 53/91) matches the catalogued base 1991/53/1276.",
+  "fix_suggestion": "Mark inozemnim-poslovima-1991 as not in force (repealed by 1996/48/918).",
+  "repealed_by": [
+   "1996/48/918"
+  ],
+  "slug": "inozemnim-poslovima-1991"
+ },
+ {
+  "id": "BZ011",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1992/22/489",
+  "article": "čl. 60",
+  "quote": "Na dan stupanja na snagu ovoga zakona prestaje važiti Zakon o izboru i opozivu odbornika i zastupnika (\"Narodne novine\", br. 7/90.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the 1992 Zakon o izborima zastupnika u Sabor; citation NN 7/90 matches base 1990/7/73.",
+  "fix_suggestion": "Mark izboru-i-opozivu-odbornika-i-zastupnika-1990 as not in force (repealed by 1992/22/489).",
+  "repealed_by": [
+   "1992/22/489"
+  ],
+  "slug": "izboru-i-opozivu-odbornika-i-zastupnika-1990"
+ },
+ {
+  "id": "BZ012",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1990/59/1161",
+  "article": "čl. 12",
+  "quote": "Danom stupanja na snagu ovoga zakona prestaje važiti Zakon o Matici iseljenika Hrvatske (\"Narodne novine\", br. 13/90).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the Zakon o Hrvatskoj matici iseljenika; citation NN 13/90 matches base 1990/13/167.",
+  "fix_suggestion": "Mark matici-iseljenika-hrvatske-1990 as not in force (repealed by 1990/59/1161).",
+  "repealed_by": [
+   "1990/59/1161"
+  ],
+  "slug": "matici-iseljenika-hrvatske-1990"
+ },
+ {
+  "id": "BZ013",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1993/109/2109",
+  "article": "čl. 120",
+  "quote": "Od dana primjene ovoga Zakona prestaje važiti Zakon o neposrednim porezima (\"Narodne novine\", br. 19/90., 28/90., 14/91., 73/91. i 25/93.) i Uredba o izmjeni i dopuni Zakona o neposrednim porezima (\"Narodne novine\", br. 59/93.), te se stavlja izvan snage točka 19. Uredbe o nastavljanju važenja",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the 1993 Zakon o porezu na dohodak, effective when that law began to apply on 1.1.1994 (čl. 121).",
+  "fix_suggestion": "Mark neposrednim-porezima-1990 as not in force (repealed by 1993/109/2109).",
+  "repealed_by": [
+   "1993/109/2109"
+  ],
+  "effective": "1994-01-01",
+  "slug": "neposrednim-porezima-1990"
+ },
+ {
+  "id": "BZ014",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1999/29/582",
+  "article": "čl. 57",
+  "quote": "Danom primjene ovoga Zakona prestaje važiti Zakon o novčanim poticajima i naknadama u poljoprivredi i ribarstvu (\"Narodne novine\", br. 29/94., 9/95., 108/95. i 46/97. - pročišćeni tekst, 142/97., 47/98., 86/98.).",
+  "fixed_by": null,
+  "explanation": "1995/9/126 čl. 1 renamed the 1994 law (naziv »... u poljoprivredi i ribarstu« [sic]). The 1999 law repeals it whole under the new name, citing NN 29/94 = base 1994/29/508. Effective when the 1999 law began to apply (30 days after entry into force, čl. 58).",
+  "fix_suggestion": "Mark novcanim-poticajima-i-naknadama-u-poljoprivredi-1994 as not in force (repealed by 1999/29/582).",
+  "repealed_by": [
+   "1999/29/582"
+  ],
+  "slug": "novcanim-poticajima-i-naknadama-u-poljoprivredi-1994"
+ },
+ {
+  "id": "BZ015",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2006/85/2015",
+  "article": "čl. 149",
+  "quote": "a taj Zakon prestaje važiti na dan isteka roka od godinu dana od dana stupanja na snagu ovoga Zakona kao i Zakon o oslobađanju od plaćanja dijela troškova zdravstvene zaštite (»Narodne novine«, br. 32/02. i 30/04.).",
+  "fixed_by": null,
+  "explanation": "The clause the detector pasted is about the Zakon o zdravstvenom osiguranju. Its tail, however, also repeals the Zakon o oslobađanju od plaćanja dijela troškova zdravstvene zaštite (NN 32/02 i 30/04) as a whole. Whether it ceased on entry into force of the 2006 law or one year later, it is not in force.",
+  "fix_suggestion": "Mark oslobadanju-od-placanja-dijela-troskova-zdravstvene-zastite-2002 as not in force (repealed by 2006/85/2015).",
+  "repealed_by": [
+   "2006/85/2015"
+  ],
+  "slug": "oslobadanju-od-placanja-dijela-troskova-zdravstvene-zastite-2002"
+ },
+ {
+  "id": "BZ016",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1998/101/1396",
+  "article": "čl. 9",
+  "quote": "Na dan 1. siječnja 1999. prestaje važiti Zakon o osnivanju javnog hrvatskog poštanskog i telekomunikacijskog poduzeća (\"Narodne novine\", br. 42/90., 61/91. i 109/93.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal on a fixed date (1.1.1999); citation NN 42/90 matches base.",
+  "fix_suggestion": "Mark osnivanju-javnog-hrvatskog-postanskog-i-telekomunikacijskog-1990 as not in force (repealed by 1998/101/1396).",
+  "repealed_by": [
+   "1998/101/1396"
+  ],
+  "effective": "1999-01-01",
+  "slug": "osnivanju-javnog-hrvatskog-postanskog-i-telekomunikacijskog-1990"
+ },
+ {
+  "id": "BZ017",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1995/47/941",
+  "article": "čl. 34",
+  "quote": "Danom početka primjene Zakona o porezu na dodanu vrijednost prestaje važiti Zakon o porezu na promet proizvoda i usluga (\"Narodne novine\", br. 95/94 i 34/95.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal from the date the VAT law began to apply; citation NN 95/94 matches base 1994/95/1636.",
+  "fix_suggestion": "Mark porezu-na-promet-proizvoda-i-usluga-1994 as not in force (repealed by 1995/47/941).",
+  "repealed_by": [
+   "1995/47/941"
+  ],
+  "slug": "porezu-na-promet-proizvoda-i-usluga-1994"
+ },
+ {
+  "id": "BZ018",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1996/108/2090",
+  "article": "čl. 77 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o pravima hrvatskih branitelja iz Domovinskog rata (\"Narodne novine\", br. 2/94., 52/94. i 36/95.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the 1996 Zakon o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji; citation NN 2/94 matches base 1994/2/11.",
+  "fix_suggestion": "Mark pravima-hrvatskih-branitelja-iz-domovinskog-rata-1994 as not in force (repealed by 1996/108/2090).",
+  "repealed_by": [
+   "1996/108/2090"
+  ],
+  "slug": "pravima-hrvatskih-branitelja-iz-domovinskog-rata-1994"
+ },
+ {
+  "id": "BZ019",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1993/116/2267",
+  "article": "čl. 101",
+  "quote": "Danom početka primjene ovoga Zakona prestaje važiti Zakon o komunalnim taksama (\"Narodne novine\", br. 11/73., 13/88. i 16/90.) i Zakon o pripadnosti javnih prihoda Republici Hrvatskoj i jedinicama lokalne samouprave i stopama republičkih poreza (\"Narodne novine\", br. 73/91, 18/92. i 43/93.), Zakon o",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal: the »osim« exception in the same sentence applies only to the Zakon o financiranju javnih potreba. Effective 1.1.1994 (čl. 102). Citation NN 73/91 matches base 1991/73/1879.",
+  "fix_suggestion": "Mark pripadnosti-javnih-prihoda-republici-hrvatskoj-i-jedinicama-1991 as not in force (repealed by 1993/116/2267).",
+  "repealed_by": [
+   "1993/116/2267"
+  ],
+  "effective": "1994-01-01",
+  "slug": "pripadnosti-javnih-prihoda-republici-hrvatskoj-i-jedinicama-1991"
+ },
+ {
+  "id": "BZ020",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1990/47/885",
+  "article": "čl. 73",
+  "quote": "Danom stupanja na snagu ovoga zakona prestaje važiti Zakon o privremenom uređenju organizacije upravljanja u Republičkoj samoupravnoj interesnoj zajednici usmjerenog obrazovanja Socijalističke Republike Hrvatske (\"Narodne novine\", broj 28/90).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the 1990 amendment of the Zakon o usmjerenom obrazovanju; citation NN 28/90 matches base 1990/28/535.",
+  "fix_suggestion": "Mark privremenom-uredenju-organizacije-upravljanja-u-republickoj-1990 as not in force (repealed by 1990/47/885).",
+  "repealed_by": [
+   "1990/47/885"
+  ],
+  "slug": "privremenom-uredenju-organizacije-upravljanja-u-republickoj-1990"
+ },
+ {
+  "id": "BZ021",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1997/73/1255",
+  "article": "čl. 218",
+  "quote": "Danom početka primjene ovoga Zakona prestaju važiti Zakon o socijalnoj zaštiti (\"Narodne novine\", br. 10/91. - pročišćeni tekst, br. 19/91. i 26/93.) i članak 2. stavak 2. i 3. članci 6., 7. i 9. Zakona o formiranju i korištenju sredstava solidarnosti za osiguravanje zaštite životnog standarda",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the 1997 Zakon o socijalnoj skrbi; the citation »10/91. - pročišćeni tekst« matches the catalogued base (pročišćeni tekst 1991/10/314).",
+  "fix_suggestion": "Mark socijalnoj-zastiti-procisceni-tekst-1991 as not in force (repealed by 1997/73/1255).",
+  "repealed_by": [
+   "1997/73/1255"
+  ],
+  "slug": "socijalnoj-zastiti-procisceni-tekst-1991"
+ },
+ {
+  "id": "BZ022",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1998/68/812",
+  "article": "čl. 85",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaje važiti Zakon o šumskom sjemenu i šumskom sadnom materijalu (\"Narodne novine\", br. 11/90., 28/92., 26/93. i 29/94.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the Zakon o šumskom sjemenu i šumskim sadnicama; citation NN 11/90 matches base.",
+  "fix_suggestion": "Mark sumskom-sjemenu-i-sumskom-sadnom-materijalu-1990 as not in force (repealed by 1998/68/812).",
+  "repealed_by": [
+   "1998/68/812"
+  ],
+  "slug": "sumskom-sjemenu-i-sumskom-sadnom-materijalu-1990"
+ },
+ {
+  "id": "BZ023",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1995/50/1021",
+  "article": "čl. 18",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaje važiti Zakon o upravljanju ustanovama u kulturi i zaštiti spomenika kulture (\"Narodne novine\", br. 96/93.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the 1995 Zakon o upravljanju ustanovama u kulturi; citation NN 96/93 matches base 1993/96/1880.",
+  "fix_suggestion": "Mark upravljanju-ustanovama-u-kulturi-i-zastiti-spomenika-kulture-1993 as not in force (repealed by 1995/50/1021).",
+  "repealed_by": [
+   "1995/50/1021"
+  ],
+  "slug": "upravljanju-ustanovama-u-kulturi-i-zastiti-spomenika-kulture-1993"
+ },
+ {
+  "id": "BZ024",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2012/144/3070",
+  "article": "čl. 56",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o uzimanju i presađivanju dijelova ljudskog tijela u svrhu liječenja (»Narodne novine«, br. 177/04. i 45/09.) u dijelu koji se odnosi na tkiva i stanice.",
+  "fixed_by": null,
+  "explanation": "The flagged clause repeals the law only »u dijelu koji se odnosi na tkiva i stanice«. The companion Zakon o presađivanju ljudskih organa u svrhu liječenja, published in the same issue, repeals it »u dijelu koji se odnosi na organe« (2012/144/3071 čl. 39). The 2004 law covers only organs and tissues, cells included (čl. 1), so the two clauses together repeal it entirely. Both laws entered into force eight days after publication.",
+  "fix_suggestion": "Mark uzimanju-i-presadivanju-dijelova-ljudskog-tijela-u-svrhu-lij-2004 as not in force (repealed by 2012/144/3070, 2012/144/3071).",
+  "repealed_by": [
+   "2012/144/3070",
+   "2012/144/3071"
+  ],
+  "slug": "uzimanju-i-presadivanju-dijelova-ljudskog-tijela-u-svrhu-lij-2004"
+ },
+ {
+  "id": "BZ025",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1997/70/1211",
+  "article": "čl. 153",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o zdravstvenoj zaštiti životinja i veterinarskoj djelatnosti (\"Narodne novine\", br. 52/91., 64/91., 26/93. i 29/94.) i članak 4. Zakona o određivanju poslova iz samoupravnog djelokruga jedinica lokalne samouprave i uprave (\"Narodne novine\",",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the 1997 Zakon o veterinarstvu; citation NN 52/91 matches base 1991/52/1245.",
+  "fix_suggestion": "Mark zdravstvenoj-zastiti-zivotinja-i-veterinarskoj-djelatnosti-1991 as not in force (repealed by 1997/70/1211).",
+  "repealed_by": [
+   "1997/70/1211"
+  ],
+  "slug": "zdravstvenoj-zastiti-zivotinja-i-veterinarskoj-djelatnosti-1991"
+ },
+ {
+  "id": "BZ026",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2025/156/2346",
+  "article": "čl. 66 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaju važiti članak 1.a stavak 1. točke 5. i 9., članak 9. stavci 1. do 18. i stavci 22. i 23., članak 9.c, članak 10., članak 10.a, članak 11., članak11.a, članak 12., članak 12.a, članak 13., članak 13.a, članak 14., članak 14.a, članak 14.b, članak 15.,",
+  "fixed_by": null,
+  "explanation": "Partial: repeals only the listed provisions (čl. 1.a st. 1 toč. 5 i 9, čl. 9 st. 1-18, 22, 23, čl. 9.c-15, 75 st. 5, 112 st. 1 toč. 9, 113 st. 1 toč. 1). St. 2 repeals further toll provisions from 1.3.2027. The Zakon o cestama otherwise stays in force.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "cestama-2011"
+ },
+ {
+  "id": "BZ027",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2023/156/2383",
+  "article": "čl. 45 st. 3",
+  "quote": "(3) Danom stupanja na snagu ovoga Zakona prestaje važiti članak 12. Zakona o doplatku za djecu (»Narodne novine«, br. 94/01., 138/06., 107/07., 37/08. − Odluka Ustavnog suda Republike Hrvatske, 61/11., 112/12., 82/15. i 58/18.), članak 10. stavak 5., članak 21. stavak 1. u dijelu koji se odnosi na",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 12, čl. 10 st. 5, čl. 22 and parts of čl. 21 st. 1 and 30.a of the Zakon o doplatku za djecu.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "doplatku-za-djecu-2001"
+ },
+ {
+  "id": "BZ028",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2026/27/304",
+  "article": "čl. 32 st. 2",
+  "quote": "(2) Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članaka 25., 38., 39., članaka 61. do 63., članaka 73. do 83., članka 98. stavka 1. točaka 33. i 92. do 95. Zakona o elektroničkim medijima (»Narodne novine«, br. 111/21. i 114/22.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 25, 38, 39, 61-63, 73-83 and čl. 98 st. 1 toč. 33 and 92-95 of the Zakon o elektroničkim medijima.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "elektronickim-medijima-2021"
+ },
+ {
+  "id": "BZ029",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2025/67/857",
+  "article": "čl. 25 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaju važiti članci 16., 17., 18. i 21. Zakona o elektroničkoj trgovini (»Narodne novine«, br. 173/03., 67/08., 36/09., 130/11., 30/14. i 32/19.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 16, 17, 18 and 21 of the Zakon o elektroničkoj trgovini.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "elektronickoj-trgovini-2003"
+ },
+ {
+  "id": "BZ030",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2018/68/1397",
+  "article": "čl. 11",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti članak 17. stavak 3. i članak 18. stavak 6. Zakona o energiji (»Narodne novine«, br. 120/12., 14/14. i 102/15.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 17 st. 3 and čl. 18 st. 6 of the Zakon o energiji.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "energiji-2012"
+ },
+ {
+  "id": "BZ031",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2017/127/2874",
+  "article": "čl. 14 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o financiranju jedinica lokalne i područne (regionalne) samouprave (»Narodne novine«, br. 117/93., 69/97., 33/00., 73/00., 127/00., 59/01., 107/01., 117/01., 150/02., 147/03., 132/06., 26/07. – Odluka Ustavnog suda Republike Hrvatske,",
+  "fixed_by": null,
+  "explanation": "The flagged clause (1997/69/1190 čl. 28 st. 3) is partial: it covers only the tax provisions on inheritance and gifts. The law is still not in force. Under its later title »Zakon o financiranju jedinica lokalne i područne (regionalne) samouprave« (NN 117/93. ... 115/16.) the 2017 law repealed it whole, in force 1.1.2018 (čl. 17). The catalogue error comes from the rename; the 2017 successor is catalogued separately.",
+  "fix_suggestion": "Mark financiranju-jedinica-lokalne-samouprave-i-uprave-1993-2 as not in force (repealed by 2017/127/2874).",
+  "repealed_by": [
+   "2017/127/2874"
+  ],
+  "effective": "2018-01-01",
+  "slug": "financiranju-jedinica-lokalne-samouprave-i-uprave-1993-2"
+ },
+ {
+  "id": "BZ032",
+  "verdict": "UNSURE",
+  "severity": null,
+  "eli_source": "2017/69/1604",
+  "article": "čl. 22",
+  "quote": "Na dan stupanja na snagu ovoga Zakona prestaju važiti sve odredbe Zakona o hrani za posebne prehrambene potrebe (»Narodne novine«, br. 39/13.), osim članaka 1., 11. i 14. koji se odnose na provedbu Uredbe Komisije (EZ) br. 953/2009 od 13. listopada 2009. o tvarima koje se u posebne prehrambene svrhe",
+  "fixed_by": null,
+  "explanation": "A two-stage repeal. All provisions except čl. 1, 11 and 14 ceased in 2017. Those three (on Reg. 953/2009 and 1243/2008) cease »danom stupanja na snagu delegiranih akata iz članka 11. stavka 1. Uredbe (EU) br. 609/2013«. Delegated acts under that article exist (infant formula, FSMP, total diet replacement), so the law is very probably wholly spent. But the date depends on which EU acts count, and NN alone cannot fix it.",
+  "fix_suggestion": "Treat as conditionally lapsed: confirm the EU delegated acts' entry into force, then mark not in force (2017/69/1604).",
+  "slug": "hrani-za-posebne-prehrambene-potrebe-2013"
+ },
+ {
+  "id": "BZ033",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2003/173/2498",
+  "article": "čl. 60",
+  "quote": "Danom početka primjene ovoga Zakona prestaju važiti odredbe Zakona o industrijskom obličju (»Narodne novine«, broj 78/99. i 127/99.), osim odredbe o zastupanju iz članka 57. navedenoga Zakona, koja se primjenjuje do donošenja posebnog zakona.",
+  "fixed_by": null,
+  "explanation": "The flagged clause repeals everything from 1.1.2004 except the representation rule in čl. 57, kept »do donošenja posebnog zakona«. That special law, the Zakon o zastupanju u području prava industrijskog vlasništva, applied from 1.8.2005 and repealed the saving: 2005/54/1033 čl. 23 (»prestaju važiti odredbe ... članka 60. Zakona o industrijskom dizajnu ... u dijelu koji se odnosi na zastupanje«). No part of the 1999 law has been in force since 1.8.2005.",
+  "fix_suggestion": "Mark industrijskom-oblicju-1999 as not in force (repealed by 2003/173/2498, 2005/54/1033).",
+  "repealed_by": [
+   "2003/173/2498",
+   "2005/54/1033"
+  ],
+  "effective": "2005-08-01",
+  "slug": "industrijskom-oblicju-1999"
+ },
+ {
+  "id": "BZ034",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2006/44/1081",
+  "article": "čl. 27 st. 2",
+  "quote": "Na dan stupanja na snagu ovoga Zakona prestaje važiti odredba članka 21. stavka 1. Zakona o izboru predsjednika Republike Hrvatske (»Narodne novine«, br. 22/92., 71/97. i 69/04.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 21 st. 1 of the Zakon o izboru predsjednika Republike Hrvatske, which remains in force.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "izboru-predsjednika-republike-hrvatske-1992"
+ },
+ {
+  "id": "BZ035",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2005/35/707",
+  "article": "čl. 1164 st. 2",
+  "quote": "(2) Početkom primjene odredaba članka 26. stavka 1. – 3. i članka 29. stavka 2. – 6. i stavka 8. ovoga Zakona prestaju važiti odredbe članka 1., 2., 4., 5., 6., 7., 8., 9. stavka 1. točke 1. i članka 10. Zakona o kamatama (»Narodne novine«, br. 94/04.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 1, 2, 4-8, 9 st. 1 toč. 1 and 10 of the Zakon o kamatama. This clause leaves the rest standing, and no later repeal was found.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "kamatama-2004"
+ },
+ {
+  "id": "BZ036",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2022/80/1169",
+  "article": "čl. 48",
+  "quote": "Stupanjem na snagu članaka 32. i 33. ovoga Zakona prestaju važiti članci 409. i 411. Zakona o kaznenom postupku (»Narodne novine«, br. 152/08., 76/09., 80/11., 121/11. ‒ pročišćeni tekst, 91/12. ‒ Odluka Ustavnog suda Republike Hrvatske, 143/12., 56/13., 145/13., 152/14., 70/17. i 126/19.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 409 and 411 of the ZKP.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "kaznenom-postupku-2008"
+ },
+ {
+  "id": "BZ037",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2026/69/830",
+  "article": "čl. 30 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaje važiti članak 8. stavak 1. točka 21. Zakona o koncesijama (»Narodne novine«, br. 69/17. i 107/20.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 8 st. 1 toč. 21 of the Zakon o koncesijama (st. 2 repeals the old Zakon o slobodnim zonama).",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "koncesijama-2017"
+ },
+ {
+  "id": "BZ038",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2003/109/1437",
+  "article": "čl. 117",
+  "quote": "Danom početka primjene ovoga Zakona prestaju važiti odredbe Zakona o kretanju i boravku stranaca (»Narodne novine«, br. 53/91., 22/92., 26/93. i 29/94.) osim odredbi članka 22. i 59., u dijelu koji se odnosi na status izbjeglice, članka 31.do 38., 43., 48., članka 72. stavak 1. i članka 73., Zakon o",
+  "fixed_by": null,
+  "explanation": "The flagged clause repeals everything from 1.1.2004 except the refugee-status parts of čl. 22 and 59, and čl. 31-38, 43, 48, 72 st. 1 and 73. The Zakon o azilu, in force 1.7.2004 (čl. 73), repeals exactly those: 2003/103/1363 čl. 72 (»prestaju važiti odredbe članaka 22. i 59. u dijelu koji se odnosi na status izbjeglice, članak 31., ... 48., 72. stavak 1. i članak 73.«). Nothing of the law has been in force since 1.7.2004.",
+  "fix_suggestion": "Mark kretanju-i-boravku-stranaca-1991 as not in force (repealed by 2003/109/1437, 2003/103/1363).",
+  "repealed_by": [
+   "2003/109/1437",
+   "2003/103/1363"
+  ],
+  "effective": "2004-07-01",
+  "slug": "kretanju-i-boravku-stranaca-1991"
+ },
+ {
+  "id": "BZ039",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2007/71/2181",
+  "article": "čl. 147",
+  "quote": "a taj Zakon prestaje važiti na dan isteka roka od godinu dana od dana stupanja na snagu ovoga Zakona.",
+  "fixed_by": null,
+  "explanation": "The detector flagged this as partial, but the clause ends »a taj Zakon prestaje važiti na dan isteka roka od godinu dana od dana stupanja na snagu ovoga Zakona«. The 2007 Zakon o lijekovima entered into force on 1.10.2007 (čl. 148), so the whole old law ceased on 1.10.2008.",
+  "fix_suggestion": "Mark lijekovima-i-medicinskim-proizvodima-2003 as not in force (repealed by 2007/71/2181).",
+  "repealed_by": [
+   "2007/71/2181"
+  ],
+  "effective": "2008-10-01",
+  "slug": "lijekovima-i-medicinskim-proizvodima-2003"
+ },
+ {
+  "id": "BZ040",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2026/27/304",
+  "article": "čl. 32 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članaka 12., 32., 34., 36. i 37., članka 38. stavka 4., članka 59. stavka 1. točaka 6. do 11. i članka 61. stavka 1. točaka 1. do 3. Zakona o medijima (»Narodne novine«, br. 59/04., 84/11., 81/13. i 114/22.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 12, 32, 34, 36, 37, 38 st. 4, 59 st. 1 toč. 6-11 and 61 st. 1 toč. 1-3 of the Zakon o medijima.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "medijima-2004"
+ },
+ {
+  "id": "BZ041",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1999/76/1360",
+  "article": "čl. 80 st. 2",
+  "quote": "(2) Na dan primjene odredaba članka 14. do 18. ovoga Zakona prestaje važiti Zakon o nadzoru kakvoće određenih proizvoda pri uvozu i izvozu (\"Narodne novine\", br. 21/95.).",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal. The »članka 14. do 18.« that triggered the partial flag are the repealing act's own provisions. Effective when those provisions began to apply: 90 days after the Zakon o Državnom inspektoratu entered into force (čl. 81), i.e. in autumn 1999.",
+  "fix_suggestion": "Mark nadzoru-kakvoce-odredenih-proizvoda-pri-uvozu-i-izvozu-1995 as not in force (repealed by 1999/76/1360).",
+  "repealed_by": [
+   "1999/76/1360"
+  ],
+  "slug": "nadzoru-kakvoce-odredenih-proizvoda-pri-uvozu-i-izvozu-1995"
+ },
+ {
+  "id": "BZ042",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2006/22/527",
+  "article": "čl. 20 st. 1",
+  "quote": "(1) Stupanjem na snagu ovoga Zakona prestaje važiti odredba članka 52. stavka 4. Zakona o najmu stanova (»Narodne novine«, br . 91/96., 48/98. – Odluka USRH i 66/98.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 52 st. 4. Glava XIII also ceased on 1.1.2025 under 2024/36/566 čl. 58 st. 1, which is still partial. The Zakon o najmu stanova remains in force.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "najmu-stanova-1996"
+ },
+ {
+  "id": "BZ043",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2020/47/947",
+  "article": "čl. 35",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članka 544. do članka 550. Obiteljskog zakona (»Narodne novine«, br. 103/15. i 98/19.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 544-550 of the Obiteljski zakon.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "obiteljski-zakon-2015"
+ },
+ {
+  "id": "BZ044",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2003/163/2339",
+  "article": "čl. 21 st. 4",
+  "quote": "(4) Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članka 2. - 10. Zakona o obvezama i pravima državnih dužnosnika (»Narodne novine«, br. 101/98., 135/98., 105/99., 25/00., 73/00., 30/01., 59/01., 114/01. i 153/02.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 2-10. The Zakon o obvezama i pravima državnih dužnosnika remains in force and was amended many times after 2003 (e.g. 2019/66/1291).",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "obvezama-i-pravima-drzavnih-duznosnika-1998"
+ },
+ {
+  "id": "BZ045",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2011/125/2501",
+  "article": "čl. 9",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaje važiti članak 174. Zakona o obveznim odnosima (»Narodne novine«, br. 35/05. i 41/08.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 174 of the ZOO.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "obveznim-odnosima-2005"
+ },
+ {
+  "id": "BZ046",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1994/76/1300",
+  "article": "čl. 38",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članka 120. do 193. Zakona o općenarodnoj obrani (\"Narodne novine\". br. 4/91.).",
+  "fixed_by": null,
+  "explanation": "The flagged clause repeals only čl. 120-193, but those were all that was left. The Zakon o obrani (1991/49/1230 čl. 201) had already repealed the law »osim odredbi članaka 120. do 193. Zakona o općenarodnoj obrani - pročišćeni tekst (NN 4/91)«. Together the two clauses repeal the whole law; the repeal was complete when the 1994 act entered into force, 8 days after publication in NN 76/94.",
+  "fix_suggestion": "Mark opcenarodnoj-obrani-procisceni-tekst-1991 as not in force (repealed by 1991/49/1230, 1994/76/1300).",
+  "repealed_by": [
+   "1991/49/1230",
+   "1994/76/1300"
+  ],
+  "slug": "opcenarodnoj-obrani-procisceni-tekst-1991"
+ },
+ {
+  "id": "BZ047",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "1995/108/1780",
+  "article": "čl. 18 (inserting čl. 18a into the HBOR law)",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaju važiti odredbe Zakona o osiguranju izvoznih poslova od nekomercijalnih rizika (\"Narodne novine\", br. 53/94.), Odluka o osnivanju Hrvatskog ureda za osiguranje izvoznih poslova (\"Narodne novine\", br. 8/95.) i Rješenja o imenovanju članova Upravnog odbora",
+  "fixed_by": null,
+  "explanation": "Repeals »odredbe Zakona« with no exception, i.e. the whole law (NN 53/94 = base 1994/53/953), together with the decision founding its office. The detector read »odredbe« as partial. The drafting is odd: the clause sits in a new čl. 18a inserted into the HBOR law. The effect is still a whole-law repeal when the amendment entered into force (danom objave, NN 108/95).",
+  "fix_suggestion": "Mark osiguranju-izvoznih-poslova-od-nekomercijalnih-rizika-1994 as not in force (repealed by 1995/108/1780).",
+  "repealed_by": [
+   "1995/108/1780"
+  ],
+  "slug": "osiguranju-izvoznih-poslova-od-nekomercijalnih-rizika-1994"
+ },
+ {
+  "id": "BZ048",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2003/173/2494",
+  "article": "čl. 116",
+  "quote": "Danom početka primjene ovoga Zakona prestaju važiti odredbe Zakona o patentima (»Narodne novine«, br. 78/99. i 32/02.), izuzev odredbe članka 95. u dijelu koji se odnosi na zastupanje, koja se primjenjuje do donošenja posebnog zakona.",
+  "fixed_by": null,
+  "explanation": "The flagged clause repeals everything from 1.1.2004 except the representation part of čl. 95, kept »do donošenja posebnog zakona«. That special law (Zakon o zastupanju u području prava industrijskog vlasništva) applied from 1.8.2005 and repealed the saving: 2005/54/1033 čl. 23 (»prestaju važiti odredbe članka 116. Zakona o patentu ... u dijelu koji se odnosi na zastupanje«). The 1999 law has been wholly out of force since 1.8.2005.",
+  "fix_suggestion": "Mark patentima-1999 as not in force (repealed by 2003/173/2494, 2005/54/1033).",
+  "repealed_by": [
+   "2003/173/2494",
+   "2005/54/1033"
+  ],
+  "effective": "2005-08-01",
+  "slug": "patentima-1999"
+ },
+ {
+  "id": "BZ049",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2018/106/2057",
+  "article": "čl. 51 st. 1",
+  "quote": "(1) Stupanjem na snagu ovoga Zakona prestaju važiti svi članci Zakona o područjima posebne državne skrbi (»Narodne novine«, br. 86/08., 57/11., 51A/13., 148/13., 76/14., 147/14. i 18/15.), osim članaka 3., 4., 5. i 6.",
+  "fixed_by": null,
+  "explanation": "Partial: all articles except čl. 3, 4, 5 and 6, which define the areas of special state concern. No later repeal of those was found in the cache.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "podrucjima-posebne-drzavne-skrbi-2008"
+ },
+ {
+  "id": "BZ050",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2025/17/160",
+  "article": "čl. 20 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članaka 1. i 2., članka 3. točki 1., 3. i 4., članaka 4. do 8., članka 9. stavaka 1., 3., 4. i 5., članaka 10. do 12., članaka 14. i 15. Zakona o pojednostavljenju razmjene podataka između tijela država članica Europske unije nadležnih",
+  "fixed_by": null,
+  "explanation": "Partial: only the listed provisions. Čl. 3 toč. 2, čl. 9 st. 2 and čl. 13 of the 15-article law are not repealed, so a residue remains formally in force.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "pojednostavljenju-razmjene-podataka-izmedu-tijela-drzava-cla-2015"
+ },
+ {
+  "id": "BZ051",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2007/1/1",
+  "article": "čl. 28",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaju važiti odredbe glave III. SREDSTVA ZA RAD POLITIČKIH STRANAKA Zakona o političkim strankama (»Narodne novine«, br. 76/93., 111/96., 164/98. i 36/01.).",
+  "fixed_by": null,
+  "explanation": "Partial: only Glava III (Sredstva za rad političkih stranaka) of the Zakon o političkim strankama.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "politickim-strankama-1993"
+ },
+ {
+  "id": "BZ052",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2015/26/540",
+  "article": "čl. 56 st. 3",
+  "quote": "(3) Stupanjem na snagu ovoga Zakona prestaje važiti Naredba iz stavka 1. ovoga članka u dijelu koji se odnosi na članak 188. stavak 3. i članak 203. stavak 4. Pomorskog zakonika (»Narodne novine«, br. 181/04., 76/07., 146/08., 61/11. i 56/13.).",
+  "fixed_by": null,
+  "explanation": "Names a different act: the repeal hits a Naredba (NN 159/13) in so far as it implements Pomorski zakonik čl. 188 st. 3 and 203 st. 4. The Pomorski zakonik is only cited.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "pomorski-zakonik-2004"
+ },
+ {
+  "id": "BZ053",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2013/153/3221",
+  "article": "čl. 202 st. 3",
+  "quote": "te Zakon o postupanju i uvjetima gradnje radi poticanja ulaganja (»Narodne novine«, br. 69/09. , 128/10. , 136/12. i 76/13.), osim članka 5. navedenog Zakona o prostornom uređenju i gradnji koji važi do stupanja na snagu posebnog zakona koji će urediti pitanje polaganja stručnog ispita i članka 20.",
+  "fixed_by": null,
+  "explanation": "Whole-law repeal by the Zakon o gradnji, in force 1.1.2014 (čl. 203). The »osim članka 5. ... i članka 20. tog Zakona« exceptions refer to the Zakon o prostornom uređenju i gradnji (»navedenog Zakona o prostornom uređenju i gradnji«), not to this law. This law's čl. 5 and 20 are a gender clause and a project-alignment rule.",
+  "fix_suggestion": "Mark postupanju-i-uvjetima-gradnje-radi-poticanja-ulaganja-2009 as not in force (repealed by 2013/153/3221).",
+  "repealed_by": [
+   "2013/153/3221"
+  ],
+  "effective": "2014-01-01",
+  "slug": "postupanju-i-uvjetima-gradnje-radi-poticanja-ulaganja-2009"
+ },
+ {
+  "id": "BZ054",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2013/22/363",
+  "article": "čl. 5",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti članci 8., 9. i 10. Zakona o postupku primopredaje vlasti (»Narodne novine«, br. 94/04., 17/07. i 91/10.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 8, 9 and 10.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "postupku-primopredaje-vlasti-2004"
+ },
+ {
+  "id": "BZ055",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2026/45/521",
+  "article": "čl. 47",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti članak 22. Zakona o potpomognutim područjima (»Narodne novine«, br. 118/18.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 22.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "potpomognutim-podrucjima-2018"
+ },
+ {
+  "id": "BZ056",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2013/73/1451",
+  "article": "čl. 141",
+  "quote": "Danom pristupanja Republike Hrvatske Europskoj uniji prestaju važiti odredbe članka 17. Zakona o pravnom položaju vjerskih zajednica (»Narodne novine«, br. 83/02.) u dijelu kojim se propisuju oslobođenja od plaćanja PDV-a.",
+  "fixed_by": null,
+  "explanation": "Partial: only the VAT exemptions in čl. 17 of the Zakon o pravnom položaju vjerskih zajednica.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "pravnom-polozaju-vjerskih-zajednica-2002"
+ },
+ {
+  "id": "BZ057",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "1994/53/953",
+  "article": "čl. 18",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaje važiti Zakon o financiranju osiguranja izvoznih poslova protiv nekomercijalnih rizika (\"Narodne novine\", br. 53/91 ) i briše se točka 24. članak 1. Zakona o preuzimanju saveznih zakona iz oblasti financija koji se u Republici Hrvatskoj primjenjuju kao",
+  "fixed_by": null,
+  "explanation": "The whole-law repeal hits a different law, the taken-over federal Zakon o financiranju osiguranja izvoznih poslova protiv nekomercijalnih rizika. The takeover law loses only čl. 1 toč. 24.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "preuzimanju-saveznih-zakona-iz-oblasti-financija-koji-se-u-r-1991"
+ },
+ {
+  "id": "BZ058",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "1992/19/424",
+  "article": "čl. 23",
+  "quote": "Stupanjem na snagu ovoga zakona stavlja se izvan snage točka 2. članka 1. Zakona o preuzimanju saveznih zakona iz oblasti radnih odnosa i zapošljavanja koji se u Republici Hrvatskoj primjenjuju kao republički zakoni (\"Narodne novine\", br. 34/91).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 1 toč. 2 of the takeover law.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "preuzimanju-saveznih-zakona-iz-oblasti-radnih-odnosa-i-zapos-1991"
+ },
+ {
+  "id": "BZ059",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "1997/70/1209",
+  "article": "čl. 40 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o društvenim organizacijama i udruženjima građana (\"Narodne novine\", br. 7/82., 5/85., 47/89. i 2/90.) te točka 3. stavka 1. članka 1. Zakona o preuzimanju saveznih zakona iz oblasti unutarnjih poslova koji se u Republici Hrvatskoj",
+  "fixed_by": null,
+  "explanation": "The whole-law repeal hits the Zakon o društvenim organizacijama i udruženjima građana; the takeover law loses only čl. 1 st. 1 toč. 3.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "preuzimanju-saveznih-zakona-iz-oblasti-unutarnjih-poslova-ko-1991"
+ },
+ {
+  "id": "BZ060",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "1992/60/1583",
+  "article": "čl. 53",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o zdravstvenom nadzoru nad živežnim namirnicama i predmetima opće upotrebe (\"Narodne novine\", br. 41/73., 52/87. i 47/90), i točka 5. članka 1. Zakona o preuzimanju saveznih zakona iz oblasti zdravstva koji se u Republici Hrvatskoj",
+  "fixed_by": null,
+  "explanation": "The whole-law repeal hits the Zakon o zdravstvenom nadzoru nad živežnim namirnicama; the takeover law loses only čl. 1 toč. 5. The flagged source 1997/1/3 is a pročišćeni tekst that reproduces this 1992 clause.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "preuzimanju-saveznih-zakona-iz-oblasti-zdravstva-koji-se-u-r-1991"
+ },
+ {
+  "id": "BZ061",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2002/33/709",
+  "article": "čl. 147",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti: Zakon o obrani (»Narodne novine«, br. 74/93 - pročišćeni tekst, 57/96., 31/98., 78/99. i 16/01.), Zakon o sredstvima i financiranju JNA (»Narodne novine«, br. 52/91), Zakon o zaštiti članova obitelji osoba na obveznoj vojnoj službi (»Narodne",
+  "fixed_by": null,
+  "explanation": "Partial for this law: only čl. 18 st. 1 toč. 1 and čl. 38 of the Zakon o putnim ispravama hrvatskih državljana, which was amended as late as 2023.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "putnim-ispravama-hrvatskih-drzavljana-1999"
+ },
+ {
+  "id": "BZ062",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2022/152/2375",
+  "article": "čl. 42 st. 3",
+  "quote": "(3) Na dan uvođenja eura kao službene valute u Republici Hrvatskoj prestaju važiti članci 18., 20., 22., 24., 26., 29., 31., 33., 35., 37. i 39. ovoga Zakona, članak 49.b koji je dodan člankom 40. ovoga Zakona te članak 43. Zakona o radnom vremenu, obveznim odmorima mobilnih radnika i uređajima za",
+  "fixed_by": null,
+  "explanation": "Partial: of the base law, only čl. 43 ceased (on euro adoption). The other articles listed belong to the amending act itself.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "radnom-vremenu-obveznim-odmorima-mobilnih-radnika-i-uredajim-2013"
+ },
+ {
+  "id": "BZ063",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2006/44/1081",
+  "article": "čl. 27 st. 4",
+  "quote": "Na dan stupanja na snagu ovoga Zakona prestaje važiti odredba članka 13. Zakona o referendumu i drugim oblicima osobnog sudjelovanja u obavljanju državne vlasti i lokalne samouprave (»Narodne novine«, br. 33/96. i 92/01.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 13 of the Zakon o referendumu.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "referendumu-i-drugim-oblicima-osobnog-sudjelovanja-u-obavlja-1996"
+ },
+ {
+  "id": "BZ064",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2023/133/1816",
+  "article": "čl. 27 st. 3",
+  "quote": "(3) Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članka 40. Zakona o sigurnosti prometa na cestama (»Narodne novine«, br. 67/08., 48/10. – Odluka Ustavnog suda Republike Hrvatske, 74/11., 80/13., 158/13. – Odluka i Rješenje Ustavnog suda Republike Hrvatske, 92/14., 64/15., 108/17.,",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 40 of the ZSPC.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "sigurnosti-prometa-na-cestama-2008"
+ },
+ {
+  "id": "BZ065",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2023/156/2383",
+  "article": "čl. 45 st. 1",
+  "quote": "(1) Danom stupanja na snagu ovoga Zakona prestaju važiti članci 50. do 60. Zakona o socijalnoj skrbi (»Narodne novine«, br. 18/22., 46/22., 119/22. i 71/23.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 50-60 of the Zakon o socijalnoj skrbi.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "socijalnoj-skrbi-2022"
+ },
+ {
+  "id": "BZ066",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2010/24/573",
+  "article": "čl. 20 st. 2",
+  "quote": "(2) Danom stupanja na snagu ovog Zakona prestaje važiti odredba članka 23. Zakona o obrazovanju odraslih (»Narodne novine«, br. 17/07.) i članka 13. Zakona o strukovnom obrazovanju (»Narodne novine«, br. 30/09.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 13 of the Zakon o strukovnom obrazovanju; 2013/22/359 later also repealed čl. 16, 17 and 42 st. 9. The law is still in force (amended 2018, 2022).",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "strukovnom-obrazovanju-2009"
+ },
+ {
+  "id": "BZ067",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2022/119/1839",
+  "article": "čl. 12",
+  "quote": "Na dan uvođenja eura kao službene valute u Republici Hrvatskoj prestaje važiti članak 40. Zakona o sustavu osiguranja depozita (»Narodne novine«, br. 146/20.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 40.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "sustavu-osiguranja-depozita-2020"
+ },
+ {
+  "id": "BZ068",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2023/156/2383",
+  "article": "čl. 45 st. 2",
+  "quote": "(2) Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članka 1. stavka 1. Zakona o tržištu rada (»Narodne novine«, br. 118/18., 32/20. i 18/22.) u dijelu koji se odnosi na novčanu pomoć za nezaposlene osobe s invaliditetom te članka 7. točke 5., članka 70.a i članka 72. stavaka 2. i 3. u",
+  "fixed_by": null,
+  "explanation": "Partial: only the parts on monetary aid for unemployed persons with disabilities (čl. 1 st. 1, 7 toč. 5, 70.a, 72 st. 2-3).",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "trzistu-rada-2018"
+ },
+ {
+  "id": "BZ069",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2020/42/888",
+  "article": "čl. 14",
+  "quote": "Pravilnik iz članka 8. ovoga Zakona prestaje važiti u roku od tri mjeseca od dana prestanka posebnih okolnosti iz članka 9.a stavka 2. Zakona o ugostiteljskoj djelatnosti (»Narodne novine«, br. 85/15., 121/16., 99/18., 25/19., 98/19. i 32/20.).",
+  "fixed_by": null,
+  "explanation": "Names a different act: a Pravilnik ceases. The Zakon o ugostiteljskoj djelatnosti is only cited, for čl. 9.a st. 2.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "ugostiteljskoj-djelatnosti-2015"
+ },
+ {
+  "id": "BZ070",
+  "verdict": "UNSURE",
+  "severity": null,
+  "eli_source": "1998/101/1395",
+  "article": "čl. 22",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Zakona o utvrđivanju plaće i drugih primanja dužnosnika (\"Narodne novine\", br. 60/92., 75/92. i 58/93.), Zakona o pravima zastupnika u Saboru Republike Hrvatske (\"Narodne novine\", br. 39/92., 75/92., 86/92. - pročišćeni tekst, i 87/94.) i",
+  "fixed_by": null,
+  "explanation": "Ambiguous. The sentence repeals »odredbe« of three laws and ends with »u dijelu u kojem su izrijekom u suprotnosti s odredbama ovoga Zakona«. That qualifier can apply to all three laws or only to the bylaws. On the narrow reading, only provisions contrary to the 1998 law were repealed. Parliament's later conduct supports that reading: in 1999 it separately repealed one of the three laws (the Zakon o plaćama sudaca, 1999/10/245 čl. 12). No later act in the cache names the 1992 law.",
+  "fix_suggestion": "Manual legal review; at minimum record the 1998 law as superseding the 1992 law for state officials.",
+  "slug": "utvrdivanju-place-i-drugih-primanja-duznosnika-1992"
+ },
+ {
+  "id": "BZ071",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "1998/68/817",
+  "article": "čl. 12",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaju važiti odredbe članka 371. Zakona o vlasništvu i drugim stvarnim pravima (\"Narodne novine\", br. 91/96.) i članak 225. Zakona o zemljišnim knjigama (\"Narodne novine\", br. 91/96.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 371 of the ZV.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "vlasnistvu-i-drugim-stvarnim-pravima-1996"
+ },
+ {
+  "id": "BZ072",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2003/109/1437",
+  "article": "čl. 117",
+  "quote": "Zakon o zapošljavanju stranaca (»Narodne novine«, br. 19/92., 33/92., 89/92., 26/93. i 52/94.), Naputak za izdavanje radne dozvole strancima (»Narodne novine«, broj: 82/96), članak 32. i 56. Zakona o nadzoru državne granice (»Narodne novine«, br. 34/95. – pročišćeni tekst) i Glava XIX. Zakona o",
+  "fixed_by": null,
+  "explanation": "The »osim« exceptions in this clause belong to the Zakon o kretanju i boravku stranaca. The Zakon o zapošljavanju stranaca (NN 19/92 ... 52/94) is listed as a whole act. Whole-law repeal, effective 1.1.2004 (čl. 118).",
+  "fix_suggestion": "Mark zaposljavanju-stranaca-1992 as not in force (repealed by 2003/109/1437).",
+  "repealed_by": [
+   "2003/109/1437"
+  ],
+  "effective": "2004-01-01",
+  "slug": "zaposljavanju-stranaca-1992"
+ },
+ {
+  "id": "BZ073",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2013/153/3221",
+  "article": "čl. 202 st. 1",
+  "quote": "i članak 76. stavak 5. Zakona o zaštiti okoliša (»Narodne novine«, br. 80/13.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 76 st. 5 of the Zakon o zaštiti okoliša.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "zastiti-okolisa-2013"
+ },
+ {
+  "id": "BZ074",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2003/68/796",
+  "article": "čl. 70",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Zakona o zaštiti osoba i imovine (»Narodne novine«, br. 83/96., 90/96. i 96/01.), osim odredaba članka 39. do 59. i drugih koje se odnose na privatne detektive.",
+  "fixed_by": null,
+  "explanation": "The flagged clause keeps only the private-detective provisions (čl. 39-59 »i drugih koje se odnose na privatne detektive«). The Zakon o privatnim detektivima repealed exactly those: 2009/24/528 čl. 40 (»prestaju važiti odredbe Zakona o zaštiti osoba i imovine ... koje se odnose na privatne detektive«). The law has been wholly out of force since 2009.",
+  "fix_suggestion": "Mark zastiti-osoba-i-imovine-1996 as not in force (repealed by 2003/68/796, 2009/24/528).",
+  "repealed_by": [
+   "2003/68/796",
+   "2009/24/528"
+  ],
+  "slug": "zastiti-osoba-i-imovine-1996"
+ },
+ {
+  "id": "BZ075",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2023/59/998",
+  "article": "čl. 37",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti članci 114. do 130. Zakona o zaštiti potrošača (»Narodne novine«, br. 19/22.).",
+  "fixed_by": null,
+  "explanation": "Partial: only čl. 114-130 of the Zakon o zaštiti potrošača.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "zastiti-potrosaca-2022"
+ },
+ {
+  "id": "BZ076",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "2007/79/2483",
+  "article": "čl. 34",
+  "quote": "Stupanjem na snagu ovoga Zakona prestaju važiti odredbe Zakona o zaštiti tajnosti podataka (»Narodne novine«, br. 108/96.) osim odredbi navedenih u glavi 8. i 9. istog Zakona.",
+  "fixed_by": null,
+  "explanation": "Partial: Glava 8 and 9 (business and professional secrets) remain in force. The 2018 trade-secrets law (2018/30/605) does not repeal them.",
+  "fix_suggestion": "Drop candidate; keep law in force, record partial repeal.",
+  "slug": "zastiti-tajnosti-podataka-1996"
+ },
+ {
+  "id": "BZ077",
+  "verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "eli_source": "1993/75/1534",
+  "article": "čl. 194",
+  "quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe članke 1. do 35., članka 119. do 206., članka 216. do 232., članka 235. do 237., članka 240. i članka 247. Zakona o zdravstvenoj zaštiti i zdravstvenom osiguranju (\"Narodne novine\", br.12/91 - pročišćeni tekst - 19/91., 53A/91.,18/92. i",
+  "fixed_by": null,
+  "explanation": "Partial. The flagged 1997/1/1 is a pročišćeni tekst; the clause was enacted as 1993/75/1534 čl. 194. Add 1993/75/1535 čl. 111 (čl. 36-118, 207-215, 233, 234, 238, 246, 248) and only two parts remain unrepealed. One is čl. 239 (contribution rates), kept by 1993/75/1535 čl. 110 »do donošenja posebnog zakona o stopama«. The other is the spent transitional čl. 241-245. This is not a whole-law repeal, though in substance the law is obsolete.",
+  "fix_suggestion": "Drop as whole-law repeal; record both 1993 partial repeals and flag the residue (čl. 239, 241-245) as obsolete for manual review.",
+  "slug": "zdravstvenoj-zastiti-i-zdravstvenom-osiguranju-procisceni-te-1991"
+ },
+ {
+  "id": "BZ078",
+  "verdict": "CONFIRMED",
+  "severity": null,
+  "eli_source": "2006/85/2015",
+  "article": "čl. 149",
+  "quote": "a taj Zakon prestaje važiti na dan isteka roka od godinu dana od dana stupanja na snagu ovoga Zakona kao i Zakon o oslobađanju od plaćanja dijela troškova zdravstvene zaštite (»Narodne novine«, br. 32/02. i 30/04.).",
+  "fixed_by": null,
+  "explanation": "The detector flagged it as partial because of the »osim« list. But the clause continues »a taj Zakon prestaje važiti na dan isteka roka od godinu dana od dana stupanja na snagu ovoga Zakona«. The 2006 law entered into force 8 days after publication in NN 85/06 (čl. 150), so the 2001 law ceased wholly in 2007.",
+  "fix_suggestion": "Mark zdravstvenom-osiguranju-2001 as not in force (repealed by 2006/85/2015).",
+  "repealed_by": [
+   "2006/85/2015"
+  ],
+  "slug": "zdravstvenom-osiguranju-2001"
+ }
+]

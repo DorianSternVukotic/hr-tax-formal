@@ -1,0 +1,216 @@
+[
+ {
+  "cid": "C5c1cbcba",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: metadata links act amending a different act",
+  "explanation": "The act amends the Uredba o visini trošarine na energente i električnu energiju, not the Zakon o trošarinama; NN metadata over-links it."
+ },
+ {
+  "cid": "C70e07270",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: metadata links act amending a different act",
+  "explanation": "The act amends the Uredba o visini trošarine na energente i električnu energiju, not the Zakon o trošarinama; NN metadata over-links it."
+ },
+ {
+  "cid": "C3411c347",
+  "verdict": "artefact",
+  "artefact_cause": "detector: title with HTML-entity quotes",
+  "explanation": "The act is a genuine amendment of Zakon o Zakladi »Hrvatska za djecu« (NN 82/15); the detector was confused by HTML-entity quote marks in the title."
+ },
+ {
+  "cid": "C79b7fefa",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: metadata links act amending a different act",
+  "explanation": "The act amends a Odluka (financial standards for 2026), not the Zakon o zdravstvenoj zaštiti."
+ },
+ {
+  "cid": "C911279a8",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: metadata links act amending a different act",
+  "explanation": "The act amends the Pravilnik o žigu, not the Zakon o žigu."
+ },
+ {
+  "cid": "C0b4e1a2c",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The act is a genuine amendment of the base law (by title and content) but is missing from the base law's NN amended_by metadata.",
+  "evidence": {
+   "citing_eli": "2019/98/1919",
+   "citing_quote": "Proglašavam Zakon o izmjeni Zakona o poreznoj upravi"
+  }
+ },
+ {
+  "cid": "Ca728f488",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The act is a genuine amendment of the base law (by title and content) but is missing from the base law's NN amended_by metadata.",
+  "evidence": {
+   "citing_eli": "2020/32/692",
+   "citing_quote": "Proglašavam Zakon o izmjeni i dopunama Zakona o porezu na dohodak"
+  }
+ },
+ {
+  "cid": "C8b77cf3d",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The act is a genuine amendment of the base law (by title and content) but is missing from the base law's NN amended_by metadata.",
+  "evidence": {
+   "citing_eli": "2018/118/2350",
+   "citing_quote": "Proglašavam Zakon o izmjenama i dopunama Zakona o poslovima djelatnostima prostornog uređenja i gradnje"
+  }
+ },
+ {
+  "cid": "Cd3909bde",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The act is a genuine amendment of the base law (by title and content) but is missing from the base law's NN amended_by metadata.",
+  "evidence": {
+   "citing_eli": "2020/32/695",
+   "citing_quote": "Proglašavam Zakon o dopuni Zakona o tržištu rada"
+  }
+ },
+ {
+  "cid": "Cc18057c6",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The cited 'članak 8. stavak 1. točka 6.' belongs to the Zakon o zdravstvenom osiguranju zaštite zdravlja na radu, a different law from the Zakon o zdravstvenom osiguranju the detector checked."
+ },
+ {
+  "cid": "Cd84b9279",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The parenthetical 'članak 230.' cites an article of the Kazneni zakon (offences against authors' rights), not of this law."
+ },
+ {
+  "cid": "Cf9dd0799",
+  "verdict": "artefact",
+  "artefact_cause": "detector: elliptical 'i 246.' citation",
+  "explanation": "Elliptical wording for 'članku 245. stavku 1. i članku 246.'; both articles exist in the law."
+ },
+ {
+  "cid": "C9cdc55c7",
+  "verdict": "artefact",
+  "artefact_cause": "detector: cited unit belongs to article 5",
+  "explanation": "The cited točke 1.-30. and 39.-60. are those of članak 5. stavak 1. of this law (which exist), not of članak 6."
+ },
+ {
+  "cid": "C0dd50d3d",
+  "verdict": "artefact",
+  "artefact_cause": "scope: EU regulation",
+  "explanation": "Cited 'članak 38. stavak 3.' is an article of Uredba (EU) 2017/745, not of the Croatian law."
+ },
+ {
+  "cid": "Cbc4e9867",
+  "verdict": "artefact",
+  "artefact_cause": "scope: EU regulation",
+  "explanation": "Cited 'članak 49. stavak 2.' is an article of Uredba (EU) 2023/1542, not of the Croatian law."
+ },
+ {
+  "cid": "C1830cee5",
+  "verdict": "artefact",
+  "artefact_cause": "scope: EU regulation",
+  "explanation": "Cited 'članak 38. stavak 1. točka c)' is an article of Uredba (EU) 2024/1781, not of the Croatian law."
+ },
+ {
+  "cid": "C0fac0171",
+  "verdict": "artefact",
+  "artefact_cause": "scope: EU regulation",
+  "explanation": "Cited 'članak 38. stavak 3.' is an article of Uredba 1907/2006/EZ, not of the Croatian law."
+ },
+ {
+  "cid": "C25a5a63c",
+  "verdict": "artefact",
+  "artefact_cause": "scope: EU regulation",
+  "explanation": "Cited 'članak 5.c stavak 6.' is an article of Uredba (EU) 260/2012, not of the Croatian law."
+ },
+ {
+  "cid": "C3c74f639",
+  "verdict": "artefact",
+  "artefact_cause": "detector: not a unit reference",
+  "explanation": "'točke 12.' refers to a point of a UN Security Council resolution as named in the title of a repealed Uredba; not a unit reference."
+ },
+ {
+  "cid": "C05234be1",
+  "verdict": "artefact",
+  "artefact_cause": "detector: cited unit belongs to another article",
+  "explanation": "The points cited belong to članak 58. stavak 1. (which has 13 numbered points incl. 1, 4, 6, 7, 8, 9), not to članak 64."
+ },
+ {
+  "cid": "C71ff1a59",
+  "verdict": "artefact",
+  "artefact_cause": "parser: editorial annotation",
+  "explanation": "The 'stavak 3.' text is an editorial annotation (note on amendment NN 118/03), not operative text of the law."
+ },
+ {
+  "cid": "C0d3b86ac",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit belongs to another cited article",
+  "explanation": "'točkom 17.' belongs to članak 27. (which has točka 17); članak 15. stavak 5. and članak 34. exist. Detector mis-associated the point."
+ },
+ {
+  "cid": "C3ca197bb",
+  "verdict": "artefact",
+  "artefact_cause": "scope: EU regulation",
+  "explanation": "The cited 'točkama 15. i 16.' are points of Part II of Annex VII to Uredba (EU) 1308/2013, not of this law."
+ },
+ {
+  "cid": "Ca6373d08",
+  "verdict": "artefact",
+  "artefact_cause": "detector: cited unit belongs to another article",
+  "explanation": "'točke 6.' refers to članak 5. stavak 1. točka 6., which exists (points 1-6); not a reference to članak 26."
+ },
+ {
+  "cid": "Cc33fa70e",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "NN 45/26 deleted članak 57 entirely, but the penal provision in članak 167. stavak 1. still cites članak 57. stavak 4.; the amendment did not update članak 167.",
+  "evidence": {
+   "citing_eli": "2022/76/1116",
+   "citing_quote": "u svojstvu operatora javne komunikacijske mreže postavlja fizičku infrastrukturu unutar zgrade ili mrežu protivno odluci Agencije o rješenju spora (članak 57. stavak 4.)",
+   "target_eli": "2026/45/523",
+   "target_quote": "Naslov iznad članka i članak 57. brišu se."
+  }
+ },
+ {
+  "cid": "C0ed04556",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "NN 45/26 deleted članak 57 entirely, but the penal provision in članak 167. stavak 1. still cites članak 57. stavak 6.; the amendment did not update članak 167.",
+  "evidence": {
+   "citing_eli": "2022/76/1116",
+   "citing_quote": "u svojstvu operatora javne komunikacijske mreže postavlja fizičku infrastrukturu unutar zgrade ili mrežu bez suglasnosti krajnjeg korisnika, ili postavlja fizičku infrastrukturu ili mrežu po zajedničkim dijelovima zgrade bez pisane obavijesti predstavniku suvlasnika ili bez ponude za sklapanja sporazuma o izgradnji fizičke infrastrukture i pristupne točke (članak 57. stavak 6.)",
+   "target_eli": "2026/45/523",
+   "target_quote": "Naslov iznad članka i članak 57. brišu se."
+  }
+ },
+ {
+  "cid": "C1a0ed61f",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law (Kazneni zakon)",
+  "explanation": "The cited članak 353. is an article of the Kazneni zakon (international protection offences), not of the Zakon o kaznenom postupku."
+ },
+ {
+  "cid": "C13d38577",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law (Kazneni zakon)",
+  "explanation": "The cited članak 353. is an article of the Kazneni zakon ('iz Kaznenog zakona'), not of the Zakon o kaznenom postupku."
+ },
+ {
+  "cid": "C9ceb5602",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law (Kazneni zakon)",
+  "explanation": "The cited članak 352. is an article of the Kazneni zakon (offence of murder of a person under international protection), not of this Zakon."
+ },
+ {
+  "cid": "Cc55ab7a6",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law (Kazneni zakon)",
+  "explanation": "The cited članak 352. is an article of the Kazneni zakon, not of the Zakon o kaznenom postupku."
+ }
+]

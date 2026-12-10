@@ -1,0 +1,273 @@
+[
+ {
+  "cid": "Cdaea317b",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 15 had three stavci; NN 98/2019 deleted stavak 3 but art. 25 still cites 'članka 15. stavka 2. i 3.'. Reference should have been trimmed to stavak 2.",
+  "evidence": {
+   "citing_eli": "2001/62/1001",
+   "citing_quote": "odredbe članka 14. stavka 3. i 4. i članka 15. stavka 2. i 3. ovoga Zakona primjenjuju se na sljedeća upravna tijela Grada Zagreba:",
+   "target_eli": "2019/98/1936",
+   "target_quote": "Stavak 3. briše se."
+  }
+ },
+ {
+  "cid": "Cfefb49f0",
+  "verdict": "artefact",
+  "artefact_cause": "parser: points and paragraphs merged",
+  "explanation": "In the published text art. 27 stavak 1 has points 1-7 (6 and 7 run on inside the block of point 5); the cited točka 7 exists. Our parse mislabelled the article boundary."
+ },
+ {
+  "cid": "C6a7ac394",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of references split wrongly",
+  "explanation": "'članka 5.' is cited as a whole article (no stavak); the stavci cited belong to arts. 7, 8, 9, 10, 14, which exist (e.g. 7(3)-(5), 8(6), 10(17))."
+ },
+ {
+  "cid": "C8937a22d",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 84/2021 replaced art. 181 by a single stavak without numbered stavci, so art. 192 st. 3 still cites 181(4) which no longer exists (it was the stavak on the pravilnik for stručna procjena).",
+  "evidence": {
+   "citing_eli": "2017/121/2758",
+   "citing_quote": "Ministar nadležan za zdravstvo donijet će pravilnik iz članka 181. stavka 4. ovoga Zakona",
+   "target_eli": "2021/84/1556",
+   "target_quote": "Članak 181. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "Ca1ce49e2",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 6 has an intro stavak with points 1-7 and no separate stavak 2; the Vlada rule-making provision cited as 'stavak 2' is just a sentence run on at the end of točka 7. Probably the sentence beginning 'Vlada Republike Hrvatske pobliže će propisati' was meant.",
+  "evidence": {
+   "citing_eli": "1994/2/12",
+   "citing_quote": "Propise iz članka 6. stavak 2. ovoga Zakona Vlada Republike Hrvatske donijet će",
+   "target_eli": "1994/2/12",
+   "target_quote": "Hrvatski autoklub ima slijedeće javne ovlasti:"
+  }
+ },
+ {
+  "cid": "Ca591a6a4",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 11 has two stavci (the second holds four sentences); 'stavka 1. do 4.' cites stavci that do not exist as such. Probably sentences/paragraphs 1-4 were meant.",
+  "evidence": {
+   "citing_eli": "1994/11/202",
+   "citing_quote": "Raspolaganja suprotna odredbama stavka 1. do 4. ovoga članka ništava su.",
+   "target_eli": "1994/11/202",
+   "target_quote": "Iznimno za pokriče kratkoročnih potreba u novčanim sredstvima Društvo HDF može uzimati kredite"
+  }
+ },
+ {
+  "cid": "Cec766b35",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 6 is a single stavak of three sentences, yet cites 'stavka 1. i 2. ovoga članka'; the first two sentences were probably meant.",
+  "evidence": {
+   "citing_eli": "1994/11/203",
+   "citing_quote": "Ako Muzej iz sredstava iz stavka 1. i 2. ovoga članka ostvari dobit",
+   "target_eli": "1994/11/203",
+   "target_quote": "Sredstva za obavljanje djelatnosti Muzeja osiguravaju se u državnom proračunu putem Ministarstva kulture i prosvjete."
+  }
+ },
+ {
+  "cid": "C7898e67a",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 12 is a single stavak of four sentences, yet cites 'stavka 3.'; the third sentence (taking over employees) was probably meant.",
+  "evidence": {
+   "citing_eli": "1994/11/203",
+   "citing_quote": "Zaposlenima iz stavka 3. ovoga članka koji ne budu raspoređeni",
+   "target_eli": "1994/11/203",
+   "target_quote": "Stupanjem na snagu ovoga Zakona Muzej preuzima zaposlene u Galerijama Grada Zagreba"
+  }
+ },
+ {
+  "cid": "C2edc56cc",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of references split wrongly",
+  "explanation": "'stavka 5., 6. i 7.' belongs to članak 43, which has stavci 1-8; art. 39 is cited whole."
+ },
+ {
+  "cid": "Cb8ec0d41",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "Art. 51 here is a transitional provision of the Zakon o financiranju političkih aktivnosti i izborne promidžbe (NN 23/11) appended in the consolidated text; 'ovoga Zakona' there is that law, not the electoral law."
+ },
+ {
+  "cid": "C12689f02",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "Same appended transitional article of the Zakon o financiranju političkih aktivnosti i izborne promidžbe; arts. 24 and 34 cited are of that law."
+ },
+ {
+  "cid": "C63f44878",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 32 is printed as one stavak of three sentences but cites 'stavku 2. ovoga članka'; probably the sentence on police assistance (2nd/3rd) was meant.",
+  "evidence": {
+   "citing_eli": "1992/22/488",
+   "citing_quote": "Nitko ne smije doći na biralište naoružan, osim u slučaju predviđenom u stavku 2. ovoga članka.",
+   "target_eli": "1992/22/488",
+   "target_quote": "U slučaju potrebe predsjednik će zatražiti pomoć policije"
+  }
+ },
+ {
+  "cid": "C440bc48d",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 33 is a single stavak of five sentences but cites 'stavcima 2, 3. i 4.'; the sentences 2-4 on assisted and absent voting were probably meant.",
+  "evidence": {
+   "citing_eli": "1992/22/488",
+   "citing_quote": "Glasovanje na način utvrđen u stavcima 2, 3. i 4. ovoga članka",
+   "target_eli": "1992/22/488",
+   "target_quote": "Ako birač nije upisan u birački popis, predsjednik mu neće dozvoliti da glasuje"
+  }
+ },
+ {
+  "cid": "Cfb0801ba",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 61 consists of one stavak with a single sentence, yet art. 62(9) cites 'članka 61. stavka 2.'. Probably art. 61 as a whole was meant.",
+  "evidence": {
+   "citing_eli": "2019/25/491",
+   "citing_quote": "glasovanje birača iz članka 61. stavka 2. ovoga Zakona",
+   "target_eli": "2019/25/491",
+   "target_quote": "Birač koji zbog kakve tjelesne mane ili zbog toga što je nepismen ne bi mogao samostalno glasovati"
+  }
+ },
+ {
+  "cid": "Caffeafb6",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of references split wrongly",
+  "explanation": "'članaka 228., 229.' are cited whole; the točka 1. belongs to art. 235 stavak 1, which has numbered points 1. and 2."
+ },
+ {
+  "cid": "C4ff4a175",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 145/2013 replaced art. 206 by a text with five stavci, removing the old stavak 10 (upisnik), but art. 572 t. 15 still cites 'članka 206. stavka 10.'.",
+  "evidence": {
+   "citing_eli": "2011/121/2386",
+   "citing_quote": "upisnicima iz članka 205. stavka 5. i članka 206. stavka 10. ovog Zakona,",
+   "target_eli": "2013/145/3090",
+   "target_quote": "(5) Ako i nakon poduzetih radnji iz stavka 4. ovoga članka postoje neke od okolnosti iz stavka 1. ovoga članka državni će odvjetnik odbaciti prijavu."
+  }
+ },
+ {
+  "cid": "C1ba4c83f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: label lost on amended stavak",
+  "explanation": "NN 145/2013 inserted (5); NN 152/2014 amended 'stavku 5. prva rečenica' and our consolidator dropped the '(5)' label. Stavak 5 exists."
+ },
+ {
+  "cid": "C28084d13",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: label lost on replaced stavak",
+  "explanation": "NN 70/2017 replaces 'stavak 3.' with unnumbered text; stavak 3 exists legally, our consolidation lost its label."
+ },
+ {
+  "cid": "Cc9434e24",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: label lost on replaced stavak",
+  "explanation": "NN 70/2017 art. 114 replaces stavak 3 of art. 497 (printed without its number); stavak 3 exists, our consolidation lost the label."
+ },
+ {
+  "cid": "C1667caf3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: label lost on replaced stavak",
+  "explanation": "Same as art. 497 stavak 3 replaced by NN 70/2017 without printed number; the stavak exists."
+ },
+ {
+  "cid": "C7ac0bee0",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Art. 94(8) cites 'Registar iz članka 100. stavka 11.', but art. 100 has only ten stavci; the Registar ovlaštenih osoba is in stavak 10.",
+  "evidence": {
+   "citing_eli": "2025/67/855",
+   "citing_quote": "Ministarstvo upisuje dozvole iz stavka 1. ovoga članka u Registar iz članka 100. stavka 11. ovoga Zakona.",
+   "target_eli": "2025/67/855",
+   "target_quote": "Ministarstvo vodi Registar ovlaštenih osoba kojima je izdano uvjerenje iz stavka 7. ovoga članka"
+  }
+ },
+ {
+  "cid": "C76815dc8",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of references split wrongly",
+  "explanation": "'članka 93.' is cited whole (single stavak); the 'stavka 2.' belongs to art. 94."
+ },
+ {
+  "cid": "Cb2e9078e",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of references split wrongly",
+  "explanation": "'članka 7.' is cited whole; stavak 2 belongs to art. 13."
+ },
+ {
+  "cid": "Cd003915a",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 78/2025 replaced art. 13 by a two-stavak text, dropping the old stavak 8 (pravilnik), while transitional art. 53(2) still cites 'članka 13. stavka 8.'.",
+  "evidence": {
+   "citing_eli": "2022/46/574",
+   "citing_quote": "(2) Pravilnik iz članka 13. stavka 8. ovoga Zakona ministar će donijeti u roku od 12 mjeseci od dana stupanja na snagu ovoga Zakona.",
+   "target_eli": "2025/78/1018",
+   "target_quote": "(2) ISK se uspostavlja kao samostalan sustav ili kao jedan od modula unutar odgovarajućeg informacijskog sustava za poljoprivredno zemljište.«."
+  }
+ },
+ {
+  "cid": "C3703f033",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 78/2025 deleted stavci 2-3 and renumbered 6-7 to 4-5 in art. 18, so old stavak 7 (pravilnik) is now stavak 5, but art. 53(3) still cites 'članka 18. stavka 7.'.",
+  "evidence": {
+   "citing_eli": "2022/46/574",
+   "citing_quote": "(3) Pravilnik iz članka 18. stavka 7., članka 24. stavka 9. i članka 28. stavka 5. ovoga Zakona",
+   "target_eli": "2025/78/1018",
+   "target_quote": "Dosadašnji stavci 6. i 7. postaju stavci 4. i 5."
+  }
+ },
+ {
+  "cid": "Cabd35c20",
+  "verdict": "artefact",
+  "artefact_cause": "parser: sub-points labelled '1.' not recognised",
+  "explanation": "The published art. 3 has numbered sub-points 1., 2., ... under points 2) and 9) (2) has 1.-8., 9) has 1.-2.); the cited podtočka exists."
+ },
+ {
+  "cid": "Ca0521b4a",
+  "verdict": "artefact",
+  "artefact_cause": "parser: sub-points labelled '1.' not recognised",
+  "explanation": "The published art. 3 has numbered sub-points 1., 2., ... under points 2) and 9) (2) has 1.-8., 9) has 1.-2.); the cited podtočka exists."
+ },
+ {
+  "cid": "C05be15b5",
+  "verdict": "artefact",
+  "artefact_cause": "parser: sub-points labelled '1.' not recognised",
+  "explanation": "The published art. 3 has numbered sub-points 1., 2., ... under points 2) and 9) (2) has 1.-8., 9) has 1.-2.); the cited podtočka exists."
+ },
+ {
+  "cid": "Ce878b5ae",
+  "verdict": "artefact",
+  "artefact_cause": "parser: sub-points labelled '1.' not recognised",
+  "explanation": "The published art. 3 has numbered sub-points 1., 2., ... under points 2) and 9) (2) has 1.-8., 9) has 1.-2.); the cited podtočka exists."
+ },
+ {
+  "cid": "Cb5ae537b",
+  "verdict": "artefact",
+  "artefact_cause": "parser: sub-points labelled '1.' not recognised",
+  "explanation": "The published art. 3 has numbered sub-points 1., 2., ... under points 2) and 9) (2) has 1.-8., 9) has 1.-2.); the cited podtočka exists."
+ }
+]

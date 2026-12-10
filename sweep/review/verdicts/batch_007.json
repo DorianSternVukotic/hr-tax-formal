@@ -1,0 +1,245 @@
+[
+ {
+  "cid": "C01d953b3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: base is renumbered pročišćeni tekst; amendment uses original numbering",
+  "explanation": "The 2005 amendment uses the article numbering of the original law (e.g. its čl. 46 replaces the school-board article, čl. 48.a and 51.a exist), whereas the 2003 pročišćeni tekst we used as base is numbered differently; the mismatch is between our base text and the amendment's numbering, not a demonstrable fault in the published amendment."
+ },
+ {
+  "cid": "Cf9ede82d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: base is renumbered pročišćeni tekst; amendment uses original numbering",
+  "explanation": "The 2005 amendment uses the article numbering of the original law (e.g. its čl. 46 replaces the school-board article, čl. 48.a and 51.a exist), whereas the 2003 pročišćeni tekst we used as base is numbered differently; the mismatch is between our base text and the amendment's numbering, not a demonstrable fault in the published amendment."
+ },
+ {
+  "cid": "Ccc5a2cc2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: base is renumbered pročišćeni tekst; amendment uses original numbering",
+  "explanation": "The 2005 amendment uses the article numbering of the original law (e.g. its čl. 46 replaces the school-board article, čl. 48.a and 51.a exist), whereas the 2003 pročišćeni tekst we used as base is numbered differently; the mismatch is between our base text and the amendment's numbering, not a demonstrable fault in the published amendment."
+ },
+ {
+  "cid": "C5fa55d22",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier renumbering instructions not applied (unlabelled stavak)",
+  "explanation": "The act renumbers točke in order (old 6 becomes 8), so točka 8 exists when points 9 and 10 are added; our base article has unlabelled stavak and only 6 points, so the earlier instructions were not applied."
+ },
+ {
+  "cid": "C55fd6316",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words have 'poboljšanja' while the law has 'poboljšanje uvjeta življenja'; the deletion cannot be applied as worded (near-miss).",
+  "evidence": {
+   "citing_eli": "2023/82/1289",
+   "citing_quote": "U članku 41. stavku 2. riječi: »kojima će se utvrditi modeli i kriteriji stambenog zbrinjavanja i poboljšanja uvjeta življenja opremanjem najnužnijim predmetima kućanstva« brišu se.",
+   "target_eli": "2018/106/2057",
+   "target_quote": "donijet će godišnje programe kojima će se utvrditi modeli i kriteriji stambenog zbrinjavanja i poboljšanje uvjeta življenja opremanjem najnužnijim predmetima kućanstva"
+  }
+ },
+ {
+  "cid": "Cc14f3547",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavci merged in one block",
+  "explanation": "Article 14 of the 1993 law is printed as one block but contains six stavci (it refers internally to 'stavka 4.' and 'stavka 5.'); stavak 2 exists in the published text."
+ },
+ {
+  "cid": "C38cc7e0d",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The amendment quotes 'u roku od 120 dana o dana podnošenja prijedloga' (typo 'o' for 'od'); the law reads 'od dana', so the replacement cannot be applied as worded.",
+  "evidence": {
+   "citing_eli": "2017/104/2383",
+   "citing_quote": "U članku 63. stavku 1. riječi: »u roku od 120 dana o dana podnošenja prijedloga« zamjenjuju se riječima",
+   "target_eli": "2015/71/1365",
+   "target_quote": "(1) Predstečajni postupak mora se završiti u roku od 120 dana od dana podnošenja prijedloga."
+  }
+ },
+ {
+  "cid": "C70e34c34",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words are 'nakon položenoga stručnoga ispita' but točka 5 reads 'nakon položenoga stručnog ispita' (stručnoga vs stručnog); near-miss quote.",
+  "evidence": {
+   "citing_eli": "2017/104/2383",
+   "citing_quote": "U članku 81. podstavku 2. točki 5. riječi: »nakon položenoga stručnoga ispita« brišu se.",
+   "target_eli": "2015/71/1365",
+   "target_quote": "5. ako svake dvije godine od dana upisa ne dostavi dokaz o provedenom stručnom usavršavanju nakon položenoga stručnog ispita"
+  }
+ },
+ {
+  "cid": "Cfa1528ba",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words have 'Agenciji' (dative) but stavak 9 reads 'ili Agencija za investicije i konkurentnost, a'; near-miss quote, probably 'ili Agencija ...' was meant.",
+  "evidence": {
+   "citing_eli": "2018/114/2216",
+   "citing_quote": "U članku 10. stavku 9. riječi: »ili Agenciji za investicije i konkurentnost, a« brišu se.",
+   "target_eli": "2018/29/584",
+   "target_quote": "središnje tijelo državne uprave nadležno za gospodarstvo ili Agencija za investicije i konkurentnost, a u suradnji"
+  }
+ },
+ {
+  "cid": "C80829008",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled first stavak",
+  "explanation": "Article 29 stavak 1 is printed without a '(1)' label (stavak 2 added in 2015), and its točka 16 exists; the target is present in the published text."
+ },
+ {
+  "cid": "Cf6366133",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: old numbering ('koji postaje') applied after renumbering",
+  "explanation": "The act first renumbers stavci 2-5 to 3-6 and then refers to 'stavak 2. koji postaje stavak 3.' in old numbering, consistently; old stavak 2 contains the quoted words, so the instruction is fine."
+ },
+ {
+  "cid": "Ceb236bc5",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Old stavak 4 (new 5) reads 'Odredba stavka 1.' but the instruction quotes 'stavak 1.' (wrong case form), so the insertion after those words cannot be applied as worded.",
+  "evidence": {
+   "citing_eli": "1998/1/1",
+   "citing_quote": "U stavku 4. koji postaje stavak 5. iza riječi: \"stavak 1.\" dodaju se riječi: \"i 2.\".",
+   "target_eli": "1996/57/1163",
+   "target_quote": "(4) Odredba stavka 1. ovoga članka odnosi se i na upis promjene osnivača, odnosno članstva u društvu"
+  }
+ },
+ {
+  "cid": "Cd9207ca2",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quote has 'u područnoj jedinci ministarstva' while the law reads 'u područnoj jedinici Ministarstva' (typo and capitalisation); near-miss quote.",
+  "evidence": {
+   "citing_eli": "2018/115/2249",
+   "citing_quote": "U članku 73. riječi: »državni šumarski inspektor i šumarski inspektor u područnoj jedinci ministarstva« zamjenjuju se riječima",
+   "target_eli": "2018/68/1392",
+   "target_quote": "Poslove šumarske inspekcije obavljaju: državni šumarski inspektor i šumarski inspektor u područnoj jedinici Ministarstva."
+  }
+ },
+ {
+  "cid": "C4d80c072",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Stavak 7 of čl. 39 reads 'Ministarstvo i uredi državne uprave u županiji odnosno upravo tijelo Grada Zagreba' (typo 'upravo'), whereas the amendment quotes 'upravno tijelo'; near-miss quote.",
+  "evidence": {
+   "citing_eli": "2019/98/1953",
+   "citing_quote": "U stavku 7. riječi: »uredi državne uprave u županiji odnosno upravno tijelo Grada Zagreba nadležno za poslove šumarstva« zamjenjuju se riječima",
+   "target_eli": "2018/68/1392",
+   "target_quote": "(7) Ministarstvo i uredi državne uprave u županiji odnosno upravo tijelo Grada Zagreba nadležno za poslove šumarstva"
+  }
+ },
+ {
+  "cid": "Cffd8af74",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words end '...funkcija šume' but čl. 67 stavak 6 reads '...funkcija šuma'; near-miss quote.",
+  "evidence": {
+   "citing_eli": "2024/36/576",
+   "citing_quote": "U članku 67. stavku 6. iza riječi: »šume« zarez i riječi: »obrazac za obračun naknade za korištenje općekorisnih funkcija šume« brišu se.",
+   "target_eli": "2020/145/2795",
+   "target_quote": "obrazac za obračun naknade za korištenje općekorisnih funkcija šuma te uporabu, čuvanje i zaštitu podataka iz Registra obveznika"
+  }
+ },
+ {
+  "cid": "Cf165cd30",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quote has the typo 'društvenoj prevnoj osobi' whereas the law reads 'društvenoj pravnoj osobi'; near-miss quote.",
+  "evidence": {
+   "citing_eli": "1992/28/677",
+   "citing_quote": "U stavku 2. riječi:\"organizaciji udruženog rada ili drugoj društvenoj prevnoj osobi\" zamjenjuju se",
+   "target_eli": "1990/11/131",
+   "target_quote": "Za prekršaj iz stava 1. ovoga člana kaznit će se i odgovorna osoba u poduzeću, organizaciji udruženog rada ili drugoj društvenoj pravnoj osobi novčanom kaznom od 50 do 1.000 dinara."
+  }
+ },
+ {
+  "cid": "Cf7786475",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Stavak 2 of čl. 80 has dash items; the 9th ('dostavljanje podataka potrebnih za izradu procjene rizika...') exists and is the one being replaced."
+ },
+ {
+  "cid": "C990f5038",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled first stavak",
+  "explanation": "Article 359 as published has an unlabelled first stavak ('Pored onoga...') followed by (2) and (3); the amendment adds the missing '(1)' label."
+ },
+ {
+  "cid": "C8d774b69",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article inside editorial note",
+  "explanation": "Article 646.a exists in the published pročišćeni tekst (inserted by NN 152/11 text), with alineje 10 and 11; our parser lost it inside an annotation."
+ },
+ {
+  "cid": "Cbafd55f3",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article inside editorial note",
+  "explanation": "Article 646.a exists in the published text with alineja 11; our parser lost it inside an annotation."
+ },
+ {
+  "cid": "C54d48398",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering order / lost stavak context",
+  "explanation": "The act's later instructions on podstavci and stavci use the old (pre-amendment) numbering consistently ('dosadašnji stavak 7., koji postaje stavak 8.', 'dosadašnji stavci 8. i 9.'); our consolidator lost track of which stavak the later podstavak instructions apply to and renumbered 7 to 8 before 8 and 9."
+ },
+ {
+  "cid": "Ca28800c3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering order / lost stavak context",
+  "explanation": "The act's later instructions on podstavci and stavci use the old (pre-amendment) numbering consistently ('dosadašnji stavak 7., koji postaje stavak 8.', 'dosadašnji stavci 8. i 9.'); our consolidator lost track of which stavak the later podstavak instructions apply to and renumbered 7 to 8 before 8 and 9."
+ },
+ {
+  "cid": "C3b26075f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering order / lost stavak context",
+  "explanation": "The act's later instructions on podstavci and stavci use the old (pre-amendment) numbering consistently ('dosadašnji stavak 7., koji postaje stavak 8.', 'dosadašnji stavci 8. i 9.'); our consolidator lost track of which stavak the later podstavak instructions apply to and renumbered 7 to 8 before 8 and 9."
+ },
+ {
+  "cid": "Ccf385b65",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering order / lost stavak context",
+  "explanation": "The act's later instructions on podstavci and stavci use the old (pre-amendment) numbering consistently ('dosadašnji stavak 7., koji postaje stavak 8.', 'dosadašnji stavci 8. i 9.'); our consolidator lost track of which stavak the later podstavak instructions apply to and renumbered 7 to 8 before 8 and 9."
+ },
+ {
+  "cid": "C06fb00d2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier renumbering not applied",
+  "explanation": "The act inserts stavci 3-6 and renumbers old 3-13 to 7-17, so stavak 17 exists when 18 and 19 are added; consistent wording, our consolidation failed earlier."
+ },
+ {
+  "cid": "Cf30ee0b0",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier renumbering not applied",
+  "explanation": "The act inserts new stavak 4, renumbers old 4 and 5 to 5 and 6, then adds stavak 7 after 6; wording is consistent, the failure is in our consolidation."
+ },
+ {
+  "cid": "C7e3be004",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Article 53 has three unlabelled stavci; stavak 3 ('Odredba stavka 1. točke 1. i stavka 2. točke 1. ...') exists and contains the quoted words."
+ },
+ {
+  "cid": "C910ca322",
+  "verdict": "artefact",
+  "artefact_cause": "parser: '(2)' label glued to text",
+  "explanation": "Article 9 stavak 2 is printed as '(2)Upravljačko tijelo ...' without a space, so our parser missed the stavak; točke 1, 4 and 5 exist with the quoted words."
+ },
+ {
+  "cid": "C2aae7e73",
+  "verdict": "artefact",
+  "artefact_cause": "parser: '(2)' label glued to text",
+  "explanation": "Article 9 stavak 2 is printed as '(2)Upravljačko tijelo ...' without a space, so our parser missed the stavak; točke 1, 4 and 5 exist with the quoted words."
+ },
+ {
+  "cid": "Ceebceddc",
+  "verdict": "artefact",
+  "artefact_cause": "parser: '(2)' label glued to text",
+  "explanation": "Article 9 stavak 2 is printed as '(2)Upravljačko tijelo ...' without a space, so our parser missed the stavak; točke 1, 4 and 5 exist with the quoted words."
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "key": "S22-00",
+  "bylaw": "2020/134/2566",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/134/2566",
+   "title": "Pravilnik o obrascima zahtjeva za stjecanje hrvatskog državljanstva prirođenjem i za prestanak hrvatskog državljanstva te načinu vođenja i sadržaju Evidencije o stjecanju hrvatskog državljanstva prirođenjem i po međunarodnim ugovorima te Evidencije o prestanku hrvatskog državljanstva",
+   "id": "2020/134/2566#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "Obrasci 1 i 2 (rubrika 10 i tablica 'Podaci o roditeljima'; isto u novim obrascima iz 2022/82/1227), Obrasci 4 i 5 (rubrika 14)",
+   "bylaw_quote": "Narodnost",
+   "law_provision": "Zakon o izmjenama i dopunama Zakona o hrvatskom državljanstvu, čl. 18 st. 2 (2011/130/2609); Zakon o hrvatskom državljanstvu čl. 16 (2011/130/2609, dopuna 2019/102/2050) i čl. 11 st. 4 (2019/102/2050); Ustav čl. 37 st. 1",
+   "law_quote": "Ministar nadležan za unutarnje poslove pravilnikom će propisati obrasce zahtjeva za stjecanje hrvatskog državljanstva prirođenjem i za prestanak hrvatskog državljanstva te način vođenja i sadržaj evidencije",
+   "explanation": "Every naturalisation form requires the applicant's 'narodnost' (ethnic affiliation), Obrasci 1-2 also require the ethnicity of the applicant's parents, and Obrasci 4-5 (release from and renunciation of Croatian citizenship) require it too. The ZHD makes ethnic affiliation legally relevant only for a 'pripadnik hrvatskog naroda' (čl. 16) and the emigrant exception in čl. 11 st. 4; for the other naturalisation grounds and for release or renunciation (čl. 18, 21) it plays no role. The authorisation covers only the forms; it sets no conditions for collecting ethnic data, which Ustav čl. 37 st. 1 requires to be set by law where processing is not consent-based, and which is a special category under GDPR art. 9(1). The consent sentence on the forms covers only forwarding data for checks, and consent given in a mandatory application form is not freely given. The 2022 amendment (2022/82/1227) replaced Obrasci 1-2 but kept the 'Narodnost' fields.",
+   "defence": "The minister decides what a form contains; MUP must assess the čl. 16 and čl. 11 st. 4 grounds and security obstacles (čl. 8 st. 1 t. 5), and ethnicity can help verify identity and prior declarations; the applicant chooses to apply and signs a consent; in practice the field may be left blank.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S22-01",
+  "bylaw": "2020/134/2566",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/134/2566",
+   "title": "Pravilnik o obrascima zahtjeva za stjecanje hrvatskog državljanstva prirođenjem i za prestanak hrvatskog državljanstva te načinu vođenja i sadržaju Evidencije o stjecanju hrvatskog državljanstva prirođenjem i po međunarodnim ugovorima te Evidencije o prestanku hrvatskog državljanstva",
+   "id": "2020/134/2566#2",
+   "category": "contra_legem",
+   "bylaw_provision": "Obrasci 1-6, 'Prilozi uz zahtjev' (izvadci iz matice rođenih i matice vjenčanih)",
+   "bylaw_quote": "izvadak iz matice vjenčanih ne stariji od 6 mjeseci (za osobe u braku)",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 47 st. 2 (2009/47/1065; not changed by 2021/110/1930)",
+   "law_quote": "Službena osoba pribavit će po službenoj dužnosti podatke o činjenicama o kojima službenu evidenciju vodi javnopravno tijelo kod kojeg se vodi postupak, odnosno drugo javnopravno tijelo ili sud.",
+   "explanation": "The forms list as mandatory attachments extracts from the Croatian registers of births and marriages (the marriage extract 'not older than 6 months'). This applies also in Obrasci 4-6, where the applicant or child is a Croatian citizen whose birth and marriage are entered in Croatian state registers, and in Obrasci 1-2, where the bylaw itself requires the marriage to a Croatian citizen to be entered in the Croatian matica vjenčanih. ZUP čl. 47 st. 2 obliges the official to obtain ex officio data on facts kept in official records of a public authority, and the ZHD has no special rule. A bylaw cannot shift that burden onto the party, so the attachment lists are contrary to ZUP insofar as they cover Croatian registers. The 2022 amendment (2022/82/1227) repeated the requirement in the new Obrasci 1-2.",
+   "defence": "The attachment list is informative; ZUP čl. 47 st. 2 prevails anyway and officials can obtain the extracts themselves; many foreign applicants' births and marriages are not in Croatian registers, so documents are needed; ZUP čl. 47 st. 3 lets the authority ask the party to offer evidence.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S22-03",
+  "bylaw": "2020/134/2566",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/134/2566",
+   "title": "Pravilnik o obrascima zahtjeva za stjecanje hrvatskog državljanstva prirođenjem i za prestanak hrvatskog državljanstva te načinu vođenja i sadržaju Evidencije o stjecanju hrvatskog državljanstva prirođenjem i po međunarodnim ugovorima te Evidencije o prestanku hrvatskog državljanstva",
+   "id": "2020/134/2566#4",
+   "category": "internal",
+   "bylaw_provision": "Obrazac 6, 'Prilozi', list 'B) ZA ODRICANJE OD HRVATSKOG DRŽAVLJANSTVA'",
+   "bylaw_quote": "preslika presude nadležnog suda o razvodu braka djeteta (ako je brak razveden)",
+   "law_provision": "Internal: Obrazac 6, list for otpust (same act, 2020/134/2566); cf. Zakon o hrvatskom državljanstvu čl. 22 (1991/53/1272, st. 2 amended 2019/102/2050)",
+   "law_quote": "preslika presude nadležnog suda o razvodu braka roditelja (ako je brak razveden)",
+   "explanation": "For a child's renunciation (Obrazac 6), the attachment list asks for the divorce judgment of the 'child's' marriage, while the parallel list for release asks for the parents' divorce judgment; under ZHD čl. 22 the child's citizenship ceases by renunciation depending on the parents, so 'djeteta' is plainly wrong. The same renunciation list also refers to the case where 'zahtjev za otpust' is filed by one parent, and the list letters do not match the grounds on the forms (Obrazac 5 has two lists 'B)', Obrazac 6 has 'C)' then 'B)'). Obrazac 6 was not replaced by 2022/82/1227. The defect misstates the evidence required for the child's renunciation.",
+   "defence": "An obvious drafting slip; officials and applicants will read it as the parents' divorce judgment; no right depends on it.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S22-04",
+  "bylaw": "2022/38/475",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/38/475",
+   "title": "Pravila o utvrđivanju programa, postupka i načina provedbe ispita iz poznavanja pravnog poretka Republike Hrvatske",
+   "id": "2022/38/475#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 3 (with čl. 7 st. 5 and čl. 6 st. 3)",
+   "bylaw_quote": "Pisani dio ispita traje najduže 5 sati te se sastoji od sastavljanja dvije odvjetničke radnje iz područja iz članka 2. ovih Pravila na temelju spisa koji će Podnositelju zahtjeva biti dostupan tijekom izrade radnji, i to radnji, kako slijedi:",
+   "law_provision": "Zakon o odvjetništvu, čl. 36.a st. 4 (2021/126/2133 čl. 13)",
+   "law_quote": "odvjetnik iz države članice Europske unije polaže ispit samo iz područja za koje su takve razlike utvrđene",
+   "explanation": "ZOO čl. 36.a st. 4 limits the exam to the areas where substantial differences were found, and the Pravila repeat this in čl. 2 st. 4 and čl. 6 st. 3. But čl. 7 st. 3 makes the written part always consist of two documents 'from the areas in čl. 2', chosen from a closed list ('i to radnji, kako slijedi'), and čl. 7 st. 5 requires at least 6 points on each. The list covers civil, land-registry, enforcement, insolvency, criminal and constitutional documents but contains none for area c) (upravni postupak i upravni spor). An applicant referred only for area c) must therefore write documents in areas where no substantial difference was found, which the law does not allow; unlike the oral part (čl. 8 st. 1), the written part is not tied to the referred areas. The Pravila were amended by 2023/21/365, which is not in the local cache, so this may have been changed.",
+   "defence": "Read with čl. 6 st. 3, čl. 7 st. 3 lets the commission choose documents only from the referred areas; for area c) it could use the closest document type or rely on the oral part; Directive 2005/36 art. 3(1)(h) and art. 14 permit a practical test of ability to practise.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S22-05",
+  "bylaw": "2022/38/475",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/38/475",
+   "title": "Pravila o utvrđivanju programa, postupka i načina provedbe ispita iz poznavanja pravnog poretka Republike Hrvatske",
+   "id": "2022/38/475#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 5-6, čl. 5 st. 2 i 4",
+   "bylaw_quote": "troškova postupka obrade zahtjeva za utvrđivanje poznavanja pravnog poretka Republike Hrvatske koji iznose 1.500,00 kuna (tisućupetsto),",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 161 st. 1 i 3 (2009/47/1065); Zakon o odvjetništvu čl. 36.a st. 2 i 8 (2021/126/2133)",
+   "law_quote": "Javnopravno tijelo snosi redovite troškove postupka, osim troškova upravnih pristojbi ili drugih troškova koje stranke plaćaju po posebnim propisima.",
+   "explanation": "ZOO čl. 36.a st. 2 and 8 let the Komora set the programme, procedure and manner of the exam; no provision of ZOO authorises charging the applicant a flat fee for processing the request (1,500 kn), an exam fee (5,000 kn) and further costs. Enrolment is decided by a rješenje of a body with public authority, with appeal and priziv under ZOO čl. 46 st. 2 and čl. 60, so ZUP applies: the authority bears the regular costs of the procedure unless a special regulation provides otherwise (čl. 161 st. 1), and an advance may be ordered only for special expenses of taking evidence, with obustava left to discretion (čl. 161 st. 3). The Pravila instead require the processing fee as an advance and make obustava mandatory if it is not paid within 15 days (čl. 5 st. 4). A general act of the Komora is not a law that can impose a public charge on non-members; the 2022 Statut (2022/151/2366) lists these costs as Komora revenue, but it is also a Komora act. The 2023 amendment (2023/21/365, not cached) probably converted the amounts to euro; whether it changed the substance is unknown.",
+   "defence": "'Postupak' can include cost rules; the exam is a special service paid to the examiners, which ZUP čl. 161 st. 3 and čl. 162 st. 5 treat as special expenses borne by the party; ZOO čl. 85 presupposes 'troškova i naknade za upis'; EU law accepts reasonable fees for aptitude tests.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S22-10",
+  "bylaw": "2024/128/2133",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/128/2133",
+   "title": "Pravilnik o načinu obračuna i postupku uplate šumskog doprinosa",
+   "id": "2024/128/2133#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1-2",
+   "bylaw_quote": "Jedinice lokalne samouprave dužne su na vlastitim internetskim stranicama objaviti izvješće o prikupljenim i utrošenim sredstvima do 30. lipnja tekuće godine za prethodnu godinu.",
+   "law_provision": "Zakon o šumama, čl. 69 st. 4-5 (2018/68/1392; čl. 69 not changed by 2018/115/2249, 2019/98/1953, 2020/32/702, 2020/145/2795, 2023/101/1469 or 2024/36/576); Ustav čl. 135 st. 3 i čl. 137",
+   "law_quote": "Način obračuna i postupak uplate šumskog doprinosa iz ovoga članka ministar propisuje pravilnikom.",
+   "explanation": "Čl. 69 st. 5 authorises the minister to prescribe only the method of calculation and the payment procedure of the šumski doprinos. Čl. 5 of the Pravilnik also imposes duties on local self-government units: to adopt the Programme for use of the contribution by 31 March for the current year (čl. 69 st. 4 sets no deadline) and to publish on their own websites, by 30 June, an annual report with prescribed content. Duties of local units in their own sphere may be set only by law (Ustav čl. 135 st. 3, čl. 137), and nothing in the authorisation covers programme deadlines or reporting.",
+   "defence": "Čl. 69 st. 4 already obliges local units to adopt the Programme 'radi namjenskog korištenja i kontrole utroška'; the deadline and report only make that statutory control workable, and budget transparency rules require publication of such data anyway.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S22-11",
+  "bylaw": "2024/128/2133",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/128/2133",
+   "title": "Pravilnik o načinu obračuna i postupku uplate šumskog doprinosa",
+   "id": "2024/128/2133#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 3",
+   "bylaw_quote": "Izvješće mora obavezno sadržavati podatke o obveznicima plaćanja šumskog doprinosa, prikupljenim sredstvima te iznosu i namjeni utrošenih sredstava šumskog doprinosa.",
+   "law_provision": "Zakon o šumama, čl. 69 st. 1 i 5 (2018/68/1392); Ustav čl. 37 st. 1",
+   "law_quote": "Pravne i fizičke osobe, osim malih šumoposjednika, koje obavljaju prodaju proizvoda iskorištavanja šuma (drvni sortimenti) plaćaju jedinicama lokalne samouprave šumski doprinos",
+   "explanation": "The report that local units must publish on their websites (čl. 5 st. 2) must contain data on the payers of the contribution. Payers include natural persons (čl. 69 st. 1), so the bylaw orders online publication of personal and financial data (who sold timber and what was collected) without any basis in the Zakon o šumama, whose authorisation covers only calculation and payment. Under Ustav čl. 37 st. 1 processing without consent requires conditions set by law, and GDPR art. 6(1)(c)/(e) with art. 6(3) also needs a legal basis that defines the purpose. The provision is outside the authorisation in čl. 69 st. 5.",
+   "defence": "Data on payers of public levies and on use of public funds serve transparency; the clause can be read as requiring only aggregate data or names of legal persons; access-to-information rules encourage proactive publication.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S22-14",
+  "bylaw": "2025/127/1829",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/127/1829",
+   "title": "Pravilnik o provedbi Programa sufinanciranja analize sjemena soje na prisutnost genetski modificiranih organizama (GMO) za razdoblje od 2025. – 2030. godine",
+   "id": "2025/127/1829#2",
+   "category": "internal",
+   "bylaw_provision": "čl. 6 st. 4-5",
+   "bylaw_quote": "Na računu iz stavka 2. ovoga članka, mora biti naznačeno ime, prezime i OIB korisnika.",
+   "law_provision": "Internal: Pravilnik čl. 3 t. b) (same act, 2025/127/1829)",
+   "law_quote": "korisnici potpore su fizičke i pravne osobe upisane u Upisnik dobavljača poljoprivrednog sjemena i registrirani su za doradu sjemena",
+   "explanation": "Beneficiaries include legal persons (čl. 3 t. b), and seed processors are mostly companies, yet čl. 6 st. 4-5 require the proof of payment and the invoice to show the beneficiary's 'ime, prezime' (and OIB). Read literally, a legal person cannot meet these formal requirements, and an incomplete application can be rejected after the 5-day supplement period (čl. 8). The wording should refer to the name or firm and OIB of the beneficiary.",
+   "defence": "An obvious drafting slip; the Ministry will read 'ime, prezime' as the beneficiary's name, including a company name; no applicant is likely to be rejected on that ground.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

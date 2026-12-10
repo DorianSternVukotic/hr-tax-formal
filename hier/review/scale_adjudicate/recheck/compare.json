@@ -1,0 +1,60 @@
+{
+ "sampled": 30,
+ "rechecked": 30,
+ "still_confirmed": 26,
+ "second_verdicts": {
+  "CONFIRMED": 26,
+  "REJECTED": 4
+ },
+ "same_severity": 19,
+ "disagreements": [
+  {
+   "key": "S02-03",
+   "first": {
+    "verdict": "CONFIRMED",
+    "severity": "medium"
+   },
+   "second": {
+    "verdict": "REJECTED",
+    "severity": null,
+    "reason": "ZTK čl. 99 st. 2 makes Hanfa the body that conducts the qualifying exams and st. 7 lets it regulate how they are conducted; rules on how often a failed candidate may resit are an ordinary part of exam conduct, not a new admission condition. The occupational restriction itself (a qualification is required) comes from the law (čl. 96-99), and the bylaw still allows five sittings a year, with a tempo"
+   }
+  },
+  {
+   "key": "S06-11",
+   "first": {
+    "verdict": "CONFIRMED",
+    "severity": "medium"
+   },
+   "second": {
+    "verdict": "REJECTED",
+    "severity": null,
+    "reason": "The withdrawal of the right to prescribe aids at HZZO's expense is a contractual measure, not a public-law sanction: ZOZO čl. 90 st. 1, applied to aid contracts by st. 2, makes 'ugovorne kazne i druge mjere zbog neizvršavanja ugovornih obveza' part of the contractual regime, and čl. 96 lets HZZO regulate supervision of contractual obligations by a general act or the contract. The aids rulebook is "
+   }
+  },
+  {
+   "key": "S07-13",
+   "first": {
+    "verdict": "CONFIRMED",
+    "severity": "medium"
+   },
+   "second": {
+    "verdict": "REJECTED",
+    "severity": null,
+    "reason": "Čl. 48 authorises the minister to regulate how the public sale is conducted and how participants must act; a deposit and the conditions for keeping it are standard auction terms within that 'način provedbe ... prodaje'. Participation and the deposit are voluntary and the terms are announced and accepted (čl. 21 st. 3), so retaining the deposit is a civil-law consequence of breaching auction terms,"
+   }
+  },
+  {
+   "key": "S10-02",
+   "first": {
+    "verdict": "CONFIRMED",
+    "severity": "low"
+   },
+   "second": {
+    "verdict": "REJECTED",
+    "severity": null,
+    "reason": "The minister did fix the exempt amount: the first sentence of čl. 5 st. 12 exempts 'ukupni iznos primitaka' of the EU mobility grant, i.e. the ceiling is the grant itself as awarded under EU programme rules, which čl. 9 st. 1 t. 21 itself ties to accredited bodies and the EC financial regulation. The second sentence only says who sets the grant; it transfers no tax rule-making, and st. 13 refers t"
+   }
+  }
+ ]
+}

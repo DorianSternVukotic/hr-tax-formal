@@ -1,0 +1,262 @@
+[
+ {
+  "cid": "Cd18abc93",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: base is renumbered pročišćeni tekst (48a appears as art. 49)",
+  "explanation": "consolidation: base is renumbered pročišćeni tekst (48a appears as art. 49)"
+ },
+ {
+  "cid": "C0142274d",
+  "verdict": "artefact",
+  "artefact_cause": "parser: point 29 parsed as heading; instruction is consistent with same-act renumbering",
+  "explanation": "parser: point 29 parsed as heading; instruction is consistent with same-act renumbering"
+ },
+ {
+  "cid": "C3f13ab92",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item (3rd dash of stavak 4 exists)",
+  "explanation": "detector: positional dash item (3rd dash of stavak 4 exists)"
+ },
+ {
+  "cid": "Ca0e7bb13",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in art. 79 (third paragraph exists)",
+  "explanation": "parser: unlabelled stavci in art. 79 (third paragraph exists)"
+ },
+ {
+  "cid": "C05ec7b36",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)",
+  "explanation": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)"
+ },
+ {
+  "cid": "C6e4526f5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)",
+  "explanation": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)"
+ },
+ {
+  "cid": "C42a692d4",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)",
+  "explanation": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)"
+ },
+ {
+  "cid": "Ceca005a2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)",
+  "explanation": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)"
+ },
+ {
+  "cid": "C2b2c0a65",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)",
+  "explanation": "consolidation: earlier amendment not applied (NN 14/11, 2011/14/265, not in law family)"
+ },
+ {
+  "cid": "C75b6324c",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested podtočka 2. under točka 42) not recognised",
+  "explanation": "parser: nested podtočka 2. under točka 42) not recognised"
+ },
+ {
+  "cid": "Cd471c049",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'ovoga Zakona' but article 58(2)(a) as published reads 'ovog Zakona'; a near-miss quotation, so the instruction cannot be applied as worded.",
+  "evidence": {
+   "citing_eli": "2011/84/1799",
+   "citing_quote": "U članku 58. stavku 2. točki a) riječi: »iz članka 3. stavka 2. ovoga Zakona« zamjenjuju se riječima: »nadležne za civilno zrakoplovstvo«.",
+   "target_eli": "2009/69/1663",
+   "target_quote": "a) čelnik unutarnje ustrojstvene jedinice Ministarstva iz članka 3. stavka 2. ovog Zakona,"
+  }
+ },
+ {
+  "cid": "C0a347b70",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'ovoga Zakona' but article 58(5) as published reads 'ovog Zakona'; near-miss quotation, cannot be applied as worded.",
+  "evidence": {
+   "citing_eli": "2011/84/1799",
+   "citing_quote": "U stavku 5. riječi: »u programu iz članka 56. stavka 1. ovoga Zakona« zamjenjuju se riječima: »Nacionalnim programom sigurnosti u zračnom prometu«.",
+   "target_eli": "2009/69/1663",
+   "target_quote": "utvrđuju se u programu iz članka 56. stavka 1. ovog Zakona."
+  }
+ },
+ {
+  "cid": "C18a1f1fe",
+  "verdict": "artefact",
+  "artefact_cause": "detector: multi-article citation list mis-scoped (stavak 5 belongs to arts 3, 4, 9, 10, which have it)",
+  "explanation": "detector: multi-article citation list mis-scoped (stavak 5 belongs to arts 3, 4, 9, 10, which have it)"
+ },
+ {
+  "cid": "C1563745a",
+  "verdict": "artefact",
+  "artefact_cause": "detector: točka 7 belongs to članak 53 stavak 1, not članak 52",
+  "explanation": "detector: točka 7 belongs to članak 53 stavak 1, not članak 52"
+ },
+ {
+  "cid": "Cefb997ab",
+  "verdict": "artefact",
+  "artefact_cause": "detector: točka 7 belongs to članak 53 stavak 1, not članak 52",
+  "explanation": "detector: točka 7 belongs to članak 53 stavak 1, not članak 52"
+ },
+ {
+  "cid": "Cc32382e9",
+  "verdict": "artefact",
+  "artefact_cause": "detector: točka 7 belongs to članak 53 stavak 1, not članak 52",
+  "explanation": "detector: točka 7 belongs to članak 53 stavak 1, not članak 52"
+ },
+ {
+  "cid": "Ccacaf1f1",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Art. 289 cites the pravilnik provision as članak 207. stavak 7.; NN 110/2021 replaced art. 207 with four stavci, the pravilnik power now being stavak 4, and art. 289 was not updated (stavak 7 does not exist).",
+  "evidence": {
+   "citing_eli": "2018/21/419",
+   "citing_quote": "ako u slučajevima prestanka važenja ili ukidanja odobrenja na izbor depozitara ne postupi u skladu s odredbama pravilnika iz članka 207. stavka 7. ovoga Zakona",
+   "target_eli": "2021/110/1928",
+   "target_quote": "(4) Agencija pravilnikom detaljnije propisuje način postupanja UAIF-a i depozitara u slučajevima iz stavaka 1. i 2. ovoga članka."
+  }
+ },
+ {
+  "cid": "C24a52f93",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Art. 295 cites članak 6. stavak 6. (pravilnik power); NN 110/2021 replaced art. 6 with five stavci, the pravilnik power moving to stavak 5, and art. 295 was not updated.",
+  "evidence": {
+   "citing_eli": "2018/21/419",
+   "citing_quote": "pravilnike čije je donošenje propisano člankom 6. stavkom 6., člankom 8. stavkom 4.",
+   "target_eli": "2021/110/1928",
+   "target_quote": "(5) Agencija pravilnikom detaljnije propisuje obilježja AIF-ova koji se mogu osnovati temeljem ovoga Zakona"
+  }
+ },
+ {
+  "cid": "C5d2c0dcc",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Art. 187(2)(b) cites članak 191. stavak 1. točka 1., but art. 191(1) has lettered points a)-c) on cash accounts; the safekeeping rule with točka 1. on assets entrusted to depositaries is article 192(1)(1), probably meant.",
+  "evidence": {
+   "citing_eli": "2026/13/120",
+   "citing_quote": "b) ukupni iznos imovine AIF-ova koji je u skladu s člankom 191. stavkom 1. točkom 1. ovoga Zakona povjeren na pohranu depozitarima iz Republike Hrvatske"
+  }
+ },
+ {
+  "cid": "C460f6336",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "New art. 276(9) refers to 'stavka 13. ovoga članka' but the article ends at stavak 11; the corresponding request is probably that in stavak 8.",
+  "evidence": {
+   "citing_eli": "2026/13/120",
+   "citing_quote": "zaprimi zahtjev koji odgovara onome iz stavka 13. ovoga članka, dužna je bez odgode",
+   "target_eli": "2026/13/120",
+   "target_quote": "(8) Kada je Republika Hrvatska država članica domaćin UAIF-a iz druge države članice i kada za to ima opravdane razloge"
+  }
+ },
+ {
+  "cid": "Cada1561c",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "New art. 276(11) refers to 'stavka 15. ovoga članka' but the article ends at stavak 11; the notification meant is probably that in stavak 10.",
+  "evidence": {
+   "citing_eli": "2026/13/120",
+   "citing_quote": "zaprimi obavijest koja odgovara onoj iz stavka 15. ovoga članka, poduzet će primjerene mjere",
+   "target_eli": "2026/13/120",
+   "target_quote": "(10) Ako Agencija UAIF-u za AIF iz Republike Hrvatske kojim upravlja izda odobrenje za imenovanje depozitara"
+  }
+ },
+ {
+  "cid": "Ce6632c68",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "The same act (NN 52/2021) replaces art. 7 with two stavci, yet the new art. 17a(3) cites 'članka 7. stavka 3.', which does not exist; the act is internally inconsistent.",
+  "evidence": {
+   "citing_eli": "2021/52/1055",
+   "citing_quote": "udjela obveznika iz članka 7. stavka 3. ovoga Zakona",
+   "target_eli": "2021/52/1055",
+   "target_quote": "(2) Integrirani nacionalni energetski i klimatski plan za Republiku Hrvatsku donosi Vlada Republike Hrvatske, na prijedlog Ministarstva."
+  }
+ },
+ {
+  "cid": "C17346b38",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavci (1), (2) run together inline in one paragraph of art. 22",
+  "explanation": "parser: stavci (1), (2) run together inline in one paragraph of art. 22"
+ },
+ {
+  "cid": "Ca5d8369b",
+  "verdict": "artefact",
+  "artefact_cause": "parser: inline points 1)-4) in art. 25; unit exists (wording 'točke 1. stavak 1.' is merely inverted)",
+  "explanation": "parser: inline points 1)-4) in art. 25; unit exists (wording 'točke 1. stavak 1.' is merely inverted)"
+ },
+ {
+  "cid": "C52acfddb",
+  "verdict": "artefact",
+  "artefact_cause": "detector: citation list mis-scoped; cited units (57(2), 62(5), 77(8)) exist and 39, 42, 72 are cited whole",
+  "explanation": "detector: citation list mis-scoped; cited units (57(2), 62(5), 77(8)) exist and 39, 42, 72 are cited whole"
+ },
+ {
+  "cid": "Cded354b5",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "New art. 59.f refers to 'članaka 53.d i 53.e', which do not exist anywhere in the law; the rights are in the newly inserted articles 59.d and 59.e, which were probably meant.",
+  "evidence": {
+   "citing_eli": "2026/13/115",
+   "citing_quote": "Odredbe o načinu ostvarivanja prava iz članaka 53.d i 53.e ovoga Zakona razradit će se pravilnikom",
+   "target_eli": "2026/13/115",
+   "target_quote": "(1) Civilni invalid iz Domovinskog rata može ostvariti pravo na ortopedska i druga pomagala"
+  }
+ },
+ {
+  "cid": "Ccf5a0841",
+  "verdict": "artefact",
+  "artefact_cause": "detector: 'stavaka 1. i 2.' belongs to članak 11, which has them",
+  "explanation": "detector: 'stavaka 1. i 2.' belongs to članak 11, which has them"
+ },
+ {
+  "cid": "C2eb8ac6f",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Art. 64 has no stavci, only points 1-4; point 2 is exactly the duty to allow complaints in the official language, so 'stavkom 2.' should read 'točkom 2.' (sibling offences cite 'točkama 1. i 3.').",
+  "evidence": {
+   "citing_eli": "2018/115/2238",
+   "citing_quote": "u skladu s člankom 64. stavkom 2. ovoga Zakona",
+   "target_eli": "2014/19/362",
+   "target_quote": "2. omogućiti ulagateljima podnošenje pritužbi na službenom jeziku države u kojoj se nudi mirovinski program zatvorenog fonda"
+  }
+ },
+ {
+  "cid": "C1cb0fada",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Art. 39 cites 'članka 33. stavka 2.'; NN 138/2006 deleted stavak 2 of art. 33 and art. 39 was not adjusted.",
+  "evidence": {
+   "citing_eli": "2001/94/1588",
+   "citing_quote": "Propis iz članka 33. stavka 2. ovoga Zakona donijet će se u roku od 60 dana od dana početka primjene ovoga Zakona.",
+   "target_eli": "2006/138/3115",
+   "target_quote": "U članku 33. stavak 2. briše se."
+  }
+ },
+ {
+  "cid": "C27cb54e9",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 6 is a single paragraph of three sentences, yet its last sentence cites 'stavka 1. i 2'; sentences 1 and 2 were probably meant.",
+  "evidence": {
+   "citing_eli": "1991/18/577",
+   "citing_quote": "Djelatnost predškolskih organizacija iz stavka 1. i 2 ovoga članka organizira se i provodi"
+  }
+ }
+]

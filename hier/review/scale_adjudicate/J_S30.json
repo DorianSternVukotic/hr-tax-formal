@@ -1,0 +1,42 @@
+[
+ {
+  "key": "S30-06",
+  "bylaw": "2013/83/1804",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/83/1804",
+   "title": "Pravilnik o uvjetima za uvrštavanje u program monitoringa i provođenje programa monitoringa dodataka prehrani, hrane kojoj su dodani vitamini, minerali i druge tvari i hrane s prehrambenim i zdravstvenim tvrdnjama",
+   "id": "2013/83/1804#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 5 st. 5 (prije st. 7)",
+   "bylaw_quote": "Protiv rješenja iz stavka 7. ovoga članka nije dopuštena žalba, već se može pokrenuti upravni spor.",
+   "law_provision": "n/a (internal); renumbering by Pravilnik o izmjenama i dopunama, čl. 3 st. 5 (NN 59/2018, 2018/59/1234)",
+   "law_quote": "Dosadašnji stavci 5., 6. i 7. postaju stavci 3., 4. i 5.",
+   "explanation": "As published, st. 7 referred to itself ('rješenja iz stavka 7.'), although the rješenje is issued under st. 6. The 2018 amendment deleted st. 3-4 and renumbered st. 5-7 as st. 3-5 without correcting the reference. The provision is now st. 5 and points to a stavak 7 that no longer exists; the rješenje is now in st. 4. The rule on which decision has no appeal therefore rests on a wrong cross-reference.",
+   "defence": "Context makes the intended object obvious: the only rješenje in the article is the one granting or refusing inclusion (now st. 4), and čl. 8 st. 5 has the correct parallel wording.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S30-07",
+  "bylaw": "2013/83/1804",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/83/1804",
+   "title": "Pravilnik o uvjetima za uvrštavanje u program monitoringa i provođenje programa monitoringa dodataka prehrani, hrane kojoj su dodani vitamini, minerali i druge tvari i hrane s prehrambenim i zdravstvenim tvrdnjama",
+   "id": "2013/83/1804#4",
+   "category": "internal",
+   "bylaw_provision": "čl. 4 st. 5 (dodan NN 59/2018); čl. 9 st. 3",
+   "bylaw_quote": "za koje je dostavljena obavijest i sva propisana dokumentacija prema stavcima 2. i 3. ovog članka smatraju se uvrštenim u program monitoringa te se mogu staviti na tržište Republike Hrvatske",
+   "law_provision": "n/a (internal); Pravilnik o izmjenama i dopunama, čl. 2 st. 2-4 (NN 59/2018, 2018/59/1234)",
+   "law_quote": "U dosadašnjem stavku 4. koji postaje stavak 3. brišu se riječi: »elektroničkim putem«.",
+   "explanation": "The same 2018 amendment that added st. 5 deleted old st. 3 (the manner of submission) and renumbered old st. 4 as st. 3. That paragraph is the rule on the Ministry issuing a potvrda o uvrštavanju and contains no documentation. St. 5 therefore ties market access to 'dokumentacija prema stavcima 2. i 3.' by pointing to a paragraph about the Ministry's confirmation, which leaves it unclear whether marketing may start on notification or only once the potvrda is issued. Likewise čl. 9 st. 3 still refers to products 'iz članka 4., 5., 7. i 8.', although čl. 7 was deleted by NN 59/2018 (čl. 4).",
+   "defence": "The evident intent is that notification plus the st. 2 documents suffice ('smatraju se uvrštenim'), with the potvrda being declaratory. The dangling reference to čl. 7 in čl. 9 st. 3 is harmless.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

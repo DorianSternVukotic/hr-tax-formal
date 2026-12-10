@@ -1,0 +1,210 @@
+[
+ {
+  "cid": "C2a0a865f",
+  "verdict": "artefact",
+  "artefact_cause": "parser: annotation paragraphs shift stavak numbering",
+  "explanation": "Published st. 3 of art. 53 is 'Ustrojstvo upravnih tijela iz stavka 1. ovoga članka...' (our text has interleaved annotation paragraphs, so st. 3 looks like the annotation); the instruction adding 'i 2.' after '1.' is applicable."
+ },
+ {
+  "cid": "C7e7cfea7",
+  "verdict": "artefact",
+  "artefact_cause": "parser: locator lost točka 26 context",
+  "explanation": "Instruction 'U podtočki a)' follows the instruction on točka 26 and refers to its podtočka a) 'osoba na rukovodećoj poziciji'; word 'osoba' exists there."
+ },
+ {
+  "cid": "Ce6a4711b",
+  "verdict": "artefact",
+  "artefact_cause": "parser: duplicated (4) label from annotation of deleted stavak",
+  "explanation": "Our consolidated text carries '(4) Brisan' plus an annotation before the real (4) 'Nastavni plan i program osnovne škole sadrži obvezne i izborne predmete'; the instruction targets that real stavak and its words exist."
+ },
+ {
+  "cid": "C17fdb5f3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 2019 renumbering applied literally, duplicate point 4",
+  "explanation": "Words 'te koji' exist in the depozita point; ambiguity of 'točki 4.' stems from NN 126/2019 art. 66 renumbering 3. to 4. (not part of this instruction), so this instruction is applicable."
+ },
+ {
+  "cid": "C60271810",
+  "verdict": "artefact",
+  "artefact_cause": "digitisation: hard-wrapped lines merge paragraphs (pre-2000)",
+  "explanation": "1995 text is hard-wrapped; the word 'poginuloga' (Obitelj poginuloga hrvatskog branitelja) is in the article, stavak boundaries lost."
+ },
+ {
+  "cid": "Ce52d2b76",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 9 st. 1 podstavak 4 (4th dash item 'općeg izvida – analize i dopunskog općeg izvida MSP-a') contains the quoted words."
+ },
+ {
+  "cid": "Cfe2bcf72",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Instruction refers to 'podstavku 15.' but the article consists of numbered točke; point 15. 'nadležno tijelo' ends in '...stručnih kvalifikacija', so točki 15. was meant.",
+  "evidence": {
+   "citing_eli": "2019/70/1452",
+   "citing_quote": "U podstavku 15. iza riječi: »kvalifikacija« stavlja se zarez",
+   "target_eli": "2015/82/1569",
+   "target_quote": "15. nadležno tijelo – nadležne strukovne organizacije, središnja tijela državne uprave"
+  }
+ },
+ {
+  "cid": "C83c4acf5",
+  "verdict": "artefact",
+  "artefact_cause": "detector: case-sensitive match (sentence-initial capital)",
+  "explanation": "St. 2 begins 'Uvoz materijala'; the quoted »uvoz« differs only in capital letter, instruction is clearly applicable."
+ },
+ {
+  "cid": "Cc9e78bf3",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Podstavak 2 (2nd dash item) contains '(članak 36. stavak 5.)'."
+ },
+ {
+  "cid": "C17b8f0ec",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "St. 4 podstavak 3 (3rd dash item) '...iz djelokruga Državne uprave' exists."
+ },
+ {
+  "cid": "C2efe0849",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Podstavak 5 (5th dash item) 'ne ishodi suglasnost Državne uprave' exists."
+ },
+ {
+  "cid": "Cdc9d394e",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Instruction quotes '2000,00 do 10.000,00 kuna' but published st. 2 prints '2000,00 do 10.000, 00 kuna' (stray space); the words as quoted are not in the unit. Clearly the amount in st. 2 was meant.",
+  "evidence": {
+   "citing_eli": "2022/114/1710",
+   "citing_quote": "U stavku 2. riječi: »2000,00 do 10.000,00 kuna« zamjenjuju se riječima: »260,00 do 1320,00 eura«.",
+   "target_eli": "2019/125/2486",
+   "target_quote": "novčanom kaznom u iznosu od 2000,00 do 10.000, 00 kuna i odgovorna osoba u pravnoj osobi"
+  }
+ },
+ {
+  "cid": "C5cd87b4a",
+  "verdict": "artefact",
+  "artefact_cause": "digitisation: hard-wrapped lines (pre-2000)",
+  "explanation": "St. 2 is split over several wrapped lines in our text; 'eskontne stope Narodne banke Hrvatske' is in the second paragraph."
+ },
+ {
+  "cid": "Cae602710",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replacement of st. 2-4 did not shift stavci",
+  "explanation": "The act's new (2),(3),(4) replace old 2 and 3, so old 'Iznimno' stavak (citing 'članka 42. stavka 6.') becomes st. 5; '6.'->'9.' matches the renumbering of art. 42 in the same act."
+ },
+ {
+  "cid": "C5c3c1323",
+  "verdict": "artefact",
+  "artefact_cause": "parser: combined heading-and-article instruction split",
+  "explanation": "Published instruction reads 'U naslovu iznad članka 42. i u članku 42.'; 'primio volontera' is in the article text, which was applied."
+ },
+ {
+  "cid": "Cb06795f0",
+  "verdict": "artefact",
+  "artefact_cause": "detector: case-sensitive match (sentence-initial capital)",
+  "explanation": "St. 3 begins 'Sredstva temeljnog kapitala'; quoted »sredstva« differs only by capital letter."
+ },
+ {
+  "cid": "C896be40d",
+  "verdict": "artefact",
+  "artefact_cause": "detector: case-sensitive match (Zakona/zakona)",
+  "explanation": "Published base has 'ovoga zakona'; quote has 'ovoga Zakona' - capitalisation only (pre-2000 text)."
+ },
+ {
+  "cid": "Cdf888c4f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 'HCR' replaced inside 'HCR-a'",
+  "explanation": "Published text has 'Voditelj radilišta HCR-a' in st. 3; our earlier replacement of 'HCR' produced 'Ministarstvo-a' and consumed the target."
+ },
+ {
+  "cid": "Ca8f7ef02",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 'HCR' replaced inside 'HCR-a'",
+  "explanation": "Published art. 33 contains 'HCR-a'; our replacement of 'HCR' mangled it ('Ministarstvo-a') so the second replacement failed."
+ },
+ {
+  "cid": "C979424c0",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 'HCR' replaced inside 'HCR-a'",
+  "explanation": "Published art. 46 contains 'djelatnici HCR-a'; the instruction is applicable, our substring replacement consumed the target."
+ },
+ {
+  "cid": "Cd582c1ce",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: first replacement consumed overlapping second target",
+  "explanation": "Words '200.000,00 kuna' and '200.000,00 kuna do 500.000,00 kuna' both exist in st. 3; our first replacement changed both occurrences so the second quote vanished."
+ },
+ {
+  "cid": "Cf364f2ed",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: first replacement consumed overlapping second target",
+  "explanation": "Words '200.000,00 kuna' and '200.000,00 kuna do 500.000,00 kuna' both exist in st. 3; our first replacement changed both occurrences so the second quote vanished."
+ },
+ {
+  "cid": "C53d4985d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavak replacement misplaced, unlabelled stavci",
+  "explanation": "Published st. 4 'U obrazac putovnice... država rođenja i prebivališta' exists; our replacement of st. 3 inserted a new paragraph and shifted numbering."
+ },
+ {
+  "cid": "C32a77e74",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: overlapping quotes ('Državne uprave' inside 'čelnik Državne uprave')",
+  "explanation": "Both phrases are in published st. 1; first replacement consumed the second target."
+ },
+ {
+  "cid": "C25459845",
+  "verdict": "artefact",
+  "artefact_cause": "detector: case-sensitive match (sentence-initial capital)",
+  "explanation": "St. 2 begins 'Ovlašteni skladištari su dužni'; quote differs only by capital."
+ },
+ {
+  "cid": "C37ad8fd2",
+  "verdict": "artefact",
+  "artefact_cause": "detector: case-sensitive match (sentence-initial capital)",
+  "explanation": "St. 1 begins 'Ovlašteni skladištari koji'; quote differs only by capital."
+ },
+ {
+  "cid": "C44616928",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 70.a is one unnumbered stavak with dash items; podstavak 3 (3rd dash) 'tijela Hrvatskog saveza zadruga' exists."
+ },
+ {
+  "cid": "C8aba53dc",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Podstavak 1 (1st dash item) contains 'Hrvatskog saveza zadruga'."
+ },
+ {
+  "cid": "Cb64c8ba8",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Instruction quotes 'Uredbi EU 2016/1627' but art. 35.a st. 1 reads 'Uredbi (EU) 2016/1627' (parentheses omitted); near-miss quote.",
+  "evidence": {
+   "citing_eli": "2024/14/256",
+   "citing_quote": "U članku 35.a stavku 1. riječi: »Uredbi EU 2016/1627« zamjenjuju se",
+   "target_eli": "2020/144/2765",
+   "target_quote": "(1) Subjekt koji obavlja uzgoj tuna, sukladno Uredbi Vijeća (EZ) br. 869/2004 i Uredbi (EU) 2016/1627, dužan je provoditi radnje:"
+  }
+ },
+ {
+  "cid": "C8df7345e",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Instruction quotes 'županijskog, odnosno gradskog' with a comma, but art. 40 st. 2 reads 'županijskog odnosno gradskog' (no comma); the first quote is not in the unit.",
+  "evidence": {
+   "citing_eli": "2013/76/1525",
+   "citing_quote": "U članku 40. stavku 2. riječi: »županijskog, odnosno gradskog« i riječi: »županijski, odnosno gradski« brišu se.",
+   "target_eli": "1993/96/1878",
+   "target_quote": "Iznimno, činjenica rođenja nastala u inozemstvu upisuje se u maticu rođenih na temelju rješenja nadležnog županijskog odnosno gradskog ureda"
+  }
+ }
+]

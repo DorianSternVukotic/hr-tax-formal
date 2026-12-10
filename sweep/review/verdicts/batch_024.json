@@ -1,0 +1,287 @@
+[
+ {
+  "cid": "C68579656",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 136/2025 deleted stavak 2 of čl. 110 and renumbered the old stavak 4 (opća uputa) as stavak 3, but the transitional čl. 132 st. 3 still cites 'članka 110. stavka 4.'. Should now read stavka 3.",
+  "evidence": {
+   "citing_eli": "2018/67/1358",
+   "citing_quote": "Opću uputu iz članka 110. stavka 4. ovoga Zakona Glavni državni odvjetnik Republike Hrvatske donijet će u roku od 30 dana",
+   "target_eli": "2025/136/2015",
+   "target_quote": "Dosadašnji stavak 4. postaje stavak 3."
+  }
+ },
+ {
+  "cid": "C8fb2409f",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Penal čl. 98 cites 'pravilnika iz stavka 11. ovoga članka', but čl. 98 has no stavak 11; the pravilnik is in čl. 75. stavak 11. (copied from čl. 75). Should read 'iz članka 75. stavka 11.'.",
+  "evidence": {
+   "citing_eli": "2018/99/1913",
+   "citing_quote": "ako trguje s divljači koja nije na popisu vrsta koji se nalazi u prilogu I. pravilnika iz stavka 11. ovoga članka ili prevozi za prodaju",
+   "target_eli": "2018/99/1913",
+   "target_quote": "(11) Obrazac potvrde o podrijetlu divljači i njezinih dijelova i način označavanja divljači ministar propisuje pravilnikom."
+  }
+ },
+ {
+  "cid": "C95fd1a59",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Penal čl. 98 cites 'pravilnika iz stavka 11. ovoga članka', but čl. 98 has no stavak 11; the pravilnik is in čl. 75. stavak 11. (copied from čl. 75). Should read 'iz članka 75. stavka 11.'.",
+  "evidence": {
+   "citing_eli": "2018/99/1913",
+   "citing_quote": "ako trguje s divljači koja nije na popisu vrsta koji se nalazi u prilogu I. pravilnika iz stavka 11. ovoga članka ili prevozi za prodaju",
+   "target_eli": "2018/99/1913",
+   "target_quote": "(11) Obrazac potvrde o podrijetlu divljači i njezinih dijelova i način označavanja divljači ministar propisuje pravilnikom."
+  }
+ },
+ {
+  "cid": "C02482235",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 52 stavak 3 točka 4 ('podvrgnuti se zdravstvenom pregledu') exists; the detector looked at stavak 1 točka 4."
+ },
+ {
+  "cid": "C5468e50a",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 52 stavak 3 točka 4 ('podvrgnuti se zdravstvenom pregledu') exists; the detector looked at stavak 1 točka 4."
+ },
+ {
+  "cid": "C03e4a7ef",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 55 stavak 2 točka 3 exists (conditions for the ovlašteni aktuar); detector confused it with the dash sub-list."
+ },
+ {
+  "cid": "C8cf8f8eb",
+  "verdict": "artefact",
+  "artefact_cause": "detector: comma list mis-associated",
+  "explanation": "Čl. 11 stavak 3 and čl. 12 točke 1. and 2. all exist; the detector bound 'točaka 1. i 2.' to čl. 11."
+ },
+ {
+  "cid": "C01abf41c",
+  "verdict": "artefact",
+  "artefact_cause": "detector: comma list mis-associated",
+  "explanation": "Čl. 100 stavak 2 and stavak 3 točke 1. and 2. all exist; detector mis-bound the list."
+ },
+ {
+  "cid": "C07f4e82d",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another act",
+  "explanation": "'člankom 4. stavkom 3.' refers to Uredba (EU) 2021/821, not to this Zakon."
+ },
+ {
+  "cid": "Ce7bba6ce",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 75 cites 'članka 7. stavka 3. točaka 3., 5., 6., 7. i 8.', but čl. 7 stavak 3 has no točke; the administrative tasks are listed in stavak 4. Should read 'stavka 4.'.",
+  "evidence": {
+   "citing_eli": "2014/19/361",
+   "citing_quote": "a) administrativni poslovi iz članka 7. stavka 3. točaka 3., 5., 6., 7. i 8. ovoga Zakona",
+   "target_eli": "2014/19/361",
+   "target_quote": "(4) Administrativni poslovi iz stavka 2. točke 3. ovoga članka obuhvaćaju:"
+  }
+ },
+ {
+  "cid": "C093b8184",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 33/2023 rewrote čl. 72; the pravilnik authorisation is now in stavak 7 and stavak 8 no longer exists, but čl. 154 st. 3 still cites 'članka 72. stavka 8.'.",
+  "evidence": {
+   "citing_eli": "2013/80/1666",
+   "citing_quote": "Ministar nadležan za financije donijet će pravilnik iz članka 72. stavka 8. ovoga Zakona",
+   "target_eli": "2023/33/583",
+   "target_quote": "Način plaćanja i izvješćivanja, kao i postupak nadzora nad provedbom odredbi stavaka 3. i 4. ovoga članka"
+  }
+ },
+ {
+  "cid": "C9f463067",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 288 consists of unlabelled paragraphs; the third paragraph (subjects: skupštine fondova, poduzeća i druge pravne osobe) exists and is the one meant; pre-2000 text."
+ },
+ {
+  "cid": "C3292d50f",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 29 cites 'članka 27. stavka 2. točke 5.', but čl. 27 stavak 2 has no točke; the business plan is stavak 3 točka 5. Should read 'stavka 3.'.",
+  "evidence": {
+   "citing_eli": "2015/30/611",
+   "citing_quote": "Poslovni plan iz članka 27. stavka 2. točke 5. ovoga Zakona mora sadržavati najmanje:",
+   "target_eli": "2015/30/611",
+   "target_quote": "5. organizacijsku strukturu i poslovni plan društva za osiguranje za sljedeće tri poslovne godine"
+  }
+ },
+ {
+  "cid": "C4af2f1c8",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 454 stavak 13 refers to 'točke 1. ovoga stavka', but the stavak has no numbered points (just three paragraphs); the cited deadline is the 31 December 2017 deadline in the first paragraph.",
+  "evidence": {
+   "citing_eli": "2015/30/611",
+   "citing_quote": "Produljenje roka iz točke 1. ovoga stavka ukida se ako izvješće o napretku pokazuje da nije ostvaren značajan napredak",
+   "target_eli": "2015/30/611",
+   "target_quote": "(13) Neovisno o članku 165. stavku 4. ovoga Zakona i ne dovodeći u pitanje članak 165. stavke 5. – 10. ovoga Zakona"
+  }
+ },
+ {
+  "cid": "C64afe193",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Čl. 293 st. 2 cites 'članka 3. stavka 1. točke 2. podtočke a)', but čl. 3 is about the Agency's powers and has no such unit; the UCITS definition is in čl. 4. stavak 1. točka 2. podtočka a).",
+  "evidence": {
+   "citing_eli": "2016/44/1135",
+   "citing_quote": "iznimno od odredaba članka 3. stavka 1. točke 2. podtočke a), članka 252., članka 254., članka 257.",
+   "target_eli": "2016/44/1135",
+   "target_quote": "2. UCITS fond je otvoreni investicijski fond s javnom ponudom:"
+  }
+ },
+ {
+  "cid": "C92897e54",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Čl. 315 st. 2 cites 'članka 3. stavka 1. točke 2. podtočke a)', which does not exist in čl. 3; čl. 4. stavak 1. točka 2. podtočka a) (UCITS fond definition) was meant.",
+  "evidence": {
+   "citing_eli": "2016/44/1135",
+   "citing_quote": "neovisno o odredbi članka 3. stavka 1. točke 2. podtočke a) ovoga Zakona",
+   "target_eli": "2016/44/1135",
+   "target_quote": "2. UCITS fond je otvoreni investicijski fond s javnom ponudom:"
+  }
+ },
+ {
+  "cid": "C434bb61a",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 363 st. 5 cites 'stavkom 3. točkom 3.', but stavak 3 has no točke; the options to postpone/anonymise/not publish are in stavak 4 točka 3. Should read 'stavkom 4.'.",
+  "evidence": {
+   "citing_eli": "2019/126/2526",
+   "citing_quote": "postupiti na način predviđen stavkom 3. točkom 3. ovoga članka",
+   "target_eli": "2019/126/2526",
+   "target_quote": "3. ne objaviti nadzornu mjeru ako smatra da mogućnosti u točkama 1. i 2. ovoga stavka"
+  }
+ },
+ {
+  "cid": "C471708fc",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 371 st. 3 cites 'stavka 3. točaka 5. do 13.', but stavak 3 has no točke; points 5-13 are in stavak 2. Should read 'stavka 2.' (self-reference).",
+  "evidence": {
+   "citing_eli": "2019/126/2526",
+   "citing_quote": "U slučajevima iz stavka 3. točaka 5. do 13. ovoga članka Agencija može društvu za upravljanje",
+   "target_eli": "2019/126/2526",
+   "target_quote": "(2) Agencija može ukinuti rješenje kojim je dano odobrenje za rad društvu za upravljanje"
+  }
+ },
+ {
+  "cid": "C0c8164d9",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 151 stavak 2 točke 1. and 2. exist (prospekt, izvještaji)."
+ },
+ {
+  "cid": "Ce9bfad69",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 151 stavak 2 točka 3 ('ključne podatke za ulagatelje') exists."
+ },
+ {
+  "cid": "C80da2c20",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 57.a st. 7 cites 'stavka 2. točke 8.', but stavak 2 has no točke; 'isplata u naravi' is stavak 1 točka 8. Should read 'stavka 1.'.",
+  "evidence": {
+   "citing_eli": "2026/13/119",
+   "citing_quote": "Isplata u naravi iz stavka 2. točke 8. ovoga članka može se aktivirati samo za ispunjavanje zahtjeva",
+   "target_eli": "2026/13/119",
+   "target_quote": "isplata u naravi (engl. Redemption in kind)"
+  }
+ },
+ {
+  "cid": "C649f90dd",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 258 stavak 1 točka d) (25% udjela UCITS fonda) exists."
+ },
+ {
+  "cid": "C21c7b274",
+  "verdict": "artefact",
+  "artefact_cause": "detector: wrong article",
+  "explanation": "The reference is to čl. 84 stavak 3 točke 2. and 4., which exist; detector checked the citing čl. 85."
+ },
+ {
+  "cid": "C2da56457",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "'stavka 1. ove točke' is the first paragraph of točka 10 in a pre-2000 text; exists."
+ },
+ {
+  "cid": "Cc0fc31fc",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 8 cites 'članka 2. stavka 5. točke 1.', but čl. 2 has no stavci, only Roman-numbered groups; group V. Oružje točka 1 (revolveri i pištolji) was probably meant.",
+  "evidence": {
+   "citing_eli": "2002/136/2202",
+   "citing_quote": "na prodane proizvode iz članka 2. stavka 5. točke 1. ovoga Zakona tijelima državne vlasti",
+   "target_eli": "2002/136/2202",
+   "target_quote": "Predmet oporezivanja su sljedeći luksuzni proizvodi:"
+  }
+ },
+ {
+  "cid": "C403f11f7",
+  "verdict": "fault",
+  "fault_type": "unbalanced-paren",
+  "severity": "clerical",
+  "explanation": "The inserted stavak 4 of čl. 67 is printed with the label '4)' lacking the opening parenthesis (other stavci are '(5)'); the reference to stavak 4 is otherwise sound, the candidate is a label misprint.",
+  "evidence": {
+   "citing_eli": "2018/118/2350",
+   "citing_quote": "4) Rješenje o upisu u evidenciju odobrenja za rad stranoj ovlaštenoj osobi donosi Komora.",
+   "target_eli": "2018/118/2350",
+   "target_quote": "(5) Protiv rješenja kojim je odlučeno o zahtjevu za izdavanje odobrenja za rad iz stavka 4. ovoga članka"
+  }
+ },
+ {
+  "cid": "C9b972668",
+  "verdict": "artefact",
+  "artefact_cause": "detector: comma list mis-associated",
+  "explanation": "All cited units exist (čl. 63 st. 3 t. 1,2,4; st. 8 t. 1-4; čl. 64 st. 2 t. 1,3,4; čl. 65 st. 3 t. 1,2,4; st. 6 t. 1,2)."
+ },
+ {
+  "cid": "C2490a704",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 85/2015 rewrote čl. 10 (now only stavci 1-2), removing the old stavak 3 on the pravilnik about the Središnji katalog; čl. 64 st. 1 still cites 'članka 10. stavka 3.'.",
+  "evidence": {
+   "citing_eli": "2013/25/403",
+   "citing_quote": "Pravilnike iz članka 10. stavka 3., članka 14. i članka 34. stavka 3. ovog Zakona",
+   "target_eli": "2015/85/1649",
+   "target_quote": "Odredbe ovoga članka ne primjenjuju se na informacije za koje postoje ograničenja prava na pristup"
+  }
+ },
+ {
+  "cid": "C834185f9",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 4 stavak 4 has points a) to f); a) to e) exist."
+ },
+ {
+  "cid": "C4a3b0616",
+  "verdict": "artefact",
+  "artefact_cause": "detector: unit exists at stated level",
+  "explanation": "Čl. 4 stavak 4 has points a) to f); a) to e) exist."
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "key": "S04-09",
+  "bylaw": "2020/2/24",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/2/24",
+   "title": "Pravilnik o organizacijskim zahtjevima za mirovinsko društvo za upravljanje dobrovoljnim mirovinskim fondovima",
+   "id": "2020/2/24#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 7",
+   "bylaw_quote": "(7) Osobe uključene u investicijski proces ne smiju biti članovi uprave, nadzornog odbora ili prokuristi:",
+   "law_provision": "Zakon o dobrovoljnim mirovinskim fondovima, čl. 43 st. 2 (NN 19/14, 2014/19/362; unchanged by 29/18, 115/18, 156/23, 52/25, 13/26); see also čl. 60 st. 3",
+   "law_quote": "(2) Član uprave ili prokurist mirovinskog društva ne može biti član uprave, nadzornog odbora ili prokurist:",
+   "explanation": "ZDMF imposes the board-seat incompatibility only on members of the management board and prokurists (čl. 43 st. 2). The Pravilnik copies essentially the same list of institutions but applies it to every person »uključen u investicijski proces«: analysts, traders, risk staff and others. For relevant persons who sit on bodies of issuers, the law chose a softer rule in čl. 60 st. 3: they may sit there but must not influence investment decisions. That provision shows the legislature accepted such seats. Barring investment staff from board seats at any bank, insurer or other Hanfa-licensed entity restricts free choice of occupation (Ustav čl. 55), which only a law may do (čl. 16).",
+   "defence": "ZDMF čl. 67 a) t. 2 (sukob interesa) and čl. 59 st. 5 (»postupke, uvjete, dokumentaciju, sudionike ... vezane za investicijski proces«) let Hanfa decide who may take part in the investment process. On this reading the rule organises the company rather than banning the individual.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-10",
+  "bylaw": "2020/2/24",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/2/24",
+   "title": "Pravilnik o organizacijskim zahtjevima za mirovinsko društvo za upravljanje dobrovoljnim mirovinskim fondovima",
+   "id": "2020/2/24#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 58 (cf. čl. 59 st. 1)",
+   "bylaw_quote": "na odgovarajući se način primjenjuju odredbe zakona kojima se uređuje prikupljanje, korištenje i zaštita podataka za potrebe kaznenog postupka.",
+   "law_provision": "Zakon o dobrovoljnim mirovinskim fondovima, čl. 309.c (added by NN 115/18, 2018/115/2238; not amended since)",
+   "law_quote": "Agencija i mirovinska društva dužna su u vezi s obradom osobnih podataka u izvršavanju svojih zadaća i obavljanju poslova postupati u skladu s Uredbom (EU) 2016/79.",
+   "explanation": "ZDMF čl. 309.c requires Hanfa to process personal data in its tasks under the GDPR (the law's »2016/79« evidently means 2016/679). Čl. 58 instead applies, »na odgovarajući način«, the rules for data in criminal proceedings to the whistleblower and the reported person. Those rules are the ZKP and the act on processing by competent authorities for criminal offences (NN 68/18, 2018/68/1391), which by its čl. 1 covers only those authorities. Hanfa acts here as an administrative supervisor. Under Ustav čl. 37, the conditions for processing personal data are set by law, so a bylaw cannot switch to a different regime from the one the law prescribes. Čl. 59 st. 1 then applies the general data-protection law, so the Pravilnik is internally contradictory about which regime governs.",
+   "defence": "»Na odgovarajući način« can be read as borrowing only the confidentiality safeguards of criminal procedure, such as protecting the informant's identity. ZDMF čl. 55.c st. 4 itself requires »jasna pravila o povjerljivosti«, and čl. 59 st. 1 confirms that the general data-protection law applies.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-11",
+  "bylaw": "2020/2/24",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/2/24",
+   "title": "Pravilnik o organizacijskim zahtjevima za mirovinsko društvo za upravljanje dobrovoljnim mirovinskim fondovima",
+   "id": "2020/2/24#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 26 st. 3 (former čl. 27 st. 3, as amended by NN 70/24, 2024/70/1206 čl. 11); čl. 62 st. 1 and 4 (as amended by 2024/70/1206 čl. 27, 29)",
+   "bylaw_quote": "U stavku 3. broj: »61« zamjenjuje se brojem »56«.",
+   "law_provision": "Pravilnik (NN 2/20, 2020/2/24) čl. 56 st. 1, the provision the amended reference now points to",
+   "law_quote": "(1) Hanfa će po primitku pisane obavijesti o povredi propisa potvrditi primitak iste na poštansku ili elektroničku adresu koju je naveo podnositelj",
+   "explanation": "Original čl. 27 st. 3 required the company to notify Hanfa of significant risk-policy changes »na način propisan odredbama članka 61.«, the electronic-delivery rule. The 2024 amendment renumbered articles 24-30 to 23-29 and articles 60-61 to 61-62. In the former čl. 27 (now čl. 26) st. 3 it replaced 61 with 56. Čl. 56 governs how Hanfa handles whistleblower reports, while the delivery rule is now čl. 62. Conversely, the new čl. 62 st. 1, and the unchanged st. 4, still cite the »obavijest iz članka 27. stavka 3.«, which after renumbering is the liquidity-risk duty (former čl. 28 st. 3), not a notification. Both references now point to the wrong provisions, so the text no longer determines how the notification must be made.",
+   "defence": "These are obvious drafting slips; the notification duty itself is clear, and the intended references can be reconstructed from context.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-12",
+  "bylaw": "2020/2/24",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/2/24",
+   "title": "Pravilnik o organizacijskim zahtjevima za mirovinsko društvo za upravljanje dobrovoljnim mirovinskim fondovima",
+   "id": "2020/2/24#4",
+   "category": "internal",
+   "bylaw_provision": "čl. 26 st. 2 t. 5 (original text, 2020-2024)",
+   "bylaw_quote": "5. uvjete, sadržaj i učestalost izvještavanja funkcije upravljanja rizicima u skladu s člankom 23. stavkom 2. točkama 4. i 5. ovoga pravilnika.",
+   "law_provision": "Zakon o dobrovoljnim mirovinskim fondovima, čl. 58.a st. 2 (added by NN 115/18, 2018/115/2238)",
+   "law_quote": "(2) Funkcija upravljanja rizicima dužna je:",
+   "explanation": "As published, the Pravilnik has no Članak 23 (the numbering jumps from 22 to 24). The required content of the risk-management policy therefore pointed to a non-existent provision. The reporting duties of the risk function are in ZDMF čl. 58.a st. 2. The defect was in force from January 2020 until 2024/70/1206 čl. 10 replaced »23.« with »58.a« and »ovoga pravilnika« with »Zakona«.",
+   "defence": "The defect has been cured, and the intended meaning could be recovered from the law.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-14",
+  "bylaw": "2020/2/24",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/2/24",
+   "title": "Pravilnik o organizacijskim zahtjevima za mirovinsko društvo za upravljanje dobrovoljnim mirovinskim fondovima",
+   "id": "2020/2/24#6",
+   "category": "internal",
+   "bylaw_provision": "čl. 7 t. 2",
+   "bylaw_quote": "Zakonom o tržištu vrijednosnih papira (»Narodne novine« broj 84/02 i 138/06), Zakonom o kaznenim djelima protiv tržišta kapitala (»Narodne novine« broj 152/08)",
+   "law_provision": "Zakon o tržištu kapitala, čl. 599 st. 1 (NN 88/08, 2008/88/2812); also Kazneni zakon, čl. 381 st. 1 t. 2 (NN 125/11, 2011/125/2498)",
+   "law_quote": "Danom stupanja na snagu ovog Zakona prestaje važiti Zakon o tržištu vrijednosnih papira (»Narodne novine«, br. 84/02. i 138/06.).",
+   "explanation": "The fitness criteria for key-function holders look at criminal proceedings and convictions for offences »propisana« by ZTVP and ZKDPTK. ZTVP was repealed by ZTK 2008, and ZKDPTK by KZ 2011 (čl. 381 st. 1 t. 2). Both were repealed long before the Pravilnik was adopted in December 2019. Current market-abuse offences under KZ 2011 were not covered until 2024/70/1206 added the KZ, keeping the repealed acts alongside it. From 2020 to 2024 the criterion missed offences committed under the law then in force.",
+   "defence": "T. 4 (»drugi razlozi za sumnju u dobar ugled«) catches other cases, the old references still capture older convictions, and the gap was closed in 2024.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-21",
+  "bylaw": "2023/96/1433",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1433",
+   "title": "Pravilnik o načinu korištenja Registra Unije",
+   "id": "2023/96/1433#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 9 st. 3",
+   "bylaw_quote": "niti obavljati poslove ovlaštenog predstavnika iz članka 4. stavka 1. točke 5. ovog Pravilnika za druge vlasnike računa u Registru Unije",
+   "law_provision": "Pravilnik (2023/96/1433) čl. 4 st. 1 t. 5, the provision referred to",
+   "law_quote": "5. Jedinice lCER: znači jedinice dugoročno ovjerenih smanjenja emisija kako su definirane u članku 3. točka 9. Uredbe Komisije (EU) br. 389/2013.",
+   "explanation": "The conflict-of-interest ban for the national administrator's staff refers to the »ovlašteni predstavnik iz članka 4. stavka 1. točke 5.«. T. 5 defines lCER units. The account representative is defined in t. 12, which čl. 9 st. 1-2, čl. 10 and čl. 15 cite correctly. The prohibition therefore formally refers to a category that does not exist.",
+   "defence": "This is an obvious slip; the words »ovlašteni predstavnik« make the meaning clear, and Delegated Regulation 2019/1122 art. 7(2) applies directly.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-22",
+  "bylaw": "2023/96/1433",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1433",
+   "title": "Pravilnik o načinu korištenja Registra Unije",
+   "id": "2023/96/1433#2",
+   "category": "internal",
+   "bylaw_provision": "čl. 18 st. 3",
+   "bylaw_quote": "(3) Ako je vlasnik računa predmet postupka u slučaju nesolventnosti iz članka 15. stavka 1. ovog Pravilnika, nacionalni administrator unosi verificirane emisije",
+   "law_provision": "Pravilnik (2023/96/1433) čl. 16 st. 1, where insolvency is actually regulated",
+   "law_quote": "(1) Nacionalni administrator ovlaštenim predstavnicima privremeno zabranjuje pristup svim računima vlasnika računa ako zaprimi informacije da je vlasnik računa predmet postupka u slučaju nesolventnosti",
+   "explanation": "Čl. 18 st. 3 shifts the entry of verified emissions to the national administrator when the account holder is in insolvency proceedings »iz članka 15. stavka 1.«. Čl. 15 st. 1 deals with suspending representatives and verifiers under art. 30(1) of Regulation 2019/1122. Insolvency is in čl. 16 st. 1. The trigger for the administrator's duty is therefore misreferenced.",
+   "defence": "This is an obvious slip; the words »postupak u slučaju nesolventnosti« identify the intended case.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-23",
+  "bylaw": "2023/96/1433",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1433",
+   "title": "Pravilnik o načinu korištenja Registra Unije",
+   "id": "2023/96/1433#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 21 st. 1",
+   "bylaw_quote": "informacije o otvaranju računa u skladu s člankom 15. Delegirane uredbe Komisije (EU) br. 2019/1122 i člankom 5. ovog Pravilnika i informacije o ovlaštenim predstavnicima računa u skladu s člankom 21. Delegirane uredbe Komisije (EU) br. 2019/1122 i člankom 7. ovog Pravilnika",
+   "law_provision": "Pravilnik (2023/96/1433) čl. 5, the provision referred to",
+   "law_quote": "U Registru Unije, nacionalni administrator otvara i vodi nacionalne račune Republike Hrvatske te račune koji su u nadležnosti Republike Hrvatske",
+   "explanation": "When Croatia becomes the administering state for an aircraft operator, the operator must supply account-opening information »u skladu s ... člankom 5.« and representative information »u skladu s ... člankom 7.«. Čl. 5 concerns national accounts kept by the administrator. Čl. 7 lists the documents for opening operator accounts, while representatives are regulated in čl. 9. Missing the 30-day duty leads to suspension of access (st. 2), so these references define the content of a sanctioned obligation.",
+   "defence": "The referenced EU articles (15 and 21 of Regulation 2019/1122) define the content directly; the national cross-references are secondary.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-04",
+  "bylaw": "2015/95/1829",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/95/1829",
+   "title": "Uredba o kriterijima za stjecanje statusa ugroženih kupaca energije iz umreženih sustava",
+   "id": "2015/95/1829#5",
+   "category": "eu",
+   "bylaw_provision": "čl. 2 t. 1-2",
+   "bylaw_quote": "1. Direktiva 2009/72/EZ Europskog parlamenta i Vijeća od 13. srpnja 2009. godine o zajedničkim pravilima za unutarnje tržište električne energije i stavljanju izvan snage Direktive 2003/54/EZ (Tekst značajan za EGP),",
+   "law_provision": "Zakon o tržištu električne energije, čl. 2 st. 1 (NN 111/21, 2021/111/1940); EU: Directive 2009/72/EZ repealed by (EU) 2019/944 (EUR-Lex cache 32009L0072: force 0, end 2020-12-31), Directive 2009/73/EZ repealed by (EU) 2024/1788 (32009L0073: end 2024-08-03)",
+   "law_quote": "Ovim Zakonom u hrvatsko zakonodavstvo preuzima se Direktiva (EU) 2019/944 Europskog parlamenta i Vijeća od 5. lipnja 2019. o zajedničkim pravilima za unutarnje tržište električne energije i izmjeni Direktive 2012/27/EU",
+   "explanation": "Čl. 2 still says that the Uredba transposes Directives 2009/72/EZ and 2009/73/EZ. According to the cached EUR-Lex data, both are repealed: 2009/72 by 2019/944 with effect from 1.1.2021, and 2009/73 by 2024/1788. The Government amended the Uredba in 2022 and 2024 without updating čl. 2, while the electricity-market law now transposes 2019/944. The transposition clause therefore names EU acts that no longer exist.",
+   "defence": "The clause is declaratory. Protection of vulnerable customers continues under the successor directives (2019/944 art. 28-29), and the Uredba's content remains compatible with them.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

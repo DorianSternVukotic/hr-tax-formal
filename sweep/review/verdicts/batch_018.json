@@ -1,0 +1,238 @@
+[
+ {
+  "cid": "C7cf4e0ff",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference mis-split",
+  "explanation": "The 'stavak 3' belongs to 'članka 40. stavaka 1. i 3.'; art. 40 has stavci 1-6 and all other cited units (69. st. 2 podstavak 3, 74. st. 2 and 3, 76. st. 1, 3, 4) exist."
+ },
+ {
+  "cid": "C6d185043",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 210(5) cites art. 209(5) 'točaka 4. do 7.' but art. 209(5) has only points 1-6 (point 6 refers to art. 207); probably 'točaka 4. do 6.' was meant.",
+  "evidence": {
+   "citing_eli": "2020/133/2520",
+   "citing_quote": "troškove iz članka 209. stavka 5. točke 1. te točaka 4. do 7. ovoga Zakona naknadit će se",
+   "target_eli": "2020/133/2520",
+   "target_quote": "6. u slučaju iz članka 207. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "C0f631fe2",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 151/2022 replaced art. 18 with a text whose guarantee-letter provision is now stavak 1; art. 56(1) point 3 still cites 'članka 18. stavka 5.' (probably stavak 1 meant).",
+  "evidence": {
+   "citing_eli": "2020/133/2520",
+   "citing_quote": "a za navedene izdatke ne postoji jamstvo iz članka 18. stavka 5. ovoga Zakona",
+   "target_eli": "2022/151/2347",
+   "target_quote": "(1) Od državljanina treće zemlje koji dolazi u privatni ili poslovni posjet fizičkoj ili pravnoj osobi u Republici Hrvatskoj"
+  }
+ },
+ {
+  "cid": "Cea8f7990",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 151/2022 replaced art. 12; the government decree on the visa system is now in stavak 2, but art. 257(6) still cites 'članka 12. stavka 3.'.",
+  "evidence": {
+   "citing_eli": "2020/133/2520",
+   "citing_quote": "donijet će uredbu o hrvatskom viznom sustavu iz članka 12. stavka 3. ovoga Zakona",
+   "target_eli": "2022/151/2347",
+   "target_quote": "(2) Vlada Republike Hrvatske (u daljnjem tekstu: Vlada), na prijedlog ministarstva nadležnog za vanjske poslove, uredbom propisuje vizni sustav"
+  }
+ },
+ {
+  "cid": "C29e1a642",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference mis-split",
+  "explanation": "'točke 7.' belongs to 'članka 38. stavka 1.', which has points 1-7; art. 22 is cited as a whole."
+ },
+ {
+  "cid": "C5d808ae2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering of stavci not applied correctly",
+  "explanation": "NN 26/2026 renumbers stavci of art. 91 so the old stavak 10 becomes 12; our consolidation left stavci mislabelled (10, 9, 11, 10), so stavak 12 appears missing. The reference matches the act's own renumbering."
+ },
+ {
+  "cid": "Cbaaada6d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: partial replacement treated as whole-article",
+  "explanation": "NN 2018 amends only stavci 1, 2, 7 and 8 of art. 88; stavci 3-6 remain in force, so stavak 4 and 6 exist."
+ },
+ {
+  "cid": "C3f1810dc",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavak label lost",
+  "explanation": "The act replaces only the first sentence of existing stavak 9; our consolidation lost the '(9)' label, but stavak 9 exists."
+ },
+ {
+  "cid": "C298ceb31",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference mis-split",
+  "explanation": "'stavak 5' belongs to članak 88, which has stavak 5; art. 64 is cited as a whole."
+ },
+ {
+  "cid": "Cd2209e43",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 151/2022 replaced art. 45 by a single-paragraph text, removing stavak 2 (instructions of the Coordination Body); transitional art. 51(3) still cites 'članka 45. stavka 2.'.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "Upute iz članka 45. stavka 2. ovoga Zakona donijet će čelnik Koordinacijskog tijela do 1. siječnja 2019.",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Koordinator za strateško planiranje tijela državne uprave te regionalni i lokalni koordinatori odgovorni su za praćenje i izvješćivanje o provedbi akata strateškog planiranja"
+  }
+ },
+ {
+  "cid": "C4dd8aa80",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 69/2026 replaced art. 14 with a six-stavak text (the ordinance power is now stavak 6); transitional art. 22(2) still cites 'članka 14. stavka 8.'.",
+  "evidence": {
+   "citing_eli": "2022/151/2329",
+   "citing_quote": "donijeti pravilnike iz članka 14. stavka 8. i članka 16. stavka 7. ovoga Zakona",
+   "target_eli": "2026/69/835",
+   "target_quote": "(6) Ministar nadležan za rad pravilnikom propisuje sadržaj podataka, popis djelatnosti iz stavka 1. ovoga članka"
+  }
+ },
+ {
+  "cid": "C5ec6ff4e",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 149/2009 deleted points 6 and 8 and renumbered, leaving 11 points in art. 63(1), but art. 63(3) still refers to 'točke 1. - 13.'.",
+  "evidence": {
+   "citing_eli": "2001/107/1756",
+   "citing_quote": "(3) Novčanom kaznom iz stavka 2. ovoga članka kaznit će se za prekršaje iz stavka 1. točke 1. - 13. ovoga članka fizička osoba.",
+   "target_eli": "2009/149/3640",
+   "target_quote": "Dosadašnja točka 13. postaje točka 11."
+  }
+ },
+ {
+  "cid": "Cc37cd139",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "C14a826d4",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "C7d089f7b",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "Ccaf1e5ae",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "C92547399",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "Cf77cab9f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "Cb8024c04",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "C217253f9",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "C78140001",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "Ccbf0cc52",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "C556d4d82",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 35(1) points a)-d) consist of dash items cited by position as 'podtočka N'; the N-th dash item exists."
+ },
+ {
+  "cid": "C7fbec901",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 83/2023 deleted art. 7(3) and renumbered stavci 4-8 to 3-7, but transitional art. 15 still cites 'članka 7. stavka 8.' (now stavak 7).",
+  "evidence": {
+   "citing_eli": "2018/57/1156",
+   "citing_quote": "U skladu s člankom 7. stavkom 8. ovoga Zakona ministar nadležan za pomorstvo dužan je zaključiti ugovor o koncesiji",
+   "target_eli": "2023/83/1296",
+   "target_quote": "Dosadašnji stavci 4. do 8. postaju stavci 3. do 7."
+  }
+ },
+ {
+  "cid": "C72834372",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak merged into previous paragraph",
+  "explanation": "In the printed text of art. 205 the label '(2)' stands inline at the end of stavak 1; stavak 2 exists."
+ },
+ {
+  "cid": "C4722380f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference mis-split",
+  "explanation": "'točke 2., 6. i 7.' belongs to 'članka 187. stavka 2.', which has points 1-7; art. 176 st. 3 is cited without points."
+ },
+ {
+  "cid": "C5e311f59",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 406.a(6) cites 'članka 222. stavka 5.', but art. 222 has only stavci 1-4; probably stavak 4 (use of reserves) was meant.",
+  "evidence": {
+   "citing_eli": "2011/152/3144",
+   "citing_quote": "Na primjenu ostalih rezervi na odgovarajući se način primjenjuje odredba članka 222. stavka 5. ovoga Zakona.",
+   "target_eli": "2011/152/3144",
+   "target_quote": "(4) Dio zakonskih rezervi i rezervi kapitala koji prelazi iznos iz stavka 1. ovoga članka može se upotrijebiti:"
+  }
+ },
+ {
+  "cid": "Cab9f43fb",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference mis-split",
+  "explanation": "'točke 1.' belongs to 'članka 517. stavka 2.', which has points 1-5; art. 516 st. 2 is cited without points."
+ },
+ {
+  "cid": "Cd51a5cde",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference mis-split",
+  "explanation": "'stavka 4. do 6.' belongs to 'članka 517.', which has stavci 4 to 6; not art. 516."
+ },
+ {
+  "cid": "Cb3178e4a",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference mis-split",
+  "explanation": "'točke 4.' belongs to 'članka 569.', which has point 4; art. 567 is cited as a whole."
+ }
+]

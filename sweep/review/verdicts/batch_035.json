@@ -1,0 +1,259 @@
+[
+ {
+  "cid": "Cf2683178",
+  "verdict": "artefact",
+  "artefact_cause": "scope: article numbers refer to Kazneni zakon, not ZKP",
+  "explanation": "scope: article numbers refer to Kazneni zakon, not ZKP"
+ },
+ {
+  "cid": "C93a150a7",
+  "verdict": "artefact",
+  "artefact_cause": "scope: article 230 is of Kaznenog zakona (cited in same sentence), not this law",
+  "explanation": "scope: article 230 is of Kaznenog zakona (cited in same sentence), not this law"
+ },
+ {
+  "cid": "Ce3b4f9ae",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 5 was deleted by NN 120/2016 (eff. 1 Jan 2017) but article 9 still refers to salaries under articles 4 and 5; reference was not updated until 2019.",
+  "evidence": {
+   "citing_eli": "1999/10/245",
+   "citing_quote": "Rješenja o utvrđivanju plaće dužnosnika iz članka 4. i 5. ovoga Zakona donosi Ministarstvo pravosuđa.",
+   "target_eli": "2016/120/2614",
+   "target_quote": "članak 5. briše se."
+  }
+ },
+ {
+  "cid": "C274aa1df",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 5 was deleted by NN 120/2016 but article 6 still refers to pay set in articles 4 and 5; not updated until 2019.",
+  "evidence": {
+   "citing_eli": "2004/17/487",
+   "citing_quote": "Plaća dužnosnika utvrđena u člancima 4. i 5. ovoga Zakona uvećava se za 0,5%",
+   "target_eli": "2016/120/2614",
+   "target_quote": "članak 5. briše se."
+  }
+ },
+ {
+  "cid": "C317b66de",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 17/2019 deleted article 49 (replaced by new 49.i-49.n) but article 1023 still lists the empowerment in 'članak 49. stavak 3.'; probably 49.k or similar was meant.",
+  "evidence": {
+   "citing_eli": "2004/181/3142",
+   "citing_quote": "uvjetima, ovlastima i načinu provođenja istraga pomorskih nesreća (članak 49. stavak 3.),",
+   "target_eli": "2019/17/360",
+   "target_quote": "Članak 49. briše se."
+  }
+ },
+ {
+  "cid": "C73cd4ed8",
+  "verdict": "artefact",
+  "artefact_cause": "detector: citation is to article 49.lj (letter-suffixed article), which exists",
+  "explanation": "detector: citation is to article 49.lj (letter-suffixed article), which exists"
+ },
+ {
+  "cid": "Ca82d57d1",
+  "verdict": "artefact",
+  "artefact_cause": "scope: article 7 stavak 1 of EU Regulation 1143/2014, not this law",
+  "explanation": "scope: article 7 stavak 1 of EU Regulation 1143/2014, not this law"
+ },
+ {
+  "cid": "Ca9a9d44e",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 114/2011 deleted articles 58, 58.a and 62, but the penal provision still cites the working-hours articles 'članak 58. – članak 62.'.",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "se u svom poslovanju ne pridržava odredbi kojima je propisano radno vrijeme u djelatnosti trgovine (članak 58. – članak 62.)",
+   "target_eli": "2011/114/2222",
+   "target_quote": "Članci 58., 58.a i 62. brišu se."
+  }
+ },
+ {
+  "cid": "Cb664bbf0",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 114/2011 deleted articles 58, 58.a and 62, but the penal provision still cites 'članak 58. – 62.'.",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "se ne pridržava propisanog radnog vremena (članak 58. – 62.),",
+   "target_eli": "2011/114/2222",
+   "target_quote": "Članci 58., 58.a i 62. brišu se."
+  }
+ },
+ {
+  "cid": "Cebbec9f4",
+  "verdict": "artefact",
+  "artefact_cause": "detector: 'stavak 6.' belongs to cited čl. 77, which has stavak 6",
+  "explanation": "detector: 'stavak 6.' belongs to cited čl. 77, which has stavak 6"
+ },
+ {
+  "cid": "C3dfa4ce6",
+  "verdict": "artefact",
+  "artefact_cause": "scope: Prilog VIII. točka 2., not an article unit",
+  "explanation": "scope: Prilog VIII. točka 2., not an article unit"
+ },
+ {
+  "cid": "C11a13519",
+  "verdict": "artefact",
+  "artefact_cause": "scope: annex of Directive 2014/65/EU",
+  "explanation": "scope: annex of Directive 2014/65/EU"
+ },
+ {
+  "cid": "Cabd96c4f",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Penal article 98 (as published) refers to 'pravilnika iz stavka 11. ovoga članka' but contains no stavak 11; the pravilnik is in članak 75. stavak 11., so 'članka 75. stavka 11.' was meant.",
+  "evidence": {
+   "citing_eli": "2018/99/1913",
+   "citing_quote": "ako trguje s divljači koja nije na popisu vrsta koji se nalazi u prilogu I. pravilnika iz stavka 11. ovoga članka",
+   "target_eli": "2018/99/1913",
+   "target_quote": "(11) Obrazac potvrde o podrijetlu divljači i njezinih dijelova i način označavanja divljači ministar propisuje pravilnikom."
+  }
+ },
+ {
+  "cid": "Cda377265",
+  "verdict": "artefact",
+  "artefact_cause": "detector: elliptical 'stavkom 3.' refers to čl. 143 stavak 3 just cited, which exists",
+  "explanation": "detector: elliptical 'stavkom 3.' refers to čl. 143 stavak 3 just cited, which exists"
+ },
+ {
+  "cid": "C8d799231",
+  "verdict": "artefact",
+  "artefact_cause": "detector: elliptical 'stavkom 3.' refers to čl. 143 stavak 3 just cited, which exists",
+  "explanation": "detector: elliptical 'stavkom 3.' refers to čl. 143 stavak 3 just cited, which exists"
+ },
+ {
+  "cid": "C69cbe006",
+  "verdict": "artefact",
+  "artefact_cause": "detector: elliptical 'stavkom 4./5.' refers to čl. 88 which has those stavci",
+  "explanation": "detector: elliptical 'stavkom 4./5.' refers to čl. 88 which has those stavci"
+ },
+ {
+  "cid": "C0cb7c473",
+  "verdict": "artefact",
+  "artefact_cause": "detector: 'točke 2. i 3.' are the points of stavak 2 referred to in the same sentence",
+  "explanation": "detector: 'točke 2. i 3.' are the points of stavak 2 referred to in the same sentence"
+ },
+ {
+  "cid": "Cd7789822",
+  "verdict": "artefact",
+  "artefact_cause": "scope: article 9 stavak 5 of Regulation 1272/2008",
+  "explanation": "scope: article 9 stavak 5 of Regulation 1272/2008"
+ },
+ {
+  "cid": "C8a9e03d3",
+  "verdict": "artefact",
+  "artefact_cause": "scope: article 8 stavak 5 of Regulation (EU) 2015/751",
+  "explanation": "scope: article 8 stavak 5 of Regulation (EU) 2015/751"
+ },
+ {
+  "cid": "C079a28e1",
+  "verdict": "artefact",
+  "artefact_cause": "detector: points belong to stavak 5 of the same article; stavak 5 exists with točke 1 and 2",
+  "explanation": "detector: points belong to stavak 5 of the same article; stavak 5 exists with točke 1 and 2"
+ },
+ {
+  "cid": "Cef658d73",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Penal provision cites 'članku 381. stavku 1. točkama 2. i 3.' but stavak 1 of članak 381 has only točke 1 and 2; točka 3 does not exist there (probably 'točki 2.' meant).",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "protivno članku 381. stavku 1. točkama 2. i 3. ovoga Zakona",
+   "target_eli": "2018/65/1329",
+   "target_quote": "2. dostaviti Agenciji potpunu specifikaciju pozicija po svakoj pojedinoj osobi"
+  }
+ },
+ {
+  "cid": "Cabaafa3e",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 66 cites 'stavka 2. točke 1.' of članak 64, but stavak 2 has no points; the point 1 (novčana pomoć) is in stavak 3, probably meant.",
+  "evidence": {
+   "citing_eli": "2018/118/2333",
+   "citing_quote": "Pravo na novčanu pomoć iz članka 64. stavka 1. točke 1. i stavka 2. točke 1. ovoga Zakona prestaje nezaposlenoj osobi ako:",
+   "target_eli": "2018/118/2333",
+   "target_quote": "(3) Nezaposlena osoba koju je Zavod uputio na osposobljavanje na radno mjesto kod poslodavca ima za dane provedene na osposobljavanju pravo na:"
+  }
+ },
+ {
+  "cid": "C68165222",
+  "verdict": "artefact",
+  "artefact_cause": "detector: elliptical 'stavka 10.'/'stavka 8.' refer to čl. 11 and čl. 15 just cited, which have them",
+  "explanation": "detector: elliptical 'stavka 10.'/'stavka 8.' refer to čl. 11 and čl. 15 just cited, which have them"
+ },
+ {
+  "cid": "C48bda524",
+  "verdict": "artefact",
+  "artefact_cause": "scope: 'stavka 5. – 6. istoga članka' refers to article 124 of Regulation 1303/2013",
+  "explanation": "scope: 'stavka 5. – 6. istoga članka' refers to article 124 of Regulation 1303/2013"
+ },
+ {
+  "cid": "C1046125f",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "Citation of the earlier Zakon o audiovizualnim djelatnostima gives NN 79/07; the act was published in NN 76/07 (act 2398), so 76/07 was meant.",
+  "evidence": {
+   "citing_eli": "2018/61/1266",
+   "citing_quote": "Postupci započeti prema odredbama Zakona o audiovizualnim djelatnostima (»Narodne novine«, br. 79/07. i 90/11.)",
+   "target_eli": "2007/76/2398"
+  }
+ },
+ {
+  "cid": "Cbe2fdd8e",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "Citation of the Kazneni zakon lists '11/03.'; NN 11/2003 contains no such act and the amendment is NN 111/03 (digit dropped).",
+  "evidence": {
+   "citing_eli": "2021/84/1555",
+   "citing_quote": "51/01., 11/03., 190/03. – Odluka Ustavnog suda Republike Hrvatske, 105/04."
+  }
+ },
+ {
+  "cid": "C522f5ede",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "Citation of the Kazneni zakon lists '11/03.'; NN 11/2003 contains no such act and the amendment is NN 111/03 (digit dropped).",
+  "evidence": {
+   "citing_eli": "2021/84/1555",
+   "citing_quote": "51/01., 11/03., 190/03. – Odluka Ustavnog suda Republike Hrvatske, 105/04."
+  }
+ },
+ {
+  "cid": "C346a3139",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: NN 84/11 and 80/13 acts amend the law under different titles",
+  "explanation": "catalogue: NN 84/11 and 80/13 acts amend the law under different titles"
+ },
+ {
+  "cid": "Cf36acfa4",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: issue holds authentic interpretation / amendment under title 'Hrvatski državni sabor'",
+  "explanation": "catalogue: issue holds authentic interpretation / amendment under title 'Hrvatski državni sabor'"
+ },
+ {
+  "cid": "Ca5ed81e1",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "Citation of the Kazneni zakon lists '11/03.'; NN 11/2003 contains no such act and the amendment is NN 111/03 (digit dropped).",
+  "evidence": {
+   "citing_eli": "2017/121/2758",
+   "citing_quote": "51/01., 11/03., 190/03. – Odluka Ustavnog suda Republike Hrvatske, 105/04."
+  }
+ }
+]

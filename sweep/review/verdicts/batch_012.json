@@ -1,0 +1,259 @@
+[
+ {
+  "cid": "C4b668dbf",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested numbered items under 1)",
+  "explanation": "Article 3 point 1) lists conditions numbered 1.-7., so podtočke 1. to 5. exist; the parser did not nest them.",
+  "evidence": {
+   "citing_eli": "2016/44/1136",
+   "citing_quote": "Odluku o tome udovoljava li sustav iz članka 4. stavka 1. ovoga Zakona uvjetima iz članka 3. točke 1. podtočaka 1. do 5. ovoga Zakona",
+   "target_eli": "2024/136/2245",
+   "target_quote": "1. ima najmanje tri sudionika, ne uključujući upravitelja toga sustava"
+  }
+ },
+ {
+  "cid": "Ca0c6a656",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested numbered items under 1)",
+  "explanation": "Same as the previous packet: točka 1) has numbered sub-items 1.-7.",
+  "evidence": {
+   "citing_eli": "2016/44/1136",
+   "citing_quote": "Odluku o tome udovoljava li sustav iz članka 4. stavka 2. ovoga Zakona uvjetima iz članka 3. točke 1. podtočaka 1. do 5. ovoga Zakona",
+   "target_eli": "2024/136/2245",
+   "target_quote": "1. ima najmanje tri sudionika, ne uključujući upravitelja toga sustava"
+  }
+ },
+ {
+  "cid": "C12bbf6d4",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested numbered items under 9)",
+  "explanation": "Article 3 točka 9) (nalog za prijenos) has numbered sub-items 1. and 2., so podtočka 1. exists.",
+  "evidence": {
+   "citing_eli": "2024/136/2245",
+   "citing_quote": "kako je definiran u točki 9. podtočki 1. ovoga članka",
+   "target_eli": "2012/59/1456",
+   "target_quote": "1. svaka instrukcija sudionika da se primatelju stavi na raspolaganje određeni iznos novčanih sredstava"
+  }
+ },
+ {
+  "cid": "C877642b6",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 17 (entry into force, NN 59/12) cites članak 1. stavak 3.; NN 136/24 deleted stavci 2 and 3 of članak 1 without adjusting article 17 (a largely spent provision), so the cited stavak no longer exists.",
+  "evidence": {
+   "citing_eli": "2012/59/1456",
+   "citing_quote": "osim članka 1. stavka 3., članka 3. točke 2. podtočke 2., 7. i 8., članka 9. stavka 3. i 4.",
+   "target_eli": "2024/136/2245",
+   "target_quote": "Stavci 2. i 3. brišu se."
+  }
+ },
+ {
+  "cid": "C8ae65743",
+  "verdict": "artefact",
+  "artefact_cause": "detector: citation split wrongly",
+  "explanation": "The citation reads 'člancima 124. i 125., člankom 161. stavkom 5.'; stavak 5 belongs to članak 161, which does have a stavak 5, not to članak 124."
+ },
+ {
+  "cid": "Cb7b12622",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Članak 74. stavak 1. has numbered točke 1. and 2., not 'točka b)'; given stavak 2 refers to circumstances in stavak 1. točka 2., 'točke 2.' was meant.",
+  "evidence": {
+   "citing_eli": "2026/22/254",
+   "citing_quote": "o postojanju okolnosti iz članka 74. stavka 1. točke b) ovoga Zakona, što je protivno odredbi članka 74. stavka 2. ovoga Zakona",
+   "target_eli": "2026/22/254",
+   "target_quote": "2. glavno društvo ili njegova grupa ne ispunjavaju bonitetne zahtjeve koji se na njih primjenjuju u skladu s pravom treće zemlje"
+  }
+ },
+ {
+  "cid": "C039316c0",
+  "verdict": "artefact",
+  "artefact_cause": "detector: citation split wrongly",
+  "explanation": "'članka 5.' is cited as a whole article and 'članka 330. stavaka 3. i 4.' exists (članak 330 has stavci 1-4); the detector attached stavak 4 to članak 5."
+ },
+ {
+  "cid": "Cd6695554",
+  "verdict": "artefact",
+  "artefact_cause": "parser: lettered/numbered nesting",
+  "explanation": "The cited 'podtočke od 1. do 5. ove točke' refer to numbered sub-items under točka 6; the parser did not nest them."
+ },
+ {
+  "cid": "C885e62ca",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Članak 7 has two unnumbered dash items (podstavci); 'podstavaka 1. i 2.' is the usual positional citation of them."
+ },
+ {
+  "cid": "C199af88c",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 100/18 deleted članak 6. stavak 4. of the Zakon o lijekovima, but članak 242. stavak 1. still lists 'članka 6. stavka 4.' among provisions authorising pravilnici.",
+  "evidence": {
+   "citing_eli": "2013/76/1522",
+   "citing_quote": "Pravilnike iz članka 6. stavka 4., članka 7. stavka 2., članka 8. stavka 3.",
+   "target_eli": "2018/100/1931",
+   "target_quote": "U Zakonu o lijekovima (»Narodne novine«, br. 76/13. i 90/14.) u članku 6. stavak 4. briše se."
+  }
+ },
+ {
+  "cid": "C84da92f4",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Članak 1 has no točke; the clause on termination due to public interest is članak 39. stavak 1. točka 5., which was probably meant (citing article 39 itself).",
+  "evidence": {
+   "citing_eli": "2018/99/1913",
+   "citing_quote": "U slučaju raskida iz članka 1. točke 5. ovoga Zakona koncesionar ima pravo na naknadu štete",
+   "target_eli": "2018/99/1913",
+   "target_quote": "5. raskidom ugovora o koncesiji prava lova zbog javnog interesa."
+  }
+ },
+ {
+  "cid": "Cf88bcc86",
+  "verdict": "artefact",
+  "artefact_cause": "detector: citation split wrongly",
+  "explanation": "The citation is 'članka 22.' (whole) and 'članka 24. stavaka 2. do 4.'; članak 24 has stavci 1-4, so nothing dangles."
+ },
+ {
+  "cid": "C3d84b593",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Članak 1 of the Zakon o međunarodnom privatnom pravu has no stavci, only točke 1.-3.; the scope of jurisdiction is točka 2., so 'točki 2.' was probably meant.",
+  "evidence": {
+   "citing_eli": "2017/101/2319",
+   "citing_quote": "primjenjuje se u opsegu određenom u članku 1. stavku 2. ovoga Zakona",
+   "target_eli": "2017/101/2319",
+   "target_quote": "2. nadležnost sudova i drugih tijela Republike Hrvatske u pravnim stvarima čiji su predmet odnosi iz točke 1. ovoga članka i pravila postupka"
+  }
+ },
+ {
+  "cid": "C26a7c705",
+  "verdict": "artefact",
+  "artefact_cause": "parser: lettered points with numbered sub-items",
+  "explanation": "Članak 38. stavak 1. has lettered points a)-c); under b) there are numbered items 1. and 2., so 'podtočke 1. ove točke' resolves."
+ },
+ {
+  "cid": "C3463a31a",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Članak 43 has only stavci 1-5, yet stavak 4 refers to 'stavcima 1. do 7. ovoga članka'; probably 1. do 5. (or 1. do 4.) was meant.",
+  "evidence": {
+   "citing_eli": "2023/155/2362",
+   "citing_quote": "Sadržajno isključivanje dobiti investicijskog subjekta utvrđuje se u skladu s člankom 30. ovoga Zakona i stavcima 1. do 7. ovoga članka.",
+   "target_eli": "2023/155/2362",
+   "target_quote": "(5) U smislu ovoga članka, dodjeljivi udio skupine MNP-a ili velike domaće skupine u kvalificirajućoj dobiti"
+  }
+ },
+ {
+  "cid": "C96ac16fa",
+  "verdict": "artefact",
+  "artefact_cause": "parser: lettered points with numbered sub-items",
+  "explanation": "Članak 46. stavak 6. has lettered points a)-c) with numbered items; 'podtočki 1. ove točke' refers to item 1. under a), which exists."
+ },
+ {
+  "cid": "C4d3a68a7",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 115/18 replaced članak 27 (now on persons acting jointly, two stavci); the old stavak 3 (company notifying the Agency of acquisitions/disposals of qualified holdings) is gone, but članak 202. stavak 1. točka 2. still cites članak 27. stavak 3.",
+  "evidence": {
+   "citing_eli": "2014/22/399",
+   "citing_quote": "ne obavijesti Agenciju o stjecanju i/ili otpuštanju kvalificiranog udjela u skladu s odredbom članka 27. stavka 3. ovoga Zakona",
+   "target_eli": "2018/115/2239",
+   "target_quote": "(1) Osobe koje djeluju zajednički jesu fizičke ili pravne osobe koje namjeravaju steći ili povećati kvalificirani udio"
+  }
+ },
+ {
+  "cid": "C35ab98f9",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavak 4 dropped",
+  "explanation": "Published NN 115/18 art. 65 amends stavci 2, 3, 5 and deletes 6 and 7 of članak 84, never deleting stavak 4 (which exists in the base text); our consolidation lost it.",
+  "evidence": {
+   "citing_eli": "2018/115/2239",
+   "citing_quote": "(5) Iznimno od stavka 4. ovoga članka, Društvo ima pravo na naknadu za upravljanje imovinom za pokriće tehničkih pričuva",
+   "target_eli": "2014/22/399",
+   "target_quote": "(4) Imovina za pokriće tehničkih pričuva povećava se prinosom od ulaganja tih sredstava."
+  }
+ },
+ {
+  "cid": "Cb127b172",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 115/18 art. 75 inserts stavci 3, 4 and 5 of članak 95 (the quotation is closed after stavak 3, so stavci 4 and 5 were not applied by us); they exist in the published text.",
+  "evidence": {
+   "citing_eli": "2018/115/2239",
+   "citing_quote": "(5) Ugovori o zajmu moraju sadržavati odredbu kojom se omogućava povlačenje pozajmljenih vrijednosnih papira na poziv u roku od 15 radnih dana."
+  }
+ },
+ {
+  "cid": "Ce30df58b",
+  "verdict": "artefact",
+  "artefact_cause": "detector: citation split wrongly",
+  "explanation": "The citation lists 'članaka 38. i 40.' (whole articles) and 'članka 47. stavka 2.', which exists; the detector attached stavak 2 to članak 38."
+ },
+ {
+  "cid": "C0ea0aabc",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered items in a table",
+  "explanation": "Članak 85. stavak 1. is a table of numbered rows 1.-19. (točka 18 is the family-pension row); the parser did not treat table rows as točke."
+ },
+ {
+  "cid": "C039d69c7",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered items in a table",
+  "explanation": "Članak 85. stavak 1. is a table of numbered rows 1.-19. (točka 18 is the family-pension row); the parser did not treat table rows as točke."
+ },
+ {
+  "cid": "C3209f3ab",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered items in a table",
+  "explanation": "Članak 85. stavak 1. is a table of numbered rows 1.-19. (točka 18 is the family-pension row); the parser did not treat table rows as točke."
+ },
+ {
+  "cid": "C97da3f94",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered items in a table",
+  "explanation": "Članak 85. stavak 1. is a table of numbered rows 1.-19. (točka 18 is the family-pension row); the parser did not treat table rows as točke."
+ },
+ {
+  "cid": "Cbb69c429",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered items in a table",
+  "explanation": "Članak 85. stavak 1. is a table of numbered rows 1.-19. (točka 18 is the family-pension row); the parser did not treat table rows as točke."
+ },
+ {
+  "cid": "C8e921e2d",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The citation is to članak 174. of the earlier Zakon o mirovinskom osiguranju (NN 157/13 etc., cited in full after the reference), not of this law."
+ },
+ {
+  "cid": "C024ede26",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The citation is to članak 174. stavak 3. of the earlier Zakon o mirovinskom osiguranju, identified by the NN citation that follows, not this law."
+ },
+ {
+  "cid": "C79f35b45",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The citation is to članak 174. stavak 3. of the earlier Zakon o mirovinskom osiguranju, identified by the NN citation that follows, not this law."
+ },
+ {
+  "cid": "Ca349dcc7",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered items in a table",
+  "explanation": "Članak 85. stavak 1. is a table of numbered rows 1.-19.; točke 12., 13. and 15. exist as rows."
+ },
+ {
+  "cid": "C5ac4ae4f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: citation split wrongly",
+  "explanation": "Članak 42. stavci 5. and 6. are cited whole; the točke 3., 8., ... belong to članak 85. stavak 1., which is a table of numbered rows 1.-19."
+ }
+]

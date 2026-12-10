@@ -1,0 +1,282 @@
+[
+ {
+  "key": "S05-15",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 18 st. 1 t. 4 i 5 (with st. 5 and 6)",
+   "bylaw_quote": "4. za proizvodna postrojenja koja ne koriste obnovljive izvore energije 5. za agrosunčane/agrosolarne elektrane.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 16 st. 1 (NN 2021/111/1940)",
+   "law_quote": "Za izgradnju novog proizvodnog postrojenja ili postrojenja za skladištenje energije, osim u slučaju jednostavnih građevina određenih propisima o prostornom uređenju i gradnji, Ministarstvo provodi javni natječaj za izdavanje energetskog odobrenja",
+   "explanation": "ZTEE makes a public tender mandatory for every new production or storage plant. It lists the exceptions exhaustively: simple structures, rekonstrukcija/revitalizacija (čl. 16 st. 2), a power increase of up to 25% (čl. 16 st. 3), geothermal plants (čl. 17 st. 12) and resolved land ownership (čl. 17 st. 13). Čl. 17 st. 14 repeats them as the only non-tender cases. The Uredba adds two new exemptions: all plants not using renewables, and agrosolar plants. For agrosolar plants it requires only ARKOD or location data, not resolved ownership (st. 6). The later amendments (NN 2023/83/1295, 2025/17/165, 2026/114/1369) and the OIE law add no such exemptions. Čl. 17 st. 36 authorises rules for plants 'za koja se provodi javni natječaj', not new exemptions from it.",
+   "defence": "Čl. 16 st. 6 links tendering to renewable-energy targets, so one could argue the tender regime was never meant for fossil plants. Agrosolar plants on private farmland would usually fall under the ownership exception of čl. 17 st. 13 anyway.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-16",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 st. 4-6 (also čl. 12 st. 4-6, čl. 14 st. 3 t. 5, čl. 15 st. 4 and 7-8)",
+   "bylaw_quote": "Ako je ponder EUn manji od pondera EUn utvrđenog energetskim odobrenjem nositelju projekta, a koji se naknadno utvrđuje pravomoćnom uporabnom dozvolom, nositelj projekta plaća jednokratnu naknadu u iznosu od 5 % od iznosa od cjelokupne investicije na račun Fonda.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 17 st. 36 (NN 2021/111/1940)",
+   "law_quote": "Uvjete javnog natječaja iz članka 16. stavka 1. ovoga Zakona, kriterije iz stavka 21. ovoga članka, rokove, način provedbe natječaja i sadržaj javnog natječaja za javno prikupljanje ponuda za proizvodna postrojenja za koja se provodi javni natječaji utvrđuje Vlada Republike Hrvatske uredbom.",
+   "explanation": "The Uredba creates monetary charges that the Ministry imposes by rješenje, payable to the Fond and treated as state-budget revenue: 50% of the planned storage investment (čl. 12 st. 4), 5% of the whole investment (čl. 14 st. 4), and 0.01% of the whole investment for each day of delay. The daily charge is set twice for the same trigger (čl. 14 st. 3 t. 5 and čl. 15 st. 4), which risks a double charge. ZTEE provides only one payment by the holder, the naknada za izdavanje energetskog odobrenja in an amount set by uredba (čl. 17 st. 8). For non-performance it provides withdrawal or termination (čl. 17 st. 28-30). Penalties of this size are a form of public charge and need a statutory basis. An authorisation to set tender conditions, criteria and deadlines does not include one.",
+   "defence": "The charges enforce the bidder's own commitments under the st. 21 criteria (competitiveness, efficiency, construction time) and keep the tender meaningful. Bidders accept them by bidding, so they work as contractual security rather than sanctions.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-17",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18 st. 13, 14 i 16",
+   "bylaw_quote": "Nositelj projekta iz stavka 10. ovoga članka dužan je uplatiti u korist jedinice lokalne samouprave na kojoj planira graditi proizvodno postrojenje godišnju naknadu.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 17 st. 21 (NN 2021/111/1940)",
+   "law_quote": "ponder za visinu naknade jedinici lokalne samouprave i/ili mogućnost sudjelovanja i/ili udjela u projektu jedinice lokalne samouprave nosi 15% bodova",
+   "explanation": "In ZTEE a payment to the local government unit (JLS) appears only as a tender criterion, something a bidder may offer to gain points (čl. 17 st. 21). For plants that get an approval without a tender (čl. 17 st. 12-14), the Uredba makes an annual JLS fee mandatory at 1.50 EUR/kW. That is a new monetary obligation without statutory basis, and the authorisation in čl. 17 st. 36 covers only plants 'za koja se provodi javni natječaj'. The provision is also internally broken: st. 14 sets the price of 'naknade iz stavka 12.' (the reconstruction fee), and st. 16 makes the 'annual' fee payable 'jednokratno'.",
+   "defence": "Equal treatment with tender winners, who in practice offer such fees, and local acceptance of projects. The Government could argue the fee is a 'uvjet izdavanja energetskog odobrenja'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-18",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 1 i čl. 7 st. 1",
+   "bylaw_quote": "Pravo podnošenja iskaza interesa Ministarstvu imaju fizičke osobe državljani Republike Hrvatske i državljani drugih država članica Europske unije, te pravne osobe registrirane u Republici Hrvatskoj i drugim državama članicama Europske unije.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 17 st. 2 (NN 2021/111/1940)",
+   "law_quote": "Pravna ili fizička osoba koja je zainteresirana za gradnju proizvodnog postrojenja ili postrojenja za skladištenje energije, u pisanom obliku Ministarstvu iskazuje interes",
+   "explanation": "ZTEE gives any legal or natural person the right to express interest and to build (čl. 17 st. 1-2). It requires the tender to follow 'objektivnim, transparentnim i nediskriminacijskim' criteria (čl. 16 st. 1). The Uredba limits both expressing interest and bidding to EU citizens and to companies registered in the EU. This shuts out third-country persons and companies, including those from EEA states, on a ground the law does not contain. A bylaw cannot narrow who holds a statutory right (Ustav čl. 16).",
+   "defence": "The Government may set 'uvjete javnog natječaja' (čl. 17 st. 36), and security-of-supply or foreign-investment screening concerns could justify the restriction.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-19",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 17",
+   "bylaw_quote": "Podnošenjem iskaza interesa, smatra se da su fizičke ili pravne osobe iz stavka 1. ovoga članka dale odobrenje za korištenje njihovih osobnih podataka u svrhu objave njihovog iskaza interesa iz stavka 13. ovoga članka.",
+   "law_provision": "Ustav Republike Hrvatske, čl. 37 st. 1 (NN 2010/85/2422)",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The Uredba makes filing a statutory request count as consent to publication of the applicant's personal data, which is a deemed consent. Under Ustav čl. 37, processing without consent needs conditions set by law. ZTEE provides no publication of applicants' personal data, only of the tender decision and the selection decision (čl. 17 st. 20, 23). A deemed consent attached to exercising a statutory right is not freely given consent under GDPR Art. 4(11) and 7, so a bylaw cannot manufacture the missing legal basis this way.",
+   "defence": "Publication serves a transparent tender and could rest on GDPR Art. 6(1)(e), public task, so the fiction is superfluous rather than harmful.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-20",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#6",
+   "category": "remedies",
+   "bylaw_provision": "čl. 17 st. 4 (with čl. 7 st. 18)",
+   "bylaw_quote": "Postupak provedbe javnog natječaja nije upravni postupak, osim u smislu donošenja odluke o odabiru najpovoljnije ponude i izdavanja energetskog odobrenja.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 3 st. 1 (NN 2009/47/1065)",
+   "law_quote": "Samo se pojedina pitanja upravnog postupka mogu zakonom urediti drukčije, ako je to nužno za postupanje u pojedinim upravnim područjima te ako to nije protivno temeljnim odredbama i svrsi ovoga Zakona.",
+   "explanation": "The Ministry, as a public authority, decides on a statutory right to obtain an energetsko odobrenje, which is an upravna stvar. Only a law may depart from ZUP, yet the Uredba declares the whole tender procedure non-administrative. In addition, čl. 7 st. 18 allows the minister to annul the entire tender 'bez obrazloženja', even though annulment affects bidders' guarantees (čl. 8 st. 3) and their position. Together these provisions strip parties of ZUP guarantees (hearing, reasoning, legal remedy) and of review under Ustav čl. 19 for every step except the final decision.",
+   "defence": "ZTEE itself provides review only against the selection decision (čl. 17 st. 33-34). Preparatory tender steps do not decide rights, and annulment before selection affects no acquired right.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-21",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#7",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 21 st. 1",
+   "bylaw_quote": "Energetsko odobrenje izdaje se na rok od sedam godina od dana njegove pravomoćnosti, te se ne može produljiti nositelju projekta.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 17 st. 26 u tekstu na snazi 7.-28. 7. 2023. (kasnije izmijenjen NN 2023/83/1295; tekst iz NN 2021/111/1940)",
+   "law_quote": "Energetsko odobrenje izdaje se maksimalno na rok od pet godina od dana njegove izvršnosti i ne može se produljiti nositelju projekta.",
+   "explanation": "The Uredba entered into force on 7 July 2023. On that date ZTEE allowed a maximum of five years from izvršnost, except for large hydro plants. The Uredba grants seven years from pravomoćnost. The law was aligned only by the amendment in NN 83/2023, in force around 29 July 2023, so for about three weeks the Uredba contradicted the law in force. Approvals issued in that window had a term the law did not allow.",
+   "defence": "The amendment was already in parliamentary procedure, the conflict lasted only a few weeks, and probably no approval was issued in that window.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-22",
+  "bylaw": "2023/70/1165",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1165",
+   "title": "Uredba o kriterijima za provođenje javnog natječaja za izdavanje energetskog odobrenja i uvjetima izdavanja energetskog odobrenja",
+   "id": "2023/70/1165#8",
+   "category": "internal",
+   "bylaw_provision": "čl. 8 st. 6 (also čl. 8 st. 3, čl. 5 st. 3 t. 1, čl. 18 st. 8 i 14)",
+   "bylaw_quote": "dostavio, u tom trenutku, neistinite podatke ili dokumentaciju sukladno članku 6. stavku 10. točki 4. ove Uredbe",
+   "law_provision": "Zakon o tržištu električne energije, čl. 17 st. 11 (NN 2021/111/1940)",
+   "law_quote": "Uplaćena jamčevina iz stavka 10. točke 7. ovoga članka uračunava se sudioniku javnog natječaja, čija je ponuda proglašena dobitnom, u naknadu za izdavanje energetskog odobrenja",
+   "explanation": "Several cross-references point to wrong or non-existent provisions, and some of them change who keeps or loses money. Čl. 8 st. 6, under which a bidder forfeits the guarantee, refers to 'članku 6. stavku 10. točki 4.', but čl. 6 has only five stavci (the intended rule is čl. 7 st. 17 t. 4). Čl. 8 st. 3 links the refund of the guarantee to 'članka 7. stavka 15. točaka 1., 2. i 3.' (st. 15 has no points; it should be st. 17) and to annulment under 'članku 7. stavku 16.' (annulment is in st. 18). Čl. 5 st. 3 t. 1 refers to withdrawal 'sukladno članku 4. stavku 14.' (withdrawal is st. 16). Čl. 18 st. 8 cites 'stavka 6. točaka 2., 4., 6. i 7.' (the list is st. 7). Čl. 18 st. 14 prices 'naknade iz stavka 12.' (the reconstruction fee, which čl. 23 st. 4 sets at 7.00 EUR/kW) at 1.50 EUR/kW.",
+   "defence": "The intended targets can mostly be reconstructed from context, and a court would apply the purposive reading.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-10",
+  "bylaw": "2024/39/678",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/39/678",
+   "title": "Uredba o poticanju ulaganja u sektoru turizma",
+   "id": "2024/39/678#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 t. c)",
+   "bylaw_quote": "poduzetnicima u teškoćama. Međutim, odstupajući od toga, ova se Uredba primjenjuje na poduzetnike koji na dan 31. prosinca 2019. nisu bili u teškoćama, ali su u razdoblju od 1. siječnja 2020. do 31. prosinca 2021. postali poduzetnici u teškoćama",
+   "law_provision": "Zakon o turizmu, čl. 39 st. 2 (NN 2023/156/2382)",
+   "law_quote": "Državna potpora u obliku umanjene stope poreza na dobit iz članka 38. ovoga Zakona ne može se dodijeliti poduzetniku u teškoćama u smislu definicije poduzetnika u teškoćama prema propisima o državnim potporama iz članka 36. stavka 2. ovoga Zakona.",
+   "explanation": "The Zakon o turizmu bars aid to undertakings in difficulty without exception, three times (čl. 37 st. 4, čl. 39 st. 2, čl. 40 st. 8). It borrows from EU state-aid rules only the definition of such an undertaking. The Uredba copies the COVID derogation of GBER Art. 1(4)(c) and makes aid available to firms that fell into difficulty in 2020-2021. That derogation is an exception to the exclusion, not part of the definition, so the Uredba widens eligibility contrary to an unconditional statutory ban.",
+   "defence": "Čl. 36 st. 2 and čl. 37 st. 2 tie all aid to the EU state-aid rules, and the Uredba is a GBER scheme. The phrase 'prema propisima o državnim potporama' can be read to import the whole GBER regime, derogation included.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-11",
+  "bylaw": "2024/39/678",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/39/678",
+   "title": "Uredba o poticanju ulaganja u sektoru turizma",
+   "id": "2024/39/678#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17 st. 1 (uvodna rečenica, t. a), e), g), h))",
+   "bylaw_quote": "projekte ulaganja u turističko ugostiteljske objekte zabavnih i tematskih parkova i to za početno ulaganje ili za početno ulaganje kojim se stvara nova gospodarska djelatnost u iznosu od najmanje 4.000.000,00 eura",
+   "law_provision": "Zakon o turizmu, čl. 38 st. 1 t. a) (NN 2023/156/2382)",
+   "law_quote": "za početno ulaganje ili za početno ulaganje u korist nove ekonomske djelatnosti u iznosu od najmanje 150.000,00 eura do 1.000.000,00 eura, stopa poreza na dobit umanjuje se za 50 % od propisane stope poreza na dobit u razdoblju do deset godina od početka ulaganja",
+   "explanation": "Čl. 38 st. 1 provides that aid 'se dodjeljuje' for initial investments in NKD 55, 56, 79 and 93 in three tiers starting at €150,000. Čl. 17 st. 1 of the Uredba allows only listed project types and raises the thresholds: at least €4m for stand-alone infrastructure and theme parks (t. e, g), at least €1m for restaurants and only in ITR 0, 3 and 4 (t. h). It also requires at least 4-star accommodation and six months of operation. No listed project type fits travel agencies (NKD 79) at all. Investments the statute declares eligible are thereby excluded. Čl. 38 st. 10 lets the Uredba define eligible beneficiaries and apply the čl. 37 st. 3 criteria, but not override the statutory amount tiers.",
+   "defence": "Čl. 38 st. 10 expressly delegates 'prihvatljive korisnike', 'prihvatljive troškove' and 'primjenu kriterija' under čl. 37 st. 3 (development index, season extension, quality). An aid scheme must be selective and GBER-compatible, so concentrating aid on higher-value projects is a policy choice within that authorisation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-14",
+  "bylaw": "2024/39/678",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/39/678",
+   "title": "Uredba o poticanju ulaganja u sektoru turizma",
+   "id": "2024/39/678#5",
+   "category": "internal",
+   "bylaw_provision": "čl. 11 st. 2 t. c)",
+   "bylaw_quote": "potpore koje se dodjeljuju u sektoru ribarstva i akvakulture u okviru područja primjene Uredbe (EU) br. 1379/2013 Europskog parlamenta i Vijeća Odluka Vijeća 2010/787/EU od 10. prosinca 2010. o državnim potporama za zatvaranje nekonkurentnih rudnika ugljena",
+   "law_provision": "Zakon o turizmu, čl. 36 st. 2 (NN 2023/156/2382)",
+   "law_quote": "Poticajne mjere iz stavka 1. ovoga članka koje se odnose na državne potpore mogu se dodjeljivati samo ako su u skladu s pravilima o državnim potporama sadržanima u propisima o državnim potporama koje su usvojile institucije Europske unije.",
+   "explanation": "Two separate GBER exclusions, fisheries and aquaculture under Regulation 1379/2013 and aid for closing uncompetitive coal mines under Decision 2010/787, have been merged into one garbled point. The citation of Regulation 1379/2013 is cut short. Read literally, the point excludes only fisheries aid 'within the scope of' a coal-mine decision, so the coal exclusion is lost. The law requires conformity with EU state-aid rules.",
+   "defence": "Coal mining is not a tourism activity (NKD 55, 56, 79, 93 and 77.34), so the error has no practical effect.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-00",
+  "bylaw": "2020/49/1007",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/49/1007",
+   "title": "Pravilnik o stanovanju",
+   "id": "2020/49/1007#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 28 st. 4",
+   "bylaw_quote": "Istekom roka od 60 dana iz stavka 3. ovoga članka prestaju važiti sve ranije odluke o pravu na naknadu za stanovanje te se obustavljaju isplate naknada za stanovanje.",
+   "law_provision": "Zakon o izmjenama i dopunama Zakona o službi u Oružanim snagama Republike Hrvatske, čl. 68 (NN 2019/125/2488)",
+   "law_quote": "nastavljaju koristiti pravo na naknadu za stanovanje do donošenja pojedinačne odluke o ostvarivanju prava na naknadu za stanovanje u skladu s odredbama ovoga Zakona",
+   "explanation": "The transitional rule of the 2019 amending act says that soldiers whose housing allowance was granted under the old law keep it until an individual decision is made under the new rules. The Pravilnik repeats this in čl. 28 st. 2, but st. 4 then cancels all earlier decisions by operation of the bylaw and stops payment 60 days after entry into force. That happens whether or not any new individual decision has been made. The trigger is failure to file a residence certificate (st. 3), a forfeiture the law does not provide. A ministerial bylaw cannot shorten a statutory transitional guarantee. Payments stopped without a rješenje also leave the person with no act to appeal (Ustav čl. 19).",
+   "defence": "The Ministry would say the 60-day filing duty is part of the 'način utvrđivanja prava' delegated by čl. 133 st. 14. On that view, proof of registered residence (čl. 133 st. 3) is a statutory condition, and failing to prove it simply means the right can no longer be established.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-01",
+  "bylaw": "2020/49/1007",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/49/1007",
+   "title": "Pravilnik o stanovanju",
+   "id": "2020/49/1007#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 24 al. 1-3",
+   "bylaw_quote": "Osobe iz članka 21. ovoga Pravilnika ne ostvaruju pravo na dodjelu stana na korištenje stana ako one ili članovi njezine uže obitelji: – imaju u knjižnom ili izvanknjižnom vlasništvu stan ili kuću bez obzira na to gdje se nekretnina nalazi",
+   "law_provision": "Zakon o službi u Oružanim snagama Republike Hrvatske, čl. 131.i st. 1 (dodan čl. 39 Zakona o izmjenama i dopunama, NN 2019/125/2488)",
+   "law_quote": "Način i postupak ostvarivanja prava na stambeno zbrinjavanje za vojnu osobu iz članka 131.b ovoga Zakona, kao i prilagodbu stambenoga prostora uređuje se pravilnikom iz članka 132. ovoga Zakona.",
+   "explanation": "Čl. 131.b grants a right to stambeno zbrinjavanje to every soldier with at least 20% bodily impairment from an in-service injury, and čl. 131.i st. 2 extends it to the spouse and children of a soldier killed in service. The law sets no property or need test. For this right the minister is authorised only to regulate the 'način i postupak' of exercising it. Čl. 24 of the Pravilnik adds substantive grounds that remove the right entirely: owning any flat or house anywhere, being a protected tenant, or not having disposed of a dwelling. Under Ustav čl. 16, rights may be limited only by law. The law's fallback reference to pension and military-invalid legislation does not supply such a condition either.",
+   "defence": "Housing care is needs-based by nature, so 'način' can be read to include eligibility criteria that identify who actually needs housing. Čl. 132 st. 4 also lets the same pravilnik set 'uvjeti i kriteriji' for service flats, and the Ministry would argue a single coherent regime is intended.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-03",
+  "bylaw": "2020/49/1007",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/49/1007",
+   "title": "Pravilnik o stanovanju",
+   "id": "2020/49/1007#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 18 st. 6",
+   "bylaw_quote": "Pravo na naknadu za stanovanje ostvaruje se na temelju prijavljenog boravišta na adresi unajmljenog stambenog prostora u mjestu službe ili u mjestu koje je udaljeno do 50 km od mjesta službe.",
+   "law_provision": "Zakon o službi u Oružanim snagama Republike Hrvatske, čl. 133 st. 3 (čl. 40 Zakona o izmjenama i dopunama, NN 2019/125/2488)",
+   "law_quote": "Pravo iz stavka 1. ovoga članka priznaje se na temelju prijavljenoga boravišta u mjestu službe.",
+   "explanation": "The law ties the allowance to registered residence in the place of service. It allows residence elsewhere only in the narrow case of st. 11-12, where no rental is possible in the place of service and the person lives in the nearest place. The Pravilnik generally accepts residence anywhere within 50 km. This widens a statutory entitlement paid from the state budget beyond what the law grants.",
+   "defence": "The rule favours the holder, and the 50 km radius mirrors the law's own test of 'riješeno stambeno pitanje' (čl. 133 st. 4). 'Mjesto službe' can also be read functionally as the commuting area.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

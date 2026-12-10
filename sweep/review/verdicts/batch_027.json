@@ -1,0 +1,224 @@
+[
+ {
+  "cid": "C45176051",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The citation (NN 88/01, 11/02) is to the earlier Zakon o udrugama of 2001, which is the law whose cessation decisions are meant; it is correct and not the 2014 law."
+ },
+ {
+  "cid": "C466730c0",
+  "verdict": "fault",
+  "fault_type": "omitted-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The 1998 amendment cites the law as amended by 29/91 (pročišćeni tekst), 73/91, 19/92 and 76/94, omitting the Zakon o izmjeni i dopuni Zakona o unutarnjim poslovima in NN 33/92.",
+  "evidence": {
+   "citing_eli": "1998/161/1984",
+   "citing_quote": "br. 29/91. - pročišćeni tekst, 73/91., 19/92. i 76/94.",
+   "target_eli": "1992/33/827",
+   "target_quote": "iza članka 11. dodaje se novi članak 11a. koji glasi:"
+  }
+ },
+ {
+  "cid": "C6e83b378",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: global list replacement not parsed",
+  "explanation": "Global replacement of a list of words in any case/derivative form; the exact list string never occurs, so the consolidator cannot apply it. Instruction itself is fine."
+ },
+ {
+  "cid": "C6d72e0fb",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inflected forms in global replacement",
+  "explanation": "The phrase occurs only in inflected forms (osnovnoj, odnosno dopunskoj listi lijekova Zavoda); the instruction says 'iz određenog broja i padeža', so it is applicable."
+ },
+ {
+  "cid": "C50d396a7",
+  "verdict": "artefact",
+  "artefact_cause": "parser: point 16 end not recognised",
+  "explanation": "Point 16 does end with a full stop in the base act; the instruction to delete it and add point 17 is applicable. Consolidator failure."
+ },
+ {
+  "cid": "Cc5238f22",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: locator lost for follow-up instruction",
+  "explanation": "Stavak 3 follows 'U članku 3. stavku 1.' and 'U stavku 2.' so it means article 3, stavak 3, which exists in the base act; consolidator lost the article locator."
+ },
+ {
+  "cid": "C1ba739cb",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inflected forms in global replacement",
+  "explanation": "'M kategorije' etc. occur in inflected forms in the base law; instruction says 'u odgovarajućem padežu'."
+ },
+ {
+  "cid": "C012418a1",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inflected forms in global replacement",
+  "explanation": "The phrase occurs in inflected forms (uredi/ureda državne uprave); instruction says 'u određenom padežu'."
+ },
+ {
+  "cid": "Cd3a67c05",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment missing from sources",
+  "explanation": "The 2015 act amends articles 9.a-9.i, which were inserted by NN 14/11 (cited as base) and that act is not among our law sources, so the base has no such articles."
+ },
+ {
+  "cid": "Cb94f80fe",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment missing from sources",
+  "explanation": "The 2015 act amends articles 9.a-9.i, which were inserted by NN 14/11 (cited as base) and that act is not among our law sources, so the base has no such articles."
+ },
+ {
+  "cid": "Ceaa11838",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment missing from sources",
+  "explanation": "The 2015 act amends articles 9.a-9.i, which were inserted by NN 14/11 (cited as base) and that act is not among our law sources, so the base has no such articles."
+ },
+ {
+  "cid": "C05ffc716",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment missing from sources",
+  "explanation": "The 2015 act amends articles 9.a-9.i, which were inserted by NN 14/11 (cited as base) and that act is not among our law sources, so the base has no such articles."
+ },
+ {
+  "cid": "C75df130b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment missing from sources",
+  "explanation": "The 2015 act amends articles 9.a-9.i, which were inserted by NN 14/11 (cited as base) and that act is not among our law sources, so the base has no such articles."
+ },
+ {
+  "cid": "Cbd58f05a",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 250. st. 5, as set by NN 126/19, reads 'nezakonitost ili nepravilnost' (singular), not 'nezakonitosti ili nepravilnosti'; the quoted words are not in the stavak.",
+  "evidence": {
+   "citing_eli": "2021/110/1928",
+   "citing_quote": "U stavku 5. riječi: »nezakonitosti ili nepravilnosti« zamjenjuju se riječima: »nezakonitosti i/ili nepravilnosti«.",
+   "target_eli": "2019/126/2527",
+   "target_quote": "UAIF ne ispravi nezakonitost ili nepravilnost, Agencija može UAIF-u izreći nadzornu mjeru koju ocijeni potrebnom."
+  }
+ },
+ {
+  "cid": "C181d97f8",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: decree repealed by the same act",
+  "explanation": "NN 134/07 was a government decree making the same change; čl. 6 of the 2008 law repeals it, so the 2008 law is drafted against the original NN 109/07 text."
+ },
+ {
+  "cid": "Cbb2f63e1",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: decree repealed by the same act",
+  "explanation": "NN 134/07 was a government decree making the same change; čl. 6 of the 2008 law repeals it, so the 2008 law is drafted against the original NN 109/07 text."
+ },
+ {
+  "cid": "C58f9b112",
+  "verdict": "artefact",
+  "artefact_cause": "consolidator: case-sensitive match",
+  "explanation": "The words 'prisili dijete' and 'zlorabi' are present in stavak 2; only the sentence-initial 'Tko' is capitalised versus 'tko' in the instruction, which is not a real defect."
+ },
+ {
+  "cid": "C7c3bbd7c",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends an amending act",
+  "explanation": "The instruction amends čl. 63 of the amending act NN 110/21 (entry into force), not the base law; our consolidator looked in the base law's čl. 63."
+ },
+ {
+  "cid": "C225516b4",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: decree repealed by the same act",
+  "explanation": "NN 151/14 was a government decree already making this change; čl. 9 of the 2015 law repeals it, so the law is drafted against the original date."
+ },
+ {
+  "cid": "C635decd2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: decree repealed by the same act",
+  "explanation": "NN 154/14 was a government decree already making this change; čl. 2 of the 2015 law repeals it, so the law is drafted against the original date."
+ },
+ {
+  "cid": "C4e70433e",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 38 contains 'zaštite' (genitive), not 'zaštita'; the quoted word is not in the unit. Probably 'zaštite' → 'priznavanja' was meant.",
+  "evidence": {
+   "citing_eli": "2003/173/2507",
+   "citing_quote": "U članku 38. riječ: »zaštita«, zamjenjuje se riječju: »priznavanja«.",
+   "target_eli": "2002/33/712",
+   "target_quote": "i način zaštite patenata za takve izume na prijedlog Ministarstva obrane."
+  }
+ },
+ {
+  "cid": "C4cdb5c9e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendments in other acts not applied",
+  "explanation": "The 2023 act assumes 'Državni inspektorat' in the text, introduced by NN 52/18 and 115/18 (provisions in other acts, cited as base) which our sources lack."
+ },
+ {
+  "cid": "Cc188c05f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amendments in other acts not applied",
+  "explanation": "The 2023 act assumes 'Državni inspektorat' in the text, introduced by NN 52/18 and 115/18 (provisions in other acts, cited as base) which our sources lack."
+ },
+ {
+  "cid": "C7ad05086",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbered pročišćeni tekst used as base",
+  "explanation": "The amendment uses the original article numbering (with 22.a, 48.a etc.); our base is the 2003 consolidated text, which is renumbered (the cited text is in its čl. 75)."
+ },
+ {
+  "cid": "C56efb10a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbered pročišćeni tekst used as base",
+  "explanation": "The amendment uses the original article numbering; in the 2003 consolidated text the words 'športski, odnosno' are in čl. 65 stavak 3, not 67."
+ },
+ {
+  "cid": "C5436e983",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The December 2022 act, which cites the law as amended by NN 114/22, repeats word for word the replacements in čl. 113 already made by NN 114/22, so the kuna amounts no longer exist. The second instruction also lacks its opening quotation mark.",
+  "evidence": {
+   "citing_eli": "2022/151/2347",
+   "citing_quote": "U stavku 3. točki 1. riječi: »najmanje 200.000,00 kuna« zamjenjuju se riječima: »najmanje 26.544,56 eura«.",
+   "target_eli": "2022/114/1695",
+   "target_quote": "U stavku 3. točki 1. riječi: »najmanje 200.000,00 kuna« zamjenjuju se riječima: »najmanje 26.544,56 eura«."
+  }
+ },
+ {
+  "cid": "C8e206948",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 5 st. 6 reads 'manji od 100 kuna', not '100,00 kuna'; the quoted words are not in the stavak.",
+  "evidence": {
+   "citing_eli": "2023/51/840",
+   "citing_quote": "U članku 5. stavku 6. riječi: »100,00 kuna« zamjenjuju se riječima: »13,27 eura«.",
+   "target_eli": "2018/118/2335",
+   "target_quote": "(6) U državnim biljezima pristojbe se mogu platiti ako je iznos pristojbi manji od 100 kuna."
+  }
+ },
+ {
+  "cid": "C4c61c28c",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 85 st. 1 reads 'od 10.000 do 30.000 kuna' without decimals, so the quoted '10.000,00 do 30.000,00 kuna' is not in the unit.",
+  "evidence": {
+   "citing_eli": "2024/36/576",
+   "citing_quote": "U članku 85. stavku 1. riječi: »10.000,00 do 30.000,00 kuna« zamjenjuju se riječima: »1320,00 do 3980,00 eura«.",
+   "target_eli": "2018/68/1392",
+   "target_quote": "(1) Novčanom kaznom od 10.000 do 30.000 kuna kaznit će se za prekršaj veliki i srednji šumoposjednik ako:"
+  }
+ },
+ {
+  "cid": "Ce1d3ee08",
+  "verdict": "artefact",
+  "artefact_cause": "parser: 'Brisan.' placeholder shifts stavak numbering",
+  "explanation": "In the consolidated text a deleted stavak 1 is kept as 'Brisan.' and the current stavak 1 is the next paragraph, which contains the quoted words."
+ },
+ {
+  "cid": "C82c0d70d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: locator inheritance (točka 2) lost",
+  "explanation": "The instruction follows 'U točki 2. podtočki a)', so podtočka b) is that of točka 2, which contains 4.000.000,00 kuna; the amendment was applied correctly after widening."
+ }
+]

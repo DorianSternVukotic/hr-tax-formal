@@ -1,0 +1,224 @@
+[
+ {
+  "cid": "Cb5f05aac",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act not in law family",
+  "explanation": "The citation names the Zakon (82/12) and its ispravak (88/12); both are correct for this law, the ispravak is simply not catalogued as an act of the law."
+ },
+ {
+  "cid": "C819a42b4",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act not in law family",
+  "explanation": "The citation names the Zakon (82/12) and its ispravak (88/12); both are correct for this law, the ispravak is simply not catalogued as an act of the law."
+ },
+ {
+  "cid": "C3960a995",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act not in law family",
+  "explanation": "The citation names the Zakon (82/12) and its ispravak (88/12); both are correct for this law, the ispravak is simply not catalogued as an act of the law."
+ },
+ {
+  "cid": "C8fa74bd6",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act not in law family",
+  "explanation": "Citation 82/12 and 88/12 (ispravak) is correct for the Zakon; the stray space in '88 /12.' is only a typographical blemish, not a wrong issue."
+ },
+ {
+  "cid": "C888850cb",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act not in law family",
+  "explanation": "The citation names the Zakon (82/12) and its ispravak (88/12); both are correct for this law, the ispravak is simply not catalogued as an act of the law."
+ },
+ {
+  "cid": "C477e1fbc",
+  "verdict": "artefact",
+  "artefact_cause": "digitisation: OCR slip in title",
+  "explanation": "The issues 19/91, 83/92, 94/93 and 2/94 are all acts of Zakon o pretvorbi društvenih poduzeća; the title variant 'pretvorbni' is a transcription slip."
+ },
+ {
+  "cid": "Cce3a9205",
+  "verdict": "fault",
+  "fault_type": "misnamed-law",
+  "severity": "clerical",
+  "explanation": "The law is cited as 'Zakon o zaštiti spašavanju' with the 'i' missing; the real title is 'Zakon o zaštiti i spašavanju' (NN 174/04 etc.), whose issues are correctly given.",
+  "evidence": {
+   "citing_eli": "2015/82/1567",
+   "citing_quote": "doneseni na temelju Zakona o zaštiti spašavanju (»Narodne novine«, br. 174/04., 79/07., 38/09. i 127/10.) ostaju na snazi",
+   "target_eli": "2004/174/3011",
+   "target_quote": "Proglašavam Zakon o zaštiti i spašavanju, koji je donio Hrvatski sabor na sjednici 26. studenoga 2004. godine."
+  }
+ },
+ {
+  "cid": "C50e48d1a",
+  "verdict": "artefact",
+  "artefact_cause": "digitisation: OCR slip in title",
+  "explanation": "29/91 pročišćeni tekst is the correct base text of Zakon o unutarnjim poslovima; 'poslovirna' is an OCR slip."
+ },
+ {
+  "cid": "Cf031ffad",
+  "verdict": "artefact",
+  "artefact_cause": "detector: title matches",
+  "explanation": "Zakon o smanjenju mirovina ... (71/10, 130/11, 157/13) is correctly named and its issues are all acts of that law."
+ },
+ {
+  "cid": "Cb577b0ca",
+  "verdict": "fault",
+  "fault_type": "misnamed-law",
+  "severity": "clerical",
+  "explanation": "The law is cited as '... pravilima vezanim uz tržište poljoprivrednih proizvoda', but the title of the Zakon (NN 82/13) reads 'vezanim za tržište'; the issues cited (82/13, 14/14) are right, so only the title is misquoted.",
+  "evidence": {
+   "citing_eli": "2019/32/641",
+   "citing_quote": "Zakona o zajedničkoj organizaciji tržišta poljoprivrednih proizvoda i posebnim mjerama i pravilima vezanim uz tržište poljoprivrednih proizvoda",
+   "target_eli": "2013/82/1735",
+   "target_quote": "Proglašavam Zakon o zajedničkoj organizaciji tržišta poljoprivrednih proizvoda i posebnim mjerama i pravilima vezanim za tržište poljoprivrednih proizvoda"
+  }
+ },
+ {
+  "cid": "C9ae84ec0",
+  "verdict": "artefact",
+  "artefact_cause": "digitisation: OCR slip in title",
+  "explanation": "Issues 106/93 and 8/94 are acts of this very law; 'javnilk' is an OCR slip."
+ },
+ {
+  "cid": "C0aa9ba56",
+  "verdict": "artefact",
+  "artefact_cause": "detector: orthographic variant",
+  "explanation": "'poslovnog' vs 'poslovnoga' is a spelling variant of the same title; NN 125/11 is the right issue."
+ },
+ {
+  "cid": "C58a4e269",
+  "verdict": "artefact",
+  "artefact_cause": "detector: orthographic variant",
+  "explanation": "Zakon o poticanju razvoja malog(a) gospodarstva, NN 29/02, is correctly cited; only 'maloga' vs 'malog' differs."
+ },
+ {
+  "cid": "Cbe9babe9",
+  "verdict": "artefact",
+  "artefact_cause": "scope: law renamed later",
+  "explanation": "The law was originally 'Zakon o zakupu poslovnoga prostora' (NN 91/96); the citing act is its own amendment, and the 2004 amendment renamed it."
+ },
+ {
+  "cid": "C164e4495",
+  "verdict": "artefact",
+  "artefact_cause": "scope: law renamed later",
+  "explanation": "The citation uses the then-current title (Zakon o zakupu poslovnoga prostora, 91/96 and 124/97); the act itself renames it."
+ },
+ {
+  "cid": "Cd3e68e99",
+  "verdict": "artefact",
+  "artefact_cause": "detector: orthographic variant",
+  "explanation": "Zakon o poticanju razvoja malog(a) gospodarstva, NN 29/02, is correctly cited; only 'maloga' vs 'malog' differs."
+ },
+ {
+  "cid": "C9eb6e92a",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act not in law family",
+  "explanation": "57/12 is 'Zakon o dopuni Zakona o podjeli trgovačkog društva HŽ' (2012/57/1411); the citation is correct, the catalogue just lacks that act."
+ },
+ {
+  "cid": "C67602bb8",
+  "verdict": "artefact",
+  "artefact_cause": "convention: superseded uredba omitted",
+  "explanation": "Issues 154/14 and 119/15 are Government decrees (uredbe) whose content the Sabor re-enacted in 120/16; later acts consistently cite 153/09, 90/11, 56/13 and 120/16 without them."
+ },
+ {
+  "cid": "C3c1e8d23",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: pročišćeni tekst",
+  "explanation": "Issue 121/11 contains only a consolidated text, not an amendment."
+ },
+ {
+  "cid": "C871bb62f",
+  "verdict": "artefact",
+  "artefact_cause": "convention: superseded uredba omitted",
+  "explanation": "142/06 is a Uredba that Article 2 of the Zakon 35/08 expressly repealed, so omitting it is correct."
+ },
+ {
+  "cid": "Cbed0efb0",
+  "verdict": "artefact",
+  "artefact_cause": "convention: superseded uredba omitted",
+  "explanation": "Uredbe 40/92 and 59/93 are not listed; the citing Zakon (109/93) itself repeals Uredba 59/93, and the 40/92 content was taken over by law 25/93."
+ },
+ {
+  "cid": "Cccadd583",
+  "verdict": "artefact",
+  "artefact_cause": "convention: superseded uredba omitted",
+  "explanation": "131/00 is a Uredba repealed by Article 4 of the Zakon 30/01, which is cited."
+ },
+ {
+  "cid": "C72b7739e",
+  "verdict": "artefact",
+  "artefact_cause": "convention: superseded uredba omitted",
+  "explanation": "131/00 is a Uredba repealed by Article 4 of the Zakon 30/01, which is cited."
+ },
+ {
+  "cid": "C1c529e20",
+  "verdict": "fault",
+  "fault_type": "omitted-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The December 2018 amendment cites the law as 19/14 and 64/18, omitting 93/15 (Uredba amending the law); 64/18 itself cites 93/15 and the 2020 and 2023 amendments list 19/14, 93/15, 64/18, 115/18.",
+  "evidence": {
+   "citing_eli": "2018/115/2237",
+   "citing_quote": "U Zakonu o obveznim mirovinskim fondovima (»Narodne novine«, br. 19/14. i 64/18.) u članku 12. stavak 1. mijenja se i glasi:",
+   "target_eli": "2018/64/1308",
+   "target_quote": "U Zakonu o obveznim mirovinskim fondovima (»Narodne novine«, br. 19/14. i 93/15.) u članku 2. točki 26."
+  }
+ },
+ {
+  "cid": "Cbd4ded11",
+  "verdict": "artefact",
+  "artefact_cause": "convention: superseded uredba omitted",
+  "explanation": "5/12 is a Uredba repealed by Article 4 of the Zakon 16/12, which is cited; 126/12 is a consolidated text."
+ },
+ {
+  "cid": "C5fde2403",
+  "verdict": "artefact",
+  "artefact_cause": "convention: superseded uredba omitted",
+  "explanation": "1/01 is a Uredba repealed by Article 3 of the Zakon 30/01, which is cited."
+ },
+ {
+  "cid": "C305ef86d",
+  "verdict": "fault",
+  "fault_type": "omitted-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The citation ends with 37/13 and omits NN 44/13, the Zakon o izmjeni i dopuni adopted 12 April 2013 and in force 17 April 2013; later acts cite '37/13., 44/13. i 45/13.'.",
+  "evidence": {
+   "citing_eli": "2013/45/851",
+   "citing_quote": "U Zakonu o područjima županija, gradova i općina u Republici Hrvatskoj (»Narodne novine«, br. 86/06., 125/06. – ispravak, 16/07. – ispravak, 95/08. – Odluka USRH, 46/10. – ispravak, 145/10. i 37/13.)",
+   "target_eli": "2013/44/835",
+   "target_quote": "Proglašavam Zakon o izmjeni i dopuni Zakona o područjima županija, gradova i općina u Republici Hrvatskoj, koji je Hrvatski sabor donio na sjednici 12. travnja 2013. godine."
+  }
+ },
+ {
+  "cid": "C7938eb92",
+  "verdict": "fault",
+  "fault_type": "omitted-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The 2016 amendment cites the Zakon o policiji as 34/11, 130/12 and 89/14, omitting the Zakon 33/15 (and Uredba 151/14); the 2015 amendment itself cites 151/14, and later acts list 151/14 and 33/15.",
+  "evidence": {
+   "citing_eli": "2016/121/2628",
+   "citing_quote": "U Zakonu o policiji (»Narodne novine«, br. 34/11., 130/12. i 89/14.) u članku 128. riječi:",
+   "target_eli": "2015/33/678",
+   "target_quote": "U Zakonu o policiji (»Narodne novine«, br. 34/11., 130/12., 89/14. i 151/14.) članak 5. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C1e82b041",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The list '73/91, 18/92, 80/92, 54/92 i 87/92' contains 80/92, but no act of this law is in NN 80/92; chronologically 40/92 (Uredba amending the law, cited by 54/92 and 87/92) was meant.",
+  "evidence": {
+   "citing_eli": "1993/28/527",
+   "citing_quote": "(\"Narodne novine\", broj 73/91, 18/92,80/92, 54/92 i 87/92) članak 7. mijenja se i glasi:",
+   "target_eli": "1992/87/2233",
+   "target_quote": "(\"Narodne novine\", br. 73/91.,18/92.,40/92. i 54/92)"
+  }
+ },
+ {
+  "cid": "C4f089d45",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: pročišćeni tekst",
+  "explanation": "Issue 152/11 contains only a consolidated text, not an amendment."
+ }
+]

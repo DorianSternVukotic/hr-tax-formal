@@ -1,0 +1,202 @@
+[
+ {
+  "key": "S25-17",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 26 st. 2, st. 4 i st. 6",
+   "bylaw_quote": "Društvo za upravljanje dužno je prilikom izračuna izloženosti UCITS fonda drugoj ugovornoj strani u skladu s odredbom članka 254. stavka 3. Zakona, u izračun uključiti pozitivnu tržišnu vrijednost ugovora o neuvrštenim (OTC) izvedenicama koji je zaključen s tom ugovornom stranom.",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 254 st. 1 t. 3 i st. 2 (NN 44/16, eli 2016/44/1135; uvodna rečenica t. 3 izmijenjena 2019/126/2526 čl. 67 i 2026/13/119 čl. 71, citirano u tekstu 2026/13/119)",
+   "law_quote": "izloženost fonda riziku jedne druge ugovorne strane u transakcijama s izvedenicama čije poravnanje ne obavlja središnja druga ugovorna strana",
+   "explanation": "Čl. 26 st. 2, 4 and 6 tie the calculation of counterparty exposure, and the treatment of netting and collateral, to 'članak 254. stavak 3. Zakona'. Since 2016, article 254 has had only two stavci: st. 1 with the investment and counterparty limits, and st. 2 on the covered-bond list sent to ESMA. The amendments (126/19, 110/21, 76/22, 152/24, 13/26) changed only st. 1 and added no st. 3. The intended target is čl. 254 st. 1 t. 3, the counterparty limit for OTC derivatives, which now covers derivatives not cleared through a central counterparty. These rules decide how exposure is measured against a statutory limit, so the dead reference touches compliance with investment limits. The 2026 amendment (2026/80/964) revised čl. 26 st. 5 but left these references unchanged.",
+   "defence": "The intended target is evident from context and from čl. 26 st. 1, which refers to čl. 254 generally. A professional reader resolves it, and the duty to respect the counterparty limit follows from the law itself.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-18",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#2",
+   "category": "internal",
+   "bylaw_provision": "čl. 27 st. 4",
+   "bylaw_quote": "Društvo za upravljanje mora ispuniti zahtjeve iz članka 3. stavka 3. i članka 32. stavaka 6. i 7. ovoga Pravilnika, u slučaju kad mjere i postupci vrednovanja OTC izvedenica uključuju aktivnosti trećih osoba.",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 253 st. 2 i st. 9 (2016/44/1135)",
+   "law_quote": "Agencija će pravilnikom detaljnije odrediti pravila koja se odnose na točnu i neovisnu procjenu vrijednosti OTC izvedenica iz stavka 2. ovoga članka",
+   "explanation": "Where OTC valuation involves third parties, the bylaw imposes 'the requirements of čl. 3 st. 3 and čl. 32 st. 6 and 7'. Both targets are wrong. Čl. 32 has only five stavci; the rules on contracting third parties for risk management are čl. 33 st. 7-8. And since the 2022 amendment (2022/87/1355 čl. 3) renumbered čl. 3 (old st. 2-5 became st. 4-7), čl. 3 st. 3 deals with senior management's responsibility for sustainability risks, while third-party oversight is now st. 5. The outsourcing safeguards for OTC valuation, which implement the independent-valuation requirement of law čl. 253 st. 2, therefore point to nothing valid. The 2026 amendment (2026/80/964 čl. 2 and 22) rewrote čl. 3 st. 5 and čl. 33 st. 7 but did not touch čl. 27 st. 4.",
+   "defence": "The intended provisions (čl. 33 st. 7-8 and the third-party oversight paragraph) can be inferred from their subject matter, and they apply to all outsourcing anyway.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-19",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 42 st. 3 i čl. 43 st. 5",
+   "bylaw_quote": "Agencija je dužna osobi koja podnosi obavijest pružiti informacije iz članka 39. stavka 2. ovog Pravilnika prije nego što zaprimi obavijest o povredi propisa ili najkasnije pri njezinu primitku.",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 54 st. 6-7 (2016/44/1135)",
+   "law_quote": "Agencija će pravilnikom propisati prihvat obavijesti iz stavka 4. ovoga članka i postupanje u vezi s dostavljenom obavijesti, s jasnim pravilima o povjerljivosti podataka o osobi koja je obavijest dostavila i osobi koja je navodno, u skladu s obavijesti, odgovorna za nezakonitost.",
+   "explanation": "Čl. 42 st. 3 obliges HANFA to give a whistleblower 'the information from čl. 39 st. 2'. Čl. 39 st. 2, however, concerns abbreviated disclosure of inducements to investors; the information on reporting channels, procedures, confidentiality and protection is in čl. 40 st. 2. Separately, čl. 43 st. 5 governs a request for a meeting 'u skladu s člankom 42. stavkom 2. točkom c)', but točka c) is the telephone channel and meetings are točka d). Law čl. 54 st. 7 requires clear rules on receiving notices and on confidentiality. These two wrong references touch exactly the duty to inform whistleblowers and the documentation of meetings. None of the 2022, 2025 or 2026 amendments corrected them.",
+   "defence": "Both intended targets are obvious from context (čl. 40 st. 2 lists exactly the information to be given; the meeting channel is the only one matching čl. 43 st. 5). HANFA's published practice can follow the intended meaning.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-20",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#4",
+   "category": "internal",
+   "bylaw_provision": "čl. 3.a st. 1 t. 7 (dodan 2022/87/1355 čl. 4)",
+   "bylaw_quote": "ako se u pojedinim razdobljima naknade u UCITS fondu naplaćuju u iznosima različitim od onih iz članka 10. ovoga Pravilnika potrebno je navesti razdoblja i iznose naknada",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 65 st. 2 (2016/44/1135)",
+   "law_quote": "Agencija će pravilnikom odrediti dodatne podatke i informacije koje mora sadržavati mrežna stranica društva za upravljanje, za koje smatra da su važni za ulagatelje, tržište i javnost.",
+   "explanation": "Čl. 3.a was moved in 2022 from čl. 15 of the Pravilnik o promidžbi i ostalim informacijama za ulagatelje UCITS fonda (NN 102/16, eli 2016/102/2184), whose čl. 15-16 ceased to apply under 2022/87/1355 čl. 8 st. 2. In that pravilnik, čl. 10 set out the fees to be shown. In this pravilnik, čl. 10 is 'Računalna obrada podataka' and says nothing about fees. The website duty to disclose periods with deviating fees has therefore lost its benchmark, and none of the later amendments fixed it.",
+   "defence": "Readers will understand the benchmark as the fees stated in the prospectus and fund rules, so the duty remains operable.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-21",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#5",
+   "category": "internal",
+   "bylaw_provision": "čl. 24 st. 3 t. 1",
+   "bylaw_quote": "metodom izloženosti utemeljenoj na obvezama (»commitment approach«) u skladu s odredbom članka 27. ovoga Pravilnika",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 253 st. 6 i st. 9 (2016/44/1135)",
+   "law_quote": "Društvo za upravljanje dužno je osigurati da ukupna izloženost UCITS fonda prema financijskim izvedenicama ni u kom slučaju ne smije biti veća od neto vrijednosti imovine fonda.",
+   "explanation": "The commitment approach is regulated in čl. 25, titled 'Metoda izloženosti utemeljena na obvezama'. Čl. 27 deals with valuation of OTC derivatives. The 2026 amendment (2026/80/964 čl. 18) added a t. 3 to the same stavak without correcting t. 1.",
+   "defence": "The heading of čl. 25 makes the intended target obvious.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-22",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#6",
+   "category": "internal",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "Društvo za upravljanje dužno je osigurati primjenu računovodstvenih politika i procedura iz članka 3. stavka 5. ovoga Pravilnika kako bi osiguralo zaštitu klijenata i ulagatelja.",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 66 t. 2 (2016/44/1135)",
+   "law_quote": "administrativne i računovodstvene postupke",
+   "explanation": "In 2017, čl. 3 st. 5 contained the accounting policies. The 2022 amendment (2022/87/1355 čl. 3) inserted two new stavci and renumbered old st. 2-5 as st. 4-7, so the accounting policies are now čl. 3 st. 7. St. 5 is now third-party oversight, which 2026/80/964 čl. 2 rewrote. The reference in čl. 5 st. 1 was never adjusted and now points to the wrong paragraph.",
+   "defence": "The subject ('računovodstvene politike') identifies the intended paragraph.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-23",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#7",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 45 (u odnosu na čl. 46 st. 1)",
+   "bylaw_quote": "Na prikupljanje, korištenje i zaštitu osobnih podataka o osobi koja je dostavila obavijest i o osobi koja je navodno, u skladu s obavijesti, odgovorna za nezakonitost, na odgovarajući se način primjenjuju odredbe zakona kojima se uređuje prikupljanje, korištenje i zaštita podataka",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 54 st. 8-9 (2016/44/1135); Ustav čl. 37",
+   "law_quote": "Agencija će s osobnim podacima iz obavijesti iz stavka 4. ovoga članka odnosno iz stavka 5. ovoga članka postupati u skladu s propisima kojima se regulira zaštita osobnih podataka.",
+   "explanation": "The law requires HANFA to process personal data in whistleblower notices under the data-protection rules, with the single exception in st. 9. Bylaw čl. 45 instead applies, 'na odgovarajući način', the statutory rules on processing data for the purposes of criminal proceedings to both the reporting and the reported person. Čl. 46 st. 1 of the same bylaw applies the general data-protection law to the same data, so the bylaw sets two inconsistent regimes. Since 2018 the criminal-purposes regime (Zakon NN 68/18, eli 2018/68/1391, transposing Directive 2016/680) applies only to competent criminal authorities (its čl. 1 and 3), which HANFA is not. The bylaw thus departs from the regime the law chose and leaves the data subjects' rights uncertain.",
+   "defence": "Čl. 45 can be read as borrowing only the stricter confidentiality safeguards of criminal-procedure data rules, which strengthens protection; 'na odgovarajući način' allows selective application. Where the regimes conflict, the law and čl. 46 st. 1 prevail.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-26",
+  "bylaw": "2017/41/936",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/41/936",
+   "title": "Pravilnik o organizacijskim zahtjevima za društva za upravljanje UCITS fondovima",
+   "id": "2017/41/936#10",
+   "category": "procedure",
+   "bylaw_provision": "uvod (pravni temelj)",
+   "bylaw_quote": "na temelju članka 54. stavka 7., članka 66., članka 217. stavka 3. i članka 253. stavka 9. Zakona o otvorenim investicijskim fondovima s javnom ponudom",
+   "law_provision": "Zakon o otvorenim investicijskim fondovima s javnom ponudom, čl. 217 st. 3 (2016/44/1135)",
+   "law_quote": "Agencija će pravilnikom pobliže urediti postupak i uvjete za izdavanje odobrenja iz stavka 2. ovoga članka, sadržaj ugovora o obavljanju poslova depozitara te bitne izmjene ugovora o obavljanju poslova depozitara.",
+   "explanation": "The preamble cites čl. 217 st. 3, which authorises rules on approving a change of depositary and on the depositary agreement, but the bylaw contains no depositary provisions. That matter is regulated in the separate Pravilnik o obavljanju poslova depozitara UCITS fonda (NN 41/17, eli 2017/41/933), adopted the same day on čl. 217 st. 3. The 2022 amendment dropped the citation, and the 2025 and 2026 amendments put it back. The legal basis is overstated, which is formal only.",
+   "defence": "Citing an extra provision does no harm. The 2025 transposition clause lists Directive 2010/43/EU, which also covers the depositary agreement, so the citation may be meant as a general reference.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-11",
+  "bylaw": "2015/4/76",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/4/76",
+   "title": "Pravilnik o sadržaju i načinu vođenja registra udruga Republike Hrvatske i registra stranih udruga u Republici Hrvatskoj",
+   "id": "2015/4/76#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 3 i st. 5 (ponovljeno 2024/39/705 čl. 4); čl. 16 st. 3; čl. 10 st. 3",
+   "bylaw_quote": "izvod iz sudskog ili drugog registra za stranu pravnu osobu osnivača udruge i preslika osobne iskaznice ili putovnice za njenog predstavnika u udruzi",
+   "law_provision": "Zakon o udrugama, čl. 22 st. 5 (od 151/22 st. 6), čl. 23, čl. 25 st. 2, čl. 28 st. 2 (NN 74/14, eli 2014/74/1390; čl. 23 i 28 izmijenjeni 2022/151/2346)",
+   "law_quote": "Ministar nadležan za poslove opće uprave propisat će pravilnikom sadržaj registra udruga i registra stranih udruga te način njihova vođenja, kao i obrasce zahtjeva za upis u registar udruga i registar stranih udruga te zahtjeva za upis promjena u te registre.",
+   "explanation": "The law lists the attachments to a registration application exhaustively (čl. 23) and links the invitation to supplement, and in the end rejection, to the 'dokazi navedeni u članku 23.' (čl. 25 st. 2, čl. 26). The authorisation covers the register's content, its keeping and the application forms, not extra documentary conditions. The bylaw adds several. It requires an ID copy of the representative of a foreign legal-person founder and two copies of the statute (čl. 7 st. 3). It requires that all attachments be originals or certified copies (čl. 7 st. 5), a cost the law does not impose. For foreign associations it requires a Tax Administration OIB certificate (čl. 16 st. 3), which is not in law čl. 28 st. 2. The legislator amended čl. 23 and 28 in 2022 (2022/151/2346) without adding these items, yet the 2024 amendment (2024/39/705 čl. 4 and 8) re-enacted them. Conditions for registering an association bear on the freedom of association and need a statutory basis.",
+   "defence": "Two copies are needed because the office certifies one and returns it (law čl. 25 st. 5). The ID copy of the founder's representative serves identification, like the law's own ID requirement, and certified copies protect legal certainty. The rješenje must state the foreign association's OIB (čl. 28 st. 4), so all of these can be seen as incidental to the forms and to the 'način vođenja'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S25-12",
+  "bylaw": "2015/4/76",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/4/76",
+   "title": "Pravilnik o sadržaju i načinu vođenja registra udruga Republike Hrvatske i registra stranih udruga u Republici Hrvatskoj",
+   "id": "2015/4/76#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 20 st. 3 (u tekstu iz 2020/14/249 čl. 10)",
+   "bylaw_quote": "Pravo uvida u zbirke isprava ima svaka zainteresirana osoba koja ima i pravo tražiti preslike dokumentacije iz zbirki isprava.",
+   "law_provision": "Zakon o udrugama, čl. 24 st. 1-3 (2014/74/1390; u st. 2 riječ »središnjeg« brisana 2019/98/1932 čl. 4); ZUP čl. 84 st. 1 i čl. 3 st. 1 (2009/47/1065); Ustav čl. 37 st. 1",
+   "law_quote": "Podaci upisani u registre iz stavka 1. ovog članka i statut udruge su javni i objavljuju se na mrežnoj stranici središnjeg tijela državne uprave nadležnog za opću upravu.",
+   "explanation": "The law makes public only the data entered in the registers and the statute, plus financial reports through the RNO link. The document collection (bylaw čl. 6 st. 3) holds much more: founding minutes, the list of founders and representatives, certified guardian consents for minors and for adults deprived of legal capacity (law čl. 11 st. 3), and consents to the use of personal names (čl. 15). The 2015 text limited inspection to persons who show a legal interest, in line with ZUP čl. 84 st. 1. The 2020 amendment opened inspection and copying to any 'zainteresirana osoba'. A bylaw that grants wider access to personal data than the law conflicts with Ustav čl. 37 st. 1, which allows processing only under conditions set by law. It also departs from ZUP čl. 84 st. 1, which under ZUP čl. 3 st. 1 only a law may vary. The new st. 4, which applies data-protection rules 'na odgovarajući način', does not define those conditions.",
+   "defence": "The document collection is an annex of a public register, comparable to the court register, whose document collection is open. 'Zainteresirana osoba' implies some interest to be shown, and st. 4 subjects access to the GDPR, which allows redaction. The access-to-information legislation also applies.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

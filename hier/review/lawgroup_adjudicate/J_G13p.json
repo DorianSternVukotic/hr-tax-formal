@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G13-04",
+  "bylaw": "2021/132/2206",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/132/2206",
+   "title": "Naputak o brojčanim oznakama pismena te sadržaju evidencija uredskog poslovanja",
+   "id": "2021/132/2206#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2 and čl. 14 st. 1",
+   "bylaw_quote": "O promjenama podataka iz stavka 1. ovoga članka javnopravno tijelo obavještava tijelo nadležno za upis u roku od osam dana od dana nastanka promjene.",
+   "law_provision": "Zakon o sustavu državne uprave (NN 66/19), čl. 16 st. 2 (and čl. 15 st. 1)",
+   "law_quote": "Brojčane oznake pismena te sadržaj evidencija uredskog poslovanja naputkom propisuje ministar nadležan za poslove opće uprave.",
+   "explanation": "The authorisation in čl. 16 st. 2 covers only numerical marks of documents and the content of office-operation records, and čl. 15 st. 1 limits office rules to the performance of state-administration tasks. The Naputak also imposes procedural duties with deadlines on every 'javnopravno tijelo', including local and regional self-government units and legal persons with public powers: an 8-day duty to report changes to the Popis (čl. 4 st. 2), and a deadline for adopting the classification plan of 1 January 2022 (čl. 14 st. 1), about three weeks after publication. Neither duty appears in čl. 65-66 of the Uredba o uredskom poslovanju (NN 75/21), which fixes only the content of the Popis, and the Uredba's own transitional deadline (čl. 67, 1 January 2023) covers the information system only. Extending such duties to units of local self-government rests on the Uredba's čl. 1 st. 2, not on the Zakon (Ustav čl. 133-135).",
+   "defence": "Čl. 66 st. 4 and čl. 18 and 25 of the Uredba expressly send details to the naputak; keeping the Popis current is naturally part of its 'sadržaj'; čl. 14 was a transitional measure now spent.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G13-06",
+  "bylaw": "2023/96/1433",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1433",
+   "title": "Pravilnik o načinu korištenja Registra Unije",
+   "id": "2023/96/1433#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 2 (and čl. 9 st. 1)",
+   "bylaw_quote": "Pravna osoba koja je vlasnik računa za trgovanje ili osobnog računa KP iz stavka 1. ovog članka mora biti registrirana u sustavu poreza na dodanu vrijednost u Republici Hrvatskoj.",
+   "law_provision": "Zakon o klimatskim promjenama i zaštiti ozonskog sloja (NN 67/25), čl. 84 st. 1",
+   "law_quote": "Samo fizička osoba s prebivalištem u Republici Hrvatskoj i pravna osoba registrirana u Republici Hrvatskoj mogu podnijeti zahtjev za otvaranje računa za trgovanje u Registru Unije",
+   "explanation": "The law that now governs (NN 67/25, čl. 84 st. 1) fixes who may apply for a trading account: natural persons resident and legal persons registered in Croatia. The Pravilnik adds a further eligibility condition that appears in neither the 2019 law (čl. 75 st. 1: 'Svaka fizička i pravna osoba može otvoriti račun') nor the 2025 law: Croatian VAT registration of the legal person (and, for the authorised representative, residence, čl. 9 st. 1). Under the 2019 law even the residence/registration limit in čl. 8 st. 1 was contra legem; the 2025 law has since cured that limit but not the VAT condition. The VAT condition shuts out entities that are registered but not VAT-registered and so limits the exercise of an economic activity (Ustav čl. 16, 49). Whether it is also compatible with the Union Registry regulation's own account-opening and refusal rules was not verified offline.",
+   "defence": "Čl. 82 st. 6 of the 2025 law (and čl. 73 st. 5 of the 2019 law) authorise the minister to set 'uvjete otvaranja' of accounts, which can cover reasonable verification conditions; VAT registration may be seen as a proof of economic presence.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G13-08",
+  "bylaw": "2025/148/2197",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/148/2197",
+   "title": "Pravilnik o stipendiranju studenata – pripadnika hrvatskog naroda izvan Republike Hrvatske",
+   "id": "2025/148/2197#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 4-5 and čl. 12 st. 2",
+   "bylaw_quote": "Privolu za prikupljanje i obradu te suglasnost za objavu osobnih podataka propisanih ovim pravilnikom, student daje podnošenjem prijave na javni natječaj.",
+   "law_provision": "Ustav, čl. 37 st. 1",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The Pravilnik treats the act of applying as consent both to processing and to publication on the Office's website of the student's name, a parent's first name, year of birth and total points (čl. 12 st. 2), while the scoring (čl. 8-9) also draws on health-related data (bodily impairment of the student, parents, siblings) and on ethnic belonging. Čl. 33 of the Zakon o odnosima s Hrvatima izvan RH, the only authorising provision, says nothing about personal data, so the processing and publication rest on a consent that is deemed, bundled with the application and given to a public authority from which the student seeks a benefit, and on third-party data (parent's name) for which no consent is obtained. Ustav čl. 37 and the GDPR require either genuine consent or conditions set by law. A bylaw cannot itself supply those conditions.",
+   "defence": "An application with the documents is an affirmative act, publication of ranking lists is standard for competitions, and only a first name of one parent and a year of birth are published; GDPR art. 6(1)(e) with the Office's statutory task in čl. 33 st. 5 may serve as the basis.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G13-09",
+  "bylaw": "2025/148/2197",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/148/2197",
+   "title": "Pravilnik o stipendiranju studenata – pripadnika hrvatskog naroda izvan Republike Hrvatske",
+   "id": "2025/148/2197#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 and čl. 15 st. 1 al. 2",
+   "bylaw_quote": "Za vrijeme ostvarivanja prava na stipendiju Ureda student ne smije primati niti jednu drugu stipendiju iz Državnog proračuna Republike Hrvatske.",
+   "law_provision": "Zakon o odnosima Republike Hrvatske s Hrvatima izvan Republike Hrvatske, čl. 33 st. 5 and 10 (NN 98/25, čl. 22)",
+   "law_quote": "Državni tajnik Ureda donijet će pravilnik o stipendiranju studenata iz stavka 5. ovoga članka.",
+   "explanation": "Čl. 33 st. 5 only says the State provides funds for scholarships and čl. 33 st. 10 leaves a pravilnik 'o stipendiranju' to the state secretary; it sets no ban on other scholarships and no repayment duty. The Pravilnik adds a ban on holding any other state-budget scholarship (čl. 14) and, together with čl. 13 (contract terms on 'način i uvjete vraćanja stipendije'), a duty to repay the whole scholarship if it turns out the student holds one (čl. 15). A student who is entitled to another budget-funded scholarship by statute (for example for children of war veterans or students with disabilities) would have to choose or repay, so the bylaw limits other statutory entitlements and creates a monetary duty not found in the law.",
+   "defence": "Conditions of a discretionary budgetary scholarship are naturally set in its pravilnik; the student can decline the competition; repayment of benefits obtained on false data is anyway owed under unjust-enrichment rules.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

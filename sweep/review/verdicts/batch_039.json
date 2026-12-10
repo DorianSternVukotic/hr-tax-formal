@@ -1,0 +1,222 @@
+[
+ {
+  "cid": "C82a82bc6",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction not parsed; stavak 3 of čl. 522 exists with three sentences"
+ },
+ {
+  "cid": "C86954e1e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction not parsed; točka 5 podtočka f) exists in čl. 683"
+ },
+ {
+  "cid": "C2b2a8b34",
+  "verdict": "artefact",
+  "artefact_cause": "detector: transitional provision, not an amending instruction"
+ },
+ {
+  "cid": "Cfc29c9a5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction not parsed; fifth dash item of točka 1 exists"
+ },
+ {
+  "cid": "C942f1379",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction not parsed; čl. 45 stavak 2 exists"
+ },
+ {
+  "cid": "C5d356439",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »od 100.000,00 do 500.000,00 kuna« but čl. 115.a st. 1 as inserted reads »od 100.000,00 kuna do 500.000,00 kuna«; the quoted words are not in the unit (the same near-miss occurs in st. 2-4). Probably the replacement was meant to cover the full amount.",
+  "evidence": {
+   "citing_eli": "2022/114/1736",
+   "citing_quote": "U članku 115.a stavku 1. riječi: »od 100.000,00 do 500.000,00 kuna« zamjenjuju se riječima: »od 13.270,00 do 66.360,00 eura«.",
+   "target_eli": "2021/144/2462",
+   "target_quote": "(1) Novčanom kaznom u iznosu od 100.000,00 kuna do 500.000,00 kuna kaznit će se za prekršaj pravna osoba"
+  }
+ },
+ {
+  "cid": "C30c22469",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier global replacement of »Županijski ured« by »nadležna služba ureda državne uprave« (NN 80/02) not applied"
+ },
+ {
+  "cid": "C01583d85",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »150.000,00 do najviše 750.000,00 kuna« but čl. 444 st. 4 reads »150.000,00 kuna do najviše 750.000,00 kuna« (word »kuna« after the first amount). Near-miss quote; the intended replacement is clear.",
+  "evidence": {
+   "citing_eli": "2022/151/2339",
+   "citing_quote": "U stavku 4. u uvodnoj rečenici riječi: »150.000,00 do najviše 750.000,00 kuna« zamjenjuju se riječima: »19.900,00 do 99.540,00 eura«.",
+   "target_eli": "2018/112/2170",
+   "target_quote": "(4) Novčanom kaznom u iznosu od 150.000,00 kuna do najviše 750.000,00 kuna, ako ne ispunjava uvjete iz pravila o poslovanju"
+  }
+ },
+ {
+  "cid": "C38974d70",
+  "verdict": "artefact",
+  "artefact_cause": "parser: points labelled »54.)« not recognised; točka 54 exists in čl. 5"
+ },
+ {
+  "cid": "Cd8cf06db",
+  "verdict": "artefact",
+  "artefact_cause": "same act renumbered first: new st. 4 inserted, old st. 4 becomes st. 5, then st. 6 added"
+ },
+ {
+  "cid": "Ce1ad7bc5",
+  "verdict": "unclear",
+  "explanation": "Base čl. 1 of NN 27/91 is a single block of four sentences, so the existence of a stavak 3 cannot be judged; digitisation: paragraph breaks possibly lost (pre-2000 act).",
+  "evidence": {
+   "citing_eli": "1992/33/822",
+   "citing_quote": "Iza stavka 3 dodaje se novi stavak 4 koji glasi:",
+   "target_eli": "1991/27/747",
+   "target_quote": "Stanar može pod uvjetima propisanim ovim zakonom kupiti samo jedan stan."
+  }
+ },
+ {
+  "cid": "Cdef5fadf",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbering of directive list in čl. 2 st. 1 garbled; points 2-20 exist"
+ },
+ {
+  "cid": "Cf76a4fa5",
+  "verdict": "artefact",
+  "artefact_cause": "same act renumbered first: čl. 21 and 48 deleted, so base čl. 81 is čl. 79"
+ },
+ {
+  "cid": "Cee8bbda9",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: act uses old/new numbering consistently; old točka 75 contains the words"
+ },
+ {
+  "cid": "Ce56d1132",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: act uses old/new numbering consistently; old točka 61 contains the words"
+ },
+ {
+  "cid": "C22fd7027",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci; the words are in stavak 5 of čl. 42"
+ },
+ {
+  "cid": "C835f0ecf",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavak placed in wrong position; published st. 4 contains the words"
+ },
+ {
+  "cid": "C831731c5",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "The instruction speaks of »podstavku 13.« but the item is točka 13) of čl. 1001 st. 1 (inserted as »točke 12. i 13.« by NN 56/13); the words are there, so the level word is wrong.",
+  "evidence": {
+   "citing_eli": "2015/26/540",
+   "citing_quote": "U članku 1001. stavku 1. podstavku 13. riječi: »(članak 50. stavak 5. i članak 51. stavak 5.)« zamjenjuju se riječima: »(članak 52. stavak 5. i članak 54. b stavak 4.)«.",
+   "target_eli": "2013/56/1141",
+   "target_quote": "13) ako plovnim objektom ošteti ili neovlašteno ukloni objekt sigurnosti plovidbe ili objekt hidrografije (članak 50. stavak 5. i članak 51. stavak 5.)."
+  }
+ },
+ {
+  "cid": "C66933b64",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied (NN 39/19 renumbering of točke 6-10 unparsed)"
+ },
+ {
+  "cid": "C2bd3353d",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "The instruction cites »stavku 5. podstavku 2.«, but the item in čl. 7 st. 5 is numbered točka 2. (the article itself refers to »točke 2. stavka 5.«); the words exist there.",
+  "evidence": {
+   "citing_eli": "2019/40/816",
+   "citing_quote": "U stavku 5. podstavku 2. riječi: »ili ako trgovac pojedinac bude izbrisan iz sudskog registra« brišu se.",
+   "target_eli": "2011/152/3144",
+   "target_quote": "2. ako osnivač prestane postojati ili ako trgovac pojedinac bude izbrisan iz sudskog registra."
+  }
+ },
+ {
+  "cid": "C616a1083",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied (NN 76/07 added second sentence to čl. 12 st. 1)"
+ },
+ {
+  "cid": "Ca617a677",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »pšenoraž (triticalle)« but čl. 14 točka 1 reads »pšenoraž (Triticalle)« (capital T); near-miss quote, the intended deletion is obvious.",
+  "evidence": {
+   "citing_eli": "2006/141/3191",
+   "citing_quote": "U članku 14. točki 1. riječi: »pšenoraž (triticalle)« brišu se.",
+   "target_eli": "2004/82/1616",
+   "target_quote": "1. krušna žita jesu pšenica, raž i pšenoraž (Triticalle),"
+  }
+ },
+ {
+  "cid": "C99f3a9a3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: NN 93/14 instruction misapplied inside the amount; published st. 3 still has »2.000,00 do 10.000,00 kuna«"
+ },
+ {
+  "cid": "Cd539c9bb",
+  "verdict": "artefact",
+  "artefact_cause": "parser: lettered points a)-f) disturb stavak numbering; stavak 3 contains »Zavoda«"
+ },
+ {
+  "cid": "C3611f47d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier NN 92/14 amendments to čl. 199 not applied, stavci shifted by one"
+ },
+ {
+  "cid": "Ccdd175fc",
+  "verdict": "artefact",
+  "artefact_cause": "digitisation: hard-wrapped lines split the quoted words in the base text"
+ },
+ {
+  "cid": "C22a03ced",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »6630,00 do 19.900,00« but čl. 704 st. 5 reads »6630,00 do 19.900 eura« (no ',00'); near-miss quote.",
+  "evidence": {
+   "citing_eli": "2026/123/1465",
+   "citing_quote": "U stavku 5. riječi: »6630,00 do 19.900,00« zamjenjuju se riječima: »20.000,00 do 100.000,00«.",
+   "target_eli": "2022/151/2340",
+   "target_quote": "U stavku 5. riječi: »50.000,00 do 150.000,00 kuna« zamjenjuju se riječima: »6630,00 do 19.900 eura«."
+  }
+ },
+ {
+  "cid": "C3612172a",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »pred upravnim sudom Republike Hrvatske« but čl. 42 st. 3 reads »pred Upravnim sudom Republike Hrvatske« (capital U); near-miss quote.",
+  "evidence": {
+   "citing_eli": "2019/127/2562",
+   "citing_quote": "U stavku 3. riječi: »pred upravnim sudom Republike Hrvatske« brišu se.",
+   "target_eli": "1993/76/1548",
+   "target_quote": "tužbom se pokreće upravni spor pred Upravnim sudom Republike Hrvatske."
+  }
+ },
+ {
+  "cid": "Ce410ed6b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: »Agencije« occurs twice in st. 1; consolidator replaced the wrong occurrence, »putem Agencije« exists in published text"
+ },
+ {
+  "cid": "C035aed86",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The published base text of čl. 265 st. 8 has the typo »1.000 000,00 kuna« (space instead of period), so the quoted »1.000.000,00 kuna« is not in the unit; the amendment silently corrects it.",
+  "evidence": {
+   "citing_eli": "2025/72/935",
+   "citing_quote": "U članku 265. stavku 8. riječi: »1.000.000,00 kuna« zamjenjuju se riječima: »132.720,00 eura«",
+   "target_eli": "2011/121/2386",
+   "target_quote": "kazniti banku novčanom kaznom do 1.000 000,00 kuna te odgovornu osobu"
+  }
+ }
+]

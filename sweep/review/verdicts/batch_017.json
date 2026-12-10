@@ -1,0 +1,292 @@
+[
+ {
+  "cid": "C840abf9f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference list distributed",
+  "explanation": "Stavak 11 is cited for article 10 (which has 11 stavci), not article 9; detector attached the stavak to the wrong article."
+ },
+ {
+  "cid": "C192f1bb0",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference list distributed",
+  "explanation": "Article 24 is cited without a stavak; 'stavka 3.' belongs to article 29, which has a stavak 3."
+ },
+ {
+  "cid": "C7ada0b03",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference list distributed",
+  "explanation": "Article 24 is cited without a stavak; 'stavka 3.' belongs to article 29, which has a stavak 3."
+ },
+ {
+  "cid": "C1386c922",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested numbered points under a)",
+  "explanation": "The published amending text has točka a) with podtočke 1.-3.; our consolidation lost them."
+ },
+ {
+  "cid": "C9c2d1946",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "Citation is to article 4 paragraphs 2 and 3 of Uredba (EU) br. 537/2014, not of this Act."
+ },
+ {
+  "cid": "C1eb8afef",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "NN 151/25 deleted točka 1 of art. 19(1) and renumbered 2-6 as 1-5, but art. 19(2) still cites 'točaka 4. i 6.'; točka 6 no longer exists and 4 now means a different ground (should be 3 and 5).",
+  "evidence": {
+   "citing_eli": "2024/85/1475",
+   "citing_quote": "(2) U slučaju iz stavka 1. točaka 4. i 6. ovoga članka rješenjem o ukidanju rješenja kojim je izdano odobrenje za rad",
+   "target_eli": "2025/151/2255",
+   "target_quote": "Dosadašnje točke 2. do 6. postaju točke 1. do 5."
+  }
+ },
+ {
+  "cid": "Ca3b7e061",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 138(4) cites art. 18 stavak 3 točka 7, but art. 18(3) has no točke; the group resolution plan decision is in art. 18 stavak 7, which was probably meant.",
+  "evidence": {
+   "citing_eli": "2020/146/2827",
+   "citing_quote": "u skladu s člankom 18. stavkom 3. točkom 7. ovoga Zakona, osim ako planom financiranja nije određeno drukčije",
+   "target_eli": "2020/146/2827",
+   "target_quote": "(7) U slučaju iz stavka 1. ovoga članka, ako se konsolidirajuće nadzorno tijelo nalazi u Republici Hrvatskoj"
+  }
+ },
+ {
+  "cid": "Ce7f2cfd6",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 27/24 deleted art. 44(5) and renumbered stavak 6 as stavak 5, but art. 47(1) still cites 'članka 44. stavka 6.'; stavak 5 was meant.",
+  "evidence": {
+   "citing_eli": "2020/146/2827",
+   "citing_quote": "donosi odluku iz članka 46. stavka 1. ovoga Zakona, članka 43. stavka 8. ovoga Zakona ili članka 44. stavka 6. ovoga Zakona na temelju zajedničke odluke",
+   "target_eli": "2024/27/400",
+   "target_quote": "Dosadašnji stavak 6. postaje stavak 5."
+  }
+ },
+ {
+  "cid": "Cd9503bc1",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 27/24 deleted art. 44(5) and renumbered stavak 6 as stavak 5, but art. 47(7) still cites 'članka 44. stavka 6.'; stavak 5 was meant.",
+  "evidence": {
+   "citing_eli": "2020/146/2827",
+   "citing_quote": "članka 43. stavka 8. ovoga Zakona ili članka 44. stavka 6. ovoga Zakona, nakon savjetovanja s ostalim članovima",
+   "target_eli": "2024/27/400",
+   "target_quote": "Dosadašnji stavak 6. postaje stavak 5."
+  }
+ },
+ {
+  "cid": "Cd4e15f03",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 27/24 deleted art. 44(5) and renumbered stavak 6 as stavak 5, but art. 47(11) still cites 'članka 44. stavka 6.'; stavak 5 was meant.",
+  "evidence": {
+   "citing_eli": "2020/146/2827",
+   "citing_quote": "odluku iz članka 52. stavka 1. ovoga Zakona, članka 43. stavka 8. ovoga Zakona ili članka 44. stavka 6. ovoga Zakona.",
+   "target_eli": "2024/27/400",
+   "target_quote": "Dosadašnji stavak 6. postaje stavak 5."
+  }
+ },
+ {
+  "cid": "C2a0b111c",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 27/24 deleted art. 44(5) and renumbered stavak 6 as stavak 5, but art. 70(4) still cites 'članka 44. stavka 6.'; stavak 5 was meant.",
+  "evidence": {
+   "citing_eli": "2020/146/2827",
+   "citing_quote": "donosi odluku iz članka 43. stavka 8. ovoga Zakona ili članka 44. stavka 6. ovoga Zakona.",
+   "target_eli": "2024/27/400",
+   "target_quote": "Dosadašnji stavak 6. postaje stavak 5."
+  }
+ },
+ {
+  "cid": "C8b6d4280",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 27/24 deleted art. 44(5) and renumbered stavak 6 as stavak 5, but art. 77(6) still cites 'članka 44. stavka 6.'; stavak 5 was meant.",
+  "evidence": {
+   "citing_eli": "2020/146/2827",
+   "citing_quote": "pokreće postupak prestanka poslovanja prijelazne institucije ili donosi odluku iz članka 43. stavka 8. ovoga Zakona ili članka 44. stavka 6. ovoga Zakona.",
+   "target_eli": "2024/27/400",
+   "target_quote": "Dosadašnji stavak 6. postaje stavak 5."
+  }
+ },
+ {
+  "cid": "C7b7c3ad1",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "The inserted art. 14 cites 'članka 22. stavka 4. ovoga Zakona', but the base law's art. 22 has two stavci; the intended unit is the fourth paragraph of art. 22 of the amending act itself (transitional rule on stručni ispit), which is not part of the base law.",
+  "evidence": {
+   "citing_eli": "2011/57/1255",
+   "citing_quote": "Medicinska sestra koja obavlja zdravstvenu njegu u djelatnosti socijalne skrbi polaže stručni ispit na temelju propisa iz članka 22. stavka 4. ovoga Zakona.",
+   "target_eli": "2011/57/1255",
+   "target_quote": "Na sadržaj, duljinu trajanja pripravničkoga staža i način polaganja stručnoga ispita"
+  }
+ },
+ {
+  "cid": "C3474a9a4",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference list distributed",
+  "explanation": "'točka 1.' belongs to article 72 stavak 1; article 71 is cited as 'stavku 1.' only, and its stavak 1 exists."
+ },
+ {
+  "cid": "C75294614",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 7(1) is a list of dash items cited by position (točka 1 and 9); positional citation of dash items is common practice."
+ },
+ {
+  "cid": "Cb635719b",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "Printed text reads 'stavka 3.3ovoga članka' (stray '3' / missing space); 'stavka 3. ovoga članka' was meant, and art. 44(3) exists.",
+  "evidence": {
+   "citing_eli": "2021/52/1050",
+   "citing_quote": "iz stavka 3.3ovoga članka i članka 100. Uredbe (EU) 2017/625"
+  }
+ },
+ {
+  "cid": "C3b2388fe",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 69/26 deleted podstavak 2 of art. 9(2) and renumbered podstavak 3 as 2, leaving only two podstavci, but art. 9 still cites podstavak 3 (the surviving one is now podstavak 2).",
+  "evidence": {
+   "citing_eli": "2020/25/598",
+   "citing_quote": "Do stjecanja statusa nositelja službene statistike iz stavka 2. podstavka 3. ovoga članka",
+   "target_eli": "2026/69/836",
+   "target_quote": "Dosadašnji podstavak 3. postaje podstavak 2."
+  }
+ },
+ {
+  "cid": "C59139866",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 69/26 deleted podstavak 2 of art. 9(2) and renumbered podstavak 3 as 2, leaving only two podstavci, but art. 9 still cites podstavak 3 (the surviving one is now podstavak 2).",
+  "evidence": {
+   "citing_eli": "2020/25/598",
+   "citing_quote": "Nositelji službene statistike iz stavka 2. podstavaka 2. i 3. ovoga članka dužni su",
+   "target_eli": "2026/69/836",
+   "target_quote": "Dosadašnji podstavak 3. postaje podstavak 2."
+  }
+ },
+ {
+  "cid": "C9b93c1a9",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference list distributed",
+  "explanation": "Art. 61 is cited without stavak; 'stavka 3.' belongs to art. 63, which has a stavak 3."
+ },
+ {
+  "cid": "C751784f0",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "Art. 193(1) cites 'članka 248. stavka 3. ovoga članka'; art. 248(3) (pravilnik on evidence) exists, but 'ovoga članka' is a slip for 'ovoga Zakona' (art. 193 has no stavak 3).",
+  "evidence": {
+   "citing_eli": "2022/18/181",
+   "citing_quote": "sukladno pravilniku iz članka 248. stavka 3. ovoga članka",
+   "target_eli": "2022/18/181",
+   "target_quote": "(3) Sadržaj i način vođenja evidencije i dokumentacije pravnih i fizičkih osoba"
+  }
+ },
+ {
+  "cid": "C384632a4",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "Art. 153(10) cites 'članka 33. stavka 1. točke a) ovoga članka'; art. 33(1)(a) exists but 'ovoga članka' is a slip for 'ovoga Zakona' (art. 153 has no such točka).",
+  "evidence": {
+   "citing_eli": "2017/108/2488",
+   "citing_quote": "ažuriranim podatcima iz članka 33. stavka 1. točke a) ovoga članka za osobe iz članka 31. stavka 1. ovoga Zakona",
+   "target_eli": "2017/108/2488",
+   "target_quote": "a) stvarnome vlasniku ili stvarnim vlasnicima, koji podatci obuhvaćaju:"
+  }
+ },
+ {
+  "cid": "C9a53c3f9",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 39/19 replaced art. 35 by a single-paragraph text (old stavak 4 on appeal removed), but art. 106(1) točka 7 still cites 'članka 35. stavka 4.'.",
+  "evidence": {
+   "citing_eli": "2017/108/2488",
+   "citing_quote": "7. voditi upravni postupak na temelju članka 34. stavka 6. i članka 35. stavka 4. ovoga Zakona.",
+   "target_eli": "2019/39/800",
+   "target_quote": "Članak 35. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "Cb4181bc1",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference list distributed",
+  "explanation": "Točka 17 of art. 9(2) has podtočke a)-j); the podtočke f)-j) belong to točka 17, not 16."
+ },
+ {
+  "cid": "C28e1d2cb",
+  "verdict": "artefact",
+  "artefact_cause": "parser: quote closed mid-insertion lost stavci",
+  "explanation": "The published NN 151/22 text closes the quotation after art. 42(1) but prints stavci 2 and 3 immediately after; stavak 3 exists in the published text, our consolidation dropped it."
+ },
+ {
+  "cid": "C2329d40b",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "Citation is to art. 227 of Zakon o zaštiti prirode (NN 80/13), named in the sentence, not to this Act."
+ },
+ {
+  "cid": "C817fb40a",
+  "verdict": "artefact",
+  "artefact_cause": "detector: reference list distributed",
+  "explanation": "Only 'članka 13. stavka 2.' and 'članka 14. stavka 1.' carry stavci; art. 4 is cited whole."
+ },
+ {
+  "cid": "C239b1111",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Art. 27(1)(3) cites 'članka 15. stavka 3.', but art. 15 has two stavci and is about assigning rights to family; the inheritance case with stavak 3 is art. 16(3), which was probably meant.",
+  "evidence": {
+   "citing_eli": "1997/109/1660",
+   "citing_quote": "3. u slučaju iz članka 15. stavka 3. ovoga Zakona, ako je vrijeme stambene štednje trajalo kraće od pet godina.",
+   "target_eli": "1997/109/1660",
+   "target_quote": "(3) Ako nasljednici ne postignu dogovor iz stavka 2. ovoga članka"
+  }
+ },
+ {
+  "cid": "Cb97e555d",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 151/25 deleted art. 30(2) and renumbered stavci 3 and 4 as 2 and 3, but art. 49(1) still cites 'članka 30. stavka 4.' (the price decree is now stavak 3).",
+  "evidence": {
+   "citing_eli": "2018/106/2057",
+   "citing_quote": "Uredbe iz članka 16. stavka 10. i članka 30. stavka 4. ovoga Zakona donijet će Vlada",
+   "target_eli": "2025/151/2250",
+   "target_quote": "Dosadašnji stavci 3. i 4. postaju stavci 2. i 3."
+  }
+ },
+ {
+  "cid": "Cf67e71ca",
+  "verdict": "unclear",
+  "artefact_cause": "digitisation: paragraph breaks possibly lost",
+  "explanation": "Act is from 1993; the NN web text of art. 5 is a single merged block with OCR slips ('staivka', 'odlu;uje'), so the missing stavak 3 may be a lost paragraph break."
+ },
+ {
+  "cid": "C550f3e7f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 79.b(2) lists dash items; 'točke 2.' is the second dash item (proposal on creditors who withdrew), cited by position."
+ }
+]

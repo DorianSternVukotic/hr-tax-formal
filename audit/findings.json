@@ -1,0 +1,592 @@
+[
+ {
+  "id": "HR-F1-01",
+  "kind": "F1 dangling reference",
+  "act": "zpd",
+  "severity": "medium",
+  "live": true,
+  "where": "Zakon o porezu na dohodak, čl. 93",
+  "period": "2021-01-01 – today",
+  "summary": "Čl. 93 lists the bylaws the minister must adopt, including the pravilnik 'iz članka 89. stavka 10.'. NN 138/2020 (čl. 13) deleted čl. 89 st. 10, so the mandate cites a provision that no longer exists. In 2019 the legislator did update the same list (NN 121/2019 čl. 18), but not in 2020.",
+  "evidence": {
+   "citing": "članka 89. stavka 10. ovoga Zakona",
+   "deleted_by": "2020/138/2625 čl. 13: »U članku 89. stavak 10. briše se.«",
+   "deleted_text": "(10) Ministar financija pravilnikom propisuje što se smatra znatnim odstupanjima iz stavka 3. ovoga članka …"
+  },
+  "sources": [
+   "2016/115/2525",
+   "2020/138/2625"
+  ],
+  "cert": {
+   "type": "unit_absent",
+   "act": "zpd",
+   "date": "2025-01-01",
+   "art": "89",
+   "stavak": "10",
+   "control_stavak": "9"
+  }
+ },
+ {
+  "id": "HR-F1-02",
+  "kind": "F1 reference to deleted articles",
+  "act": "zlp",
+  "severity": "low",
+  "live": true,
+  "where": "Zakon o lokalnim porezima, čl. 66 st. 1",
+  "period": "2017-10-20 – today",
+  "summary": "Čl. 66 st. 1 still requires pravilnici 'iz članka 36. stavka 8., članka 40. stavka 9.'. NN 101/2017 (čl. 4) deleted section 5 'Porez na nekretnine' together with articles 30 to 40.",
+  "evidence": {
+   "citing": "Ministar financija donijet će pravilnike iz članka 36. stavka 8., članka 40. stavka 9., članka 44. i članka 48. stavaka 2. i 7. ovoga Zakona …",
+   "deleted_by": "2017/101/2321 čl. 4: »U POGLAVLJU II. Odjeljak 5. »Porez na nekretnine« i članci od 30. do 40. brišu se.«"
+  },
+  "sources": [
+   "2016/115/2524",
+   "2017/101/2321"
+  ],
+  "cert": {
+   "type": "article_deleted",
+   "act": "zlp",
+   "date": "2025-01-01",
+   "arts": [
+    "36",
+    "40"
+   ],
+   "control_art": "44"
+  }
+ },
+ {
+  "id": "HR-F3-01",
+  "kind": "F3 amendment that cannot be applied",
+  "act": "zpd",
+  "severity": "medium",
+  "live": false,
+  "where": "NN 114/2023 čl. 37 → ZPD čl. 94 st. 2",
+  "period": "2021-01-01 – 2023-12-31 (the gap); instruction effective 2024-01-01",
+  "summary": "NN 114/2023 orders »od 10 %« to be replaced with »od 12 %« in čl. 94 st. 2. That paragraph never contained '10 %': it reads '… oporezuju stopom predujma poreza na dohodak od 12%'. The drafters evidently assumed that the 2020 global replacement (NN 138/2020 čl. 16, »stope od 12%« → »stope od 10%«, in any case) had reached this paragraph. It had not, because the phrase there is 'stopom predujma poreza na dohodak od 12%'. As a result, from 2021 to 2023 the published text said 12% for dividends from 2001–2004 profits, while the general dividend rate and, apparently, the legislator's own understanding was 10%.",
+  "evidence": {
+   "instruction": "U članku 94. stavku 2. riječi: »od 10 %« zamjenjuju se riječima: »od 12 %«.",
+   "global_2020": "riječi: »stope od 12%« u određenom broju i padežu zamjenjuju se riječima: »stope od 10%« …"
+  },
+  "sources": [
+   "2020/138/2625",
+   "2023/114/1609"
+  ],
+  "cert": {
+   "type": "text_absent",
+   "act": "zpd",
+   "date": "2023-10-05",
+   "art": "94",
+   "stavak": "2",
+   "needle": "od 10 %",
+   "control": "od 12%"
+  }
+ },
+ {
+  "id": "HR-F3-02",
+  "kind": "F3 amendment that cannot be applied",
+  "act": "doprinosi",
+  "severity": "medium",
+  "live": true,
+  "where": "Zakon o doprinosima čl. 252.a st. 2 (NN 22/2012) ← NN 114/2023 čl. 25",
+  "period": "2012-03-01 – today",
+  "summary": "Čl. 252.a st. 2, inserted by NN 22/2012, sets a fine 'u iznosu od 5.000,00 do 20.000,00' with no currency. The 2023 euro conversion (NN 114/2023 čl. 25) quotes »5.000,00 do 20.000,00 kuna«, a string that does not occur. Read literally, the paragraph keeps a currency-less kuna-era amount after the euro changeover. The other fines in the same act were converted.",
+  "evidence": {
+   "text": "(2) Novčanom kaznom u iznosu od 5.000,00 do 20.000,00 kaznit će se za prekršaj iz stavka 1. ovoga članka i odgovorna osoba u pravnoj osobi.",
+   "instruction": "U stavku 2. riječi: »5.000,00 do 20.000,00 kuna« zamjenjuju se riječima: »660,00 do 2650,00 eura«."
+  },
+  "sources": [
+   "2012/22/572",
+   "2023/114/1611"
+  ],
+  "cert": {
+   "type": "text_absent",
+   "act": "doprinosi",
+   "date": "2023-04-01",
+   "art": "252a",
+   "stavak": "2",
+   "needle": "5.000,00 do 20.000,00 kuna",
+   "control": "5.000,00 do 20.000,00"
+  }
+ },
+ {
+  "id": "HR-F3-03",
+  "kind": "F3 amendment that cannot be applied",
+  "act": "opz",
+  "severity": "medium",
+  "live": true,
+  "where": "Opći porezni zakon čl. 132 st. 3 ← NN 114/2022 čl. 2 (and NN 152/2024 čl. 17)",
+  "period": "2022-10-03 – today",
+  "summary": "The euro conversion quotes »iznos od 10,000.000,00 kuna«, with a comma as the thousands separator. Čl. 132 st. 3 reads '10.000.000,00 kuna', so the literal instruction matches nothing. The follow-up instruction NN 152/2024 čl. 17 (»1.327.228,08« → »1.327.000,00« in stavci 2. i 3.) then also has nothing to act on in stavak 3. Read literally, st. 3 still states the threshold in kuna.",
+  "evidence": {
+   "instruction": "U stavku 3. riječi: »iznos od 10,000.000,00 kuna« zamjenjuju se riječima: »iznos od 1.327.228,08 eura«."
+  },
+  "sources": [
+   "2016/115/2519",
+   "2022/114/1677",
+   "2024/152/2509"
+  ],
+  "cert": {
+   "type": "text_absent",
+   "act": "opz",
+   "date": "2020-04-08",
+   "art": "132",
+   "stavak": "3",
+   "needle": "iznos od 10,000.000,00 kuna",
+   "control": "iznos od 10.000.000,00 kuna"
+  }
+ },
+ {
+  "id": "HR-F3-04",
+  "kind": "F3 amendment that cannot be applied",
+  "act": "doprinosi",
+  "severity": "low",
+  "live": false,
+  "where": "NN 148/2013 čl. 30 → Zakon o doprinosima čl. 252.a st. 1 toč. 1 i 2",
+  "period": "2013-12-19 – 2014-03-31 (superseded by NN 41/2014)",
+  "summary": "Two instructions quote »Članka 248.a« with a capital Č. The text says 'Uredbi iz članka 248.a'. A literal string match fails, although the intent is clear.",
+  "evidence": {
+   "instruction": "U članku 252.a stavku 1. točki 1. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«."
+  },
+  "sources": [
+   "2012/22/572",
+   "2013/148/3140"
+  ],
+  "cert": {
+   "type": "text_absent",
+   "act": "doprinosi",
+   "date": "2013-01-01",
+   "art": "252a",
+   "stavak": "1",
+   "needle": "Članka 248.a",
+   "control": "članka 248.a"
+  }
+ },
+ {
+  "id": "HR-F5-01",
+  "kind": "F5 wrong level word in an amending instruction",
+  "act": "opz",
+  "severity": "medium",
+  "live": false,
+  "where": "NN 106/2018 čl. 14 → Opći porezni zakon čl. 66",
+  "period": "2019-01-01",
+  "summary": "The amendment of čl. 66 renumbers 'Dosadašnji stavci 3. do 16. postaju stavci 4. do 17.', which leaves the old stavak 17 out. It then says 'Iza dosadašnjeg članka 17., koji postaje stavak 18., dodaje se stavak 19.'. That sentence turns an article into a paragraph. Read literally, a consolidator renames čl. 17 of the act (creating two articles numbered 18) and loses the new stavak 19. The intent, 'stavka 17.', is clear, and OPZ čl. 192 relies on it by citing 'članak 66. stavak 18.'.",
+  "evidence": {
+   "instruction": "Iza dosadašnjeg članka 17., koji postaje stavak 18., dodaje se stavak 19. koji glasi:",
+   "previous": "Dosadašnji stavci 3. do 16. postaju stavci 4. do 17."
+  },
+  "sources": [
+   "2018/106/2065"
+  ],
+  "cert": {
+   "type": "level_mismatch",
+   "from_level": "članak",
+   "to_level": "stavak",
+   "text": "Iza dosadašnjeg članka 17., koji postaje stavak 18., dodaje se stavak 19. koji glasi:"
+  }
+ },
+ {
+  "id": "HR-F5-02",
+  "kind": "F5 missing paragraph label",
+  "act": "opz",
+  "severity": "low",
+  "live": true,
+  "where": "NN 106/2018 čl. 46 → Opći porezni zakon čl. 193 st. 3",
+  "period": "2019-01-01 – today",
+  "summary": "'Stavak 3. mijenja se i glasi:' is followed by a new text that has no '(3)' label. The paragraph sits unlabelled between (2) and (4), and the 2022 euro conversion still addresses it as 'U stavku 3.'.",
+  "evidence": {
+   "payload_start": "»Novčanom kaznom u iznosu od 500,00 do 30.000,00 kuna za prekršaj iz stavka 1. točaka 6., 7., …"
+  },
+  "sources": [
+   "2018/106/2065",
+   "2022/114/1677"
+  ],
+  "cert": {
+   "type": "no_label",
+   "nn": "2018/106/2065",
+   "art": "46",
+   "match": "Stavak 3. mijenja se i glasi:"
+  }
+ },
+ {
+  "id": "HR-F5-03",
+  "kind": "F5 misspelt operative verb",
+  "act": "doprinosi",
+  "severity": "low",
+  "live": false,
+  "where": "NN 22/2012 čl. 8 → Zakon o doprinosima čl. 62",
+  "period": "2012-03-01",
+  "summary": "The second operation reads 'zamjenuju se' instead of 'zamjenjuju se', and the first replacement text »točke 1., 2., 3., 4. i 5« is missing its closing dot.",
+  "evidence": {
+   "instruction": "U članku 62. riječi: »točke 1., 2. i 3.« zamjenjuju se riječima: »točke 1., 2., 3., 4. i 5«, a riječi: »točke 4.« zamjenuju se riječima: »točke 6.«."
+  },
+  "sources": [
+   "2012/22/572"
+  ],
+  "cert": {
+   "type": "verb_form",
+   "nn": "2012/22/572",
+   "art": "8",
+   "bad": "zamjenuju se",
+   "good": "zamjenjuju se"
+  }
+ },
+ {
+  "id": "HR-F5-04",
+  "kind": "F5 unbalanced quotation marks",
+  "act": "doprinosi",
+  "severity": "low",
+  "live": false,
+  "where": "NN 18/2011 čl. 19 → Zakon o doprinosima čl. 134.e",
+  "period": "2011-02-17",
+  "summary": "»točka 24.b\" opens with a guillemet and closes with an ASCII double quote.",
+  "evidence": {
+   "instruction": "U članku 134.e riječi: »točka 24.b\" zamjenjuju se riječima: »točka 32.«."
+  },
+  "sources": [
+   "2011/18/316"
+  ],
+  "cert": {
+   "type": "quotes_unbalanced",
+   "nn": "2011/18/316",
+   "art": "19",
+   "match": "U članku 134.e"
+  }
+ },
+ {
+  "id": "HR-F5-05",
+  "kind": "F5 unbalanced quotation marks",
+  "act": "zpd",
+  "severity": "low",
+  "live": false,
+  "where": "NN 32/2020 čl. 2 → ZPD čl. 54 st. 7",
+  "period": "2020-03-20",
+  "summary": "»Izjavljena žalba ne odgađa izvršenje poreznog rješenja.“ opens with » and closes with “.",
+  "evidence": {
+   "instruction": "U stavku 7. rečenica: »Izjavljena žalba ne odgađa izvršenje poreznog rješenja.“ briše se."
+  },
+  "sources": [
+   "2020/32/692"
+  ],
+  "cert": {
+   "type": "quotes_unbalanced",
+   "nn": "2020/32/692",
+   "art": "2",
+   "match": "U stavku 7. rečenica"
+  }
+ },
+ {
+  "id": "HR-F5-06",
+  "kind": "F5 quotation never closed",
+  "act": "zpd",
+  "severity": "low",
+  "live": false,
+  "where": "NN 151/2022 čl. 5 → ZPD čl. 14 st. 4",
+  "period": "2023-01-01",
+  "summary": "The new text of čl. 14 st. 4 opens with » and ends in a table with no closing «. A parser that follows the quotation marks absorbs the heading 'Članak 6.' of the amending act into ZPD čl. 14.",
+  "evidence": {
+   "instruction": "Stavak 4. mijenja se i glasi:"
+  },
+  "sources": [
+   "2022/151/2337"
+  ],
+  "cert": {
+   "type": "quotes_unbalanced_payload",
+   "nn": "2022/151/2337",
+   "art": "5",
+   "match": "Stavak 4. mijenja se i glasi:"
+  }
+ },
+ {
+  "id": "HR-F5-07",
+  "kind": "F5 quotation never closed",
+  "act": "zpd",
+  "severity": "low",
+  "live": false,
+  "where": "NN 114/2023 čl. 4 → ZPD čl. 14 st. 1–3",
+  "period": "2024-01-01",
+  "summary": "The new text of the renumbered stavci 1–3 of čl. 14 opens with » and ends in a table with no closing «.",
+  "evidence": {
+   "instruction": "Dosadašnji stavci 2., 3. i 4., koji postaju stavci 1., 2. i 3., mijenjaju se i glase:"
+  },
+  "sources": [
+   "2023/114/1609"
+  ],
+  "cert": {
+   "type": "quotes_unbalanced_payload",
+   "nn": "2023/114/1609",
+   "art": "4",
+   "match": "Dosadašnji stavci 2., 3. i 4."
+  }
+ },
+ {
+  "id": "HR-F5-08",
+  "kind": "F5 unbalanced parenthesis",
+  "act": "opz",
+  "severity": "low",
+  "live": true,
+  "where": "Opći porezni zakon čl. 197 st. 1 (NN 115/2016)",
+  "period": "2017-01-01 – today",
+  "summary": "The second gazette citation '(»Narodne novine«, br. 147/08., … 26/15. i 44/16., dovršit će se …' never closes its parenthesis.",
+  "evidence": {},
+  "sources": [
+   "2016/115/2519"
+  ],
+  "cert": {
+   "type": "parens_unbalanced",
+   "act": "opz",
+   "date": "2026-01-01",
+   "art": "197",
+   "stavak": "1"
+  }
+ },
+ {
+  "id": "HR-F5-09",
+  "kind": "F5 malformed paragraph label and scope word",
+  "act": "doprinosi",
+  "severity": "low",
+  "live": true,
+  "where": "Zakon o doprinosima čl. 217 st. 2 (NN 84/2008)",
+  "period": "2009-01-01 – today",
+  "summary": "The second paragraph is printed '2) Obvezniku doprinosa iz stavka 1. točke 3. ovoga Zakona …' instead of '(2) … ovoga članka'. Because of the label, the 2016 instruction 'U članku 217. stavku 2. riječi: »točke 3.« …' addresses a paragraph that, literally, has no number.",
+  "evidence": {},
+  "sources": [
+   "2008/84/2716",
+   "2016/115/2528"
+  ],
+  "cert": {
+   "type": "bad_label",
+   "act": "doprinosi",
+   "date": "2025-01-01",
+   "art": "217",
+   "prefix": "2) "
+  }
+ },
+ {
+  "id": "HR-F5-10",
+  "kind": "F5 malformed gazette citation",
+  "act": "opz",
+  "severity": "low",
+  "live": false,
+  "where": "NN 152/2024 čl. 29",
+  "period": "2025-01-01",
+  "summary": "The list of Pravilnik o provedbi Općeg poreznog zakona amendments contains '5 0/20.' (for 50/20.).",
+  "evidence": {},
+  "sources": [
+   "2024/152/2509"
+  ],
+  "cert": {
+   "type": "text_present_nn",
+   "nn": "2024/152/2509",
+   "art": "29",
+   "needle": "5 0/20."
+  }
+ },
+ {
+  "id": "HR-F5-11",
+  "kind": "F5 duplicated word introduced by an amendment",
+  "act": "zpd",
+  "severity": "low",
+  "live": true,
+  "where": "ZPD čl. 14 st. 3 r. br. 11 (table), as replaced by NN 152/2024 čl. 2",
+  "period": "2025-01-01 – today",
+  "summary": "The 2024 amendment re-enacted the allowance table with the row 'Za svako daljnje uzdržavano dijete koeficijent osnovnoga osobnog odbitka progresivno se uvećava se za 1,1 … više', which has a doubled reflexive 'se'. The 2023 text of the same row (NN 114/2023 čl. 4) reads 'progresivno se uvećava za 1,1 …'. The defect is a regression and was copied onto the Tax Administration's allowance table page. The row is also hard to read: the ellipsis suggests a series, while the increments in rows 2–10 run 0,2; 0,3; … 0,9, so the next one in sequence would be 1,0, not 1,1 (see the Lean theorem HrTax.Model.Cliffs.child_increment_pattern).",
+  "evidence": {
+   "new": "progresivno se uvećava se za 1,1 … više u odnosu prema koeficijentu za prethodno dijete",
+   "old": "progresivno se uvećava za 1,1 … više u odnosu prema koeficijentu za prethodno dijete"
+  },
+  "sources": [
+   "2023/114/1609",
+   "2024/152/2505"
+  ],
+  "cert": {
+   "type": "regression",
+   "new": {
+    "nn": "2024/152/2505",
+    "art": "2",
+    "needle": "progresivno se uvećava se za 1,1"
+   },
+   "old": {
+    "nn": "2023/114/1609",
+    "art": "4",
+    "needle": "progresivno se uvećava za 1,1"
+   }
+  }
+ },
+ {
+  "id": "HR-CIT-01",
+  "kind": "Wrong gazette citation",
+  "act": "zpd",
+  "severity": "low",
+  "live": false,
+  "where": "NN 138/2020 čl. 17 st. 2 i 3",
+  "period": "2021-01-01",
+  "summary": "Both transitional paragraphs cite the income tax act as '(»Narodne novine«, br. 115/16., 106/18., 121/18. i 32/20.)'. Issue 121/2018 does not exist (the 2018 volume ended at issue 120); the amendment meant is NN 121/2019.",
+  "evidence": {
+   "citing": "Zakona o porezu na dohodak (»Narodne novine«, br. 115/16., 106/18., 121/18. i 32/20.)"
+  },
+  "sources": [
+   "2020/138/2625",
+   "2019/121/2385"
+  ],
+  "cert": {
+   "type": "citation",
+   "act": "zpd",
+   "cited": [
+    121,
+    2018
+   ],
+   "control": [
+    121,
+    2019
+   ]
+  }
+ },
+ {
+  "id": "HR-META-01",
+  "kind": "NN metadata error",
+  "act": "zpd",
+  "severity": "medium",
+  "live": true,
+  "where": "ELI metadata of NN 32/2020 (2020/32/692) and of the income tax act (2016/115/2525)",
+  "period": "2020-03-19 – today",
+  "summary": "The ELI record of 'Zakon o izmjeni i dopunama Zakona o porezu na dohodak' (NN 32/2020) says that it amends Zakon o lokalnim porezima (2016/115/2524). The income tax act's 'amended_by' list omits it. A consolidator that follows the official metadata misses this amendment of ZPD čl. 31, 43, 54 and 55 and wrongly attaches it to the local taxes act.",
+  "evidence": {
+   "first_instruction": "U Zakonu o porezu na dohodak (»Narodne novine«, br. 115/16., 106/18. i 121/19.) u članku 31. iza stavka 8. dodaje se stavak 9. koji glasi:"
+  },
+  "sources": [
+   "2020/32/692",
+   "2016/115/2525",
+   "2016/115/2524"
+  ],
+  "cert": {
+   "type": "meta_link",
+   "nn": "2020/32/692",
+   "names": "U Zakonu o porezu na dohodak",
+   "not_names": "Zakonu o lokalnim porezima",
+   "linked_to": "2016/115/2524",
+   "actual": "2016/115/2525"
+  }
+ },
+ {
+  "id": "HR-META-02",
+  "kind": "NN metadata error",
+  "act": "zlp",
+  "severity": "low",
+  "live": true,
+  "where": "ELI metadata of NN 5/2020 (2020/5/73)",
+  "period": "2020 – today",
+  "summary": "A municipal decision ('I. izmjene i dopune Odluke o općinskim (lokalnim) porezima Općine Gorjani') is recorded as amending the state Zakon o lokalnim porezima.",
+  "evidence": {
+   "first_instruction": "U Odluci o općinskim (lokalnim) porezima Općine Gorjani (»Narodne novine« broj: 123/2017. i Službeni glasnik Općine Gorjani broj 68/17.) …"
+  },
+  "sources": [
+   "2020/5/73",
+   "2016/115/2524"
+  ],
+  "cert": {
+   "type": "meta_link",
+   "nn": "2020/5/73",
+   "names": "Odluci o općinskim (lokalnim) porezima Općine Gorjani",
+   "not_names": "Zakonu o lokalnim porezima",
+   "linked_to": "2016/115/2524",
+   "actual": "local decision"
+  }
+ },
+ {
+  "id": "HR-F5-12",
+  "kind": "F5 list item closed with a full stop mid-list",
+  "act": "pausal",
+  "severity": "low",
+  "live": true,
+  "where": "Pravilnik o paušalnom oporezivanju samostalnih djelatnosti čl. 3 st. 1 t. 5 (NN 1/2024 čl. 1) ← NN 16/2025 čl. 1",
+  "period": "2025-01-31 – today",
+  "summary": "Points 1–4 of the bracket list end without punctuation; point 5 ended the list with a full stop. NN 16/2025 čl. 1 added points 6 and 7 'iza točke 5.' (the two new brackets up to the raised 60.000 € VAT threshold) but did not remove that full stop, so the list now stops after the 40.000 € bracket and continues with two more points. Harmless to read, but it is the classic trace of an append-only amendment that does not touch its neighbour.",
+  "evidence": {
+   "text": "5. u iznosu 6.000,00 eura … ako porezni obveznik u poreznom razdoblju ostvaruje ukupni godišnji primitak iznad 30.600,00 eura do 40.000,00 eura.",
+   "instruction": "U Pravilniku o paušalnom oporezivanju samostalnih djelatnosti (»Narodne novine«, br. 1/20., 1/21., 156/22., 15/23. i 1/24.) u članku 3. stavku 1. iza točke 5. dodaju se točke 6. i 7. koje glase:"
+  },
+  "sources": [
+   "2024/1/4",
+   "2025/16/149"
+  ],
+  "cert": {
+   "type": "list_stop",
+   "act": "pausal",
+   "date": "2025-01-31",
+   "prev_date": "2024-01-02",
+   "art": "3",
+   "stavak": "1",
+   "stop": "do 40.000,00 eura.",
+   "after": "7. u iznosu 9.000,00 eura",
+   "nn": "2025/16/149",
+   "nn_art": "1",
+   "match": "iza točke 5. dodaju se točke 6. i 7."
+  }
+ },
+ {
+  "id": "HR-F5-13",
+  "kind": "F5 replacement text missing its opening quote",
+  "act": "dobit",
+  "severity": "low",
+  "live": false,
+  "where": "NN 114/2023 čl. 8 → Zakon o porezu na dobit čl. 28 t. 1",
+  "period": "2024-01-01",
+  "summary": "The instruction that raised the 10 % profit-tax ceiling to 1.000.000 € reads 'riječima: 1.000.000,00 eura«' — the replacement text has a closing » but no opening «, so the operand boundary is not marked. The intended operand is clear from the parallel instruction for točka 2.",
+  "evidence": {
+   "instruction": "U članku 28. stavku 1. točki 1. riječi: »995.421,06 eura« zamjenjuju se riječima: 1.000.000,00 eura«."
+  },
+  "sources": [
+   "2023/114/1613"
+  ],
+  "cert": {
+   "type": "quotes_unbalanced",
+   "nn": "2023/114/1613",
+   "art": "8",
+   "match": "riječima: 1.000.000,00 eura«"
+  }
+ },
+ {
+  "id": "HR-F5-14",
+  "kind": "F5 amendment addresses a stavak that does not exist",
+  "act": "dobit",
+  "severity": "low",
+  "live": false,
+  "where": "NN 114/2023 čl. 8 → Zakon o porezu na dobit čl. 28 (as replaced by NN 115/2016 čl. 9)",
+  "period": "2024-01-01",
+  "summary": "Čl. 28 has been a single unnumbered paragraph with two points since NN 115/2016 replaced it; the 2019, 2020 and 2022 amendments address it as 'U članku 28.' / 'U članku 28. točki 1.'. NN 114/2023 addresses 'članku 28. stavku 1. točki 1.', a stavak that does not exist. Read literally the address is void; the intended target is plain. (Amendments of čl. 28 checked: NN 115/2016, 121/2019, 138/2020, 114/2022, 114/2023; NN 151/2025 does not touch it.)",
+  "evidence": {
+   "instruction": "U članku 28. stavku 1. točki 1. riječi: »995.421,06 eura« zamjenjuju se riječima: 1.000.000,00 eura«."
+  },
+  "sources": [
+   "2016/115/2527",
+   "2020/138/2627",
+   "2022/114/1679",
+   "2023/114/1613"
+  ],
+  "cert": {
+   "type": "flat_stavak"
+  }
+ },
+ {
+  "id": "HR-F5-15",
+  "kind": "F5 double full stop created by an amendment",
+  "act": "dobit",
+  "severity": "low",
+  "live": true,
+  "where": "Zakon o porezu na dobit čl. 28 t. 2 ← NN 114/2022 čl. 7",
+  "period": "2023-01-01 – today",
+  "summary": "Točka 2 ended '… jednaki ili veći od 7.500.000,01 kuna.'. NN 114/2022 replaced the words »jednaki ili veći od 7.500.000,01 kuna« (without the full stop) by »veći od 995.421,06 eura.« (with one), so the point now ends 'eura..'. NN 114/2023 then replaced only the amount, so the live text reads '… veći od 1.000.000,00 eura..'. The 2022 change also dropped 'jednaki ili' — harmless here only because a revenue of exactly 995.421,06 € (later 1.000.000,00 €) already falls under točka 1.",
+  "evidence": {
+   "instruction": "U točki 2. riječi: »jednaki ili veći od 7.500.000,01 kuna« zamjenjuju se riječima: »veći od 995.421,06 eura.«."
+  },
+  "sources": [
+   "2016/115/2527",
+   "2019/121/2382",
+   "2022/114/1679",
+   "2023/114/1613"
+  ],
+  "cert": {
+   "type": "double_stop"
+  }
+ }
+]

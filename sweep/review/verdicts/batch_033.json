@@ -1,0 +1,328 @@
+[
+ {
+  "cid": "C691d09b2",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The consolidated text of NN 152/2011 prints a closing quotation mark after art. 539(3) with no matching opening mark (a stray amendment-quote residue).",
+  "evidence": {
+   "citing_eli": "2011/152/3144",
+   "citing_quote": "(3) S držanjem poslovnih udjela od strane društva izjednačava se slučaj kada ih za račun toga društva drži netko treći.«"
+  }
+ },
+ {
+  "cid": "C5bdda99c",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "Art. 3 of the amending act opens the quotation twice (»Članak 21.a and again »(1)) but closes it only once at the end of 21.b; one opening mark is superfluous.",
+  "evidence": {
+   "citing_eli": "2023/30/512",
+   "citing_quote": "»(1) Sadržaj pisanih zadaća je tajan."
+  }
+ },
+ {
+  "cid": "Cc6980cac",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: per-paragraph quotes of amending act left in text",
+  "explanation": "In the published amending act each new stavak (2) and (3) is separately quoted and closed with «; the stray » in our consolidated art. 23 is a pipeline residue, the amending text is balanced.",
+  "evidence": {
+   "citing_eli": "2016/93/1970",
+   "citing_quote": "»(3) Savjetnik predsjednika Vlade za svoj rad odgovara predsjedniku Vlade«."
+  }
+ },
+ {
+  "cid": "Cfcb0636a",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "An amendment note in the NN 81/2015 consolidated text prints (»Narodne novine, br. 79/06) without the closing » after 'novine'.",
+  "evidence": {
+   "citing_eli": "2015/81/1548",
+   "citing_quote": "Odredbom članka 8. Zakona o izmjenama i dopunama Zakona o vlasništvu i drugim stvarnim pravima (»Narodne novine, br. 79/06), koji je stupio na snagu 25. srpnja 2006. izmijenjen je stavak 2."
+  }
+ },
+ {
+  "cid": "C18c8d56e",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The quotation of arts. 71.c to 71.f is closed («.) at the end of art. 71.e, so art. 71.f stands outside the quotation, and a second closing mark follows 71.f.",
+  "evidence": {
+   "citing_eli": "2021/144/2462",
+   "citing_quote": "(2) Zajedničke provjere sigurnosti cesta moraju biti dovoljno česte kako bi se osigurale primjerene razine sigurnosti, ali u svakom se slučaju provode barem svakih šest godina.«."
+  }
+ },
+ {
+  "cid": "C6bf8a215",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The quotation of arts. 126.a and 126.b is closed at the end of art. 126.a, the heading and art. 126.b follow outside the quotation, and a second closing mark ends 126.b.",
+  "evidence": {
+   "citing_eli": "2023/156/2392",
+   "citing_quote": "(8) Način i postupak davanja državnog jamstva iz stavaka 5., 6. i 7. ovoga članka, kao i uvjete koje će biti potrebno ispuniti kako bi se davanje državnog jamstva smatralo opravdanim te potrebnu dokumentaciju propisat će Vlada Republike Hrvatske uredbom na prijedlog ministarstva nadležnog za mirovinski sustav uz suglasnost ministarstva nadležnog za financije.«."
+  }
+ },
+ {
+  "cid": "Cd082add7",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The quotation inserting arts. 823.a and 823.b is closed («) at the end of 823.a, art. 823.b is outside it, and a second closing mark follows 823.b.",
+  "evidence": {
+   "citing_eli": "2008/146/4018",
+   "citing_quote": "f) rok važenja svjedodžbe, koji ne može biti duži nego što je rok važenja osiguranja ili drugog jamstva.«"
+  }
+ },
+ {
+  "cid": "Ca3eb2e55",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The quotation inserting arts. 56.a, 56.b and 56.c is closed at the end of 56.b, leaving 56.c outside it, with a second closing mark after 56.c.",
+  "evidence": {
+   "citing_eli": "2013/56/1141",
+   "citing_quote": "(9) Detaljnije propise o redu u lukama i drugim dijelovima unutarnjih morskih voda u pogledu sigurnosti plovidbe, zaštiti od onečišćenja, uključujući obveze u pogledu predaje, prihvata i sakupljanja otpada i ostataka tereta s plovnih objekata, te kriterije za utvrđivanje visine naknade iz stavka 3. ovoga članka propisuje ministar uz prethodnu suglasnost ministra nadležnog za zaštitu okoliša.«"
+  }
+ },
+ {
+  "cid": "C78b9e7de",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "Quotation marks in art. 56 are unbalanced: the group of art. 83.b is closed with « although it has no opening », so the headings and articles 83.a-83.c are not consistently quoted.",
+  "evidence": {
+   "citing_eli": "2022/36/431",
+   "citing_quote": "(4) Prijedlog za izmjene i dopune Etičkog kodeksa može dati strukovna udruga i najmanje deset stečajnih upravitelja.«."
+  }
+ },
+ {
+  "cid": "C926d02cb",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The heading of art. 83.c is outside the quotation and the opening » is misplaced at stavak (1) after the article label; overall the quotation marks of art. 56 are unbalanced (two openings, three closings).",
+  "evidence": {
+   "citing_eli": "2022/36/431",
+   "citing_quote": "»(1) O povredama Etičkog kodeksa iz članka 83.b ovoga Zakona odlučuje ministarstvo nadležno za poslove pravosuđa."
+  }
+ },
+ {
+  "cid": "Cd5218927",
+  "verdict": "artefact",
+  "artefact_cause": "detector: straight quotation marks in 1990 act",
+  "explanation": "The inserted articles 8a-8h are opened with a straight quote before Član 8a. and closed with a straight quote at the end of 8h; the quotation is balanced, the detector only looks for »«.",
+  "evidence": {
+   "citing_eli": "1990/47/879",
+   "citing_quote": "Rješenje o davanju ili uskraćivanju suglasnosti na pretvorbu vlasništva u slučaju ulaganja strane pravne ili fizičke osobe donosi, na prijedlog Agencije, ministar inozemnih poslova uz suglasnost nadležnih ministara\""
+  }
+ },
+ {
+  "cid": "C5fdd9e2d",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The quotation opened with »(3) in the new text of art. 23(3) is never closed before the next instruction; the closing « is missing after the last point.",
+  "evidence": {
+   "citing_eli": "2004/82/1616",
+   "citing_quote": "»(3) Pravo na poticaj u ekološkoj proizvodnji ostvaruje se za:"
+  }
+ },
+ {
+  "cid": "Caf563d0d",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "In the instruction for art. 115(1) the quoted words are closed with » instead of «, leaving the quotation open.",
+  "evidence": {
+   "citing_eli": "2023/67/1102",
+   "citing_quote": "U članku 115. stavku 1. riječi: »i u rješenju o uklanjanju donesenom nepoznatoj osobi, bez obzira na kojem se području građevina nalazi, » brišu se."
+  }
+ },
+ {
+  "cid": "Ce3d85896",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The inserted text of art. 10 stavak (2) ends with an opening mark » instead of a closing «, so the quotation is left open.",
+  "evidence": {
+   "citing_eli": "2009/65/1457",
+   "citing_quote": "(2) Članstvo članova suradnika ostaje doživotno ponovnim izborom nakon deset godina od prvog izbora. »"
+  }
+ },
+ {
+  "cid": "Ce4121845",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The new art. 28 is opened with a quote mark and never closed, and art. 37a is opened twice (before '37a.' and before 'Članak 37a') but closed once.",
+  "evidence": {
+   "citing_eli": "1991/73/1886",
+   "citing_quote": "\"Pravnim i fizičkim osobama umanjuje se osnovica poreza na dobit za dio dobiti koju reinvestiraju"
+  }
+ },
+ {
+  "cid": "Ca7b3ed34",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "In the instruction for art. 16(1) the first quoted phrase is closed with a misplaced » (»... obnove »zamjenjuju se) so the quotation never closes properly.",
+  "evidence": {
+   "citing_eli": "2009/38/836",
+   "citing_quote": "U članku 16. stavku 1. riječi: »županijski ured nadležan za poslove obnove »zamjenjuju se riječima: »ured državne uprave u županiji«"
+  }
+ },
+ {
+  "cid": "C884d6ba8",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The instruction for art. 59(2) leaves the quoted phrases unclosed: »stručnog nadzora građenja, and »kontrole projekata,, have no closing «.",
+  "evidence": {
+   "citing_eli": "2019/110/2215",
+   "citing_quote": "U članku 59. stavku 2. iza riječi: »stručnog nadzora građenja, dodaju se riječi: »kontrole projekata,, a riječi:"
+  }
+ },
+ {
+  "cid": "C7b70ab43",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The quotation inserting arts. 109.a to 109.e is opened at 109.a and again at 109.d but closed only once at the end of 109.e.",
+  "evidence": {
+   "citing_eli": "2013/39/728",
+   "citing_quote": "»(1) Ako su se ostvarile okolnosti iz članka 109.b stavaka 1. i 2. te članka 109.c stavka 1. ovoga Zakona, sud može postupiti na način predviđen člancima 109.b i 109.c ovoga Zakona."
+  }
+ },
+ {
+  "cid": "Ce9efd9f4",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "In the repealing article the citation (Narodne novine\", br. 6/92.) lacks its opening quotation mark; the other two citations in the list are balanced.",
+  "evidence": {
+   "citing_eli": "1992/33/822",
+   "citing_quote": "- Uredba o izmjenama i dopunama Zakona o prodaji stanova na kojima postoji stanarsko pravo (Narodne novine\", br. 6/92.) i"
+  }
+ },
+ {
+  "cid": "Ca7e6a66f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: straight quotation marks in 1992 act",
+  "explanation": "The insertion of arts. 55a-55d is opened with a straight quote before Članak 55a. and closed after 55d; the quotation is balanced.",
+  "evidence": {
+   "citing_eli": "1992/69/1824",
+   "citing_quote": "Osobe, iz stavka 1. ovoga članka, koje su sklopile ugovor uz obročnu otplatu cijene stana imaju"
+  }
+ },
+ {
+  "cid": "Cd8d8dc52",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The new alineja 5 of art. 13(1) is printed without an opening quotation mark but ends with a closing one.",
+  "evidence": {
+   "citing_eli": "1992/33/822",
+   "citing_quote": "- 30% kada stan kupuje supružnik ili malodobno dijete (usvojenik) stanara koji je poginuo u obrani suvereniteta Republike Hrvatske"
+  }
+ },
+ {
+  "cid": "Cd65ccc4d",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The instruction for art. 57(2) closes the quoted words with a straight quote and full stop (savjeza.\") instead of «, leaving the » quotation open.",
+  "evidence": {
+   "citing_eli": "2012/86/1965",
+   "citing_quote": "U članku 57. stavku 2. na kraju teksta briše se točka i dodaju riječi: »sa statusom nacionalnoga sportskoga saveza.\"."
+  }
+ },
+ {
+  "cid": "Ce9665d94",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The instruction replacing words in the whole law opens a quotation with » at 'U cijelom testu Zakona' that is never closed; the quoted citation inside is balanced.",
+  "evidence": {
+   "citing_eli": "2013/56/1150",
+   "citing_quote": "»U cijelom testu Zakona o šumskom reprodukcijskom materijalu (»Narodne novine«, br. 75/09. i 61/11.)"
+  }
+ },
+ {
+  "cid": "C82fd4b7d",
+  "verdict": "artefact",
+  "artefact_cause": "parser: formula line parsed as article heading",
+  "explanation": "The quotation in art. 4(1) is balanced (» opens at (1), « closes after the definition of M); the formula line was split into a separate block by our parser.",
+  "evidence": {
+   "citing_eli": "2025/105/1477",
+   "citing_quote": "M – medijalna neto plaća u Republici Hrvatskoj prema zadnjem izvješću Državnog zavoda za statistiku objavljenom do datuma objave javnog poziva.«."
+  }
+ },
+ {
+  "cid": "Cc4912d26",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The inserted points 15, 18, 19, 20 of art. 2 end with a straight quote (\",) instead of «, leaving the » quotation open.",
+  "evidence": {
+   "citing_eli": "2013/55/1118",
+   "citing_quote": "20. Glavna zračna luka je civilna zračna luka s više od 50.000 operacija"
+  }
+ },
+ {
+  "cid": "Cc3963c8d",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "NN metadata lists this act as amending the law, but the act's text amends a different instrument and no provision of it touches this law.",
+  "evidence": {
+   "citing_eli": "2018/118/2350",
+   "citing_quote": "U Zakonu o poslovima i djelatnostima prostornog uređenja i gradnje (»Narodne novine«, br. 78/15.) u članku 1. stavak 1. mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C4305400c",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "NN metadata lists this act as amending the law, but the act's text amends a different instrument and no provision of it touches this law.",
+  "evidence": {
+   "citing_eli": "2020/5/73",
+   "citing_quote": "Općina Gorjani"
+  }
+ },
+ {
+  "cid": "Cdb35757f",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "NN metadata lists this act as amending the law, but the act's text amends a different instrument and no provision of it touches this law.",
+  "evidence": {
+   "citing_eli": "2020/32/692",
+   "citing_quote": "U Zakonu o porezu na dohodak (»Narodne novine«, br. 115/16., 106/18. i 121/19.) u članku 31. iza stavka 8. dodaje se stavak 9. koji glasi:"
+  }
+ },
+ {
+  "cid": "Ca5254789",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "NN metadata lists this act as amending the law, but the act's text amends a different instrument and no provision of it touches this law.",
+  "evidence": {
+   "citing_eli": "2024/27/411",
+   "citing_quote": "Sporazumne strane suglasno utvrđuju da su 25. studenoga 2006. godine sklopile sporazum o dodacima na plaću u obrazovanju i znanosti."
+  }
+ },
+ {
+  "cid": "C4af1d86b",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "NN metadata lists this act as amending the law, but the act's text amends a different instrument and no provision of it touches this law.",
+  "evidence": {
+   "citing_eli": "2026/126/1504",
+   "citing_quote": "U članku 10. stavku 3. riječi: »unutar aktivnosti« zamjenjuju se riječima: »unutar i na aktivnosti«."
+  }
+ }
+]

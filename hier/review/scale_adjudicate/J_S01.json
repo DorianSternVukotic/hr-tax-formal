@@ -1,0 +1,262 @@
+[
+ {
+  "key": "S01-00",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 38 st. 1-3",
+   "bylaw_quote": "Radi zaštite interesa krajnjih korisnika, inspektor elektroničkih komunikacija može i prije pokretanja postupka inspekcijskog nadzora, kada ocijeni da pružanje usluga može uzrokovati značajnu štetu većem broju krajnjih korisnika usluga, odrediti privremene mjere.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 162 st. 1 (NN 2022/76/1116)",
+   "law_quote": "U obavljanju inspekcijskog nadzora inspektor je ovlašten:",
+   "explanation": "ZEK čl. 162 st. 1 lists the inspector's powers exhaustively and ties all of them to an inspection already being carried out ('u obavljanju inspekcijskog nadzora'); a temporary ban is allowed only for unnotified or repeatedly unlawful services (t. 9). The bylaw lets the inspector impose interim measures before any inspection is opened, and the measures are orders to all operators (third parties, not the supervised person): block all traffic to a number or short code, and stop paying out ('obustave prihod') a premium-rate provider's revenue until the inspection ends. Inspection powers and measures that freeze a business's income interfere with Ustav čl. 48-50 and must be set by law; ZEK čl. 35 st. 1 only authorises rules on the 'način obavljanja djelatnosti'. The 2026 ZEK amendment (2026/45/523) adds no such power.",
+   "defence": "ZEK čl. 162 st. 1 t. 24 lets the inspector 'narediti poduzimanje drugih mjera ... u skladu sa svrhom inspekcijskog nadzora', and t. 9 already allows temporary bans; the measure is short-lived (st. 3 requires immediate opening of an inspection) and protects consumers from premium-rate fraud, which ZEK čl. 146 also aims at.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-01",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 4 t. 10",
+   "bylaw_quote": "dostaviti operatoru podatke (broj računa, adresu za poštansku uputnicu) temeljem kojih mu operator javno dostupnih elektroničkih komunikacijskih usluga može izvršiti povrat plaćenog iznosa, a protekom kojeg operator javno dostupnih elektroničkih komunikacijskih usluga neće biti odgovoran",
+   "law_provision": "Zakon o zaštiti potrošača, čl. 83 st. 1 i 4, čl. 45 st. 1 (NN 2022/19/203)",
+   "law_quote": "trgovac mora bez odgađanja, a najkasnije u roku od 14 dana od dana kad je zaprimio obavijest o odluci potrošača da raskida ugovor sukladno članku 81. ovoga Zakona, vratiti potrošaču sve što je ovaj platio na temelju ugovora.",
+   "explanation": "After withdrawal from a distance contract, ZZP čl. 83 obliges the trader to refund everything within 14 days, using the same means of payment the consumer used (st. 4), with no duty on the consumer to supply account details. The bylaw makes operators tell consumers that they must send bank or postal details within 90 days of returning the device, after which the operator 'will not be responsible' for not refunding. In effect this is a preclusive deadline that cuts off a statutory consumer claim. ZZP čl. 45 st. 1 forbids limiting consumer rights, and nothing in ZEK čl. 35 lets HAKOM change ZZP refund rules.",
+   "defence": "The clause is formally only an information duty in the summary of a distance contract, aimed at cash-on-delivery cases where refund to the original means is impossible; it does not itself extinguish the claim, which remains subject to ZZP/ZOO, and 'neće biti odgovoran' may be read as excluding only liability for delay.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-02",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 29 st. 3",
+   "bylaw_quote": "Krajnji korisnik može zatražiti povrat ili naknadu neiskorištenog novčanog iznosa za javne elektroničke komunikacijske usluge najkasnije 30 dana od dana kada je broj prenesen u drugu mrežu.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 152 st. 16 (NN 2022/76/1116)",
+   "law_quote": "Postojeći operator daje potrošačima, na njihov zahtjev, povrat cjelokupnog preostalog iznosa unaprijed plaćenih usluga, pri čemu može zaračunati naknadu samo ako je to utvrđeno ugovorom.",
+   "explanation": "ZEK čl. 152 st. 16 (implementing EECC art. 106(6)) gives consumers who port their number a right to a refund of the entire remaining prepaid balance on request, allowing only a proportionate fee set by contract, and sets no time limit. The bylaw makes the right lapse 30 days after porting and adds conditions (showing the SIM card, ID and the porting request). A bylaw cannot attach a preclusive term to a statutory claim; čl. 152 st. 17 delegates the procedure of porting and compensation to users, not the shortening of the refund right.",
+   "defence": "Čl. 152 st. 17 authorises rules on the 'način, uvjeti i postupak' of porting and on user protection; a deadline and proof requirements are procedural conditions that give operators certainty when closing prepaid accounts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-03",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 67 st. 1-3",
+   "bylaw_quote": "Neovisno o zahtjevu podnositelja Zahtjeva za promjenu operatora, novi operator ima pravo na naknadu zbog nepravovremene promjene operatora za svaki započeti dan neispunjavanja obveza postojećeg operatora koje je dovelo do nepravovremene promjene operatora",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 152 st. 17 (NN 2022/76/1116)",
+   "law_quote": "pravila o nadoknadi koju krajnjim korisnicima plaćaju operatori u slučaju neispunjavanja obveza utvrđenih ovim člankom te u slučaju odgode ili propuštanja rokova u postupku prijenosa broja i promjene operatora",
+   "explanation": "The only delegation on compensation in ZEK čl. 152 st. 17 covers compensation that operators pay to end users. The bylaw creates a separate fixed-sum claim of one operator against another (6 EUR/day, then 10 EUR/day, capped), payable regardless of any end-user claim. Liability between undertakings is a civil-law matter for ZOO and their wholesale contracts. A HAKOM bylaw cannot create it without statutory authority.",
+   "defence": "Čl. 152 st. 13 obliges operators to cooperate in good faith and forbids delays, and st. 17 also covers 'način, uvjeti i postupak' of switching and 'zlouporabe'; an inter-operator payment is a regulatory incentive to meet porting deadlines rather than a civil damages rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-07",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#8",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 24",
+   "bylaw_quote": "Operator javno dostupnih elektroničkih komunikacijskih usluga je obvezan na zahtjev krajnjeg korisnika, nakon 12 mjeseci korištenja usluge uz predočenje računa o kupnji uređaja, bez naknade u roku od 5 dana omogućiti korištenje uređaja u ostalim mrežama.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 145 st. 16 (NN 2022/76/1116)",
+   "law_quote": "na zahtjev krajnjeg korisnika unaprijed plaćenih usluga, nakon jedne godine od kupnje terminalne opreme, uz predočenje računa, u roku od pet dana od dana podnošenja zahtjeva, omogućiti uporabu te opreme u mrežama drugih operatora.",
+   "explanation": "The law starts the one-year period at the purchase of the equipment, while the bylaw starts it after 12 months of using the service. Where the service is activated later than the purchase, the bylaw delays the user's statutory right to unlock the device. The bylaw restates the statutory duty with a different and less favourable trigger.",
+   "defence": "In prepaid bundles purchase and activation usually coincide, the bylaw still requires the purchase receipt, and the statute applies directly in any case.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-09",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#10",
+   "category": "internal",
+   "bylaw_provision": "čl. 18 st. 4 (i čl. 81 st. 1)",
+   "bylaw_quote": "Operator javno dostupnih elektroničkih komunikacijskih usluga je obvezan prijenos iz stavka 2. ovog članka izvršiti u roku od 3 radna dana od zaprimanja potpune dokumentacije podnositelja zahtjeva za prijenosom.",
+   "law_provision": "Pravilnik (isti akt), čl. 18 st. 3 (NN 2023/86/1346)",
+   "law_quote": "U tom slučaju nasljednici ili članovi zajedničkog kućanstva su obvezni od operatora javno dostupnih elektroničkih komunikacijskih usluga zatražiti prijenos ugovora na svoje ime.",
+   "explanation": "Čl. 18 st. 2 concerns writing off fees after the user's death; the transfer of the contract to heirs is in st. 3, so 'prijenos iz stavka 2.' points to the wrong paragraph. A similar slip is in čl. 81 st. 1 (data delivered 'sukladno članku 82.', while čl. 79 st. 6 sends reports 'sukladno članku 81.'). The meaning can be reconstructed, but the operative 3-day deadline is formally attached to a paragraph that contains no transfer.",
+   "defence": "Obvious drafting slip; context makes the intended reference (st. 3) clear and no one is misled.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-10",
+  "bylaw": "2024/123/2068",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/123/2068",
+   "title": "Pravilnik o vođenju Registra lobista",
+   "id": "2024/123/2068#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 8 st. 2 t. 4",
+   "bylaw_quote": "strana fizička osoba dostavlja dokaz o ispunjenju uvjeta iz točke c) ovog stavka sukladno nacionalnim propisima države čija je osoba državljanin.",
+   "law_provision": "Zakon o lobiranju, čl. 12 st. 4 (NN 2024/36/567)",
+   "law_quote": "Uvjeti za upis u Registar lobista iz stavaka 2. i 3. ovoga članka odgovarajuće se primjenjuju na stranu fizičku ili pravnu osobu koja dokazuje svoju nekažnjavanost za odgovarajuća kaznena djela propisana nacionalnim propisima države čije je osoba državljanin",
+   "explanation": "Čl. 8 st. 2 is numbered 1) to 4); there is no 'točka c)'. The intended reference is t. 3 (proof of no criminal conviction). The obligation of foreign applicants is therefore formally attached to a non-existent provision. ZOL čl. 12 st. 4 makes the intended meaning clear, which limits the harm.",
+   "defence": "Obvious drafting slip; the law itself states the condition for foreigners.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-11",
+  "bylaw": "2024/123/2068",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/123/2068",
+   "title": "Pravilnik o vođenju Registra lobista",
+   "id": "2024/123/2068#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 6",
+   "bylaw_quote": "Popunjeni i osobno potpisani obrasci s potrebnom dokumentacijom dostavljat će se na službenu adresu sjedišta Povjerenstva.",
+   "law_provision": "Zakon o lobiranju, čl. 12 st. 1 (NN 2024/36/567)",
+   "law_quote": "Upis u Registar lobista obavlja se na zahtjev fizičke ili pravne osobe koji se podnosi u elektroničkom obliku na propisanom obrascu.",
+   "explanation": "The law requires the registration request to be filed in electronic form (and reports electronically, čl. 20 st. 1). Until an IT system exists, with no end date, the bylaw instead requires paper forms, personally signed, delivered to the Commission's seat. This replaces the statutory form of filing by bylaw. The practical burden is small, but the derogation has no basis in the law.",
+   "defence": "This is a transitional necessity because the electronic system did not yet exist; ZUP čl. 71 st. 3 allows written filings, and paper filing does not restrict anyone's rights.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-17",
+  "bylaw": "2024/153/2540",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/153/2540",
+   "title": "Pravilnik o provedbi intervencije 73.06. Modernizacija šumarskih tehnologija u pridobivanju drva, šumskouzgojnim radovima i proizvodnji ŠRM-a (šumsko reproducijskog materijala) i intervencije 73.07. Modernizacija tehnologija u predindustrijskoj preradi drva iz Strateškog plana Zajedničke poljoprivredne politike Republike Hrvatske 2023. – 2027.",
+   "id": "2024/153/2540#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 37 st. 8 (u vezi s čl. 51 st. 5 i čl. 5 st. 3)",
+   "bylaw_quote": "Na obavijest iz stavka 1. podstavka c) i e) i potvrdu iz stavka 1. podstavka d) ovoga članka nije dopuštena žalba.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 105 st. 1 (NN 2009/47/1065); Zakon o poljoprivredi, čl. 15 st. 5 (NN 2021/52/1054); Ustav čl. 18 st. 2",
+   "law_quote": "Protiv prvostupanjskog rješenja stranka ima pravo izjaviti žalbu drugostupanjskom tijelu, ako zakonom žalba nije isključena.",
+   "explanation": "Under Ustav čl. 18 st. 2 and ZUP čl. 105 st. 1 only a zakon can exclude an appeal. ZP čl. 15 st. 5 gives an appeal against all Agency decisions, and the law excludes it only for the notice of rejection for lack of funds (čl. 8.a st. 14 as of 2022/152/2374; čl. 8.a st. 15 since 2024/152/2517). The bylaw also excludes appeal against the 'potvrda o odustajanju' (d) and the 'obavijest o privremenoj odgodi' (e). Under ZUP čl. 46 st. 2-3 a withdrawal, including the deemed withdrawal the bylaw imposes when a contract is not signed within 15 days (čl. 51 st. 5), ends the procedure by an appealable rješenje o obustavi; suspension pending criminal proceedings is likewise a rješenje under ZUP čl. 55. Neither version of the law excludes appeal for these two acts (the 2024 law čl. 8.c st. 8 excludes it only for acts after a final conviction).",
+   "defence": "'Potvrda' and 'obavijest' are not decisions on the merits but confirmations of the applicant's own act or procedural notices; administrative-court review is kept ('druga pravna zaštita'), and EU fraud-protection duties (Reg. 2021/2116 art. 59) justify speed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-18",
+  "bylaw": "2024/153/2540",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/153/2540",
+   "title": "Pravilnik o provedbi intervencije 73.06. Modernizacija šumarskih tehnologija u pridobivanju drva, šumskouzgojnim radovima i proizvodnji ŠRM-a (šumsko reproducijskog materijala) i intervencije 73.07. Modernizacija tehnologija u predindustrijskoj preradi drva iz Strateškog plana Zajedničke poljoprivredne politike Republike Hrvatske 2023. – 2027.",
+   "id": "2024/153/2540#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 52 st. 2",
+   "bylaw_quote": "Žalba se podnosi putem AGRONET-a.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 110 st. 1 (NN 2009/47/1065) i čl. 71 st. 3 (NN 2021/110/1930); Zakon o poljoprivredi, čl. 15 st. 5 (NN 2021/52/1054)",
+   "law_quote": "Žalba se predaje prvostupanjskom tijelu na način propisan za predaju podnesaka.",
+   "explanation": "ZUP čl. 110 st. 1 lets an appeal be lodged in any way allowed for submissions. Under čl. 71 st. 3 (as amended by 2021/110/1930) those are in writing directly, by post, electronically or orally on the record, and ZUP čl. 3 st. 1 allows deviations only by zakon. The bylaw makes AGRONET (which requires NIAS login, čl. 33 st. 7) the only channel for appeals, even though st. 1 says appeals follow the general administrative-procedure rules. The 2021 ZP amendment (2021/52/1054) replaced the old rule that objections are filed 'na način propisan pravilnikom' with a plain right of appeal, removing the bylaw's power over the filing channel. An exclusive electronic channel can bar appeals by beneficiaries without NIAS credentials, which restricts the Ustav čl. 18 right of appeal.",
+   "defence": "ZUP čl. 75 st. 1 (2021) says parties and authorities communicate 'primarno' electronically, all CAP aid is administered through AGRONET, and ZP čl. 15 st. 2 lets pravilnici regulate service via AGRONET.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-19",
+  "bylaw": "2024/153/2540",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/153/2540",
+   "title": "Pravilnik o provedbi intervencije 73.06. Modernizacija šumarskih tehnologija u pridobivanju drva, šumskouzgojnim radovima i proizvodnji ŠRM-a (šumsko reproducijskog materijala) i intervencije 73.07. Modernizacija tehnologija u predindustrijskoj preradi drva iz Strateškog plana Zajedničke poljoprivredne politike Republike Hrvatske 2023. – 2027.",
+   "id": "2024/153/2540#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 33 st. 3 i 7; čl. 42 st. 1 i 3; čl. 51 st. 2; čl. 30 st. 1",
+   "bylaw_quote": "Nakon popunjavanja zahtjeva za potporu u AGRONET-u, zahtjev za potporu elektronički podnosi isključivo korisnik putem NIAS-a, u skladu s Uputom za elektroničko podnošenje zahtjeva koja čini sastavni dio natječaja.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.a st. 9 (NN 2024/152/2517, na snazi od 1. 1. 2025.); Zakon o općem upravnom postupku, čl. 71 st. 3 (NN 2021/110/1930)",
+   "law_quote": "Zahtjev za potporu i zahtjev za isplatu Agenciji za plaćanja podnosi korisnik na jedan od sljedećih načina: – dostavom prijave u izvorniku preporučenom pošiljkom ili neposredno u Agenciju za plaćanja",
+   "explanation": "The bylaw allows support requests and payment requests (and withdrawals) only electronically through AGRONET with NIAS login ('isključivo'). From 1.1.2025 ZP čl. 8.a st. 9 lets the beneficiary choose: paper by registered post or in person, electronic form plus a signed paper confirmation, or full NIAS submission. Even before that, ZUP čl. 71 st. 3 allowed written and postal filings, and deviations need a zakon (ZUP čl. 3 st. 1). The 2025 amendment of the bylaw (2025/117/1686), adopted under the new čl. 8.a st. 27, left the exclusive NIAS rule unchanged.",
+   "defence": "The bylaw was adopted (18.12.2024) under the old law, which said nothing on filing method, and the 2024 law čl. 38 kept such pravilnici in force. 'Na jedan od sljedećih načina' can be read as a menu from which the pravilnik and natječaj pick one, and the competitive ranking by submission second (čl. 34) needs a single electronic timestamp.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-21",
+  "bylaw": "2024/153/2540",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/153/2540",
+   "title": "Pravilnik o provedbi intervencije 73.06. Modernizacija šumarskih tehnologija u pridobivanju drva, šumskouzgojnim radovima i proizvodnji ŠRM-a (šumsko reproducijskog materijala) i intervencije 73.07. Modernizacija tehnologija u predindustrijskoj preradi drva iz Strateškog plana Zajedničke poljoprivredne politike Republike Hrvatske 2023. – 2027.",
+   "id": "2024/153/2540#5",
+   "category": "remedies",
+   "bylaw_provision": "čl. 5 st. 6-7 (i čl. 5 st. 2-3, čl. 7 st. 2, čl. 11 st. 2 t. h, čl. 52 st. 9)",
+   "bylaw_quote": "Na akte Agencije za plaćanja donesene u postupcima iz stavka 5. ovoga članka korisnik ne može izjaviti žalbu već može pokrenuti upravni spor.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 8 (dodan NN 2024/152/2517 čl. 7, na snazi od 1. 1. 2025. prema čl. 40)",
+   "law_quote": "Na akte Agencije za plaćanja donesene u postupcima iz stavka 7. ovoga članka korisnik ne može izjaviti žalbu, već može pokrenuti upravni spor.",
+   "explanation": "The bylaw entered into force on 28.12.2024 ('prvoga dana od dana objave', NN 153/2024). Several provisions copy rules that the law only acquired on 1.1.2025, when 2024/152/2517 entered into force: suspending the procedure on suspected fraud, excluding appeal against acts after conviction, the 3-year exclusion of convicted persons and connected firms, and appeals against payment decisions without suspensive effect (new čl. 8.a st. 20, 8.c st. 4-9). Under the law in force on 28.12.2024 (as of NN 152/22), appeals had suspensive effect except for CMO, direct-payment and IACS measures (čl. 16 as set by 2021/52/1054; ZUP čl. 112 st. 1), and no fraud or exclusion rules existed. For four days the bylaw therefore excluded remedies and imposed exclusions without a statutory basis.",
+   "defence": "The gap was four days and was cured when the law entered into force. The bylaw was adopted after the Sabor had passed the amendment (13.12.2024). No call for applications could realistically be decided in that window, and the Constitutional Court reviews against the law in force at the time of review.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S01-22",
+  "bylaw": "2024/153/2540",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/153/2540",
+   "title": "Pravilnik o provedbi intervencije 73.06. Modernizacija šumarskih tehnologija u pridobivanju drva, šumskouzgojnim radovima i proizvodnji ŠRM-a (šumsko reproducijskog materijala) i intervencije 73.07. Modernizacija tehnologija u predindustrijskoj preradi drva iz Strateškog plana Zajedničke poljoprivredne politike Republike Hrvatske 2023. – 2027.",
+   "id": "2024/153/2540#6",
+   "category": "internal",
+   "bylaw_provision": "čl. 8 st. 12 i čl. 12 st. 12; čl. 35 st. 12-13; čl. 42 st. 9",
+   "bylaw_quote": "Ako Agencija za plaćanja utvrdi da je korisnik umjetno stvorio uvjete prihvatljivosti projekta, postupit će u skladu s člankom 5. stavkom 11. ovoga Pravilnika.",
+   "law_provision": "Pravilnik (isti akt), čl. 5 st. 8 (NN 2024/153/2540)",
+   "law_quote": "Posljedica u slučaju utvrđenog umjetnog stvaranja uvjeta u skladu s člankom 62. Uredbe (EU) br. 2021/2116 je odbijanje zahtjeva korisnika ili ukidanje pogodnosti koje su umjetno stvorene.",
+   "explanation": "For artificially created project eligibility, čl. 8 st. 12 and čl. 12 st. 12 send the reader to čl. 5 st. 11, which is about the ARACHNE risk tool; the consequence of artificial creation is in čl. 5 st. 8. Čl. 35 st. 12 a) and st. 13 refer to EONA procurement rules 'iz Priloga 8', but the bylaw has only Prilozi 1-7 (čl. 55), and čl. 15 st. 10 puts these rules in Prilog 7. Čl. 42 st. 9 defines the time of filing payment requests by reference to čl. 40 and 41, which do not define it (čl. 30 does). The 2025 amendment (2025/117/1686) did not correct these; the 2026 correction (2026/28/333) is not in the local cache.",
+   "defence": "The slips are obvious, and EU Reg. 2021/2116 art. 62 applies directly to artificially created conditions.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "key": "G12-11",
+    "bylaw": "2026/56/700",
+    "verdict": "REJECTED",
+    "confidence": "sigurno",
+    "severity": null,
+    "category": "web_only",
+    "bylaw_provision": "čl. 6 st. 1 (with st. 3) and čl. 27 st. 4",
+    "bylaw_quote": "Sadržaj, strukturu, područja ispitivanja te način provjere i ocjenjivanja usvojenosti odgojno-obrazovnih ishoda na ispitima uređuje se ispitnim katalozima za svaki predmet.",
+    "law_provision": "Zakon o nacionalnom centru za vanjsko vrednovanje obrazovanja, čl. 4 st. 2 podst. 4, not changed by 116/21 or 40/25 (2004/151/2623)",
+    "law_quote": "izrađuje i publicira ispitne kataloge i utvrđuje standarde vrednovanja znanja, vještina i ostalih kompetencija",
+    "reason": "The exam catalogues and the grading standards are not a sub-delegation by the minister: the Zakon o NCVVO itself makes it the Centar's statutory task to draw up and publish exam catalogues and to set evaluation standards (čl. 4 st. 2 podst. 4), and this is still in force after the 2021 and 2025 amendments. The 'sadržaj' that ZOO čl. 82 st. 10 gives the minister is regulated in the pravilnik itself (which exams make up the matura, levels, languages: čl. 3-5), while the subject content of each exam must follow the national subject curricula (čl. 6 st. 2). Publication on the Centar's website is the 'publicira' the Zakon o NCVVO prescribes, which satisfies Ustav čl. 90 st. 2 ('na dostupan način u skladu sa zakonom'); Narodne novine is required only for regulations of state bodies (st. 1). Setting the percentage-to-grade thresholds each year (čl. 27 st. 4) is 'utvrđuje standarde vrednovanja' and falls under the same statutory task.",
+    "one_line": "Exam catalogues and yearly grade thresholds are made by the exam centre because a law gives it that job, so the rulebook's reliance on them is lawful."
+  },
+  {
+    "key": "G12-13",
+    "bylaw": "2026/56/700",
+    "verdict": "REJECTED",
+    "confidence": "argument",
+    "severity": null,
+    "category": "ultra_vires",
+    "bylaw_provision": "čl. 14 st. 7 (with čl. 13 st. 1 and 10)",
+    "bylaw_quote": "Ako učenik odnosno pristupnik ispit ne odjavi u roku propisanom stavkom 1. ovoga članka odnosno ne priloži dokaze o opravdanosti izostanka u roku propisanom stavkom 4. ovoga članka, smatra se da je iskoristio ispitni rok te je dužan platiti naknadu za troškove polaganja ispita.",
+    "law_provision": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, čl. 82 st. 11, added by čl. 21 of 68/18 and unchanged since (2018/68/1398)",
+    "law_quote": "Iznos novčane naknade za polaganje ispita državne mature za pojedine kategorije pristupnika utvrđuje se odlukom Vlade Republike Hrvatske i predstavlja namjenski prihod.",
+    "reason": "St. 7 creates no new charge: it is the statutory fee for sitting the matura, whose amount per category of candidate the Zakon leaves to the Government (čl. 82 st. 11), and the pravilnik ties the amount to that decision (čl. 13 st. 10) instead of giving it to the Centar, as the 2013 text did (2013/1/35 čl. 18 st. 6, deleted by 41/19). The Zakon does not exempt final-year pupils from the fee; the exemption is the pravilnik's own (čl. 13 st. 1), and making it depend on deregistering in time or justifying the absence is a 'uvjet' of sitting that čl. 82 st. 10 lets the minister set. Whether the Government decision (NN 107/19) fixes an amount for such pupils is not in the local cache; if it does not, st. 7 cannot be applied in any amount, which is a gap in the Government decision, not a charge imposed by the pravilnik without a legal basis.",
+    "one_line": "A pupil who neither cancels an exam in time nor proves a good reason for missing it loses the free sitting and owes the normal matura fee, which the law allows the Government to set."
+  }
+]

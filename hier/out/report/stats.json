@@ -1,0 +1,436 @@
+{
+ "bylaw_review": {
+  "adjudicated:CONFIRMED": 56,
+  "adjudicated:REJECTED": 23,
+  "adjudicated:UNSURE": 4,
+  "agreed:argument": 76,
+  "agreed:pitanje": 43,
+  "agreed:sigurno": 29,
+  "dropped_not_in_force:": 0,
+  "merged_duplicates:": 12,
+  "single_not_adjudicated:pitanje": 69,
+  "final": 192,
+  "final_by_severity": {
+   "high": 20,
+   "medium": 101,
+   "low": 71
+  },
+  "final_by_category": {
+   "contra_legem": 55,
+   "ultra_vires": 51,
+   "procedure": 10,
+   "internal": 35,
+   "missing_content": 15,
+   "web_only": 13,
+   "remedies": 8,
+   "eu": 3,
+   "retroactive": 2
+  },
+  "bylaws": 40,
+  "bylaws_with_finding": 40
+ },
+ "scale_review": {
+  "adjudicated:CONFIRMED": 312,
+  "adjudicated:REJECTED": 99,
+  "adjudicated:UNSURE": 19,
+  "dropped_not_in_force:": 2,
+  "merged_duplicates:": 4,
+  "not_adjudicated:pitanje": 273,
+  "bylaws": 180,
+  "raw_findings": 703,
+  "final": 306,
+  "bylaws_with_finding": 128,
+  "bylaws_with_high": 38,
+  "final_by_severity": {
+   "high": 50,
+   "medium": 144,
+   "low": 112
+  },
+  "final_by_category": {
+   "contra_legem": 95,
+   "ultra_vires": 75,
+   "remedies": 12,
+   "web_only": 18,
+   "internal": 70,
+   "eu": 9,
+   "retroactive": 2,
+   "missing_content": 8,
+   "subdelegation": 1,
+   "procedure": 10,
+   "wrong_reference": 3,
+   "internal:": 2,
+   "wrong_cross_reference": 1
+  },
+  "strata": {
+   "random": {
+    "picked": 30,
+    "reviewed": 29,
+    "complete": 29,
+    "with_finding": 19,
+    "with_medium_or_high": 14,
+    "with_high": 3,
+    "ci_any": [
+     0.473,
+     0.801
+    ],
+    "ci_medium_or_high": [
+     0.314,
+     0.656
+    ],
+    "ci_high": [
+     0.036,
+     0.264
+    ],
+    "not_in_force": 1,
+    "outside_frame_pre2015": 795,
+    "frame": 1829,
+    "in_force_share": 0.967,
+    "in_force_share_ci": [
+     0.833,
+     0.994
+    ],
+    "population": 1768,
+    "projected_any": [
+     836,
+     1158,
+     1416
+    ],
+    "projected_medium_or_high": [
+     555,
+     854,
+     1160
+    ],
+    "projected_high": [
+     64,
+     183,
+     467
+    ]
+   },
+   "random_old": {
+    "picked": 30,
+    "reviewed": 24,
+    "complete": 24,
+    "with_finding": 17,
+    "with_medium_or_high": 8,
+    "with_high": 4,
+    "ci_any": [
+     0.508,
+     0.851
+    ],
+    "ci_medium_or_high": [
+     0.18,
+     0.533
+    ],
+    "ci_high": [
+     0.067,
+     0.359
+    ],
+    "not_in_force": 6,
+    "frame": 794,
+    "in_force_share": 0.8,
+    "in_force_share_ci": [
+     0.627,
+     0.905
+    ],
+    "population": 635,
+    "projected_any": [
+     323,
+     450,
+     540
+    ],
+    "projected_medium_or_high": [
+     114,
+     212,
+     338
+    ],
+    "projected_high": [
+     43,
+     106,
+     228
+    ]
+   },
+   "risk": {
+    "picked": 120,
+    "reviewed": 116,
+    "complete": 116,
+    "with_finding": 92,
+    "with_medium_or_high": 77,
+    "with_high": 31,
+    "ci_any": [
+     0.711,
+     0.857
+    ],
+    "ci_medium_or_high": [
+     0.574,
+     0.743
+    ],
+    "ci_high": [
+     0.195,
+     0.354
+    ],
+    "not_in_force": 4
+   }
+  }
+ },
+ "lawgroup_review": {
+  "adjudicated:CONFIRMED": 228,
+  "adjudicated:REJECTED": 307,
+  "adjudicated:UNSURE": 28,
+  "merged_duplicates:": 4,
+  "not_adjudicated:argument": 40,
+  "not_adjudicated:pitanje": 152,
+  "not_adjudicated:sigurno": 64,
+  "same_as_earlier_round:": 18,
+  "batches": 43,
+  "bylaws": 225,
+  "calibration": 30,
+  "new": 195,
+  "new_not_in_force": 31,
+  "new_in_force_reviewed": 164,
+  "final": 206,
+  "final_by_severity": {
+   "high": 139,
+   "medium": 62,
+   "low": 5
+  },
+  "new_bylaws_with_finding": 102,
+  "new_bylaws_with_high": 77,
+  "new_bylaws_final_by_severity": {
+   "high": 131,
+   "medium": 57,
+   "low": 5
+  },
+  "calibration_extra_by_severity": {
+   "high": 8,
+   "medium": 5
+  },
+  "not_in_force_found": 32,
+  "calibration_recall": {
+   "high": {
+    "reference": 10,
+    "found_by_reviewer": 9,
+    "confirmed_again": 9
+   },
+   "medium": {
+    "reference": 25,
+    "found_by_reviewer": 17,
+    "confirmed_again": 13
+   },
+   "low": {
+    "reference": 19,
+    "found_by_reviewer": 10,
+    "confirmed_again": 4
+   }
+  },
+  "per_bylaw_tokens": {
+   "new_review": 1234638,
+   "new_adjudication": 2676576,
+   "old_review": 3670807,
+   "old_adjudication": 2275415
+  }
+ },
+ "not_in_force_found_later": {
+  "2014/114/2182": "repealed: Repealed by 2022/152/2373: čl. 115 st. 2 toč. 4 of the Zakon o zdravlju životinja names this Pravilnik (NN 114/14) among the bylaws under the Zakon o veterinarstvu that cease to be valid on that Act's",
+  "2021/28/608": "repealed: The Naredba (based on čl. 11 st. 8 ZOV) survived the repeal of that article only through čl. 115 st. 7 of the Zakon o zdravlju životinja, which kept it in force until a naredba under čl. 7 st. 6 of th",
+  "1998/75/971": "lapsed: Zakon o osnivanju Sveučilišta u Puli čl. 13 st. 1 ordered the merger of the Visoka učiteljska škola u Puli into the new Sveučilište Jurja Dobrile u Puli. Under st. 2-3 the school ceased to exist on th",
+  "2004/101/1946": "lapsed: The 2009 Zakon (čl. 28 st. 1) names this Uredba and transforms the Agency it founded into a statutory Agency, its legal successor, organised under that Zakon. Status, tasks, organs, board composition,",
+  "2013/83/1801": "lapsed: The bylaw was issued under čl. 188 st. 5 of the 2013 law and governed the Zavod's wholesale prices for medicines on the basic and supplementary HZZO lists. The 2018 amendment (2018/100/1931) rewrote č",
+  "2013/83/1803": "lapsed: The bylaw was issued under čl. 190 st. 7 of the 2013 law (criteria for the basic and supplementary HZZO lists). The 2018 amendment rewrote čl. 190 without any authorisation (it now concerns lower pric",
+  "2020/25/620": "lapsed: The Pravilnik governs the Povjerenstvo za polaganje završnog ispita and the conduct of the završni ispit in the Škola. Its cited basis, the general clause in ZPA čl. 12 podst. 5 ('donosi pravila i dru",
+  "2023/81/1285": "lapsed: The Pravila rest solely on ZPA čl. 23.a st. 7, inserted by 2023/30/511 čl. 7. 2026/77/904 čl. 7 deletes 'Članci 21. do 31.', a range that covers the inserted čl. 22.a and 23.a, which sit between čl. 2",
+  "2023/81/1286": "lapsed: The Pravila rest solely on ZPA čl. 26 st. 2 as replaced by 2023/30/511 čl. 10 ('Pravila o sadržaju, vremenu i načinu polaganja završnog ispita donosi Upravno vijeće'). That article lies squarely withi",
+  "2023/111/1590": "lapsed: The Pravila rest solely on ZPA čl. 23 st. 5 (rules on the work of mentors, adopted by the Upravno vijeće; former st. 3, renumbered by 2023/30/511 čl. 6). Čl. 23 lies squarely within 2026/77/904 čl. 7 ",
+  "2013/93/2107": "lapsed: No act expressly repeals the 2013 Pravilnik (none of the 2019, 2022 or 2026 successor rules names NN 93/13), and its delegation, ZDSV art. 55.a st. 8, was deleted by NN 80/22 art. 9. But the same issu",
+  "2019/116/2319": "repealed: Repealed by 2022/68/1009 čl. 19: the Ministarstvo pravosuđa i uprave pravilnik (published 15 June 2022, in force eight days later) ends the pravilnici on appointing the confidential person and interna",
+  "2008/94/2964": "lapsed: The authorising 1999 law was repealed by ZMOD čl. 212, and ZMOD čl. 210 st. 2 kept the old pravilnici only until pravilnici under the new law entered into force. The whole subject of this bylaw (finan",
+  "2010/80/2301": "lapsed: The bylaw implemented the licence regime of čl. 10 of the 1999 law, which ZMOD čl. 212 repealed. ZMOD replaced the licence with an exam (čl. 38 st. 6-7), treated old licences as a passed exam (čl. 209",
+  "2011/6/120": "lapsed: The authorising 1999 law was repealed by ZOMF čl. 246 and ZDMF čl. 326. Both laws kept old regulations only until new ones were adopted, and only where they did not conflict with the new law (ZOMF čl.",
+  "2011/6/121": "lapsed: The authorising ZIF 2005 was repealed by ZOIFJP čl. 388 (for UCITS) and ZAIF čl. 328 (for everything else). Pravilnik 2013/100/2271 applied from 1.1.2014 and kept the 2011 act only until then for UCIT",
+  "2011/8/189": "lapsed: The authorising čl. 14 st. 6 of the 1999 law fell with that law (ZOMF čl. 246, ZDMF čl. 326). The transitional clauses kept old regulations only until new ones were adopted (ZDMF čl. 325 st. 3, ZOMF č",
+  "2012/49/1167": "repealed: Čl. 41 st. 3 of 2014/143/2680 names this Uredba (NN 49/12 and its amendment 31/14, i.e. 2014/31/540) and provides that it ceases to have effect on 1 July 2015; that act entered into force on 1 January",
+  "2010/55/1323": "repealed: Repealed by 2014/55/1042: its čl. 13 (the parsed text shows the clause under the heading of čl. 14, but the NN HTML places it in čl. 13) ends the 2010 Pravilnik on the 2014 Pravilnik's entry into forc",
+  "1998/75/968": "lapsed: Not in force: lapsed (statutory sunset; no express repeal). The decree rests on ZVU čl. 10 st. 2 (1996/59/1187), which ZZDVO čl. 123 st. 1 (2003/123/1742) repealed together with 'na njima utemeljeni p",
+  "1998/75/969": "lapsed: Not in force: lapsed (statutory sunset; no express repeal). The decree rests on ZVU čl. 10 st. 2 (1996/59/1187), which ZZDVO čl. 123 st. 1 (2003/123/1742) repealed together with 'na njima utemeljeni p",
+  "1998/75/970": "lapsed: Not in force: lapsed (statutory sunset; no express repeal). The decree rests on ZVU čl. 10 st. 2 (1996/59/1187), which ZZDVO čl. 123 st. 1 (2003/123/1742) repealed together with 'na njima utemeljeni p",
+  "1998/75/972": "lapsed: Not in force: lapsed (statutory sunset; no express repeal). The decree rests on ZVU čl. 10 st. 2 (1996/59/1187), which ZZDVO čl. 123 st. 1 (2003/123/1742) repealed together with 'na njima utemeljeni p",
+  "1998/75/973": "lapsed: Not in force: lapsed (statutory sunset; no express repeal). The decree rests on ZVU čl. 10 st. 2 (1996/59/1187), which ZZDVO čl. 123 st. 1 (2003/123/1742) repealed together with 'na njima utemeljeni p",
+  "1998/75/974": "lapsed: Not in force: lapsed (spent). Zakon o osnivanju Sveučilišta u Zadru (2002/83/1361) čl. 12 st. 1 required the Senat of the Sveučilište u Splitu (the founder under this decree's čl. 2) to decide on merg",
+  "2022/40/497": "lapsed: No act repeals the pravilnik: the only later act, 2022/49/625, adds gear names to Prilog I, and 2023/30/515 čl. 11 t. 6 even listed it for alignment, which never happened. It is nonetheless spent: it ",
+  "2014/107/2077": "lapsed: From 1 July 2024 (čl. 8 of 2024/36/577) the vodni doprinos no longer exists: čl. 1 removes it from the list of vodne naknade, čl. 2 deletes čl. 6-12 of the Zakon and čl. 4 deletes 'korekcijske koefici",
+  "2007/80/2515": "repealed: ZZZ 2008 čl. 217 (2008/150/4097) repeals the Pravilnik one year after that law's entry into force, which čl. 225 fixes at 1 January 2009, so the Pravilnik ceased to be in force at the turn of 2009/201",
+  "2013/160/3368": "repealed: Čl. 29. of the 2014 fee rulebook (2014/133/2509), in force from 1 January 2015 (čl. 30.), expressly repeals the Pravilnik published in NN 160/13. The 2013 rulebook was in any case an annual act, in fo",
+  "1996/10/140": "lapsed: The institute this Uredba founded continued from 1 Jan 2009 as Hrvatski zavod za zaštitu zdravlja i sigurnost na radu, its universal successor (2008/117/3375 čl. 12). The Zakon o zdravstvenoj zaštiti ",
+  "1997/101/1574": "lapsed: The 2003 health law ordered this institute merged into HZJZ (2003/121/1706 čl. 208), but the 2006 amendment kept the institute founded by this Uredba in operation (2006/85/2018 čl. 80), and 2010/139/3",
+  "2017/1/7": "repealed: Čl. 20 of 2017/101/2321 expressly repeals the pravilnik, with its correction 2017/33/747, when that Law enters into force. Under its čl. 21 that is the eighth day after publication on 2017-10-12, i.e."
+ },
+ "law_verification": {
+  "verdicts_eu": {
+   "CONFIRMED": 41,
+   "FALSE_POSITIVE": 38,
+   "FIXED_LATER": 3
+  },
+  "verdicts_lawtext": {
+   "CONFIRMED": 18,
+   "FALSE_POSITIVE": 73,
+   "FIXED_LATER": 3
+  },
+  "verdicts_descr": {
+   "FALSE_POSITIVE": 84,
+   "CONFIRMED": 16
+  },
+  "verdicts_bodies": {
+   "FALSE_POSITIVE": 7,
+   "FIXED_LATER": 1,
+   "CONFIRMED": 1
+  },
+  "side": {
+   "CONFIRMED": 11,
+   "FALSE_POSITIVE": 1
+  }
+ },
+ "catalogue_zombies": {
+  "CONFIRMED": 28,
+  "FALSE_POSITIVE": 39,
+  "UNSURE": 2
+ },
+ "usrh_scan": {
+  "decisions_parsed": 5553,
+  "with_annulments": 123,
+  "annulments": 124,
+  "with_deferred_lapse": 97,
+  "with_warning": 26,
+  "candidates": {
+   "U1_lapsed_without_replacement": 12,
+   "U3_corpus_not_applied": 16,
+   "U4_warning": 26
+  },
+  "retroactive_law_candidates": 17
+ },
+ "verified_checks": {
+  "ustav_gaps_retro": {
+   "FALSE_POSITIVE": 4,
+   "CONFIRMED": 17,
+   "FIXED_LATER": 3,
+   "checked": 24,
+   "true_positive": 20,
+   "precision": 0.833,
+   "ci": [
+    0.641,
+    0.933
+   ]
+  },
+  "ustav_warnings": {
+   "UNSURE": 4,
+   "FALSE_POSITIVE": 19,
+   "FIXED_LATER": 1,
+   "CONFIRMED": 2,
+   "checked": 26,
+   "true_positive": 3,
+   "precision": 0.115,
+   "ci": [
+    0.04,
+    0.29
+   ]
+  },
+  "ustav_bylaws_reenacted": {
+   "FALSE_POSITIVE": 37,
+   "CONFIRMED": 3,
+   "UNSURE": 3,
+   "checked": 43,
+   "true_positive": 3,
+   "precision": 0.07,
+   "ci": [
+    0.024,
+    0.186
+   ]
+  },
+  "ustav_laws_reenacted": {
+   "FALSE_POSITIVE": 38,
+   "CONFIRMED": 6,
+   "FIXED_LATER": 3,
+   "checked": 47,
+   "true_positive": 9,
+   "precision": 0.191,
+   "ci": [
+    0.104,
+    0.325
+   ]
+  },
+  "H1": {
+   "CONFIRMED": 26,
+   "FIXED_LATER": 13,
+   "FALSE_POSITIVE": 20,
+   "UNSURE": 1,
+   "checked": 60,
+   "true_positive": 39,
+   "precision": 0.65,
+   "ci": [
+    0.524,
+    0.758
+   ]
+  },
+  "H2": {
+   "FALSE_POSITIVE": 133,
+   "CONFIRMED_ORPHAN": 29,
+   "CONFIRMED_OVERDUE": 85,
+   "UNSURE": 6,
+   "checked": 253,
+   "true_positive": 114,
+   "precision": 0.451,
+   "ci": [
+    0.39,
+    0.512
+   ]
+  },
+  "H6": {
+   "CONFIRMED": 15,
+   "FALSE_POSITIVE": 45,
+   "checked": 60,
+   "true_positive": 15,
+   "precision": 0.25,
+   "ci": [
+    0.158,
+    0.372
+   ]
+  },
+  "H3_H4": {
+   "FALSE_POSITIVE": 33,
+   "CONFIRMED": 17,
+   "checked": 50,
+   "true_positive": 17,
+   "precision": 0.34,
+   "ci": [
+    0.224,
+    0.478
+   ]
+  },
+  "bodies": {
+   "FALSE_POSITIVE": 38,
+   "FIXED_LATER": 2,
+   "checked": 40,
+   "true_positive": 2,
+   "precision": 0.05,
+   "ci": [
+    0.014,
+    0.165
+   ]
+  },
+  "H3_H4_old": {
+   "FALSE_POSITIVE": 29,
+   "CONFIRMED": 1,
+   "checked": 30,
+   "true_positive": 1,
+   "precision": 0.033,
+   "ci": [
+    0.006,
+    0.167
+   ]
+  }
+ },
+ "catalogue": {
+  "overrides_not_in_force": 41,
+  "overrides_in_force": 3,
+  "attached": 75,
+  "unresolved": 236
+ }
+}

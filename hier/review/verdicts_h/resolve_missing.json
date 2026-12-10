@@ -1,0 +1,72 @@
+[
+ {
+  "file": "hier/review/scale_adjudicate/out_S22.json",
+  "key": "S22-04",
+  "old_verdict": "UNSURE",
+  "new_verdict": "CONFIRMED",
+  "severity": "medium",
+  "quote": "(1) U članku 4. stavku 1. Pravila o utvrđivanju programa, postupka i načina provedbe ispita iz poznavanja pravnog poretka Republike Hrvatske (»Narodne novine« broj: 38/22.) briše se dio teksta koji glasi: »za svaku kalendarsku godinu«",
+  "quote_eli": "2023/21/365",
+  "reason": "The 'Izmjene Pravila' (2023/21/365) have two articles: čl. 1 changes only čl. 4 (the commission list now runs until the next electoral assembly instead of each calendar year; the kuna fees in čl. 4 st. 5 become 200 and 650 euro), and čl. 2 is the entry-into-force clause. Čl. 7 st. 3, with its closed list of written tasks that contains none for area c) (upravni postupak i upravni spor), is unchanged, and the NN index lists no other amendment or replacement of the Pravila. The earlier verdict's own condition is therefore met: an applicant referred only for area c) must still pass two written tasks from areas found equivalent (čl. 7 st. 2, 5, 9), contrary to ZOO čl. 36.a st. 4 and Pravila čl. 6 st. 3."
+ },
+ {
+  "file": "hier/review/scale_adjudicate/out_S23.json",
+  "key": "S23-22",
+  "old_verdict": "CONFIRMED",
+  "new_verdict": "CONFIRMED",
+  "severity": "medium",
+  "quote": "U Pravilniku o standardima i načinu prijma specijalizanata (»Narodne novine« br. 94/2026.) u članku 3. stavku 1. točki 6.b) u stupcu Standardi tiskarskom pogreškom objavljen je tekst:",
+  "quote_eli": "2026/135/1681",
+  "reason": "The correction (2026/135/1681, NN 23.11.2026) changes a single scoring line, čl. 3 st. 1 točka 6.b) (months worked in a mobile family-medicine practice), by dropping the words '(najveći mogući broj bodova – 4 boda)'. It does not touch čl. 6 (eliminatory psychological and manual-dexterity testing whose manner and conduct each hospital director sets by decision) or čl. 10, and the NN index lists no other amendment of the Pravilnik. The caveat is removed and the finding stands unchanged."
+ },
+ {
+  "file": "hier/review/scale_adjudicate/out_S27.json",
+  "key": "S27-00",
+  "old_verdict": "CONFIRMED",
+  "new_verdict": "CONFIRMED",
+  "severity": "medium",
+  "quote": "u Prilogu 2., Tablici 3. u dijelu »Polo majica dugih rukava«, »Polo majica kratkih rukava«, »Zimske duge radne hlače«, »Ljetne duge radne hlače« i »Ljetne kratke radne hlače« treba umjesto perioda »5 godina« stajati period »2 godine«.",
+  "quote_eli": "2024/10/200",
+  "reason": "The correction (2024/10/200) changes only Prilog 2, Tablica 3: for five items (polo shirts and work trousers) the wear period becomes 2 years instead of 5. Čl. 17 st. 2, which charges the officer for a replacement part damaged off duty without any fault test or ZDS čl. 130 procedure, is untouched, and the NN index lists no other amendment of 2024/2/49. The shorter periods only narrow the 'early replacement' window the defence relied on, so the finding stands; severity is kept as in out_S27 (medium), although the recheck (recheck/out_RC1.json, same key, same caveat now resolved) rated it high."
+ },
+ {
+  "file": "hier/review/scale_adjudicate/out_S12.json",
+  "key": "S12-12",
+  "old_verdict": "CONFIRMED",
+  "new_verdict": "CONFIRMED",
+  "severity": "high",
+  "quote": "U Pravilniku o izmjenama i dopunama Pravilnika o polaganju pravosudnog ispita (»Narodne novine«, broj 123/23) članak 2. ispravno glasi:",
+  "quote_eli": "2023/128/1782",
+  "reason": "The correction (2023/128/1782) restates only čl. 2 of the amending Pravilnik 2023/123/1712, i.e. the new čl. 5 st. 2-3 of the Pravilnik (documents attached to the exam application and proof of payment). Čl. 21.a on camera recording of the written exam was added by čl. 4 of 2023/123/1712, which the correction does not touch, and the only later amendment (2024/82/1405) replaces forms 6-8. The caveat in the recheck (recheck/out_RC1.json) is removed and the verdict stands."
+ },
+ {
+  "file": "hier/review/verdicts_h/ustav_2.json",
+  "key": "U2B_23",
+  "old_verdict": "UNSURE",
+  "new_verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "quote": "Ova Odluka stupa na snagu osmog dana od dana objave u »Narodnim novinama« a primjenjivat će se od 1. 1. 2007. godine.",
+  "quote_eli": "2006/131/2952",
+  "reason": "Every Vrhovine tax decision adopted after the ruling (8.6.2005) applies only from a date after its entry into force: 2006/131/2952 (NN 4.12.2006, applies from 1.1.2007), 2011/30/673 (NN 11.3.2011, from 1.7.2011), 2014/139/2631 (NN 26.11.2014, from 1.1.2015), while 2017/59/1323, 2017/106/2427, 2019/127/2586 and 2023/146/2054 enter into force on 1 January after their NN publication; the struck retroactivity was not re-enacted. Side note outside this check: the 2004 decision (2004/8/245, NN 21.1.2004), published before the ruling, has the same defect ('stupa na snagu osmog dana od dana objave u »Narodnim novinama«, a primjenjivat će se od 1. 1. 2004. godine'), so its taxes, including the 10% surtax, applied from 1.1.2004 although it entered into force on 29.1.2004. It was never challenged and was superseded from 1.1.2007, so it could be logged as a separate R_retroactive item."
+ },
+ {
+  "file": "hier/review/verdicts_h/ustav_2.json",
+  "key": "U2B_24",
+  "old_verdict": "UNSURE",
+  "new_verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "quote": "Ova Odluka stupa na snagu osmi dan od dana objave u »Narodnim novinama«, a objavit će se i u »Službenom glasniku Grada Vinkovaca«.",
+  "quote_eli": "2005/81/1571",
+  "reason": "Vinkovci replaced the 2003 amending decision (2003/4/43, whose čl. 4 matches the struck text; the pack's 2003/4/41 is Dubrovnik's) by a new decision adopted 29.6.2005, before the ruling of 13.7.2005, which repeals the 4/03 decision and ties entry into force to NN publication. All later cached decisions do the same and none applies from a date before entry into force: 2008/2/61 and 2012/1/29 enter into force on the eighth day after NN publication, 2008/142/3959 (NN 10.12.2008) on 1.1.2009, and 2017/39/869 (NN 21.4.2017) on 1.5.2017, the first day of the month after publication, as ZLP čl. 42 st. 3 (2016/115/2524) requires for surtax decisions. The later amendments 2017/132/3070, 2020/140/2718, 2021/40/808 and the decision 2021/118/2041 are still not cached."
+ },
+ {
+  "file": "hier/review/verdicts_h/ustav_2.json",
+  "key": "U2B_29",
+  "old_verdict": "UNSURE",
+  "new_verdict": "FALSE_POSITIVE",
+  "severity": null,
+  "quote": "Ova Odluka objavit će se u »Narodnim novinama«, a stupa na snagu 1. svibnja 2017. godine.",
+  "quote_eli": "2017/39/870",
+  "reason": "Križevci's next surtax decision (2017/39/870, NN 21.4.2017; the 2005 decision is 2005/150/2919, the pack's 2005/150/2918 is Općina Cestica's) repeals the 2005 decision and enters into force on 1.5.2017, the first day of the month after NN publication, as ZLP čl. 42 st. 3 (2016/115/2524) requires; the local gazette no longer governs entry into force. The 2023 amendment of the city tax decision (2023/156/2402, NN 27.12.2023) is also published in NN and enters into force on 1.1.2024, after publication. The struck rule was not re-enacted; the 2017 correction 2017/73/1785 and the 2023 acts 2023/156/2403 and 2023/156/2404 are still not cached."
+ }
+]

@@ -1,0 +1,344 @@
+[
+ {
+  "key": "G05-12",
+  "bylaw": "2019/33/705",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/33/705",
+   "title": "Pravilnik o mjerilima za određivanje najviše dozvoljene cijene lijeka na veliko i iznimno više od najviše dozvoljene cijene lijeka na veliko i godišnjeg izračuna cijene lijeka",
+   "id": "2019/33/705#5",
+   "category": "web_only",
+   "bylaw_provision": "čl. 28 u vezi s čl. 25",
+   "bylaw_quote": "stupa na snagu istekom šest mjeseci od dana uspostave portala, a o čemu se obavijest daje na mrežnoj stranici Agencije",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 37 st. 2 (NN 66/19)",
+   "law_quote": "Iznimno od stavka 1. ovoga članka, zbog osobito opravdanih razloga, provedbenim propisom može biti utvrđen drukčiji rok njegova stupanja na snagu, a najranije prvoga dana od dana objave.",
+   "explanation": "Čl. 25 (communication by portal only) enters into force six months after an event, the portal going live, whose date is made known only by a notice on the Agency's website. A Pravilnik may set a different entry-into-force date (ZSDU čl. 37 st. 2) but it must be fixed by the act published in NN; here the date depends on an unpublished-in-NN factual event, and from that date applicants are obliged to use the portal exclusively.",
+   "defence": "A condition-based commencement ('six months after the portal is set up') is determinable and the website notice is only evidence of the event.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G05-19",
+  "bylaw": "2025/104/1469",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/104/1469",
+   "title": "Pravilnik o uvjetima za promet lijekovima na malo na daljinu putem Interneta",
+   "id": "2025/104/1469#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 u vezi s čl. 7 st. 1-3",
+   "bylaw_quote": "Narudžbu/kupovinu lijekova koji se nude putem internetske stranice mogu obavljati isključivo registrirani korisnici kroz privatni račun/privatni prostor.",
+   "law_provision": "Zakon o lijekovima, čl. 136 st. 1 (NN 76/13)",
+   "law_quote": "Fizičke i pravne osobe koje obavljaju ljekarničku djelatnost u Republici Hrvatskoj mogu putem interneta nuditi za prodaju na daljinu, sukladno posebnom propisu, lijekove koji se izdaju bez recepta.",
+   "explanation": "The law lets pharmacies offer OTC medicines online. The Pravilnik allows a purchase only after the customer has registered an account and supplied name, address, date of birth, sex, e-mail and telephone (čl. 7 st. 3), and only adults with legal capacity (st. 2), with no guest purchase. These are conditions limiting access to a lawful purchase and compulsory collection of personal data (sex and date of birth are not needed to sell a non-prescription product), neither set by law (Ustav čl. 16, 37; GDPR čl. 5 st. 1 (c) data minimisation).",
+   "defence": "Identification of the buyer, adults only and a record of advice by the pharmacist are health-protection conditions within 'uvjeti' under čl. 136 st. 4.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G19-08",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 1-2",
+   "bylaw_quote": "Tijekom postupka javne nabave, javni naručitelj može zatražiti podatke o prekršajnoj kažnjavanosti natjecatelja ili ponuditelja.",
+   "law_provision": "Prekršajni zakon, čl. 78 st. 2 (second sentence)",
+   "law_quote": "U postupku javne nabave tijela koja je provode mogu zatražiti podatke iz prekršajne evidencije samo putem nadležnog tijela državne uprave.",
+   "explanation": "Čl. 78 st. 2 PZ lets procurement bodies obtain register data 'samo putem nadležnog tijela državne uprave'. Art. 10 st. 2 lets any 'javni naručitelj' request the data without that restriction. At the same time art. 10 st. 1 narrows the recipients of the general rule (it omits the statutory recipients 'drugim državnim tijelima' for entrusting state-service posts and requires a 'posebni propis' as basis, which the law does not), so the bylaw deviates from the law in both directions. The practical risk is wider disclosure of conviction data of natural persons to contracting authorities than the law allows.",
+   "defence": "Art. 10 st. 2 can be read as the ordinary request that the law itself permits 'putem nadležnog tijela', and the Ministry is that body; art. 10 st. 1 restates the principle of limited disclosure.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G31-07",
+  "bylaw": "2018/50/998",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/50/998",
+   "title": "Pravilnik o posebnim uvjetima za vozila kojima se obavlja javni cestovni prijevoz i prijevoz za vlastite potrebe",
+   "id": "2018/50/998#8",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1.-2. (3-day and 8-day deadlines; paper by registered mail) [2018/50/998]",
+   "bylaw_quote": "najkasnije u roku od tri dana od dana postavljenog zahtjeva za uvid",
+   "law_provision": "Zakon o prijevozu u cestovnom prometu, čl. 14. st. 10. (original st. 9.) (NN eli 2018/41/784)",
+   "law_quote": "Na zahtjev inspektora cestovnog prometa ili druge osobe ovlaštene za nadzor autotaksi prijevoznik dužan je dati evidenciju na uvid.",
+   "explanation": "The Act obliges the taxi carrier to show the record of vehicles on request of an inspector but sets no time limit and only authorises the Minister to prescribe the 'sadržaj i oblik' of the record (art. 14(9) in today's numbering). The Pravilnik imposes a three-day deadline to deliver it electronically and, on a special request, eight days to deliver a printed copy by registered mail. Hard deadlines and the cost of postal delivery are duties not covered by 'sadržaj i oblik evidencije' and a failure may lead to misdemeanour liability under the Act.",
+   "defence": "Setting the way and time of giving access to the record is part of the 'oblik' and manner of keeping the record; art. 14(10) only states the principle.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G15-08",
+  "bylaw": "2020/2/25",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/2/25",
+   "title": "Pravilnik o uvjetima za ostvarivanje prava na mirovinu temeljem dobrovoljnog mirovinskog osiguranja, registru članova te obustavi uplata i isplata iz dobrovoljnog mirovinskog fonda",
+   "id": "2020/2/25#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 1. (as amended by NN 52/2024)",
+   "bylaw_quote": "kao i jednokratnu isplatu ako je na osobnom računu nakon ostvarivanja prava na mirovinu vrijednost imovine niža od 1.327,23 eura",
+   "law_provision": "Zakon o dobrovoljnim mirovinskim fondovima, čl. 128. st. 1. (as replaced by NN 115/2018) and čl. 127.",
+   "law_quote": "Neovisno o vrijednosti imovine na osobnom računu člana fonda po ostvarivanju prava na mirovinu članu fonda koji ispunjava uvjet iz članka 123. stavka 1. ovoga Zakona mirovinsko društvo će izvršiti isplatu zatraženog iznosa u visini od najviše 30% iznosa na računu člana fonda.",
+   "explanation": "The bylaw gives members who joined before 31 Dec 2018 a right to a full lump-sum payout when the account is below 1,327.23 EUR (the former 10,000 kn threshold). That rule was in čl. 128. st. 1 of the original Zakon (NN 19/2014: 'isplatiti ukupno ostvarena sredstva'), but the 2018 amendment replaced it with a 30% cap and kept only the exceptions for departing workers and for total incapacity (čl. 127. st. 2-3). The Zakon's transitional provisions preserve only the age rules of old membership contracts (čl. 148 of NN 115/2018). The bylaw thus re-creates, by its own authority, a payout right the Zakon removed, and obliges the company to perform it.",
+   "defence": "It favours members and mirrors membership contracts concluded under the old law (čl. 148. st. 3 and 5 NN 115/2018 keep them in force); the bylaw says 'osim ako nije drugačije ugovoreno'.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G11-05",
+  "bylaw": "2010/78/2246",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/78/2246",
+   "title": "Pravilnik o dobivanju odobrenja (licencije) za rad u casinu",
+   "id": "2010/78/2246#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. t. 6., čl. 14.",
+   "bylaw_quote": "dokaz da se protiv zaposlenika ne vodi kazneni postupak.",
+   "law_provision": "Zakon o igrama na sreću, čl. 24. st. 1. t. 8. (the law requires this proof only for owners/directors of tender applicants) (NN 87/09, 2009/87/2128)",
+   "law_quote": "dokaz da se protiv ovlaštenih osoba (direktora, osnivača društva, članova nadzornog odbora) ne vodi kazneni postupak.",
+   "explanation": "Art. 44 does not make absence of pending criminal proceedings a condition for the employee licence. The legislature used that condition expressly only for the owners/directors of tender applicants (čl. 24 st. 1 t. 8), which shows it did not delegate it for employees. The bylaw makes a pending criminal proceeding (no conviction) a bar to the licence, and requires foreigners to supply certificates from the home state and every state of residence in the last two years plus a work permit. That limits the right to work (Ustav čl. 55), cuts across the presumption of innocence (čl. 28), and the collection of sensitive criminal-proceedings data requires conditions set by law (Ustav čl. 37). The Ministry also may demand the evidence 'u svakom trenutku' (čl. 14).",
+   "defence": "Art. 44 authorises 'uvjete' for the licence and keeping criminal suspects out of cash-handling gambling roles is an obviously proportionate integrity condition; the same condition exists in the law for owners.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G06-19",
+  "bylaw": "2018/46/889",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/46/889",
+   "title": "Pravilnik o stručnom nadzoru nad radom stanica za tehnički pregled vozila",
+   "id": "2018/46/889#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 1 i 3",
+   "bylaw_quote": "Osobama iz ovoga članka neće se izdati službena iskaznica kojom dokazuju pravo obavljanja stručnog nadzora nad radom stanice, ako su pravomoćno osuđene za kaznena djela protiv života i tijela, protiv slobode i prava čovjeka i građanina",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 206. st. 7. i 9. (za autoškole; čl. 273. ne sadrži slične odredbe)",
+   "law_quote": "Osoba iz stavka 7. ovoga članka ne može obavljati poslove stručnog nadzora ako je pravomoćno osuđena za kaznena djela protiv života i tijela",
+   "explanation": "For supervisors of driving schools the law itself sets the education, experience, exam and the criminal-conviction bar (art. 206 st. 7-9). For supervisors of technical-inspection stations art. 273 contains no such conditions, yet art. 12 of the Pravilnik copies them (degree in mechanical or traffic engineering, five years of experience, and the list of disqualifying convictions, using the 1997 Criminal Code headings). A disqualification from an occupation is a limit on the right to work (Ustav čl. 55, 16) that needs a statute.",
+   "defence": "The organisation may set professional requirements for its own staff as employer, and a criminal-record bar for officials with inspection authority is the same safeguard the law uses for the parallel supervisors.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G05-10",
+  "bylaw": "2019/33/705",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/33/705",
+   "title": "Pravilnik o mjerilima za određivanje najviše dozvoljene cijene lijeka na veliko i iznimno više od najviše dozvoljene cijene lijeka na veliko i godišnjeg izračuna cijene lijeka",
+   "id": "2019/33/705#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18 st. 6-7",
+   "bylaw_quote": "zahtjev iz stavka 1. ovoga članka može se predati samo jednom u roku od 10 dana od obavijesti iz članka 16. stavka 1. ovoga Pravilnika",
+   "law_provision": "Zakon o lijekovima, čl. 188a st. 3 (NN 100/18)",
+   "law_quote": "Nositelj odobrenja za stavljanje lijeka u promet može Agenciji podnijeti zahtjev za iznimno povećanje najviše dozvoljene cijene lijeka iz stavka 1. ovoga članka.",
+   "explanation": "The law lets the holder file a request for an exceptional increase without time or number limits. The Pravilnik limits it to one request within 10 days of the annual notification (st. 6), one per calendar year for medicines outside the annual calculation (st. 7), with a single further exception (st. 8). Čl. 189 st. 5 authorises 'mjerila' (criteria), not the creation of preclusive filing windows and caps that remove a statutory right to apply.",
+   "defence": "Procedure for 'godišnjeg izračuna' is part of what čl. 189 st. 5 authorises the minister to specify 'pobliže', and filing windows are a normal way of structuring an annual procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G20-11",
+  "bylaw": "2014/38/677",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/38/677",
+   "title": "Pravilnik o stalnim sudskim vještacima",
+   "id": "2014/38/677#8",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 3 (NN 61/19)",
+   "bylaw_quote": "Za stalnog sudskog vještaka ne može se imenovati osoba za koju postoje zapreke za prijam u državnu službu.",
+   "law_provision": "Zakon o sudovima, čl. 126 st. 2 (NN 21/22)",
+   "law_quote": "(2) Za stalnog sudskog vještaka ne može se imenovati osoba protiv koje se vodi kazneni postupak",
+   "explanation": "The law sets its own bar on appointment: pending criminal proceedings or a final conviction for offences prosecuted ex officio, with carve-outs (offences committed through negligence in 2022; traffic-safety offences with no unconditional prison sentence in the text today). The Pravilnik replaces it with the broader 'zapreke za prijam u državnu službu' of ZDS (čl. 3, 13 st. 1 t. 6, čl. 21), so persons the law lets in can be refused or dismissed. Different conditions from the law for the same status.",
+   "defence": "Both rules may be applied cumulatively as general public-service requirements; the effect is only for rare cases, and ZDS applies on its own to experts who are not civil servants only by analogy.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G23-30",
+  "bylaw": "1998/75/972",
+  "kind": "single",
+  "a": {
+   "bylaw": "1998/75/972",
+   "title": "Uredba o osnivanju Visoke učiteljske škole u Splitu",
+   "id": "1998/75/972#7",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 2 i čl. 8-9 (dekan, nastavničko vijeće)",
+   "bylaw_quote": "na vrijeme od dvije godine s tim što ista osoba može biti birana dva puta uzastopce",
+   "law_provision": "Zakon o visokom obrazovanju i znanstvenoj djelatnosti, čl. 28 st. 4 i čl. 109 st. 6 (NN 2022/119/1834)",
+   "law_quote": "Mandat dekana na javnom veleučilištu traje tri godine te se ista osoba može još jednom ponovo izabrati.",
+   "explanation": "Judged against the law in force today the dean regime of the Uredba no longer matches. For a public veleučilište ZVOZD 2022 gives the dean a three-year mandate with one re-election and has the upravno vijeće elect the dean (čl. 28 st. 1, 4); for a javni fakultet the fakultetsko vijeće elects (čl. 21). The Uredba has the nastavničko vijeće elect for two years with two consecutive terms, confirmed by the Sveučilište's upravno vijeće, and čl. 109 st. 6 turns every visoka škola into a veleučilište by operation of law, which is inconsistent with a Škola 'u sastavu Sveučilišta' (čl. 2 st. 2). ZZDVO 2003 čl. 123 st. 2 and ZVOZD 2022 čl. 121 st. 2 keep only bylaws made on those laws, not this one, which rests on ZVU 1993/96 (repealed 2003). The cache shows no express repeal of the Uredba, so it is treated as formally in force but spent/superseded in substance.",
+   "defence": "The Škole were integrated in practice (later as university faculties/departments by university acts, not NN-published here), so the Uredba is a historical founding act whose organs no longer exist; no one applies čl. 6 today. ZZDVO čl. 123 st. 2 and ZVOZD čl. 109 st. 3 protect dean mandates already running.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G20-16",
+  "bylaw": "2016/58/1489",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/58/1489",
+   "title": "Pravilnik o financijsko-materijalnom poslovanju sudova sa strankama",
+   "id": "2016/58/1489#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 4; čl. 24 st. 6; čl. 35 st. 1-3",
+   "bylaw_quote": "sud će po isteku roka od dvije godine na temelju naloga predsjednika suda takav novac uplatiti u korist državnog proračuna.",
+   "law_provision": "Zakon o sudovima, čl. 137 st. 1 and čl. 137a (NN 82/16, 2016/82/1834)",
+   "law_quote": "Način i svrhu korištenja novčanih sredstava koja su predana odnosno položena kod suda radi uporabe u sudskom postupku",
+   "explanation": "The Pravilnik moves money paid into court accounts to the State budget: unidentified payments after two years (čl. 4 st. 4), unspent sums where returning them costs more than the amount (čl. 24 st. 6), and, on entry into force, all unattributed or unspent sums on the court accounts within 30 and 90 days (čl. 35 st. 1-3; a refund on request within five years in st. 4). The law (čl. 137 st. 1) lets the Pravilnik regulate the 'way' of operating, and, since the Pravilnik was issued, čl. 137a gives the Government the power to set the way and purpose of use of these funds by uredba (done in NN 84/16, which makes only the funds left after all procedural acts a budget revenue). Transferring private money to the State is a taking that needs a statutory basis (Ustav čl. 48, 50), and čl. 35 acts on funds already held on its entry into force.",
+   "defence": "The transfers are to the benefit of the judiciary and reversible (čl. 35 st. 4); the Uredba (NN 84/16 čl. 3 st. 3) now covers leftover funds; and čl. 137 st. 1 delegates the whole 'financijsko i materijalno poslovanje sa strankama'.",
+   "confidence": "pitanje",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "G25-11",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 (korekcijski koeficijent k1, izrazi (3) i (4)) i čl. 2",
+   "bylaw_quote": "Korekcijski koeficijent k1 (varijabilni k1) utvrđuje se prema izrazu:",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 32. st. 1 (NN 153/09)",
+   "law_quote": "Propisom iz članka 36. ovoga Zakona propisuju se korekcijski koeficijenti kojima se umanjuje ili uvećava iznos naknade za zaštitu voda iz članka 30. podstavka 1. ovoga Zakona.",
+   "explanation": "Čl. 32 reserves the coefficients of the water-protection levy to the Uredba of the Government (čl. 36). The Uredba (čl. 5 st. 1, as rewritten in 2018) only says that k1 is 'utvrđuje kao varijabilni sukladno propisu kojim se određuje obračunavanje i plaćanje naknade', and the ministerial Pravilnik then supplies the formula itself: the exponents, the ratio B/Bd, the biodegradability factor R and the rule that the five highest ratios OTi/OTdi enter the formula. These choices decide the size of the levy by several multiples, so the Uredba delegates to the minister a matter the law gave to the Government; the explicit authorisation in čl. 76 for coefficients covered only the vodni doprinos (deleted 2024), none for the naknada za zaštitu voda, which is an argument that the omission was deliberate.",
+   "defence": "Čl. 76 lets the minister regulate 'način obračuna', 'osnovicu' and 'privremeni i konačni obračun', and the formula is only the technical way to express the pollution indicators that čl. 32 st. 2 requires; the Uredba fixes the parameters (T, k2, k3 and the fixed values of k1) and the pravilnik only calculates.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G30-10",
+  "bylaw": "2025/28/283",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/28/283",
+   "title": "Pravilnik o veterinarskim posjetima i svjedodžbi o zdravstvenom stanju",
+   "id": "2025/28/283#4",
+   "category": "procedure",
+   "bylaw_provision": "čl. 20. st. 2.",
+   "bylaw_quote": "odredbe članaka 10., 11. i 12. ovoga Pravilnika stupaju na snagu uspostavom sustava digitalnih svjedodžbi iz članka 16. stavka 1. ovoga Pravilnika",
+   "law_provision": "Ustav RH, čl. 90. st. 1.",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "Arts. 10-12 (duty to file requests in the database 24 h in advance, the ministry's power to switch off issuing, the 7-day duty to confirm arrival) enter into force on an event ('uspostava sustava') whose date is not fixed in the act and for which the Pravilnik requires no publication in NN. Subjects cannot tell from the published text when the duties bind them; Ustav čl. 90 requires publication before entry into force and the Pravilnik gives no way to know the day.",
+   "defence": "Conditional entry into force is used in practice and the system will presumably be announced on the Ministry website.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G15-07",
+  "bylaw": "2020/2/25",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/2/25",
+   "title": "Pravilnik o uvjetima za ostvarivanje prava na mirovinu temeljem dobrovoljnog mirovinskog osiguranja, registru članova te obustavi uplata i isplata iz dobrovoljnog mirovinskog fonda",
+   "id": "2020/2/25#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 4. (with st. 1. and 3.)",
+   "bylaw_quote": "Za vrijeme Obustave zabranjeno je nuđenje mirovinskih programa iz članka 149. Zakona.",
+   "law_provision": "Zakon o dobrovoljnim mirovinskim fondovima, čl. 134. st. 1. and st. 9. (NN 19/2014, 115/2018)",
+   "law_quote": "Zatvaranja osobnih računa članova, uplate na osobne račune i prijenos računa člana fonda u drugi fond mogu se obustaviti odlukom mirovinskog društva:",
+   "explanation": "Čl. 134 lets the management company suspend three things only: closing personal accounts, payments into them, and transfers to another fund. Čl. 134. st. 9 authorises the bylaw to regulate the conditions and manner of receiving requests during suspension, price setting, payout deadlines and resumption. The bylaw goes further: it prohibits offering pension programmes during a suspension (a ban on a business activity of the company and of every person under čl. 149 of the Zakon, Ustav čl. 49), orders refusal to conclude membership contracts (st. 1) and declares that 'miruju prava članova fonda' (st. 3), i.e. all member rights rest. None of this is in the Zakon, and the only authority to regulate the conditions for persons offering programmes is čl. 151. st. 3 of the Zakon, which belongs to another bylaw.",
+   "defence": "Offering programmes during a suspension of new payments and new accounts would mislead potential members, so the ban is a necessary corollary of čl. 134. st. 1 and st. 9 ('uvjete ... nastavka poslovanja'); and čl. 134. st. 5 already requires disclosure of the suspension.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G17-26",
+  "bylaw": "2026/108/1296",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/108/1296",
+   "title": "Pravilnik o provedbi intervencije 73.01. Neproizvodna ulaganja u poljoprivredi za prirodu i okoliš iz Strateškog plana ZPP RH 2023. – 2027.",
+   "id": "2026/108/1296#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 33. st. 3.",
+   "bylaw_quote": "U rok od 90 dana iz stavka 2. ovoga članka ne uračunava se vrijeme od podnošenja žalbe na odluke iz stavka 1. ovoga članka do donošenja rješenja o žalbi Ministarstva ili presude ili rješenja nadležnog upravnog suda",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.a st. 18. (NN 152/24, ELI 2024/152/2517, čl. 6)",
+   "law_quote": "Agencija za plaćanja donijet će odluke o zahtjevu korisnika iz stavka 17. ovoga članka najkasnije u roku od 90 dana od dana podnošenja urednog zahtjeva za isplatu",
+   "explanation": "The current čl. 8.a st. 18. sets 90 days from a proper request without any suspension; the carve-out for appeals in the 2022 text was removed in 2024. The bylaw, issued in 2026, still stops the clock from the appeal until the Ministry's decision or the court's judgment or decision.",
+   "defence": "A procedural detail within the bylaw's competence; the clock should not run against the Agencija while a dispute over the same payment is pending.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G22-03",
+  "bylaw": "2013/108/2414",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/108/2414",
+   "title": "Pravilnik o provođenju obveznog označavanja i registracije goveda",
+   "id": "2013/108/2414#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 38. t. 1. i 2.",
+   "bylaw_quote": "ako posjednik ne dostavlja podatke o prometu goveda u JRG, privremeno, do otklanjanja utvrđenih nepravilnosti, zabraniti promet svim životinjama",
+   "law_provision": "Zakon o veterinarstvu, čl. 152. t. 1. (eli 2013/82/1734)",
+   "law_quote": "privremeno zabraniti premještanje životinja, te premještanje i uporabu proizvoda životinjskoga podrijetla, hrane za životinje i predmeta kojima se mogu prenijeti uzročnici zaraznih ili nametničkih bolesti u slučaju sumnje na zaraznu ili nametničku bolest",
+   "explanation": "The Pravilnik lets the inspector ban the movement of all animals of all species on a holding (not only cattle) for as long as the keeper has failed to report cattle movements to the JRG, and t. 1 allows the same for unmarked cattle. The law's movement ban (ZoV čl. 152. t. 1) is tied to suspicion of an infectious disease, and the measure for unmarked animals is quarantine/slaughter/return (t. 15); ZZŽ čl. 111 has no such reporting-based ban either. A sanction that hits the keeper's other species and business, with no statutory ground, limits property and enterprise (Ustav čl. 49, 50) without a law.",
+   "defence": "Čl. 40. st. 9 (ZoV) allows the minister to prescribe the procedure and 'mjere'; the ban is temporary and is lifted when the failure is corrected, which is within the logic of Reg. 1760/2000 art. 7 and of multiple-compliance rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G24-10",
+  "bylaw": "2022/53/689",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/53/689",
+   "title": "Pravilnik o rekreacijskom ribolovu trofejnih primjeraka tune (Thunnus thynnus)",
+   "id": "2022/53/689#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 3 i čl. 9 st. 3 (nema povrata uplate)",
+   "bylaw_quote": "Neispunjavanjem uvjeta iz članka 5. ovog Pravilnika ili odustajanjem od nastavka procedure nakon izvršenja uplate iz članka 5. stavka 1. ovog Pravilnika, Ministarstvo ne vrši povrat uplaćenih sredstava.",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 13 st. 5 (NN 62/17, ELI 2017/62/1429)",
+   "law_quote": "Visinu naknada za pojedinu vrstu ribolova, način uplate i korištenje prikupljenih sredstava propisuje ministar pravilnikom",
+   "explanation": "The bylaw declares the bidder's payment into the state budget forfeited if the bidder does not meet the follow-on conditions (e.g. VMS technical conditions in čl. 5 st. 3-4 that depend partly on the Ministry) or withdraws; čl. 9 st. 3 adds that if fishing is impossible 'iz bilo kojeg razloga' the Ministry owes no refund and no responsibility. The law authorises the minister to set the fee, the manner of payment and the use of the proceeds, not to declare payments non-refundable, which is a consequence for the payer of money that the Ministry has no title to once no fishing right is granted (Ustav čl. 16, 48-50). Retaining a payment where no quota was ever contracted looks like a penalty without a legal basis.",
+   "defence": "The payment is a bid security / price under a public tender and the forfeiture is a standard contractual term; the tender rules were published before bidding and the participant accepts them.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G31-06",
+  "bylaw": "2018/50/998",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/50/998",
+   "title": "Pravilnik o posebnim uvjetima za vozila kojima se obavlja javni cestovni prijevoz i prijevoz za vlastite potrebe",
+   "id": "2018/50/998#7",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20. st. 4.-5. (fee for the certificate set by the inspection organisation with the Minister's consent) [2018/50/998]",
+   "bylaw_quote": "Za izdavanje Potvrde iz stavka 1. ovoga članka stanica za tehnički pregled naplaćuje naknadu čiju visinu utvrđuje ovlaštena stručna organizacija koja nadzire i upravlja poslovanjem stanica za tehnički pregled",
+   "law_provision": "Zakon o prijevozu u cestovnom prometu, čl. 13. st. 4.-5. (original numbering: st. 3.-4.) (NN eli 2018/41/784)",
+   "law_quote": "utvrđuje stručna organizacija koja je, sukladno posebnom zakonu, ovlaštena za poslove organiziranja i provođenja tehničkih pregleda vozila i za to izdaje odgovarajuću potvrdu",
+   "explanation": "The Act has the certificate issued by the authorised technical-inspection organisation but says nothing on a fee for it, and it does not authorise the Minister to regulate the fee or to give 'suglasnost' on its amount (art. 13(9) covers appearance, devices, equipment, card, price elements, automated vehicles). Art. 20(4)-(5) lets a private organisation fix a charge on every vehicle owner in the transport sector, subject to the Minister's consent, which is a charge and a procedural requirement created by a bylaw. The only defence is that a separate law on technical inspections gives the organisation the right to fix fees; the Pravilnik cites only the transport Act.",
+   "defence": "The words 'temeljem posebnih propisa odnosno temeljem javne ovlasti' send the matter to the law on technical inspections (road traffic safety law), which may itself authorise the organisation to set fees with ministerial consent, so the Pravilnik only restates it.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ }
+]

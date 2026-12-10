@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G42-00",
+  "bylaw": "2017/65/1535",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/65/1535",
+   "title": "Pravilnik o nadzoru nad provedbom Zakona o javnoj nabavi",
+   "id": "2017/65/1535#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2",
+   "bylaw_quote": "Naručitelj je obvezan na zahtjev Ministarstva najkasnije u roku od osam dana od primitka zahtjeva, dostaviti zatraženu dokumentaciju u vezi predmeta nadzora.",
+   "law_provision": "Zakon o javnoj nabavi, čl. 438. st. 5. (NN 120/16; unchanged in substance since)",
+   "law_quote": "Sadržaj i oblik predstavke te sadržaj zapisnika o provedenom nadzoru propisuje čelnik središnjeg tijela državne uprave nadležnog za politiku javne nabave, pravilnikom.",
+   "explanation": "The delegation in čl. 438 st. 5 ZJN covers only the content and form of the predstavka and the content of the zapisnik. The Pravilnik instead creates a binding duty for every naručitelj to hand over documents (including originals, čl. 4 st. 4) within a fixed 8-day deadline. I searched the whole of ZJN (all articles, key words nadzor, dokumentacij, dostav), and the amending acts 2022/114/1740 and 2026/48/584: čl. 438 gives the ministry the power to supervise and to file an optužni prijedlog, but no power to demand documents, no deadline, and no misdemeanour for non-compliance (čl. 443 lists none). ZSDU čl. 29-30 (2019/66/1290) lets a supervising body 'zatražiti odgovarajuća izvješća i podatke' only for supervision of entrusted state-administration tasks of upravna tijela and legal persons with public powers, not of all naručitelji (including private sector naručitelji). A duty with a deadline imposed on private and public persons needs a basis in law (Ustav čl. 16).",
+   "defence": "Čl. 438 st. 1 gives the ministry the supervision task and čl. 1 of the Pravilnik allows 'druge pitanja u vezi provedbe nadzora'; supervision is meaningless without access to documents, and ZSDU čl. 30 st. 1 lets a supervising body request reports and data. For state bodies and local units performing delegated tasks that is a real basis; the 8-day deadline is a modest procedural detail.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G42-01",
+  "bylaw": "2017/65/1535",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/65/1535",
+   "title": "Pravilnik o nadzoru nad provedbom Zakona o javnoj nabavi",
+   "id": "2017/65/1535#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 4",
+   "bylaw_quote": "naručitelj je obvezan najkasnije u roku od osam dana od dana primitka preporuke, obavijestiti pisanim putem Ministarstvo o postupanju u skladu s preporukom.",
+   "law_provision": "Zakon o javnoj nabavi, čl. 438. st. 4. (NN 120/16)",
+   "law_quote": "dostavlja naručitelju i predlagatelju nadzora mišljenje o uočenim nepravilnostima te, ako je potrebno, preporuku o načinu sprječavanja ili otklanjanja nepravilnosti.",
+   "explanation": "Under the law the result of supervision is an opinion and, if needed, a recommendation, which the ministry 'dostavlja'. Nothing in čl. 438 (or elsewhere in ZJN, searched for nadzor, preporuk, obavijest) makes the recommendation binding or obliges the naručitelj to report back on it within eight days. The Pravilnik adds a duty with a deadline that the delegation in st. 5 (content/form of predstavka and zapisnik) does not cover, and it does so only for the ex officio track (čl. 3 st. 1 podstavak 4), where the naručitelj has not even been given a written opinion.",
+   "defence": "The reporting duty is a minor, instrumental follow-up to a recommendation and the ministry may regard it as part of 'druga pitanja u vezi provedbe nadzora' (čl. 1); no sanction attaches to it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G42-04",
+  "bylaw": "2017/101/2338",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/101/2338",
+   "title": "Pravilnik o elektroničkoj žalbi u javnoj nabavi",
+   "id": "2017/101/2338#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5 i čl. 6 st. 2",
+   "bylaw_quote": "Format, veličina i podatkovna struktura podnesaka u elektroničkom obliku i njihovih privitaka moraju biti u skladu sa standardima koji su javno objavljeni na internetskim stranicama EOJN RH.",
+   "law_provision": "Zakon o javnoj nabavi, čl. 405. st. 3. (NN 114/22) i Ustav RH, čl. 90. st. 1.",
+   "law_quote": "Žalba koja nije dostavljena sukladno stavku 2. ovoga članka odbacit će se.",
+   "explanation": "Čl. 5 fixes the binding technical format of an appeal by reference to standards that exist only on the EOJN RH website, and čl. 6 st. 2 makes the party 'dužna ... pridržavati se standarda i uputa' published there. EOJN RH is operated outside the ministry and those standards are never published in Narodne novine (Ustav čl. 90 st. 1). Since čl. 405 st. 3 ZJN discards an appeal not delivered in the prescribed way, a content that can be changed by the operator without any act of the minister can decide whether a remedy is admissible. Authorisation (čl. 405 st. 12, formerly st. 6) covers 'oblik i način dostave' and 'druge bitne pitanja', but not subdelegation to the operator. I searched ZJN for provisions on standards or technical conditions of EOJN RH and found nothing on formats or standards of e-Žalba submissions beyond čl. 405.",
+   "defence": "Purely technical formats (file size, data structure) cannot sensibly be frozen in a ministerial rulebook, čl. 405 st. 12 delegates 'oblik i način' to the minister, and in practice a defective upload is normally handled by the system and the Državna komisija under ZUP, not by rejection of the appeal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G42-05",
+  "bylaw": "2018/19/394",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/19/394",
+   "title": "Uredba o javnoj nabavi u području obrane i sigurnosti",
+   "id": "2018/19/394#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 68. st. 2. i 3.",
+   "bylaw_quote": "naručitelj može iz postupka javne nabave isključiti gospodarskog subjekta za kojeg je na temelju bilo kojeg dokaznog sredstva, uključujući i izvore zaštićenih podataka, utvrđeno da je nedovoljno pouzdan da isključi rizike za sigurnost Republike Hrvatske.",
+   "law_provision": "Zakon o javnoj nabavi, čl. 255. st. 8. (NN 120/16)",
+   "law_quote": "Razdoblje isključenja gospodarskog subjekta kod kojeg su ostvarene osnove za isključenje iz članka 254. ovoga Zakona iz postupka javne nabave je dvije godine od dana dotičnog događaja.",
+   "explanation": "The Uredba creates a new ground for excluding an economic operator (unreliability for national security, provable by classified sources) and a four-year exclusion period (st. 3), while the law lists the grounds of exclusion in čl. 251 and 254 and fixes the periods in čl. 255 (2 years for čl. 254). Čl. 45 ZJN lets the Government regulate 'pravila, postupke i način provedbe' of defence procurement; it does not authorise new grounds for loss of the right to take part (Ustav čl. 16, 49) or longer periods. I searched ZJN for sigurnost / pouzdan / isključ and found no ground of this kind, in the text after the 2022 and 2026 amendments. The Directive 2009/81/EZ allows Member States to provide such a ground, but it must be laid down by law, not by decree. The reliance on undisclosed protected sources also leaves the excluded operator little to contest.",
+   "defence": "Čl. 45 ZJN expressly entrusts the Government with the rules and procedures for defence procurement, the decree transposes Directive 2009/81/EZ (čl. 39(2)(e) there allows exclusion for security unreliability), and ZoV čl. 30 st. 2 lets the Government transpose EU acts by decree when no law is needed; a procedure-level power can reasonably include grounds of exclusion.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G42-06",
+  "bylaw": "2018/19/394",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/19/394",
+   "title": "Uredba o javnoj nabavi u području obrane i sigurnosti",
+   "id": "2018/19/394#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 80. st. 4.",
+   "bylaw_quote": "Sklopljeni ugovor ili okvirni sporazum ne smije biti poništen ako bi posljedice njegova poništenja ozbiljno ugrozile postojanje širega obrambenog ili sigurnosnog programa koji je bitan za sigurnosni interes Republike Hrvatske.",
+   "law_provision": "Zakon o javnoj nabavi, čl. 428. st. 1. (NN 120/16)",
+   "law_quote": "Državna komisija dužna je u žalbenom postupku poništiti ugovor o javnoj nabavi ili okvirni sporazum u cijelosti ili djelomično ako je naručitelj sklopio:",
+   "explanation": "ZJN čl. 428 st. 1 obliges the Državna komisija to annul a contract concluded in the listed cases and st. 3-5 allow it to keep one in force only for 'prevladavajući razlozi u vezi s općim interesom' that are weighed case by case. Čl. 80 st. 4 of the Uredba removes the Commission's duty and discretion altogether in a defence-programme case ('ne smije biti poništen'), which cuts the remedy of the appellant. Čl. 399 st. 1 ZJN says the appeal procedure is conducted under 'ovoga Zakona' and ZUP, and čl. 45 delegates only the 'pravila, postupke i način provedbe' of procurement; I found no ZJN provision that allows the decree to restrict the Commission's annulment powers. Ustav čl. 16 and 18-19: a limit on a remedy needs a statute.",
+   "defence": "The EU remedies directive allows Member States to bar annulment where it would seriously endanger a wider defence programme, čl. 78 of the Uredba applies ZJN 'uz odredbe ovog dijela Uredbe', and čl. 80 st. 3 is arguably only a specification of 'opći interes' in ZJN čl. 428 st. 3.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G42-07",
+  "bylaw": "2018/19/394",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/19/394",
+   "title": "Uredba o javnoj nabavi u području obrane i sigurnosti",
+   "id": "2018/19/394#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 82. st. 1. i 2.",
+   "bylaw_quote": "naručitelj će po izvršnosti odluke Državne komisije poništiti dotični postupak javne nabave.",
+   "law_provision": "Zakon o javnoj nabavi, čl. 419. st. 9. (NN 114/22)",
+   "law_quote": "Državna komisija će poništiti postupak javne nabave.",
+   "explanation": "Čl. 82 st. 2 makes the naručitelj annul the procedure after the Commission upholds a late appeal against documentation, while today's čl. 419 st. 7-9 ZJN has the Državna komisija annul the procedure itself ('Državna komisija će poništiti postupak javne nabave'). Moreover st. 1 is triggered by a 'primjerak žalbe ... dostavljen naručitelju' after 15 days, but since the 2022 amendment čl. 405 ZJN no longer requires the appellant to send a copy to the naručitelj (the e-Žalba system notifies the parties), so the trigger no longer exists and the rule overlaps with čl. 419 st. 7. The two regimes now give a different competent body and a different start for the same situation. The quoted čl. 419 wording was checked against NN 114/22.",
+   "defence": "Čl. 82 was written for the original ZJN (copy of appeal to the naručitelj) and čl. 5 st. 5 Uredbe applies ZJN 'ako nije drukčije propisano'; read together, the annulment by the naručitelj can be seen as the execution of the Commission's decision, and the later law prevails by lex posterior without any harm.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

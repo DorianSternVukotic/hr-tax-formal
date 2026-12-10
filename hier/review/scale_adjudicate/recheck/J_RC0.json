@@ -1,0 +1,302 @@
+[
+ {
+  "key": "S10-02",
+  "bylaw": "2017/10/289",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/10/289",
+   "title": "Pravilnik o porezu na dohodak",
+   "id": "2017/10/289#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 12 (second sentence) and st. 13",
+   "bylaw_quote": "Iznos do kojeg se mogu neoporezivo isplatiti ti primici utvrđuju tijela akreditirana u skladu s pravilima Europske komisije u Republici Hrvatskoj putem kojih se isplaćuju ti primici",
+   "law_provision": "Zakon o porezu na dohodak, čl. 9 st. 2 u vezi st. 1 t. 21 i 23 (NN 2016/115/2525)",
+   "law_quote": "Ministar financija pravilnikom propisuje visine neoporezivih iznosa i vrste porezno priznatih troškova",
+   "explanation": "Čl. 9 st. 1 t. 21 and 23 exempt EU mobility and research grants only 'do propisanih iznosa', and čl. 9 st. 2 obliges the minister to prescribe those amounts by pravilnik for points 21 and 23. Instead of doing so, čl. 5 st. 12 leaves the tax-free amount to the accredited agencies paying the grants, and st. 13 to 'posebni propisi prema kojima se programi provode'. This is a subdelegation of a power the law gave to the minister, to bodies and acts not published in NN, so the size of a tax exemption is fixed outside the bylaw.",
+   "defence": "The law itself ties t. 21 to bodies accredited under EU rules and to the EC financial regulation, so the 'propisani iznosi' are those set by EU programme rules; repeating them in a national pravilnik would add nothing and would need constant change.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S10-13",
+  "bylaw": "2023/114/1635",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/114/1635",
+   "title": "Pravilnik o uvjetima i načinu ostvarivanja prava na novčanu potporu za pokriće dijela troškova prijevoza za studente s invaliditetom",
+   "id": "2023/114/1635#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 4-5",
+   "bylaw_quote": "Prijave s nepotpunom dokumentacijom ili prijave koje ne budu podnesene u propisanome roku neće se razmatrati.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 73 st. 1, with čl. 3 st. 1 (NN 2009/47/1065)",
+   "law_quote": "Kad podnesak sadržava kakav nedostatak koji onemogućuje postupanje po podnesku odnosno ako je podnesak nerazumljiv ili nepotpun, službena osoba zaključkom će upozoriti na to stranku i odredit će rok u kojem je stranka dužna otkloniti nedostatak",
+   "explanation": "Deciding whether an individual student 'ostvaruje pravo' under čl. 78 st. 3 ZVOZD is an administrative matter, so ZUP applies, and under ZUP čl. 3 st. 1 only a law may regulate particular procedural questions differently. ZUP čl. 73 st. 1 obliges the official to invite a party whose submission is incomplete to remedy it within a set time. Čl. 6 st. 4-5 of the Pravilnik instead provides that incomplete applications and late supplements will not be considered, without any invitation to cure. A pravilnik cannot derogate from ZUP, and the rule can cost an eligible student the statutory right for a missing document.",
+   "defence": "The subsidy is awarded through a public call with a fixed window of at least 60 days and equal treatment of applicants; one may argue it is a grant procedure rather than an administrative matter, or that complete documentation is a substantive condition of the call rather than a formal defect of the submission.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S13-05",
+  "bylaw": "2022/38/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/38/471",
+   "title": "Pravilnik o kriterijima za odabir kompetencija potrebnih za rad, za odabir pružatelja usluga i za dodjelu vaučera polaznicima formalnog ili neformalnog obrazovanja odraslih",
+   "id": "2022/38/471#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 10",
+   "bylaw_quote": "Korisnik vaučera može biti svaka fizička osoba s navršenih petnaest godina života koja: 1. je izvan sustava redovitog odgoja i obrazovanja 2. je izvan sustava visokog obrazovanja i znanosti ili 3. nije korisnik mirovine prema općem propisu kojim se uređuje mirovinsko osiguranje",
+   "law_provision": "Zakon o obrazovanju odraslih, čl. 17 st. 13 (NN 2021/144/2460)",
+   "law_quote": "Kriterije za odabir kompetencija potrebnih za rad, za odabir pružatelja usluga i za dodjelu vaučera polaznicima formalnog ili neformalnog obrazovanja odraslih propisuju pravilnicima čelnici nadležnih tijela državne uprave koja dodjeljuju vaučere.",
+   "explanation": "The three eligibility conditions are joined by 'ili', so read literally any one of them is enough. A pensioner who is outside regular schooling would qualify, and so would a full-time pupil or student who is not a pensioner. That empties the pensioner exclusion of meaning. The exceptions for certain disability and survivor pensioners added to point 3 by NN 17/23 (čl. 4) only make sense if the conditions are cumulative, yet the amendment left the conjunction unchanged. The law leaves the award criteria entirely to the pravilnik (čl. 17 st. 13), so this text is the only source of the rule on who may receive public money.",
+   "defence": "A purposive reading, supported by the 2023 amendment, shows the conditions are cumulative, and HZZ presumably applies them that way. Vouchers are not an upravna stvar (čl. 17 st. 10), so disputes over eligibility are limited.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S02-06",
+  "bylaw": "2025/64/826",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/64/826",
+   "title": "Uredba o postupcima koji prethode sklapanju pravnih poslova raspolaganja nekretninama u vlasništvu Republike Hrvatske u svrhu prodaje, razvrgnuća suvlasničke zajednice, zamjene, davanja u zakup ili najam te stjecanja nekretnina i drugih stvarnih prava u korist Republike Hrvatske",
+   "id": "2025/64/826#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 44 st. 3 (and st. 4)",
+   "bylaw_quote": "(3) Iznimno od odredbe stavka 2. ovoga članka, ako je iznos zakupnine određen prema djelatnosti niži od iznosa mjesečne zakupnine, odnosno naknade koju pravna osoba s europskog gospodarskog prostora plaća temeljem ranijeg ugovora, iznos mjesečne zakupnine odredit će se kao u ranijem ugovoru.",
+   "law_provision": "Zakon o upravljanju nekretninama i pokretninama u vlasništvu Republike Hrvatske, čl. 18 st. 3 (ELI 2023/155/2361; no amendments found); čl. 40",
+   "law_quote": "sklopit će se novi ugovori o zakupu na rok od 30 godina, i to s pravnim osobama s europskoga gospodarskog prostora prema općem aktu jedinica lokalne samouprave na čijem području se nekretnina nalazi, kojim se propisuje visina zakupnine za poslovne prostore",
+   "explanation": "The law decides itself how rent is set for the new 30-year leases of the čl. 18 properties: according to the local unit's general act on business-premises rent. Čl. 44 st. 3 replaces that rule whenever the local-act rent is lower than the rent under the expired contract, imposing the old (higher) rent as a floor. That is a different rent rule from the statutory one, adopted by a decree whose only basis (čl. 40) is to regulate procedures preceding the conclusion of contracts. St. 4 similarly applies another municipality's criteria where the competent one has none, although the law requires the competent unit to adopt the act (čl. 62 st. 6). The provision directly increases the lessees' financial burden against the statutory formula (Ustav čl. 48, 49).",
+   "defence": "The State as owner may protect the value of its property, and \"prema općem aktu\" could be read as fixing a minimum method rather than an exact amount. St. 4 fills a gap that would otherwise block the statutory duty to conclude the contracts.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S06-10",
+  "bylaw": "2019/62/1224",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/62/1224",
+   "title": "Pravilnik o ortopedskim i drugim pomagalima",
+   "id": "2019/62/1224#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 78 st. 1 podst. 5 and 6, with st. 2 and čl. 9 st. 2",
+   "bylaw_quote": "namjerno uništila preuzeto pomagalo te koja nije prema odredbama ovoga Pravilnika i lista pomagala vratila pomagalo dobiveno na uporabu – osigurane osobe koja Zavodu ne vrati pomagalo u skladu sa člankom 8. ovoga Pravilnika",
+   "law_provision": "n/a (internal contradiction; cf. Pravilnik čl. 9 st. 2)",
+   "law_quote": "",
+   "explanation": "Failure to return an aid received for use appears twice in čl. 78 st. 1: in podstavak 5 ('nije ... vratila pomagalo dobiveno na uporabu') and in podstavak 6 ('ne vrati pomagalo u skladu sa člankom 8.'). Under st. 2 the claim in the podstavak 5 case is at least the full value of the aid with all costs, while podstavak 6 is excluded from that minimum and, under čl. 9 st. 2, the insured person owes 20% of the price of a new aid. The same conduct thus carries two different measures of liability (at least 100% v. 20%), and the bylaw does not say which prevails.",
+   "defence": "Podstavak 5 can be read as covering aids lent outside the čl. 8 return scheme, and podstavak 6 with čl. 9 st. 2 as the special rule for listed aids subject to a return obligation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S27-05",
+  "bylaw": "2025/153/2284",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/153/2284",
+   "title": "Pravilnik o nadzornim izvještajima za pravne osobe ovlaštene za pružanje usluga povezanih s kriptoimovinom",
+   "id": "2025/153/2284#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 8 st. 2 (with čl. 4 st. 2 and čl. 6 st. 1)",
+   "bylaw_quote": "Obrasci za dostavu izvještaja iz članka 4. ovoga Pravilnika, koji čine sastavni dio ovoga Pravilnika, objavljuju se na internetskim stranicama Hanfe te se iz tehničkih razloga ne objavljuju u »Narodnim novinama«.",
+   "law_provision": "Zakon o Hrvatskoj agenciji za nadzor financijskih usluga, čl. 8 st. 3 first sentence (NN ELI 2005/140/2639; 2012/12/333 changed only the second sentence); Ustav čl. 90 st. 2; Zakon o provedbi Uredbe (EU) 2023/1114, čl. 26 st. 2 t. 1 and čl. 58 st. 1 t. 87 (NN ELI 2024/85/1473)",
+   "law_quote": "Opći akti Agencije prije stupanja na snagu objavljuju se u »Narodnim novinama«.",
+   "explanation": "The law tells Hanfa to set the 'sadržaj, oblik, način i rokove' of supervisory reports by pravilnik (čl. 26 st. 2 t. 1). The NN text only names four reports; their whole content and form are in forms that the Pravilnik itself declares an integral part and then expressly does not publish in NN. Delivery must also follow an unpublished 'tehnička uputa Hanfe' (čl. 6 st. 1). The Zakon o Hanfi requires Hanfa's general acts to be published in NN before entry into force, and Ustav čl. 90 st. 2 requires publication 'u skladu sa zakonom'. The gap matters because failing to submit a report 'u roku ili obliku koji propiše Agencija pravilnikom' is a misdemeanour with fines of up to EUR 5 million or 1-5 % of net revenue (čl. 58 st. 1 t. 87).",
+   "defence": "The forms are technical templates (spreadsheets) that are impractical to print in NN, are freely available on Hanfa's website, and the normative core (which reports, for which periods, deadline of one month, electronic delivery) is in the published text; addressees are a small number of licensed professional firms that know where to find them.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S00-02",
+  "bylaw": "2023/124/1717",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/124/1717",
+   "title": "Pravilnik o gospodarenju posebnim kategorijama otpada u sustavu Fonda",
+   "id": "2023/124/1717#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 14 st. 2",
+   "bylaw_quote": "Izuzeća od obveze iz stavka 1. ovog članka određuje i odobrava Fond sukladno određenim kriterijima, a koja je Fond dužan objaviti na svojim mrežnim stranicama.",
+   "law_provision": "Zakon o gospodarenju otpadom, čl. 92 st. 3 (NN 2021/84/1554); vidi i čl. 92 st. 1 t. 7 i st. 6",
+   "law_quote": "Obveza iz stavka 1. ovoga članka jednako obvezuje sve proizvođače proizvoda i njena primjena ne ovisi o porijeklu ili veličini proizvođača proizvoda",
+   "explanation": "Registration in the EPR register (RPPO) and data reporting is a statutory duty of every producer (čl. 92 st. 1 t. 7), which 'jednako obvezuje sve proizvođače' (st. 3). The minister may regulate the scope and manner of performing that duty by pravilnik (st. 6), but the Pravilnik does not set any exemption criteria itself: it lets the Fund 'determine and approve' exemptions according to unspecified criteria published only on the Fund's website. This is a sub-delegation of a normative power the Act gave to the minister, and the resulting criteria are never published in Narodne novine. Since registration data are the basis of the levy (čl. 15 st. 1), the Fund can in effect decide who is outside the levy system.",
+   "defence": "Čl. 92 st. 3 itself forbids disproportionate burdens on small producers, so de minimis exemptions are required by the Act; čl. 92 st. 6 lets the pravilnik regulate the 'opseg obveze'; the Fund is a public body with public authority whose general acts may be published 'na dostupan način' under Ustav čl. 90 st. 2; and the Fund's operational role in the RPPO (čl. 94) makes it the natural body to apply technical criteria.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S06-33",
+  "bylaw": "2023/68/1116",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/68/1116",
+   "title": "Pravilnik o uvjetima i načinu ostvarivanja prava studenata u redovitom statusu na subvencionirano stanovanje",
+   "id": "2023/68/1116#5",
+   "category": "eu",
+   "bylaw_provision": "čl. 22 st. 3",
+   "bylaw_quote": "daju suglasnost pružatelju usluge da njihove osobne podatke i podatke članova kućanstva preuzima iz službenih evidencija tijela državne uprave te daju suglasnost pružatelju usluge da se njihovi osobni podaci čuvaju i mogu objaviti na rang-listama",
+   "law_provision": "Ustav RH čl. 37 st. 1 (NN 2010/85/2422); Regulation (EU) 2016/679, art. 4(11), 6(1)(c) and (e), 6(3), 7(4)",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The bylaw makes 'consent' a condition of applying: students must consent to the provider retrieving their own and their household members' data from official records and to the publication of their names on ranking lists. Consent that is a condition of access to a public benefit is not freely given (GDPR art. 7(4), recital 43), and a student cannot consent on behalf of parents or siblings whose income data are processed. Processing by a public provider must rest on a legal obligation or public task laid down by law (art. 6(1)(c)/(e), 6(3)), and under Ustav čl. 37 st. 1 the conditions for processing without consent must be set by law; ZVOZD čl. 78 says nothing about household data or published rankings.",
+   "defence": "The processing can rest on art. 6(1)(e) GDPR with the pravilnik as the national legal basis (recital 41 does not require an act of parliament), so the 'consent' wording is superfluous but harmless; publishing names and points makes a competitive allocation transparent.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S02-03",
+  "bylaw": "2019/99/1999",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/99/1999",
+   "title": "Pravilnik o obrazovnom programu i ispitima za provjeru znanja i stjecanje kvalifikacija za pružanje informacija o investicijskim proizvodima i uslugama, brokerske poslove i investicijsko savjetovanje",
+   "id": "2019/99/1999#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 13 (added by Pravilnik o izmjenama i dopunama, ELI 2022/79/1158, čl. 4)",
+   "bylaw_quote": "(13) U slučaju da kandidat ne položi ispit pristupivši na 5 ispitnih rokova unutar godine dana, gubi pravo na pristupanje ispitu narednih godinu dana od datuma zadnjeg ispitnog roka kojem je pristupio.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 99 st. 7 (ELI 2018/65/1329; not changed by later amendments); Zakon o Hanfi čl. 15 t. 1 (ELI 2005/140/2639)",
+   "law_quote": "(7) Agencija pravilnikom detaljnije propisuje način provođenja stručnih ispita iz stavka 2. ovoga članka.",
+   "explanation": "The 2022 amendment adds a ground for loss of the right to sit the exam: after five failed sittings within a year, the candidate is barred for the next year. Passing this exam is the qualification needed to do information, brokerage and investment-advice work (ZTK čl. 96–99), so the bar restricts access to an occupation (Ustav čl. 54 st. 1), which under Ustav čl. 16 may be done only by law. The only authorisation cited, ZTK čl. 99 st. 7, lets Hanfa set detailed rules on the \"način provođenja\" (how exams are conducted). Admission conditions and qualifications fall under st. 6 and a separate pravilnik (2018/83/1659), which contains no such bar. Zakon o Hanfi čl. 15 t. 1 allows Hanfa to adopt rules only where a law authorises it, and no law in the cache sets a waiting period.",
+   "defence": "Limiting the number of sittings is an organisational measure that is part of how exams are conducted, protecting the question bank and Hanfa's resources with frequent online sittings. It is temporary, applies equally to all, and still allows five attempts a year.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S14-02",
+  "bylaw": "2025/104/1464",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/104/1464",
+   "title": "Pravilnik o obavljanju djelatnosti u svezi sa zapošljavanjem",
+   "id": "2025/104/1464#3",
+   "category": "remedies",
+   "bylaw_provision": "čl. 15 st. 3",
+   "bylaw_quote": "Žalba na rješenje iz stavaka 1. i 2. ovoga članka ne odgađa izvršenje rješenja.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 112 st. 1 (NN 47/09, eli 2009/47/1065); Zakon o prosvjetnoj inspekciji čl. 33 st. 4 and čl. 34 (NN 61/11, eli 2011/61/1351)",
+   "law_quote": "Žalba odgađa pravne učinke rješenja dok se stranci ne dostavi rješenje o žalbi, ako zakonom nije drukčije propisano.",
+   "explanation": "Only a law may exclude the suspensive effect of an appeal (ZUP čl. 112 st. 1); otherwise the authority may do so case by case with detailed reasons (st. 3). ZTR čl. 92 st. 7 excludes it only for rješenja under čl. 92 st. 3 and 4. Bylaw čl. 15 st. 3 extends non-suspension to the bans of čl. 15 st. 1 (student work contrary to bylaw čl. 4, 9-11, not covered by ZTR čl. 92) and st. 2 (schools acting contrary to bylaw čl. 7-8, which go beyond ZTR čl. 4 st. 5 and čl. 5a). For the prosvjetna inspekcija, ZPI čl. 33 st. 4 keeps the suspensive effect except for the urgent measures listed in čl. 34, which do not include this ban. A bylaw thus narrows a legal remedy (Ustav čl. 18).",
+   "defence": "Partial overlap: a ban for breach of bylaw čl. 8 st. 1 (= ZTR čl. 4 st. 5) or of čl. 7 insofar as it repeats čl. 5a is a rješenje under ZTR čl. 92 st. 4, for which st. 7 already excludes suspension; protection of minors justifies urgency, and inspectors could reach the same result under ZUP čl. 112 st. 3.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-13",
+  "bylaw": "2025/141/2099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/141/2099",
+   "title": "Pravilnik o postupanju s oduzetom i ustupljenom robom",
+   "id": "2025/141/2099#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 24 st. 2 and st. 3",
+   "bylaw_quote": "2. koja na propisan način nije sudjelovala na dražbi (koja je napustila prostor dražbe prije završetka dražbe, koja nije ponudila iznos viši od početne prodajne cijene zbog čega dražba nije uspjela, koja je izjavila prigovor i nije potpisala zapisnik i sl.)",
+   "law_provision": "Zakon o provedbi carinskog zakonodavstva Europske unije, čl. 44 and čl. 48 (NN 2016/40/1045; čl. 48 as replaced by NN 2025/52/672, čl. 8); Ustav čl. 48 and 50",
+   "law_quote": "Ministar financija pravilnikom propisuje način provedbe i postupanja sudionika u postupcima prikupljanja, smještaja, čuvanja i prodaje ustupljene i oduzete robe",
+   "explanation": "The law says nothing about deposits or their forfeiture. Čl. 24 st. 2-3 makes the deposit (10 % of the starting price, čl. 19) state budget revenue not only for a buyer who defaults but also for anyone who did not attend, left early, did not bid above the starting price, or who raised an objection (a right granted by čl. 21 st. 3) and then did not sign the minutes, plus an open-ended 'i sl.' and anyone who in the Committee's assessment 'caused' a disruption (st. 2 t. 4 with čl. 23 st. 1 t. 6). This is a pecuniary sanction depriving participants of property, set without a statutory basis, with open-ended grounds, and penalising the exercise of the objection right. The written-bid procedure (čl. 35 st. 2) forfeits only for a defaulting buyer or a disruptor, which shows the oral-auction grounds are not inherent in the sale.",
+   "defence": "A deposit is a voluntary civil-law security; by attending, bidders accept the advertised conditions (čl. 21 st. 3); forfeiture rules are standard auction terms that form part of the 'način provedbe' of the sale; amounts are modest and serve to prevent collusive or frivolous participation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S21-20",
+  "bylaw": "2022/106/1552",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/106/1552",
+   "title": "Pravilnik o gospodarenju otpadom",
+   "id": "2022/106/1552#6",
+   "category": "internal",
+   "bylaw_provision": "čl. 36 st. 7; čl. 37 st. 6; čl. 29 st. 2",
+   "bylaw_quote": "Kontrola kvalitete i praćenje komunalnog otpada radi osiguranja ispunjenja zahtjeva iz stavka 2. točaka 2. i 3. ovoga članka osigurava se putem:",
+   "law_provision": "Zakon o gospodarenju otpadom, čl. 36 st. 8 (2021/84/1554)",
+   "law_quote": "Pojedinosti financijskog jamstva, uključujući i način određivanja iznosa financijskog jamstva",
+   "explanation": "Čl. 36 st. 7 refers to 'točke 2. i 3.' of st. 2, which has no numbered points, only three indents. Čl. 37 st. 6 refers to 'člankom 11.a stavkom 3. i stavkom 8.' without naming the act (it is Directive 2008/98/EC copied verbatim) and to a reporting format 'u skladu sa stavkom 7. ovoga članka', while st. 7 concerns notice of permit exemptions. Čl. 29 st. 2 referred to 'Odluka iz stavka 2.' (itself) instead of st. 1, which bears on what a landfill guarantee decision must contain (law čl. 36 st. 8); 2024/138/2277 čl. 8 corrected that one, the other two remain.",
+   "defence": "The reporting provisions bind the Ministry, not private parties, and the intended references can be reconstructed from the Directive.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S05-08",
+  "bylaw": "2023/70/1163",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/70/1163",
+   "title": "Uredba o metodologiji za određivanje cijene vodnih usluga",
+   "id": "2023/70/1163#5",
+   "category": "internal",
+   "bylaw_provision": "čl. 40 st. 7",
+   "bylaw_quote": "Pravila iz članaka 28., 29. i 30. ove Uredbe primjenjuju se i na količine komunalnih otpadnih voda u javnoj odvodnji, u skladu s člankom 42. stavkom 4. Zakona.",
+   "law_provision": "Zakon o vodnim uslugama, čl. 42 st. 4 (NN 2019/66/1286)",
+   "law_quote": "Osnovica varijabilnog dijela cijene vodne usluge javne odvodnje i/ili pročišćavanja otpadnih voda",
+   "explanation": "Čl. 40 deals with reading meters and estimating consumption (st. 1-6), and st. 7 is meant to extend those quantity rules to wastewater volumes, which ZVU čl. 42 st. 4 uses as the price base. Instead it points to čl. 28-30, which set tariffs for bulk supply and acceptance of wastewater from another provider and have nothing to do with metering quantities. As written, the bulk-tariff rules would apply to household wastewater volumes, and the metering rules have no express application to wastewater.",
+   "defence": "The intent is evident from context, and ZVU čl. 42 st. 4 already ties wastewater quantity to supplied water quantity.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S00-06",
+  "bylaw": "2023/28/493",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/493",
+   "title": "Pravilnik o provedbi postupaka nabave roba, usluga i radova za postupke obnove",
+   "id": "2023/28/493#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 59 st. 1, 5-6; čl. 56 st. 1",
+   "bylaw_quote": "Žalitelj je obvezan platiti naknadu za pokretanje žalbenog postupka u iznosu od:",
+   "law_provision": "Zakon o obnovi zgrada oštećenih potresom ..., čl. 71 st. 2 (NN 2023/21/350); Ustav čl. 18 i čl. 51 st. 1 (NN 2010/85/2422)",
+   "law_quote": "Ministar će donijeti pravilnik kojim će, u skladu s mjerama antikorupcijske zaštite, urediti pravila o postupku nabave robe, usluga i radova iz stavka 1. ovoga članka radi sklapanja ugovora o nabavi robe, usluga ili radova i pravila žalbenog postupka",
+   "explanation": "The Pravilnik introduces a fee for lodging an appeal to the State Commission (DKOM) of EUR 1,320 or 0.5% of the estimated value up to the EU threshold, paid into the State budget (čl. 59 st. 1, 6), and an appeal without the fee paid in full is rejected as 'neuredna' without a chance to correct (čl. 56 st. 1). The obnova Act gives DKOM jurisdiction and sets the 8-day appeal deadline (čl. 71 st. 3-4) but provides no fee; under ZJN the equivalent fee is fixed by statute. A public levy paid to the budget, which conditions access to the only legal remedy guaranteed by Ustav čl. 18 and the Act, is set here by a ministerial bylaw on a general mandate to regulate 'pravila žalbenog postupka'. The exemption from upravna pristojba (st. 7) is likewise a matter for the law on administrative fees.",
+   "defence": "Čl. 71 st. 2 expressly delegates the 'rules of the appeal procedure', and a fee mirroring the statutory ZJN fee is a normal part of such rules that deters abusive appeals and protects the speed of reconstruction; DKOM is a body of the State whose costs are budget-funded, and the amounts are proportionate and copied from ZJN.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S21-03",
+  "bylaw": "2019/92/1826",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/92/1826",
+   "title": "Pravilnik o načinu, uvjetima i postupku za davanje akreditacije nositeljima zdravstvene djelatnosti",
+   "id": "2019/92/1826#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 4 st. 2 podst. 1-2 and st. 3 podst. 1",
+   "bylaw_quote": "rješenje Ministarstva kojim se utvrđuje da zdravstvena ustanova, odnosno trgovačko društvo ispunjava uvjete u pogledu prostora, radnika i medicinsko-tehničke opreme za obavljanje zdravstvene djelatnosti",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 47 st. 2 (2009/47/1065)",
+   "law_quote": "Službena osoba pribavit će po službenoj dužnosti podatke o činjenicama o kojima službenu evidenciju vodi javnopravno tijelo kod kojeg se vodi postupak, odnosno drugo javnopravno tijelo ili sud.",
+   "explanation": "Accreditation is granted or refused by rješenje of the Ministry (Zakon o kvaliteti zdravstvene zaštite čl. 16 st. 2), so ZUP governs the procedure and only a law may depart from it (ZUP čl. 3 st. 1). The bylaw nonetheless obliges applicants to attach the Ministry's own decision on staffing/premises/equipment and the commercial court's registration decision, i.e. facts held in the official records of the deciding body and a court, which ZUP čl. 47 st. 2 requires the official to obtain ex officio. The one-year deadline for self-assessment runs only from an 'uredni zahtjev' (čl. 6 st. 2), so the extra documents condition the procedure.",
+   "defence": "The list can be read as evidence the applicant may supply for convenience; the documents are easy to obtain and the burden is small; the law (čl. 14) delegates the accreditation procedure to the pravilnik.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

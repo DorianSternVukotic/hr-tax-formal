@@ -1,0 +1,114 @@
+{
+ "calibration_bylaws": 0,
+ "new_bylaws": 64,
+ "not_in_force_per_new_reviewer": {
+  "1996/10/140": "Lapsed: the founded institution no longer exists. Hrvatski zavod za medicinu rada continued from 1 Jan 2009 as Hrvatski zavod za zaštitu zdravlja i sigurnost na",
+  "1997/101/1574": "Lapsed: Hrvatski zavod za toksikologiju (later Hrvatski zavod za toksikologiju i antidoping; Upravno vijeće appointments 2012/130/2775, 2017/44/1014) was taken ",
+  "2017/1/7": "Repealed by 2017/101/2321 (čl. 20, in force from the eighth day after publication, i.e. 2017-10-20). The same act deleted čl. 30.-40. of the Zakon (property tax"
+ },
+ "not_in_force_confirmed": {
+  "2014/114/2182": "repealed",
+  "2021/28/608": "repealed",
+  "1998/75/971": "lapsed",
+  "2004/101/1946": "lapsed",
+  "2013/83/1801": "lapsed",
+  "2013/83/1803": "lapsed",
+  "2020/25/620": "lapsed",
+  "2023/81/1285": "lapsed",
+  "2023/81/1286": "lapsed",
+  "2023/111/1590": "lapsed",
+  "2013/93/2107": "lapsed",
+  "2019/116/2319": "repealed",
+  "2008/94/2964": "lapsed",
+  "2010/80/2301": "lapsed",
+  "2011/6/120": "lapsed",
+  "2011/6/121": "lapsed",
+  "2011/8/189": "lapsed",
+  "2012/49/1167": "repealed",
+  "2010/55/1323": "repealed",
+  "1998/75/968": "lapsed",
+  "1998/75/969": "lapsed",
+  "1998/75/970": "lapsed",
+  "1998/75/972": "lapsed",
+  "1998/75/973": "lapsed",
+  "1998/75/974": "lapsed",
+  "2022/40/497": "lapsed",
+  "2014/107/2077": "lapsed",
+  "2007/80/2515": "repealed",
+  "2013/160/3368": "repealed",
+  "1996/10/140": "lapsed",
+  "1997/101/1574": "lapsed",
+  "2017/1/7": "repealed"
+ },
+ "reference_on_lapsed_bylaws": [],
+ "recall": {},
+ "extra_on_calibration": [],
+ "unmatched_reference": [],
+ "new_bylaws_confirmed": {
+  "high": 48,
+  "medium": 11,
+  "low": 2
+ },
+ "new_bylaws_with_finding": 33,
+ "raw_counts": {
+  "high/argument": 58,
+  "medium/argument": 57,
+  "low/pitanje": 33,
+  "medium/pitanje": 16,
+  "low/argument": 15,
+  "low/sigurno": 12
+ },
+ "adjudicated": {
+  "CONFIRMED": 260,
+  "REJECTED": 307,
+  "UNSURE": 28
+ },
+ "cost": {
+  "old_review": {
+   "agents": 36,
+   "total": 660745308,
+   "output": 3988123,
+   "req:claude-opus-5-5": 3550,
+   "req:<synthetic>": 9
+  },
+  "old_adjudication": {
+   "agents": 42,
+   "total": 409574695,
+   "output": 2984535,
+   "req:claude-opus-5-5": 2548,
+   "req:<synthetic>": 9
+  },
+  "new_review": {
+   "agents": 12,
+   "total": 89245594,
+   "output": 622868,
+   "req:claude-sonnet-5-5": 552
+  },
+  "new_adjudication": {
+   "agents": 12,
+   "total": 130420896,
+   "output": 1023418,
+   "req:claude-opus-5-5": 773
+  }
+ },
+ "per_bylaw": {
+  "new_review": 1394462,
+  "new_adjudication": 2037826,
+  "old_review": 3670807,
+  "old_adjudication": 2275415
+ },
+ "batches": [
+  "G32",
+  "G33",
+  "G34",
+  "G35",
+  "G36",
+  "G37",
+  "G38",
+  "G39",
+  "G40",
+  "G41",
+  "G42",
+  "G43"
+ ]
+}

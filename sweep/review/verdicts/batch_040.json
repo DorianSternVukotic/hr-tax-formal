@@ -1,0 +1,325 @@
+[
+ {
+  "cid": "C87d02598",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »1.000.000,00 kuna« but the published text of Article 268 reads 1.000 000,00 kuna (space instead of a full stop), so the quoted words are not in the article.",
+  "evidence": {
+   "citing_eli": "2025/72/935",
+   "citing_quote": "U članku 268. riječi: »1.000.000,00 kuna« zamjenjuju se riječima: »132.720,00 eura«",
+   "target_eli": "2011/121/2386",
+   "target_quote": "kaznit će se pravna osoba novčanom kaznom do 1.000 000,00 kuna, a odgovorna osoba"
+  }
+ },
+ {
+  "cid": "C13ae6812",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »županijska, gradska odnosno općinska poglavarstva« without the comma before 'odnosno'; Article 61 reads 'gradska, odnosno općinska poglavarstva'.",
+  "evidence": {
+   "citing_eli": "2009/38/836",
+   "citing_quote": "U članku 61. riječi: »županijska, gradska odnosno općinska poglavarstva« zamjenjuju se",
+   "target_eli": "1996/24/428",
+   "target_quote": "Radi sustavnog organiziranja obnove, županijska, gradska, odnosno općinska poglavarstva na područjima obnove"
+  }
+ },
+ {
+  "cid": "C05165452",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes »obrtnika, u sporovima ...« with a comma, but after the 2019 deletion the point reads 'obrtnika; u sporovima' (semicolon), so the quoted words are not in the point as it stood.",
+  "evidence": {
+   "citing_eli": "2022/80/1170",
+   "citing_quote": "U članku 34.b stavku 1. točki 1. riječi: »obrtnika, u sporovima između obrtnika uključujući i sporove",
+   "target_eli": "2011/148/2993",
+   "target_quote": "uključujući i trgovce pojedince; u sporovima između obrtnika uključujući i sporove između trgovaca pojedinaca"
+  }
+ },
+ {
+  "cid": "Ca2ff2f02",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Article 1017.b was published (NN 56/13) with 'od 25.000.00 do 100.000.00 kuna' (full stops instead of commas), so the quoted »25.000,00 do 100.000,00« is not in the text. Our consolidator also located the instruction in 1017.a; the instruction itself targets 1017.b.",
+  "evidence": {
+   "citing_eli": "2019/17/360",
+   "citing_quote": "U dosadašnjem stavku 2. koji postaje stavak 3. riječi: »25.000,00 do 100.000,00« zamjenjuju se riječima: »5.000,00 do 20.000,00«.",
+   "target_eli": "2013/56/1141",
+   "target_quote": "(2) Novčanom kaznom od 25.000.00 do 100.000.00 kuna kaznit će se fizička osoba"
+  }
+ },
+ {
+  "cid": "C5075608e",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction says to put a comma instead of a full stop after »palube«, but in the stavak the words 'prvi časnik palube' are followed by a comma and the full stop is at the end after 'Hrvatske'; the instruction is garbled (probably meant: replace the comma by a full stop and delete the rest).",
+  "evidence": {
+   "citing_eli": "2015/26/540",
+   "citing_quote": "iza riječi: »palube« umjesto točke stavlja se zarez",
+   "target_eli": "2004/181/3142",
+   "target_quote": "prvi časnik palube, odnosno drugi neposredno niži časnik palube koji je državljanin Republike Hrvatske."
+  }
+ },
+ {
+  "cid": "Cb43ae347",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The second quoted phrase »stavcima 1., 2. i 7.« is not in stavak 8: NN 17/20 (and 65/18 before it) printed 'stavcima 1, 2. i 7.' without the full stop after 1.",
+  "evidence": {
+   "citing_eli": "2021/83/1515",
+   "citing_quote": "»stavcima 1., 2. i 7.« zamjenjuju se riječima: »stavcima 1., 2. i 8.«",
+   "target_eli": "2020/17/402",
+   "target_quote": "u skladu sa stavcima 1, 2. i 7. ovoga članka Agencija drži"
+  }
+ },
+ {
+  "cid": "C322d9887",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The quoted words lack the comma that the text has: Article 115(1) reads 'uređaja za loženje, odnosno postrojenja za spaljivanje i suspaljivanje otpada' (base text: 'postrojenja za izgaranje, odnosno ...').",
+  "evidence": {
+   "citing_eli": "2018/12/264",
+   "citing_quote": "U članku 115. stavku 1. riječi: »uređaja za loženje odnosno postrojenja za spaljivanje i suspaljivanje otpada« brišu se.",
+   "target_eli": "2013/80/1659",
+   "target_quote": "postrojenja za izgaranje, odnosno postrojenja za spaljivanje i suspaljivanje otpada s tom odlukom"
+  }
+ },
+ {
+  "cid": "C64f3b8ae",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction (art. 252.a st. 2) quotes »5.000,00 do 20.000,00 kuna«, but the published paragraph reads 'od 5.000,00 do 20.000,00 kaznit će se' with no word 'kuna', so the quoted words are not there.",
+  "evidence": {
+   "citing_eli": "2023/114/1611",
+   "citing_quote": "U stavku 2. riječi: »5.000,00 do 20.000,00 kuna« zamjenjuju se riječima: »660,00 do 2650,00 eura«.",
+   "target_eli": "2012/22/572",
+   "target_quote": "Novčanom kaznom u iznosu od 5.000,00 do 20.000,00 kaznit će se za prekršaj iz stavka 1. ovoga članka"
+  }
+ },
+ {
+  "cid": "C6be66ec5",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "Article 10 is printed with stavci (1), (3), (3): the second paragraph is labelled (3) instead of (2).",
+  "evidence": {
+   "citing_eli": "2001/117/1956",
+   "citing_quote": "(3) Imovinu iz stavka 1. ovoga članka osigurava osnivač Zaklade.",
+   "target_eli": "2001/117/1956",
+   "target_quote": "(1) Osnovnu imovinu Zaklade čini iznos od 2.025.000,00 kuna"
+  }
+ },
+ {
+  "cid": "C6a9d883c",
+  "verdict": "artefact",
+  "artefact_cause": "detector: čl. 840.c and 840.č merged",
+  "explanation": "Article 840.c has stavci (1) to (6) and 840.č has its own (1) to (7); the detector merged the two articles (diacritic dropped), so the 'duplicate stavak' is not in the published text."
+ },
+ {
+  "cid": "C49dc7a84",
+  "verdict": "artefact",
+  "artefact_cause": "detector: čl. 840.c and 840.č merged",
+  "explanation": "Article 840.c has stavci (1) to (6) and 840.č has its own (1) to (7); the detector merged the two articles (diacritic dropped), so the 'duplicate stavak' is not in the published text."
+ },
+ {
+  "cid": "C4dace140",
+  "verdict": "artefact",
+  "artefact_cause": "detector: čl. 840.c and 840.č merged",
+  "explanation": "Article 840.c has stavci (1) to (6) and 840.č has its own (1) to (7); the detector merged the two articles (diacritic dropped), so the 'duplicate stavak' is not in the published text."
+ },
+ {
+  "cid": "C37448372",
+  "verdict": "artefact",
+  "artefact_cause": "detector: čl. 840.c and 840.č merged",
+  "explanation": "Article 840.c has stavci (1) to (6) and 840.č has its own (1) to (7); the detector merged the two articles (diacritic dropped), so the 'duplicate stavak' is not in the published text."
+ },
+ {
+  "cid": "C4dab0eb8",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "Article 8 has two paragraphs labelled (1) followed by (2), (3), (4); the second (1) was probably meant to be (2) (or the labels not shifted).",
+  "evidence": {
+   "citing_eli": "2015/78/1494",
+   "citing_quote": "(1) Odobalni radovi dozvoljeni su isključivo u području koje je obuhvaćeno dozvolom.",
+   "target_eli": "2015/78/1494",
+   "target_quote": "(1) Odobalni radovi, u području koje je obuhvaćeno dozvolom, ne mogu započeti"
+  }
+ },
+ {
+  "cid": "Cd4cc621a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavak label (3) rewritten as (4)",
+  "explanation": "Published Article 89 has stavci (1), (2), (3) (rank list) and (4); our consolidation after NN 75/15 relabelled the rank list (3) as (4). The published texts have no duplicate.",
+  "evidence": {
+   "citing_eli": "2013/73/1453",
+   "citing_quote": "(4) Nazivi činova za žene upotrebljavaju se u ženskom rodu.",
+   "target_eli": "2013/73/1453",
+   "target_quote": "(3) Činovi u Oružanim snagama su:"
+  }
+ },
+ {
+  "cid": "Cffde314a",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "In the published NN 19/22 text of Article 150 a stray paragraph '(2) ovoga Zakona, a:' appears inside stavak 1, the points are numbered 1., 2., 2. and a real (2) follows; the structure and labels are garbled.",
+  "evidence": {
+   "citing_eli": "2022/19/203",
+   "citing_quote": "(2) ovoga Zakona, a:",
+   "target_eli": "2022/19/203",
+   "target_quote": "2. kolektivnim interesima i pravima potrošača koji borave u najmanje dvjema državama članicama Unije"
+  }
+ },
+ {
+  "cid": "C44c03373",
+  "verdict": "fault",
+  "fault_type": "unbalanced-paren",
+  "severity": "clerical",
+  "explanation": "Stavak 4 of Article 19 is printed as '4) Osigurane osobe ...' with the opening bracket missing; it is a stavak label, not a duplicate točka (detector mislabelled).",
+  "evidence": {
+   "citing_eli": "2013/80/1666",
+   "citing_quote": "4) Osigurane osobe obvezne su sudjelovati u visini od 0,30% proračunske osnovice za:",
+   "target_eli": "2013/80/1666",
+   "target_quote": "(3) Osigurane osobe obvezne su sudjelovati u troškovima zdravstvene zaštite"
+  }
+ },
+ {
+  "cid": "Cba262a97",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replaced točka a) left old sub-items",
+  "explanation": "NN 126/19 art. 54 replaced točka a) of Article 191(3) in full; our consolidation kept the old sub-items next to the new ones, creating duplicate numbers that are not in the published texts.",
+  "evidence": {
+   "citing_eli": "2019/126/2526",
+   "citing_quote": "U stavku 3. točka a) mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C12b51ddd",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replaced točka a) left old sub-items",
+  "explanation": "NN 126/19 art. 54 replaced točka a) of Article 191(3) in full; our consolidation kept the old sub-items next to the new ones, creating duplicate numbers that are not in the published texts.",
+  "evidence": {
+   "citing_eli": "2019/126/2526",
+   "citing_quote": "U stavku 3. točka a) mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C11becb46",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replaced točka a) left old sub-items",
+  "explanation": "NN 126/19 art. 54 replaced točka a) of Article 191(3) in full; our consolidation kept the old sub-items next to the new ones, creating duplicate numbers that are not in the published texts.",
+  "evidence": {
+   "citing_eli": "2019/126/2526",
+   "citing_quote": "U stavku 3. točka a) mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C5d1f9a85",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replaced točka a) left old sub-items",
+  "explanation": "NN 126/19 art. 54 replaced točka a) of Article 191(3) in full; our consolidation kept the old sub-items next to the new ones, creating duplicate numbers that are not in the published texts.",
+  "evidence": {
+   "citing_eli": "2019/126/2526",
+   "citing_quote": "U stavku 3. točka a) mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "C6430e68e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replaced točka a) left old sub-items",
+  "explanation": "NN 126/19 art. 54 replaced točka a) of Article 191(3) in full; our consolidation kept the old sub-items next to the new ones, creating duplicate numbers that are not in the published texts.",
+  "evidence": {
+   "citing_eli": "2019/126/2526",
+   "citing_quote": "U stavku 3. točka a) mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "Ce6c7e001",
+  "verdict": "artefact",
+  "artefact_cause": "parser: sentence split across paragraphs",
+  "explanation": "The published text has the clause broken after 'točaka' so that '2. – 5. ovoga stavka i' starts a new paragraph; it is a typesetting/line-break split of one sentence, not a duplicate točka.",
+  "evidence": {
+   "citing_eli": "2018/57/1155",
+   "citing_quote": "2. – 5. ovoga stavka i"
+  }
+ },
+ {
+  "cid": "C9e09c0fd",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering of točke not applied",
+  "explanation": "NN 78/15 art. 6 deletes podstavak 22, renumbers 23-25 to 22-24, replaces 26 as 25 and adds a new 26; the instructions are consistent, our consolidation deleted/renumbered wrongly (21 missing, 26 twice).",
+  "evidence": {
+   "citing_eli": "2015/78/1498",
+   "citing_quote": "Dosadašnji podstavci 23., 24. i 25. postaju podstavci 22., 23. i 24."
+  }
+ },
+ {
+  "cid": "Cea84925c",
+  "verdict": "fault",
+  "fault_type": "skipped-label",
+  "severity": "clerical",
+  "explanation": "NN 18/11 art. 2 deletes točka 29 of Article 7 without renumbering, so the definitions run 28, 30, 31 with no 29 until the law was replaced.",
+  "evidence": {
+   "citing_eli": "2011/18/316",
+   "citing_quote": "U članku 7. točka 29. briše se.",
+   "target_eli": "2008/84/2716",
+   "target_quote": "preuzimatelj obveze poslovni je subjekt koji preuzme obvezu plaćanja doprinosa"
+  }
+ },
+ {
+  "cid": "C408f438b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering/insert misordered",
+  "explanation": "NN 54/13 art. 19 renumbers točke consistently (new 1, old 1-2 to 2-3, old 3-6 to 4-7, old 7 to 8, new 9, old 8 to 10); our consolidation mis-labelled and misordered the points.",
+  "evidence": {
+   "citing_eli": "2013/54/1087",
+   "citing_quote": "Dosadašnje točke 3., 4., 5. i 6. postaju točke 4., 5., 6. i 7."
+  }
+ },
+ {
+  "cid": "C53fd62a5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering/insert misordered",
+  "explanation": "Same as the other NN 54/13 art. 19 packet: the amendment is internally consistent (new točka 9 inserted after the old 7 which becomes 8); the gap and disorder come from our consolidation.",
+  "evidence": {
+   "citing_eli": "2013/54/1087",
+   "citing_quote": "Iza dosadašnje točke 7. koja postaje točka 8. dodaje se točka 9. koja glasi:"
+  }
+ },
+ {
+  "cid": "Cce7e356d",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested sub-points flattened",
+  "explanation": "Article 3 has definitions numbered 1) to 16) with sub-points 1., 2., ... under some of them; the detector read the sub-point numbers as a point sequence (2 then 10), so there is no skipped label."
+ },
+ {
+  "cid": "Cb6f0a945",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replacement of several točke dropped others",
+  "explanation": "NN 115/18 art. 91 replaces only točke 2., 6. and 7. of Article 123; our consolidation dropped točke 3-5, which are in the published text.",
+  "evidence": {
+   "citing_eli": "2018/115/2239",
+   "citing_quote": "U članku 123. točke 2., 6. i 7. mijenjaju se i glase:",
+   "target_eli": "2014/22/399",
+   "target_quote": "3. u oglašavanju Društva koristiti se isključivo promidžbenim sadržajem koji odobri Društvo"
+  }
+ },
+ {
+  "cid": "Cdef29c4c",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted točke misplaced",
+  "explanation": "NN 52/25 art. 22 inserts točke 86 and 87 after 85 and renumbers old 85-91 to 88-94, which is consistent; our consolidation put 88 before 86 and 87.",
+  "evidence": {
+   "citing_eli": "2025/52/671",
+   "citing_quote": "Iza točke 85. dodaju se nove točke 86. i 87. koje glase:"
+  }
+ }
+]

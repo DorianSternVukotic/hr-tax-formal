@@ -1,0 +1,270 @@
+[
+ {
+  "cid": "C9b875b9e",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "NN 36/1995 deletes from čl. 20 alineja 2 the words 'i obiteljima zatočenih ili nestalih hrvatskih branitelja', but the base text (NN 2/1994) reads 'i obiteljima zatočenih i nestalih hrvatskih branitelja' ('i', not 'ili'); the deletion cannot be applied as worded. The same 1995 article inserts 'zatočenih ili nestalih' into alineja 1, so the drafter evidently copied that wording.",
+  "evidence": {
+   "citing_eli": "1995/36/725",
+   "citing_quote": "riječi: \"i obiteljima zatočenih ili nestalih hrvatskih branitelja\" brišu se",
+   "target_eli": "1994/2/11",
+   "target_quote": "zatočenih i nestalih hrvatskih branitelja: u roku od 3 godine"
+  },
+  "no_cert": "base text is hard-wrapped across blocks, so a paragraph-level absence claim would be vacuous",
+  "adjudicated": "main session; reviewer verdict (artefact: OCR line breaks) overridden: the published words differ ('i' vs 'ili')"
+ },
+ {
+  "cid": "C4c70911a",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "The base text of čl. 10 (NN 117/2001) labels its stavci (1), (3), (3): label (2) is skipped and (3) repeated. NN 45/2009 corrected it ('U stavku 2. broj stavka (3) zamjenjuje se brojem (2).'), so the fault stood from 2002 to 2009.",
+  "cert_override": {
+   "type": "dup_label",
+   "act": "nacionalnoj-zakladi-za-znanost-visoko-skolstvo-i-tehnologijs-2001",
+   "date": "2002-01-01",
+   "art": "10"
+  },
+  "period": "2002-01-01 – 2009-04-18",
+  "live": false,
+  "adjudicated": "main session; reviewer verdict kept (fault), certificate changed from unappliable to duplicate label"
+ },
+ {
+  "cid": "C5c1cbcba",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The NN ELI metadata (eli:amends) lists a Uredba amending the Uredba o visini trošarine na energente i električnu energiju as amending the law, which it does not: the act amends only the instrument it names.",
+  "adjudicated": "main session; reviewer called it an artefact while another reviewer judged the identical situation a metadata fault; resolved as a fault of the NN register (ELI metadata), consistently"
+ },
+ {
+  "cid": "C70e07270",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The NN ELI metadata (eli:amends) lists a Uredba amending the Uredba o visini trošarine na energente i električnu energiju as amending the law, which it does not: the act amends only the instrument it names.",
+  "adjudicated": "main session; reviewer called it an artefact while another reviewer judged the identical situation a metadata fault; resolved as a fault of the NN register (ELI metadata), consistently"
+ },
+ {
+  "cid": "C79b7fefa",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The NN ELI metadata (eli:amends) lists an Odluka amending the Odluka o minimalnim financijskim standardima … za zdravstvene ustanove u 2026. as amending the law, which it does not: the act amends only the instrument it names.",
+  "adjudicated": "main session; reviewer called it an artefact while another reviewer judged the identical situation a metadata fault; resolved as a fault of the NN register (ELI metadata), consistently"
+ },
+ {
+  "cid": "C911279a8",
+  "verdict": "fault",
+  "fault_type": "metadata",
+  "severity": "clerical",
+  "explanation": "The NN ELI metadata (eli:amends) lists a Pravilnik amending the Pravilnik o žigu as amending the law, which it does not: the act amends only the instrument it names.",
+  "adjudicated": "main session; reviewer called it an artefact while another reviewer judged the identical situation a metadata fault; resolved as a fault of the NN register (ELI metadata), consistently"
+ },
+ {
+  "cid": "C11b31f0b",
+  "verdict": "unclear",
+  "artefact_cause": "convention: point deleted without renumbering",
+  "explanation": "The amending act deletes a point ('Točka N. briše se.') and leaves the following points unrenumbered, so the list has a gap. A gap is not a contradiction, and leaving numbers unchanged keeps existing references valid; whether it breaches the drafting rules was not checked, so it is not counted as a fault.",
+  "adjudicated": "main session; reviewer verdict (fault, skipped-label) downgraded for consistency: deletion without renumbering may be deliberate"
+ },
+ {
+  "cid": "Cffab5bce",
+  "verdict": "unclear",
+  "artefact_cause": "convention: point deleted without renumbering",
+  "explanation": "The amending act deletes a point ('Točka N. briše se.') and leaves the following points unrenumbered, so the list has a gap. A gap is not a contradiction, and leaving numbers unchanged keeps existing references valid; whether it breaches the drafting rules was not checked, so it is not counted as a fault.",
+  "adjudicated": "main session; reviewer verdict (fault, skipped-label) downgraded for consistency: deletion without renumbering may be deliberate"
+ },
+ {
+  "cid": "Cea84925c",
+  "verdict": "unclear",
+  "artefact_cause": "convention: point deleted without renumbering",
+  "explanation": "The amending act deletes a point ('Točka N. briše se.') and leaves the following points unrenumbered, so the list has a gap. A gap is not a contradiction, and leaving numbers unchanged keeps existing references valid; whether it breaches the drafting rules was not checked, so it is not counted as a fault.",
+  "adjudicated": "main session; reviewer verdict (fault, skipped-label) downgraded for consistency: deletion without renumbering may be deliberate"
+ },
+ {
+  "cid": "Ca9291b5f",
+  "verdict": "unclear",
+  "artefact_cause": "convention: point deleted without renumbering",
+  "explanation": "The amending act deletes a point ('Točka N. briše se.') and leaves the following points unrenumbered, so the list has a gap. A gap is not a contradiction, and leaving numbers unchanged keeps existing references valid; whether it breaches the drafting rules was not checked, so it is not counted as a fault.",
+  "adjudicated": "main session; reviewer verdict (fault, skipped-label) downgraded for consistency: deletion without renumbering may be deliberate"
+ },
+ {
+  "cid": "C17550c57",
+  "verdict": "artefact",
+  "artefact_cause": "constitutional court: citing article annulled (U-I-642/2009, NN 76/09)",
+  "explanation": "Članak 59. of the Zakon o trgovini, which carries the reference to članak 58., was itself annulled by the Ustavni sud on 19 June 2009 (U-I-642/2009 i dr., NN 76/09, point I: 'ukidaju se članak 58. stavci 1.–5., članak 59., članak 60. …'). The citing text has not been in force since then; our consolidation does not apply Court decisions.",
+  "adjudicated": "main session; reviewer verdict (fault, dangling-after-amendment) overridden after reading the Court decision"
+ },
+ {
+  "cid": "Ce43365d5",
+  "verdict": "artefact",
+  "artefact_cause": "constitutional court: citing article annulled (U-I-642/2009, NN 76/09)",
+  "explanation": "Članak 59. of the Zakon o trgovini, which carries the reference to članak 58., was itself annulled by the Ustavni sud on 19 June 2009 (U-I-642/2009 i dr., NN 76/09, point I: 'ukidaju se članak 58. stavci 1.–5., članak 59., članak 60. …'). The citing text has not been in force since then; our consolidation does not apply Court decisions.",
+  "adjudicated": "main session; reviewer verdict (fault, dangling-after-amendment) overridden after reading the Court decision"
+ },
+ {
+  "cid": "Cb9a99544",
+  "verdict": "artefact",
+  "artefact_cause": "constitutional court: citing article annulled (U-I-642/2009, NN 76/09)",
+  "explanation": "Članak 60. of the Zakon o trgovini, which carries the reference to članak 58., was itself annulled by the Ustavni sud on 19 June 2009 (U-I-642/2009 i dr., NN 76/09, point I: 'ukidaju se članak 58. stavci 1.–5., članak 59., članak 60. …'). The citing text has not been in force since then; our consolidation does not apply Court decisions.",
+  "adjudicated": "main session; reviewer verdict (fault, dangling-after-amendment) overridden after reading the Court decision"
+ },
+ {
+  "cid": "Ca884d961",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: correction (ispravak) not applied",
+  "explanation": "NN 57/91 (Ispravak Zakona o carinskoj službi) changed čl. 15 st. 4 from 'Republički savjet' to 'Republičko vijeće', so the 1993 instruction quoting 'Republičko vijeće za prekršaje' matches the corrected text. Our consolidation does not apply ispravci.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading the published ispravak"
+ },
+ {
+  "cid": "C239b1111",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: correction (ispravak) not applied",
+  "explanation": "NN 117/97 (Ispravak Zakona o stambenoj štednji i državnom poticanju stambene štednje) corrected čl. 27 st. 1 t. 3 to read 'članka 16. stavka 3.'; the reference is right in the corrected text. Our consolidation does not apply ispravci.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading the published ispravak"
+ },
+ {
+  "cid": "C6bf9f1ae",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: correction (ispravak) not applied",
+  "explanation": "NN 96/18 (Ispravak Zakona o izmjenama i dopunama Zakona o zaštiti na radu) corrected the citation in čl. 33 st. 7 from '71/04.' to '71/14.'. Our consolidation does not apply ispravci.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading the published ispravak"
+ },
+ {
+  "cid": "Ca078d1e8",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: partial repeal by another law not applied",
+  "explanation": "NN 155/23 (Zakon o plaćama u državnoj službi i javnim službama) čl. 52 st. 1 t. 4 ended 'članak 19. stavak 6. Zakona o Poreznoj upravi' on 1 March 2024, so NN 152/24 filled an empty slot with new stavci 6-8; there is only one stavak (6). Our consolidation applies only the acts of a law's own family. Found by the independent cross-check and confirmed by sweep/partial_repeal_check.py.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading NN 155/23 čl. 52"
+ },
+ {
+  "cid": "Cecda6c38",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: article-range deletion not applied",
+  "explanation": "NN 134/09 čl. 13 ('Članak 22.a, članak 24. i članci od 26. do 31.b, i naslovi iznad njih brišu se.'), in force 17 Nov 2009, deleted čl. 31.a. The consolidator logged the instruction as unparsed and kept čl. 31.a, so when NN 94/13 deleted čl. 6 the citing article no longer existed. Found by the zakon.hr cross-check (zakon.hr prints čl. 31.a as 'Brisan.') and confirmed against NN 134/09; sweep/range_delete_check.py.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading NN 134/09 čl. 13"
+ },
+ {
+  "cid": "C7ee90753",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: article-range deletion not applied",
+  "explanation": "NN 134/09 čl. 14 ('Članci od 61. do 69., naslovi iznad njih i naslov pododjeljka brišu se.'), in force 17 Nov 2009, deleted čl. 69. The consolidator logged the instruction as unparsed and kept čl. 69, so its reference to čl. 20-22 (deleted by NN 94/13) cites from a dead article. Found by sweep/range_delete_check.py after the zakon.hr cross-check of the same law.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading NN 134/09 čl. 14"
+ },
+ {
+  "cid": "C2aacac61",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: base is a pročišćeni tekst whose numbering later amendments do not follow",
+  "explanation": "Our base for this law is the pročišćeni tekst NN 86/92, which renumbered the articles. Every later amendment (NN 58/93 to 98/19) cites the law as 33/92, 77/92 ... without 86/92 and uses the original numbering: NN 82/01 amends 'članak 55. ... utvrđuju zajedno', which is our čl. 57, and its 'Članak 54. briše se' deletes the original čl. 54 (our čl. 56). In the original numbering the citing article (čl. 55) cites čl. 52 and 53, both in force; zakon.hr, which follows NN 33/92, shows exactly that. Found by the zakon.hr cross-check; sweep/pt_numbering_check.py.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading NN 33/92, 86/92 and 82/01"
+ },
+ {
+  "cid": "C77f7cb3d",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: base is a pročišćeni tekst whose numbering later amendments do not follow",
+  "explanation": "The words 'članka 8. stavka 1. do 4.' are in the pročišćeni tekst NN 86/92 (čl. 74 st. 3) only. The law itself, NN 33/92 (čl. 72 st. 3 in the original numbering that all later amendments use), reads 'članka 8., stavka 1., točke 1. do 4.', which is correct. The omission is a slip of the 1992 consolidated text (or of its later web transcription), not a fault of the law. Found by the zakon.hr cross-check.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading NN 33/92 and 86/92"
+ },
+ {
+  "cid": "Cc33fa70e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: penal article lapsed on euro day kept in the version",
+  "explanation": "Čl. 167 is one of the kuna-era penal articles that čl. 186 ends: 'Na dan uvođenja eura kao službene valute u Republici Hrvatskoj prestaju važiti članci 165. do 168. ovoga Zakona.' It lapsed on 1 January 2023. The live euro twin is čl. 171, whose points 25–29 resting on čl. 57 NN 45/26 čl. 30 deleted together with čl. 57 ('Točke 25. do 29. brišu se.'). The consolidator does not apply such self-repealing clauses of the base law. Found while verifying the news write-up.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading čl. 186 and NN 45/26"
+ },
+ {
+  "cid": "C0ed04556",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: penal article lapsed on euro day kept in the version",
+  "explanation": "As Cc33fa70e: čl. 167 lapsed on 1 January 2023 under čl. 186; the live čl. 171 was cleaned by NN 45/26 čl. 30.",
+  "adjudicated": "main session; reviewer verdict (fault) overridden after reading čl. 186 and NN 45/26"
+ },
+ {
+  "cid": "C6d185043",
+  "verdict": "fault",
+  "explanation": "Art. 210(5) reimburses another state's costs 'iz članka 209. stavka 5. točke 1. te točaka 4. do 7.', but art. 209(5) lists no costs at all: it lists six grounds for refusing a request for transit assistance. No list of assistance costs in the law fits, so the reimbursement rule cannot be applied as written (it concerns only accounting between states). In the text since NN 133/20.",
+  "adjudicated": "main session; reviewer's diagnosis (off-by-one, 'točaka 4. do 6.') corrected after reading čl. 209"
+ },
+ {
+  "cid": "C1cd1a3bd",
+  "verdict": "fault",
+  "explanation": "Čl. 478 st. 1 t. 5 (a procedural list, not a transitional rule) cites 'članku 98. stavku 3.'; NN 156/2023 deleted čl. 98 st. 2 and renumbered st. 3 as st. 2, so the court-approval rule is now st. 2. The point also cites čl. 101 st. 1 and names the matter in words, so the court's jurisdiction is not in doubt.",
+  "adjudicated": "main session; reviewer's label (transitional point) corrected after reading čl. 478"
+ },
+ {
+  "cid": "Ce1b0a23a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: corpus built from the 2011 pročišćeni tekst (NN 121/11), which omits čl. 38 st. 3–4; the paragraph exists in NN 152/08 and was never deleted",
+  "adjudicated": "main session; verification agent read NN 152/08, 76/09, 121/11, 143/12 and 145/13"
+ },
+ {
+  "cid": "Ce802ab2b",
+  "verdict": "artefact",
+  "artefact_cause": "parsing: točke 14–17 added by NN 80/13 were missed (opening quote printed as a plain \")",
+  "adjudicated": "main session; verification agent read NN 80/13 čl. 33"
+ },
+ {
+  "cid": "Cb664bbf0",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: NN 114/11 rewrote the renumbered podstavak 8 (formerly 7); our consolidation changed the wrong indent, and the 2009 Constitutional Court decision (NN 76/09) was not applied",
+  "adjudicated": "main session; verification agent read NN 76/09, 114/11 and 68/13"
+ },
+ {
+  "cid": "Ca9a9d44e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: NN 114/11 rewrote the renumbered podstavak 8 (formerly 9); our consolidation changed the wrong indent",
+  "adjudicated": "main session; verification agent read NN 76/09, 114/11 and 68/13"
+ },
+ {
+  "cid": "C56cf989d",
+  "period": "2013-07-01 – today",
+  "adjudicated": "main session; start date corrected: čl. 74.a (NN 117/08) took effect on EU accession"
+ },
+ {
+  "cid": "C9a53c3f9",
+  "period": "2020-01-01 – today",
+  "adjudicated": "main session; start date corrected: NN 39/19 čl. 25 took effect on 1.1.2020"
+ },
+ {
+  "cid": "C22eaaabe",
+  "period": "2023-02-13 – today",
+  "adjudicated": "main session; start date corrected from NN 144/21's entry-into-force clause"
+ },
+ {
+  "cid": "Ce3b4f9ae",
+  "period": "2017-01-01 – 2023-07-01",
+  "adjudicated": "main session; end date corrected: the stale reference stood until NN 71/23; NN 16/19 changed only čl. 4"
+ },
+ {
+  "cid": "C274aa1df",
+  "period": "2017-01-01 – 2023-07-01",
+  "adjudicated": "main session; end date corrected: the stale reference stood until NN 71/23; NN 16/19 changed only čl. 4"
+ },
+ {
+  "cid": "Ccc2cc49f",
+  "period": "2019-04-01",
+  "adjudicated": "main session; start date corrected: the merged citation is in the original text (in force 1.4.2019)"
+ },
+ {
+  "cid": "C4674de4e",
+  "period": "2019-04-01",
+  "adjudicated": "main session; start date corrected: the merged citation is in the original text (in force 1.4.2019)"
+ },
+ {
+  "cid": "C0f631fe2",
+  "period": "2023-01-01 – today",
+  "adjudicated": "main session; start date corrected: NN 151/22 čl. 18 took effect on 1.1.2023"
+ },
+ {
+  "cid": "C3366ca5b",
+  "period": "2017-09-01 – today",
+  "adjudicated": "main session; start date corrected: the deletion of čl. 208 took effect on 1.9.2017"
+ },
+ {
+  "cid": "C8fb2409f",
+  "period": "2018-11-17 – today",
+  "adjudicated": "main session; start date corrected: the wrong reference stands since the 2018 law; the 2026 date came from renumbering"
+ }
+]

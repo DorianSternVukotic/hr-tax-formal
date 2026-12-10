@@ -1,0 +1,296 @@
+[
+ {
+  "cid": "C0c2049be",
+  "verdict": "artefact",
+  "artefact_cause": "scope: reference to EU regulation",
+  "explanation": "'stavka 2.' and 'stavkom 3. istog članka' refer to articles of Uredba (EU) 2016/1011, not to article 5 of the Act."
+ },
+ {
+  "cid": "Cc9d00dc7",
+  "verdict": "artefact",
+  "artefact_cause": "scope: reference to EU regulation",
+  "explanation": "'članak 10. stavak 4. podstavak 1.' is expressly a provision of Uredba (EU) 2017/852, not of the Act."
+ },
+ {
+  "cid": "C053a76af",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article number printed 'l3' (OCR)",
+  "explanation": "Article 13 exists in the published text but its heading is transcribed as 'Članak l3.' (letter l for digit 1), so the detector missed it.",
+  "evidence": {
+   "citing_eli": "1993/96/1879",
+   "citing_quote": "Nužnim smještajem u smislu članka 13. ovoga Zakona smatra se prostor za stanovanje",
+   "target_eli": "1993/96/1879",
+   "target_quote": "Osobi kojoj je priznat status prognanika osigurava se:"
+  }
+ },
+ {
+  "cid": "Ce1bb4f63",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "Articles 25.a-25.d were inserted by NN 144/2021 art. 17 (25.a(3) and (4) exist) but our consolidation lacks them.",
+  "evidence": {
+   "citing_eli": "2021/144/2463",
+   "citing_quote": "Iza članka 25. dodaju se članci 25.a, 25.b, 25.c i 25.d s naslovima iznad njih:",
+   "target_eli": "2021/144/2463",
+   "target_quote": "(4) Ovlašteni držatelj trošarinskog skladišta i registrirani pošiljatelj koji posluju kao ovjereni pošiljatelj postupaju u skladu sa stavkom 2. ovoga članka."
+  }
+ },
+ {
+  "cid": "Cef70ab13",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The article cited belongs to the Kazneni zakon ('iz Kaznenog zakona'), not to the ZKP whose own article 353 was deleted."
+ },
+ {
+  "cid": "C1a8ba702",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The offences listed are 'kaznena djela iz Kaznenog zakona'; članak 353. is the Kazneni zakon article, not ZKP article 353."
+ },
+ {
+  "cid": "C7ee90753",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 94/2013 deleted articles 16-22 but left article 69 citing 'članka 19. stavka 3. i 4. te članka 20. do 22.'; the cited articles are now 'Brisan.'.",
+  "evidence": {
+   "citing_eli": "1998/132/1597",
+   "citing_quote": "Na prijevoz stvari na odgovarajući se način primjenjuju odredbe o prijevozu putnika iz članka 19. stavka 3. i 4. te članka 20. do 22. ovoga Zakona.",
+   "target_eli": "2013/94/2128",
+   "target_quote": "Naslovi iznad članaka i članci 16., 17., 18., 19., 20., 21. i 22. brišu se."
+  }
+ },
+ {
+  "cid": "Cecda6c38",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 94/2013 deleted article 6 (and 7-9.i) but article 31.a(5) still refers to 'država iz članka 6. stavka 2. točke a) ovoga Zakona'.",
+  "evidence": {
+   "citing_eli": "2008/63/2127",
+   "citing_quote": "Kada prijevoz u cijelosti obavlja prijevoznik neke od država iz članka 6. stavka 2. točke a) ovoga Zakona, granice koje su navedene",
+   "target_eli": "2013/94/2128",
+   "target_quote": "Naslovi iznad članaka i članci 6., 7., 8., 9., 9.a, 9.b, 9.c, 9.d, 9.e, 9.f, 9.g, 9.h i 9.i brišu se."
+  }
+ },
+ {
+  "cid": "C444966b1",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 151/2022 deleted article 36 (local coordinator) and amended article 26(5) without removing the reference 'lokalnog koordinatora iz članka 36.'.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "Jedinica lokalne samouprave izvješćuje putem lokalnog koordinatora iz članka 36. ovoga Zakona polugodišnje i godišnje",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Naslov iznad članka 36. i članak 36. brišu se."
+  }
+ },
+ {
+  "cid": "Ca262fca7",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 52/2021 art. 18 deleted articles 25 and 26 but article 27(1) kept 'članaka 24. do 26.' until corrected by NN 27/2024; from 2021-09-01 it cited a deleted article.",
+  "evidence": {
+   "citing_eli": "2017/117/2703",
+   "citing_quote": "Pri utvrđivanju i izricanju upravno-kaznene mjere, u smislu članaka 24. do 26. ovoga Zakona, Agencija uzima u obzir",
+   "target_eli": "2021/52/1052",
+   "target_quote": "Naslovi iznad članaka i članci 25. i 26. brišu se."
+  }
+ },
+ {
+  "cid": "C5ec3e89a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction for another act misapplied",
+  "explanation": "NN 153/2013 art. 5 deletes articles 8 and 9 of the amending act NN 55/13, not of the base Act; article 9 of the Act exists (amended by NN 14/2021) and has the cited stavak 3.",
+  "evidence": {
+   "citing_eli": "2013/153/3225",
+   "citing_quote": "U Zakonu o izmjenama i dopunama Zakona o zaštiti od buke (»Narodne novine«, br. 55/13.) članci 8. i 9. brišu se.",
+   "target_eli": "2009/30/648",
+   "target_quote": "Zahvate i djelatnosti za koje je potrebno sudjelovati u postupku iz stavka 1. ovoga članka"
+  }
+ },
+ {
+  "cid": "Ce2d527c0",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction for another act misapplied",
+  "explanation": "Same cause: the deletion of 'članci 8. i 9.' in NN 153/2013 concerns NN 55/13, so article 9 of the Act still exists and has stavak 2.",
+  "evidence": {
+   "citing_eli": "2013/153/3225",
+   "citing_quote": "U Zakonu o izmjenama i dopunama Zakona o zaštiti od buke (»Narodne novine«, br. 55/13.) članci 8. i 9. brišu se.",
+   "target_eli": "2009/30/648",
+   "target_quote": "Ako za obavljanje djelatnosti nije potrebna građevina, odnosno da se obavlja u građevini"
+  }
+ },
+ {
+  "cid": "C3879528c",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction misapplied to wrong point",
+  "explanation": "The published text of NN 115/2018 reads 'članka 264. stavka 1. točke 2.', which exists; the 'stavka 2.' in our version comes from a mis-targeted renumbering in NN 13/2026.",
+  "evidence": {
+   "citing_eli": "2018/115/2238",
+   "citing_quote": "ne zatraži odobrenje Agencije na izbor novog depozitara, u roku iz članka 264. stavka 1. točke 2. ovoga Zakona",
+   "target_eli": "2014/19/362",
+   "target_quote": "2. odmah izabrati novog depozitara i zatražiti odgovarajuće odobrenje Agencije."
+  }
+ },
+ {
+  "cid": "C50d16154",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction misapplied to wrong point",
+  "explanation": "The published point cites 'člankom 164. stavkom 2.' (after NN 52/2025); the 'stavkom 3.' arises from a widened 'stavkom 2.' to 'stavkom 3.' replacement in NN 13/2026 aimed at another point.",
+  "evidence": {
+   "citing_eli": "2018/115/2238",
+   "citing_quote": "koja nisu obuhvaćena člankom 167. stavkom 2. ovoga članka, protivno odredbama članka 167. stavka 4. ovoga Zakona",
+   "target_eli": "2026/13/117",
+   "target_quote": "U točki 61., koja postaje točka 62., riječi: »stavka 1.« zamjenjuju se riječima: »stavka 2.«, a riječi: »stavkom 2.« zamjenjuju se riječima: »stavkom 3.«."
+  }
+ },
+ {
+  "cid": "C3acd71bc",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: number replacement applied to wrong occurrence",
+  "explanation": "Published 213.c(2) cites 'članku 225. stavku 5.'; NN 70/2017 changes brojka '5.' to '4.' (stavak 4 of article 225), but our consolidator replaced the '5.' inside '225.', yielding '224. stavku 4.'.",
+  "evidence": {
+   "citing_eli": "2017/70/1661",
+   "citing_quote": "U stavku 2. brojka: »5.« zamjenjuje se brojkom: »4.«.",
+   "target_eli": "2013/145/3090",
+   "target_quote": "Pri provođenju dokaznih radnji postupa se sukladno članku 225. stavku 5. ovog Zakona."
+  }
+ },
+ {
+  "cid": "Cf61bc73a",
+  "verdict": "artefact",
+  "artefact_cause": "parser: editorial annotation in consolidated text",
+  "explanation": "The 'stavak 1.' is in a publisher's annotation ('Odredbom članka 206. Zakona o izmjenama ... izmijenjen stavak 1.') about an earlier amending act, not a cross-reference in the Act."
+ },
+ {
+  "cid": "Ce35fe8c8",
+  "verdict": "artefact",
+  "artefact_cause": "detector: range misparsed",
+  "explanation": "The citation is 'članka 520. stavka 4.'; article 520 has stavak 4. The detector attached 'stavka 4.' to the range 'članka 513. do 518.'.",
+  "evidence": {
+   "citing_eli": "2011/152/3144",
+   "citing_quote": "odredbe članka 513. do 518., članka 520. stavka 4., članka 521. stavka 2. i 3., članka 522. stavka 2. i stavka 5. do 7.",
+   "target_eli": "2011/152/3144",
+   "target_quote": "(4) Ako je omjer zamjene dionica pripojenog društva za dionice društva"
+  }
+ },
+ {
+  "cid": "C12de6057",
+  "verdict": "artefact",
+  "artefact_cause": "detector: 'istoga članka' not resolved",
+  "explanation": "'stavka 2., odnosno stavka 3. istoga članka' refers to article 222, which has stavci 2 and 3; not to article 630.",
+  "evidence": {
+   "citing_eli": "2011/152/3144",
+   "citing_quote": "(2) Društvo unosi u rezerve kapitala:",
+   "target_eli": "2011/152/3144",
+   "target_quote": "(3) Zakonske rezerve i rezerve kapitala koje ne prelaze iznos"
+  }
+ },
+ {
+  "cid": "Cb092138f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: 'istoga članka' not resolved",
+  "explanation": "'sa stavkom 5. istoga članka' refers to članak 284., which has stavak 5; not to article 700.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "vodeći se načelima zaštite javnog interesa i stabilnosti tržišta kapitala u skladu sa stavkom 5. istoga članka"
+  }
+ },
+ {
+  "cid": "C77f7cb3d",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Article 74 cites 'članka 8. stavka 1. do 4.', but article 8 has three stavci and the numbered items 1-5 are točke of stavak 1; 'točke 1. do 4.' was presumably meant.",
+  "evidence": {
+   "citing_eli": "1992/86/2229",
+   "citing_quote": "pod okolnostima iz članka 8. stavka 1. do 4. ovoga Zakona u vremenu od 30. svibnja 1990.",
+   "target_eli": "1992/86/2229",
+   "target_quote": "4. u svezi s diverzantskim, odnosno terorističkim akcijama kojima se ugrožava sigurnost ili ustavni poredak Republike Hrvatske;"
+  }
+ },
+ {
+  "cid": "C553adfb4",
+  "verdict": "artefact",
+  "artefact_cause": "historical citation of earlier law",
+  "explanation": "Transitional provision citing the earlier Act with its issues as they stood; no error (successor id is a catalogue artefact)."
+ },
+ {
+  "cid": "Ccc2cc49f",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "The list cites 'Zakon o tržištu plina' as NN 28/13, 14/14, 16/17 and 18/18, conflating the old Act with the new Zakon o tržištu plina (NN 18/18), which repealed it.",
+  "evidence": {
+   "citing_eli": "2018/115/2243",
+   "citing_quote": "– Zakona o tržištu plina (»Narodne novine«, br. 28/13., 14/14., 16/17. i 18/18.)",
+   "target_eli": "2018/18/372",
+   "target_quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o tržištu plina (»Narodne novine«, br. 28/13., 14/14. i 16/17.)."
+  }
+ },
+ {
+  "cid": "C4674de4e",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "The list cites NN 94/13, 14/14 and 52/18 as one law, but NN 52/18 is a new Zakon o istraživanju i eksploataciji ugljikovodika that repealed the 2013 Act.",
+  "evidence": {
+   "citing_eli": "2018/115/2243",
+   "citing_quote": "– Zakona o istraživanju i eksploataciji ugljikovodika (»Narodne novine«, br. 94/13., 14/14. i 52/18.)",
+   "target_eli": "2018/52/1024",
+   "target_quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o istraživanju i eksploataciji ugljikovodika (»Narodne novine«, br. 94/13. i 14/14.)."
+  }
+ },
+ {
+  "cid": "C47a0e622",
+  "verdict": "artefact",
+  "artefact_cause": "historical citation of earlier law",
+  "explanation": "Transitional provision citing earlier laws by their gazette issues; consolidated-text issue (86/92) is a catalogue artefact, not a drafting error."
+ },
+ {
+  "cid": "C006bdd4c",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: pročišćeni tekst of same law",
+  "explanation": "Citation of the single Zakon o osiguranju including its pročišćeni tekst (46/97); no error."
+ },
+ {
+  "cid": "Ce4b252db",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "NN 112/2018 inserted '125/11.' into the citation of the 1997 Kazneni zakon, but NN 125/11 is the new Kazneni zakon, a different act; the old KZ's issues end with 57/11 and 143/12.",
+  "evidence": {
+   "citing_eli": "2018/112/2170",
+   "citing_quote": "152/08., 57/11., 125/11. i 143/12.), i to:",
+   "target_eli": "2011/125/2498",
+   "target_quote": "Proglašavam Kazneni zakon, koji je Hrvatski sabor donio na sjednici 21. listopada 2011. godine."
+  }
+ },
+ {
+  "cid": "C295482c2",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: pročišćeni tekst of same law",
+  "explanation": "Citation includes pročišćeni tekst issues of the same Ustavni zakon; no error."
+ },
+ {
+  "cid": "C2fe3dea5",
+  "verdict": "artefact",
+  "artefact_cause": "historical citation of earlier law",
+  "explanation": "Transitional reference to the Act's earlier issues; no error."
+ },
+ {
+  "cid": "Ca9636d29",
+  "verdict": "artefact",
+  "artefact_cause": "historical citation of repealed law",
+  "explanation": "The Act deliberately lists offences under former laws (Zakon o kaznenim djelima protiv tržišta kapitala, NN 152/08); not a stale reference."
+ },
+ {
+  "cid": "Ca849fb1f",
+  "verdict": "artefact",
+  "artefact_cause": "historical date reference",
+  "explanation": "Refers to the state on the date the 2010 Act entered into force; historical reference is correct."
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "key": "S07-00",
+  "bylaw": "2023/28/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/471",
+   "title": "Uredba o korištenju obnovljivih izvora energije i visokoučinkovitih kogeneracija",
+   "id": "2023/28/471#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 4 (with čl. 6-8 generally)",
+   "bylaw_quote": "Goriva iz biomase ispunjavaju kriterije održivosti i uštede emisija stakleničkih plinova navedene u stavcima 6. do 13. ovoga članka ako se upotrebljavaju u postrojenjima za proizvodnju električne energije, grijanja i hlađenja ili goriva s ukupnom ulaznom toplinskom snagom jednakom 20 MW ili višom",
+   "law_provision": "Zakon o obnovljivim izvorima energije i visokoučinkovitoj kogeneraciji, čl. 28.a st. 5 (NN 2025/78/1017, čl. 8; in force 17.5.2025) and čl. 19 of that act (duty to align the Uredba within six months)",
+   "law_quote": "Goriva iz biomase ispunjavaju kriterije održivosti i uštede emisija stakleničkih plinova, navedene u stavcima 7. do 14. ovoga članka, ako se upotrebljavaju u postrojenjima za proizvodnju električne energije, grijanja i hlađenja ili goriva, s ukupnom ulaznom toplinskom snagom jednakom 7,5 MW",
+   "explanation": "Since the 2025 amendment (NN 78/25, in force 17 May 2025) the law itself contains the sustainability and GHG-saving criteria (new čl. 28.a-28.c, transposing RED III) and sets the threshold for solid biomass fuels at 7,5 MW, while Uredba čl. 6 st. 4 still says 20 MW; the Uredba's čl. 6-8 now duplicate the law with different paragraph numbering and partly different content. Čl. 19 of the 2025 act ordered the Government to align the Uredba within six months (i.e. by mid-November 2025); the NN index shows no amending act of the Uredba up to December 2026. An operator of a 7,5-20 MW solid-biomass plant reading the Uredba is told the criteria do not apply to it, contrary to the law.",
+   "defence": "Lex superior resolves the conflict: the law's čl. 28.a applies directly and the Uredba provision is simply displaced, not a source of rights; the conflict is supervening (the Uredba was correct under RED II and the law as it stood in 2023), and the delay in alignment is a failure of the Government rather than a defect of the text as adopted.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-01",
+  "bylaw": "2023/28/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/471",
+   "title": "Uredba o korištenju obnovljivih izvora energije i visokoučinkovitih kogeneracija",
+   "id": "2023/28/471#2",
+   "category": "internal",
+   "bylaw_provision": "čl. 7 st. 1 (and čl. 6 st. 2)",
+   "bylaw_quote": "gospodarski subjekti moraju dokazati ispunjenost kriterija održivosti i uštede emisija stakleničkih plinova iz članka 6. stavaka 6. do 11. ove Uredbe",
+   "law_provision": "Zakon o obnovljivim izvorima energije i visokoučinkovitoj kogeneraciji, čl. 28.b st. 1 (NN 2025/78/1017, čl. 8); Directive (EU) 2018/2001 art. 30(1) (criteria of art. 29(2)-(7) and (10)), which Uredba čl. 2 says it transposes",
+   "law_quote": "gospodarski subjekt mora dokazati da su ispunjeni kriteriji održivosti i uštede emisija stakleničkih plinova iz članka 28.a stavaka 7. do 14. ovoga Zakona",
+   "explanation": "In Uredba čl. 6 the LULUCF criteria are in st. 12 and the GHG-saving thresholds in st. 13, but čl. 7 st. 1 requires economic operators to prove only the criteria in st. 6-11, although the same sentence (and the heading of čl. 7) names the GHG-saving criteria. RED II art. 30(1), which the Uredba transposes, requires proof of the criteria in art. 29(2)-(7) and (10), i.e. including LULUCF and GHG savings. A related slip: čl. 6 st. 2 makes waste-based fuels subject to 'kriterije uštede emisija stakleničkih plinova iz stavka 12.', but st. 12 is the LULUCF rule and the GHG-saving criteria are in st. 13 (čl. 6 st. 3 correctly cites st. 13). Since May 2025 the law (čl. 28.b st. 1) requires proof of all criteria in čl. 28.a st. 7-14, so the Uredba is now also inconsistent with the law.",
+   "defence": "The GHG saving is separately calculated under čl. 8 and Annexes II-III and verified through the verifier report or independent audit of čl. 7 st. 4, so in practice it is checked; the misnumbering is evident from the named criteria and can be corrected by interpretation; since 2025 the law applies directly.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-02",
+  "bylaw": "2023/28/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/471",
+   "title": "Uredba o korištenju obnovljivih izvora energije i visokoučinkovitih kogeneracija",
+   "id": "2023/28/471#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 58 st. 1 and st. 3",
+   "bylaw_quote": "dužni su u roku od 12 mjeseci od dana stupanja na snagu ove Uredbe, uskladiti mjernu opremu i evidencije vezane za mjernu opremu prema članku od 24. do 29. ove Uredbe",
+   "law_provision": "Zakon o obnovljivim izvorima energije i visokoučinkovitoj kogeneraciji, čl. 39 st. 1 t. 5 and st. 2-3 (NN 2021/138/2272)",
+   "law_quote": "povlašteni proizvođač ne održava odnosno ne vodi brigu o mjernoj opremi u njegovu vlasništvu ili manipulira mjernim podacima",
+   "explanation": "The Uredba's rules on measuring equipment and records are čl. 28-33 (28 measuring equipment, 29 readings records, 30 fuel records, 31-33 metering of electricity, gas and heat). Čl. 24-27 deal with efficiency of RES cogeneration, the Commission decision, waste and co-firing. The transitional duty in čl. 58 st. 1 points to 'članku od 24. do 29.', apparently left over from an earlier numbering, and st. 3 attaches revocation of the status decision (which under the law also terminates incentive contracts, čl. 39 st. 2-3) to failure to comply within 12 months. A sanction-backed duty whose scope is set by a wrong cross-reference leaves fuel records (čl. 30) and electricity/gas/heat metering (čl. 31-33) formally outside the duty and puts unrelated articles inside it, which offends legal certainty.",
+   "defence": "The heading ('Usklađenje mjerne opreme i evidencija korištenja goriva') and the words 'mjernu opremu i evidencije' show the intended scope, and čl. 28-29 are within the cited range; the Agency can in any case revoke under the law's own grounds (čl. 39 st. 1 t. 1, 5, 8) without relying on čl. 58.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-03",
+  "bylaw": "2023/28/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/471",
+   "title": "Uredba o korištenju obnovljivih izvora energije i visokoučinkovitih kogeneracija",
+   "id": "2023/28/471#4",
+   "category": "internal",
+   "bylaw_provision": "čl. 47 st. 1, st. 5 and st. 6",
+   "bylaw_quote": "odnosno za potrebe donošenja rješenja iz članka 39. stavka 1. ove Uredbe, koriste se ulazni podaci koji predstavljaju izravno mjerene veličine",
+   "law_provision": "Internal: Uredba čl. 46 st. 1 (NN 2023/28/471), the decision the input-data rules are meant for",
+   "law_quote": "donosi rješenje kojim utvrđuje ukupnu godišnju energetsku učinkovitost ili uštedu primarne energije proizvodnog postrojenja odnosno proizvodne jedinice za prethodnu kalendarsku godinu",
+   "explanation": "The decision fixing annual efficiency or primary-energy saving is issued under čl. 46 st. 1. Čl. 47 st. 1 and st. 5 attach the rules on measured input data and on estimates to 'rješenja iz članka 39. stavka 1.' (amendment of the status decision), and čl. 47 st. 6 to 'rješenja iz članka 40.' (expiry of the status decision). The cross-references point to the wrong decisions, so the rules on input data formally govern decisions they do not fit.",
+   "defence": "Each paragraph also names the purpose ('utvrđivanje ukupne godišnje energetske učinkovitosti ili uštede primarne energije'), so the intended decision (čl. 46) is clear from context.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-04",
+  "bylaw": "2023/28/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/471",
+   "title": "Uredba o korištenju obnovljivih izvora energije i visokoučinkovitih kogeneracija",
+   "id": "2023/28/471#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 37 st. 2 t. 11 and t. 12 (also čl. 39 st. 4 t. 3 and t. 4)",
+   "bylaw_quote": "11. potvrdu porezne uprave o plaćanju svih dospjelih poreznih obveza i obveza za mirovinsko i zdravstveno osiguranje i druga javna davanja ne stariju od 30 dana od dana podnošenja zahtjeva",
+   "law_provision": "Zakon o obnovljivim izvorima energije i visokoučinkovitoj kogeneraciji, čl. 36 st. 1 t. 9 and čl. 41 st. 2 (NN 2021/138/2272); Ustav čl. 37, 49-50",
+   "law_quote": "9. koje ispunjava druge uvjete sukladno uredbi iz članka 41. stavka 1. ovoga Zakona.",
+   "explanation": "Law čl. 36 st. 1 lists the conditions for acquiring status as conditions of the plant ('za proizvodno postrojenje ... koje'), and t. 9 lets the Uredba add 'druge uvjete' for the plant; čl. 41 st. 2 delegates technical details, technical and operating conditions, efficiency and fuel conditions. Uredba čl. 37 st. 2 t. 11-12 makes a certificate of no tax and social-security debts and a declaration that the applicant and its responsible person have no final conviction for listed crimes mandatory attachments, so a person with debts or a conviction cannot obtain status (and, under čl. 39 st. 4, cannot take over a plant's status). These are personal eligibility conditions limiting access to an economic right (priority dispatch, guarantees of origin, incentives: law čl. 34), which under Ustav čl. 49-50 may be limited only by law; the conviction declaration also means processing of criminal-record data, which Ustav čl. 37 ties to conditions set by law. Neither the OIE law, its amendments (NN 83/23, 78/25) nor the electricity market law (NN 111/21) contains such conditions.",
+   "defence": "Status is the gateway to State aid, and EU and national practice for public funds excludes debtors and convicted persons; t. 9 ('druge uvjete sukladno uredbi') is a broad delegation and the Government, not a minister, adopted the act; the documents can be read as proof requirements of the application rather than new substantive conditions.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-05",
+  "bylaw": "2023/28/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/471",
+   "title": "Uredba o korištenju obnovljivih izvora energije i visokoučinkovitih kogeneracija",
+   "id": "2023/28/471#6",
+   "category": "internal",
+   "bylaw_provision": "čl. 37 st. 2 t. 12 a) (same list in čl. 39 st. 4 t. 4)",
+   "bylaw_quote": "članka 329. (počinjenje kaznenog djela u sastavu zločinačkog udruženja) Kaznenog zakona (»Narodne novine«, br. 110/97., 27/98., 50/00., 129/00., 51/01., 111/03., 190/03., 105/04., 84/05., 71/06., 110/07., 152/08., 57/11., 77/11. i 143/12., u daljnjem tekstu: Kazneni zakon)",
+   "law_provision": "Internal: the second indent of the same point cites the repealed Kazneni zakon (NN 110/97) by its own numbering (Uredba čl. 37 st. 2 t. 12 a), NN 2023/28/471)",
+   "law_quote": "– članka 333. (udruživanje za počinjenje kaznenih djela) iz Kaznenog zakona",
+   "explanation": "The list was copied from public-procurement law, where the first indent cites the current Kazneni zakon (NN 125/11 and amendments) and the second the repealed one (NN 110/97 ...). Here the abbreviation 'u daljnjem tekstu: Kazneni zakon' is attached to the repealed code (NN 110/97 ... 143/12), so every first-indent reference (čl. 328, 329, 252-254, 291-296, 236, 247, 256, 258, 97-102, 265, 106, numbered as in the current code) formally points to articles of the repealed code that describe other offences, and the current Kazneni zakon is not cited at all. The scope of the declaration that conditions the status is therefore uncertain.",
+   "defence": "The parenthetical names of the offences make the intended articles identifiable, and the obvious source (ZJN 2016 čl. 251) shows the intent.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-07",
+  "bylaw": "2023/28/471",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/471",
+   "title": "Uredba o korištenju obnovljivih izvora energije i visokoučinkovitih kogeneracija",
+   "id": "2023/28/471#8",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 26 st. 3 (and the Uredba as a whole)",
+   "bylaw_quote": "2. u proizvodnom postrojenju, odnosno proizvodnoj jedinici suspaljuje se otpad koji nije biorazgradiv prema uvjetima i do dopuštenih količina po vrstama otpada sukladno katalogu otpada.",
+   "law_provision": "Zakon o obnovljivim izvorima energije i visokoučinkovitoj kogeneraciji, čl. 41 st. 2 (NN 2021/138/2272; not changed by NN 83/23 or 78/25)",
+   "law_quote": "obveze izvještavanja i dostave podataka, kataloški brojevi otpada, drugi uvjeti u vezi s korištenjem otpada kada se on koristi kao sirovina u proizvodnom postrojenju povlaštenog proizvođača električne energije",
+   "explanation": "Law čl. 41 st. 2 says the Uredba 'propisat će' inter alia the catalogue numbers of waste, the conditions for co-incineration of waste, and exemptions from heat-use or efficiency conditions for force majeure 'ili drugih situacija uzrokovanih od strane trećih osoba'. Uredba čl. 1 repeats that it prescribes 'kataloški brojevi otpada', but no article or annex lists a single waste catalogue number or permitted quantity; čl. 26 st. 3 conditions State aid on using 'dopuštenim vrstama otpada' and co-firing 'do dopuštenih količina' 'sukladno katalogu otpada' without saying which. Exemptions for situations caused by third parties are not regulated either (čl. 46 st. 8 covers breakdown and force majeure only). The State-aid eligibility of waste-fired plants thus rests on undefined terms.",
+   "defence": "The waste catalogue (Pravilnik o katalogu otpada) and each plant's waste-management permit already fix which waste codes and quantities a plant may use, and čl. 26 st. 1 and st. 4-6 tie eligibility to that permit; repeating codes in the Uredba would duplicate waste law. Third-party situations can be accommodated under čl. 46 st. 8.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-12",
+  "bylaw": "2025/141/2099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/141/2099",
+   "title": "Pravilnik o postupanju s oduzetom i ustupljenom robom",
+   "id": "2025/141/2099#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 26 st. 2-4",
+   "bylaw_quote": "(2) E-dražba se provodi prema pravilima koja se objavljuju na mrežnim stranicama Carinske uprave.",
+   "law_provision": "Zakon o provedbi carinskog zakonodavstva Europske unije, čl. 48 (NN 2025/52/672, čl. 8); Zakon o sustavu državne uprave, čl. 38 st. 1 (NN 2019/66/1290); Ustav čl. 90 st. 1",
+   "law_quote": "Ministar financija pravilnikom propisuje način provedbe i postupanja sudionika u postupcima prikupljanja, smještaja, čuvanja i prodaje ustupljene i oduzete robe",
+   "explanation": "The law requires the minister to prescribe by pravilnik how public sales are conducted and how participants act. For oral auctions (čl. 17-25) and written bids (čl. 27-36) the Pravilnik does this in detail: deposit, eligibility, winning bid, buyer's duties, forfeiture. For electronic auctions it sets only the rule that the highest bid wins and leaves everything else to rules 'koja se objavljuju na mrežnim stranicama Carinske uprave' (st. 2) and, where a private agent runs the auction, to the contract between Customs and that agent (st. 3-4). The binding conditions for bidders in e-auctions therefore come from documents published only on a website or agreed privately, not adopted by the minister or published in NN. ZSDU čl. 38 st. 1 allows implementing regulations only by the head who is expressly authorised, within the authorisation; there is no power to sub-delegate.",
+   "defence": "E-auction terms are largely technical and platform-specific; the sale is a private-law transaction and bidders accept the platform terms contractually; the Pravilnik fixes the decisive rule (highest bid) and its general provisions (čl. 9-16) frame the procedure; the law does not demand that every operational detail be in the pravilnik.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-13",
+  "bylaw": "2025/141/2099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/141/2099",
+   "title": "Pravilnik o postupanju s oduzetom i ustupljenom robom",
+   "id": "2025/141/2099#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 24 st. 2 and st. 3",
+   "bylaw_quote": "2. koja na propisan način nije sudjelovala na dražbi (koja je napustila prostor dražbe prije završetka dražbe, koja nije ponudila iznos viši od početne prodajne cijene zbog čega dražba nije uspjela, koja je izjavila prigovor i nije potpisala zapisnik i sl.)",
+   "law_provision": "Zakon o provedbi carinskog zakonodavstva Europske unije, čl. 44 and čl. 48 (NN 2016/40/1045; čl. 48 as replaced by NN 2025/52/672, čl. 8); Ustav čl. 48 and 50",
+   "law_quote": "Ministar financija pravilnikom propisuje način provedbe i postupanja sudionika u postupcima prikupljanja, smještaja, čuvanja i prodaje ustupljene i oduzete robe",
+   "explanation": "The law says nothing about deposits or their forfeiture. Čl. 24 st. 2-3 makes the deposit (10 % of the starting price, čl. 19) state budget revenue not only for a buyer who defaults but also for anyone who did not attend, left early, did not bid above the starting price, or who raised an objection (a right granted by čl. 21 st. 3) and then did not sign the minutes, plus an open-ended 'i sl.' and anyone who in the Committee's assessment 'caused' a disruption (st. 2 t. 4 with čl. 23 st. 1 t. 6). This is a pecuniary sanction depriving participants of property, set without a statutory basis, with open-ended grounds, and penalising the exercise of the objection right. The written-bid procedure (čl. 35 st. 2) forfeits only for a defaulting buyer or a disruptor, which shows the oral-auction grounds are not inherent in the sale.",
+   "defence": "A deposit is a voluntary civil-law security; by attending, bidders accept the advertised conditions (čl. 21 st. 3); forfeiture rules are standard auction terms that form part of the 'način provedbe' of the sale; amounts are modest and serve to prevent collusive or frivolous participation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-14",
+  "bylaw": "2021/139/2346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/139/2346",
+   "title": "Pravilnik o elektroničkoj komunikaciji",
+   "id": "2021/139/2346#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17 st. 1, 2 and 4",
+   "bylaw_quote": "(2) U slučaju iz stavka 1. ovoga članka rok za predaju podnesaka produžuje se za jedan dan od trenutka dostupnosti sustava.",
+   "law_provision": "Zakon o parničnom postupku, čl. 113 st. 1 and čl. 117-118 (NN 2011/148/2993, pročišćeni tekst), čl. 106.a st. 3 and 8 (NN 2019/70/1447, čl. 11); Zakon o upravnim sporovima čl. 49 st. 4 and 9 (NN 2021/110/1929), now ZUS čl. 109 st. 4 and 9, čl. 111-112 (NN 2024/36/564)",
+   "law_quote": "Kad je podnesak vezan za rok, smatra se da je dan u roku ako je prije nego što rok protekne predan nadležnom sudu.",
+   "explanation": "Procedural deadlines are set by law or by the court; only a court-set deadline can be extended (ZPP čl. 111), a submission is timely only if it reaches the court before the deadline expires (čl. 113 st. 1), the day of system confirmation is the day of submission (čl. 106.a st. 3; ZUS čl. 49 st. 4 / 109 st. 4), and a party prevented by justified reasons has povrat u prijašnje stanje decided by the court (ZPP čl. 117-118; ZUS 2024 čl. 112). Čl. 17 st. 2 automatically extends every deadline, including preclusive ones such as appeal or the deadline to sue in an administrative dispute, by one day after the system is available again, subject to bylaw-made conditions (reporting the outage two hours before expiry, st. 1; no extension for problems on the user's side, st. 4). The authorisation ('pretpostavke za podnošenje ... organizaciju i djelovanje informacijskog sustava') does not cover changing the running of statutory deadlines, which also affects the opposing party's right to finality. No later ZPP amendment (NN 80/22, 114/22, 155/23, 146/25) or ZUS 2024 adds such a rule.",
+   "defence": "Mandatory e-filers (ZPP čl. 106.a st. 5) can only file through the ministry's system, so the bylaw must deal with outages; the rule protects access to court (Ustav čl. 29) and works like a built-in restitutio; the 'pretpostavke za podnošenje podnesaka u elektroničkom obliku' include the availability of the system.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S07-16",
+  "bylaw": "2021/139/2346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/139/2346",
+   "title": "Pravilnik o elektroničkoj komunikaciji",
+   "id": "2021/139/2346#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 2-3 (as replaced by Pravilnik NN 2026/84/1052, čl. 1)",
+   "bylaw_quote": "(2) Elektroničko sudsko pismeno otpravljeno odvjetnicima u razdoblju od 1. do 20. kolovoza dostavlja se u sigurni elektronički poštanski pretinac odvjetnika 21. kolovoza.",
+   "law_provision": "Zakon o parničnom postupku, čl. 348 st. 5 (added as st. 4 by NN 2019/70/1447, čl. 59; renumbered st. 5 by NN 2022/80/1170, čl. 51) and čl. 143.c st. 2 and 5 (NN 2019/70/1447, čl. 25); Zakon o upravnim sporovima čl. 110 st. 4 and 7 (NN 2024/36/564)",
+   "law_quote": "Rokovi za žalbu iz stavka 1. ovoga članka ne teku od 1. do 15. kolovoza",
+   "explanation": "Under ZPP čl. 143.c (and ZUS 2024 čl. 110 st. 4-7) the court sends the document into the addressee's secure mailbox; service occurs on confirmation or is deemed made 15 days after arrival, and deadlines, finality and enforceability run from service. The 2026 amendment makes the system hold every court document sent to a lawyer between 1 and 20 August and deposit it on 21 August, which suspends service, and with it the start of all deadlines, for up to 20 days for one class of addressee, in civil and administrative proceedings alike. The legislature regulated the summer pause itself and narrowly: only appeal deadlines against first-instance judgments do not run, and only 1-15 August (ZPP čl. 348); ZUS 2024 has no such rule. A ministerial bylaw based on 'organizaciju i djelovanje informacijskog sustava' extends the pause to all documents, to 20 August and to administrative disputes, a matter of procedural law that affects the opposing party's right to a decision within a reasonable time.",
+   "defence": "Neither law fixes when the court must dispatch a document, so deciding when the system releases it is 'organizacija i djelovanje informacijskog sustava'; urgent matters and lawyers who opt in are excepted (st. 3); deadlines are not changed, only dispatch timing; it protects effective legal representation during holidays.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]

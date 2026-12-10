@@ -1,0 +1,350 @@
+[
+ {
+  "cid": "C04587b73",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2009/65/1454",
+   "citing_quote": "Nacionalni akcijski plan iz članka 9. ovoga Zakona u roku od godinu dana",
+   "target_eli": "2010/145/3674",
+   "target_quote": "Naslov iznad članka 9. i članak 9. brišu se."
+  }
+ },
+ {
+  "cid": "C51186de8",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2009/65/1454",
+   "citing_quote": "godišnji plan županije i velikog grada iz članka 12. ovoga Zakona u roku od godinu dana",
+   "target_eli": "2010/145/3674",
+   "target_quote": "Naslov iznad članka 12. i članak 12. brišu se."
+  }
+ },
+ {
+  "cid": "Cce101b15",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 21 was deleted in NN 94/18, yet the 2021 rewrite of article 26 cites it; the special environmental fee is now in article 29 (as amended by NN 52/21), which was probably meant.",
+  "evidence": {
+   "citing_eli": "2021/52/1055",
+   "citing_quote": "platiti posebnu naknadu za okoliš iz članka 21. ovoga Zakona.",
+   "target_eli": "2018/94/1820",
+   "target_quote": "Naslovi iznad članaka i članci 18., 19., 20., 21. i 22. brišu se."
+  }
+ },
+ {
+  "cid": "C0b6b1415",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 21 was deleted in NN 94/18, yet the 2021 rewrite of article 27 cites it; the special fee is now regulated in article 29, which was probably meant.",
+  "evidence": {
+   "citing_eli": "2021/52/1055",
+   "citing_quote": "sukladno članku 21. ovoga Zakona te određuje iznos posebne naknade koju je obveznik dužan platiti",
+   "target_eli": "2018/94/1820",
+   "target_quote": "Naslovi iznad članaka i članci 18., 19., 20., 21. i 22. brišu se."
+  }
+ },
+ {
+  "cid": "Caca81756",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2019/66/1288",
+   "citing_quote": "osim odredbe članka 75. ovoga Zakona koji stupa na snagu danom izlaska Ujedinjene Kraljevine",
+   "target_eli": "2020/144/2767",
+   "target_quote": "Članak 75. briše se."
+  }
+ },
+ {
+  "cid": "C84c9234f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 152/24 replaced article 184 entirely (Članak 184. mijenja se i glasi), and the new text no longer contains the reference to article 89; our consolidation still shows the old article 184."
+ },
+ {
+  "cid": "C5491f844",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2018/112/2167",
+   "citing_quote": "iz članka 55. stavka 8. ovoga Zakona, na odgovarajući način primjenjuju se odredbe članaka 1. – 61.",
+   "target_eli": "2024/152/2503",
+   "target_quote": "Članak 55. briše se."
+  }
+ },
+ {
+  "cid": "C25f1632e",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2018/112/2167",
+   "citing_quote": "iz članaka 73., 82. i 99. ovoga Zakona, na odgovarajući način primjenjuju se odredbe članaka 1. – 10.",
+   "target_eli": "2024/152/2503",
+   "target_quote": "Članci 82. i 83. brišu se."
+  }
+ },
+ {
+  "cid": "Cc454d1e4",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "The range 'članaka 5. – 23.' ends at article 23, which NN 67/23 deleted (together with 21 and 22, and earlier 9-12 and 19); the range was not updated.",
+  "evidence": {
+   "citing_eli": "2018/115/2243",
+   "citing_quote": "inspekcija iz članaka 5. – 23. i članaka 25. – 28. ovoga Zakona neće pokrenuti prekršajni postupak",
+   "target_eli": "2023/67/1102",
+   "target_quote": "Naslovi iznad članaka i članci 21., 22. i 23. brišu se."
+  }
+ },
+ {
+  "cid": "C1249ba11",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2010/116/3051",
+   "citing_quote": "Vijeće će Pravilnik iz članka 54. stavka 7. ovoga Zakona uskladiti s odredbama ovoga Zakona",
+   "target_eli": "2018/67/1363",
+   "target_quote": "Članak 54. briše se."
+  }
+ },
+ {
+  "cid": "Cd59eca7c",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Articles 48, 49 and 54 were later deleted outright by NN 67/18, leaving the sunset provision in article 101 pointing at deleted articles.",
+  "evidence": {
+   "citing_eli": "2010/116/3051",
+   "citing_quote": "Članci 48., 49. i 54. ovoga Zakona prestaju važiti 31. prosinca 2012.",
+   "target_eli": "2018/67/1363",
+   "target_quote": "Članci 48. i 49. brišu se."
+  }
+ },
+ {
+  "cid": "C33257691",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2010/116/3051",
+   "citing_quote": "Vijeće će Pravilnik iz članka 87. stavka 3. i članka 89. stavka 3. ovoga Zakona donijeti",
+   "target_eli": "2022/80/1172",
+   "target_quote": "Članak 89. briše se."
+  }
+ },
+ {
+  "cid": "C4ec17ab8",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2009/153/3745",
+   "citing_quote": "članka 36. stavka 1. i članka 63. stavka 3. ovoga Zakona.",
+   "target_eli": "2013/56/1140",
+   "target_quote": "Članak 63. briše se."
+  }
+ },
+ {
+  "cid": "C628f5685",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 101/17 deleted articles 30 to 40 (property tax) but article 66 still cites articles 36 and 40 (and the pravilnik of article 36(8)).",
+  "evidence": {
+   "citing_eli": "2016/115/2524",
+   "citing_quote": "Ministar financija donijet će pravilnike iz članka 36. stavka 8., članka 40. stavka 9., članka 44.",
+   "target_eli": "2017/101/2321",
+   "target_quote": "U POGLAVLJU II. Odjeljak 5. »Porez na nekretnine« i članci od 30. do 40. brišu se."
+  }
+ },
+ {
+  "cid": "Ceb9748d4",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 59/26 deletes articles 22 to 31 (including 28) yet in the same act the amended article 52(9) still cites article 28 stavak 1.",
+  "evidence": {
+   "citing_eli": "2026/59/732",
+   "citing_quote": "smatrat će se da tražitelj ne surađuje s Ministarstvom, sukladno članku 28. stavku 1. ovoga Zakona.",
+   "target_eli": "2026/59/732",
+   "target_quote": "Naslovi iznad članaka i članci 22. do 31. brišu se."
+  }
+ },
+ {
+  "cid": "C34ddb2ce",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 156/23 deleted article 10 and moved the adoption of the network into article 9; the transitional article 161(2) still cites article 10 stavak 3 (probably article 9 meant).",
+  "evidence": {
+   "citing_eli": "2008/87/2789",
+   "citing_quote": "Ministarstvo će Vladi Republike Hrvatske predložiti donošenje odluke o mreži iz članka 10. stavka 3. ovog Zakona",
+   "target_eli": "2023/156/2387",
+   "target_quote": "Članak 10. briše se."
+  }
+ },
+ {
+  "cid": "Ce282cf6c",
+  "verdict": "artefact",
+  "artefact_cause": "scope: reference to the amending act's own article",
+  "explanation": "The text is article 21(3) of the amending act NN 90/11, where 'članka 10. stavka 1. ovog Zakona' refers to that amending act itself, not to the base law's article 10; it is carried into the consolidation as if it were the base law."
+ },
+ {
+  "cid": "C3366ca5b",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2012/112/2421",
+   "citing_quote": "ako su prema odredbama članaka 204., 205., 208. i 209. ovoga Zakona zaplijenjena sredstva",
+   "target_eli": "2017/73/1770",
+   "target_quote": "Članak 208. briše se."
+  }
+ },
+ {
+  "cid": "Cd01a810e",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 120/16 deleted article 5 but article 11a (a spent 2004 provision) still refers to it.",
+  "evidence": {
+   "citing_eli": "2004/17/487",
+   "citing_quote": "Odredbe članka 5. i 7. ovoga Zakona neće se primjenjivati u 2004. godini.",
+   "target_eli": "2016/120/2614",
+   "target_quote": "i 147/14.), članak 5. briše se."
+  }
+ },
+ {
+  "cid": "Ceab0153e",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2008/86/2750",
+   "citing_quote": "Pravilnik iz članka 24. stavka 4. ovoga Zakona donijet će ministar nadležan za regionalni razvoj",
+   "target_eli": "2013/148/3142",
+   "target_quote": "Članak 24. briše se."
+  }
+ },
+ {
+  "cid": "C13c6e417",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: range deletion not applied to inserted article 22.a",
+  "explanation": "NN 77/26 deletes 'članci 21. do 31.', which by drafting convention also covers the inserted articles 22.a and 23.a lying inside the range; our consolidation left 22.a and 23.a in force, so the reference to the deleted article 22 only appears to dangle."
+ },
+ {
+  "cid": "Cd7439284",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: range deletion not applied to inserted article 23.a",
+  "explanation": "NN 77/26 deletes 'članci 21. do 31.', which by drafting convention also covers inserted articles 22.a and 23.a; our consolidation kept 23.a, so the reference to deleted article 23 only appears to dangle."
+ },
+ {
+  "cid": "C6b1fa508",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2013/39/725",
+   "citing_quote": "moraju uskladiti svoje poslovanje s odredbom članka 9. stavka 1. ovoga Zakona najkasnije do 1. srpnja 2014.",
+   "target_eli": "2022/36/433",
+   "target_quote": "Naslov iznad članka 9. i članak 9. brišu se."
+  }
+ },
+ {
+  "cid": "C84cc94c7",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2013/39/725",
+   "citing_quote": "Pravilnik iz članka 9. ovoga Zakona ministar nadležan za zdravlje će donijeti u roku od tri mjeseca",
+   "target_eli": "2022/36/433",
+   "target_quote": "Naslov iznad članka 9. i članak 9. brišu se."
+  }
+ },
+ {
+  "cid": "Ce09091b8",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2013/39/725",
+   "citing_quote": "osim odredbe članka 9. stavka 1. ovoga Zakona koja stupa na snagu 1. siječnja 2014.",
+   "target_eli": "2022/36/433",
+   "target_quote": "Naslov iznad članka 9. i članak 9. brišu se."
+  }
+ },
+ {
+  "cid": "Ce2217107",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2018/41/784",
+   "citing_quote": "sukladno odredbama članka 97. stavka 1. podstavka 11. ovoga Zakona",
+   "target_eli": "2024/136/2249",
+   "target_quote": "Naslov iznad članka i članak 97. brišu se."
+  }
+ },
+ {
+  "cid": "C51786aa5",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2018/41/784",
+   "citing_quote": "sukladno odredbama članka 97. stavka 1. podstavka 10. ovoga Zakona",
+   "target_eli": "2024/136/2249",
+   "target_quote": "Naslov iznad članka i članak 97. brišu se."
+  }
+ },
+ {
+  "cid": "C9a0ebb14",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "A later amendment deleted the cited article without updating this provision, which still cites it.",
+  "evidence": {
+   "citing_eli": "2008/67/2224",
+   "citing_quote": "osim odredbi članka 205. stavka 1., 3., 4., 5. i 6. ovoga Zakona, koje će stupiti na snagu danom pristupanja",
+   "target_eli": "2011/74/1575",
+   "target_quote": "Članak 205. briše se."
+  }
+ },
+ {
+  "cid": "C5ef26274",
+  "verdict": "artefact",
+  "artefact_cause": "scope: reference to another law as published (NN 80/13)",
+  "explanation": "The reference is to articles 69 and 78 of Zakon o zaštiti prirode as published in NN 80/13, under which the permits were issued; those articles existed in that text, so the historical citation is accurate."
+ },
+ {
+  "cid": "Cd9206e4b",
+  "verdict": "artefact",
+  "artefact_cause": "scope: reference to another law as published (NN 80/13)",
+  "explanation": "The reference is to articles 69(1) and 78(1) of Zakon o zaštiti prirode as published in NN 80/13, under which the proceedings were started; the citation of the then-current text is accurate."
+ }
+]

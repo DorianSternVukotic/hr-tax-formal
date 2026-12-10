@@ -1,0 +1,287 @@
+[
+ {
+  "cid": "C8574a9ce",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 335(1) as published has only points 1-3, so the cited point 7 does not exist; the intended unit is unclear.",
+  "evidence": {
+   "citing_eli": "2016/44/1135",
+   "citing_quote": "ili pravilnika iz članka 335. stavka 1. točke 1. ili točke 7. ovoga Zakona",
+   "target_eli": "2016/44/1135",
+   "target_quote": "3. sadržaj sporazuma o razmjeni informacija između revizora iz članka 306. stavka 1. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "C0f0f6328",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: point label corrupted",
+  "explanation": "Published 2016 art. 252(1) has point 3 (udjela UCITS fondova); our consolidation shows it as a second \"4.\" after the 2021 amendment of point 4, so point 3 appears missing. The citation is valid."
+ },
+ {
+  "cid": "C34943db2",
+  "verdict": "artefact",
+  "artefact_cause": "parser: lettered point with numbered podtočke",
+  "explanation": "Citation sits in podtočka 7 of point d); \"ove točke\" means d), whose podtočke 1-8 exist, so 1., 3. and 4. exist."
+ },
+ {
+  "cid": "C1dd9876a",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 335(1) as published has only points 1-3; the cited point 5 does not exist.",
+  "evidence": {
+   "citing_eli": "2016/44/1135",
+   "citing_quote": "pravilnika iz članka 335. stavka 1. točke 5. ovoga Zakona i/ili",
+   "target_eli": "2016/44/1135",
+   "target_quote": "2. sadržaj sporazuma o razmjeni informacija između depozitara iz članka 304. stavka 1. ovoga Zakona i"
+  }
+ },
+ {
+  "cid": "C5d3b59e0",
+  "verdict": "artefact",
+  "artefact_cause": "parser: amendment-inserted stavak read without target article",
+  "explanation": "The text is new stavak 8 inserted into art. 202 of the Ovršni zakon, whose stavak 1 exists; the reference is correct."
+ },
+ {
+  "cid": "Cc501bb4d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "2022/80/1170 art. 20 inserts stavci 6 and 7 in art. 133 ZPP (\"Iza stavka 5. dodaju se stavci 6. i 7.\"); our consolidation did not apply it, so art. 134a is correct."
+ },
+ {
+  "cid": "C2cd2e1f0",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "The Act has only six articles; \"članka 11.\" does not exist. Article 1 (the surcharge stamp) was clearly meant.",
+  "evidence": {
+   "citing_eli": "1995/73/1230",
+   "citing_quote": "Prihod od prodanih doplatnih maraka iz članka 11. ovoga Zakona, uplačuje se na račun Društva",
+   "target_eli": "1995/73/1230",
+   "target_quote": "Organizacija Caritas, Hrvatski Crveni križ i druge humanitarne organizacije oslobađaju se od plaćanja doplatnih maraka iz članka 1. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "Ca363ba53",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 1 is a single stavak of four sentences; \"stavak 2.\" is probably the second sentence (Spasite djecu Hrvatske).",
+  "evidence": {
+   "citing_eli": "1994/52/916",
+   "citing_quote": "Prihod od prodanih doplatnih maraka, iz članka 1. stavka 2. ovoga Zakona, uplaćuje se na račun Dobrotvorne akcije",
+   "target_eli": "1994/52/916",
+   "target_quote": "U cilju prikupljanja sredstava za pomoć djeci poginulih branitelja i civila u domovinskom ratu Hrvatske i promidžbe Dobrotvorne akcije"
+  }
+ },
+ {
+  "cid": "Cb71fb171",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 1 is a single stavak of four sentences; \"stavak 3.\" is probably the third sentence (750 years of Slavonski Brod).",
+  "evidence": {
+   "citing_eli": "1994/52/916",
+   "citing_quote": "iz članka 1. stavka 3. ovoga Zakona, uplaćuje se na račun Odbora za obilježavanje 750. obljetnice Slavonskog Broda.",
+   "target_eli": "1994/52/916",
+   "target_quote": "U povodu obilježavanja 750. obljetnice Slavonskog Broda, plaćat će se"
+  }
+ },
+ {
+  "cid": "Cabf221b6",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 1 is a single stavak of four sentences; \"stavak 4.\" is probably the fourth sentence (Hrvatski olimpijski odbor).",
+  "evidence": {
+   "citing_eli": "1994/52/916",
+   "citing_quote": "iz članka 1. stavka 4. ovoga Zakona, uplaćuje se na račun Hrvatskog olimpijskog odbora.",
+   "target_eli": "1994/52/916",
+   "target_quote": "U cilju prikupljanja sredstava za provedbu programa Hrvatskog olimpijskog odbora"
+  }
+ },
+ {
+  "cid": "Ccd6ce81c",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 156 has only four stavci as published; there is no stavak 5 with documentation. Probably article 157 (conditions for approval) or another unit was meant.",
+  "evidence": {
+   "citing_eli": "2018/66/1330",
+   "citing_quote": "3. ako ne dostavi Hrvatskoj narodnoj banci dokumentaciju iz članka 156. stavka 5. ovoga Zakona",
+   "target_eli": "2018/66/1330",
+   "target_quote": "(4) Upravitelj platnog sustava dužan je obavijestiti Hrvatsku narodnu banku o početku rada platnog sustava"
+  }
+ },
+ {
+  "cid": "Ce4403f8f",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Art. 197 (commencement) cites art. 48(8), which 2022/114/1685 deleted without updating the citation.",
+  "evidence": {
+   "citing_eli": "2018/66/1330",
+   "citing_quote": "i članka 48. stavka 8. ovoga Zakona koji stupa na snagu dvije godine nakon stupanja na snagu ovoga Zakona.",
+   "target_eli": "2022/114/1685",
+   "target_quote": "U članku 48. stavak 8. briše se."
+  }
+ },
+ {
+  "cid": "C513b7653",
+  "verdict": "artefact",
+  "artefact_cause": "detector: range of stavci attached to wrong article",
+  "explanation": "\"članka 38. stavaka 1. – 6.\" refers to art. 38, which has ten stavci; the detector attached stavak 6 to art. 9."
+ },
+ {
+  "cid": "C87c39bb7",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 20 has only two stavci; the cited \"pravilnik iz članka 20. stavka 3.\" does not exist (the old stavak 9 cited a ministerial pravilnik generally; art. 34(4) is a possible target).",
+  "evidence": {
+   "citing_eli": "2022/57/806",
+   "citing_quote": "Postupak javnog nadmetanja iz stavka 6. ovoga članka ministar propisuje pravilnikom iz članka 20. stavka 3. ovoga Zakona.",
+   "target_eli": "2018/20/402",
+   "target_quote": "(2) Ministarstvo utvrđuje posebne uvjete u postupku izdavanja lokacijske dozvole i građevinske dozvole"
+  }
+ },
+ {
+  "cid": "Cc4252162",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "2022/57/806 deleted art. 100(2) and the stavak label of (1) but art. 99(3) still cites \"članku 100. stavcima 1. i 2.\".",
+  "evidence": {
+   "citing_eli": "2018/20/402",
+   "citing_quote": "ugovora koji su sklopljeni sukladno članku 100. stavcima 1. i 2. ovoga Zakona raspoređuju se sukladno članku 49. stavku 1. ovoga Zakona.",
+   "target_eli": "2022/57/806",
+   "target_quote": "Stavak 2. briše se."
+  }
+ },
+ {
+  "cid": "Cf2bd3e0d",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "2022/57/806 deleted art. 100(2) and the stavak label of (1) but art. 102(1) still cites \"članku 100. stavcima 1. i 2.\".",
+  "evidence": {
+   "citing_eli": "2018/20/402",
+   "citing_quote": "ugovora koji su sklopljeni sukladno članku 100. stavcima 1. i 2. ovoga Zakona revalorizirat će se sukladno propisu iz članka 50. stavka 6. ovoga Zakona.",
+   "target_eli": "2022/57/806",
+   "target_quote": "Stavak 2. briše se."
+  }
+ },
+ {
+  "cid": "Ced22c9b9",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavci of other articles read as own article",
+  "explanation": "The citation concerns art. 840.a(6), 840.n(6),(7) and 840.s(4), all of which exist; the detector tested stavak 6 against art. 840.u."
+ },
+ {
+  "cid": "C05d68b5c",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "Art. 229 as printed begins with a stavak labelled \"(3)\" and has two \"(3)\" and no \"(1)\"; stavak 4 then cites \"stavka 1.\" (the Vlada/Zakon o morskom ribarstvu stavak), so the first stavak was obviously meant to be (1).",
+  "evidence": {
+   "citing_eli": "2023/83/1293",
+   "citing_quote": "(4) Ministar će u roku od šest mjeseci od dana stupanja na snagu Zakona iz stavka 1. ovoga članka donijeti odluku iz članka 83. stavka 1. ovoga Zakona.",
+   "target_eli": "2023/83/1293",
+   "target_quote": "(3) Vlada Republike Hrvatske će radi usklađivanja s odredbama ovoga Zakona predložiti izmjene Zakona o morskom ribarstvu"
+  }
+ },
+ {
+  "cid": "Ca32c3303",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Art. 2 consists of three unnumbered paragraphs (stavci), not točke; \"članka 2. točke 1.\" evidently means the first paragraph (population).",
+  "evidence": {
+   "citing_eli": "2010/92/2587",
+   "citing_quote": "U ukupan broj stanovnika Republike Hrvatske neće biti uključene osobe iz članka 2. točke 1. ovog Zakona:",
+   "target_eli": "2010/92/2587",
+   "target_quote": "U smislu ovog Zakona kućanstvo je svaka obiteljska ili druga zajednica osoba koje zajedno stanuju"
+  }
+ },
+ {
+  "cid": "C4c981330",
+  "verdict": "artefact",
+  "artefact_cause": "parser: decimal-numbered podtočke",
+  "explanation": "Art. 31.a točka 3 has podtočke 3.1., 3.2. and 3.3., so the citation is valid."
+ },
+ {
+  "cid": "Cbf91b8c5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering not applied",
+  "explanation": "2010/80/2277 inserts a new stavak 5, makes the old stavak 5 stavak 6 and adds stavak 7; our consolidation did not renumber, so stavak 6 exists in the published law."
+ },
+ {
+  "cid": "C0aafb174",
+  "verdict": "artefact",
+  "artefact_cause": "detector: split citation",
+  "explanation": "\"članka 75. stavka 1. točkama 6. i 7.\" refers to art. 75(1) points 6 and 7, which exist; the detector attached the points to art. 10(4)."
+ },
+ {
+  "cid": "C6ebd35e1",
+  "verdict": "artefact",
+  "artefact_cause": "detector: split citation",
+  "explanation": "\"članka 75. stavka 1. točkama 6. i 7.\" refers to art. 75(1) points 6 and 7, which exist; the detector attached the points to art. 10(4)."
+ },
+ {
+  "cid": "C93f4f677",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "2020/138/2625 deleted art. 89(10) of the Zakon o porezu na dohodak but art. 93 (transitional) still cites art. 89(10).",
+  "evidence": {
+   "citing_eli": "2016/115/2525",
+   "citing_quote": "članka 87. stavka 6. i članka 89. stavka 10. ovoga Zakona.",
+   "target_eli": "2020/138/2625",
+   "target_quote": "U članku 89. stavak 10. briše se."
+  }
+ },
+ {
+  "cid": "Cb9325de6",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 2 is a single stavak of four sentences; \"stavka 3.\" probably means the third sentence (directors of the Državni arhiv and other archives).",
+  "evidence": {
+   "citing_eli": "1993/96/1881",
+   "citing_quote": "Ravnatelji iz stavka 3. ovoga članka vode rad i poslovanje arhiva i upravljaju arhivima.",
+   "target_eli": "1993/96/1881",
+   "target_quote": "Ravnatelj Hrvatskog državnog arhiva i ravnatelji drugih arhiva imenuju se na četiri godine"
+  }
+ },
+ {
+  "cid": "C407f5b8f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of articles with stavci",
+  "explanation": "\"članak 5. stavci 1. do 4.\" refers to art. 5, which has stavci 1-5; the detector attached stavak 4 to art. 1."
+ },
+ {
+  "cid": "Cb0f2c352",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of articles with stavci",
+  "explanation": "Stavci cited belong to arts. 16, 28 and 81, all of which have them; the detector attached stavak 4 to art. 8."
+ },
+ {
+  "cid": "C1a1d4783",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of articles with stavci",
+  "explanation": "\"članka 26., članka 27. stavka 8.\" cites art. 26 whole and art. 27(8), which exists; the detector attached stavak 8 to art. 26."
+ },
+ {
+  "cid": "Ce9ca9e9f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list of articles with stavci",
+  "explanation": "Art. 8 is cited whole; art. 15(6), 17(3), 18(3) and 19(6) all exist; the detector attached stavak 6 to art. 8."
+ },
+ {
+  "cid": "Cce152726",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 3 točka 3 has dash items; the fourth (cosmetic products, Regulation 1223/2009) is the \"podtočka 4.\" entering into force on 11 July 2013."
+ }
+]

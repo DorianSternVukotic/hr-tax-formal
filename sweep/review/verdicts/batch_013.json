@@ -1,0 +1,192 @@
+[
+ {
+  "cid": "C180fd79c",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 22 has six stavci; 'stavka 11.' does not exist. Stavak 1 (naknada for new objects) was clearly meant.",
+  "evidence": {
+   "citing_eli": "1995/108/1777",
+   "citing_quote": "Visinu naknade iz stavka 11. ovoga članka utvrđuje ovlaštenik koncesije.",
+   "target_eli": "1995/108/1777",
+   "target_quote": "Novoizgrađene objekte infrastruklure i suprastrukture ovlaštenik koncesije može dati na korištenje prema općim uvjetima korištenja i uz naknadu."
+  }
+ },
+ {
+  "cid": "Ca94fd3aa",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article 59 exists but its heading is printed 'Članka 59.'"
+ },
+ {
+  "cid": "C3c214433",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "The published act has no article 47: the article after 46 is printed as a second 'Članak 41.' (its stavak 3 is the ministerial rule on port-dues bases that art. 58 cites as 'članka 47. stavka 3.'). The label should be 47.",
+  "evidence": {
+   "citing_eli": "1995/108/1777",
+   "citing_quote": "Ministar će donijeti propise iz članka 18. stavka 2. i članka 47. stavka 3. ovoga Zakona u roku od 6 mjeseci od dana stupanja na snagu ovoga Zakona.",
+   "target_eli": "1995/108/1777",
+   "target_quote": "Osnove za naplatu lučkih pristojbi propisuje ministar na prijedlog Upravnog vijeća lučke uprave."
+  }
+ },
+ {
+  "cid": "C9032db6b",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered items 1.-3. under point e) not nested"
+ },
+ {
+  "cid": "C90ff2aa9",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Point 24 refers to 'točkom 10. podtočkama a) i b)', but točka 10 (odgovarajuća najamnina) has no podtočke; the odgovarajući stan definition with a) and b) is točka 11.",
+  "evidence": {
+   "citing_eli": "2024/36/566",
+   "citing_quote": "površine odgovarajućeg stana propisane točkom 10. podtočkama a) i b) ovoga stavka",
+   "target_eli": "2024/36/566",
+   "target_quote": "11. a) odgovarajući stan u odnosu na zaštićenog najmoprimca je stan u istoj općini ili gradu"
+  }
+ },
+ {
+  "cid": "Cf76ff1b4",
+  "verdict": "artefact",
+  "artefact_cause": "parser: podtočke a) and b) of točka 11 ('11. a)') not recognised"
+ },
+ {
+  "cid": "C62f42061",
+  "verdict": "artefact",
+  "artefact_cause": "parser: podtočke a) and b) of točka 11 ('11. a)') not recognised"
+ },
+ {
+  "cid": "Ca165eb93",
+  "verdict": "artefact",
+  "artefact_cause": "parser: podtočke a) and b) of točka 11 ('11. a)') not recognised"
+ },
+ {
+  "cid": "Cbbe6d84e",
+  "verdict": "artefact",
+  "artefact_cause": "detector: 'točaka 1. do 7.' belongs to članak 72 stavak 1, not članak 17"
+ },
+ {
+  "cid": "Cc7fc2178",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "Cbac657ac",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "C9ab74113",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "Cbc769a4b",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "C2374e5d4",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "C74b99de9",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "Cf6c61a1d",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "Ce8b0d63b",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "C9da7e0d8",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "C0508dd73",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "C353e55b2",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "Cdc424588",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "Cbc58a477",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavak 4 belongs to članak 53, not članak 7"
+ },
+ {
+  "cid": "Cfdc5657b",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavci 1., 2. i 3. belong to članak 53, not članak 42"
+ },
+ {
+  "cid": "Ca7f5aede",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavak 5 belongs to članak 75 of Zakon o cestama, not članak 12"
+ },
+ {
+  "cid": "Ca868648d",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci in old-format text"
+ },
+ {
+  "cid": "C6a577b0d",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavak 3 belongs to članak 247; članak 226 točke 1-5 exist"
+ },
+ {
+  "cid": "C82a05a3b",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavci 6. do 10. read as stavci of članak 247 (which has 10), not članak 226"
+ },
+ {
+  "cid": "C9e40c5d3",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavci 2. and 3. belong to članak 252, not članak 230"
+ },
+ {
+  "cid": "C1cd1a3bd",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 156/2023 deleted stavak 2 of članak 98 and renumbered stavak 3 as stavak 2, but the transitional point citing 'članku 98. stavku 3.' was not updated (and the same act inserted a new točka 1 into čl. 478 st. 1 without fixing it); article 98 now has only two stavci.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "upravljanju i zastupanju djeteta u vezi s vrjednijom imovinom, odnosno imovinskim pravima sukladno članku 98. stavku 3. i članku 101. stavku 1. ovoga Zakona",
+   "target_eli": "2023/156/2385",
+   "target_quote": "Dosadašnji stavak 3. postaje stavak 2."
+  }
+ },
+ {
+  "cid": "Cc0564e3e",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Article 30 cites 'članku 58. stavku 11.' for planning EKO balancing group production, but čl. 58 has four stavci; the EKO bilančna grupa provisions are in članak 59, where this is stavak 12 (the whole group of citations to čl. 58 is off by one article).",
+  "evidence": {
+   "citing_eli": "2021/138/2272",
+   "citing_quote": "planiranje proizvodnje električne energije za EKO bilančnu grupu sukladno članku 58. stavku 11. ovoga Zakona",
+   "target_eli": "2021/138/2272",
+   "target_quote": "(12) Operator tržišta energije dužan je planirati proizvodnju električne energije za EKO bilančnu grupu"
+  }
+ }
+]

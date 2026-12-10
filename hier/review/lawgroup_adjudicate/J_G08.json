@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G08-03",
+  "bylaw": "2026/136/1688",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/136/1688",
+   "title": "Pravila o vrednovanju kandidata u postupku imenovanja sudaca visokih i županijskih sudova",
+   "id": "2026/136/1688#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17 st. 7",
+   "bylaw_quote": "Vijeće može uvećati broj bodova koje je kandidat ostvario za maksimalno deset bodova i to razmjerno stupnju podzastupljenosti",
+   "law_provision": "Zakon o Državnom sudbenom vijeću, čl. 50. st. 1 (NN 116/10)",
+   "law_quote": "Prilikom imenovanja sudaca mora se voditi računa o zastupljenosti sudaca pripadnika nacionalnih manjina, sukladno odredbama Ustavnog zakona o pravima nacionalnih manjina.",
+   "explanation": "The law fixes the point scale (written test max 150, interview max 20) and the rule that the appointee must be within 15 points of the best candidate; art. 50 only says minority representation must be 'taken into account' in line with the Ustavni zakon. Art. 56.b delegates only the manner of conducting and scoring tests and interviews. A discretionary uplift of up to 10 points, scaled by under-representation, is a new scoring component that alters the legal ranking and the 15-point margin, and is not set by the law.",
+   "defence": "Art. 50 st. 1-2 obliges the Vijeće to account for minority representation and lets minority candidates invoke Ustavni zakon rights; a points mechanism is a way to implement that, and the Ustavni zakon on minorities itself provides for representation in the judiciary. The Pravila of 2013, 2019 and 2022 had the same rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G08-07",
+  "bylaw": "2026/136/1686",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/136/1686",
+   "title": "Pravila o načinu provođenja i ocjenjivanja pisane radnje kandidata za suca Vrhovnog suda Republike Hrvatske koji nisu pravosudni dužnosnici te načinu provođenja i ocjenjivanja razgovora kandidata za suca Vrhovnog suda Republike Hrvatske",
+   "id": "2026/136/1686#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17 st. 7",
+   "bylaw_quote": "Vijeće može uvećati broj bodova koje je kandidat ostvario za maksimalno deset bodova i to razmjerno stupnju podzastupljenosti",
+   "law_provision": "Zakon o Državnom sudbenom vijeću, čl. 50. st. 1 (NN 116/10)",
+   "law_quote": "Prilikom imenovanja sudaca mora se voditi računa o zastupljenosti sudaca pripadnika nacionalnih manjina, sukladno odredbama Ustavnog zakona o pravima nacionalnih manjina.",
+   "explanation": "The law fixes the point scale (written test max 150, interview max 20) and the rule that the appointee must be within 15 points of the best candidate; art. 50 only says minority representation must be 'taken into account' in line with the Ustavni zakon. Art. 56.b delegates only the manner of conducting and scoring tests and interviews. A discretionary uplift of up to 10 points, scaled by under-representation, is a new scoring component that alters the legal ranking and the 15-point margin, and is not set by the law.",
+   "defence": "Art. 50 st. 1-2 obliges the Vijeće to account for minority representation and lets minority candidates invoke Ustavni zakon rights; a points mechanism is a way to implement that, and the Ustavni zakon on minorities itself provides for representation in the judiciary. The Pravila of 2013, 2019 and 2022 had the same rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G08-00",
+  "bylaw": "2013/93/2107",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2013/93/2107",
+   "title": "Pravilnik o vrednovanju kandidata u postupku imenovanja sudaca",
+   "id": "2013/93/2107#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: superseded, not reviewed further. No express repeal clause found, but it was issued under art. 51 and 55.a st. 8 of the 2013 text of the ZDSV, which no longer carry that delegation (art. 51 is now the eligibility article; the delegation is art. 56.b, rewritten by NN 80/2022). Legislated replacements regulate the same subject: Pravila o vrednovanju kandidata ... (NN 8/2019, ELI 2019/8/179), then NN 132/2022 (ELI 2022/132/1992, which names only NN 8/19 as predecessor), then the 2026 Pravila (ELI 2026/136/1687, 1688, 1686). The 2013 Pravilnik can no longer govern any live appointment procedure.",
+   "defence": "No express repeal; a court could say it formally remains until repealed. But the pending-procedure rule in NN 132/22 art. 18 and in NN 77/26 art. 17 makes the 2013 text irrelevant.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

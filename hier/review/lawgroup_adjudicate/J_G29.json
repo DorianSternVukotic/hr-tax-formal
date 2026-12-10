@@ -1,0 +1,282 @@
+[
+ {
+  "key": "G29-00",
+  "bylaw": "2005/95/1885",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/95/1885",
+   "title": "Pravilnik o porezu na dobit",
+   "id": "2005/95/1885#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11.c st. 1.-3. (dodan 2017/1/15, izmijenjen 2019/1/17)",
+   "bylaw_quote": "ukoliko je, a bez obzira na bilo koje subjektivne namjere poreznog obveznika, u suprotnosti s ciljem, duhom i svrhom odredbi propisanih Zakonom i ovim Pravilnikom",
+   "law_provision": "Zakon o porezu na dobit, čl. 5.a st. 1.-3. (NN 2016/50/1336)",
+   "law_quote": "ako se utvrdi da ih je porezni obveznik osnovao radi ostvarivanja, kao glavne svrhe ili jedne od glavnih svrha, navedenih pogodnosti",
+   "explanation": "Čl. 5.a Zakona (anti-abuse rule that denies reductions, exemptions and credits) is tied to arrangements set up with obtaining the benefit as a main or one of the main purposes, and contains no authorisation for a pravilnik (the authorisations are in čl. 6, 7, 13, 14, 20, 30, 31, 35 and the specific clauses, none for čl. 5.a). Čl. 11.c st. 2 Pravilnika declares an arrangement non-genuine 'bez obzira na bilo koje subjektivne namjere' if it is contrary to the 'cilj, duh i svrha' of the provisions of the Zakon and Pravilnik, i.e. an objective test without the main-purpose element, and st. 1 lets rights under the Zakon be excluded on that basis; st. 3 adds an open list ('u nepredvidljivim oblicima', e.g. group reorganisation cost shifts in t. f). This widens the statutory definition of a ground for losing tax rights (Ustav čl. 16, 51) and departs from the main-purpose test of Directive (EU) 2016/1164 čl. 6, which the Zakon transposes in čl. 5.a.",
+   "defence": "Čl. 5.a st. 3 itself says arrangements are non-genuine to the extent not set up for 'valjani komercijalni razlozi koji odražavaju gospodarsku stvarnost', which is an objective standard, and čl. 1 Pravilnika says it elaborates the implementation of the Zakon; st. 2 also repeats the Zakon's first alternative ('s ciljem izbjegavanja poreza, a ne iz valjanih komercijalnih razloga'). The 'object and purpose' wording follows ATAD čl. 6(1) ('defeats the object or purpose').",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-01",
+  "bylaw": "2005/95/1885",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/95/1885",
+   "title": "Pravilnik o porezu na dobit",
+   "id": "2005/95/1885#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11.a st. 9. i 11. (Pravilnik 2020/1/3; st. 9. izmijenjen 2023/156/2396)",
+   "bylaw_quote": "(11) U slučaju iz stavka 9. ili 10. ovoga članka porezni obveznik je obvezan odmah prijeći na utvrđivanje porezne osnovice prema članku 5. stavku 1. Zakona.",
+   "law_provision": "Zakon o porezu na dobit, čl. 5.b st. 1. (NN 2016/115/2527; prag 1.000.000 EUR po 2023/114/1613); čl. 5.b st. 7. i 8. brisani čl. 5. NN 2019/121/2382",
+   "law_quote": "ako u prethodnom poreznom razdoblju nisu po osnovi obavljanja gospodarske djelatnosti ostvarili prihode veće od",
+   "explanation": "Under čl. 5.b st. 1 Zakona the right to flat-rate taxation depends on revenue of the previous tax period. Until 2019 the Zakon itself let the Porezna uprava end flat-rate taxation when current-period revenue exceeded the limit and obliged the taxpayer to report within eight days and to switch 'odmah' to the ordinary base; NN 2019/121/2382 čl. 5 deleted former st. 7 and 8 of čl. 5.b. The Pravilnik čl. 11.a st. 9-11 still contains the eight-day duty and the immediate-switch duty (st. 9 was even re-enacted in 2023/156/2396), so a taxpayer who is entitled by the Zakon to flat-rate taxation for the whole period is forced out in-year, with a sanction-bearing reporting duty, on the basis of a rule the legislator removed. The remaining authorisation (čl. 5.b st. 6: 'visinu ... rokove plaćanja te evidencije i izvješća') does not cover loss of a statutory right or new duties.",
+   "defence": "Čl. 5.b st. 6 Zakona authorises the minister to regulate 'evidencije i izvješća u svezi s paušalnim oporezivanjem', and st. 2 of čl. 5.b (50% rule) and čl. 6 st. 7 refer to thresholds that must be monitored during the period; čl. 34 st. 1-2 Zakona (advance payments by rješenje) gives the Porezna uprava power to re-set advances. The in-year check may be read as an implementation of the 'prethodno razdoblje' test for the next period only.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-02",
+  "bylaw": "2005/95/1885",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/95/1885",
+   "title": "Pravilnik o porezu na dobit",
+   "id": "2005/95/1885#3",
+   "category": "remedies",
+   "bylaw_provision": "čl. 6. st. 10. (dodan 2026/39/469)",
+   "bylaw_quote": "te se u tom slučaju ne izdaje rješenje iz stavka 8. ovoga članka",
+   "law_provision": "Zakon o porezu na dobit, čl. 2. st. 9. i 11. (NN 2025/151/2261)",
+   "law_quote": "osim u slučaju investicijskog fonda za koji je utvrđeno kako je osnovan radi iskorištavanja porezne pogodnosti odnosno na koji se ne može primijeniti izuzeće od oporezivanja",
+   "explanation": "Čl. 2 st. 9 Zakona makes the loss of the exemption depend on a finding ('utvrđeno') that the fund was set up to exploit the tax benefit, and st. 11 authorises the minister only to prescribe the manner of making that finding. Čl. 6 st. 8 Pravilnika provides a rješenje of the Porezna uprava, but st. 10 lets the management company itself conclude that the fund cannot use the exemption, notify the Porezna uprava, and in that case 'ne izdaje se rješenje'. A private party's self-classification thus replaces the official finding, the fund (the persons holding units) gets no decision and no appeal under OPZ, and the fund becomes subject to all provisions of the Zakon without a determination by the tax authority.",
+   "defence": "The case in st. 10 is a voluntary self-assessment by the management company and the Porezna uprava is notified; a person that itself concludes it is not exempt has no adverse decision to appeal, and the taxpayer can still be assessed (rješenje o utvrđivanju) in the ordinary procedure under the Opći porezni zakon.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-03",
+  "bylaw": "2005/95/1885",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/95/1885",
+   "title": "Pravilnik o porezu na dobit",
+   "id": "2005/95/1885#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 7. (dodan 2026/39/469)",
+   "bylaw_quote": "do zadnjeg dana utvrđenog za podnošenje porezne prijave iz članka 35. Zakona dužan je dostaviti u Poreznu upravu informacije o aktivnosti fonda koje osobito sadrže: strukturu imovine i prihoda, strukturu i povezanost ulagatelja, opis upravljačkih prava i druge podatke ovisno o okolnostima",
+   "law_provision": "Zakon o porezu na dobit, čl. 2. st. 11. (NN 2025/151/2261)",
+   "law_quote": "Ministar financija pravilnikom propisuje način utvrđivanja investicijskih fondova iz stavka 9. ovoga članka na koje se ne može primijeniti izuzeće od oporezivanja.",
+   "explanation": "Čl. 2 st. 11 Zakona authorises a pravilnik only on the 'način utvrđivanja' of funds that cannot use the exemption. Čl. 6 st. 7 Pravilnika creates a standing annual reporting duty for the management company of every investment fund (not only those under examination), with an open-ended content ('druge podatke ovisno o okolnostima') and a deadline borrowed from čl. 35 Zakona, which is the return deadline of taxpayers, whereas funds without legal personality are by definition exempt and do not file returns. The Zakon contains no duty of fund managers to report and no sanction basis for it (čl. 38 punishes only taxpayers).",
+   "defence": "The duty can be seen as part of the 'način utvrđivanja' because the authority cannot make the finding required by čl. 2 st. 9 without information; čl. 6 st. 4 only lists the sources, and general information duties exist in the Opći porezni zakon (tax audit, requests for information) and in the sector laws on funds.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-04",
+  "bylaw": "2005/95/1885",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/95/1885",
+   "title": "Pravilnik o porezu na dobit",
+   "id": "2005/95/1885#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 51.a st. 11. (dodan 2023/156/2396)",
+   "bylaw_quote": "Odredbe ovoga članka osim odredbi vezanih uz Dodatak iz stavaka 9. i 10. ovoga članka na odgovarajući način se primjenjuje na subjekte koji su za porezne svrhe rezidenti Europskog gospodarskog područja ili Švicarske Konfederacije.",
+   "law_provision": "Zakon o porezu na dobit, čl. 31.f st. 1.-2. (NN 2023/114/1613)",
+   "law_quote": "na odgovarajući način se primjenjuju i za društva koja su za porezne svrhe rezidenti u državi članici Europskoga gospodarskog prostora",
+   "explanation": "The exemption from withholding tax on interest and royalties (čl. 31.b) is extended by the Zakon to companies resident in EU Member States and, by čl. 31.f, to EEA states; čl. 31.f st. 2 authorises the pravilnik to adapt the procedures 'za društva iz država članica EGP-a' only. Čl. 51.a st. 11 Pravilnika additionally extends the exemption to residents of the Swiss Confederation, which the Zakon does not do. A tax exemption (non-collection of withholding tax) may be created only by law (Ustav čl. 16 and 51); the bylaw widens the Zakon's personal scope.",
+   "defence": "Switzerland is covered by the EU-Swiss agreement of 2004 on measures equivalent to the Savings Directive and the interest/royalties relief, which may bind Croatia as a Member State and be directly applicable, and the provision is favourable to taxpayers; čl. 3 of the DTT with Switzerland may in any case remove withholding tax.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-05",
+  "bylaw": "2005/95/1885",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/95/1885",
+   "title": "Pravilnik o porezu na dobit",
+   "id": "2005/95/1885#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1.",
+   "bylaw_quote": "o tome dostavlja pisanu izjavu nadležnoj ispostavi Porezne uprave do kraja tekuće godine za iduću kalendarsku godinu",
+   "law_provision": "Zakon o porezu na dobit, čl. 2. st. 3. (NN 2019/121/2382)",
+   "law_quote": "ako izjavi da će plaćati porez na dobit umjesto poreza na dohodak",
+   "explanation": "Čl. 2 st. 3 Zakona gives a natural person who determines income as a self-employed person, or starts such activity, the right to opt into profit tax by declaring so, without any deadline; čl. 29 st. 5 Zakona only fixes that the obligation starts in the period after the declaration. The authorisation list in čl. 37 Zakona does not include čl. 2, and čl. 2 contains no pravilnik clause (apart from st. 11 on funds). Čl. 3 st. 1 Pravilnika makes the option available only until the end of the current year for the next year, which excludes e.g. persons starting activity during the year and may be a limit of the right by bylaw. The same applies to the report duty with a 15-day deadline in st. 2 and 5.",
+   "defence": "The deadline serves the organisation of the tax period (the Zakon says the period and the obligation start with the next period) and is a procedural element of 'podrobnije propisuje provedbu' (čl. 1 Pravilnika); the Pravilnik has been applied in this form since 2005 and the legislature has not objected.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-06",
+  "bylaw": "2005/95/1885",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/95/1885",
+   "title": "Pravilnik o porezu na dobit",
+   "id": "2005/95/1885#7",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 30. st. 3. (čl. 30 izmijenjen 2023/156/2396)",
+   "bylaw_quote": "Primatelj darovanja iz članka 7. stavka 8. Zakona dužan je o primljenim darovanjima dostaviti nadležnom ministarstvu izvješće o primljenim sredstvima u ukupnom iznosu uz popis darovatelja najkasnije do 31. ožujka tekuće godine za prethodnu godinu.",
+   "law_provision": "Zakon o porezu na dobit, čl. 7. st. 12. (NN 2023/114/1613)",
+   "law_quote": "Ministar financija pravilnikom propisuje postupak priznavanja rashoda iz stavaka 7. i 8. ovoga članka.",
+   "explanation": "The authorisation covers the 'postupak priznavanja rashoda' of the donor. Čl. 30 st. 3 imposes an annual reporting duty with a fixed deadline on the recipient of donations, who is generally not a taxpayer under this Zakon (associations, institutions, state bodies) and is not named in the Zakon as a bearer of any duty; st. 6 also obliges the taxpayer to deliver data on all donations to the Porezna uprava. The duty of a third party goes beyond the donor's recognition procedure.",
+   "defence": "The report is the evidential basis for the Odluka under čl. 7 st. 8 and for the donor's deduction, so it is part of the 'postupak priznavanja'; the recipient accepts the donation in the strategic-project regime knowingly.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-08",
+  "bylaw": "2017/42/969",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/42/969",
+   "title": "Pravilnik o postupku sklapanja prethodnog sporazuma o transfernim cijenama",
+   "id": "2017/42/969#1",
+   "category": "retroactive",
+   "bylaw_provision": "čl. 14. st. 3.",
+   "bylaw_quote": "Opoziv Sporazuma vrijedi retroaktivno, od prvog dana primjene Sporazuma, odnosno smatra se da Sporazum nije nikad ni sklopljen",
+   "law_provision": "Zakon o porezu na dobit, čl. 14.a st. 2. (NN 2016/115/2527); Ustav čl. 90. st. 4.",
+   "law_quote": "obvezujući je za poreznog obveznika i za Ministarstvo financija, Poreznu upravu za vrijeme za koje je sklopljen",
+   "explanation": "Čl. 14.a st. 2 Zakona makes the advance pricing agreement binding on both sides for the period for which it was concluded and st. 4 authorises the pravilnik to regulate the manner of conclusion, content, validity periods and costs only. Čl. 14 st. 3 Pravilnika lets the Porezna uprava revoke the agreement unilaterally, including for negligence (st. 1 t. a), with effect from the first day of its application, so that the taxpayer loses legal certainty retroactively and transfer prices for closed periods are open to adjustment. Retroactive effect to the taxpayer's detriment is prohibited for bylaws by Ustav čl. 90 st. 4, and the statutory 'binding for the validity period' contradicts it.",
+   "defence": "The agreement is a public-law contract and general contract principles (misrepresentation, fraud) allow ex tunc avoidance; the cause in st. 1 t. a covers incorrect facts supplied by the taxpayer, and the OECD Guidelines (para. 4.138) and the Code of Conduct on APAs contemplate retroactive revocation for misrepresentation. Čl. 13 treats non-negligent errors differently (termination from the period when found).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-09",
+  "bylaw": "2017/42/969",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/42/969",
+   "title": "Pravilnik o postupku sklapanja prethodnog sporazuma o transfernim cijenama",
+   "id": "2017/42/969#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 1.-2. i čl. 5. st. 3.",
+   "bylaw_quote": "Predmet sklapanja Sporazuma su buduće transakcije između povezanih osoba",
+   "law_provision": "Zakon o porezu na dobit, čl. 14.a st. 1. (NN 2025/151/2261, čl. 5.)",
+   "law_quote": "a u poslovno opravdanim okolnostima i za transakcije koje su već u tijeku",
+   "explanation": "Since 1 January 2026 čl. 14.a st. 1 Zakona allows an advance pricing agreement for transactions 'prije nego što su započele' and, in commercially justified circumstances, also for transactions already under way. The Pravilnik was never brought into line (čl. 12 of NN 2025/151/2261 ordered alignment within 60 days): čl. 3 st. 1-2 state that the agreement is concluded before the transactions have started and that its subject matter is future transactions, and čl. 5 st. 3 requires the declaration at least six months before the start of the transaction. The bylaw thus excludes a possibility the law now grants.",
+   "defence": "Čl. 5 st. 3 second sentence already provides that circumstances that changed before conclusion are built into the agreement and apply from the start of the transaction, so a transaction that started before conclusion is partly covered; the Porezna uprava may apply the Zakon directly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-10",
+  "bylaw": "2017/42/969",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/42/969",
+   "title": "Pravilnik o postupku sklapanja prethodnog sporazuma o transfernim cijenama",
+   "id": "2017/42/969#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 13. st. 1. t. d)",
+   "bylaw_quote": "došlo je do promjene poreznih propisa, uključujući i neku odredbu međunarodnog ugovora, bitnih za Sporazum, a nije bilo moguće izmijeniti Sporazum kako bi se uzele u obzir promijenjene okolnosti",
+   "law_provision": "Zakon o porezu na dobit, čl. 14.a st. 2. (NN 2016/115/2527)",
+   "law_quote": "obvezujući je za poreznog obveznika i za Ministarstvo financija, Poreznu upravu za vrijeme za koje je sklopljen",
+   "explanation": "The Zakon fixes the binding force of the agreement for the period for which it was concluded and gives the Porezna uprava no power to terminate it. Čl. 13 Pravilnika allows unilateral termination ('jednostrano') in four situations, among them a change of tax law that was not accommodated, and čl. 13 st. 5 sets the end of the agreement at the end of the tax period in which the law changed. A ground for ending a statutory binding agreement is created by a bylaw, and the remedy against termination is not regulated.",
+   "defence": "Rebus sic stantibus is inherent to such agreements (critical assumptions, čl. 6 st. 5) and čl. 14.a st. 4 authorises the pravilnik to regulate the 'rokove važenja'; termination applies only prospectively (end of the tax period).",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-11",
+  "bylaw": "2024/80/1365",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/80/1365",
+   "title": "Pravilnik o načinu ostvarivanja porezne olakšice za obavljanje djelatnosti na području Grada Vukovara i na potpomognutim područjima",
+   "id": "2024/80/1365#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 6. (u vezi s čl. 8. st. 1.-4. i čl. 9. st. 2.-5.)",
+   "bylaw_quote": "smatra se da isti ne zadovoljavaju uvjete propisane odgovarajućim pravilima o potporama male vrijednosti, odnosno da nisu ispunjeni uvjeti iz članka 28.a Zakona o porezu na dobit odnosno članka 43. Zakona o porezu na dohodak te u godišnjoj poreznoj prijavi ne mogu iskazati umanjenje porezne obveze.",
+   "law_provision": "Zakon o porezu na dobit, čl. 28.a st. 1. i 5. (NN 2016/115/2527)",
+   "law_quote": "više od pet zaposlenika u radnom odnosu na neodređeno vrijeme, pri čemu više od 50% zaposlenika ima prebivalište i borave na potpomognutom području jedinica lokalne samouprave razvrstanih u I. skupinu po stupnju razvijenosti, odnosno na području Grada Vukovara, ne plaćaju porez na dobit.",
+   "explanation": "Čl. 28.a Zakona grants the exemption (Vukovar) or 50% reduction (group I) directly by law to taxpayers meeting the activity and employment conditions, and st. 5 authorises the pravilnik to regulate the 'način ostvarivanja'. The Pravilnik makes the claim conditional on a prior application to the ministry (deadlines: end of February for income tax payers, four months after the period for profit tax payers, čl. 8 st. 2-3), on the ministry's notification by e-mail by end of May (čl. 9 st. 2) and, if documents are not delivered or the tax return is not corrected after the ministry's confirmation, deems the statutory conditions not met and bars the reduction in the return (čl. 9 st. 6; also eight-day correction duty, st. 5). A right that arises by law is thus lost by a procedural default set by a bylaw, and the profit-tax return deadline (30 April) falls before the ministry's notice, so the taxpayer must file first and correct later.",
+   "defence": "Čl. 28.a st. 3 ties the amount to de minimis rules, which require a prior check of the aid ceiling per undertaking, and st. 5 delegates 'način ostvarivanja'; the Commission Regulation on de minimis aid requires the granting authority to inform the undertaking and to verify the cumulation, so a prior notification by the ministry is a necessary implementation step and the deeming rule only reflects that conditions cannot be proven without documents.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-12",
+  "bylaw": "2024/80/1365",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/80/1365",
+   "title": "Pravilnik o načinu ostvarivanja porezne olakšice za obavljanje djelatnosti na području Grada Vukovara i na potpomognutim područjima",
+   "id": "2024/80/1365#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 6.",
+   "bylaw_quote": "Pri izračunu potrebnog broja zaposlenika iz stavka 2. i stavka 3. ovoga članka ubraja se i fizička osoba koja obavlja samostalnu djelatnost obrta i s obrtom izjednačenih djelatnosti",
+   "law_provision": "Zakon o porezu na dobit, čl. 28.a st. 1.-2. (NN 2016/115/2527)",
+   "law_quote": "zapošljavaju više od pet zaposlenika u radnom odnosu na neodređeno vrijeme",
+   "explanation": "The Zakon sets the threshold as more than five employees in an employment relationship for an indefinite period (more than two in čl. 43 Zakona o porezu na dohodak). Čl. 3 st. 6 Pravilnika counts the self-employed owner as one of the employees, so a company-taxpayer or a sole trader with fewer real employees than the Zakon requires can qualify. The bylaw widens the statutory condition for a tax relief (and a state aid).",
+   "defence": "For sole traders (obrtnici) the owner is the only 'zaposlenik' and the rule is a long-standing interpretive clarification of 'zapošljavaju' (also in the 2018 Pravilnik); it favours the taxpayer and the state-aid ceilings still apply.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-13",
+  "bylaw": "2024/80/1365",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/80/1365",
+   "title": "Pravilnik o načinu ostvarivanja porezne olakšice za obavljanje djelatnosti na području Grada Vukovara i na potpomognutim područjima",
+   "id": "2024/80/1365#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 2.",
+   "bylaw_quote": "obavljanje djelatnosti na području Grada Vukovara ili na području jedinica I. skupine podrazumijeva kontinuirano i stalno obavljanje djelatnosti koje u skladu s općim poreznim propisom čini najmanje poslovnu jedinicu korisnika potpore na tom području",
+   "law_provision": "Zakon o porezu na dobit, čl. 28.a st. 1.-2. (NN 2016/115/2527)",
+   "law_quote": "Porezni obveznici koji obavljaju djelatnost na području Grada Vukovara",
+   "explanation": "The Zakon grants the relief to taxpayers that 'obavljaju djelatnost' in the area and requires nothing about a permanent establishment. Čl. 4 st. 2 Pravilnika defines carrying on the activity as a continuous activity amounting at least to a poslovna jedinica, and st. 1 and 4 treat taxpayers seated in the area differently (relief for the whole activity) from those not seated there (relief only for profit of the local establishment, separate bookkeeping). This narrows the statutory condition and creates a seat-based difference not found in the Zakon; for providers from other Member States operating through a branch it also raises a question under Art. 49-56 TFEU.",
+   "defence": "The Zakon leaves 'obavljanje djelatnosti na području' to be specified and čl. 28.a st. 5 authorises 'način ostvarivanja'; the permanent-establishment test follows the Opći porezni zakon and the territorial nature of a regional aid scheme, and for seated taxpayers the whole activity (mobile services) is covered.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G29-15",
+  "bylaw": "2024/80/1365",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/80/1365",
+   "title": "Pravilnik o načinu ostvarivanja porezne olakšice za obavljanje djelatnosti na području Grada Vukovara i na potpomognutim područjima",
+   "id": "2024/80/1365#5",
+   "category": "eu",
+   "bylaw_provision": "čl. 7. st. 2. t. b) i c)",
+   "bylaw_quote": "30.000,00 eura dodijeljen u tri fiskalne godine u skladu s pravilima o potporama male vrijednosti iz članka 2. stavka 3. točke 2. ovoga Pravilnika",
+   "law_provision": "Zakon o porezu na dobit, čl. 28.a st. 3. (NN 2016/115/2527)",
+   "law_quote": "Iznos oslobođenja od plaćanja poreza na dobit iz stavka 1. i 2. ovoga članka utvrđuje se u skladu s odgovarajućim pravilima o potporama male vrijednosti.",
+   "explanation": "Čl. 7 st. 2 sets the ceilings at EUR 30,000 (fisheries and aquaculture) and EUR 20,000 (agriculture) over three fiscal years, although čl. 2 st. 3 itself cites Regulation (EU) 2023/2391 (amending 717/2014) and Regulation (EU) 2019/316 (amending 1408/2013). To my knowledge those amending regulations raised the single-undertaking ceilings to EUR 40,000 (fisheries) and EUR 25,000 (agriculture); I could not verify the figures offline, EU texts are not in the local cache. If so, čl. 28.a st. 3 Zakona ('u skladu s odgovarajućim pravilima') is applied with outdated, lower ceilings and the relief is cut below what the law and the EU rules permit. Needs a check against the consolidated regulations.",
+   "defence": "A Member State may apply lower national caps, and the 20,000 / 30,000 figures may be a deliberate national limit; the Zakon refers to the de minimis rules only for 'utvrđivanje iznosa' and the ministry grants the aid.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

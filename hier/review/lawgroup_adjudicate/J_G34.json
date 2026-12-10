@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G34-00",
+  "bylaw": "2019/25/502",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/25/502",
+   "title": "Pravilnik o glavnim i napajajućim alternativnim investicijskim fondovima",
+   "id": "2019/25/502#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 3. i čl. 12. st. 3.",
+   "bylaw_quote": "Na razmjenu informacija, koja je potrebna u opsegu određenom stavcima 1. i 2. ovoga članka, ne primjenjuju se odredbe drugih zakona koje bi mogle ograničiti opseg razmjene informacija određen ovim Pravilnikom.",
+   "law_provision": "Zakon o alternativnim investicijskim fondovima, čl. 221. st. 3. (NN 2018/21/419)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje način osnivanja glavnih i napajajućih AIF-a, njihova ulaganja i način poslovanja.",
+   "explanation": "A Hanfa pravilnik declares that 'other laws' that could limit information sharing between the depositaries (st. 3 of čl. 10) and between the auditors (čl. 12. st. 3, same wording) do not apply. Čl. 221. st. 3 only lets Hanfa regulate how feeder/master AIFs are set up, invest and operate; it does not let a bylaw switch off other statutes (professional/banking/audit secrecy, data protection). I searched the whole Zakon for a provision of this kind and found none (the nearest, čl. 172. st. 15, is a narrow statutory rule on auditors reporting violations to Hanfa, which shows the legislature does this by law). A bylaw cannot derogate from a law (Ustav čl. 16, 37: limits on rights and data processing only by law).",
+   "defence": "The clause is limited to the scope of information that the Pravilnik itself requires, and the rule is probably meant to mirror the UCITS feeder regime; read narrowly it only says that the agreement may not be refused on grounds of confidentiality clauses, not that statutes are repealed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G34-01",
+  "bylaw": "2019/25/502",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/25/502",
+   "title": "Pravilnik o glavnim i napajajućim alternativnim investicijskim fondovima",
+   "id": "2019/25/502#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 27. st. 1.",
+   "bylaw_quote": "na način i u skladu s Tehničkom uputom za korištenje servisa unosa web obrazaca i dostavu dokumentacije u elektroničkom obliku i Uputom za popunjavanje web obrazaca za UAIF-ove.",
+   "law_provision": "Ustav RH, čl. 90. st. 2.",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "Čl. 27. st. 1 makes it mandatory ('UAIF je dužan') to file the notices under čl. 18, čl. 23 and čl. 24 in the manner prescribed by a Technical Instruction and a form-filling Instruction of Hanfa. Paper filing is allowed only on technical failure (st. 3) and must be followed by electronic filing, so the instructions bind. Neither document is published in Narodne novine (no such act in data/nn_index.jsonl); their content is therefore binding rules by reference to a document outside the official gazette. The Zakon gives no basis to delegate the method of filing to an instruction (searched čl. 8, 171, 177 and the rest of the Zakon for 'elektronič' and 'tehničk').",
+   "defence": "Technical filing instructions are operational, are available on Hanfa's website (a 'dostupan način' under čl. 90. st. 2 Ustav), and čl. 221. st. 3 lets the bylaw regulate 'način poslovanja'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G34-06",
+  "bylaw": "2019/26/541",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/26/541",
+   "title": "Pravilnik o udjelima AIF-ova",
+   "id": "2019/26/541#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 3.",
+   "bylaw_quote": "Prava imatelja udjela AIF-a, propisana člankom 114. stavkom 1. Zakona, kao i prava i tereti na udjelima AIF-a u korist trećih osoba propisana člankom 116. stavkom 1. Zakona, za vrijeme obustave izdavanja i otkupa udjela miruju do datuma prestanka obustave izdavanja i otkupa udjela.",
+   "law_provision": "Zakon o AIF-ovima, čl. 114. st. 1. (NN 2018/21/419); ovlast: čl. 162. st. 7. (NN 2026/13/120)",
+   "law_quote": "Imatelj udjela u AIF-u bez pravne osobnosti ima pravo raspolagati svojim udjelima na način da ih prenese (kupoprodaja, darovanje i sl.) ili optereti (založno pravo, fiducijarni prijenos)",
+   "explanation": "Čl. 9. st. 3 suspends ('miruju') for the whole period of a suspension of issue and redemption the investor's statutory right under čl. 114. st. 1 to dispose of units (sale, gift, pledge, fiduciary transfer) and the rights of third parties on units under čl. 116. st. 1. The authorisation (today čl. 162. st. 7, formerly čl. 163. st. 4; the preamble cites čl. 163. st. 4-5) only covers the manner of receiving requests to acquire or redeem units during suspension, the price and payment deadlines. Čl. 59.a. st. 1. t. 1 defines suspension as a pause of 'izdavanje, otkup i isplata' - not of transfers between holders or of pledges. A bylaw freezing a statutory property right (Ustav čl. 48, 50, 16) without a statutory basis is ultra vires; I searched čl. 59.a, 114-118 and 162 and found no statutory freeze of dispositions.",
+   "defence": "Suspension is a liquidity tool in the investors' interest and 'način zaprimanja zahtjeva za stjecanje' (čl. 162. st. 7) can be read to include acquisition by transfer; the freeze lasts only as long as the suspension.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G34-08",
+  "bylaw": "2019/28/598",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/598",
+   "title": "Pravilnik o vrstama alternativnih investicijskih fondova",
+   "id": "2019/28/598#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 36.d st. 1. i 3., čl. 36.e (dodani NN 27/2026)",
+   "bylaw_quote": "AIF za odobravanje zajmova iz Republike Hrvatske ili druge države članice ne smije odobravati zajmove potrošačima kako su definirani zakonom kojim se uređuje potrošačko kreditiranje niti servisirati kredite dodijeljene potrošačima u Republici Hrvatskoj.",
+   "law_provision": "Zakon o AIF-ovima, čl. 6. st. 5. (NN 2018/21/419; st. 4. dopunjen NN 2021/110/1928)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje obilježja AIF-ova koji se mogu osnovati temeljem ovoga Zakona, klase imovine u koje mogu ulagati, ograničenja ulaganja i kriterije za procjenu ispunjavanja uvjeta za kvalificirane ulagatelje",
+   "explanation": "The 2026 amendment (which declares in the new čl. 1.a that it transposes Directive (EU) 2024/927) introduces for loan-originating AIFs a ban on consumer lending (čl. 36.d st. 1), a ban on UAIFs managing 'originate to distribute' AIFs (st. 3), bans on lending to the UAIF, depositary and group entities (st. 4) and a 5% risk-retention duty held for up to eight years (čl. 36.e). The Zakon as amended by NN 13/2026 contains only definitions, governance and risk-process duties for loan origination (čl. 4 t. 80-82, 58. st. 8, 6. st. 7-8) and no such prohibitions or retention duty; the sanction articles of the Zakon do not mention them either. Čl. 6. st. 5 authorises 'obilježja', 'klase imovine' and 'ograničenja ulaganja'. Prohibitions on an activity of a UAIF and a retention duty are conduct rules that restrict entrepreneurial freedom, which Ustav čl. 50. st. 2 allows only by law. Searched the Zakon for 'zajm', 'potrošač', 'zadržavanj' and the Zakon amendments NN 13/2026 for loan-origination rules.",
+   "defence": "The rules are investment limits within 'ograničenja ulaganja' (čl. 6. st. 5, 217. st. 1), mirror Directive 2024/927 and the Zakon (čl. 6. st. 4) expressly contemplates loan AIFs.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G34-09",
+  "bylaw": "2019/28/598",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/598",
+   "title": "Pravilnik o vrstama alternativnih investicijskih fondova",
+   "id": "2019/28/598#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 35. st. 5. (i čl. 24. st. 3., čl. 24.c st. 6.)",
+   "bylaw_quote": "Iznimno od odredbe članka 217. stavka 7. Zakona ograničenja ulaganja iz stavka 4. ovoga članka mogu biti prekoračena u prve dvije godine od osnivanja zatvorenog AIF-a s privatnom ponudom za ulaganja u nekretnine.",
+   "law_provision": "Zakon o AIF-ovima, čl. 217. st. 7. (NN 2018/21/419)",
+   "law_quote": "Ograničenja ulaganja navedena iz stavka 1. ovoga članka mogu biti prekoračena u prvih šest mjeseci od osnivanja AIF-a, uz dužno poštovanje načela razdiobe rizika i zaštite interesa imatelja udjela.",
+   "explanation": "Three provisions of the Pravilnik expressly state that they apply 'iznimno od odredbe članka 217. stavka 7. Zakona' and extend the statutory 6-month period during which investment limits may be exceeded to two years (čl. 35. st. 5, private real-estate AIFs), three years (čl. 24. st. 3, closed public real-estate AIFs) and four years (čl. 24.c st. 6, added NN 155/2022, open public real-estate AIFs). A bylaw cannot make an exception to a statute; čl. 217. st. 1 makes the bylaw's limits binding but čl. 217. st. 7 fixes the only tolerated time of excess. Searched the Zakon for another provision allowing longer periods and found none.",
+   "defence": "The investment limits are themselves set by the Pravilnik (čl. 217. st. 1), so the Agency may define their start of application; the 'iznimno' wording is only a loose way to say that the limits do not bind during the build-up phase.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G34-10",
+  "bylaw": "2019/28/598",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/598",
+   "title": "Pravilnik o vrstama alternativnih investicijskih fondova",
+   "id": "2019/28/598#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 27. st. 2.",
+   "bylaw_quote": "Ako se imovina AIF-a ulaže u udjele investicijskih fondova kojima upravlja, izravno ili na temelju delegiranja, isti UAIF ili neko drugo društvo s kojim je taj UAIF povezan zajedničkom upravom ili kontrolom, ili značajnim izravnim ili neizravnim međusobnim vlasničkim udjelom, takav UAIF ili drugo društvo ne smiju zaračunavati ulaznu ili izlaznu naknada kod ulaganja AIF-a u udjele tih drugih investicijskih fondova.",
+   "law_provision": "Zakon o AIF-ovima, čl. 216. st. 1.-2. (NN 2018/21/419)",
+   "law_quote": "Prilikom izdavanja ili otkupa udjela AIF-a ulagatelju se naplaćuje cijena udjela te ulazna i izlazna naknada, kada je to primjenjivo.",
+   "explanation": "For private-offering AIFs (professional and qualified investors only) the Pravilnik forbids the UAIF or an affiliate from charging entry or exit fees when the AIF invests in funds of the same group. The Zakon regulates fees in čl. 216 and bans them only in listed cases (liquidation, change of sub-fund, early termination); the delegation in čl. 6. st. 5 covers 'ograničenja ulaganja', not the price a management company may charge, and I found no other Zakon provision (searched 'ulazn', 'izlazn', 'naknad' and the fund-of-funds rules). The same ban for public funds copies the UCITS regime, but nothing equivalent is required for private AIFs by the Zakon.",
+   "defence": "A ban on double charging is a condition for the AIF to invest in related funds, hence an 'ograničenje ulaganja' in the wide sense of čl. 6. st. 5, and čl. 27 is about investment in AIFs.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G34-12",
+  "bylaw": "2022/155/2485",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/155/2485",
+   "title": "Pravilnik o strukturi i sadržaju godišnjih i polugodišnjih izvještaja i drugih izvještaja alternativnog investicijskog fonda",
+   "id": "2022/155/2485#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 7. st. 1.-2.",
+   "bylaw_quote": "UAIF je dužan za AIF kojim upravlja godišnje izvještaje iz članka 3. stavka 1. ovoga Pravilnika, zajedno s revizorskim izvješćem o obavljenoj reviziji godišnjih izvještaja i godišnjim izvješćem AIF-a",
+   "law_provision": "Ustav RH, čl. 90. st. 2.",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "Čl. 7. st. 1 and 2 oblige the UAIF to file the annual and other reports electronically 'u skladu s tehničkom uputom Hanfe' and 'na način i u skladu s tehničkom uputom Hanfe'. The technical instruction (file formats, channel, validation) is not published in Narodne novine (no such act in data/nn_index.jsonl) and its content is not defined by the Pravilnik. The Zakon's delegation (čl. 171. st. 5-7: 'strukturu, sadržaj, način i rokove dostave') is to the Pravilnik itself, which is the act that must be published; sub-delegating the method of filing to an unpublished instruction passes binding detail to a document outside the official gazette.",
+   "defence": "A technical instruction on file format is operational and available on Hanfa's website; the rules on structure, content and deadlines are in the Pravilnik and its annexes.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G34-13",
+  "bylaw": "2022/155/2485",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/155/2485",
+   "title": "Pravilnik o strukturi i sadržaju godišnjih i polugodišnjih izvještaja i drugih izvještaja alternativnog investicijskog fonda",
+   "id": "2022/155/2485#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 7. i 9. (od NN 66/2026: st. 5. i 7.)",
+   "bylaw_quote": "Statistička izvješća iz stavka 1. alineje 6. ovog članka su izvješća o radu AIF-a čiji sadržaj, oblik i rokove dostave, ovisno o potrebi istraživanja/analize sustava nebankarskih financijskih usluga, izvještavanja javnosti i korisnika usluga te razmjene informacija s drugim nadzornim tijelima i/ili institucijama nadležnim za statistiku, kreira Hanfa.",
+   "law_provision": "Zakon o AIF-ovima, čl. 171. st. 7. (NN 2018/21/419)",
+   "law_quote": "Osim izvještaja iz stavaka 2. i 3. ovoga članka, Agencija pravilnikom detaljnije propisuje strukturu, sadržaj, način i rokove dostave drugih izvještaja AIF-a koja je UAIF obvezan sastavljati za potrebe Agencije.",
+   "explanation": "Čl. 171. st. 7 requires the Agency to prescribe by pravilnik the structure, content and deadlines of 'other reports'. Čl. 5. st. 7 and 9 leave all three to Hanfa itself ('kreira Hanfa', 'na način i u rokovima prema zahtjevu Hanfe'): the content, form and deadlines of a reporting duty (enforceable through the misdemeanour provisions of the Zakon) are set by individual, unpublished requests rather than in the published bylaw. This is a sub-delegation of what the law reserves for the pravilnik and conflicts with Ustav čl. 90. st. 2. The provision survived the 2026 amendment (NN 66/2026), only renumbered.",
+   "defence": "Statistical surveys are by nature ad hoc and Hanfa's general supervisory power to request data (čl. 7. st. 3 of the Pravilnik and the Zakon) supports it; čl. 5. st. 8 limits reuse of other authorities' questionnaires.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

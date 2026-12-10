@@ -1,0 +1,201 @@
+[
+ {
+  "cid": "C1cb01b7c",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering instruction not parsed",
+  "explanation": "NN 40/19 art. 88 deletes t.1 and renumbers 2.-9. to 1.-8. and old 10. to 9. (instruction unparsed by us); the published text is consistent."
+ },
+ {
+  "cid": "C0f370261",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "NN 143/13 replaces t. 13 of art. 11 but prints the replacement as '3.' instead of '13.', so the amended article has two points numbered 3 and no 13.",
+  "evidence": {
+   "citing_eli": "2013/143/3069",
+   "citing_quote": "3. priprema interne pisane procedure za provedbu svojih funkcija, sukladno smjernicama koje je donijelo Koordinacijsko tijelo",
+   "target_eli": "2012/78/1834",
+   "target_quote": "13. priprema interne pisane procedure za provedbu svojih funkcija,"
+  }
+ },
+ {
+  "cid": "C64621d3c",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: deletion/renumbering of points not applied",
+  "explanation": "NN 143/13 art. 7 deletes t. 19 and renumbers 20-23 to 19-22 consistently; our article failed to apply it (stavak 2 unlabelled in base), giving duplicates."
+ },
+ {
+  "cid": "Cbb276b39",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering/insert instructions unparsed",
+  "explanation": "NN 12/18 inserts new t. 2 and says 'Dosadašnje točke 2. do 20. postaju točke 3. do 21.'; the 2015 insert of 9.-20. was also unparsed by us, so our article is garbled."
+ },
+ {
+  "cid": "C5bcda4fa",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insertion of points 11 and 12 not applied (unparsed)",
+  "explanation": "NN 13/26 art. 91 adds new points 11 and 12 (unparsed by us) and then renumbers old 11 to 13; published text is consistent."
+ },
+ {
+  "cid": "C11b31f0b",
+  "verdict": "fault",
+  "fault_type": "skipped-label",
+  "severity": "clerical",
+  "explanation": "NN 13/26 art. 103 deletes t. 46 of art. 284 st. 1 ('Točka 46. briše se.') without renumbering the following points, so numbering jumps from 45 to 47.",
+  "evidence": {
+   "citing_eli": "2026/13/120",
+   "citing_quote": "Točka 46. briše se.",
+   "target_eli": "2026/13/120",
+   "target_quote": "45. otkup obavi in specie, a on nije predviđen pravilima zatvorenog AIF-a bez pravne osobnosti"
+  }
+ },
+ {
+  "cid": "C263e14a6",
+  "verdict": "artefact",
+  "artefact_cause": "parser: definitions 1. and 5. parsed as headings",
+  "explanation": "Published art. 3 has points 1-13 continuous; points 1, 5, 12 were parsed as headings."
+ },
+ {
+  "cid": "C900d948e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumber-and-insert instructions mis-ordered",
+  "explanation": "NN 156/23 art. 97 renumbers and inserts points consistently in new numbering; our consolidation applied them out of order, so the article is scrambled."
+ },
+ {
+  "cid": "C83c96590",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumber-and-insert instructions mis-ordered",
+  "explanation": "Same: the 2023 renumbering of art. 201 is internally consistent; the gap/duplicate arises from our ordering of the instructions."
+ },
+ {
+  "cid": "C78e8934e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering instruction not parsed",
+  "explanation": "NN 156/23 art. 67 says 'Točka 5. postaje točka 6' (no final full stop), which we did not parse, causing duplicate 5 and a gap at 6."
+ },
+ {
+  "cid": "C1bb909a1",
+  "verdict": "artefact",
+  "artefact_cause": "parser: dash items between points broke label sequence",
+  "explanation": "Published art. 5 has points 1-60 continuous (45 followed by 46); the skip is from our handling of dash sub-items."
+ },
+ {
+  "cid": "Cc75498ef",
+  "verdict": "artefact",
+  "artefact_cause": "parser: wrapped date '10. 4. 2014.)' read as point 10",
+  "explanation": "Text fragment '10. 4. 2014.)' is the tail of a date inside a definition, not a list point."
+ },
+ {
+  "cid": "C598557d7",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering with sub-points mishandled",
+  "explanation": "NN 18/22 art. 5 deletes t. 1 and renumbers 2-7 to 1-6 consistently; our article shows wrong labels (1,2,3,5,5,6)."
+ },
+ {
+  "cid": "Cf70fe5b9",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insertions applied out of order",
+  "explanation": "NN 36/22 art. 11 inserts new 7-8 and 11 and renumbers old 7-9 consistently; our article misplaces them."
+ },
+ {
+  "cid": "C16d22f98",
+  "verdict": "artefact",
+  "artefact_cause": "parser: point 8 parsed as heading",
+  "explanation": "Published art. 3 has points 1-11 continuous; point 8 was parsed as a heading."
+ },
+ {
+  "cid": "C4c453b95",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering not applied",
+  "explanation": "NN 40/19 art. 7 deletes t. 6 and says 'Dosadašnje točke 7. do 15. postaju točke 6. do 14.'; earlier unparsed insertions meant we did not apply it."
+ },
+ {
+  "cid": "C59fb32c6",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: points 4 and 5 dropped",
+  "explanation": "The 2018 amendment replaces only t. 3 and 6; points 4 and 5 remain in the published law but our consolidation dropped them."
+ },
+ {
+  "cid": "C96f52b86",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insertions applied out of order",
+  "explanation": "NN 110/26 art. 46 inserts and renumbers points consistently; our ordering of the instructions scrambled the article."
+ },
+ {
+  "cid": "Cffab5bce",
+  "verdict": "fault",
+  "fault_type": "skipped-label",
+  "severity": "clerical",
+  "explanation": "NN 47/23 art. 3 deletes points 95 and 99 of art. 4 st. 1 ('Točke 95. i 99. brišu se.') without renumbering the later points, so numbering skips 95 and 99.",
+  "evidence": {
+   "citing_eli": "2023/47/808",
+   "citing_quote": "Točke 95. i 99. brišu se."
+  }
+ },
+ {
+  "cid": "C8d93f0bf",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replacement of stavci 5-8 not applied (unparsed)",
+  "explanation": "NN 144/20 renumbers 5-8 to 2-5 and 9 to 6; the 'mijenjaju se i glase' instruction was unparsed by us."
+ },
+ {
+  "cid": "C81043fc2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavak placed at end",
+  "explanation": "NN 13/26 adds new stavak 1 at the start and renumbers the others; we appended it at the end."
+ },
+ {
+  "cid": "C1057fbff",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavak placed at end",
+  "explanation": "Amendments insert new stavci 1 and 2 and renumber consistently; we placed them at the end."
+ },
+ {
+  "cid": "C83719373",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavak placed out of order",
+  "explanation": "NN 144/12 inserts new stavak 4 and renumbers 4-5 to 5-6; we placed the new stavak 4 last."
+ },
+ {
+  "cid": "C3930c831",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering instruction not parsed",
+  "explanation": "NN 145/13 adds new stavci 1-2 and renumbers old 1-2 to 3-4 (typo-ed full stop, unparsed by us)."
+ },
+ {
+  "cid": "C0db6d8cb",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavak placed at end",
+  "explanation": "NN 114/26 adds new stavak 1 and renumbers 1-3 to 2-4; we appended the new one at the end."
+ },
+ {
+  "cid": "Cc1085128",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert/renumber applied out of order",
+  "explanation": "NN 115/16 art. 12 inserts new stavci 2 and 4 and renumbers old ones consistently; our order is scrambled."
+ },
+ {
+  "cid": "C17ab89f8",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert/renumber applied out of order",
+  "explanation": "NN 48/26 insert 7 and 'dosadašnji stavak 6. postaje stavak 8' are consistent with old numbering; our order is scrambled."
+ },
+ {
+  "cid": "Cace0581e",
+  "verdict": "artefact",
+  "artefact_cause": "parser: 'Članak10.' without space merged article 10 into article 9",
+  "explanation": "Article 10 header lacks a space so its stavci were attached to art. 9."
+ },
+ {
+  "cid": "C419061ee",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavak placed at end",
+  "explanation": "NN 151/22 inserts new stavak 1 and renumbers 1-3 to 2-4; we placed it last, after a heading fragment."
+ },
+ {
+  "cid": "C528583fd",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert/renumber applied out of order",
+  "explanation": "NN 144/21 art. 30 uses 'Iza stavka 8. dodaje se stavak 9.' and 'dosadašnji stavak 8. postaje stavak 10.' consistently; our order is scrambled."
+ }
+]

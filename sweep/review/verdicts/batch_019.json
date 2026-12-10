@@ -1,0 +1,268 @@
+[
+ {
+  "cid": "C721e371e",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Article 550.k(2) cites 550.i stavak 7 for the acceptance period of the severance offer; 550.i has only 3 stavci. The rule is in 550.j stavak 7 (offer acceptance period one month), so 550.j was meant.",
+  "evidence": {
+   "citing_eli": "2011/152/3144",
+   "citing_quote": "može do isteka roka koji je u članku 550.i stavak 7. ovoga Zakona propisan za prihvat ponude od suda",
+   "target_eli": "2011/152/3144",
+   "target_quote": "Primjerena otpremnina mora se ponuditi u roku od mjesec dana od dana primitka zahtjeva. Rok za prihvat ponude je mjesec dana."
+  }
+ },
+ {
+  "cid": "C8ab8594d",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "The 2023 text cites 550.i stavak 8 for security given to members; 550.i has only 3 stavci. The security duty is in 550.j stavak 6, so 550.j(6) was meant.",
+  "evidence": {
+   "citing_eli": "2023/130/1794",
+   "citing_quote": "dano osiguranje iz članka 550.i stavka 8. ovoga Zakona, odnosno da je takvo osiguranje dano vjerovnicima",
+   "target_eli": "2011/152/3144",
+   "target_quote": "moraju na njegov zahtjev dati osiguranje. Zahtjev za osiguranjem član društva mora istaknuti zajedno sa zahtjevom za isplatu otpremnine."
+  }
+ },
+ {
+  "cid": "Ca63b33f7",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 582.j cites 582.e stavak 8 for the works council opinion, but 582.e has only 7 stavci and none deals with the works council opinion; a wrong article/stavak was cited.",
+  "evidence": {
+   "citing_eli": "2023/130/1794",
+   "citing_quote": "kopija mišljenja radničkog vijeća ili, ako takvo vijeće ne postoji, radnika društva iz članka 582.e stavka 8. ovoga Zakona",
+   "target_eli": "2023/130/1794",
+   "target_quote": "(7) Nadzorni odnosno upravni odbor društva koje se preoblikuje, ako taj u društvu postoji, dužan je provjeriti plan prekograničnog preoblikovanja"
+  }
+ },
+ {
+  "cid": "C2193306e",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 77(3) (2008) cites the pravilnik in article 15 stavak 2; NN 114/11 replaced article 15 with a single paragraph without stavak 2 and did not update article 77.",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "donijeti pravilnike iz članka 12. stavka 2. i stavka 4. i članka 15. stavka 2. ovoga Zakona",
+   "target_eli": "2011/114/2222",
+   "target_quote": "Osobe koje su zaposlene u trgovačkom društvu ili obrtu registriranom za obavljanje djelatnosti trgovine na radnom mjestu prodavača ili trgovačkog poslovođe"
+  }
+ },
+ {
+  "cid": "Cbed268cb",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 5(1) cites article 7 stavak 6 (the wholesale fish market regulation); NN 30/14 deleted stavci 4 and 5 and renumbered stavak 6 as stavak 4 without updating article 5.",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "kao i na tržnicama na veliko ribom iz članka 7. stavka 6. ovoga Zakona",
+   "target_eli": "2014/30/508",
+   "target_quote": "Dosadašnji stavak 6. postaje stavak 4."
+  }
+ },
+ {
+  "cid": "C5fde75d7",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 5(1) cites article 10 stavak 1 podstavak 13 (and 9); NN 30/14 deleted podstavak 7 and renumbered later ones so that 13 became 12 (and 9 became 8), leaving the reference stale, pointing to a non-existent 13th podstavak.",
+  "evidence": {
+   "citing_eli": "2011/114/2222",
+   "citing_quote": "na način iz članka 10. stavka 1. podstavka 2., 3., 4., 9. i 13. ovoga Zakona",
+   "target_eli": "2014/30/508",
+   "target_quote": "Dosadašnji podstavak 13., koji postaje podstavak 12., mijenja se i glasi:"
+  }
+ },
+ {
+  "cid": "Cc5c7b155",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 77(3) cites the pravilnik in article 12 stavak 4; NN 30/14 deleted stavak 4 of article 12 without updating article 77(3).",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "donijeti pravilnike iz članka 12. stavka 2. i stavka 4. i članka 15. stavka 2. ovoga Zakona",
+   "target_eli": "2014/30/508",
+   "target_quote": "Stavak 4. briše se."
+  }
+ },
+ {
+  "cid": "C5d402ad8",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The reference is to articles of the earlier Zakon o trošarinama (NN 22/13 ...) as identified by the NN citation that follows, not to the 2018 law."
+ },
+ {
+  "cid": "C0200eae0",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 84. stavka 9. Zakona o trošarinama (NN 22/13 ...)' cites the older Zakon o trošarinama, not the 2018 law whose article 84 has two stavci."
+ },
+ {
+  "cid": "Ca038a337",
+  "verdict": "unclear",
+  "explanation": "1995 act: article 10 is one merged paragraph in the web text with three sentences (stavak 3 plausibly the last); digitisation: paragraph breaks possibly lost."
+ },
+ {
+  "cid": "Ce6c97195",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article 23 merged into article 22 block",
+  "explanation": "The block for article 22 actually contains 'Članak 23.' inline; the cited stavak 2 is in article 23, whose stavci are run together by the digitisation, so no fault shown."
+ },
+ {
+  "cid": "Ce361d596",
+  "verdict": "unclear",
+  "explanation": "1995 act: article 29 is a single merged block of several sentences; stavak 2 is plausible; digitisation: paragraph breaks possibly lost."
+ },
+ {
+  "cid": "Cc54e329c",
+  "verdict": "unclear",
+  "explanation": "1995 act: point 2 exists inline in the merged article 36 text; stavak/točka layout lost in the digitisation; paragraph breaks possibly lost."
+ },
+ {
+  "cid": "C3568c2fc",
+  "verdict": "unclear",
+  "explanation": "1995 act: article 36 is one merged block; its second sentence (protective measure) is plausibly stavak 2; digitisation: paragraph breaks possibly lost."
+ },
+ {
+  "cid": "Cf41a9713",
+  "verdict": "unclear",
+  "explanation": "1995 act: article 39 is one merged block of four sentences; third sentence is the pomoćni inspektori rule, consistent with 'stavka 3.'; digitisation: paragraph breaks possibly lost."
+ },
+ {
+  "cid": "C65d4e621",
+  "verdict": "artefact",
+  "artefact_cause": "detector: točka attached to wrong unit",
+  "explanation": "'članka 86. stavka 2. točke 43.' is a separate reference: article 86(2) point 43 exists. The detector attached the točka to article 13 stavak 1."
+ },
+ {
+  "cid": "Cf21266eb",
+  "verdict": "artefact",
+  "artefact_cause": "detector: točka attached to wrong unit",
+  "explanation": "'članka 70. stavka 1. točke 17.' is a separate reference and article 70 point 17 exists; the detector attached the točka to article 13."
+ },
+ {
+  "cid": "C96277f36",
+  "verdict": "artefact",
+  "artefact_cause": "detector: qualifier applies to last-cited article only",
+  "explanation": "'članaka 483. i 485. stavka 1. točaka 1. do 5.': article 485 stavak 1 has points 1-8, so points 1-5 refer to it; article 483 is cited as a whole."
+ },
+ {
+  "cid": "Cad8d2cd6",
+  "verdict": "artefact",
+  "artefact_cause": "detector: qualifier applies to last-cited article only",
+  "explanation": "'članaka 483. i 485. stavka 1. točke 3.': point 3 exists in article 485(1); article 483 is cited as a whole."
+ },
+ {
+  "cid": "Cd35fd0f4",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 703 point 20 cites article 345 stavak 6, but article 345 has five stavci; the identification-number duty is in stavak 5, which was probably meant.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "a u skladu s člankom 345. stavkom 6. ovoga Zakona",
+   "target_eli": "2018/65/1329",
+   "target_quote": "(5) Izdavatelji financijskih instrumenata uvrštenih na MTP ili OTP moraju osigurati postojanje identifikacijskog broja odnosno identifikacijske oznake sukladno odredbama članka 3. Delegirane uredbe (EU) br. 2017/585."
+  }
+ },
+ {
+  "cid": "Cd59a1d35",
+  "verdict": "artefact",
+  "artefact_cause": "detector: article number read as stavak",
+  "explanation": "'članka 284. stavka 1. i 285. stavka 1.' cites article 284(1) and article 285(1); both exist."
+ },
+ {
+  "cid": "C621ad285",
+  "verdict": "artefact",
+  "artefact_cause": "detector: article range misread",
+  "explanation": "'članci 57. do 74., članak 75. stavci 2. do 9.' cites whole articles 57-74 and then article 75 stavci 2-9; article 75 has stavci 1-9, so nothing dangles."
+ },
+ {
+  "cid": "Ccf822426",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "The same 2021 act replaces article 222 with a single-paragraph text (points 1-5), yet new article 224 cites 'članka 222. stavka 5. točke 2.'; there is no stavak 5.",
+  "evidence": {
+   "citing_eli": "2021/83/1515",
+   "citing_quote": "kao nadležno tijelo iz članka 222. stavka 5. točke 2. ovoga Zakona",
+   "target_eli": "2021/83/1515",
+   "target_quote": "2. institucionalnim sustavima zaštite iz članka 113. stavka 7. Uredbe (EU) br. 575/2013"
+  }
+ },
+ {
+  "cid": "C004e0fed",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Transitional article 736(3) refers to pravilnici under article 462 stavak 6; NN 83/21 deleted stavak 6 of article 462 without adjusting article 736.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "pravilnike čije je donošenje propisano člankom 462. stavkom 6. i člankom 478. stavkom 4. ovoga Zakona",
+   "target_eli": "2021/83/1515",
+   "target_quote": "Stavak 6. briše se."
+  }
+ },
+ {
+  "cid": "Cc5dc692a",
+  "verdict": "artefact",
+  "artefact_cause": "parser: podtočke a) b) not nested",
+  "explanation": "Point 1 of article 38(2) in the published text has podtočke a) and b); the parser flattened them."
+ },
+ {
+  "cid": "C040e5eee",
+  "verdict": "artefact",
+  "artefact_cause": "parser: podtočke a) b) not nested",
+  "explanation": "Point 1 of article 38(2) has podtočka b) in the published text; the parser flattened the podtočke."
+ },
+ {
+  "cid": "Cb0a39452",
+  "verdict": "artefact",
+  "artefact_cause": "detector: točke attached to wrong unit",
+  "explanation": "'članka 352. stavka 3., točaka 3., 4. i 6.' means points 3, 4 and 6 of article 352(3), which exist; the detector attached them to article 123."
+ },
+ {
+  "cid": "C7a83e0fd",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 123/26 replaced article 321 with a text of three stavci (the old stavak 5 is gone) but article 345(3) still excepts 'članka 321. stavka 5.'.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "osim zahtjeva iz članka 321. stavka 5. ovoga Zakona",
+   "target_eli": "2026/123/1465",
+   "target_quote": "(3) Burza mora omogućiti članovima uređenog tržišta pristup podacima iz stavka 2. ovoga članka koji su javno objavljeni"
+  }
+ },
+ {
+  "cid": "Ca5ffcd34",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 31(1) refers to the Government decree under article 8 stavak 4; NN 96/19 deleted stavak 4 without updating article 31.",
+  "evidence": {
+   "citing_eli": "2014/19/360",
+   "citing_quote": "Vlada će uredbu iz članka 8. stavka 4. ovoga Zakona donijeti u roku od šest mjeseci",
+   "target_eli": "2019/96/1862",
+   "target_quote": "Stavak 4. briše se."
+  }
+ },
+ {
+  "cid": "Ccf3aa640",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 31 refers to the naputak in article 13 stavak 2; NN 57/18 deleted that stavak (and article 14 stavak 2) without amending article 31.",
+  "evidence": {
+   "citing_eli": "2013/93/2072",
+   "citing_quote": "donijeti naputak iz članka 13. stavka 2. i članka 14. stavka 2. ovoga Zakona",
+   "target_eli": "2018/57/1158",
+   "target_quote": "U članku 13. stavak 2. briše se."
+  }
+ }
+]

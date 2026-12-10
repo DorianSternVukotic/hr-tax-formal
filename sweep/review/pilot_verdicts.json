@@ -1,0 +1,275 @@
+[
+ {
+  "cid": "C3d440ba5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted art. 126.b not applied",
+  "explanation": "The cited unit exists in the published act (inserted article or lettered point) but our consolidation or parser did not represent it.",
+  "old_cid": "C00939",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "C287073cc",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Penalty provision cites art. 63 točke 1. do 3.; the 2023 amendment rewrote art. 63 with only two točke (original third point, fee for exit, is now point 2) without updating the misdemeanour provision.",
+  "evidence": {
+   "citing_eli": "2018/115/2237",
+   "citing_quote": "naknade koje nisu propisane člankom 63. točkama 1. do 3. ovoga Zakona",
+   "target_eli": "2023/156/2392",
+   "target_quote": "2. naknada za izlaz iz mirovinskog fonda u prve tri godine članstva"
+  },
+  "old_cid": "C00943",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "C295e82e8",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted art. 126.b not applied",
+  "explanation": "The cited unit exists in the published act (inserted article or lettered point) but our consolidation or parser did not represent it.",
+  "old_cid": "C00956",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "Cb4ae72d1",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted art. 126.b not applied",
+  "explanation": "The cited unit exists in the published act (inserted article or lettered point) but our consolidation or parser did not represent it.",
+  "old_cid": "C00957",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "Cdf3326b8",
+  "verdict": "artefact",
+  "artefact_cause": "scope: cited provisions belong to Zakon o kamatama (NN 94/04)",
+  "explanation": "The reference is to another law (Zakon o kamatama), not this Act.",
+  "old_cid": "C00976",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "C50bebe74",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 30 consists of a single stavak (five sentences), so \"stavka 5.\" does not exist; probably the fifth sentence (improper wearing of decorations) was meant.",
+  "evidence": {
+   "citing_eli": "1995/20/377",
+   "citing_quote": "oduzeti odlikovanje ili priznanje u slučaju iz članka 30. stavka 5. ovoga Zakona",
+   "target_eli": "1995/20/377",
+   "target_quote": "Odlikovanja se ne smiju nositi i isticati na način i u prigodama u kojima bi se vrijeđali ugled"
+  },
+  "old_cid": "C00959",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "C2c5da827",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Art. 15 st. 2 has two dash podstavci and numbered točke 1.-10.; the cited \"podstavka 10.\" should be \"točke 10.\".",
+  "evidence": {
+   "citing_eli": "2022/46/573",
+   "citing_quote": "iz članka 15. stavka 2. podstavka 10. ovoga Zakona",
+   "target_eli": "2022/46/573",
+   "target_quote": "10. da ne ispunjava ili je prestao ispunjavati obveze koje proizlaze iz odredbi članaka 10., 12., 13."
+  },
+  "old_cid": "C00962",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "C56cf989d",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 74.a refers to registration in the imenik stranih odvjetnika \"u skladu sa člankom 34.b\", but the Act has no art. 34.b; foreign lawyers are registered under art. 36.a/36.b, which was probably meant.",
+  "evidence": {
+   "citing_eli": "2008/117/3374",
+   "citing_quote": "u skladu sa člankom 34.b ovoga Zakona",
+   "target_eli": "2008/117/3374",
+   "target_quote": "odvjetnički poziv pod nazivom »odvjetnik« sukladno članku 36.a ovoga Zakona"
+  },
+  "old_cid": "C00984",
+  "pilot": "batch_015.json"
+ },
+ {
+  "cid": "C427e0fbc",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier instruction in same act renumbered/deleted stavci, 'dosadašnji' numbering not honoured",
+  "old_cid": "C05878",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "Cb41e961a",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Amendment quotes 'u roku od 21 mjeseca' but the base text of čl. 84 st. 1 reads 'u roku od 21 mjesec'; the words to be replaced do not occur as quoted.",
+  "evidence": {
+   "citing_eli": "2002/32/699",
+   "citing_quote": "u roku od 21 mjeseca",
+   "target_eli": "1999/78/1393",
+   "target_quote": "u roku od 21 mjesec računajući od datuma prvenstva"
+  },
+  "old_cid": "C05781",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C2f6d9af8",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier instruction in same act renumbered/deleted stavci, 'dosadašnji' numbering not honoured",
+  "old_cid": "C06049",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "Cf07f796a",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Amendment quotes 'u dinarskoj protuvrijednosti od 70 do 200 DEM' but čl. 26 st. 2 has no 'od' before '70 do 200 DEM'.",
+  "evidence": {
+   "citing_eli": "1998/164/2020",
+   "citing_quote": "u dinarskoj protuvrijednosti od 70 do 200 DEM",
+   "target_eli": "1993/76/1550",
+   "target_quote": "u dinarskoj protuvrijednosti 70 do 200 DEM i odgovorna osoba političke stranke"
+  },
+  "old_cid": "C06131",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C4bfdb40b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier instruction in same act renumbered/deleted stavci, 'dosadašnji' numbering not honoured",
+  "old_cid": "C06161",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C54aac761",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 2016 'točka se zamjenjuje zarezom i dodaje' insert not applied, so later amendment finds no unit",
+  "old_cid": "C06808",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C4081779e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 2016 'točka se zamjenjuje zarezom i dodaje' insert not applied, so later amendment finds no unit",
+  "old_cid": "C06809",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "Cc4aa37d3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 2016 'točka se zamjenjuje zarezom i dodaje' insert not applied, so later amendment finds no unit",
+  "old_cid": "C06812",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "Cd6b0058b",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 94 st. 2 of the 2016 Act already says 'od 12%' and never contained 'od 10 %'; the instruction to replace 10 % with 12 % cannot be carried out.",
+  "evidence": {
+   "citing_eli": "2023/114/1609",
+   "citing_quote": "U članku 94. stavku 2. riječi: »od 10 %« zamjenjuju se riječima: »od 12 %«.",
+   "target_eli": "2016/115/2525",
+   "target_quote": "e oporezuju stopom predujma poreza na dohodak od 12%"
+  },
+  "old_cid": "C06297",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C1ec0095f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replaced stavak 2 stored unlabelled, so 'iza stavka 2' not found",
+  "old_cid": "C06291",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C1e8a5105",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Quoted words end 'organizaciju sastanka' but the base text of čl. 3 reads 'organizaciju sastanaka'.",
+  "evidence": {
+   "citing_eli": "2013/22/362",
+   "citing_quote": "primjerenih za obavljanje aktivnosti i organizaciju sastanka",
+   "target_eli": "2004/105/2022",
+   "target_quote": "primjerenih za obavljanje aktivnosti i organizaciju sastanaka"
+  },
+  "old_cid": "C06341",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C18c62390",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci of čl. 3 (stavak 3 exists as third paragraph)",
+  "old_cid": "C06342",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "Ceb6101fa",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 2018 amendment adding '(1)' label and stavak 2 not applied",
+  "old_cid": "C06427",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "Caeb471a1",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Quoted list omits 'ministra financija' which stands between 'poduzetništvo' and 'ministra rada' in čl. 17 st. 4, so the words do not occur as quoted.",
+  "evidence": {
+   "citing_eli": "2007/63/1961",
+   "citing_quote": "»ministra za obrt, malo i srednje poduzetništvo, ministra rada i socijalne skrbi",
+   "target_eli": "2002/29/630",
+   "target_quote": "ministra za obrt, malo i srednje poduzetništvo, ministra financija, ministra rada i socijalne skrbi"
+  },
+  "old_cid": "C06764",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C2a3d2142",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled hard-wrapped stavci/alineje in 1994 text (stavak 4 alineja 2 exists)",
+  "old_cid": "C06895",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "Cf9d14688",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled hard-wrapped stavci/alineje in 1994 text (alineja 3 exists)",
+  "old_cid": "C06896",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C9b875b9e",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Words to delete are quoted as 'zatočenih ili nestalih' but čl. 20 alineja 2 reads 'zatočenih i nestalih'.",
+  "evidence": {
+   "citing_eli": "1995/36/725",
+   "citing_quote": "i obiteljima zatočenih ili nestalih hrvatskih branitelja",
+   "target_eli": "1994/2/11",
+   "target_quote": "zatočenih i nestalih hrvatskih branitelja: u roku od 3 godine,"
+  },
+  "old_cid": "C06898",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C435922eb",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: 'Dosadašnji stavak 3. postaje stavak 4' not applied after insert of new stavak 3",
+  "old_cid": "C07134",
+  "pilot": "batch_005.json"
+ },
+ {
+  "cid": "C1c7129a1",
+  "verdict": "artefact",
+  "artefact_cause": "scope: instruction amends čl. 25 of the adopted federal law (set out in the Uredba), not of the host law",
+  "old_cid": "C07233",
+  "pilot": "batch_005.json"
+ }
+]

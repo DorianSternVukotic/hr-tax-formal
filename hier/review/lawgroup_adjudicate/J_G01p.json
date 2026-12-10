@@ -1,0 +1,22 @@
+[
+ {
+  "key": "G01-24",
+  "bylaw": "2026/52/652",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/52/652",
+   "title": "Pravilnik o provedbi podintervencije 76.01.01. »Osiguranje poljoprivredne proizvodnje«",
+   "id": "2026/52/652#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 30 st. 1",
+   "bylaw_quote": "Agencija za plaćanja će društvima za osiguranje dostaviti popis zaprimljenih zahtjeva za isplatu potpore, s imenom i",
+   "law_provision": "Ustav čl. 37 st. 1; Zakon o poljoprivredi čl. 8.d, 15 (no provision for disclosure to insurers)",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The bylaw orders the Agency to hand insurers a list of applicants with name and OIB and the list of rejected requests. Personal data may be processed only under conditions set by law (Ustav čl. 37; GDPR art. 6(3) requires the basis to be in Union or national law), and the Zakon contains no provision on disclosure of beneficiary data to insurers. The bylaw cannot itself supply the basis; the disclosure of rejected requests also reveals the outcome of an administrative procedure to a private party.",
+   "defence": "The data come from policies the insurers themselves issued, so disclosure is limited to their own clients; processing is necessary for the performance of a public task (GDPR art. 6(1)(e)) and the beneficiary consents by applying.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

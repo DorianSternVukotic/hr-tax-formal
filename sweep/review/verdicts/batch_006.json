@@ -1,0 +1,224 @@
+[
+ {
+  "cid": "C16b2f49b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 46/21 (2021/46/933) art 3 added point 61 to art 5; our consolidation lacks it, so 'točke 48. do 61.' is valid."
+ },
+ {
+  "cid": "C947f0f82",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 46/21 art 7 added points 35.-38. to art 17(1); our consolidation stops at 34, so 'točke 28. do 38.' is valid."
+ },
+ {
+  "cid": "C4ddd4a11",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 46/21 art 8 added points 3.-6. to art 18(1); our consolidation has only 1-2, so point 4 exists."
+ },
+ {
+  "cid": "C11f14cdc",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Points 5. and 6. of art 18(1) came from NN 46/21 art 8 (not applied by us); the renumbering to 7. and 8. is consistent."
+ },
+ {
+  "cid": "Cc18928c0",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art 6(1)(a) has six dash items (alineje); 'podtočka 6.' is a positional reference to the sixth dash item."
+ },
+ {
+  "cid": "C588af0f8",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art 6(1)(c) has five dash items; 'podtočka 5.' is a positional reference to the fifth dash item."
+ },
+ {
+  "cid": "Ce286ebc4",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading misprinted",
+  "explanation": "The base law prints the heading of art 3 as 'Članka 3.', so the parser missed the article; art 3(1) exists and contains the quoted words."
+ },
+ {
+  "cid": "C00bf2d02",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading misprinted",
+  "explanation": "The base law prints the heading of art 3 as 'Članka 3.'; stavak 2 exists with 'ministar nadležan za zdravlje'."
+ },
+ {
+  "cid": "Cb72823ac",
+  "verdict": "artefact",
+  "artefact_cause": "parser: multi-article instruction",
+  "explanation": "The instruction lists nine articles; the words (in the cases amended by NN 25/19) exist in each cited stavak; only our locator handled the list badly."
+ },
+ {
+  "cid": "Cb1107f97",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 74/09 art 22 inserted a new point 1 before the old point 1 in art 53(1); our consolidation lost it, so the 2015 deletion of point 1 is applicable."
+ },
+ {
+  "cid": "C75e3bd33",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'Ministarstva pomorstva, prometa i infrastrukture' but art 12(1) of the base law reads 'Ministarstva pomorstava, prometa i infrastrukture'; the quoted words are not in the unit as worded.",
+  "evidence": {
+   "citing_eli": "2017/46/1069",
+   "citing_quote": "U članku 12. stavku 1. riječi: »Ministarstva pomorstva, prometa i infrastrukture« zamjenjuju se riječima: »ministarstva nadležnog za promet«.",
+   "target_eli": "2013/75/1505",
+   "target_quote": "(1) Radionica je pravna ili fizička osoba – obrtnik koja na temelju dozvole Ministarstva pomorstava, prometa i infrastrukture"
+  }
+ },
+ {
+  "cid": "C795e5116",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "The instruction calls point 8. of art 5 a 'podstavak' and its sub-item d) a 'točka'; art 5 has numbered točke with podtočke a)-d), so the units are cited at the wrong level though the target is unambiguous.",
+  "evidence": {
+   "citing_eli": "2019/70/1452",
+   "citing_quote": "U podstavku 8. točki d) iza riječi: »iskustvom« briše se zarez i riječi:",
+   "target_eli": "2015/82/1569",
+   "target_quote": "d) stručnim iskustvom, na temelju kojeg je nositelj stručne kvalifikacije stekao pravo obavljanja određene regulirane profesije u državi članici"
+  }
+ },
+ {
+  "cid": "C075d0c68",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 27/24 (2024/27/402) rewrote art 40 to 18 stavaka; our consolidation still has 7, so stavak 17 exists and the new (18) is consistent."
+ },
+ {
+  "cid": "C7a4df3a9",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Stavak 18 of art 40 exists after NN 27/24 (not applied by us); 'dosadašnji stavak 18.' is consistent with the act's own insertion."
+ },
+ {
+  "cid": "C081209f6",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 27/24 expanded art 41 beyond four stavaka (not applied by us), so stavak 6 exists."
+ },
+ {
+  "cid": "C069ba300",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction deletes 'zarez i riječi: standardima i pravilima struke,' after 'propisima', but art 90(3) reads 'propisima, standardima i drugim pravilima struke.' (with 'drugim', ending in a full stop); the quoted words do not match.",
+  "evidence": {
+   "citing_eli": "2024/85/1475",
+   "citing_quote": "U stavku 3. iza riječi: »propisima« zarez i riječi: »standardima i pravilima struke,« brišu se.",
+   "target_eli": "2017/127/2873",
+   "target_quote": "moraju biti u skladu s propisima, standardima i drugim pravilima struke."
+  }
+ },
+ {
+  "cid": "C57913458",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes '1. siječnja 1005. godine' (apparent slip for 2005); art 21(2) as set by NN 143/02 reads '2005. godine', so the quoted words do not exist.",
+  "evidence": {
+   "citing_eli": "2004/189/3241",
+   "citing_quote": "u članku 21. stavku 2. riječi »1. siječnja 1005. godine« zamjenjuju se riječima »1. rujna 2005. godine«.",
+   "target_eli": "2002/143/2299",
+   "target_quote": "U članku 21. stavku 2. riječi: »2003. godine« zamjenjuju se riječima: »2005. godine«."
+  }
+ },
+ {
+  "cid": "Ca5de14cc",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'Državni ispektorat' (typo); art 88(1) and (2) read 'Državni inspektorat', so the quoted words are not in the units.",
+  "evidence": {
+   "citing_eli": "2014/14/294",
+   "citing_quote": "U članku 88. stavcima 1. i 2. riječi: »Državni ispektorat« zamjenjuju se riječima: »rudarska inspekcija ministarstva nadležnog za rudarstvo«.",
+   "target_eli": "2013/56/1133",
+   "target_quote": "(2) Ako koncesionar ne postupi po naređenju iz stavka 1. ovoga članka, Državni inspektorat i Inspekcija zaštite okoliša"
+  }
+ },
+ {
+  "cid": "C02c8f0df",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "Point 5 of art 2(1) was added by NN 27/24 (2024/27/400) which our consolidation did not apply; the 2024/145 insertion after point 5 is valid."
+ },
+ {
+  "cid": "Ccca5de6b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 27/24 art 2 added points 10. and 11. to art 4(1); our consolidation stops at 9, so point 11 exists."
+ },
+ {
+  "cid": "C1de2b2e1",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Art 10 of the 2003 law has two unlabelled stavci; stavak 2 exists."
+ },
+ {
+  "cid": "Cbbcd44c3",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Art 15 of the 2003 law has seven unlabelled stavci; stavak 7 exists."
+ },
+ {
+  "cid": "C3b4e3550",
+  "verdict": "artefact",
+  "artefact_cause": "parser: multi-article instruction",
+  "explanation": "Each cited stavak (57/7, 67/5, 70/3, 72/2, 74/2) contains '2.000,00 kuna'; only our locator failed on the list of articles."
+ },
+ {
+  "cid": "Cfe583712",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak label without space",
+  "explanation": "Art 287 stavak 3 is printed '(3)Vozaču ...' without a space, so the parser missed the label; it contains 'iz članka 32. stavka 4.,'."
+ },
+ {
+  "cid": "Cdbdbc5f3",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "The instruction belongs to art 120 (amended by art 28 of the act), which has three unlabelled stavci; stavak 3 exists."
+ },
+ {
+  "cid": "C22e4b754",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavak",
+  "explanation": "NN 56/15 replaced art 3(5) with text printed without the '(5)' label; the stavak with 'zdravlje ... ima' exists."
+ },
+ {
+  "cid": "Cbecc0e57",
+  "verdict": "artefact",
+  "artefact_cause": "scope: amends another amending act",
+  "explanation": "The instruction amends art 70 of the amending act NN 75/15, not of the consolidated Zakon, so no unit in our law is expected."
+ },
+ {
+  "cid": "Cffcd578c",
+  "verdict": "artefact",
+  "artefact_cause": "parser: malformed stavak label",
+  "explanation": "Art 98(3) of the base law is printed '(3 Korisniku ...' (missing parenthesis), so the parser missed stavak 3; the instruction words exist."
+ },
+ {
+  "cid": "Cc87cfd8d",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction quotes 'suda za prekršaje', but old art 33(2) reads 'suda za prekšaje' (typo in the base law); the quoted words are not in the unit as worded.",
+  "evidence": {
+   "citing_eli": "2009/43/986",
+   "citing_quote": "U dosadašnjem stavku 2. koji postaje stavak 3. riječi: »suda za prekršaje« zamjenjuju se riječima: »prekršajnog suda«.",
+   "target_eli": "2003/117/1634",
+   "target_quote": "(2) Dežurnog suca na zahtjev organizatora određuje predsjednik suda za prekšaje najbližeg mjestu održavanja športskog natjecanja iz stavka 1. ovoga članka."
+  }
+ },
+ {
+  "cid": "C03394896",
+  "verdict": "artefact",
+  "artefact_cause": "parser: point typed as heading",
+  "explanation": "Point 4 of art 4(1) exists but is printed as a heading block and contains 'stručno tijelo'."
+ }
+]

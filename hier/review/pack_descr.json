@@ -1,0 +1,1750 @@
+[
+ {
+  "slug": "trgovackim-drustvima-1993",
+  "title": "Zakon o trgovačkim društvima",
+  "version": "2026-07-01",
+  "detector": "descr_ref",
+  "art": "307",
+  "stavak": "5",
+  "subject": "izdavanje vrijednosnih papira",
+  "quote": "posebnog zakona kojim se uređuje izdavanje vrijednosnih papira",
+  "context": "(5) Stavci 1. do 4. ovoga članka ne primjenjuju se u slučajevima u kojima se primjenjuju propisi posebnog zakona kojim se uređuje izdavanje vrijednosnih papira.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o izdavanju i prometu vrijednosnim papirima"
+  ],
+  "tier": "A",
+  "id": "DR001"
+ },
+ {
+  "slug": "obnovi-1996",
+  "title": "Zakon o obnovi",
+  "version": "2020-01-01",
+  "detector": "descr_ref",
+  "art": "23",
+  "stavak": "3",
+  "subject": "prostorno planiranje i građenje",
+  "quote": "propisima kojima se uređuje prostorno planiranje i građenje te ako su riješeni vlasnički odnosi na toj lokaciji",
+  "context": "(3) Obnovom uništene ili oštećene obiteljske kuće smatra se izgradnja druge obiteljske kuće na drugom mjestu u istom naselju, kao i druge izmjene, ako je to u skladu s propisima kojima se uređuje prostorno planiranje i građenje te ako su riješeni vlasnički odnosi na toj lokaciji, i to u okviru sredstava koja bi bila potrebna za izgradnju obiteljske kuće na ranijoj lokaciji prema odredbi članka 24.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o postupanju s objektima gradenim protivno prostornim planovima i bez odobrenja za građenje"
+  ],
+  "tier": "A",
+  "id": "DR002"
+ },
+ {
+  "slug": "obnovi-1996",
+  "title": "Zakon o obnovi",
+  "version": "2020-01-01",
+  "detector": "descr_ref",
+  "art": "28",
+  "stavak": "1",
+  "subject": "prostorno planiranje i građenje",
+  "quote": "propisima kojima se uređuje prostorno planiranje i građenje",
+  "context": "(1) Kada je površina temelja uništene ili oštećene obiteljske kuće manja od stambene površine koja pripada vlasniku prema broju članova obitelji, izvest će se dogradnja do potrebne veličine stambene površine, ako to nije suprotno propisima kojima se uređuje prostorno planiranje i građenje.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o postupanju s objektima gradenim protivno prostornim planovima i bez odobrenja za građenje"
+  ],
+  "tier": "A",
+  "id": "DR003"
+ },
+ {
+  "slug": "placama-sudaca-i-drugih-pravosudnih-duznosnika-1999",
+  "title": "Zakon o plaćama sudaca i drugih pravosudnih dužnosnika",
+  "version": "2023-07-01",
+  "detector": "descr_ref",
+  "art": "4",
+  "stavak": "",
+  "subject": "ustrojstvo i nadležnost Ureda za suzbijanje korupcije i organiziranog kriminaliteta 5",
+  "quote": "zakonom kojim se uređuje ustrojstvo i nadležnost Ureda za suzbijanje korupcije i organiziranog kriminaliteta 5",
+  "context": "6. a) predsjednici županijskih sudova određenih za postupanje u predmetima kaznenih djela određenih zakonom kojim se uređuje ustrojstvo i nadležnost Ureda za suzbijanje korupcije i organiziranog kriminaliteta 5,80",
+  "best_live_cover": 0.33,
+  "repealed_matches": [
+   "Zakon o Uredu za suzbijanje korupcije i organiziranog kriminaliteta",
+   "Zakon o Uredu za suzbijanje korupcije i organiziranog kriminaliteta"
+  ],
+  "tier": "A",
+  "id": "DR004"
+ },
+ {
+  "slug": "poticanju-razvoja-malog-gospodarstva-2002",
+  "title": "Zakon o poticanju razvoja malog gospodarstva",
+  "version": "2016-12-31",
+  "detector": "descr_ref",
+  "art": "9c",
+  "stavak": "1",
+  "subject": "procjena učinaka",
+  "quote": "propisima kojima se uređuje procjena učinaka propisa i u skladu s ovim Zakonom te uz odgovarajuću primjenu uredbe Vlad",
+  "context": "(1) Procjena učinaka propisa na malo gospodarstvo (MSP test) odnosi se na nacrte prijedloga zakona i provodi se u skladu s propisima kojima se uređuje procjena učinaka propisa i u skladu s ovim Zakonom te uz odgovarajuću primjenu uredbe Vlade Republike Hrvatske iz stavka 3. ovoga članka.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o procjeni učinaka propisa",
+   "Zakon o procjeni učinaka propisa"
+  ],
+  "tier": "A",
+  "id": "DR005"
+ },
+ {
+  "slug": "ustavni-zakon-o-pravima-nacionalnih-manjina-2002",
+  "title": "Ustavni zakon o pravima nacionalnih manjina",
+  "version": "2010-07-06",
+  "detector": "descr_ref",
+  "art": "17",
+  "stavak": "1",
+  "subject": "djelatnosti javnog priopćavanja",
+  "quote": "propisa kojima se uređuju djelatnosti javnog priopćavanja",
+  "context": "(1) Na temelju zakona i provedbenih propisa kojima se uređuju djelatnosti javnog priopćavanja, proizvodnje i emitiranja radijskog i televizijskog programa, odgoja i obrazovanja, muzejska, arhivska i knjižnička djelatnost, te zaštita i očuvanje kulturnih dobara stvaraju se uvjeti za upoznavanje svih državljana Republike Hrvatske, osobito djece i mladeži kroz sadržaj odgojnog i obrazovnog rada i obv",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o javnom priopćavanju"
+  ],
+  "tier": "A",
+  "id": "DR006"
+ },
+ {
+  "slug": "sportu-2006",
+  "title": "Zakon o športu",
+  "version": "2012-08-04",
+  "detector": "descr_ref",
+  "art": "27",
+  "stavak": "3",
+  "subject": "sprječavanje sukoba interesa u obnašanju javnih dužnosti",
+  "quote": "zakona kojim se uređuje sprječavanje sukoba interesa u obnašanju javnih dužnosti",
+  "context": "– koje ne mogu biti članovi uprave odnosno nadzornog odbora dioničkog društva prema odredbama Zakona o trgovačkim društvima i zakona kojim se uređuje sprječavanje sukoba interesa u obnašanju javnih dužnosti,",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o sprječavanju sukoba interesa u obnašanju javnih dužnosti"
+  ],
+  "tier": "A",
+  "id": "DR007"
+ },
+ {
+  "slug": "volonterstvu-2007",
+  "title": "Zakon o volonterstvu",
+  "version": "2021-07-31",
+  "detector": "descr_ref",
+  "art": "34",
+  "stavak": "3",
+  "subject": "elektronički potpis",
+  "quote": "propisu kojim se uređuje elektronički potpis",
+  "context": "(3) Potvrda o volontiranju valjana je i ako je izdana elektroničkim putem, sukladno propisu kojim se uređuje elektronički potpis.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o elektroničkom potpisu"
+  ],
+  "tier": "A",
+  "id": "DR008"
+ },
+ {
+  "slug": "preuzimanju-dionickih-drustava-2007",
+  "title": "Zakon o preuzimanju dioničkih društava",
+  "version": "2025-12-23",
+  "detector": "descr_ref",
+  "art": "2",
+  "stavak": "",
+  "subject": "elektronički novac",
+  "quote": "zakona kojim se uređuje elektronički novac te druga novčana potraživanja prema pružatelju platnih usluga ",
+  "context": "10. novac, novčana naknada ili novčana sredstva u smislu ovoga Zakona su novčanice i kovani novac, elektronički novac u smislu zakona kojim se uređuje elektronički novac te druga novčana potraživanja prema pružatelju platnih usluga (knjižni novac), isključujući kriptoimovinu.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR009"
+ },
+ {
+  "slug": "biogorivima-za-prijevoz-2009",
+  "title": "Zakon o biogorivima za prijevoz",
+  "version": "2021-05-22",
+  "detector": "descr_ref",
+  "art": "4",
+  "stavak": "2",
+  "subject": "područje održivog gospodarenja otpadom",
+  "quote": "zakonu kojim se uređuje područje održivog gospodarenja otpadom",
+  "context": "2. dio biomase koji odgovara miješanom gradskom otpadu, a ne sortiranom otpadu iz kućanstava, podložan ciljevima recikliranja sukladno zakonu kojim se uređuje područje održivog gospodarenja otpadom,",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o održivom gospodarenju otpadom"
+  ],
+  "tier": "A",
+  "id": "DR010"
+ },
+ {
+  "slug": "biogorivima-za-prijevoz-2009",
+  "title": "Zakon o biogorivima za prijevoz",
+  "version": "2021-05-22",
+  "detector": "descr_ref",
+  "art": "4",
+  "stavak": "2",
+  "subject": "područje održivog gospodarenja otpadom",
+  "quote": "zakonu kojim se uređuje područje održivog gospodarenja otpadom",
+  "context": "3. biootpad kako je definiran sukladno zakonu kojim se uređuje područje održivog gospodarenja otpadom iz privatnih kućanstava podložan odvojenom prikupljanju kako je utvrđeno sukladno zakonu kojim se uređuje područje održivog gospodarenja otpadom,",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o održivom gospodarenju otpadom"
+  ],
+  "tier": "A",
+  "id": "DR011"
+ },
+ {
+  "slug": "parnicnom-postupku-procisceni-tekst-2011",
+  "title": "Zakon o parničnom postupku (pročišćeni tekst)",
+  "version": "2025-12-11",
+  "detector": "descr_ref",
+  "art": "186e",
+  "stavak": "",
+  "subject": "mirno rješavanje sporova",
+  "quote": "zakona kojim se uređuje mirno rješavanje sporova",
+  "context": "Na postupke mirnog rješavanja spora koji se provode u sudovima na odgovarajući se način primjenjuju odredbe zakona kojim se uređuje mirno rješavanje sporova, ako ovim Zakonom nije drukčije određeno.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o mirnom rješavanju sporova"
+  ],
+  "tier": "A",
+  "id": "DR012"
+ },
+ {
+  "slug": "ovrsni-zakon-2012",
+  "title": "Ovršni zakon",
+  "version": "2022-10-03",
+  "detector": "descr_ref",
+  "art": "23",
+  "stavak": "",
+  "subject": "postupak mirenja",
+  "quote": "zakona kojim se uređuje postupak mirenja",
+  "context": "6. nagodba sklopljena u postupku pred sudovima časti pri komorama u Republici Hrvatskoj te nagodba sklopljena u postupku mirenja u skladu s odredbama zakona kojim se uređuje postupak mirenja,",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR013"
+ },
+ {
+  "slug": "pravu-na-pristup-informacijama-2013",
+  "title": "Zakon o pravu na pristup informacijama",
+  "version": "2022-06-25",
+  "detector": "descr_ref",
+  "art": "11",
+  "stavak": "3",
+  "subject": "postupak procjene učinaka",
+  "quote": "propisu kojim se uređuje postupak procjene učinaka propisa",
+  "context": "(3) Tijela javne vlasti iz stavka 1. ovoga članka dužna su provesti savjetovanje s javnošću u pravilu u trajanju od 30 dana, osim u slučajevima kad se savjetovanje provodi sukladno propisu kojim se uređuje postupak procjene učinaka propisa.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o procjeni učinaka propisa",
+   "Zakon o procjeni učinaka propisa"
+  ],
+  "tier": "A",
+  "id": "DR014"
+ },
+ {
+  "slug": "carinskoj-sluzbi-2013",
+  "title": "Zakon o carinskoj službi",
+  "version": "2024-04-02",
+  "detector": "descr_ref",
+  "art": "4",
+  "stavak": "3",
+  "subject": "fiskalizacija u prometu gotovinom i",
+  "quote": "propisa kojima se uređuje fiskalizacija u prometu gotovinom i ",
+  "context": "7. nadzor nad provedbom propisa kojima se uređuje fiskalizacija u prometu gotovinom i propisa kojim se uređuje porezni postupak,",
+  "best_live_cover": 0.33,
+  "repealed_matches": [
+   "Zakon o fiskalizaciji u prometu gotovinom"
+  ],
+  "tier": "A",
+  "id": "DR015"
+ },
+ {
+  "slug": "obveznom-zdravstvenom-osiguranju-2013",
+  "title": "Zakon o obveznom zdravstvenom osiguranju",
+  "version": "2025-08-01",
+  "detector": "descr_ref",
+  "art": "13",
+  "stavak": "1",
+  "subject": "doprinosi za obvezna osiguranja",
+  "quote": "zakonom kojim se uređuju doprinosi za obvezna osiguranja",
+  "context": "(1) Osobe s prebivalištem, odobrenim stalnim boravkom ili dugotrajnim boravištem u Republici Hrvatskoj koje obvezno zdravstveno osiguranje ne mogu ostvariti prema jednoj od osnova osiguranja utvrđenih člancima 7. ‒ 12. te člancima 14. i 15. ovoga Zakona obvezne su osigurati se na obvezno zdravstveno osiguranje kao osigurane osobe te su obveznici plaćanja doprinosa za obvezno zdravstveno osiguranje",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR016"
+ },
+ {
+  "slug": "obveznom-zdravstvenom-osiguranju-2013",
+  "title": "Zakon o obveznom zdravstvenom osiguranju",
+  "version": "2025-08-01",
+  "detector": "descr_ref",
+  "art": "13",
+  "stavak": "3",
+  "subject": "doprinosi za obvezna osiguranja",
+  "quote": "zakonom kojim se uređuju doprinosi za obvezna osiguranja",
+  "context": "(3) Iznimno od stavka 1. ovoga članka, hrvatski državljani s boravištem u Republici Hrvatskoj kojima obvezno zdravstveno osiguranje i zdravstvena zaštita nije osigurana po drugoj osnovi, odnosno koji nisu obvezno zdravstveno osigurani u drugoj državi članici ili ugovornoj državi osiguravaju se na obvezno zdravstveno osiguranje, a status osigurane osobe i prava iz obveznoga zdravstvenog osiguranja ",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR017"
+ },
+ {
+  "slug": "obveznom-zdravstvenom-osiguranju-2013",
+  "title": "Zakon o obveznom zdravstvenom osiguranju",
+  "version": "2025-08-01",
+  "detector": "descr_ref",
+  "art": "87a",
+  "stavak": "2",
+  "subject": "financijsko poslovanje i predstečajna nagodba",
+  "quote": "zakon kojim se uređuje financijsko poslovanje i predstečajna nagodba",
+  "context": "(2) Prilikom utvrđivanja rokova za plaćanje računa ugovornim subjektima Zavoda za pruženu zdravstvenu zaštitu primjenjuje se zakon kojim se uređuje financijsko poslovanje i predstečajna nagodba.",
+  "best_live_cover": 0.33,
+  "repealed_matches": [
+   "Zakon o financijskom poslovanju i predstečajnoj nagodbi"
+  ],
+  "tier": "A",
+  "id": "DR018"
+ },
+ {
+  "slug": "profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-s-invali-2013",
+  "title": "Zakon o profesionalnoj rehabilitaciji i zapošljavanju osoba s invaliditetom",
+  "version": "2020-03-20",
+  "detector": "descr_ref",
+  "art": "10",
+  "stavak": "4",
+  "subject": "doprinosi za obvezna osiguranja",
+  "quote": "propisi kojima se uređuju doprinosi za obvezna osiguranja",
+  "context": "(4) Na obvezu plaćanja zatezne kamate u slučaju neplaćanja novčane naknade u propisanom roku, zastaru prava na obračun novčane naknade te zastaru prava na naplatu novčane naknade primjenjuju se posebni propisi kojima se uređuju doprinosi za obvezna osiguranja, kao i opći porezni propisi te provedbeni propisi doneseni na temelju istih, ako ovim Zakonom nije drukčije propisano.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR019"
+ },
+ {
+  "slug": "mirovinskim-osiguravajucim-drustvima-2014",
+  "title": "Zakon o mirovinskim osiguravajućim društvima",
+  "version": "2026-02-14",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "",
+  "subject": "obvezno i dobrovoljno mirovinsko osiguranje",
+  "quote": "propisa kojima se uređuje obvezno i dobrovoljno mirovinsko osiguranje",
+  "context": "20. pravo na mirovinu je pravo na isplatu mirovine na temelju propisa kojima se uređuje obvezno i dobrovoljno mirovinsko osiguranje, odnosno ovoga Zakona",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o obveznim i dobrovoljnim mirovinskim fondovima"
+  ],
+  "tier": "A",
+  "id": "DR020"
+ },
+ {
+  "slug": "mirovinskim-osiguravajucim-drustvima-2014",
+  "title": "Zakon o mirovinskim osiguravajućim društvima",
+  "version": "2026-02-14",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "",
+  "subject": "obvezno i dobrovoljno mirovinsko osiguranje",
+  "quote": "propisa kojima se uređuje obvezno i dobrovoljno mirovinsko osiguranje",
+  "context": "21. ostvareno pravo na mirovinu je svako pravo na isplatu koje je ostvareno nakon ispunjenja uvjeta na temelju propisa kojima se uređuje obvezno i dobrovoljno mirovinsko osiguranje, odnosno na temelju ovoga Zakona",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o obveznim i dobrovoljnim mirovinskim fondovima"
+  ],
+  "tier": "A",
+  "id": "DR021"
+ },
+ {
+  "slug": "osiguranju-2015",
+  "title": "Zakon o osiguranju",
+  "version": "2025-12-23",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "",
+  "subject": "financijsko izvještavanje",
+  "quote": "propisima kojima se uređuje financijsko izvještavanje",
+  "context": "3. rizici iz vrsta osiguranja iz članka 7. stavka 2. točaka 3., 8., 9., 10., 13. i 16. ovoga Zakona ako ugovaratelj osiguranja ispunjava najmanje dva od ovih uvjeta, uključujući i ako ugovaratelj osiguranja pripada grupi društava za koju se sastavljaju konsolidirani izvještaji u skladu s računovodstvenim propisima kojima se uređuje financijsko izvještavanje, u kojem slučaju se navedeni uvjeti utvr",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o Registru godišnjih financijskih izvještaja"
+  ],
+  "tier": "A",
+  "id": "DR022"
+ },
+ {
+  "slug": "osiguranju-2015",
+  "title": "Zakon o osiguranju",
+  "version": "2025-12-23",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "",
+  "subject": "financijsko izvještavanje",
+  "quote": "propisima kojima se uređuje financijsko izvještavanje",
+  "context": "Ako ugovaratelj osiguranja pripada grupi društava za koju se sastavljaju konsolidirani izvještaji u skladu s računovodstvenim propisima kojima se uređuje financijsko izvještavanje, uvjeti navedeni u podtočki 3. ove točke primjenjuju se na osnovi konsolidiranih izvješća.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o Registru godišnjih financijskih izvještaja"
+  ],
+  "tier": "A",
+  "id": "DR023"
+ },
+ {
+  "slug": "zastiti-novcarskih-institucija-2015",
+  "title": "Zakon o zaštiti novčarskih institucija",
+  "version": "2022-10-03",
+  "detector": "descr_ref",
+  "art": "11",
+  "stavak": "1",
+  "subject": "postupak fiskalizacije u prometu gotovinom",
+  "quote": "propisu kojim se uređuje postupak fiskalizacije u prometu gotovinom",
+  "context": "(1) Po dosegu blagajničkog maksimuma, novac s uplatno-isplatnih mjesta može se pohraniti u trezoru ili centralnom trezoru ili u sefu koji se nalaze unutar čvrstog neprobojnog (zidanog ili protubalističkog) prostora ili prostorije, s protuprovalnim ili drugim neprobojnim vratima te se tako pohranjen i zaštićen smatra gotovim novcem položenim u poslovnu banku, sukladno posebnom propisu kojim se uređ",
+  "best_live_cover": 0.33,
+  "repealed_matches": [
+   "Zakon o fiskalizaciji u prometu gotovinom"
+  ],
+  "tier": "A",
+  "id": "DR024"
+ },
+ {
+  "slug": "obiteljski-zakon-2015",
+  "title": "Obiteljski zakon",
+  "version": "2023-12-31",
+  "detector": "descr_ref",
+  "art": "333",
+  "stavak": "",
+  "subject": "mirenje",
+  "quote": "zakona kojim se uređuje mirenje",
+  "context": "U postupcima obiteljske medijacije primjenjuju se na odgovarajući način odredbe zakona kojim se uređuje mirenje, osim ako je ovim Zakonom drukčije određeno.",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR025"
+ },
+ {
+  "slug": "porezu-na-dohodak-2016",
+  "title": "Zakon o porezu na dohodak",
+  "version": "2025-01-01",
+  "detector": "descr_ref",
+  "art": "23",
+  "stavak": "",
+  "subject": "doprinosi za obvezna osiguranja",
+  "quote": "zakona kojim se uređuju doprinosi za obvezna osiguranja propisani kao doprinosi koji se utvrđuju na osnovicu",
+  "context": "Izdacima koji se oduzimaju od primitaka iz članka 21. ovoga Zakona pri utvrđivanju dohotka od nesamostalnog rada smatraju se uplaćeni doprinosi za obvezna osiguranja iz primitka ili doprinosi za mirovinska osiguranja ako su sukladno odredbama zakona kojim se uređuju doprinosi za obvezna osiguranja propisani kao doprinosi koji se utvrđuju na osnovicu, a porezni obveznik je sam za sebe obveznik tako",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR026"
+ },
+ {
+  "slug": "porezu-na-dohodak-2016",
+  "title": "Zakon o porezu na dohodak",
+  "version": "2025-01-01",
+  "detector": "descr_ref",
+  "art": "75",
+  "stavak": "2",
+  "subject": "doprinosi za obvezna osiguranja",
+  "quote": "zakonu kojim se uređuju doprinosi za obvezna osiguranja",
+  "context": "(2) Primitkom po osnovi povrata doprinosa smatra se iznos vraćenog doprinosa iz osnovice za obvezno mirovinsko osiguranje na temelju generacijske solidarnosti, a koji je, za određeno razdoblje obračuna doprinosa, obračunan i uplaćen iz iznosa koji prelazi iznos najviše godišnje osnovice prema zakonu kojim se uređuju doprinosi za obvezna osiguranja.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR027"
+ },
+ {
+  "slug": "porezu-na-dohodak-2016",
+  "title": "Zakon o porezu na dohodak",
+  "version": "2025-01-01",
+  "detector": "descr_ref",
+  "art": "77",
+  "stavak": "",
+  "subject": "doprinosi za obvezna osiguranja po stopi od 36 %",
+  "quote": "zakonu kojim se uređuju doprinosi za obvezna osiguranja po stopi od 36 %",
+  "context": "Porez na dohodak po osnovi povrata doprinosa prema članku 75. ovoga Zakona obračunava, obustavlja i uplaćuje Porezna uprava nadležna prema mjestu prebivališta ili uobičajenog boravišta poreznog obveznika, kao porez po odbitku, i to iz iznosa vraćenih doprinosa za obvezno mirovinsko osiguranje na temelju generacijske solidarnosti prema zakonu kojim se uređuju doprinosi za obvezna osiguranja po stop",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o stopama doprinosa za zdravstveno osiguranje",
+   "Zakon o stopama doprinosa za zdravstveno osiguranje",
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak"
+  ],
+  "tier": "A",
+  "id": "DR028"
+ },
+ {
+  "slug": "subvencioniranju-stambenih-kredita-2017",
+  "title": "Zakon o subvencioniranju stambenih kredita",
+  "version": "2020-12-29",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "zakon kojim se uređuje stambeno potrošačko kreditiranje",
+  "context": "Na ugovorne odnose uređene ovim Zakonom primjenjuje se zakon kojim se uređuju obvezni odnosi i zakon kojim se uređuje stambeno potrošačko kreditiranje, osim ako je ovim Zakonom propisano drukčije.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR029"
+ },
+ {
+  "slug": "subvencioniranju-stambenih-kredita-2017",
+  "title": "Zakon o subvencioniranju stambenih kredita",
+  "version": "2020-12-29",
+  "detector": "descr_ref",
+  "art": "10",
+  "stavak": "3",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "propisima kojima se uređuje stambeno potrošačko kreditiranje",
+  "context": "(3) Kreditne institucije odabrane na način iz stavka 2. ovoga članka (u daljnjem tekstu: odabrana kreditna institucija) s Republikom Hrvatskom skapaju ugovor kojim se obvezuju davati subvencionirane kredite i s tim u vezi obavljati poslove pod uvjetima i na način uređen ovim Zakonom i propisima kojima se uređuje stambeno potrošačko kreditiranje.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR030"
+ },
+ {
+  "slug": "subvencioniranju-stambenih-kredita-2017",
+  "title": "Zakon o subvencioniranju stambenih kredita",
+  "version": "2020-12-29",
+  "detector": "descr_ref",
+  "art": "21",
+  "stavak": "1",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "zakonom kojim se uređuje stambeno potrošačko kreditiranje",
+  "context": "(1) Odabrana kreditna institucija, korisnik kredita i Republika Hrvatska ugovor o subvencioniranom kreditu sklapaju u skladu s ovim Zakonom, zakonom kojim se uređuje stambeno potrošačko kreditiranje, posebnim zakonom, ugovorom iz članka 10. stavka 3. ovoga Zakona i uvjetima kreditne institucije. U ime Republike Hrvatske ugovor sklapa APN.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR031"
+ },
+ {
+  "slug": "usporedivosti-naknada-prebacivanju-racuna-za-placanje-i-pris-2017",
+  "title": "Zakon o usporedivosti naknada, prebacivanju računa za plaćanje i pristupu osnovnom računu",
+  "version": "2026-01-01",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "1",
+  "subject": "poslovanje institucija za elektronički novac",
+  "quote": "zakona kojim se uređuje poslovanje institucija za elektronički novac te novčana potraživanja prema pružatelju plat",
+  "context": "9. »novčana sredstva« jesu novčanice i kovani novac, elektronički novac u smislu zakona kojim se uređuje poslovanje institucija za elektronički novac te novčana potraživanja prema pružatelju platnih usluga (knjižni novac)",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR032"
+ },
+ {
+  "slug": "usporedivosti-naknada-prebacivanju-racuna-za-placanje-i-pris-2017",
+  "title": "Zakon o usporedivosti naknada, prebacivanju računa za plaćanje i pristupu osnovnom računu",
+  "version": "2026-01-01",
+  "detector": "descr_ref",
+  "art": "30",
+  "stavak": "3",
+  "subject": "mirenje",
+  "quote": "propisa kojima se uređuje mirenje odnosno alternativno rješavanje potrošačkih sporova",
+  "context": "(3) Na dužnost davanja informacija o postupku i o tijelima za mirenje odnosno alternativno rješavanje potrošačkih sporova te na postupak mirenja odnosno alternativnog rješavanja potrošačkih sporova, na odgovarajući način primjenjuju se odredbe o informiranju korisnika platnih usluga i odredbe o mirenju odnosno alternativnom rješavanju potrošačkih sporova iz zakona kojim je uređen platni promet te ",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR033"
+ },
+ {
+  "slug": "reviziji-2017",
+  "title": "Zakon o reviziji",
+  "version": "2025-12-31",
+  "detector": "descr_ref",
+  "art": "38",
+  "stavak": "4",
+  "subject": "elektronički potpis",
+  "quote": "zakonom kojim se uređuje elektronički potpis",
+  "context": "(4) Ako se podaci dostavljaju elektroničkim putem, potpisuju se u skladu sa zakonom kojim se uređuje elektronički potpis.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o elektroničkom potpisu"
+  ],
+  "tier": "A",
+  "id": "DR034"
+ },
+ {
+  "slug": "poljoprivrednom-zemljistu-2018",
+  "title": "Zakon o poljoprivrednom zemljištu",
+  "version": "2025-11-05",
+  "detector": "descr_ref",
+  "art": "29",
+  "stavak": "3",
+  "subject": "upravljanje državnom imovinom",
+  "quote": "zakonom kojim se uređuje upravljanje državnom imovinom",
+  "context": "(3) Iznimno od stavka 1. ovoga članka poljoprivrednim zemljištem u vlasništvu države na kojem je nezakonito izgrađena zgrada ozakonjena u postupku propisanom zakonom kojim je uređeno ozakonjenje nezakonito izgrađenih zgrada, raspolaže ministarstvo nadležno za upravljanje državnom imovinom u skladu sa zakonom kojim se uređuje upravljanje državnom imovinom.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR035"
+ },
+ {
+  "slug": "poljoprivrednom-zemljistu-2018",
+  "title": "Zakon o poljoprivrednom zemljištu",
+  "version": "2025-11-05",
+  "detector": "descr_ref",
+  "art": "76",
+  "stavak": "5",
+  "subject": "upravljanje i raspolaganje imovinom u vlasništvu Republike Hrvatske",
+  "quote": "propisu kojim se propisuje upravljanje i raspolaganje imovinom u vlasništvu Republike Hrvatske",
+  "context": "(5) Postupak razvrgnuća suvlasnička zajednice između Republike Hrvatske i trećih osoba na zemljištu koje je po uporabnom svojstvu poljoprivredno, a djelomično je unutar granica građevinskog područja, a djelomično izvan, provodi Ministarstvo nadležno za upravljanje državnom imovinom sukladno posebnom propisu kojim se propisuje upravljanje i raspolaganje imovinom u vlasništvu Republike Hrvatske.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o upravljanju i raspolaganju imovinom u vlasništvu Republike Hrvatske"
+  ],
+  "tier": "A",
+  "id": "DR036"
+ },
+ {
+  "slug": "alternativnim-investicijskim-fondovima-2018",
+  "title": "Zakon o alternativnim investicijskim fondovima",
+  "version": "2026-02-14",
+  "detector": "descr_ref",
+  "art": "122",
+  "stavak": "",
+  "subject": "financijsko izvještavanje AIF-a",
+  "quote": "Zakona kojim se uređuje financijsko izvještavanje AIF-a",
+  "context": "a) se pridržava svih odredbi ovoga Zakona, osim odredbi dijela jedanaestoga ovoga Zakona kojim se uređuje depozitar i odredbi dijela desetoga poglavlja III. ovoga Zakona kojim se uređuje financijsko izvještavanje AIF-a, u odnosu na taj AIF iz treće države i",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o Registru godišnjih financijskih izvještaja"
+  ],
+  "tier": "A",
+  "id": "DR037"
+ },
+ {
+  "slug": "obavljanju-geodetske-djelatnosti-2018",
+  "title": "Zakon o obavljanju geodetske djelatnosti",
+  "version": "2018-03-22",
+  "detector": "descr_ref",
+  "art": "56",
+  "stavak": "3",
+  "subject": "mirenje",
+  "quote": "propisa kojima se uređuje mirenje",
+  "context": "(3) Mirenje pred Centrom za mirenje provodi se u skladu s odredbama propisa kojima se uređuje mirenje.",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR038"
+ },
+ {
+  "slug": "strateskim-investicijskim-projektima-republike-hrvatske-2018",
+  "title": "Zakon o strateškim investicijskim projektima Republike Hrvatske",
+  "version": "2019-01-01",
+  "detector": "descr_ref",
+  "art": "17",
+  "stavak": "",
+  "subject": "upravljanje državnom imovinom",
+  "quote": "propisi kojima se uređuje upravljanje državnom imovinom",
+  "context": "Na raspolaganje nekretninama u vlasništvu Republike Hrvatske u vezi s provedbom strateških projekata primjenjuju se propisi kojima se uređuje upravljanje državnom imovinom, stvarna prava, obvezna prava te drugi propisi kojima se uređuje gospodarenje, korištenje i raspolaganje dobrima u vlasništvu Republike Hrvatske.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR039"
+ },
+ {
+  "slug": "obiteljskom-poljoprivrednom-gospodarstvu-2018",
+  "title": "Zakon o obiteljskom poljoprivrednom gospodarstvu",
+  "version": "2023-02-23",
+  "detector": "descr_ref",
+  "art": "9",
+  "stavak": "2",
+  "subject": "prebivalište i boravište",
+  "quote": "propisima kojima se uređuje prebivalište i boravište",
+  "context": "(2) Fizička osoba koja ima prebivalište na teritoriju druge države članice Europske unije ili potpisnice Sporazuma o europskom gospodarskom prostoru te Švicarske Konfederacije, ako ima pravo korištenja proizvodnih resursa na teritoriju Republike Hrvatske i koja ima zakonito odobren boravak u Republici Hrvatskoj u skladu s propisima kojima se uređuje prebivalište i boravište, može u Republici Hrvat",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o prebivalištu i boravištu građana"
+  ],
+  "tier": "A",
+  "id": "DR040"
+ },
+ {
+  "slug": "obiteljskom-poljoprivrednom-gospodarstvu-2018",
+  "title": "Zakon o obiteljskom poljoprivrednom gospodarstvu",
+  "version": "2023-02-23",
+  "detector": "descr_ref",
+  "art": "14b",
+  "stavak": "4",
+  "subject": "takva proizvodnja",
+  "quote": "propisima kojima se uređuje takva proizvodnja te OPG mora upotrebljavati sirovinu čiji karakteristični sastojci potječ",
+  "context": "(4) Dopunska djelatnost proizvodnje kozmetičkih proizvoda mora se obavljati u objektima registriranim sukladno propisima kojima se uređuje takva proizvodnja te OPG mora upotrebljavati sirovinu čiji karakteristični sastojci potječu iz aktivnosti OPG-a uz mogućnost kupnje sirovine od drugih OPG-ova i/ili drugih poljoprivrednih obrta upisanih u Upisnik poljoprivrednika u skladu sa zakonom kojim se ur",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o provedbi uredbi Europske unije u vezi s trgovinom ilegalno posječenim drvom i proizvodima od takvog drva"
+  ],
+  "tier": "A",
+  "id": "DR041"
+ },
+ {
+  "slug": "obiteljskom-poljoprivrednom-gospodarstvu-2018",
+  "title": "Zakon o obiteljskom poljoprivrednom gospodarstvu",
+  "version": "2023-02-23",
+  "detector": "descr_ref",
+  "art": "24",
+  "stavak": "2",
+  "subject": "poticanje zapošljavanja",
+  "quote": "propisu kojim se uređuje poticanje zapošljavanja",
+  "context": "(2) Nositelj OPG-a kao poslodavac može s radnikom sklapati ugovor o sezonskom radu za obavljanje privremenih, odnosno povremenih sezonskih poslova u poljoprivredi sukladno posebnom propisu kojim se uređuje poticanje zapošljavanja.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o poticanju zapošljavanja"
+  ],
+  "tier": "A",
+  "id": "DR042"
+ },
+ {
+  "slug": "obiteljskom-poljoprivrednom-gospodarstvu-2018",
+  "title": "Zakon o obiteljskom poljoprivrednom gospodarstvu",
+  "version": "2023-02-23",
+  "detector": "descr_ref",
+  "art": "25",
+  "stavak": "2",
+  "subject": "poticanje zapošljavanja",
+  "quote": "propisu kojim se uređuje poticanje zapošljavanja",
+  "context": "(2) Nositelju OPG-a u obavljanju privremenih, odnosno povremenih sezonskih poslova u poljoprivredi mogu pomagati članovi obitelji, bez obveze sklapanja ugovora o sezonskom radu za obavljanje privremenih, odnosno povremenih sezonskih poslova u poljoprivredi sukladno posebnom propisu kojim se uređuje poticanje zapošljavanja.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o poticanju zapošljavanja"
+  ],
+  "tier": "A",
+  "id": "DR043"
+ },
+ {
+  "slug": "obiteljskom-poljoprivrednom-gospodarstvu-2018",
+  "title": "Zakon o obiteljskom poljoprivrednom gospodarstvu",
+  "version": "2023-02-23",
+  "detector": "descr_ref",
+  "art": "28",
+  "stavak": "4",
+  "subject": "prebivalište i boravište",
+  "quote": "propisima kojima se uređuje prebivalište i boravište",
+  "context": "(4) Član obiteljskog kućanstva fizičke osobe iz članka 9. stavka 2. ovoga Zakona može se upisati kao član OPG-a iz stavka 2. ovoga članka ako ima zakonito odobren boravak u Republici Hrvatskoj u skladu s propisima kojima se uređuje prebivalište i boravište.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o prebivalištu i boravištu građana"
+  ],
+  "tier": "A",
+  "id": "DR044"
+ },
+ {
+  "slug": "obiteljskom-poljoprivrednom-gospodarstvu-2018",
+  "title": "Zakon o obiteljskom poljoprivrednom gospodarstvu",
+  "version": "2023-02-23",
+  "detector": "descr_ref",
+  "art": "41",
+  "stavak": "4",
+  "subject": "postupak mirenja",
+  "quote": "propisu kojim se uređuje postupak mirenja",
+  "context": "(4) Kada je tražbina manja od 2654,46 eura, radi zaštite od ovrhe na poljoprivrednim resursima kao nekretninama ili pokretninama, prije pokretanja ovrhe temeljem dobrovoljnog pravnog posla mora se provesti postupak mirenja sukladno posebnom propisu kojim se uređuje postupak mirenja.",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR045"
+ },
+ {
+  "slug": "platnom-prometu-2018",
+  "title": "Zakon o platnom prometu",
+  "version": "2025-04-09",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "1",
+  "subject": "elektronički novac",
+  "quote": "zakona kojim se uređuje elektronički novac te druga novčana potraživanja prema pružatelju platnih usluga ",
+  "context": "26. novčana sredstva jesu novčanice i kovani novac, elektronički novac u smislu zakona kojim se uređuje elektronički novac te druga novčana potraživanja prema pružatelju platnih usluga (knjižni novac)",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR046"
+ },
+ {
+  "slug": "platnom-prometu-2018",
+  "title": "Zakon o platnom prometu",
+  "version": "2025-04-09",
+  "detector": "descr_ref",
+  "art": "35",
+  "stavak": "7",
+  "subject": "elektronički novac",
+  "quote": "zakonom kojim se uređuje elektronički novac",
+  "context": "(7) Ovaj se članak ne primjenjuje na platne transakcije inicirane putem platnih instrumenata na temelju kartica na kojima se pohranjuje elektronički novac kako je određen zakonom kojim se uređuje elektronički novac.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR047"
+ },
+ {
+  "slug": "platnom-prometu-2018",
+  "title": "Zakon o platnom prometu",
+  "version": "2025-04-09",
+  "detector": "descr_ref",
+  "art": "102",
+  "stavak": "2",
+  "subject": "elektronički novac",
+  "quote": "zakona kojim se uređuje elektronički novac",
+  "context": "(2) Novčana sredstva koja institucija za platni promet primi od korisnika platnih usluga radi pružanja platnih usluga ne predstavljaju depozit ili druga povratna sredstva od javnosti u smislu zakona kojim se uređuje poslovanje kreditnih institucija niti elektronički novac u smislu zakona kojim se uređuje elektronički novac.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR048"
+ },
+ {
+  "slug": "komunalnom-gospodarstvu-2018",
+  "title": "Zakon o komunalnom gospodarstvu",
+  "version": "2024-12-21",
+  "detector": "descr_ref",
+  "art": "64",
+  "stavak": "2",
+  "subject": "gradnja građevina",
+  "quote": "zakona kojim se uređuje gradnja građevina",
+  "context": "4. građenje komunalne infrastrukture u smislu zakona kojim se uređuje gradnja građevina.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o postupanju s objektima gradenim protivno prostornim planovima i bez odobrenja za građenje"
+  ],
+  "tier": "A",
+  "id": "DR049"
+ },
+ {
+  "slug": "uzgoju-domacih-zivotinja-2018",
+  "title": "Zakon o uzgoju domaćih životinja",
+  "version": "2021-05-22",
+  "detector": "descr_ref",
+  "art": "37",
+  "stavak": "6",
+  "subject": "pravila vezana uz zajedničku organizaciju tržišta poljoprivrednih proizvoda",
+  "quote": "zakona kojim se uređuju pravila vezana uz zajedničku organizaciju tržišta poljoprivrednih proizvoda",
+  "context": "(6) Do stupanja na snagu propisa na temelju zakona kojim se uređuju pravila vezana uz zajedničku organizaciju tržišta poljoprivrednih proizvoda, koja se odnose na kakvoću jaja, ostaju na snazi članci 4., 21., 22., 24., 25., 28., 29., 30., 31., 35. i 38., članak 39. stavci 1., 2., 3. i 4. te članak 44. Pravilnika o kakvoći jaja (»Narodne novine«, br. 115/06., 69/07. i 76/08.).",
+  "best_live_cover": 0.4,
+  "repealed_matches": [
+   "Zakon o zajedničkoj organizaciji tržišta poljoprivrednih proizvoda i posebnim mjerama i pravilima vezanim za tržište poljoprivrednih proizvoda"
+  ],
+  "tier": "A",
+  "id": "DR050"
+ },
+ {
+  "slug": "drzavnom-inspektoratu-2018",
+  "title": "Zakon o državnom inspektoratu",
+  "version": "2023-06-29",
+  "detector": "descr_ref",
+  "art": "29",
+  "stavak": "2",
+  "subject": "ustrojstvo i djelokrug ministarstava i drugih središnjih tijela državne uprave",
+  "quote": "posebnom zakonu kojim se uređuje ustrojstvo i djelokrug ministarstava i drugih središnjih tijela državne uprave",
+  "context": "(2) Unutarnje ustrojstvo Državnog inspektorata, osim pitanja koja su uređena ovim Zakonom, broj i sjedište područnih ureda i ispostava područnih ureda, nazivi unutarnjih ustrojstvenih jedinica i njihov djelokrug, način upravljanja tim jedinicama, način planiranja poslova, kao i okvirni broj inspektora, drugih državnih službenika i namještenika uređuju se uredbom Vlade Republike Hrvatske o unutarnj",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o ustrojstvu i djelokrugu ministarstava i drugih središnjih tijela državne uprave",
+   "Zakon o ustrojstvu i djelokrugu ministarstava i drugih središnjih tijela državne uprave"
+  ],
+  "tier": "A",
+  "id": "DR051"
+ },
+ {
+  "slug": "trzistu-rada-2018",
+  "title": "Zakon o tržištu rada",
+  "version": "2025-01-01",
+  "detector": "descr_ref",
+  "art": "46",
+  "stavak": "3",
+  "subject": "doprinosi za obvezna osiguranja",
+  "quote": "propisu kojim se uređuju doprinosi za obvezna osiguranja",
+  "context": "2. vrijeme obveznog osiguranja prema propisima o mirovinskom osiguranju ostvareno na temelju obavljanja samostalne djelatnosti u Republici Hrvatskoj, pod uvjetom da su uplaćeni doprinosi za obvezna osiguranja i vrijeme u kojem je mirovala obveza doprinosa prema propisu kojim se uređuju doprinosi za obvezna osiguranja.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR052"
+ },
+ {
+  "slug": "trzistu-rada-2018",
+  "title": "Zakon o tržištu rada",
+  "version": "2025-01-01",
+  "detector": "descr_ref",
+  "art": "54",
+  "stavak": "5",
+  "subject": "doprinosi za obvezna osiguranja",
+  "quote": "propisu kojim se uređuju doprinosi za obvezna osiguranja",
+  "context": "(5) Za utvrđivanje trajanja prava na novčanu naknadu iz stavaka 1., 2. i 3. ovoga članka u vrijeme provedeno na radu na temelju obavljanja samostalne djelatnosti uračunava se vrijeme obveznog osiguranja po propisima o mirovinskom osiguranju ostvareno na temelju obavljanja samostalne djelatnosti u Republici Hrvatskoj, pod uvjetom da su uplaćeni doprinosi za obvezna osiguranja i vrijeme u kojem je m",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR053"
+ },
+ {
+  "slug": "trzistu-rada-2018",
+  "title": "Zakon o tržištu rada",
+  "version": "2025-01-01",
+  "detector": "descr_ref",
+  "art": "55",
+  "stavak": "5",
+  "subject": "doprinosi za obveza osiguranja",
+  "quote": "propisu kojim se uređuju doprinosi za obveza osiguranja",
+  "context": "2. vrijeme obveznog osiguranja po propisima o mirovinskom osiguranju ostvareno na temelju obavljanja samostalne djelatnosti u Republici Hrvatskoj, pod uvjetom da su uplaćeni doprinosi za obvezna osiguranja i vrijeme u kojem je mirovala obveza doprinosa prema propisu kojim se uređuju doprinosi za obveza osiguranja, ostvareno nakon isteka vremena za koje je nezaposlena osoba primila jednokratnu ispl",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o prikupljanju podataka po osiguranicima o obveznim doprinosima, porezu na dohodak i prirezu porezu na dohodak",
+   "Zakon o prikupljanju podataka po osiguranicima o doprinosima za obvezna mirovinska osiguranja",
+   "Zakon o doprinosima za obvezna osiguranja"
+  ],
+  "tier": "A",
+  "id": "DR054"
+ },
+ {
+  "slug": "luckim-kapetanijama-2018",
+  "title": "Zakon o lučkim kapetanijama",
+  "version": "2019-01-01",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "1",
+  "subject": "održivo gospodarenje otpadom",
+  "quote": "propisima kojima se uređuje održivo gospodarenje otpadom",
+  "context": "24) uklanjanje označava izvođenje svih oblika radova koji se poduzimaju radi razgradnje svega onoga što je izgrađeno ili postavljeno na pomorsko dobro protivno odredbama zakona i drugih propisa kojima se uređuje pomorsko dobro i koncesija na pomorskom dobru te sigurnost plovidbe, uključujući i razgradnju radi pretvaranja u otpad i njegovo odlaganje sukladno propisima kojima se uređuje održivo gosp",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o održivom gospodarenju otpadom"
+  ],
+  "tier": "A",
+  "id": "DR055"
+ },
+ {
+  "slug": "zigu-2019",
+  "title": "Zakon o žigu",
+  "version": "2019-02-15",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "4",
+  "subject": "vlasnički odnosi",
+  "quote": "propisa kojim se uređuju vlasnički odnosi",
+  "context": "(4) Na prava iz žiga s vlasničkopravnim učincima primjenjuju se odredbe općih propisa kojim se uređuju vlasnički odnosi, osim ako ovim Zakonom nije drukčije određeno.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o preuzimanju Zakona o osnovnim vlasničkopravnim odnosima"
+  ],
+  "tier": "A",
+  "id": "DR056"
+ },
+ {
+  "slug": "patentu-2020",
+  "title": "Zakon o patentu",
+  "version": "2020-02-20",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "4",
+  "subject": "vlasnički odnosi",
+  "quote": "propisa kojima se uređuju vlasnički odnosi",
+  "context": "(4) Na pojedina vlasnička pitanja koja se odnose na patent odnosno svjedodžbu o dodatnoj zaštiti primjenjuju se odredbe općih propisa kojima se uređuju vlasnički odnosi, osim ako ovim Zakonom nije drukčije određeno.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o preuzimanju Zakona o osnovnim vlasničkopravnim odnosima"
+  ],
+  "tier": "A",
+  "id": "DR057"
+ },
+ {
+  "slug": "ustrojstvu-i-djelokrugu-tijela-drzavne-uprave-2020",
+  "title": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+  "version": "2024-05-17",
+  "detector": "descr_ref",
+  "art": "8",
+  "stavak": "",
+  "subject": "upravljanje državnom imovinom",
+  "quote": "posebnim zakonom kojim se uređuje upravljanje državnom imovinom",
+  "context": "Ministarstvo utvrđuje smjernice za ostvarivanje vlasničke politike u pravnim osobama od posebnog interesa za Republiku Hrvatsku te prati rad, upravljanje, razvoj i ostvarivanje strateške politike u tim društvima; Ministarstvo izvršava vlasničke ovlasti u ime Republike Hrvatske, u skladu s posebnim zakonom kojim se uređuje upravljanje državnom imovinom; predlaže Vladi donošenje odluke o utvrđivanju",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR058"
+ },
+ {
+  "slug": "ustrojstvu-i-djelokrugu-tijela-drzavne-uprave-2020",
+  "title": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+  "version": "2024-05-17",
+  "detector": "descr_ref",
+  "art": "8",
+  "stavak": "",
+  "subject": "upravljanje državnom imovinom",
+  "quote": "propisa kojima se uređuje upravljanje državnom imovinom",
+  "context": "Ministarstvo utvrđuje smjernice za ostvarivanje vlasničke politike u pravnim osobama od posebnog interesa za Republiku Hrvatsku te prati rad, upravljanje, razvoj i ostvarivanje strateške politike u tim društvima; Ministarstvo izvršava vlasničke ovlasti u ime Republike Hrvatske, u skladu s posebnim zakonom kojim se uređuje upravljanje državnom imovinom; predlaže Vladi donošenje odluke o utvrđivanju",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR059"
+ },
+ {
+  "slug": "ustrojstvu-i-djelokrugu-tijela-drzavne-uprave-2020",
+  "title": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+  "version": "2024-05-17",
+  "detector": "descr_ref",
+  "art": "18",
+  "stavak": "",
+  "subject": "upravljanje državnom imovinom",
+  "quote": "posebnim zakonom kojim se uređuje upravljanje državnom imovinom",
+  "context": "Ministarstvo izvršava vlasničke ovlasti u ime Republike Hrvatske, u skladu s posebnim zakonom kojim se uređuje upravljanje državnom imovinom.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR060"
+ },
+ {
+  "slug": "ustrojstvu-i-djelokrugu-tijela-drzavne-uprave-2020",
+  "title": "Zakon o ustrojstvu i djelokrugu tijela državne uprave",
+  "version": "2024-05-17",
+  "detector": "descr_ref",
+  "art": "18",
+  "stavak": "",
+  "subject": "upravljanje državnom imovinom",
+  "quote": "zakona kojim se uređuje upravljanje državnom imovinom",
+  "context": "Ministarstvo obavlja nadzor nad upravljanjem i raspolaganjem državnom imovinom u provođenju zakona kojim se uređuje upravljanje državnom imovinom.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR061"
+ },
+ {
+  "slug": "strancima-2020",
+  "title": "Zakon o strancima",
+  "version": "2026-06-04",
+  "detector": "descr_ref",
+  "art": "107",
+  "stavak": "10",
+  "subject": "isplata plaća",
+  "quote": "propisu kojim se uređuje isplata plaća",
+  "context": "(10) U slučaju iz stavka 9. ovoga članka glavni izvođač i eventualni posrednički podizvođač mogu zajedno s poslodavcem ili umjesto poslodavca biti odgovorni platiti naknadu sezonskom radniku koja mu pripada u skladu sa stavkom 7. ovoga članka odnosno zajedno s poslodavcem ili umjesto poslodavca biti odgovorni platiti zaostale isplate sezonskom radniku koje mu pripadaju sukladno propisu kojim se ur",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o plaćanju doprinosa za doplatak za djecu isplatu plaća. u 1993. godini",
+   "Zakon o osiguranju sredstava ostvarivanju prava i načinu isplate minimalnih plaća i naknada određenim fizičkim i pravnim osobama"
+  ],
+  "tier": "A",
+  "id": "DR062"
+ },
+ {
+  "slug": "prisilnoj-likvidaciji-kreditnih-institucija-2020",
+  "title": "Zakon o prisilnoj likvidaciji kreditnih institucija",
+  "version": "2026-05-16",
+  "detector": "descr_ref",
+  "art": "33",
+  "stavak": "5",
+  "subject": "osiguranje depozita i depoziti fizičkih osoba",
+  "quote": "zakonom kojim se uređuje osiguranje depozita i depoziti fizičkih osoba",
+  "context": "(5) U tražbine četvrtog višeg isplatnog reda ulaze tražbine podložnih depozita fizičkih osoba, mikro, malih i srednjih subjekata malog gospodarstva koji prelaze iznos pokrića predviđen zakonom kojim se uređuje osiguranje depozita i depoziti fizičkih osoba, mikro, malih i srednjih subjekata malog gospodarstva koji bi bili podložni depoziti da nisu položeni u podružnici kreditne institucije koja se ",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o osiguranju sredstava ostvarivanju prava i načinu isplate minimalnih plaća i naknada određenim fizičkim i pravnim osobama"
+  ],
+  "tier": "A",
+  "id": "DR063"
+ },
+ {
+  "slug": "plovidbi-i-lukama-unutarnjih-voda-2021",
+  "title": "Zakon o plovidbi i lukama unutarnjih voda",
+  "version": "2022-01-04",
+  "detector": "descr_ref",
+  "art": "175",
+  "stavak": "2",
+  "subject": "održivo gospodarenje otpadom",
+  "quote": "propisu kojim se uređuje održivo gospodarenje otpadom",
+  "context": "d) prihvat otpada koji uobičajeno nastaje na plovilu, a koji uključuje i djelatnost sakupljanja otpada sukladno propisu kojim se uređuje održivo gospodarenje otpadom.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o održivom gospodarenju otpadom"
+  ],
+  "tier": "A",
+  "id": "DR064"
+ },
+ {
+  "slug": "socijalnoj-skrbi-2022",
+  "title": "Zakon o socijalnoj skrbi",
+  "version": "2025-04-01",
+  "detector": "descr_ref",
+  "art": "88",
+  "stavak": "",
+  "subject": "mirenje",
+  "quote": "zakona kojim se uređuje mirenje",
+  "context": "U postupcima obiteljske medijacije na odgovarajući se način primjenjuju odredbe o obiteljskoj medijaciji sukladno zakonu kojim se uređuju obiteljski odnosi i odredbe zakona kojim se uređuje mirenje, osim ako je ovim Zakonom drukčije određeno.",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR065"
+ },
+ {
+  "slug": "zastiti-potrosaca-2022",
+  "title": "Zakon o zaštiti potrošača",
+  "version": "2026-06-17",
+  "detector": "descr_ref",
+  "art": "117",
+  "stavak": "2",
+  "subject": "mirenje",
+  "quote": "propisa kojim se uređuje mirenje",
+  "context": "(2) Mirenje iz stavka 1. ovoga članka provodi se sukladno odredbama propisa kojim se uređuje mirenje.",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR066"
+ },
+ {
+  "slug": "komasaciji-poljoprivrednog-zemljista-2022",
+  "title": "Zakon o komasaciji poljoprivrednog zemljišta",
+  "version": "2025-05-17",
+  "detector": "descr_ref",
+  "art": "6",
+  "stavak": "2",
+  "subject": "područja poljoprivrede i poljoprivrednog zemljišta",
+  "quote": "zakonima kojima se uređuju područja poljoprivrede i poljoprivrednog zemljišta",
+  "context": "(2) Pojmovi uporabljeni u ovom Zakonu imaju značenje određeno zakonima kojima se uređuju područja poljoprivrede i poljoprivrednog zemljišta, pravnog statusa voda, vodnoga dobra i vodnih građevina, obiteljskog poljoprivrednoga gospodarstva, prostornog uređenja, gradnje, zaštite prirode, državne izmjere i katastra nekretnina te područja vlasništva i drugih stvarnih prava i drugim posebnim zakonima, ",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o zaštićenim oznakama izvornosti, zaštićenim oznakama zemljopisnog podrijetla i zajamčeno tradicionalnim specijalitetima poljoprivrednih i prehrambenih proizvoda",
+   "Zakon o oznakama izvornosti, oznakama zemljopisnog podrijetla i oznakama tradicionalnog ugleda poljoprivrednih i prehrambenih proizvoda",
+   "Zakon o oznakama izvornosti, oznakama zemljopisnog podrijetla i oznakama tradicionalnog ugleda poljoprivrednih i prehrambenih proizvoda"
+  ],
+  "tier": "A",
+  "id": "DR067"
+ },
+ {
+  "slug": "izdavanju-pokrivenih-obveznica-i-javnom-nadzoru-pokrivenih-o-2022",
+  "title": "Zakon o izdavanju pokrivenih obveznica i javnom nadzoru pokrivenih obveznica",
+  "version": "2025-12-23",
+  "detector": "descr_ref",
+  "art": "32",
+  "stavak": "3",
+  "subject": "elektronički potpis",
+  "quote": "zakonu kojim se uređuje elektronički potpis ili usmeno na zapisnik",
+  "context": "(3) Prigovor iz stavka 2. ovoga članka može se predati Agenciji neposredno u pisanom obliku, poslati poštom, dostaviti u obliku elektroničke isprave izrađene sukladno zakonu kojim se uređuje elektronički potpis ili usmeno na zapisnik.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o elektroničkom potpisu"
+  ],
+  "tier": "A",
+  "id": "DR068"
+ },
+ {
+  "slug": "uvodenju-eura-kao-sluzbene-valute-u-republici-hrvatskoj-2022",
+  "title": "Zakon o uvođenju eura kao službene valute u Republici Hrvatskoj",
+  "version": "2022-05-21",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "propisom kojim se uređuje stambeno potrošačko kreditiranje",
+  "context": "52. ugovor o potrošačkom kreditu je ugovor o kreditu kako je uređen propisom kojim se uređuje potrošačko kreditiranje i ugovor o stambenom potrošačkom kreditu kako je uređeno propisom kojim se uređuje stambeno potrošačko kreditiranje",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR069"
+ },
+ {
+  "slug": "poticanju-ulaganja-2022",
+  "title": "Zakon o poticanju ulaganja",
+  "version": "2024-11-28",
+  "detector": "descr_ref",
+  "art": "19",
+  "stavak": "6",
+  "subject": "upravljanje državnom imovinom u vlasništvu Republike Hrvatske",
+  "quote": "propisima kojima se uređuje upravljanje državnom imovinom u vlasništvu Republike Hrvatske",
+  "context": "(6) Potpora u obliku davanja u zakup bez naknade neaktivne imovine u vlasništvu Republike Hrvatske kojom upravlja ministarstvo nadležno za upravljanje državnom imovinom na razdoblje od deset godina od godine početka ulaganja, uz propisani uvjet iz stavka 5. ovoga članka, dodjeljuje se korisniku potpora za ulaganje temeljem ugovora o davanju u zakup neaktivne imovine sklopljenog između Republike Hr",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o upravljanju i raspolaganju imovinom u vlasništvu Republike Hrvatske",
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR070"
+ },
+ {
+  "slug": "elektronickim-komunikacijama-2022",
+  "title": "Zakon o elektroničkim komunikacijama",
+  "version": "2026-05-07",
+  "detector": "descr_ref",
+  "art": "23",
+  "stavak": "1",
+  "subject": "područje nacionalne sigurnosti",
+  "quote": "zakonom kojim se uređuje područje nacionalne sigurnosti",
+  "context": "6. tijelom iz članka 52. stavka 1. ovoga Zakona, u skladu sa zakonom kojim se uređuje područje nacionalne sigurnosti.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o uredu za nacionalnu sigurnost"
+  ],
+  "tier": "A",
+  "id": "DR071"
+ },
+ {
+  "slug": "obnovi-zgrada-ostecenih-potresom-na-podrucju-grada-zagreba-k-2023",
+  "title": "Zakon o obnovi zgrada oštećenih potresom na području Grada Zagreba, Krapinsko-zagorske županije, Zagrebačke županije, Sisačko-moslavačke županije i Karlovačke županije",
+  "version": "2023-02-23",
+  "detector": "descr_ref",
+  "art": "94",
+  "stavak": "1",
+  "subject": "upravljanje državnom imovinom",
+  "quote": "zakonu kojim se uređuje upravljanje državnom imovinom",
+  "context": "(1) Ministarstvo se obvezuje, sukladno zakonu kojim se uređuje upravljanje državnom imovinom, poduzeti sve potrebne radnje, uključujući i kupnju nekretnina, kako bi se osigurao smještaj državnim tijelima koja su koristila poslovne prostore i poslovne zgrade koje su oštećene za vrijeme nastanka nepogode ili katastrofe iz članka 1. ovoga Zakona.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o upravljanju državnom imovinom",
+   "Zakon o upravljanju državnom imovinom"
+  ],
+  "tier": "A",
+  "id": "DR072"
+ },
+ {
+  "slug": "pomorskom-dobru-i-morskim-lukama-2023",
+  "title": "Zakon o pomorskom dobru i morskim lukama",
+  "version": "2023-07-29",
+  "detector": "descr_ref",
+  "art": "212",
+  "stavak": "1",
+  "subject": "prostorno planiranje i gradnja",
+  "quote": "propisa kojima se uređuje prostorno planiranje i gradnja",
+  "context": "(1) Iznimno od odredbi članka 15. ovoga Zakona, građevine vidljive na DOF-u 5/2011 (kao što su molovi, gatovi, sunčališta, istezališta, lukobrani, rive i sinonimi tih pojmova, građevine u lukama i drugi samostalni infrastrukturni objekti) mogu se zadržati u prostoru ako ispunjavanju sve uvjete propisane člankom 14. ovoga Zakona, kao i odredbama drugih propisa kojima se uređuje prostorno planiranje",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o postupanju s objektima gradenim protivno prostornim planovima i bez odobrenja za građenje"
+  ],
+  "tier": "A",
+  "id": "DR073"
+ },
+ {
+  "slug": "pomorskom-dobru-i-morskim-lukama-2023",
+  "title": "Zakon o pomorskom dobru i morskim lukama",
+  "version": "2023-07-29",
+  "detector": "descr_ref",
+  "art": "215",
+  "stavak": "",
+  "subject": "prostorno planiranje i gradnja",
+  "quote": "posebnim zakonom kojim se uređuje prostorno planiranje i gradnja",
+  "context": "Gradnja na pomorskom dobru na temelju Plana upravljanja iz članka 39. ovoga Zakona dozvoljena je tek nakon što jedinice lokalne i područne (regionalne) samouprave usklade svoje prostorne planove s ovim Zakonom i posebnim zakonom kojim se uređuje prostorno planiranje i gradnja.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o postupanju s objektima gradenim protivno prostornim planovima i bez odobrenja za građenje"
+  ],
+  "tier": "A",
+  "id": "DR074"
+ },
+ {
+  "slug": "instrumentima-politike-boljih-propisa-2023",
+  "title": "Zakon o instrumentima politike boljih propisa",
+  "version": "2024-01-01",
+  "detector": "descr_ref",
+  "art": "17",
+  "stavak": "1",
+  "subject": "procjena učinaka",
+  "quote": "Zakona kojima se uređuje procjena učinaka propisa odgovarajuće se primjenjuju na uredbe",
+  "context": "(1) Odredbe ovoga Zakona kojima se uređuje procjena učinaka propisa odgovarajuće se primjenjuju na uredbe.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o procjeni učinaka propisa",
+   "Zakon o procjeni učinaka propisa"
+  ],
+  "tier": "A",
+  "id": "DR075"
+ },
+ {
+  "slug": "nacinu-uvjetima-i-postupku-servisiranja-i-kupoprodaje-potraz-2023",
+  "title": "Zakon o načinu, uvjetima i postupku servisiranja i kupoprodaje potraživanja",
+  "version": "2023-12-30",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "1",
+  "subject": "stambeno potrošački krediti",
+  "quote": "propisa kojim se uređuju stambeno potrošački krediti",
+  "context": "(1) Ovaj Zakon ne utječe na primjenu načela ugovornog prava u odnosu na ugovore o kreditu i ugovore o drugim potraživanjima na koje se primjenjuje ili na prava koja se temelje na Uredbi (EZ) br. 593/2008 Europskog parlamenta i Vijeća od 17. lipnja 2008. o pravu koje se primjenjuje na ugovorne obveze (Rim I) (SL L 177, 4. 7. 2008.) i Uredbi (EU) br. 1215/2012 Europskog parlamenta i Vijeća od 12. pr",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR076"
+ },
+ {
+  "slug": "nacinu-uvjetima-i-postupku-servisiranja-i-kupoprodaje-potraz-2023",
+  "title": "Zakon o načinu, uvjetima i postupku servisiranja i kupoprodaje potraživanja",
+  "version": "2023-12-30",
+  "detector": "descr_ref",
+  "art": "9",
+  "stavak": "",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "propisom kojim se uređuje stambeno potrošačko kreditiranje",
+  "context": "– ponovno pregovaranje s dužnikom u pogledu uvjeta povezanih s pravima vjerovnika iz ugovora o neprihodonosnom kreditu u skladu s propisima i uputama kupca kredita, ako pružatelj usluge servisiranja kredita nije kreditni posrednik kako je definiran propisom kojim se uređuje potrošačko kreditiranje ili propisom kojim se uređuje stambeno potrošačko kreditiranje",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR077"
+ },
+ {
+  "slug": "nacinu-uvjetima-i-postupku-servisiranja-i-kupoprodaje-potraz-2023",
+  "title": "Zakon o načinu, uvjetima i postupku servisiranja i kupoprodaje potraživanja",
+  "version": "2023-12-30",
+  "detector": "descr_ref",
+  "art": "51",
+  "stavak": "",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "propisom kojim se uređuje stambeno potrošačko kreditiranje",
+  "context": "– ponovno pregovaranje s dužnikom u pogledu uvjeta povezanih s pravima vjerovnika iz ugovora o drugom potraživanju u skladu s propisima i uputama kupca drugog potraživanja, ako pružatelj usluge servisiranja drugog potraživanja nije kreditni posrednik kako je definiran propisom kojim se uređuje potrošačko kreditiranje ili propisom kojim se uređuje stambeno potrošačko kreditiranje",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR078"
+ },
+ {
+  "slug": "racunovodstvu-2024",
+  "title": "Zakon o računovodstvu",
+  "version": "2026-06-10",
+  "detector": "descr_ref",
+  "art": "9",
+  "stavak": "3",
+  "subject": "elektronički potpis",
+  "quote": "propisima kojima se uređuje elektronički potpis",
+  "context": "(3) Knjigovodstvena isprava sastavljena kao elektronički zapis može umjesto potpisa osobe iz stavka 2. ovoga članka sadržavati ime i prezime ili drugu prepoznatljivu oznaku osobe ovlaštene za sastavljanje knjigovodstvene isprave ili jedinstveni identifikator koji predstavlja skup verificiranih procedura i pravila knjiženja poslovnih događaja ugrađenih u informacijski sustav ili mora biti potpisana",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o elektroničkom potpisu"
+  ],
+  "tier": "A",
+  "id": "DR079"
+ },
+ {
+  "slug": "racunovodstvu-2024",
+  "title": "Zakon o računovodstvu",
+  "version": "2026-06-10",
+  "detector": "descr_ref",
+  "art": "13",
+  "stavak": "1",
+  "subject": "elektronički potpis",
+  "quote": "propisom kojim se uređuje elektronički potpis ili se mora otisnuti na papir i uvezati na način da nije moguća izmjen",
+  "context": "(1) Ako se poslovne knjige vode kao elektronički zapis, glavna knjiga mora se nakon zaključivanja na kraju poslovne godine zaštititi na način da u njoj nije moguća izmjena pojedinih ili svih njezinih dijelova ili listova, da ju je moguće u svakom trenutku otisnuti na papir i mora se potpisati elektroničkim potpisom u skladu s propisom kojim se uređuje elektronički potpis ili se mora otisnuti na pa",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o elektroničkom potpisu"
+  ],
+  "tier": "A",
+  "id": "DR080"
+ },
+ {
+  "slug": "provedbi-uredbe-eu-2022-2554-o-digitalnoj-operativnoj-otporn-2024",
+  "title": "Zakon o provedbi Uredbe (EU) 2022/2554 o digitalnoj operativnoj otpornosti za financijski sektor",
+  "version": "2025-01-17",
+  "detector": "descr_ref",
+  "art": "8",
+  "stavak": "3",
+  "subject": "elektronički novac",
+  "quote": "zakonom kojim se uređuje elektronički novac",
+  "context": "4. institucija za elektronički novac kako je određena zakonom kojim se uređuje elektronički novac, uključujući institucije za elektronički novac izuzete u skladu sa zakonom kojim se uređuje elektronički novac i nacionalnim odredbama drugih država članica kojima se prenosi Direktiva 2009/110/EZ Europskog parlamenta i Vijeća od 16. rujna 2009. o osnivanju, obavljanju djelatnosti i bonitetnom nadzoru",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR081"
+ },
+ {
+  "slug": "zahtjevima-za-pristupacnost-proizvoda-i-usluga-2025",
+  "title": "Zakon o zahtjevima za pristupačnost proizvoda i usluga",
+  "version": "2026-10-15",
+  "detector": "descr_ref",
+  "art": "5",
+  "stavak": "",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "zakonom kojim se uređuje stambeno potrošačko kreditiranje",
+  "context": "a) ugovora o kreditu na način kako je definiran zakonom kojim se uređuje potrošačko kreditiranje i zakonom kojim se uređuje stambeno potrošačko kreditiranje",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR082"
+ },
+ {
+  "slug": "zahtjevima-za-pristupacnost-proizvoda-i-usluga-2025",
+  "title": "Zakon o zahtjevima za pristupačnost proizvoda i usluga",
+  "version": "2026-10-15",
+  "detector": "descr_ref",
+  "art": "5",
+  "stavak": "",
+  "subject": "elektronički novac",
+  "quote": "zakonom kojim se uređuje elektronički novac",
+  "context": "e) elektroničkog novca kako je definirano zakonom kojim se uređuje elektronički novac",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR083"
+ },
+ {
+  "slug": "energetskoj-ucinkovitosti-u-zgradarstvu-2025",
+  "title": "Zakon o energetskoj učinkovitosti u zgradarstvu",
+  "version": "2026-01-01",
+  "detector": "descr_ref",
+  "art": "63",
+  "stavak": "5",
+  "subject": "praćenje",
+  "quote": "propisom kojim se uređuje praćenje",
+  "context": "(5) Svaki suvlasnik može osporiti ostvarenje ušteda dokazom ušteda izrađenim u skladu s propisom kojim se uređuje praćenje, mjerenje i verifikacija ušteda energije.",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o provedbi Uredbe (EU) 2015/757 Europskog parlamenta i Vijeća od 29. travnja 2015. o praćenju emisija ugljikova dioksida iz pomorskog prometa, izvješćivanju o njima i njihovoj verifikaciji te o izmjeni Direktive 2009/16/EZ",
+   "Zakon o Centru za praćenje poslovanja energetskog sektora i investicija"
+  ],
+  "tier": "A",
+  "id": "DR084"
+ },
+ {
+  "slug": "naplati-cestarine-2025",
+  "title": "Zakon o naplati cestarine",
+  "version": "2026-01-01",
+  "detector": "descr_ref",
+  "art": "35",
+  "stavak": "9",
+  "subject": "mirno rješavanje sporova",
+  "quote": "zakon kojim se uređuje mirno rješavanje sporova",
+  "context": "(9) Na postupak mirenja iz ovoga članka ne primjenjuje se zakon kojim se uređuje mirno rješavanje sporova.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o mirnom rješavanju sporova"
+  ],
+  "tier": "A",
+  "id": "DR085"
+ },
+ {
+  "slug": "otocima-2026",
+  "title": "Zakon o otocima",
+  "version": "2026-02-14",
+  "detector": "descr_ref",
+  "art": "24",
+  "stavak": "1",
+  "subject": "povlašteni javni pomorski prijevoz",
+  "quote": "propisima kojim se uređuje povlašteni javni pomorski prijevoz",
+  "context": "(1) Otočani imaju pravo na povlašteni javni pomorski prijevoz na svim linijama s obvezom javne usluge koje povezuju otoke s kopnom i međusobno i na povlašteni javni pomorski prijevoz svojih vozila u skladu s propisima kojim se uređuje povlašteni javni pomorski prijevoz.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o javnom prijevozu u linijskom obalnom pomorskom prometu"
+  ],
+  "tier": "A",
+  "id": "DR086"
+ },
+ {
+  "slug": "kreditnim-institucijama-2026",
+  "title": "Zakon o kreditnim institucijama",
+  "version": "2026-03-13",
+  "detector": "descr_ref",
+  "art": "14",
+  "stavak": "5",
+  "subject": "potrošačko i stambeno potrošačko kreditiranje",
+  "quote": "zakonom kojim se uređuje potrošačko i stambeno potrošačko kreditiranje",
+  "context": "(5) Iznimno od stavaka 3. i 4. ovoga članka, ako kreditna institucija namjerava pružati dodatnu financijsku uslugu iz članka 12. stavka 2. točke 2. ovoga Zakona, a za koju nije potrebno odobrenje u skladu s posebnim zakonom, ili uslugu posredovanja i savjetovanja u skladu sa zakonom kojim se uređuje potrošačko i stambeno potrošačko kreditiranje, može pružati tu uslugu bez dobivanja odobrenja za pr",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR087"
+ },
+ {
+  "slug": "kreditnim-institucijama-2026",
+  "title": "Zakon o kreditnim institucijama",
+  "version": "2026-03-13",
+  "detector": "descr_ref",
+  "art": "36",
+  "stavak": "1",
+  "subject": "poslovanje institucija za elektronički novac",
+  "quote": "propisa kojima se uređuje poslovanje institucija za elektronički novac",
+  "context": "4. mogućnostima kreditne institucije da se pridržava, odnosno nastavi pridržavati odredbi ovoga Zakona i Uredbe (EU) br. 575/2013 i, kada je primjenjivo, ostalih propisa Europske unije, propisa kojima se uređuje poslovanje financijskih konglomerata i propisa kojima se uređuje poslovanje institucija za elektronički novac, a posebno prema tome ima li grupa čijim će članom postati kreditna institucij",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR088"
+ },
+ {
+  "slug": "kreditnim-institucijama-2026",
+  "title": "Zakon o kreditnim institucijama",
+  "version": "2026-03-13",
+  "detector": "descr_ref",
+  "art": "211",
+  "stavak": "2",
+  "subject": "stambeno potrošačko kreditiranje",
+  "quote": "zakonom kojim se uređuje stambeno potrošačko kreditiranje",
+  "context": "2. u postupku prijenosa prava vlasništva nad nekretninom koja je instrument osiguranja stambenoga potrošačkog kredita na kreditnu instituciju, a koji se provodi u skladu sa zakonom kojim se uređuje stambeno potrošačko kreditiranje",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR089"
+ },
+ {
+  "slug": "kreditnim-institucijama-2026",
+  "title": "Zakon o kreditnim institucijama",
+  "version": "2026-03-13",
+  "detector": "descr_ref",
+  "art": "313",
+  "stavak": "1",
+  "subject": "stambeni potrošački krediti",
+  "quote": "zakonom kojim se uređuju stambeni potrošački krediti",
+  "context": "(1) Na ugovor o kreditu, osim ugovora o stambenom potrošačkom kreditu uređenog zakonom kojim se uređuju stambeni potrošački krediti, neovisno o ukupnom iznosu i vrsti kredita koji kreditna institucija odobrava potrošaču, primjenjuju se odredbe zakona kojim se uređuju potrošački krediti, a kojima se uređuje promjenjiva kamatna stopa.",
+  "best_live_cover": 0.67,
+  "repealed_matches": [
+   "Zakon o stambenom potrošačkom kreditiranju"
+  ],
+  "tier": "A",
+  "id": "DR090"
+ },
+ {
+  "slug": "kreditnim-institucijama-2026",
+  "title": "Zakon o kreditnim institucijama",
+  "version": "2026-03-13",
+  "detector": "descr_ref",
+  "art": "319",
+  "stavak": "1",
+  "subject": "mirenje",
+  "quote": "zakona kojim se uređuje mirenje odnosno pokrenuti alternativno rješavanje domaćih i prekograničnih sporova u sklad",
+  "context": "(1) U svim sporovima između potrošača koji je korisnik bankovnih i/ili financijskih usluga i kreditne institucije pružatelja bankovnih i/ili financijskih usluga koji nastanu u primjeni odredbi ovoga Zakona može se podnijeti prijedlog za mirenje u skladu s odredbama zakona kojim se uređuje mirenje odnosno pokrenuti alternativno rješavanje domaćih i prekograničnih sporova u skladu s posebnim propiso",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR091"
+ },
+ {
+  "slug": "kreditnim-institucijama-2026",
+  "title": "Zakon o kreditnim institucijama",
+  "version": "2026-03-13",
+  "detector": "descr_ref",
+  "art": "319",
+  "stavak": "2",
+  "subject": "mirenje",
+  "quote": "propisa kojima se uređuje mirenje ili alternativno rješavanje potrošačkih sporova",
+  "context": "(2) Mirenje odnosno alternativno rješavanje potrošačkih sporova provodi se pred centrima za mirenje ili centrima za alternativno rješavanje potrošačkih sporova u skladu s odredbama propisa kojima se uređuje mirenje ili alternativno rješavanje potrošačkih sporova.",
+  "best_live_cover": 0.0,
+  "repealed_matches": [
+   "Zakon o mirenju",
+   "Zakon o mirenju"
+  ],
+  "tier": "A",
+  "id": "DR092"
+ },
+ {
+  "slug": "kreditnim-institucijama-2026",
+  "title": "Zakon o kreditnim institucijama",
+  "version": "2026-03-13",
+  "detector": "descr_ref",
+  "art": "328",
+  "stavak": "1",
+  "subject": "suzbijanje korupcije i organiziranog kriminala",
+  "quote": "zakona kojim se uređuje suzbijanje korupcije i organiziranog kriminala",
+  "context": "12. ako se povjerljivi podaci priopćavaju Uredu za suzbijanje korupcije i organiziranoga kriminaliteta, a na temelju zakona kojim se uređuje suzbijanje korupcije i organiziranog kriminala",
+  "best_live_cover": 0.25,
+  "repealed_matches": [
+   "Zakon o Uredu za suzbijanje korupcije i organiziranog kriminaliteta",
+   "Zakon o Uredu za suzbijanje korupcije i organiziranog kriminaliteta"
+  ],
+  "tier": "A",
+  "id": "DR093"
+ },
+ {
+  "slug": "deviznom-poslovanju-2026",
+  "title": "Zakon o deviznom poslovanju",
+  "version": "2026-03-26",
+  "detector": "descr_ref",
+  "art": "3",
+  "stavak": "1",
+  "subject": "elektronički novac",
+  "quote": "zakonom kojim se uređuje elektronički novac",
+  "context": "4. elektronički novac ima značenje kako je uređeno zakonom kojim se uređuje elektronički novac",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR094"
+ },
+ {
+  "slug": "priustivom-stanovanju-2026",
+  "title": "Zakon o priuštivom stanovanju",
+  "version": "2026-05-07",
+  "detector": "descr_ref",
+  "art": "50",
+  "stavak": "2",
+  "subject": "najam stanova",
+  "quote": "propisima kojima se uređuje najam stanova",
+  "context": "(2) Ugovorom o najmu stana iz stavka 1. ovoga članka reguliraju se prava i obveze sukladno propisima kojima se uređuje najam stanova, osim u dijelu koji je uređen ovim Zakonom.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o davanju u najam stanova na oslobođenom teritoriju"
+  ],
+  "tier": "A",
+  "id": "DR095"
+ },
+ {
+  "slug": "priustivom-stanovanju-2026",
+  "title": "Zakon o priuštivom stanovanju",
+  "version": "2026-05-07",
+  "detector": "descr_ref",
+  "art": "59",
+  "stavak": "2",
+  "subject": "najam stanova",
+  "quote": "propisima kojima se uređuje najam stanova",
+  "context": "(2) Ugovorom o podnajmu stana iz stavka 1. ovoga članka reguliraju se prava i obveze sukladno propisima kojima se uređuje najam stanova, osim u dijelu koji je uređen s ovim Zakonom.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o davanju u najam stanova na oslobođenom teritoriju"
+  ],
+  "tier": "A",
+  "id": "DR096"
+ },
+ {
+  "slug": "potrosackim-kreditima-2026",
+  "title": "Zakon o potrošačkim kreditima",
+  "version": "2026-11-20",
+  "detector": "descr_ref",
+  "art": "63",
+  "stavak": "8",
+  "subject": "poslovanje institucija za elektronički novac",
+  "quote": "propisom kojim se uređuje poslovanje institucija za elektronički novac",
+  "context": "3. institucija za elektronički novac sa sjedištem u Republici Hrvatskoj za odobravanje kredita koji su sastavni dio platnih usluga koje ta institucija pruža u skladu s propisom kojim se uređuje poslovanje institucija za elektronički novac, a na temelju odobrenja Hrvatske narodne banke, a koje nisu povezane s izdavanjem elektroničkog novca",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR097"
+ },
+ {
+  "slug": "potrosackim-kreditima-2026",
+  "title": "Zakon o potrošačkim kreditima",
+  "version": "2026-11-20",
+  "detector": "descr_ref",
+  "art": "63",
+  "stavak": "8",
+  "subject": "poslovanje institucija za elektronički novac",
+  "quote": "propisom kojim se uređuje poslovanje institucija za elektronički novac",
+  "context": "4. mala institucija za elektronički novac sa sjedištem u Republici Hrvatskoj za odobravanje kredita koji su sastavni dio platnih usluga koje ta mala institucija pruža u skladu s propisom kojim se uređuje poslovanje institucija za elektronički novac, a na temelju odobrenja Hrvatske narodne banke, a koje nisu povezane s izdavanjem elektroničkog novca",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR098"
+ },
+ {
+  "slug": "potrosackim-kreditima-2026",
+  "title": "Zakon o potrošačkim kreditima",
+  "version": "2026-11-20",
+  "detector": "descr_ref",
+  "art": "63",
+  "stavak": "8",
+  "subject": "poslovanje institucija za elektronički novac",
+  "quote": "propisom kojim se uređuje poslovanje institucija za elektronički novac",
+  "context": "6. institucija za elektronički novac iz druge države članice koja je ovlaštena pružati platne usluge kojima je sastavni dio odobravanje kredita ako je te usluge ovlaštena pružati na području Republike Hrvatske preko podružnice ili neposredno u skladu s propisom kojim se uređuje poslovanje institucija za elektronički novac.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR099"
+ },
+ {
+  "slug": "potrosackim-kreditima-2026",
+  "title": "Zakon o potrošačkim kreditima",
+  "version": "2026-11-20",
+  "detector": "descr_ref",
+  "art": "65",
+  "stavak": "6",
+  "subject": "poslovanje institucija za elektronički novac",
+  "quote": "propisom kojim se uređuje poslovanje institucija za elektronički novac",
+  "context": "4. institucija za elektronički novac iz druge države članice koja je ovlaštena pružati platne usluge kojima je sastavni dio odobravanje kredita ako je te usluge ovlaštena pružati na području Republike Hrvatske preko podružnice ili neposredno u skladu s propisom kojim se uređuje poslovanje institucija za elektronički novac.",
+  "best_live_cover": 0.5,
+  "repealed_matches": [
+   "Zakon o institucijama za elektronički novac"
+  ],
+  "tier": "A",
+  "id": "DR100"
+ }
+]

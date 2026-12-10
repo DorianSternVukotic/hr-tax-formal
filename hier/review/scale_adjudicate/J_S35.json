@@ -1,0 +1,42 @@
+[
+ {
+  "key": "S35-04",
+  "bylaw": "2009/91/2302",
+  "kind": "single",
+  "a": {
+   "bylaw": "2009/91/2302",
+   "title": "Pravilnik o pregledu šumskoga reprodukcijskog materijala koji se uvozi",
+   "id": "2009/91/2302#1",
+   "category": "procedure",
+   "bylaw_provision": "preamble of the amending Pravilnik NN 21/17 (2017/21/501)",
+   "bylaw_quote": "Na temelju članka 40. stavka 12. Zakona o šumskom reprodukcijskom materijalu (»Narodne novine« broj 75/09, 61/11, 56/13, 14/14), ministar poljoprivrede donosi",
+   "law_provision": "Zakon o šumskom reprodukcijskom materijalu, čl. 40 st. 12 as set by 2011/61/1365 čl. 1 (authorisation moved to st. 17; now st. 10 after 2019/32/659)",
+   "law_quote": "(12) Povjerenstvo iz stavka 10. ovoga članka (u daljnjem tekstu ovoga članka: Povjerenstvo) čine tri člana.",
+   "explanation": "In force: no repeal or replacement was found. The mandate survives as čl. 40 st. 10 of the Act, renumbered by 2019/32/659, which also made it subject to the prior consent of the glavni državni inspektor. The 2017 amending Pravilnik rewrote čl. 4 st. 2 and both forms. It cites čl. 40 st. 12 of the Act 'as amended by NN 61/11, 56/13 and 14/14'. But 2011/61/1365 inserted a new st. 12-16 on the appeals Povjerenstvo and moved the authorisation to st. 17 ('Dosadašnji stavak 12. postaje stavak 17.'). In 2017, st. 12 only fixed the Povjerenstvo's size. The cited legal basis therefore authorises nothing, and the correct basis was st. 17.",
+   "defence": "The real authorisation was in the same article, with the same competent minister and the same subject matter. The error comes from copying the 2009 citation, and a wrong paragraph number in the preamble is usually treated as harmless when a valid basis exists. Because the bylaw was adopted before 2019, it did not need the glavni državni inspektor's consent.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S35-05",
+  "bylaw": "2009/91/2302",
+  "kind": "single",
+  "a": {
+   "bylaw": "2009/91/2302",
+   "title": "Pravilnik o pregledu šumskoga reprodukcijskog materijala koji se uvozi",
+   "id": "2009/91/2302#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 1 podst. 3",
+   "bylaw_quote": "prati li šumski reprodukcijski materijal, koji se uvozi, dokument koji je izdalo nadležno službeno tijelo u državi izvoznici, a kojim se jamči da je šumski reprodukcijski materijal jednakovaljan kao šumski reprodukcijski materijal proizveden na teritoriju Republike Hrvatske",
+   "law_provision": "Zakon o šumskom reprodukcijskom materijalu, čl. 38 st. 3 (2013/56/1150 čl. 15)",
+   "law_quote": "Kad se uvozi šumski reprodukcijski materijal iz stavka 1. ovoga članka mora ga pratiti dokument koji je izdalo nadležno službeno tijelo u državi izvoznici, a kojim se jamči da je šumski reprodukcijski materijal jednakovaljan kao šumski reprodukcijski materijal proizveden na teritoriju Europske unije",
+   "explanation": "Since 2013/56/1150, the document accompanying imported material must guarantee equivalence with material produced in the EU. Equivalence is now determined by the Council of the EU (čl. 38 st. 1-2), in line with Directive 1999/105/EC. The inspection checklist still makes the inspector verify a document guaranteeing equivalence with material produced 'na teritoriju Republike Hrvatske', which is the 2009 wording of čl. 38 st. 2. The 2017 amendment updated čl. 4 st. 2 for EU membership but left this point untouched. The bylaw therefore prescribes a content for the document that the law no longer requires.",
+   "defence": "Čl. 37 st. 2 t. 1 of the Act itself still speaks of equivalence with material produced in Croatia. Since accession, material produced in Croatia meets the same EU standard, so the test is the same in substance. In practice inspectors rely on the certificates listed in čl. 4 st. 2: OECD certificates of provenance and master certificates.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

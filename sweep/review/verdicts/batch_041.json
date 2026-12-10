@@ -1,0 +1,228 @@
+[
+ {
+  "cid": "Ca9291b5f",
+  "verdict": "fault",
+  "fault_type": "skipped-label",
+  "severity": "clerical",
+  "explanation": "NN 146/08 deletes točka 4 of članak 39. stavak 1. without renumbering, so the list runs 1, 2, 3, 5, 6, 7, 8; the following points should have been renumbered or točka 4 marked as repealed.",
+  "evidence": {
+   "citing_eli": "2008/146/4020",
+   "citing_quote": "U članku 39. stavku 1. točka 4. briše se.",
+   "target_eli": "2002/33/712",
+   "target_quote": "5. ne provodi mjere osiguranja i zaštite proizvodnje, prometa i remonta NVO-a (članak 23. stavak 2.),"
+  }
+ },
+ {
+  "cid": "C0f8413ef",
+  "verdict": "artefact",
+  "artefact_cause": "parser: wrapped line split 'točaka' / '2. – 5.' into separate points"
+ },
+ {
+  "cid": "C4b34c1d3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: newly inserted stavak (instruction 'dodaje se novi stavak N') appended at end instead of at its position"
+ },
+ {
+  "cid": "C02d78977",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: newly inserted stavak (instruction 'dodaje se novi stavak N') appended at end instead of at its position"
+ },
+ {
+  "cid": "C30cbe629",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: newly inserted stavak (instruction 'dodaje se novi stavak N') appended at end instead of at its position"
+ },
+ {
+  "cid": "C651ff0ae",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: newly inserted stavak (instruction 'dodaje se novi stavak N') appended at end instead of at its position"
+ },
+ {
+  "cid": "Ce3a23c96",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction replacing the number '1' by '3' in a cross-reference altered the stavak label '(1)'"
+ },
+ {
+  "cid": "C029cbae4",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: new stavak 4 inserted by NN 156/23 appended at end instead of before renumbered stavak 5"
+ },
+ {
+  "cid": "C4b5e42f9",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: newly inserted stavak (instruction 'dodaje se novi stavak N') appended at end instead of at its position"
+ },
+ {
+  "cid": "Cfe0e4b4d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: newly inserted stavak (instruction 'dodaje se novi stavak N') appended at end instead of at its position"
+ },
+ {
+  "cid": "Cf6fba02a",
+  "verdict": "fault",
+  "fault_type": "unbalanced-paren",
+  "severity": "clerical",
+  "explanation": "In Article 286(2) točka 1 there is a stray closing parenthesis after 'ako je to djelo počinila službena osoba)' (trgovanje utjecajem) that closes nothing; the parentheses in the list are unbalanced.",
+  "evidence": {
+   "citing_eli": "2013/145/3090",
+   "citing_quote": "trgovanja utjecajem (članak 295.) ako je to djelo počinila službena osoba), zločinačkog udruženja (članak 328. stavak 1.)"
+  }
+ },
+ {
+  "cid": "Cef48a69c",
+  "verdict": "artefact",
+  "artefact_cause": "detector: balanced parentheses; imbalance only from 'a)' letter labels in stavak 1 (and quote closing at end of the multi-article insertion)"
+ },
+ {
+  "cid": "Ccf49b046",
+  "verdict": "artefact",
+  "artefact_cause": "detector: 'N)' point labels (točke 5) and 7)) counted as unbalanced parentheses"
+ },
+ {
+  "cid": "C6a119f59",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested parentheses; published text is balanced"
+ },
+ {
+  "cid": "Ce21c799f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested parentheses; published text is balanced"
+ },
+ {
+  "cid": "C73e77045",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested parentheses; published text is balanced"
+ },
+ {
+  "cid": "C4948ca76",
+  "verdict": "artefact",
+  "artefact_cause": "detector: deliberate point labels '13.a)', '15.a)' counted as unbalanced parentheses"
+ },
+ {
+  "cid": "Cc7592e14",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "In Article 263a(3)(3) the printed text runs točka d) and e) together: 'ovoga Zakone) prijenos dionica', i.e. 'Zakona,' is garbled and the label 'e)' is not set as its own point.",
+  "evidence": {
+   "citing_eli": "2019/40/816",
+   "citing_quote": "d) ugovori na koje se primjenjuju pravila o nastavku osnivanja iz članka 194.a ovoga Zakone) prijenos dionica manjinskih dioničara"
+  }
+ },
+ {
+  "cid": "C52616be4",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The parenthetical »poštanski sandučić» opens with » and closes with » instead of «, so the quotation marks are unbalanced.",
+  "evidence": {
+   "citing_eli": "2018/21/419",
+   "citing_quote": "f) UAIF ne smije delegirati poslove na treće osobe do te mjere da se više ne može smatrati UAIF-om (»poštanski sandučić»)"
+  }
+ },
+ {
+  "cid": "C1dcdd437",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The inserted Article 326 ends with a doubled closing mark '.«.«', although the quotation opened only once for the new article.",
+  "evidence": {
+   "citing_eli": "2015/56/1095",
+   "citing_quote": "počinitelj će se kazniti kaznom zatvora od jedne do osam godina.«.«"
+  }
+ },
+ {
+  "cid": "Cd5121000",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "In the published consolidated text the editorial note on NN 129/05 opens the quotation »ako posebnim zakonom nije drugačije propisano. but never closes it with «.",
+  "evidence": {
+   "citing_eli": "2013/19/323",
+   "citing_quote": "a umjesto točke stavljen je zarez i dodane su riječi: »ako posebnim zakonom nije drugačije propisano."
+  }
+ },
+ {
+  "cid": "Ce367b027",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "In the multi-article insertion of NN 63/08 (Art. 22), the notice in the inserted Article 31.b is opened with » but never closed, so the insertion has two opening marks and only one closing mark (at the end of 31.s).",
+  "evidence": {
+   "citing_eli": "2008/63/2127",
+   "citing_quote": "»Naknada štete u slučaju smrti ili ozljede"
+  }
+ },
+ {
+  "cid": "Cf248e749",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The inserted heading and the inserted Article 65.a each open a quotation (»Prekršaji ... and »(1) ...) but only one closing mark is printed at the end of 65.a(3).",
+  "evidence": {
+   "citing_eli": "2013/76/1526",
+   "citing_quote": "»Prekršaji zračnog prijevoznika, odnosno operatora zrakoplova"
+  }
+ },
+ {
+  "cid": "Cd6e714cc",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "In the published consolidated text the note cites (»Narodne novine, br. 90/11.) without the closing « after 'novine'.",
+  "evidence": {
+   "citing_eli": "2012/126/2705",
+   "citing_quote": "(»Narodne novine, br. 90/11.) stupio na snagu 10. kolovoza 2011., u stavku 1. umjesto točke stavljen je zarez"
+  }
+ },
+ {
+  "cid": "Ce3321bd5",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "In inserted stavak 12 the words »Narodnim novinama.«. have the closing mark after the full stop and the inner » is never matched, leaving the insertion quotation marks unbalanced.",
+  "evidence": {
+   "citing_eli": "2011/61/1352",
+   "citing_quote": "o čemu će objaviti oglas u »Narodnim novinama.«."
+  }
+ },
+ {
+  "cid": "Cfd253e7d",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "Article 10(1) ends with a stray closing quotation mark (« after 'genetskih izvora') that has no opening mark.",
+  "evidence": {
+   "citing_eli": "2009/75/1784",
+   "citing_quote": "selekciji, odnosno oplemenjivanju ili očuvanju šumskih genetskih izvora«."
+  }
+ },
+ {
+  "cid": "C38568bf6",
+  "verdict": "artefact",
+  "artefact_cause": "scope: reference is to Kazneni zakon article 190 (which has stavak 4), not to ZKP"
+ },
+ {
+  "cid": "C6580333e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: replacement of Article 38 by NN 115/18 (Art. 29) not applied; published Article 38(1) has točka 11"
+ },
+ {
+  "cid": "C3399bd6d",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "In Article 202(1) točka 20 the reference to 'članka 3. točke 72.' for sustainable investments is wrong: točka 71 defines 'održivo ulaganje', whereas točka 72 is 'rizik održivosti'. (Our consolidation also failed to apply the insertion of točke 68.-76.)",
+  "evidence": {
+   "citing_eli": "2023/156/2394",
+   "citing_quote": "mirovinsko društvo koje ulaže dio imovine za pokriće tehničke pričuve za obvezno mirovinsko osiguranje u održiva ulaganja iz članka 3. točke 72. ovoga Zakona",
+   "target_eli": "2023/156/2394",
+   "target_quote": "71. održivo ulaganje je ulaganje u gospodarsku aktivnost kojom se pridonosi ostvarenju okolišnih ciljeva"
+  }
+ },
+ {
+  "cid": "C10a86b5a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: NN 152/22 insertion of točke 12.-16. in Article 2(1) not applied; published points 14 and 15 exist"
+ }
+]

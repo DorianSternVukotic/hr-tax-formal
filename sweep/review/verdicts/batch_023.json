@@ -1,0 +1,386 @@
+[
+ {
+  "cid": "C926ffd51",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 16 was deleted by NN 151/22 but art. 257(2) still refers to the ordinance under it (and art. 18 etc. do too); the reference should have been dropped or updated.",
+  "evidence": {
+   "citing_eli": "2020/133/2520",
+   "citing_quote": "Ministar nadležan za vanjske poslove donijet će pravilnik iz članka 4. stavka 3. i članka 16. stavka 1. ovoga Zakona",
+   "target_eli": "2022/151/2347",
+   "target_quote": "Naslov iznad članka 16. i članak 16. brišu se."
+  }
+ },
+ {
+  "cid": "Cc848b326",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 6 (incl. its stavak 4 on standards) was deleted in 2018 but transitional art. 42(2) still refers to it.",
+  "evidence": {
+   "citing_eli": "2009/30/652",
+   "citing_quote": "Standarde zanimanja i strukovnih kvalifikacija iz članka 6. stavka 4. ovoga Zakona ministar će donijeti do 31. prosinca 2012.",
+   "target_eli": "2018/25/478",
+   "target_quote": "Članak 6. briše se."
+  }
+ },
+ {
+  "cid": "Cb1a31a04",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 15 was deleted in 2018 but art. 42(5) still refers to the decision under article 15(1).",
+  "evidence": {
+   "citing_eli": "2009/30/652",
+   "citing_quote": "sukladno članku 15. stavku 1. ovoga Zakona",
+   "target_eli": "2018/25/478",
+   "target_quote": "Članak 15. briše se."
+  }
+ },
+ {
+  "cid": "C1b2deb21",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 75 was deleted by NN 115/18 (together with art. 74) but art. 96(2) still lists the ordinance under art. 74(4) and 75(2).",
+  "evidence": {
+   "citing_eli": "2018/68/1392",
+   "citing_quote": "člankom 74. stavkom 4. te člankom 75. stavkom 2. ovoga Zakona",
+   "target_eli": "2018/115/2249",
+   "target_quote": "Članci 74. i 75. brišu se."
+  }
+ },
+ {
+  "cid": "C6aa14474",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 30 was deleted by NN 151/22 (act 2349) but the cited provision in the original act was not adjusted.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "Savjetovanje sa javnošću provodi se za akte strateškog planiranja iz članaka 17., 18., 19., 23., 25. i 30. ovoga Zakona",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Naslov iznad članka 30. i članak 30. brišu se."
+  }
+ },
+ {
+  "cid": "Cdb67f64d",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 46 was deleted by NN 151/22 (act 2349) but the cited provision in the original act was not adjusted.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "Uredbu iz članka 46. stavka 5. ovoga Zakona donijet će Vlada u roku od 120 dana",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Naslov iznad članka 46. i članak 46. brišu se."
+  }
+ },
+ {
+  "cid": "C54408cb2",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 36 was deleted by NN 151/22 (act 2349) but the cited provision in the original act was not adjusted.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "odredit će lokalnog koordinatora sukladno članku 36. ovoga Zakona do 1. svibnja 2019.",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Naslov iznad članka 36. i članak 36. brišu se."
+  }
+ },
+ {
+  "cid": "C90c7ecb4",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 46 was deleted by NN 151/22 (act 2349) but the cited provision in the original act was not adjusted.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "uspostaviti registar projekata iz članka 46. ovoga Zakona.",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Naslov iznad članka 46. i članak 46. brišu se."
+  }
+ },
+ {
+  "cid": "Cea45ca65",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 44 was deleted by NN 151/22 (act 2349) but the cited provision in the original act was not adjusted.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "uspostaviti informacijski sustav iz članka 44. stavka 1. ovoga Zakona.",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Naslov iznad članka 44. i članak 44. brišu se."
+  }
+ },
+ {
+  "cid": "C2b5bba9f",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 44 was deleted by NN 151/22 (act 2349) but the cited provision in the original act was not adjusted.",
+  "evidence": {
+   "citing_eli": "2017/123/2798",
+   "citing_quote": "izdati upute za korištenje informacijskog sustava iz članka 44. stavka 1. ovoga Zakona.",
+   "target_eli": "2022/151/2349",
+   "target_quote": "Naslov iznad članka 44. i članak 44. brišu se."
+  }
+ },
+ {
+  "cid": "C2b7c64e0",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 20 was deleted by NN 69/26, but the transitional art. 22(1) still refers to the ordinance under art. 20(4).",
+  "evidence": {
+   "citing_eli": "2022/151/2329",
+   "citing_quote": "pravilnike iz članka 12. stavka 7. i članka 20. stavka 4. ovoga Zakona",
+   "target_eli": "2026/69/835",
+   "target_quote": "Naslov iznad članka i članak 20. brišu se."
+  }
+ },
+ {
+  "cid": "C65795929",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: article 58a not removed (second copy remains after 2011 deletion)",
+  "explanation": "NN 114/11 deleted articles 58, 58.a and 62, so 58a (and its reference to art. 58(1)) no longer exists in the law; our consolidation keeps a stale second copy of 58a.",
+  "evidence": {
+   "citing_eli": "2008/96/2998",
+   "citing_quote": "Općim aktima nadležnog tijela iz članka 58. stavka 1. ovog Zakona početak radnog vremena"
+  }
+ },
+ {
+  "cid": "C17550c57",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 58 was deleted by NN 114/11 but art. 59 still derogates from art. 58(1) and (2).",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "Iznimno od odredbi članka 58. stavka 1. i stavka 2. ovoga Zakona od 0 do 24 sata mogu raditi:",
+   "target_eli": "2011/114/2222",
+   "target_quote": "Članci 58., 58.a i 62. brišu se."
+  }
+ },
+ {
+  "cid": "Ce43365d5",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 58 was deleted by NN 114/11 but art. 59 still derogates from art. 58(1) and (2) (here the stavak 2 reference).",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "Iznimno od odredbi članka 58. stavka 1. i stavka 2. ovoga Zakona od 0 do 24 sata mogu raditi:",
+   "target_eli": "2011/114/2222",
+   "target_quote": "Članci 58., 58.a i 62. brišu se."
+  }
+ },
+ {
+  "cid": "Cb9a99544",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 58 was deleted by NN 114/11 but art. 60(1) still derogates from art. 58(2) and (3).",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "Iznimno od članka 58. stavka 2. i 3. ovoga Zakona, nedjeljom tijekom cijele godine mogu raditi:",
+   "target_eli": "2011/114/2222",
+   "target_quote": "Članci 58., 58.a i 62. brišu se."
+  }
+ },
+ {
+  "cid": "C09d98ed7",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Articles 55 (2011) and 56 (NN 68/13) were deleted but art. 83 (EU accession) still says their provisions cease to apply for member states.",
+  "evidence": {
+   "citing_eli": "2008/87/2790",
+   "citing_quote": "a odredbe članka 52., 55. i 56. ovoga Zakona prestaju važiti za države članice Europske unije.",
+   "target_eli": "2013/68/1349",
+   "target_quote": "Članak 56. briše se."
+  }
+ },
+ {
+  "cid": "C2087e8b9",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 355 (data reporting services) was deleted by NN 83/21 but this provision still refers to it.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "usluge dostave podataka iz članka 355. ovoga Zakona u Republici Hrvatskoj može pružati i:",
+   "target_eli": "2021/83/1515",
+   "target_quote": "Naslov iznad članka i članak 355. brišu se."
+  }
+ },
+ {
+  "cid": "C52690533",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 355 (data reporting services) was deleted by NN 83/21 but this provision still refers to it.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "ne obavlja usluge iz članka 355. ovoga Zakona za koje je odobrenje za rad izdano",
+   "target_eli": "2021/83/1515",
+   "target_quote": "Naslov iznad članka i članak 355. brišu se."
+  }
+ },
+ {
+  "cid": "Cf2e740d6",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 355 (data reporting services) was deleted by NN 83/21 but this provision still refers to it.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "više ne namjerava obavljati usluge iz članka 355. ovoga Zakona ili",
+   "target_eli": "2021/83/1515",
+   "target_quote": "Naslov iznad članka i članak 355. brišu se."
+  }
+ },
+ {
+  "cid": "Cbadef6d3",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "substantive",
+  "explanation": "Article 355 (data reporting services) was deleted by NN 83/21 but this provision still refers to it.",
+  "evidence": {
+   "citing_eli": "2018/65/1329",
+   "citing_quote": "obavlja usluge dostave podataka iz članka 355. ovoga Zakona.",
+   "target_eli": "2021/83/1515",
+   "target_quote": "Naslov iznad članka i članak 355. brišu se."
+  }
+ },
+ {
+  "cid": "C33796772",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 23 was deleted by NN 52/21 but transitional art. 37(2) still refers to the regulations under arts. 23 and 24.",
+  "evidence": {
+   "citing_eli": "2018/115/2241",
+   "citing_quote": "Do stupanja na snagu propisa iz članaka 23. i 24. ovoga Zakona ostaje na snazi Pravilnik",
+   "target_eli": "2021/52/1051",
+   "target_quote": "Naslov iznad članka 23. i članak 23. brišu se."
+  }
+ },
+ {
+  "cid": "C9c28b647",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 225 was deleted by NN 14/19 but transitional art. 245 still refers to the commission under art. 225(1).",
+  "evidence": {
+   "citing_eli": "2013/80/1658",
+   "citing_quote": "Vlada će imenovati povjerenstvo iz članka 225. stavka 1. ovoga Zakona",
+   "target_eli": "2019/14/276",
+   "target_quote": "Članak 225. briše se."
+  }
+ },
+ {
+  "cid": "C02228f92",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 62 was deleted by NN 130/17 but the penal provision still refers to arts. 58-62.",
+  "evidence": {
+   "citing_eli": "2007/79/2486",
+   "citing_quote": "protivno odredbama članka 58. – 62. ovoga Zakona.",
+   "target_eli": "2017/130/2987",
+   "target_quote": "Članak 62. briše se."
+  }
+ },
+ {
+  "cid": "C2aacac61",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 54 was deleted by NN 82/01 but art. 57 still refers to arts. 54 and 55.",
+  "evidence": {
+   "citing_eli": "1992/86/2229",
+   "citing_quote": "prema odredbama članka 54. i 55. ovoga Zakona",
+   "target_eli": "2001/82/1407",
+   "target_quote": "Članak 54. briše se."
+  }
+ },
+ {
+  "cid": "C9f9f0020",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Art. 59a(7) refers to \"stavak 2. točka 8\" but the redemption in kind tool is točka 8 of stavak 1 (stavak 2 has no točke); \"stavka 1.\" meant.",
+  "evidence": {
+   "citing_eli": "2026/13/120",
+   "citing_quote": "Isplata u naravi iz stavka 2. točke 8. ovoga članka može se aktivirati samo",
+   "target_eli": "2026/13/120",
+   "target_quote": "8. isplata u naravi (engl. redemption in kind) koja znači prijenos imovine"
+  }
+ },
+ {
+  "cid": "C7283a1e4",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 13/26 inserted a new stavak 5 in art. 186 and renumbered the later stavci, so the conflict-of-interest stavak with točka b) is now stavak 9; the reference in (10) to \"stavka 8.\" was not updated (likewise the stavak 7 reference in (12)).",
+  "evidence": {
+   "citing_eli": "2024/152/2511",
+   "citing_quote": "Delegiranje skrbničkih poslova depozitara glavnom brokeru iz stavka 8. točke b) ovoga članka",
+   "target_eli": "2026/13/120",
+   "target_quote": "Dosadašnji stavci 5. do 11. postaju stavci 6. do 12."
+  }
+ },
+ {
+  "cid": "Cd866d8a2",
+  "verdict": "artefact",
+  "artefact_cause": "detector: \"stavka 1., stavka 2. točaka 1. i 2.\" read as one list",
+  "explanation": "The reference is correct: stavak 1, and točke 1 and 2 of stavak 2 (art. 11(2) has točke 1-4); the detector attached točka 1 to stavak 1.",
+  "evidence": {
+   "citing_eli": "2026/27/306",
+   "citing_quote": "Odredbe članka 11. stavka 1., stavka 2. točaka 1. i 2. i stavka 3. ovoga Zakona"
+  }
+ },
+ {
+  "cid": "C51884bac",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 115/18 restated art. 275 so that the list of supervised entities (točke 1-9) is now stavak 6 (new stavak 5 added); art. 302(6) still cites stavak 5, while art. 275.a was updated to stavak 6.",
+  "evidence": {
+   "citing_eli": "2014/19/362",
+   "citing_quote": "mirovinsko društvo iz članka 275. stavka 5. točke 1. ovoga Zakona",
+   "target_eli": "2018/115/2238",
+   "target_quote": "(6) Subjekti nadzora Agencije prema odredbama ovoga Zakona su:"
+  }
+ },
+ {
+  "cid": "Cdbf44e24",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 115/18 restated art. 275 so that the list of supervised entities (točke 1-9) is now stavak 6 (new stavak 5 added); art. 302(6) still cites stavak 5, while art. 275.a was updated to stavak 6.",
+  "evidence": {
+   "citing_eli": "2014/19/362",
+   "citing_quote": "podružnica društva za upravljanje iz članka 275. stavka 5. točke 2. ovoga Zakona",
+   "target_eli": "2018/115/2238",
+   "target_quote": "(6) Subjekti nadzora Agencije prema odredbama ovoga Zakona su:"
+  }
+ },
+ {
+  "cid": "C50849554",
+  "verdict": "fault",
+  "fault_type": "other",
+  "severity": "clerical",
+  "explanation": "Point 7 cites \"članka 94. stavka 6. ovoga članka\", mixing an article of the Act with \"ovoga članka\" (meaning this art. 315); \"ovoga Zakona\" was meant. Art. 94(6) exists.",
+  "evidence": {
+   "citing_eli": "2018/115/2238",
+   "citing_quote": "koji u roku iz članka 94. stavka 6. ovoga članka ne izvrše izbor fonda",
+   "target_eli": "2018/115/2238",
+   "target_quote": "koji u roku iz članka 94. stavka 6. ovoga članka ne izvrše izbor fonda"
+  }
+ }
+]

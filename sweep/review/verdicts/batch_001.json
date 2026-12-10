@@ -1,0 +1,246 @@
+[
+ {
+  "cid": "C364f0107",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The citation of the Pravilnik reads '5 0/20.' with a stray space inside the issue number, so the issue number is malformed (50/20 presumably meant).",
+  "evidence": {
+   "citing_eli": "2024/152/2509",
+   "citing_quote": "Pravilnik o provedbi Općeg poreznog zakona (»Narodne novine«, br. 45/19., 35/20., 43/20., 5 0/20., 70/20."
+  }
+ },
+ {
+  "cid": "C851b8328",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "Citation of the Zakon o državnoj potpori u poljoprivredi i ribarstvu lists '141/07.' between 85/06 and 134/07, out of chronological order; the amendment was evidently NN 141/06.",
+  "evidence": {
+   "citing_eli": "2018/118/2343",
+   "citing_quote": "Zakona o državnoj potpori u poljoprivredi i ribarstvu (»Narodne novine«, br. 87/02., 117/03., 82/04., 12/05., 85/06., 141/07., 134/07., 85/08., 4/09. i 60/10.)"
+  }
+ },
+ {
+  "cid": "C8784eb79",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 90/05 cites the Zakon o porezu na dobit as 'br. 177/05.' but the law was published in NN 177/04 (act 2004/177/3067); digit/year slip.",
+  "evidence": {
+   "citing_eli": "2005/90/1776",
+   "citing_quote": "U Zakonu o porezu na dobit (»Narodne novine«, br. 177/05.)",
+   "target_eli": "2004/177/3067",
+   "target_quote": "Proglašavam Zakon o porezu na dobit, koji je donio Hrvatski sabor na sjednici 3. prosinca 2004. godine."
+  }
+ },
+ {
+  "cid": "C3986d057",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The Zakon o porezu na dohodak is cited as '... 106/18., 121/18. i 32/20.'; no NN 121/2018 exists (2018 ended at 120); the amendment is NN 121/19.",
+  "evidence": {
+   "citing_eli": "2020/138/2625",
+   "citing_quote": "Zakona o porezu na dohodak (»Narodne novine«, br. 115/16., 106/18., 121/18. i 32/20.) za 2021. godinu",
+   "target_eli": "2020/32/692",
+   "target_quote": "U Zakonu o porezu na dohodak (»Narodne novine«, br. 115/16., 106/18. i 121/19.)"
+  }
+ },
+ {
+  "cid": "C0e4866ca",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "Same citation as the neighbouring paragraph: '121/18.' should be 121/19. (no NN 121/2018 exists).",
+  "evidence": {
+   "citing_eli": "2020/138/2625",
+   "citing_quote": "Zakona o porezu na dohodak (»Narodne novine«, br. 115/16., 106/18., 121/18. i 32/20.) pokrenute od stupanja na snagu",
+   "target_eli": "2020/32/692",
+   "target_quote": "U Zakonu o porezu na dohodak (»Narodne novine«, br. 115/16., 106/18. i 121/19.)"
+  }
+ },
+ {
+  "cid": "Cfae7bb96",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The Zakon o trgovačkim društvima is cited with '168/13.'; no such issue exists (2013 ended at 160) and the 2013 amendment is NN 68/13 (also '11/93.' should read 111/93.).",
+  "evidence": {
+   "citing_eli": "2017/32/707",
+   "citing_quote": "Zakona o trgovačkim društvima (»Narodne novine«, br. 11/93., 34/99., 121/99., 52/00., 118/03., 107/07., 146/08., 137/09., 125/11., 111/12., 168/13., 110/15.",
+   "target_eli": "2013/68/1348",
+   "target_quote": "U Zakonu o trgovačkim društvima (»Narodne novine«, br. 111/93., 34/99., 121/99."
+  }
+ },
+ {
+  "cid": "C8d811b5c",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The Pravilnik is cited as NN '75/13., 250/14. i 21/17.'; no NN 250/2014 exists (2014 ended at issue 157); likely 25/14 or another slip.",
+  "evidence": {
+   "citing_eli": "2018/68/1392",
+   "citing_quote": "Pravilnik o načinu prikupljanja podataka, vođenju registra te uvjetima korištenja podataka o šumskim požarima (»Narodne novine«, br. 75/13., 250/14. i 21/17.)"
+  }
+ },
+ {
+  "cid": "Cab40b406",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering instructions failed (consistent with NN 130/17 stavci 3-4)",
+  "explanation": "NN 130/17 had already added stavci 3 and 4 to čl. 66, so the 2019 act (stavci 2-4 become 3-5, then stavak 6) is consistent; our consolidation failed on earlier steps."
+ },
+ {
+  "cid": "C9ec315c2",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: amending act NN 75/09 not in law family",
+  "explanation": "The cited law is 'br. 79/07. i 75/09.'; NN 75/09 act 1797 (Zakon o izmjenama i dopunama Zakona o Agenciji na regulaciji tržišta željezničkih usluga) is not in our law family and probably added the quoted sentence to stavak 3."
+ },
+ {
+  "cid": "C69a7788c",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 144/20 inserted a new točka a) in čl. 13 st. 1 (our log: unparsed), so existing a)-d) did exist when the 2024 instruction took effect."
+ },
+ {
+  "cid": "C4a0b2207",
+  "verdict": "artefact",
+  "artefact_cause": "parser: inserted article text starts with a quote mark before (1)",
+  "explanation": "Čl. 18.a (inserted by NN 144/20) has stavak 1 on a line prefixed with the opening quote, so our parser did not label it; the 2024 instruction is fine."
+ },
+ {
+  "cid": "C1e212eca",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 126/19 inserted točke 65. to 72. into čl. 4 (our log shows it unparsed), so točka 65 existed for the 2021 instruction."
+ },
+ {
+  "cid": "C820170f6",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 126/19 inserted točke 65. to 72. into čl. 4; points 66-71 therefore existed in the published text."
+ },
+ {
+  "cid": "C75acf62e",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction deletes 'a ako se distribuira javnom ponudom ima i prospekt', but čl. 98 st. 1 reads 'a ako se nudi javnom ponudom ima i prospekt' (nudi, not distribuira).",
+  "evidence": {
+   "citing_eli": "2021/110/1928",
+   "citing_quote": "U članku 98. stavku 1. iza riječi: »pravila« zarez i riječi: »a ako se distribuira javnom ponudom ima i prospekt« brišu se.",
+   "target_eli": "2018/21/419",
+   "target_quote": "Zatvoreni AIF osnovan u obliku dioničkog društva ima statut i pravila, a ako se nudi javnom ponudom ima i prospekt."
+  }
+ },
+ {
+  "cid": "Cad25811f",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: bare point locator after stavak renumbering",
+  "explanation": "Čl. 46 inserts a new stavak 1 and makes the old stavak 1 stavak 2; 'Točka 4. briše se' refers to točka 4 of that old stavak 1, which exists (UAIF ... rješavanje pritužbi)."
+ },
+ {
+  "cid": "C1c08286f",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction deletes 'te za distribuciju udjela AIF-a malim ulagateljima' in čl. 209 st. 3, but the text there reads 'te za nuđenje udjela AIF-a malim ulagateljima'.",
+  "evidence": {
+   "citing_eli": "2021/110/1928",
+   "citing_quote": "U stavku 3. riječi: »te za distribuciju udjela AIF-a malim ulagateljima« brišu se.",
+   "target_eli": "2018/21/419",
+   "target_quote": "kada je to primjenjivo, za prospekt AIF-a te za nuđenje udjela AIF-a malim ulagateljima."
+  }
+ },
+ {
+  "cid": "C4ee11f4c",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier steps failed",
+  "explanation": "Čl. 41 has seven stavci; inserting a new stavak 6 and renumbering 6-7 to 7-8 yields stavak 8, so 'iza stavka 8.' is consistent; our earlier steps did not apply."
+ },
+ {
+  "cid": "Ca884d961",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "The instruction replaces 'Republičko vijeće za prekršaje', but čl. 15 st. 4 says 'Republički savjet za prekršaje'; near-miss quote.",
+  "evidence": {
+   "citing_eli": "1993/106/2036",
+   "citing_quote": "U članku 15. stavku 4. riječi: \"Republičko vijeće za prekršaje\" zamjenjuju se riječima:",
+   "target_eli": "1991/53/1280",
+   "target_quote": "Na drugom stupnju o carinskim prekršajima odlučuje Republički savjet za prekršaje."
+  }
+ },
+ {
+  "cid": "Cea21bfc5",
+  "verdict": "artefact",
+  "artefact_cause": "parser: instruction context lost (točka c) scope)",
+  "explanation": "The act says 'u članku 3. stavku 1. točki c)' in the first sentence; podtočka 15 of točka c) exists, our locator did not carry the scope."
+ },
+ {
+  "cid": "Cb02381b7",
+  "verdict": "artefact",
+  "artefact_cause": "parser: instruction context lost (točka c) scope)",
+  "explanation": "Podtočka 15 of čl. 3 st. 1 točka c) exists; insertion of 16.-19. after it is applicable."
+ },
+ {
+  "cid": "C6d25ad61",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 29/18 added stavci 9 and 10 to čl. 42 (unquoted opening, so not applied by us); the stavak 9 renumbering instruction is therefore consistent."
+ },
+ {
+  "cid": "C820be4a2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment not applied",
+  "explanation": "NN 29/18 added stavci 9 and 10 to čl. 42, so 'dosadašnji stavak 10' exists."
+ },
+ {
+  "cid": "C9f05534a",
+  "verdict": "artefact",
+  "artefact_cause": "parser: instruction context lost (točka a) scope)",
+  "explanation": "Čl. 175 st. 1 točka a) has podtočke 1-23, so 'iza podtočke 21.' and renumbering of 22-23 are applicable."
+ },
+ {
+  "cid": "C295cadfa",
+  "verdict": "artefact",
+  "artefact_cause": "parser: instruction context lost (točka a) scope)",
+  "explanation": "Podtočke 22 and 23 of točka a) exist; renumbering to 23 and 24 is fine."
+ },
+ {
+  "cid": "C30450489",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: instruction mislocated (čl. 167 vs 278)",
+  "explanation": "Čl. 278 has stavci 1-3; the act inserts a new stavak 3 and renumbers old 3 to 4, so stavak 4 exists; our locator wrongly pointed to čl. 167."
+ },
+ {
+  "cid": "Cad93bde0",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled single stavak",
+  "explanation": "NN 61/11 replaced čl. 24 with a single unlabelled paragraph (de facto stavak 1), which NN 112/12 then cites as 'stavka 1.'; the 2023 instruction is applicable."
+ },
+ {
+  "cid": "C29981709",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled single stavak",
+  "explanation": "Same as the preceding packet: the sole unlabelled paragraph of čl. 24 is stavak 1, so inserting a new stavak 2 is applicable."
+ },
+ {
+  "cid": "C6748d76e",
+  "verdict": "artefact",
+  "artefact_cause": "parser: malformed label '2)' in published stavak",
+  "explanation": "Published čl. 217 prints stavak 2 as '2) Obvezniku ...' without an opening bracket, so our parser did not recognise it; the instruction itself is applicable."
+ },
+ {
+  "cid": "C99ec0794",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Base čl. 13 has three unlabelled paragraphs, so stavak 3 exists; the instruction is fine."
+ },
+ {
+  "cid": "Ccb551f84",
+  "verdict": "artefact",
+  "artefact_cause": "parser: instruction context lost (točka a) scope)",
+  "explanation": "The act says 'u članku 16. točki a) ...'; podtočka 3 of točka a) exists, our locator lost the scope."
+ }
+]

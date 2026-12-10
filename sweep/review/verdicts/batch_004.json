@@ -1,0 +1,259 @@
+[
+ {
+  "cid": "Cbd796097",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 5 reads 'Ministarstva za javne radove, obnovu i graditeljstvo' (genitive, with commas); the instruction quotes 'Ministarstvo za javne radove obnovu i graditeljstvo' (nominative, no commas), so the quoted words are not in the article as worded.",
+  "evidence": {
+   "citing_eli": "2008/80/2605",
+   "citing_quote": "riječi: »Ministarstvo za javne radove obnovu i graditeljstvo« zamjenjuju se riječima:",
+   "target_eli": "2001/44/728",
+   "target_quote": "na prijedlog Ministarstva za javne radove, obnovu i graditeljstvo (u daljnjem tekstu: Ministarstvo)"
+  }
+ },
+ {
+  "cid": "Ce056574d",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 26 has 'Ministarstva znanosti i tehnologije' (genitive); the instruction quotes the nominative 'Ministarstvo znanosti i tehnologije', which is not in the article.",
+  "evidence": {
+   "citing_eli": "2008/80/2605",
+   "citing_quote": "riječi: »Ministarstvo znanosti i tehnologije« zamjenjuju se riječima:",
+   "target_eli": "2001/44/728",
+   "target_quote": "osiugrat će se s proračunskih pozicija Ministarstva znanosti i tehnologije."
+  }
+ },
+ {
+  "cid": "C5a9ef2c9",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 30 has 'Ministarstva gospodarstva' (genitive) and a misspelt 'Ministastvo gospodarstva'; the quoted nominative 'Ministarstvo gospodarstva' occurs nowhere in the article.",
+  "evidence": {
+   "citing_eli": "2008/80/2605",
+   "citing_quote": "riječi: »Ministarstvo gospodarstva« zamjenjuje se riječima:",
+   "target_eli": "2001/44/728",
+   "target_quote": "te uvjete i mjerila za davanje koncesija na prijedlog Ministarstva gospodarstva, propisat će Vlada Republike Hrvatske."
+  }
+ },
+ {
+  "cid": "C2840e826",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: same-act renumbering not applied",
+  "explanation": "Earlier instructions of the same article renumber the points (new 3 inserted, old 3 becomes 4 ... old 6 becomes 7), so 'iza točke 7.' is consistent with the act's own new numbering."
+ },
+ {
+  "cid": "Ced779fee",
+  "verdict": "artefact",
+  "artefact_cause": "parser: heading split over two blocks",
+  "explanation": "The heading above čl. 78 is printed as two blocks ('...oštećenja zdravlja, ozljede putnika, te za štetu' / 'uzrokovanu zakašnjenjem'); the quoted words 'oštećenja zdravlja,' and 'ozljede' are in the published heading."
+ },
+ {
+  "cid": "C873167db",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested a)/1. points",
+  "explanation": "Čl. 141 st. 2 točka a) has numbered sub-items 1.-21.; podtočka 12. exists ('podaci o portfelju mirovinskog fonda ...') and the parser did not nest it under a)."
+ },
+ {
+  "cid": "C74135b3e",
+  "verdict": "artefact",
+  "artefact_cause": "parser: opening quote before (1)",
+  "explanation": "Čl. 65.a exists with stavci (1)-(3); the article opens with a quotation mark before '(1)' so the parser did not label stavak 1 and its uvodna rečenica."
+ },
+ {
+  "cid": "Cfc9edb1d",
+  "verdict": "artefact",
+  "artefact_cause": "parser: opening quote before (1)",
+  "explanation": "Čl. 65.a stavak 1 has točka 2 containing the quoted words; the parser failed to label the stavak because of the leading quotation mark."
+ },
+ {
+  "cid": "Cfe846a76",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: same-act renumbering",
+  "explanation": "The act first inserts a new stavak 12 and renumbers the old 12 as 13, so 'iza stavka 13.' is consistent with the act's own new numbering."
+ },
+ {
+  "cid": "C91e4adf2",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 152 reads 'od 500 do 5.000 kuna' and 'sukladno članku 19. ovoga Zakona, odnosno'; the instruction quotes '500,00 do 5.000,00 kuna' and 'ovog Zakona,', so neither quoted phrase is in the article as worded.",
+  "evidence": {
+   "citing_eli": "2023/156/2387",
+   "citing_quote": "a iza riječi: »sukladno članku 19. ovog Zakona,« dodaju se riječi:",
+   "target_eli": "2013/94/2131",
+   "target_quote": "koji ne upiše dijete u osnovnu školu sukladno članku 19. ovoga Zakona, odnosno koji se ne brine"
+  }
+ },
+ {
+  "cid": "Cc3273de7",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 2 of the 1995 law is a single paragraph; 'stavak 2.' can only be its second sentence ('Zastupnički dom Sabora ... dodjeljuje odlikovanja i priznanja predsjedniku Republike Hrvatske'), which is evidently what is replaced.",
+  "evidence": {
+   "citing_eli": "2006/57/1355",
+   "citing_quote": "U članku 2. stavak 2. mijenja se i glasi:",
+   "target_eli": "1995/20/377",
+   "target_quote": "Zastupnički dom Sabora Republike Hrvatske dodjeljuje odlikovanja i priznanja predsjedniku Republike Hrvatske."
+  }
+ },
+ {
+  "cid": "C2d848caf",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "The published articles 27, 31, 33, 43, 69 have unlabelled stavci; the cited stavci (27/1, 31/2, 33/1 and 5, 43/2, 69/1) all contain 'državni tajnik Ureda' in some case."
+ },
+ {
+  "cid": "Cb3a726b8",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak (3) run together with (2)",
+  "explanation": "In the published čl. 18, '(3) Tarifa se objavljuje ...' is printed in the same block as stavak (2), so the parser missed stavak 3."
+ },
+ {
+  "cid": "C2bf08dc7",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 39 st. 2 reads 'Zastupnički i Županijski dom Sabora Republike Hrvatske'; the instruction quotes 'Zastupnički i Županijski dom Hrvatskoga državnog sabora', which is not in the text.",
+  "evidence": {
+   "citing_eli": "2008/117/3374",
+   "citing_quote": "U članku 39. stavku 2. riječi: »Zastupnički i Županijski dom Hrvatskoga državnog sabora« zamjenjuju se riječima:",
+   "target_eli": "1994/9/157",
+   "target_quote": "Komora obavještava Zastupnički i Županijski dom Sabora Republike Hrvatske, te predstavnička tijela"
+  }
+ },
+ {
+  "cid": "C87ff5b46",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 80 (a single paragraph, 'stavak 2.' being its second sentence) has 'od 500 do 2.500 DEM' with a thousands dot; the instruction quotes 'od 500 do 2500 DEM', which is not in the text.",
+  "evidence": {
+   "citing_eli": "2008/117/3374",
+   "citing_quote": "U stavku 2. riječi: »protuvrijednosti domaće valute od 500 do 2500 DEM« zamjenjuju se",
+   "target_eli": "1994/9/157",
+   "target_quote": "odgovorna osoba u pravnoj osobi novčanom kaznom u protuvrijednosti domaće valute od 500 do 2.500 DEM."
+  }
+ },
+ {
+  "cid": "C9cf738c3",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 389 st. 3 reads '(osim informacije iz stavka 2. točke 12. ovoga članka)'; the instruction quotes '(osim informacija ... ovog članka)', a near-miss that cannot be applied as worded.",
+  "evidence": {
+   "citing_eli": "2018/112/2170",
+   "citing_quote": "U stavku 3. riječi: »(osim informacija iz stavka 2. točke 12. ovog članka)« brišu se.",
+   "target_eli": "2015/30/611",
+   "target_quote": "EIOPA-u (osim informacije iz stavka 2. točke 12. ovoga članka) i nadležna nadzorna tijela"
+  }
+ },
+ {
+  "cid": "Cef71e8b2",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Čl. 36 stavak 6 has six dash podstavci (the last being the Zakon o računovodstvu one); 'Podstavak 6.' cited by position exists, and the act renumbers stavci consistently."
+ },
+ {
+  "cid": "Ceb68e177",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: same-act renumbering",
+  "explanation": "The act first inserts a new stavak 1 and renumbers old 1 and 2 as 2 and 3, so 'iza stavka 3.' is consistent with the act's own new numbering."
+ },
+ {
+  "cid": "C654a5a84",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: same-act renumbering",
+  "explanation": "Čl. 389 stavak 2 (as set by NN 126/19) has three points; the act inserts a new stavak 2 so old stavak 2 becomes 3 with its točka 3 to which the instruction refers."
+ },
+ {
+  "cid": "C7fed01fd",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 106 st. 1 reads 'kod javnoga bilježnika'; the instruction quotes 'javnog bilježnika', a near-miss word form.",
+  "evidence": {
+   "citing_eli": "2014/93/1877",
+   "citing_quote": "riječi: »položiti u sud ili kod javnog bilježnika« zamjenjuju se riječima:",
+   "target_eli": "2012/112/2421",
+   "target_quote": "Kupac je dužan položiti u sud ili kod javnoga bilježnika kupovninu u roku određenom u zaključku o prodaji."
+  }
+ },
+ {
+  "cid": "Ce1b74d08",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 93/14 čl. 53 added stavci 2-5 to čl. 127, which our consolidation did not apply; the 2017 deletion is therefore well-founded."
+ },
+ {
+  "cid": "C622a7bd4",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: earlier amendment misapplied",
+  "explanation": "NN 93/14 inserted 'i 8.' after 'stavka 2.' in čl. 366 st. 3, but our consolidation put it after the '2.' of '2.000,00'; the published text contained the quoted words."
+ },
+ {
+  "cid": "Cb7e5d3ba",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 10 of the pročišćeni tekst has twelve unlabelled stavci (the 12th is 'Ako u roku od godine dana od prijama obavijesti ...'), so stavak 12 exists."
+ },
+ {
+  "cid": "C1fa96cbc",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 10 has twelve unlabelled stavci, so 'iza stavka 12.' has a target."
+ },
+ {
+  "cid": "C4e8b7b9a",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 186.d has four unlabelled stavci (4th: 'Nagodba sklopljena pred sucem izmiriteljem je sudska nagodba'); also article number 186.d vs 186d mismatch in our data."
+ },
+ {
+  "cid": "C79032763",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 186.e has two unlabelled stavci, so 'iza stavka 2.' has a target."
+ },
+ {
+  "cid": "C5e525091",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 347 reads 'čl. 335. st. 2., čl. 336. st. 2. i čl. 337.' (abbreviated); the instruction quotes the spelled-out form 'članka 335. stavka 2., članka 336. stavka 2. i članka 337.', which is not in the text.",
+  "evidence": {
+   "citing_eli": "2013/25/405",
+   "citing_quote": "U članku 347. riječi: »članka 335. stavka 2., članka 336. stavka 2. i članka 337.« zamjenjuju se",
+   "target_eli": "2011/148/2993",
+   "target_quote": "Odredbe čl. 328., 334. st. 2., čl. 335. st. 2., čl. 336. st. 2. i čl. 337. do 342. ovog zakona"
+  }
+ },
+ {
+  "cid": "C427e0fbc",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 465 has four unlabelled stavci and the act deletes stavak 3 first, so 'dosadašnji stavak 4., koji postaje stavak 3.' is consistent."
+ },
+ {
+  "cid": "Cb41e961a",
+  "verdict": "fault",
+  "fault_type": "unappliable-text-not-in-unit",
+  "severity": "clerical",
+  "explanation": "Čl. 84 st. 1 reads 'u roku od 21 mjesec'; the instruction quotes 'u roku od 21 mjeseca', a near-miss word form.",
+  "evidence": {
+   "citing_eli": "2002/32/699",
+   "citing_quote": "stavku 1. riječi: »u roku od 21 mjeseca« zamjenjuju se riječima:",
+   "target_eli": "1999/78/1393",
+   "target_quote": "na hrvatskom jeziku u roku od 21 mjesec računajući od datuma prvenstva."
+  }
+ },
+ {
+  "cid": "C2f6d9af8",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci",
+  "explanation": "Čl. 61 has five unlabelled stavci (the fifth 'Načelnikom policijske postaje ...'); the act renumbers consistently and then deletes the old stavak 5."
+ }
+]

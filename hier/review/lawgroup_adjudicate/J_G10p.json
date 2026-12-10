@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G10-01",
+  "bylaw": "2022/150/2313",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/150/2313",
+   "title": "Pravilnik o amaterskim radijskim komunikacijama",
+   "id": "2022/150/2313#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 2",
+   "bylaw_quote": "potvrdu o prijedlogu pozivne oznake koju izdaje Savez",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 69. st. 22. (NN 2022/76/1116)",
+   "law_quote": "Uvjeti dodjele i uporabe radiofrekvencijskog spektra za potrebe amaterskih radijskih komunikacija",
+   "explanation": "A licence application must enclose a confirmation issued by Savez (čl. 12 st. 2) and, for home-built stations, a certificate of technical conformity issued by Savez (st. 3); Savez consent is also required elsewhere. The law gives the licence-granting function to the Agency and authorises only 'uvjeti' in the bylaw, not the transfer of conditioning or certifying powers to a private association. No provision of ZEK on special authorisations (čl. 90) covers Savez.",
+   "defence": "Conditions of allocation may include documents that a competent expert body issues; the Agency still decides on the licence, and Savez acts as a technical adviser.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-05",
+  "bylaw": "2023/40/720",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/40/720",
+   "title": "Pravilnik o uvjetima dodjele i uporabe radiofrekvencijskog spektra",
+   "id": "2023/40/720#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 51 st. 9",
+   "bylaw_quote": "Troškove obavljanja mjerenja i ispitivanja smetnja iz ovog članka, koje stvara komunikacijska oprema iz vlastite mreže nositelja dozvole za uporabu radiofrekvencijskog spektra, snosi podnositelj zahtjeva.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 68. st. 5. (NN 2022/76/1116)",
+   "law_quote": "način i uvjete obavljanja tehničkih pregleda, radijskih mjerenja te drugih mjerenja i ispitivanja u svrhu utvrđivanja uzroka smetnja u radiofrekvencijskom spektru",
+   "explanation": "The bylaw shifts the cost of Agency measurements onto private persons (also čl. 50 st. 8, and the broadcast inspection costs in čl. 50 st. 4 by reference to a fee regulation). The authorisation covers the 'način i uvjeti' of measurements but is silent on who bears the costs, while the fees of the Agency are otherwise regulated in the law itself. A cost duty without a statutory basis is a burden on property (Ustav čl. 48, 50).",
+   "defence": "'Uvjeti' of measurement can include cost allocation to the party who causes the need for it, and the allocation here follows causation.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-09",
+  "bylaw": "2023/45/782",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/45/782",
+   "title": "Pravilnik o dodjeli adresa i brojeva",
+   "id": "2023/45/782#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 4",
+   "bylaw_quote": "Obrascem za dodjelu broja 116XXX propisuje se sadržaj ponude, dokazi sposobnosti, rok valjanosti ponude, oblik ponude, kao i ostali uvjeti vezano uz izradu ponude i dodjelu i korištenje broja 116XXX.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 127. st. 4. (NN 2022/76/1116)",
+   "law_quote": "Način i postupak u vezi s dodjelom adresa i brojeva te sadržaj elektroničkog obrasca zahtjeva iz članaka 129. i 134. ovoga Zakona propisuju se pravilnikom koji donosi Vijeće Agencije.",
+   "explanation": "The conditions of allocation and use of 116XXX numbers are placed in a form issued by the Agency and published on its website, not in the pravilnik. Conditions for the allocation of a public resource are the matter the law assigns to the Vijeće's pravilnik, and a website form is not a published legal act (Ustav čl. 90 st. 2).",
+   "defence": "The law itself (čl. 127) lets the Agency set tender-like conditions per allocation, and a form for a specific offer is an administrative document.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-10",
+  "bylaw": "2023/45/782",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/45/782",
+   "title": "Pravilnik o dodjeli adresa i brojeva",
+   "id": "2023/45/782#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 5",
+   "bylaw_quote": "Operator koji sekundarnom dodjelom dodjeljuje dodijeljene adrese i/ili brojeve ima pravo samo na naknadu troškova primarne dodjele za uporabu adresa i/ili brojeva.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 127. st. 4. (NN 2022/76/1116)",
+   "law_quote": "Način i postupak u vezi s dodjelom adresa i brojeva",
+   "explanation": "The bylaw caps what an operator may charge on a secondary allocation at the cost of the primary allocation. A price cap on a private commercial relationship limits freedom of enterprise (Ustav čl. 49) and the law's authorisation speaks only of 'način i postupak' of allocation.",
+   "defence": "Numbers are a public good under the law, so the cost-based rule is a condition of their use that the Agency may set.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-11",
+  "bylaw": "2023/45/782",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/45/782",
+   "title": "Pravilnik o dodjeli adresa i brojeva",
+   "id": "2023/45/782#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 3 t. 4c",
+   "bylaw_quote": "c. u mirovanju – adresa ili broj je izvan uporabe u razdoblju od 6 mjeseci, a nakon isteka tog razdoblja adresa ili broj postaje slobodan",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 135. st. 1. (NN 2022/76/1116)",
+   "law_quote": "Agencija će donijeti odluku o potpunom ili djelomičnom oduzimanju dodijeljenih adresa ili brojeva ako utvrdi da je ispunjen bilo koji od sljedećih uvjeta",
+   "explanation": "Under the category 'u mirovanju' a number that is out of use for six months becomes free, which in substance ends the holder's right without a decision. Čl. 135 st. 1 lists the grounds on which the Agency decides to withdraw allocated numbers and the withdrawal takes the form of a decision. Whether non-use is among the grounds depends on reading the closed list.",
+   "defence": "Non-use for six months is covered by the law's ground on non-use of numbers (efficient use) and the bylaw only defines the status.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-14",
+  "bylaw": "2023/83/1330",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/83/1330",
+   "title": "Pravilnik o ustrojstvu i upravljanju vršnom nacionalnom internetskom domenom",
+   "id": "2023/83/1330#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 22 st. 3",
+   "bylaw_quote": "u drugim slučajevima kada osobito opravdani interesi to zahtijevaju.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 138. st. 2. (NN 2022/76/1116)",
+   "law_quote": "postupak rješavanja sporova u vezi s uporabom nacionalnoga domenskog prostora Republike Hrvatske",
+   "explanation": "CARNET may deactivate a domain 'in other cases when especially justified interests so require' and may delete domains for use against the 'purpose' of the domain space (st. 6-7), without a defined procedure or remedy against the decision (the appeal in čl. 5 st. 6 concerns only Povjerenstvo matters). An open-ended ground and no remedy restrict the user's rights beyond what the law's authorisation on rights and duties and on dispute resolution contemplates (Ustav čl. 18-19).",
+   "defence": "The ground is paired with CERT and authority requests; a user can still bring the dispute to arbitration or civil court.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-15",
+  "bylaw": "2023/83/1330",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/83/1330",
+   "title": "Pravilnik o ustrojstvu i upravljanju vršnom nacionalnom internetskom domenom",
+   "id": "2023/83/1330#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 25 st. 1",
+   "bylaw_quote": "Za registraciju i korištenje naplatnih domena te promjenu korisnika naplatnih domena plaća se naknada prema cjeniku koji na prijedlog Povjerenstva donosi Upravno vijeće CARNET-a.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 138. st. 2. (NN 2022/76/1116)",
+   "law_quote": "prava i obveze javne ustanove iz stavka 1. ovoga članka i korisnika domena unutar vršne nacionalne internetske domene",
+   "explanation": "Fees are set by a price list adopted by the Upravno vijeće and kept on the CARNET website (čl. 42 st. 2, 50 st. 2), while čl. 11 st. 5 refers to a price list 'defined in the Pravilnik' that the Pravilnik does not contain. A monetary duty of users is thus fixed by an unpublished-in-NN instrument. The law authorises rights and duties of users in the pravilnik, and an obligation to pay is a duty needing a legal basis (Ustav čl. 16, 90 st. 2).",
+   "defence": "The domain fee is the market price of a service of a public institution, set by its governing board and publicised, and the law lets the pravilnik regulate mutual relations.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-16",
+  "bylaw": "2023/83/1330",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/83/1330",
+   "title": "Pravilnik o ustrojstvu i upravljanju vršnom nacionalnom internetskom domenom",
+   "id": "2023/83/1330#4",
+   "category": "remedies",
+   "bylaw_provision": "čl. 49 st. 8",
+   "bylaw_quote": "Arbitražna odluka je konačna.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 138. st. 2. (NN 2022/76/1116)",
+   "law_quote": "postupak rješavanja sporova u vezi s uporabom nacionalnoga domenskog prostora Republike Hrvatske",
+   "explanation": "The arbitral decision is final and CARNET implements it within three days, while the user may not have consented to arbitration. Making a dispute resolution mechanism final for a party who did not agree to it removes access to court (Ustav čl. 19, 29). The law authorises a 'postupak rješavanja sporova' but not the exclusion of court review.",
+   "defence": "The law expressly authorises the pravilnik to set the dispute-resolution procedure and arbitration is a recognised form; registration implies consent to the rules.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-22",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 67 st. 1",
+   "bylaw_quote": "novi operator ima pravo na naknadu zbog nepravovremene promjene operatora za svaki započeti dan neispunjavanja obveza postojećeg operatora",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 152. st. 17. (NN 2022/76/1116)",
+   "law_quote": "pravila o nadoknadi koju krajnjim korisnicima plaćaju operatori u slučaju neispunjavanja obveza utvrđenih ovim člankom te u slučaju odgode ili propuštanja rokova u postupku prijenosa broja i promjene operatora",
+   "explanation": "The bylaw creates operator-to-operator compensation of EUR 6 or 10 per day (up to 60 and 100 EUR per day). The law authorises rules on compensation paid 'krajnjim korisnicima' by operators, not compensation between operators; the latter is a monetary duty between undertakings with no statutory basis.",
+   "defence": "The compensation concerns delay in the portability procedure, which is expressly within the subject of čl. 152 st. 17.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-25",
+  "bylaw": "2023/95/1426",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/95/1426",
+   "title": "Pravilnik o jedinstvenom europskom broju za hitne službe 112 i drugim pozivnim brojevima hitnih službi",
+   "id": "2023/95/1426#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 4",
+   "bylaw_quote": "operator će njegovu terminalnu opremu trajno isključiti iz elektroničke komunikacijske mreže te raskinuti pretplatnički odnos, u skladu s općim uvjetima poslovanja",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 155. st. 11. (NN 2022/76/1116)",
+   "law_quote": "način i uvjeti provedbe privremenog i trajnog isključenja iz elektroničke komunikacijske mreže korisničke terminalne opreme u slučaju utvrđene zlouporabe poziva na broj 112",
+   "explanation": "The law authorises the pravilnik to regulate temporary and permanent disconnection of terminal equipment for abuse of 112 calls. The bylaw adds a duty of the operator to terminate the subscription contract on the written request of an emergency service, an extra sanction ending a private-law relationship that the authorisation does not mention.",
+   "defence": "Permanent disconnection is meaningless without ending the contract, and the bylaw adds only 'u skladu s općim uvjetima poslovanja'.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

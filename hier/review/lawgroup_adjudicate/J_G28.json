@@ -1,0 +1,282 @@
+[
+ {
+  "key": "G28-00",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2013/41/781#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 27. st. 1. toč. 1. i 3.",
+   "bylaw_quote": "3. kada korisnik pristupa ne prihvati uvjete i cijene utvrđene ovim pravilnikom i Cjenikom poštanskih usluga davatelja univerzalne usluge.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 53. st. 8. (NN 144/12)",
+   "law_quote": "Davatelj univerzalne usluge može odbiti zahtjev za pristup mreži samo u slučaju kada bi omogućivanjem pristupa mreži ugrozio svoje pravo i obvezu obavljanja univerzalne usluge.",
+   "explanation": "The law closes the list of grounds on which the universal service provider may refuse network access: only where access would endanger its right and duty to provide the universal service (this is also the ground in čl. 27. st. 1. toč. 2. of the Pravilnik). Čl. 27. st. 1. adds two further grounds, no technical-technological capacity (toč. 1) and the access user's non-acceptance of the conditions and prices (toč. 3). The latter lets the incumbent (HP) refuse access to any competitor that disputes its price, which is exactly the dispute the law sends to the Agency (čl. 53. st. 9.). Refusal of access is a limit on a competitor's right of access (Ustav čl. 49), and it is backed by the misdemeanour in čl. 63. st. 1. toč. 10. ZPU for failing to give access 'na način i uz uvjete utvrđene ovim Zakonom'. The 2021 amendment of čl. 22. (removal of 'kada i gdje je to moguće') does not touch čl. 27.",
+   "defence": "Čl. 53. st. 1. says access is granted 'uz uvjete utvrđene ovim Zakonom i pravilnikom', and čl. 53. st. 4. lets the Pravilnik regulate 'uvjeti pristupa' and 'druga pitanja u vezi s pristupom'; a refusal for lack of capacity or acceptance of conditions could be read as an implementing detail. But st. 8. says 'samo', which does not leave room for further grounds.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-01",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2013/41/781#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 26. st. 4. i 5.",
+   "bylaw_quote": "(4) Davatelj univerzalne usluge se mora očitovati korisniku pristupa o postojanju odgovarajućih tehničko-tehnoloških mogućnosti za pristup poštanskoj mreži u roku od 30 dana od dana zaprimanja Zahtjeva.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 53. st. 7. (NN 144/12)",
+   "law_quote": "Davatelj univerzalne usluge obvezan je odlučiti o zahtjevu za pristup mreži u roku od 30 dana od dana zaprimanja zahtjeva.",
+   "explanation": "The law gives the provider 30 days from receipt to decide on the request. The Pravilnik splits this: 30 days only to state whether technical capacity exists, then up to 15 more days (čl. 26. st. 5.) to offer the contract, so a requester may wait 45 days for an offer. The Pravilnik thereby lengthens a statutory deadline that protects the access seeker. It also leaves open what 'decide' means (offer or refusal) and sets no deadline for a refusal.",
+   "defence": "The Pravilnik may read 'odlučiti' as the first-stage statement of capacity, with the contract offer as a separate step the law does not time (čl. 53. st. 4.: 'sadržaj zahtjeva i ugovora').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-02",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2024/94/1736#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 25. st. 4. (as replaced by NN 94/2024, art. 2)",
+   "bylaw_quote": "Pravo na cijene iz stavka 2., i 3. ovog članka ostvaruju korisnici pristupa koji poštanskoj mreži pristupaju s najmanje 10 000 poštanskih pošiljaka ukupno tijekom jednoga kalendarskog mjeseca.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 53. st. 1. i 3. (NN 144/12)",
+   "law_quote": "Uvjeti pristupa mreži moraju biti javno objavljeni, unaprijed poznati i primjenjivati se jednako na sve korisnike pristupa koji pristupaju mreži za istu vrstu i količinu pošiljaka.",
+   "explanation": "Čl. 53. st. 1. obliges the provider to give access to 'drugim davateljima poštanskih usluga, konsolidatorima i korisnicima usluga'. Čl. 53. st. 3. allows different treatment only by 'vrsta i količina pošiljaka'. The Pravilnik (30,000 items a month in the 2021 version, 10,000 since 2024) makes the access price, and the operational and volume discounts, available only to users above a monthly volume; the law says nothing about a minimum volume and the Pravilnik does not say what price or terms apply below it. In effect smaller providers and consolidators are given a right of access (čl. 53. st. 1.) that they cannot use at a regulated price. This is a condition limiting a right (Ustav čl. 16, 49) set by a bylaw.",
+   "defence": "Volume is a lawful criterion under čl. 53. st. 3. and čl. 53. st. 4. lets the Pravilnik set 'načela određivanja cijena pristupa mreži'. A threshold with equal treatment of all users above it is arguably such a principle.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-03",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2013/41/781#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 36.",
+   "bylaw_quote": "Rokovi uručenja pošiljaka za područja na kojima davatelj univerzalne usluge, sukladno odredbama ovoga pravilnika, nema organizirano uručenje pošiljaka na kućnu adresu, odnosno u prostoriju fizičke ili pravne osobe svakog radnog dana, produžuju se za jedan dan.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 40. st. 2. i 5. (NN 144/12; st. 1. toč. 1. amended by NN 153/13)",
+   "law_quote": "Agencija može, na temelju obrazloženog zahtjeva davatelja univerzalne usluge, odlukom odrediti i druga odstupanja od rokova iz stavaka 1. i 2. ovoga članka, koja su vezana uz iznimnu nepristupačnost pojedinih područja",
+   "explanation": "The law sets the delivery-time standards (čl. 40. st. 1.), one statutory extension (islands, st. 2.) and the list of days not counted (st. 3.). Any further deviation requires an Agency decision on a reasoned request of the provider (st. 5.). The Pravilnik instead extends the deadline by one day automatically for every area without daily delivery, with no decision and no request. Since the provider itself defines under čl. 35. which areas get less than daily delivery (up to 10 % of households), it can extend the statutory deadline for those areas on its own. The quality targets in čl. 40. are sanctioned by čl. 63. st. 1. toč. 5. ZPU, so the extension reduces the exposure of the provider outside the statutory route.",
+   "defence": "Čl. 40. st. 5. says the Agency's deviations are made 'u skladu s pravilnikom iz članka 15. stavka 6.', so the Pravilnik may fix the standard cases itself. The extension is only one day and mirrors the island extension in st. 2.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-04",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2013/41/781#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 35. st. 2.-4.",
+   "bylaw_quote": "davatelj univerzalne usluge može u izuzetnim slučajevima organizirati uručenje na kućnu adresu, odnosno u prostorije fizičke ili pravne osobe na način da se uručenje ne odvija svakog radnog dana, za najviše 10% od ukupnog broja domaćinstava Republike Hrvatske",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 15. st. 4., 5. i 7. (NN 144/12)",
+   "law_quote": "Odredba stavka 4. ovoga članka ne mora se primjenjivati u posebnim zemljopisnim uvjetima ili drugim okolnostima.",
+   "explanation": "The law (čl. 15. st. 5., with st. 7.: the Agency reports exceptions to the Commission) allows derogation from the five-days-a-week delivery in special geographical conditions or other circumstances. The Pravilnik lets the provider alone decide where to deliver less often, for up to 10 % of all Croatian households (some 150,000), with only an after-the-fact list sent to HAKOM (st. 4.-5.). There is no Agency decision, and the criteria in st. 3. (villages under 1,000 inhabitants, households reached by a collective box, etc.) go well beyond 'special geographical conditions'. Directive 97/67/EC art. 3(3) (as I recall it, not re-checked in the cache) allows exceptions only in circumstances or geographical conditions deemed exceptional by the national regulatory authority and requires notification to the Commission; a flat 10 % quota set by the incumbent is hard to square with that, and with čl. 15. st. 7. ZPU, which presupposes that the Agency determines and reports the exceptions.",
+   "defence": "Čl. 15. st. 5. does not say who determines the exceptions, and čl. 15. st. 6. lets the Pravilnik set the criteria 'vodeći računa o ... posebnim zemljopisnim uvjetima i drugim okolnostima'. HAKOM keeps supervision through the list and complaints (st. 4.-6.).",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-05",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2013/41/781#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 33. st. 3.-4.",
+   "bylaw_quote": "(4) Ukoliko u roku iz stavka 3. ovoga članka davatelj univerzalne usluge ne postupi u skladu s odredbom stavka 3. ovoga članka smatrat će se da nije ispunio obvezu dostavljanja Izvješća.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 41. st. 3. i 4. (NN 144/12); čl. 63. st. 1. toč. 6.",
+   "law_quote": "Pravilnikom iz članka 15. stavka 6. ovoga Zakona utvrđuje se popis hrvatskih norma iz stavka 1. ovoga članka te propisuju sastavni dijelovi godišnjeg izvješća iz stavka 3. ovoga članka.",
+   "explanation": "Čl. 41. st. 4. authorises the Pravilnik to fix only the list of Croatian standards and the components of the annual report; st. 3. says the report is delivered 'na znanje Agenciji' by 1 April. Čl. 33. builds an acceptance procedure on top of this: HAKOM may audit the measurement through an independent body, order a corrected report within 30 days (st. 3.), and if the provider does not comply the report is deemed never delivered (st. 4.). That fiction triggers the misdemeanour in čl. 63. st. 1. toč. 6. ZPU ('ne dostavi Agenciji godišnje izvješće ... u propisanom roku'), with a fine of 50,000 to 1,000,000 kuna. A bylaw creates a deemed breach and thus extends the reach of a penal provision without a statutory basis (Ustav čl. 16, and the lex certa principle for misdemeanours).",
+   "defence": "Čl. 63. st. 1. toč. 6. also penalises a report not drawn up 'na propisani način', so a report not drawn up in accordance with the Pravilnik may count as undelivered; and the Agency may demand data under čl. 9. st. 1.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-06",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2013/41/781#7",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16. st. 5. i čl. 20. st. 2.",
+   "bylaw_quote": "može davatelju univerzalne usluge naložiti preispitivanje ili ukidanje odluke o zatvaranju ili preseljenju poštanskog ureda",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 15. st. 6. i čl. 8. st. 1. (NN 144/12)",
+   "law_quote": "Mjerila i kriteriji koje mora ispunjavati poštanska mreža davatelja univerzalne usluge, vodeći računa o gustoći naseljenosti, pokrivenosti područja i stvarnim potrebama korisnika usluga",
+   "explanation": "Čl. 15. st. 6. authorises criteria for the postal network (density, coverage, user needs). The Pravilnik goes further and creates a closure-and-relocation regime for post offices (tender for a contract office, an 'elaborat', 15 days' prior notice to HAKOM, čl. 16.) and gives HAKOM a power to order the provider to reconsider or revoke its decision. Čl. 8. st. 1. ZPU does not list approving or annulling the provider's business decisions among the Agency's tasks. Likewise čl. 20. (working hours of post offices) obliges the provider to send its decision 15 days before application and empowers HAKOM to order alignment. These are duties and administrative powers over a private company's decisions (Ustav čl. 49, 16) without a statutory basis other than the network criteria.",
+   "defence": "The Agency supervises compliance and the inspector may 'narediti usklađivanje obavljanja poštanskih usluga s odredbama ... propisa donesenih na temelju ovoga Zakona' (čl. 60. st. 1. toč. 6.), so an order to undo a closure that breaches the Pravilnik is a form of compliance order; and closure rules serve the network criteria of čl. 15. st. 6.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-07",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2021/103/1843#8",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11. st. 5. (inserted by NN 103/2021, art. 7.) and čl. 17. (replaced by NN 94/2024)",
+   "bylaw_quote": "U neredovitom poštanskom uredu davatelj univerzalne usluge, najmanje 2 dana u tjednu, obavlja univerzalnu uslugu.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 15. st. 4. i 5. (NN 144/12)",
+   "law_quote": "Davatelj univerzalne usluge mora osigurati svim korisnicima najmanje pet radnih dana u tjednu:",
+   "explanation": "Čl. 15. st. 4. requires the provider to ensure all users at least five working days a week one collection (prijam) and one delivery. The amendment of 2021 created a category of 'neredoviti poštanski ured' operating the universal service only two days a week, and čl. 17. (as replaced in 2024) lets the provider convert regular offices into such offices simply 'zbog smanjenja potreba za poštanskim uslugama', counting against the 700 regular offices only through the 'minimalan broj redovitih ureda'. The law allows a departure from the five-day rule only 'u posebnim zemljopisnim uvjetima ili drugim okolnostima' (st. 5.), which is not the same as reduced demand, and reports of exceptions to the Commission (st. 7.) are not provided for here.",
+   "defence": "Access points other than offices (boxes, self-service units, delivery rounds) still secure five-day collection, and the 2021 text counts neredoviti offices as network elements, not as the whole provision. The law's 'drugim okolnostima' is open.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-08",
+  "bylaw": "2013/41/781",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/41/781",
+   "title": "Pravilnik o obavljanju univerzalne usluge",
+   "id": "2013/41/781#9",
+   "category": "eu",
+   "bylaw_provision": "čl. 6. st. 1.",
+   "bylaw_quote": "(1) Na javnom natječaju za izbor davatelja univerzalne usluge mogu sudjelovati davatelji poštanskih usluga koji u trenutku objave javnog natječaja obavljaju poštanske usluge na cijelom području Republike Hrvatske.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 24. st. 2. toč. 4. i st. 4. (NN 144/12)",
+   "law_quote": "Uvjeti iz stavka 2. točke 4. ovoga članka pobliže se propisuju pravilnikom iz članka 15. stavka 6. ovoga Zakona.",
+   "explanation": "Čl. 24. st. 4. lets the Pravilnik set the conditions bidders must meet. The condition chosen, that the bidder already provides postal services over the whole territory when the tender is published, is a precondition that only the incumbent can meet, whereas čl. 23. ZPU presupposes a tender when at least two providers can ensure the universal service, and čl. 21. st. 2. requires objectivity, transparency and non-discrimination. A new entrant or a provider from another Member State, which would build the network only if designated, is excluded; this is open to challenge as disproportionate under Directive 97/67/EC (designation procedures must be transparent, non-discriminatory and proportionate) and Ustav čl. 49.",
+   "defence": "The Pravilnik is expressly authorised to set the conditions, and a requirement of existing national coverage is a plausible way of checking that the bidder 'može osigurati' the service; the law's own čl. 23. does not say that new entrants must be admitted.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-15",
+  "bylaw": "2013/42/796",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/42/796",
+   "title": "Pravilnik o službenoj iskaznici i znački poštanskog inspektora i o očevidniku poštanskog inspektora",
+   "id": "2014/124/2377#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. (as replaced by NN 124/2014, art. 4.) and čl. 4. st. 1. (NN 124/2014, art. 2.)",
+   "bylaw_quote": "Poštanskom inspektoru oduzet će se službena iskaznica i značka na temelju odluke predsjednika Vijeća Agencije u slučaju povrede obveze iz radnog odnosa propisane općim aktima Agencije.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 59. st. 5. i 6. (NN 144/12)",
+   "law_quote": "Oblik i sadržaj obrasca službene iskaznice i značke te način izdavanja, uporabe i vođenja upisnika o izdanim službenim iskaznicama i značkama propisuju se pravilnikom koji donosi ministar.",
+   "explanation": "Čl. 59. st. 6. authorises the minister to regulate the form and content of the ID card and badge and how they are issued, used and registered. It does not authorise a ground for taking the ID away. Under st. 5. the inspector 'mora imati' the ID and badge to prove authority, so withdrawal ends the ability to act as an inspector and so affects the employment position of an Agency employee (Ustav čl. 54.-55., 16.). The Pravilnik, a ministerial act, gives the power to the president of the Agency's Council (čl. 4. st. 1. as amended: issuing 'na temelju posebne odluke predsjednika Vijeća'), although čl. 10. st. 3. ZPU puts the management of staff matters with the director, and the ground is defined by reference to 'općim aktima Agencije', which need not be published in Narodne novine (Ustav čl. 90. st. 2.). The original 2013 text (čl. 7. st. 1.: automatic withdrawal when an investigation is opened or an indictment is raised) was also a sanction without a statutory basis and was replaced in 2014.",
+   "defence": "Withdrawal of an ID from someone no longer entitled to carry it, or who misuses it, is a natural component of 'način izdavanja, uporabe' of the ID, and čl. 5. of the Pravilnik already forbids misuse. The decision-maker is internal to the Agency, which issues the ID.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-16",
+  "bylaw": "2013/42/796",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/42/796",
+   "title": "Pravilnik o službenoj iskaznici i znački poštanskog inspektora i o očevidniku poštanskog inspektora",
+   "id": "2013/42/796#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 3.",
+   "bylaw_quote": "(3) U slučaju kada je gubitak ili nestanak službene iskaznice ili značke posljedica namjere ili krajnje nepažnje poštanskog inspektora, troškove oglašavanja u »Narodnim novinama« i troškove izdavanja nove službene iskaznice ili značke snosi poštanski inspektor iz stavka 1. ovoga članka.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 59. st. 6. (NN 144/12)",
+   "law_quote": "Oblik i sadržaj obrasca službene iskaznice i značke te način izdavanja, uporabe i vođenja upisnika o izdanim službenim iskaznicama i značkama propisuju se pravilnikom koji donosi ministar.",
+   "explanation": "The Pravilnik puts a financial burden on an employee of the Agency (the cost of a notice in Narodne novine and of a new card). The authorisation covers 'način izdavanja' of the card, not liability of the holder for costs. The employee's liability for damage to the employer is a matter of labour law (Zakon o radu, liability for intentional or grossly negligent damage), not of a ministerial rulebook.",
+   "defence": "The rule only repeats the labour-law principle of liability for intentionally or grossly negligently caused damage, and costs of re-issuing are a form of such damage.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-17",
+  "bylaw": "2013/91/2056",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/91/2056",
+   "title": "Pravilnik o poštanskim markama",
+   "id": "2013/91/2056#1",
+   "category": "eu",
+   "bylaw_provision": "čl. 20. st. 4.",
+   "bylaw_quote": "(4) Predsjednik i članovi Povjerenstva moraju biti hrvatski državljani te moraju imati završen diplomski sveučilišni studij ili specijalistički diplomski stručni studij.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 42. st. 4. (NN 144/12)",
+   "law_quote": "slučajevi u kojima se poštanske marke smatraju nevažećima, osnivanje, djelokrug i rad Povjerenstva za izbor motiva te grafičkih i likovnih rješenja poštanskih maraka Republike Hrvatske, utvrđivanje programa izdavanja poštanskih maraka",
+   "explanation": "Membership of the committee that chooses the motifs and designs of stamps is limited to Croatian citizens with a university degree. The law authorises regulation of the 'osnivanje, djelokrug i rad' of the committee, not membership conditions based on nationality. The post is paid for non-HP members (čl. 20. st. 7.), so a citizenship requirement discriminates against nationals of other Member States who are otherwise qualified (TFEU art. 18 and art. 45/56; the public-authority exception of art. 45(4) hardly applies to a design committee of a company), and also imposes a qualification (degree) on artists and cultural figures that may keep out equally suited persons (Ustav čl. 14., 16.). This remains in force today; the 2022 amendment only changed čl. 20. st. 3.",
+   "defence": "Appointment of members to an advisory body of the incumbent operator on national heritage matters is not employment; the law gives the Pravilnik power to regulate the committee's constitution (čl. 42. st. 4.), and the committee acts for the Republic's stamps.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-18",
+  "bylaw": "2013/91/2056",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/91/2056",
+   "title": "Pravilnik o poštanskim markama",
+   "id": "2013/91/2056#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 16. st. 4.",
+   "bylaw_quote": "Obavijest o povlačenju komercijalnih poštanskih marka iz uporabe objavljuje se samo na službenim internetskim stranicama HP-a d.d.",
+   "law_provision": "Zakon o poštanskim uslugama, čl. 42. st. 3. i 4. (NN 144/12)",
+   "law_quote": "Ako je na poštanskoj pošiljci nalijepljena nevažeća poštanska marka Republike Hrvatske, smatra se da poštanska usluga nije plaćena.",
+   "explanation": "Under čl. 16. st. 4., HP's management may withdraw commercial stamps 'bez odgode' when they are used contrary to the Pravilnik, without the three-month period and exchange right in st. 2.-3., and the notice appears only on HP's own website. Withdrawn stamps are invalid (čl. 17. st. 1. toč. 5.), so by čl. 42. st. 3. ZPU a stamp-bearing item counts as unpaid. The buyer of a stamp (the customer who ordered a commercial or personalised stamp, čl. 8. st. 5.) therefore loses its value on the strength of a decision of a company's board published only on its website, with no exchange; the law authorises the Pravilnik to say when stamps are invalid (čl. 42. st. 4.), but not to take away value already bought, and rules binding third parties must be published in Narodne novine (Ustav čl. 90. st. 1.-2.).",
+   "defence": "Čl. 42. st. 4. expressly lets the Pravilnik define 'slučajevi u kojima se poštanske marke smatraju nevažećima'; withdrawal applies only to stamps used contrary to the Pravilnik, and commercial stamps have a one-year life anyway (čl. 8. st. 5.).",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G28-14",
+  "bylaw": "2013/160/3368",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2013/160/3368",
+   "title": "Pravilnik o plaćanju naknada za obavljanje poslova Hrvatske agencije za poštu i elektroničke komunikacije",
+   "id": "2013/160/3368#1",
+   "category": "none",
+   "bylaw_provision": "-",
+   "bylaw_quote": "",
+   "law_provision": "-",
+   "law_quote": "",
+   "explanation": "Repealed by 2014/133/2509 (Pravilnik o plaćanju naknada za obavljanje poslova Hrvatske regulatorne agencije za mrežne djelatnosti), čl. 29.: 'Stupanjem na snagu ovog Pravilnika prestaje vrijediti Pravilnik o plaćanju naknada za obavljanje poslova Hrvatske agencije za poštu i elektroničke komunikacije (»Narodne novine« br. 160/13.).' The 2014 act entered into force on 1 January 2015 and has been replaced several times since (2015/122/2330, 2017/33/740, 2019/129/2627, 2020/144/2790, 2021/143/2455, 2022/154/2430, 2024/151/2492, 2025/154/2310, 2026/130/1539). Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

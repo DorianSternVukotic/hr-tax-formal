@@ -1,0 +1,243 @@
+[
+ {
+  "cid": "Cfc59a8eb",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavci 1 and 2 placed at end of article",
+  "explanation": "The 2021 amendment adds new stavci 1. and 2. and renumbers the old ones 3. and 4.; our consolidator appended them at the end instead of the start, so the order is wrong only in our version."
+ },
+ {
+  "cid": "C2a8de63c",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "NN 102/2014 renumbered stavci 6-12 to 7-13 (thirteen stavci), but NN 95/2015 then inserts 'stavke 13., 14. i 15.' after stavak 12 as if there were still only twelve, so the published article carries two stavci numbered (13).",
+  "evidence": {
+   "citing_eli": "2015/95/1827",
+   "citing_quote": "U članku 53. iza stavka 12. dodaju se stavci 13., 14. i 15. koji glase:",
+   "target_eli": "2014/102/1988",
+   "target_quote": "Dosadašnji stavci 6. do 12. postaju stavci 7. do 13."
+  }
+ },
+ {
+  "cid": "C7ba0ee69",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: inserted stavak 12 placed after renumbered stavak 13",
+  "explanation": "The 2026 act inserts new stavak 12 after stavak 11 and renumbers old stavak 11 to 13; our consolidator left old 11 (now 13) before the new 12, so the order is only an artefact of our merge."
+ },
+ {
+  "cid": "Caf5f86c3",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insertion after 'dosadašnji stavak' placed by new numbering",
+  "explanation": "The 2011 act inserts stavci 18 and 20 after the old stavci 15 and 16 (which become 17 and 19); our consolidator placed them after the already renumbered positions, giving an out-of-order sequence in our version only."
+ },
+ {
+  "cid": "C9b7a3824",
+  "verdict": "artefact",
+  "artefact_cause": "detector: enumerator parentheses",
+  "explanation": "The parentheses flagged are the item labels '1)', '2)', '3 )' of an inline list; the text '(članak 12.)' is balanced, so there is no printed fault."
+ },
+ {
+  "cid": "C3efb621a",
+  "verdict": "fault",
+  "fault_type": "unbalanced-paren",
+  "severity": "clerical",
+  "explanation": "The description of the IV. izborna jedinica opens a parenthesis after 'Našice (ulice: ...' and the list ends 'A.Cesarca.' with no closing parenthesis.",
+  "evidence": {
+   "citing_eli": "1997/14/2209",
+   "citing_quote": "Pječevićev trg, Vinogradska, B.Kačića, Franjevačka, Sokolska, A.Cesarca."
+  }
+ },
+ {
+  "cid": "Cdc303be3",
+  "verdict": "artefact",
+  "artefact_cause": "detector: enumerator parentheses",
+  "explanation": "'točke 3)' is the Croatian citation style for a point labelled '3)'; no opening parenthesis is expected, so nothing is unbalanced in print."
+ },
+ {
+  "cid": "Cb4a016e8",
+  "verdict": "artefact",
+  "artefact_cause": "detector: parentheses balanced in published text",
+  "explanation": "The published article 1 has balanced parentheses (e.g. '(u daljnjem tekstu: Registar HKO-a)'); the flag does not reflect a defect."
+ },
+ {
+  "cid": "C0aa5b30f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: enumerator parentheses",
+  "explanation": "'(članak 326. točka 4))' is the point label '4)' followed by the closing bracket; the citation is correct and balanced in sense."
+ },
+ {
+  "cid": "C090584d4",
+  "verdict": "unclear",
+  "explanation": "In the 1991 web text the replacement stavci are printed as '\"4) Za pravnu pomoć' and '6) Ako međunarodnim' without opening parenthesis (and the text has OCR slips such as 'mljenjaju'), so it is probably a digitisation or typing slip of an old transcription that cannot be settled from the cache."
+ },
+ {
+  "cid": "C9b6dd8a4",
+  "verdict": "fault",
+  "fault_type": "unbalanced-paren",
+  "severity": "clerical",
+  "explanation": "Point 11 closes a parenthesis twice: '(članak 50. stavak 1. točka (b) podtočka i. Uredbe (EU) 2023/1542)' is preceded by a stray ')' after 'Uredbe (EU) 2023/1542)', so the parentheses are unbalanced.",
+  "evidence": {
+   "citing_eli": "2024/152/2501",
+   "citing_quote": "točkom (c) Uredbe (EU) 2023/1542) (članak 50. stavak 1. točka (b) podtočka i. Uredbe (EU) 2023/1542)"
+  }
+ },
+ {
+  "cid": "Ceb84bf89",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested parentheses balanced",
+  "explanation": "The flagged line '(članak 27. stavak 2. Uredbe (EU) br. 165/2014 ili članak 11. stavak 4. AETR-a)' is balanced in the published text."
+ },
+ {
+  "cid": "C790473f4",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested parentheses balanced",
+  "explanation": "The line '(članak 8. stavak 6.a točka b podtočka ii. Uredbe (EZ) br. 561/2006 ili ... AETR-a)' is balanced in the published text."
+ },
+ {
+  "cid": "C8c88555a",
+  "verdict": "artefact",
+  "artefact_cause": "detector: nested parentheses balanced",
+  "explanation": "The line '(članak 8. stavak 6.a točka b podtočka ii. Uredbe (EZ) br. 561/2006 ili ... AETR-a)' is balanced in the published text."
+ },
+ {
+  "cid": "C1bcfd265",
+  "verdict": "fault",
+  "fault_type": "unbalanced-paren",
+  "severity": "clerical",
+  "explanation": "Stavak 2 cites the Zakon o trošarinama with an incomplete gazette citation that stops at '120/15.' with no 'i 115/16.' and no closing parenthesis (stavak 3 has the full citation ending '115/16.)').",
+  "evidence": {
+   "citing_eli": "2018/106/2058",
+   "citing_quote": "Zakona o trošarinama (»Narodne novine«, br. 22/13., 32/13., 81/13., 100/15., 120/15."
+  }
+ },
+ {
+  "cid": "Cb8bc1009",
+  "verdict": "artefact",
+  "artefact_cause": "detector: enumerator labels",
+  "explanation": "'bb)' is a list label of the point (aa, bb, ...), not an unbalanced parenthesis."
+ },
+ {
+  "cid": "Cdac7413e",
+  "verdict": "artefact",
+  "artefact_cause": "detector: enumerator parentheses",
+  "explanation": "'podtočke c)' and 'podtočke dg)' are citations of lettered sub-items in the usual style; nothing is unbalanced."
+ },
+ {
+  "cid": "Cbe8443d7",
+  "verdict": "artefact",
+  "artefact_cause": "detector: parentheses balanced",
+  "explanation": "The published article 7 is balanced in all versions ('(FINA-e)', '(zidane ili protubalističke)'); the flag is spurious."
+ },
+ {
+  "cid": "C62b58a83",
+  "verdict": "artefact",
+  "artefact_cause": "detector: enumerator parentheses",
+  "explanation": "'točkom b)', 'podtočkom vi.)' and 'točkama a) i b)' cite lettered items in the usual style; no unbalanced bracket in the sense of the text."
+ },
+ {
+  "cid": "C8b5066a5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: closing quote of multi-article insertion left on last article",
+  "explanation": "The closing '«.' belongs to the end of the whole insertion of articles 18.a and 18.b in NN 144/2020 and was left in our text of 18.b; the printed quote itself closes there."
+ },
+ {
+  "cid": "C22e01ff0",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "Point 98 has a stray closing quotation mark after 'dnevne novine«' with no opening mark (the same slip is in points 97 and in article 64).",
+  "evidence": {
+   "citing_eli": "2021/111/1942",
+   "citing_quote": "98. ima koncesiju na državnoj razini i istodobno izdaje dnevne novine« koje se tiskaju u nakladi većoj od 3000 primjeraka"
+  }
+ },
+ {
+  "cid": "C80e6b648",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "Inserted point 15 ends '(SL L 132, 21. 5. 2016.), ».' with a » instead of the closing « (and a stray comma), so the printed quote is not closed properly.",
+  "evidence": {
+   "citing_eli": "2024/36/570",
+   "citing_quote": "postupovnim jamstvima za djecu koja su osumnjičenici ili optuženici u kaznenim postupcima (SL L 132, 21. 5. 2016.), »."
+  }
+ },
+ {
+  "cid": "C410cdc70",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The inserted article 7.a opens the quotation twice: before the heading 'Članak 7.a' and again before '(1)', while the insertion is closed only once at the end.",
+  "evidence": {
+   "citing_eli": "2024/27/404",
+   "citing_quote": "»(1) Subjekti koji se bave recikliranjem, u svrhu upisa u Registar Europske unije i dobivanja aktivnog statusa usklađenosti"
+  }
+ },
+ {
+  "cid": "Cfb609450",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The inserted articles 15.a-15.c open the quotation twice (before 'Članak 15.a' and before the first paragraph) but close it only once after 15.c.",
+  "evidence": {
+   "citing_eli": "2004/30/823",
+   "citing_quote": "»Pravo iz članka 15. ovoga Zakona ne može ostvariti državni dužnosnik razriješen dužnosti zbog ranijeg postojanja činjenica"
+  }
+ },
+ {
+  "cid": "C29b80bc8",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The inserted heading and article 65.a open the quotation twice (before the heading and before '(1)') while it is closed only once at the end of stavak 3.",
+  "evidence": {
+   "citing_eli": "2013/76/1526",
+   "citing_quote": "»(1) Novčanom kaznom u iznosu od 20.000,00 do 200.000,00 kuna kaznit će se za prekršaj zračni prijevoznik, odnosno operator zrakoplova"
+  }
+ },
+ {
+  "cid": "C426f20f2",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: closing quote of multi-article insertion left on last article",
+  "explanation": "The '«.' after stavak 5 is the end mark of the whole insertion of articles 12.b and 12.c in NN 136/2024, which our consolidator left in the text of 12.c; article 12.c itself is not defective."
+ },
+ {
+  "cid": "C78730e98",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amending instruction text merged into article",
+  "explanation": "The inserted stavak ends with '« Dosadašnji stavci 6. i 7. postaju stavci 7. i 8.', i.e. text of the amending instruction leaked into the article; the quote closing and the renumbering sentence belong to the amending act, not the law."
+ },
+ {
+  "cid": "Cd5ac8849",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The citations of the Splitsko-dalmatinska county decisions open the title with » but never close it with « ('»Službeni glasnik županije Splitsko-dalmatinske, br. 10/2000.)'); this occurs in both dash items.",
+  "evidence": {
+   "citing_eli": "2021/14/271",
+   "citing_quote": "Odluku o proglašenju lokaliteta Grab zaštićenim krajolikom (»Službeni glasnik županije Splitsko-dalmatinske, br. 10/2000.)."
+  }
+ },
+ {
+  "cid": "Cb83289ef",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "The new article 15 opens the quotation before stavak 1 and also uses »Narodnim novinama« twice inside stavak 4, but the text ends with only the inner closing mark 'novinama«.', leaving the quotation of the inserted article without its own closing mark.",
+  "evidence": {
+   "citing_eli": "2010/20/488",
+   "citing_quote": "s navedenim datumom objave u »Narodnim novinama«."
+  }
+ },
+ {
+  "cid": "C92af2544",
+  "verdict": "fault",
+  "fault_type": "unbalanced-quote",
+  "severity": "clerical",
+  "explanation": "Stavak 5 prints the professional title as '»arhitekt»' with a second opening mark instead of the closing '«' (stavak 6 has it correctly as '»arhitekt«').",
+  "evidence": {
+   "citing_eli": "2015/82/1569",
+   "citing_quote": "koristiti se profesionalnim nazivom: »arhitekt» te da je u okviru tih pravila stvarno i zakonito obavljao poslove arhitekata"
+  }
+ }
+]

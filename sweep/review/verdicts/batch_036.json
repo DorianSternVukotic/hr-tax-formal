@@ -1,0 +1,274 @@
+[
+ {
+  "cid": "C597a9179",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 112/04 holds no act on the Fond hrvatskih branitelja law; the amendment was published in NN 82/04 (Zakon o izmjenama i dopunama Zakona o Fondu...), so 112/04 is a wrong issue number for 82/04.",
+  "evidence": {
+   "citing_eli": "2005/140/2639",
+   "citing_quote": "Zakonu o Fondu hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji (»Narodne novine«, br. 163/03. i 112/04.)"
+  }
+ },
+ {
+  "cid": "C9a497407",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act not in law family (law was then titled Zakon o Hrvatskoj kreditnoj banci za obnovu)"
+ },
+ {
+  "cid": "Cf4f9384d",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act in law family under different (earlier) title Zakon o Nacionalnoj zakladi / amending act with different title"
+ },
+ {
+  "cid": "Cff03875f",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: act in law family under different (earlier) title Zakon o Nacionalnoj zakladi / amending act with different title"
+ },
+ {
+  "cid": "Cef540dbd",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: amending act or authentic interpretation under different title (Hrvatski državni sabor / DIP law / financing law)"
+ },
+ {
+  "cid": "C05543c50",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: amending act or authentic interpretation under different title (Hrvatski državni sabor / DIP law / financing law)"
+ },
+ {
+  "cid": "Cd6a5bde3",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: amending act or authentic interpretation under different title (Hrvatski državni sabor / DIP law / financing law)"
+ },
+ {
+  "cid": "C52af9124",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 83/11 holds no Zakon o javnoj nabavi act; the 2011 law (90/11) was amended in NN 83/13 and 143/13, so 83/11 is a digit slip for 83/13.",
+  "evidence": {
+   "citing_eli": "2016/120/2607",
+   "citing_quote": "Zakona o javnoj nabavi (»Narodne novine«, br. 90/11., 83/11., 143/13. i 13/14.)"
+  }
+ },
+ {
+  "cid": "C8ade0210",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 83/11 holds no Zakon o javnoj nabavi act; probably 83/13 (Zakon o izmjenama i dopunama Zakona o javnoj nabavi) was meant.",
+  "evidence": {
+   "citing_eli": "2016/120/2607",
+   "citing_quote": "Zakon o javnoj nabavi (»Narodne novine«, br. 90/11., 83/11., 143/13. i 13/14.)"
+  }
+ },
+ {
+  "cid": "Ccc07542e",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "The Zakon o minimalnom globalnom porezu na dobit was published in NN 155/23, not 156/23.",
+  "evidence": {
+   "citing_eli": "2025/151/2260",
+   "citing_quote": "Zakona o minimalnom globalnom porezu na dobit (»Narodne novine«, br. 156/23.)",
+   "target_eli": "2023/155/2362",
+   "target_quote": "O PROGLAŠENJU ZAKONA O MINIMALNOM GLOBALNOM POREZU NA DOBIT"
+  }
+ },
+ {
+  "cid": "C801ed067",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 11/03 holds no Kazneni zakon amendment; the Zakon o izmjenama i dopunama Kaznenog zakona is NN 111/03, so 11/03 is a dropped digit.",
+  "evidence": {
+   "citing_eli": "2011/57/1253",
+   "citing_quote": "129/00., 51/01., 11/03., 190/03. – Odluka Ustavnog suda Republike Hrvatske",
+   "target_eli": "2003/111/1496",
+   "target_quote": "O PROGLAŠENJU ZAKONA O IZMJENAMA"
+  }
+ },
+ {
+  "cid": "C6537382e",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 26/91 contains only decisions on non-application of SFRJ laws (none on the Zakon o parničnom postupku); the ZPP's own gazette list starts with 53/91 (Zakon o preuzimanju ZPP), so 26/91 is a spurious entry. The 88/01 entry (Zakon o arbitraži art. 50) is a legitimate amendment under another title.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "Zakona o parničnom postupku (»Narodne novine«, br. 26/91., 53/91., 91/92., 112/99., 88/01.",
+   "target_eli": "1991/53/1297",
+   "target_quote": "o proglašenju Zakona o preuzimanju Zakona o parničnom postupku"
+  }
+ },
+ {
+  "cid": "C5b2987f4",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 26/91 contains only decisions on non-application of SFRJ laws (none on the Zakon o parničnom postupku); the ZPP's own gazette list starts with 53/91 (Zakon o preuzimanju ZPP), so 26/91 is a spurious entry. The 88/01 entry (Zakon o arbitraži art. 50) is a legitimate amendment under another title.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "Zakona o parničnom postupku (»Narodne novine«, br. 26/91., 53/91., 91/92., 112/99., 88/01.",
+   "target_eli": "1991/53/1297",
+   "target_quote": "o proglašenju Zakona o preuzimanju Zakona o parničnom postupku"
+  }
+ },
+ {
+  "cid": "C88b0e0c7",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 26/91 contains only decisions on non-application of SFRJ laws (none on the Zakon o parničnom postupku); the ZPP's own gazette list starts with 53/91 (Zakon o preuzimanju ZPP), so 26/91 is a spurious entry. The 88/01 entry (Zakon o arbitraži art. 50) is a legitimate amendment under another title.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "Zakona o parničnom postupku (»Narodne novine«, br. 26/91., 53/91., 91/92., 112/99., 88/01.",
+   "target_eli": "1991/53/1297",
+   "target_quote": "o proglašenju Zakona o preuzimanju Zakona o parničnom postupku"
+  }
+ },
+ {
+  "cid": "C83805b0c",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 26/91 contains only decisions on non-application of SFRJ laws (none on the Zakon o parničnom postupku); the ZPP's own gazette list starts with 53/91 (Zakon o preuzimanju ZPP), so 26/91 is a spurious entry. The 88/01 entry (Zakon o arbitraži art. 50) is a legitimate amendment under another title.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "Zakona o parničnom postupku (»Narodne novine«, br. 26/91., 53/91., 91/92., 112/99., 88/01.",
+   "target_eli": "1991/53/1297",
+   "target_quote": "o proglašenju Zakona o preuzimanju Zakona o parničnom postupku"
+  }
+ },
+ {
+  "cid": "Cf64ad18e",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 26/91 contains only decisions on non-application of SFRJ laws (none on the Zakon o parničnom postupku); the ZPP's own gazette list starts with 53/91 (Zakon o preuzimanju ZPP), so 26/91 is a spurious entry. The 88/01 entry (Zakon o arbitraži art. 50) is a legitimate amendment under another title.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "Zakona o parničnom postupku (»Narodne novine«, br. 26/91., 53/91., 91/92., 112/99., 88/01.",
+   "target_eli": "1991/53/1297",
+   "target_quote": "o proglašenju Zakona o preuzimanju Zakona o parničnom postupku"
+  }
+ },
+ {
+  "cid": "Cd6910739",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 26/91 contains only decisions on non-application of SFRJ laws (none on the Zakon o parničnom postupku); the ZPP's own gazette list starts with 53/91 (Zakon o preuzimanju ZPP), so 26/91 is a spurious entry. The 88/01 entry (Zakon o arbitraži art. 50) is a legitimate amendment under another title.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "Zakona o parničnom postupku (»Narodne novine«, br. 26/91., 53/91., 91/92., 112/99., 88/01.",
+   "target_eli": "1991/53/1297",
+   "target_quote": "o proglašenju Zakona o preuzimanju Zakona o parničnom postupku"
+  }
+ },
+ {
+  "cid": "C8710c6ed",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 26/91 contains only decisions on non-application of SFRJ laws (none on the Zakon o parničnom postupku); the ZPP's own gazette list starts with 53/91 (Zakon o preuzimanju ZPP), so 26/91 is a spurious entry. The 88/01 entry (Zakon o arbitraži art. 50) is a legitimate amendment under another title.",
+  "evidence": {
+   "citing_eli": "2015/103/1992",
+   "citing_quote": "Zakona o parničnom postupku (»Narodne novine«, br. 26/91., 53/91., 91/92., 112/99., 88/01.",
+   "target_eli": "1991/53/1297",
+   "target_quote": "o proglašenju Zakona o preuzimanju Zakona o parničnom postupku"
+  }
+ },
+ {
+  "cid": "Ccd28c6dd",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: ZPP amendments 57/11 and 25/13 also amended Obiteljski zakon (different title)"
+ },
+ {
+  "cid": "C84849852",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: ZPP amendments 57/11 and 25/13 also amended Obiteljski zakon (different title)"
+ },
+ {
+  "cid": "C5db90c9f",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: ZPP amendments 57/11 and 25/13 also amended Obiteljski zakon (different title)"
+ },
+ {
+  "cid": "C1554f1e8",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 10/20 holds no act of this earthquake-reconstruction law; its first amendment is NN 10/21, so 10/20 should read 10/21.",
+  "evidence": {
+   "citing_eli": "2023/21/350",
+   "citing_quote": "Karlovačke županije (»Narodne novine«, br. 102/20., 10/20. i 117/21.)",
+   "target_eli": "2021/10/191",
+   "target_quote": "O PROGLAŠENJU ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBNOVI ZGRADA OŠTEĆENIH POTRESOM NA PODRUČJU GRADA ZAGREBA, KRAPINSKO-ZAGORSKE ŽUPANIJE I ZAGREBAČKE ŽUPANIJE"
+  }
+ },
+ {
+  "cid": "C45040450",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 10/20 holds no act of this earthquake-reconstruction law; its first amendment is NN 10/21, so 10/20 should read 10/21.",
+  "evidence": {
+   "citing_eli": "2023/21/350",
+   "citing_quote": "Karlovačke županije (»Narodne novine«, br. 102/20., 10/20. i 117/21.)",
+   "target_eli": "2021/10/191",
+   "target_quote": "O PROGLAŠENJU ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBNOVI ZGRADA OŠTEĆENIH POTRESOM NA PODRUČJU GRADA ZAGREBA, KRAPINSKO-ZAGORSKE ŽUPANIJE I ZAGREBAČKE ŽUPANIJE"
+  }
+ },
+ {
+  "cid": "C4bbe6fa1",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 11/03 holds no Kazneni zakon amendment; the amendment is NN 111/03, so 11/03 is a dropped digit (the old Kazneni zakon list is otherwise correct).",
+  "evidence": {
+   "citing_eli": "2019/127/2560",
+   "citing_quote": "129/00., 51/01., 11/03., 190/03., 105/04.",
+   "target_eli": "2003/111/1496",
+   "target_quote": "O PROGLAŠENJU ZAKONA O IZMJENAMA"
+  }
+ },
+ {
+  "cid": "Cc6a530ac",
+  "verdict": "fault",
+  "fault_type": "wrong-gazette-issue",
+  "severity": "clerical",
+  "explanation": "NN 11/03 holds no Kazneni zakon amendment; the amendment is NN 111/03, so 11/03 is a dropped digit (the old Kazneni zakon list is otherwise correct).",
+  "evidence": {
+   "citing_eli": "2019/127/2560",
+   "citing_quote": "129/00., 51/01., 11/03., 190/03., 105/04.",
+   "target_eli": "2003/111/1496",
+   "target_quote": "O PROGLAŠENJU ZAKONA O IZMJENAMA"
+  }
+ },
+ {
+  "cid": "C715ae525",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: acts affecting the law (154/02, 163/03, 92/05) are not titled as its amendments"
+ },
+ {
+  "cid": "C55e4a589",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: acts affecting the law (154/02, 163/03, 92/05) are not titled as its amendments"
+ },
+ {
+  "cid": "Ce8894c55",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: acts affecting the law (154/02, 163/03, 92/05) are not titled as its amendments"
+ },
+ {
+  "cid": "C550cb2d8",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: acts affecting the law (154/02, 163/03, 92/05) are not titled as its amendments"
+ },
+ {
+  "cid": "C1457080f",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: acts affecting the law (154/02, 163/03, 92/05) are not titled as its amendments"
+ }
+]

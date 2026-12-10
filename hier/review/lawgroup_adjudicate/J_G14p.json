@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G14-00",
+  "bylaw": "2018/10/237",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/10/237",
+   "title": "Pravilnik o Registru dozvola za korištenje stranih i lokalno neprisutnih vrsta u akvakulturi, Registru unosa i prijenosa i Popisu zatvorenih objekata akvakulture",
+   "id": "2018/10/237#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2. st. 2. t. 2.2. i čl. 4. st. 2. t. 2.2.",
+   "bylaw_quote": "2.2. OIB nositelja",
+   "law_provision": "Zakon o akvakulturi, čl. 17. st. 2. i 5. (NN 130/17)",
+   "law_quote": "Registar se objavljuje na mrežnoj stranici Ministarstva.",
+   "explanation": "Čl. 17. st. 5. Zakona authorises the minister to prescribe the 'sadržaj' of the registers, and st. 2-3 require that the registers be published on the Ministry's website. The bylaw makes the holder's OIB a mandatory field of the publicly published Registar dozvola (and the Popis zatvorenih objekata). The law does not say that a personal identifier of permit holders (including natural-person obrtnici) is to be public, and Reg. 535/2008 art. 4 (which the bylaw cites for the Registar unosa i prijenosa) is not shown to require it. Publishing a unique national identifier of natural persons goes beyond what the purpose (transparency of permits for non-native species) needs, which engages Ustav čl. 37 and the data-minimisation principle (GDPR art. 5(1)(c)); only a law may set conditions for processing personal data.",
+   "defence": "The law delegates the content of the registers to the minister and orders their publication; OIB of a legal entity is not personal data, and most holders are legal persons. A court could also read 'OIB' as the minimum needed to identify the holder unambiguously.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G14-02",
+  "bylaw": "2022/63/917",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/63/917",
+   "title": "Pravilnik o označavanju uzgojnih instalacija, praćenju radnji na uzgajalištima i sljedivosti tijekom uzgoja plavoperajnih tuna (Thunnus thynnus)",
+   "id": "2022/63/917#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11. st. 4.-8. (dodani NN 86/25, 1174, čl. 7.)",
+   "bylaw_quote": "Iznimno od stavka 2., izlov plavoperajne tune s uzgajališta do 1 000 kg dnevno i najviše 50 tona po uzgajalištu godišnje, a s ciljem opskrbe tržišta svježom plavoperajnom tunom, može se odobriti i bez prisustva ICCAT regionalnog promatrača",
+   "law_provision": "Zakon o akvakulturi, čl. 39.a st. 1. t. 3. (NN 14/24, 256) u vezi s čl. 39. st. 2. t. (f) Uredbe (EU) br. 2023/2053",
+   "law_quote": "ne osigura prisutnost ICCAT-ova regionalnog promatrača za vrijeme svakog izlova tune u uzgajalištima, sukladno članku 39. stavku 2. točki (f) Uredbe (EU) br. 2023/2053",
+   "explanation": "Čl. 39.a st. 1. t. 3. Zakona punishes a farm that does not ensure the presence of an ICCAT regional observer at every harvest (ref. Reg. 2023/2053 art. 39(2)(f)). The 2025 amendment of the bylaw lets the Ministry approve harvests of up to 1,000 kg/day (50 t/year per farm) without the observer. A national bylaw cannot waive an observer duty that stems from a directly applicable regulation and is sanctioned by the Law; if the Regulation has no such derogation, the bylaw is contra legem and contrary to EU law. I could not read the Regulation text offline, so the point depends on whether art. 39 of Reg. 2023/2053 or an ICCAT derogation allows it.",
+   "defence": "The derogation may mirror an ICCAT recommendation (incorporated through Reg. 2023/2053) allowing small fresh-market harvests under 100 % inspector supervision; the bylaw states it is 'usklađen' with ICCAT Rec. 24-05, and observer absence approved by the Ministry would not be a 'failure to ensure' under čl. 39.a.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G14-04",
+  "bylaw": "2022/63/917",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/63/917",
+   "title": "Pravilnik o označavanju uzgojnih instalacija, praćenju radnji na uzgajalištima i sljedivosti tijekom uzgoja plavoperajnih tuna (Thunnus thynnus)",
+   "id": "2022/63/917#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16. st. 2. (dodan NN 86/25, 1174, čl. 12.) i čl. 18. st. 1.",
+   "bylaw_quote": "U svrhu osiguravanja djelotvornog praćenja i kontrole radnji na uzgajalištu, nositelji dozvole dužni su uspostaviti sustav videonadzora.",
+   "law_provision": "Zakon o akvakulturi, čl. 18.b st. 5. i čl. 35.a st. 4. (NN 144/20, 2765)",
+   "law_quote": "Način provedbe radnji iz ovoga članka propisuje ministar pravilnikom.",
+   "explanation": "The bylaw obliges every permit holder to set up a permanent video-surveillance system on the farm (čl. 16. st. 2.) and to cooperate with scientists in research activities (čl. 18. st. 1.). The Law authorises the minister to prescribe the 'način označavanja' and 'način provedbe radnji' (caging, transfer, harvest) and the monitoring of those operations; it does not mention a general surveillance system or a research-cooperation duty, and these are new burdens on the exercise of a business activity (Ustav čl. 16., 49.). Reg. 2023/2053 requires video recording of specific operations (art. 49, 54), not a permanent system.",
+   "defence": "A system of cameras is the means of making the video recordings required by the Regulation and the Law's 'praćenje radnji na uzgajalištima'; the research duty follows from ICCAT science obligations. Both fit within 'način provedbe'.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G14-07",
+  "bylaw": "2023/146/2028",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/146/2028",
+   "title": "Pravilnik o provedbi državne potpore za štete od raznih životinjskih vrsta na pastrvskim ribnjacima",
+   "id": "2023/146/2028#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 4. st. 4.",
+   "bylaw_quote": "Pravila prihvatljivosti i sukladnosti zahtjeva za potporu u okviru Europskog fonda za pomorstvo, ribarstvo i akvakulturu dostupna su na mrežnim stranicama Uprave ribarstva (https://euribarstvo.hr/).",
+   "law_provision": "Ustav čl. 90. st. 1.-2.; Zakon o akvakulturi, čl. 28. st. 7.",
+   "law_quote": "Uvjete, kriterije i način dodjele potpora u akvakulturi iz stavka 1. ovoga članka propisat će ministar pravilnikom.",
+   "explanation": "The bylaw says that the 'detaljne odredbe za primjenu uvjeta prihvatljivosti' (the ineligibility of applicants who committed environmental crimes or fraud, with periods and dates) are set in 'Pravila prihvatljivosti i sukladnosti' available on the Uprava ribarstva website. Čl. 28. st. 7. requires the minister to prescribe the conditions and criteria by pravilnik, and Ustav čl. 90. requires laws and regulations to be published in Narodne novine before they bind. Conditions delegated to a web-published document are not law.",
+   "defence": "The Rules merely explain Delegated Reg. (EU) 2022/2181, which fixes the periods and dates directly; the bylaw's own st. 3. sets the ground of ineligibility, so the website text is informative.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G14-10",
+  "bylaw": "2024/103/1791",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/103/1791",
+   "title": "Pravilnik o provedbi državne potpore za štete od zaštićenih životinja na šaranskim ribnjacima",
+   "id": "2024/103/1791#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5. st. 3.",
+   "bylaw_quote": "Pravila prihvatljivosti i sukladnosti zahtjeva za potporu u okviru Europskog fonda za pomorstvo, ribarstvo i akvakulturu dostupna su na mrežnim stranicama Uprave ribarstva (https://euribarstvo.hr/).",
+   "law_provision": "Ustav čl. 90. st. 1.-2.; Zakon o akvakulturi, čl. 28. st. 7.",
+   "law_quote": "Uvjete, kriterije i način dodjele potpora u akvakulturi iz stavka 1. ovoga članka propisat će ministar pravilnikom.",
+   "explanation": "Same defect as in the pastrvski ribnjaci pravilnik: the 'detaljne odredbe' on ineligibility are left to rules published on a website. This pravilnik is based on the GBER (Reg. 2022/2473), which has no EMFAF ineligibility regime, so the reference to the EMFAF rules is also of doubtful relevance. Conditions that decide eligibility for aid must be in the bylaw published in NN.",
+   "defence": "The reference is explanatory; Delegated Reg. 2022/2181 sets the substance directly.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G14-15",
+  "bylaw": "2026/4/18",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/4/18",
+   "title": "Pravilnik o provedbi državne potpore za štete na uzgajalištima dagnji",
+   "id": "2026/4/18#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5. st. 4.",
+   "bylaw_quote": "Pravila prihvatljivosti i sukladnosti zahtjeva za potporu u okviru Europskog fonda za pomorstvo, ribarstvo i akvakulturu dostupna su na mrežnim stranicama Uprave ribarstva (https://euribarstvo.hr/propisi-smjernice/).",
+   "law_provision": "Ustav čl. 90. st. 1.-2.; Zakon o akvakulturi, čl. 28. st. 7.",
+   "law_quote": "Uvjete, kriterije i način dodjele potpora u akvakulturi iz stavka 1. ovoga članka propisat će ministar pravilnikom.",
+   "explanation": "Same defect as in the 2023 pastrvski ribnjaci pravilnik: detailed ineligibility rules for applicants are left to a website document, while čl. 28. st. 7. requires conditions and criteria to be prescribed by pravilnik published in NN.",
+   "defence": "The website text only explains Delegated Reg. (EU) 2022/2181, which sets the periods itself.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

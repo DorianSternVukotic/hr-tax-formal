@@ -1,0 +1,182 @@
+[
+ {
+  "key": "S04-15",
+  "bylaw": "2022/118/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/118/1831",
+   "title": "Pravilnik o sadržaju i postupku raspisivanja obavijesti o namjeri davanja koncesija za obavljanje djelatnosti pružanja medijskih usluga televizije i radija",
+   "id": "2022/118/1831#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 podst. 5-6",
+   "bylaw_quote": "– poštivanje odredbi ZEM-a i poštivanje obveze plaćanja javnih davanja i doprinosa za mirovinsko i zdravstveno osiguranje u Republici Hrvatskoj.",
+   "law_provision": "Zakon o elektroničkim medijima, čl. 85 st. 5 (NN 111/21, 2021/111/1942; NN 114/22 amended only čl. 27, 98, 99)",
+   "law_quote": "– poštivanje obveze plaćanja javnih davanja i doprinosa za mirovinsko i zdravstveno osiguranje u Republici Hrvatskoj.",
+   "explanation": "ZEM čl. 85 st. 5 lists the award criteria exhaustively (»jesu«). Under the 2009 ZEM (2009/153/3740 čl. 73 st. 4) the last criterion was »poštivanje odredbi ovoga Zakona i propisa kojima se uređuju porezne i druge obveze«. In 2021 the legislature narrowed it to payment of public levies and contributions. Čl. 3 restores »poštivanje odredbi ZEM-a« as an award criterion, which lets the Vijeće score bidders, in practice incumbent broadcasters, on their past regulatory record. It also adds »prostorni« conditions to the statutory »posebni tehnički, financijski ... i kadrovski uvjeti«. The authorisation in čl. 85 st. 11 (postupak and sadržaj obavijesti) does not allow adding criteria to a closed statutory list.",
+   "defence": "Spatial conditions are statutory requirements for broadcasters (ZEM čl. 29 st. 2). Compliance with ZEM is implicit in »programski uvjeti sukladno ovom Zakonu«. ZEM čl. 86 st. 2 itself uses past compliance (no warnings or fines) as a condition for the renewal call.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-16",
+  "bylaw": "2022/118/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/118/1831",
+   "title": "Pravilnik o sadržaju i postupku raspisivanja obavijesti o namjeri davanja koncesija za obavljanje djelatnosti pružanja medijskih usluga televizije i radija",
+   "id": "2022/118/1831#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 2",
+   "bylaw_quote": "(2) Do donošenja odluke u postupku davanja koncesije za obavljanje djelatnosti pružanja medijske usluge televizije i/ili radija ponude se smatraju klasificiranim podatkom s oznakom »POVJERLJIVO«.",
+   "law_provision": "Zakon o tajnosti podataka, čl. 2 podst. 2 and čl. 8 (NN 79/07, 2007/79/2483; NN 86/12 amended only čl. 20)",
+   "law_quote": "klasificirani podatak je onaj koji je nadležno tijelo, u propisanom postupku, takvim označilo i za koji je utvrđen stupanj tajnosti",
+   "explanation": "Under ZTP, data become classified only when the competent body (vlasnik podatka) marks them in the prescribed procedure (čl. 2). The level »POVJERLJIVO« is reserved for data whose disclosure would harm the national-security values listed in čl. 6 (čl. 8). The Pravilnik instead deems all broadcast-concession bids classified by operation of a bylaw, with no harm test and no classification decision, although the bids are the bidders' own business data. Classification brings criminal liability for disclosure, security-clearance access rules and an exemption from access to information (Ustav čl. 38). Concession law already supplies the proper confidentiality regime: ZOK 2017/69/1603 čl. 13 (business secrets marked by the bidder; prices, fees and criteria data cannot be secret) and the secrecy of review until the decision. ZEM čl. 85 st. 11 does not authorise the Vijeće to classify.",
+   "defence": "Confidentiality until the decision is a legitimate aim and mirrors ZOK's rule that review and evaluation are secret until the decision. The label can be read as a loose designation of confidentiality rather than formal ZTP classification, and it is only temporary.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-17",
+  "bylaw": "2022/118/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/118/1831",
+   "title": "Pravilnik o sadržaju i postupku raspisivanja obavijesti o namjeri davanja koncesija za obavljanje djelatnosti pružanja medijskih usluga televizije i radija",
+   "id": "2022/118/1831#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21 st. 2-4",
+   "bylaw_quote": "(3) Ako najpovoljniji ponuditelj u roku iz stavka 2. ovoga članka ne podnese zahtjev iz stavka 2., smatra se da je odustao od dodijeljene koncesije.",
+   "law_provision": "Zakon o elektroničkim medijima, čl. 87 st. 4 (NN 111/21, 2021/111/1942); authorisation čl. 85 st. 11",
+   "law_quote": "Vijeće će ukinuti odluku o davanju koncesije, a ponuditelj nema pravo na naknadu štete.",
+   "explanation": "ZEM ties the loss of an awarded concession before the contract to a single event: the winner fails to sign the contract within the deadline set in the decision. The consequence is a formal ukidanje of the decision (čl. 87 st. 4). The Pravilnik adds a separate condition: the winner must ask HAKOM for a technical inspection within a deadline set by the Vijeće. Missing it triggers a legal fiction that the winner renounced the concession (st. 3), followed by cancellation of the whole notice (st. 4), with no decision on the loss and no hearing. That is a ground for losing a right granted by an administrative decision that the law does not set. The authorisation to prescribe the »postupak davanja koncesije« does not cover new grounds for losing an awarded concession (Ustav čl. 16).",
+   "defence": "The right arises only from the decision together with a signed contract (čl. 87 st. 1), so steps before signing belong to the »postupak davanja koncesije«. The decision may contain »posebne uvjete« and consequences (čl. 85 st. 9), and technical and spatial conditions are statutory (čl. 29 st. 2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-18",
+  "bylaw": "2022/118/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/118/1831",
+   "title": "Pravilnik o sadržaju i postupku raspisivanja obavijesti o namjeri davanja koncesija za obavljanje djelatnosti pružanja medijskih usluga televizije i radija",
+   "id": "2022/118/1831#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21 st. 5",
+   "bylaw_quote": "(5) Hrvatska regulatorna agencija za mrežne djelatnosti dužna je obaviti tehnički pregled iz stavka 2. ovoga članka u roku od trideset dana od dana zaprimanja zahtjeva, a ako to nije u mogućnosti, dužna je pisano obavijestiti Vijeće.",
+   "law_provision": "Zakon o elektroničkim medijima, čl. 85 st. 11 (NN 111/21, 2021/111/1942)",
+   "law_quote": "(11) Vijeće pravilnikom propisuje postupak davanja koncesije i sadržaj obavijesti iz stavka 1. ovoga članka.",
+   "explanation": "The Vijeće's pravilnik imposes a duty and a 30-day deadline on HAKOM, a separate independent regulator whose powers and procedures are governed by ZEK (2022/76/1116). ZEM does not provide for a HAKOM technical inspection in the concession procedure and does not authorise the Vijeće to bind other bodies. The authorisation covers only the Vijeće's own procedure and the content of the notice.",
+   "defence": "This is a coordination clause: HAKOM's competence for technical inspection exists under ZEK, and the deadline is only instructional.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-19",
+  "bylaw": "2022/118/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/118/1831",
+   "title": "Pravilnik o sadržaju i postupku raspisivanja obavijesti o namjeri davanja koncesija za obavljanje djelatnosti pružanja medijskih usluga televizije i radija",
+   "id": "2022/118/1831#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 24 st. 3",
+   "bylaw_quote": "(3) Ako se u roku utvrđenom u odluci o davanju koncesije ne potpiše ugovor o koncesiji, Vijeće će poništiti odluku o davanju koncesije, a ponuditelj nema pravo na naknadu štete.",
+   "law_provision": "Zakon o elektroničkim medijima, čl. 87 st. 4 (NN 111/21, 2021/111/1942)",
+   "law_quote": "najpovoljniji ponuditelj ne potpiše ugovor o koncesiji koji je sastavljen u pisanom obliku u skladu s dokumentacijom za nadmetanje",
+   "explanation": "ZEM prescribes ukidanje of the award decision when the winning bidder does not sign a contract that conforms to the tender documentation, the notice, the bid and the decision. The Pravilnik prescribes poništenje instead. Under ZUP, poništenje is for unlawful decisions with effect ex tunc and ukidanje for lawful ones with effect ex nunc, and the award was lawful. The Pravilnik's impersonal wording (»ne potpiše«) also drops the statutory conditions that the failure is the bidder's and that the contract conforms. That extends the exclusion of damages to failures caused by the Vijeće itself.",
+   "defence": "The intent is the same as the law's, and courts would apply ZEM čl. 87 st. 4 directly. The difference between poništenje and ukidanje has little practical effect before any contract exists.",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-20",
+  "bylaw": "2022/118/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/118/1831",
+   "title": "Pravilnik o sadržaju i postupku raspisivanja obavijesti o namjeri davanja koncesija za obavljanje djelatnosti pružanja medijskih usluga televizije i radija",
+   "id": "2022/118/1831#6",
+   "category": "internal",
+   "bylaw_provision": "čl. 18 st. 4",
+   "bylaw_quote": "Ponuda koja ne ispunjava bilo koji od navedenih minimalnih uvjeta iz stavka 3. ovog članka bit će odbačena kao nepotpuna.",
+   "law_provision": "Pravilnik (2022/118/1831) čl. 18 st. 3, the provision referred to",
+   "law_quote": "(3) Postupanje Vijeća propisano stavkom 1. ovoga članka ne smije imati učinak diskriminacije, nejednakog tretmana podnositelja ponude ili pogodovanja pojedinom podnositelju ponude.",
+   "explanation": "The minimum technical, staffing, financial and programme conditions are set out in st. 4 itself, and st. 5 correctly refers to »stavka 4.«. St. 3 is a non-discrimination rule and contains no conditions. The faulty reference sits in the rule that leads to rejection of a bid.",
+   "defence": "This is an obvious slip; the meaning is clear from the first sentence of st. 4 and from st. 5.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-05",
+  "bylaw": "2021/9/173",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/9/173",
+   "title": "Pravilnik o koncesijskim odobrenjima na zaštićenom području",
+   "id": "2021/9/173#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16 st. 1 (also čl. 2 st. 4, čl. 3 st. 3 podst. 3)",
+   "bylaw_quote": "Ravnatelj će odbiti podnositelja zahtjeva, a upravno vijeće će isključiti ponuditelja ili odbiti podnositelja zahtjeva, ako: – nije ispunio obvezu plaćanja dospjelih poreznih obveza i obveza za mirovinsko i zdravstveno osiguranje",
+   "law_provision": "Zakon o zaštiti prirode, čl. 188 st. 8 (as replaced by NN 15/18, 2018/15/316 čl. 89; not amended by 14/19, 127/19); see also čl. 188 st. 7 and čl. 189 st. 2",
+   "law_quote": "(8) Djelatnosti za koje se može dati koncesijsko odobrenje na zaštićenom području, način izdavanja koncesijskog odobrenja i način utvrđivanja novčane naknade propisuje ministar pravilnikom.",
+   "explanation": "The law sets a single eligibility condition: registration for the activity (čl. 188 st. 7). It authorises the minister to prescribe the activities, the »način izdavanja« and the »način utvrđivanja naknade«, not conditions or grounds for refusal. Čl. 16 st. 1 creates four mandatory refusal or exclusion grounds: tax and contribution debts, debts to the institution, non-performance of earlier contracts, and ZOK exclusion grounds. Čl. 2 st. 4 and čl. 3 st. 3 further let the institution fix the »krug osoba koje mogu sudjelovati« and other »posebne uvjete«. The grounds also apply to direct grants under čl. 189 st. 2, including owners and right-holders of real property inside the protected area, whose economic use of their own property depends on the approval (Ustav čl. 50 st. 2: only by law). The decision is an upravni akt (čl. 189 st. 4), so grounds for refusal must come from law.",
+   "defence": "Čl. 189 st. 2 says the approval »može se dati«, which leaves discretion. Screening for fiscal reliability is a normal part of awarding public rights and mirrors the ZOK exclusion grounds, and »način izdavanja« can be read to cover verification steps.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-06",
+  "bylaw": "2021/9/173",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/9/173",
+   "title": "Pravilnik o koncesijskim odobrenjima na zaštićenom području",
+   "id": "2021/9/173#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17 st. 2 (with čl. 1 st. 2 and Prilog)",
+   "bylaw_quote": "Način utvrđivanja novčane naknade određuje upravno vijeće za djelatnosti za koje se koncesijsko odobrenje daje na temelju javnog prikupljanja ponuda, odnosno ravnatelj ili upravno vijeće za djelatnosti za koje se koncesijsko odobrenje daje neposredno na zahtjev",
+   "law_provision": "Zakon o zaštiti prirode, čl. 188 st. 8 (NN 15/18, 2018/15/316 čl. 89)",
+   "law_quote": "(8) Djelatnosti za koje se može dati koncesijsko odobrenje na zaštićenom području, način izdavanja koncesijskog odobrenja i način utvrđivanja novčane naknade propisuje ministar pravilnikom.",
+   "explanation": "The law tells the minister to prescribe the »način utvrđivanja novčane naknade«. The Pravilnik hands that task back to each public institution's upravno vijeće or ravnatelj, in nearly the statutory words. The Prilog lists only possible units of account, with »paušal« available for almost every group of activities. There is no formula, range or ceiling, so the institution freely chooses both the method and the amount. For direct grants without competition the ravnatelj sets the fee alone. A power delegated by law to the minister cannot be re-delegated.",
+   "defence": "The Pravilnik does fix a method: the units in the Prilog, the factors in čl. 17 st. 4 (purpose, investment, benefits, restrictions, market conditions) and competitive bidding. Choosing one of the listed units is only applying that method.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S04-07",
+  "bylaw": "2021/9/173",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/9/173",
+   "title": "Pravilnik o koncesijskim odobrenjima na zaštićenom području",
+   "id": "2021/9/173#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 2",
+   "bylaw_quote": "(2) Javna ustanova vezano za poništenje poziva na nadmetanje ne snosi pravnu, materijalnu ili bilo kakvu drugu odgovornost prema ponuditeljima.",
+   "law_provision": "Zakon o obveznim odnosima, čl. 251 st. 2 (NN 35/05, 2005/35/707; not amended by later ZOO amendments); also čl. 1045 st. 1",
+   "law_quote": "(2) Ali strana koja je pregovarala ili prekinula pregovore suprotno načelu savjesnosti i poštenja odgovorna je za štetu koja je time prouzročena drugoj strani.",
+   "explanation": "A ministerial pravilnik cannot exclude civil liability that a law establishes. The call to tender leads to a contract (čl. 10), so a public institution that cancels it in bad faith or unlawfully is liable under ZOO čl. 251 st. 2 (culpa in contrahendo) and the general rule in čl. 1045 st. 1. Čl. 7 st. 2 excludes »pravnu, materijalnu ili bilo kakvu drugu odgovornost« across the board. Neither the authorisation in ZZP čl. 188 st. 8 (activities, način izdavanja, naknada) nor any other law permits that, so the clause contradicts ZOO (Ustav čl. 5).",
+   "defence": "The clause can be read narrowly, as a reminder that a call does not bind the institution to award (ZOO čl. 251 st. 1) and that bidders have no right to the award. Courts would apply ZOO directly in any case.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

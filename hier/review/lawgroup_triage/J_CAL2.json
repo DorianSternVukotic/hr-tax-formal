@@ -1,0 +1,344 @@
+[
+ {
+  "key": "G10-08",
+  "bylaw": "2023/45/782",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/45/782",
+   "title": "Pravilnik o dodjeli adresa i brojeva",
+   "id": "2023/45/782#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 4 st. 1",
+   "bylaw_quote": "Zahtjev za primarnu dodjelu adresa i/ili brojeva podnosi se Agenciji elektroničkim putem na obrascu koji propisuje Agencija i to putem sustava e-Operator.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 127. st. 4. (NN 2022/76/1116)",
+   "law_quote": "Način i postupak u vezi s dodjelom adresa i brojeva te sadržaj elektroničkog obrasca zahtjeva iz članaka 129. i 134. ovoga Zakona propisuju se pravilnikom koji donosi Vijeće Agencije.",
+   "explanation": "The law requires the pravilnik itself to set the content of the electronic application form, and čl. 1 says the bylaw prescribes 'izgled i sadržaj obrasca'. Instead čl. 4, 10, 13 leave the form to 'obrazac koji propisuje Agencija', published on its website; čl. 13 st. 4 even places the conditions for allocation of 116XXX numbers in that form. The content is thus delegated to an instrument outside the bylaw, which is neither the Vijeće's pravilnik nor published in NN (Ustav čl. 90 st. 2).",
+   "defence": "Art. 129(2) of the law lists the data to be given, so the form only implements the law's content; forms are technical.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G19-10",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17",
+   "bylaw_quote": "Podaci iz Registra brišu se: – plaćanjem novčane kazne – nastupom zastare izvršenja naplate novčane kazne – izvršenjem kazne zatvora ili rada za opće dobro u slučaju da je došlo do zamjene novčane kazne.",
+   "law_provision": "Prekršajni zakon, čl. 152.k (st. 5 and 7 as published in NN 2013/39/728; st. 4 and 6 in the later numbering)",
+   "law_quote": "Ako osuđena osoba u međuvremenu uplati novčanu kaznu ili je tijelo nadležno za ovrhu naplati, bez odgode će se o tome obavijestiti Registar.",
+   "explanation": "Čl. 152.k st. 4 and 6 PZ tie the registration (and the withholding of the driving licence and vehicle registration under čl. 152.j) to non-payment and end it on payment, forced collection by the enforcement authority, or limitation. Art. 17 of the bylaw (as supplemented in 2018) lists payment, limitation, serving the substitute sanction, death and insolvency events, but not collection by enforcement, nor other ends of the debt (e.g. waiver). A person whose fine was collected by ovrha is not expressly entitled to deletion, so the denial of documents could continue past the point the law sets.",
+   "defence": "'Plaćanje' naturally includes payment by forced collection, and the 2018 amendment shows that the list is supplemented as needed; the law (152.k st. 5) delegates deletion rules to the Minister.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G13-09",
+  "bylaw": "2025/148/2197",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/148/2197",
+   "title": "Pravilnik o stipendiranju studenata – pripadnika hrvatskog naroda izvan Republike Hrvatske",
+   "id": "2025/148/2197#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 and čl. 15 st. 1 al. 2",
+   "bylaw_quote": "Za vrijeme ostvarivanja prava na stipendiju Ureda student ne smije primati niti jednu drugu stipendiju iz Državnog proračuna Republike Hrvatske.",
+   "law_provision": "Zakon o odnosima Republike Hrvatske s Hrvatima izvan Republike Hrvatske, čl. 33 st. 5 and 10 (NN 98/25, čl. 22)",
+   "law_quote": "Državni tajnik Ureda donijet će pravilnik o stipendiranju studenata iz stavka 5. ovoga članka.",
+   "explanation": "Čl. 33 st. 5 only says the State provides funds for scholarships and čl. 33 st. 10 leaves a pravilnik 'o stipendiranju' to the state secretary; it sets no ban on other scholarships and no repayment duty. The Pravilnik adds a ban on holding any other state-budget scholarship (čl. 14) and, together with čl. 13 (contract terms on 'način i uvjete vraćanja stipendije'), a duty to repay the whole scholarship if it turns out the student holds one (čl. 15). A student who is entitled to another budget-funded scholarship by statute (for example for children of war veterans or students with disabilities) would have to choose or repay, so the bylaw limits other statutory entitlements and creates a monetary duty not found in the law.",
+   "defence": "Conditions of a discretionary budgetary scholarship are naturally set in its pravilnik; the student can decline the competition; repayment of benefits obtained on false data is anyway owed under unjust-enrichment rules.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G24-07",
+  "bylaw": "2019/27/556",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/27/556",
+   "title": "Pravilnik o uvjetima, kriterijima, načinu odabira, financiranja i provedbe lokalnih razvojnih strategija u ribarstvu",
+   "id": "2019/27/556#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 14 st. 2, čl. 16 st. 2 (zahtjevi samo poštom ili osobno, na nosaču podataka)",
+   "bylaw_quote": "Zahtjev za odobrenje promjena iz stavka 1. ovoga članka dostavlja se Upravljačkom tijelu preporučenom poštom s povratnicom",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 71 st. 3 i čl. 75 st. 1 (NN 110/21, ELI 2021/110/1930)",
+   "law_quote": "Podnesci se javnopravnom tijelu mogu predati u pisanom obliku neposredno, poslati poštom, dostaviti elektroničkim putem ili usmeno izjaviti na zapisnik.",
+   "explanation": "FLAG requests to the managing authority (approval of changes to the LRSR čl. 14 st. 2; changes of FLAG data čl. 16 st. 2; annual report čl. 15 st. 2) must be sent by registered post or delivered in person, with CD/DVD/USB for some. Since 1 Jan 2022 ZUP lets the party file electronically and prescribes electronic communication as the primary mode. Only payment-request supplements were opened to e-mail (2023/122/1692). The procedures end in decisions in an aid procedure for which ZMR čl. 55 st. 3 prescribes rješenje, so ZUP applies.",
+   "defence": "Many of these steps are pre-decision administrative cooperation between the managing authority and the FLAG, not a podnesak initiating a upravna stvar, and the postal option is merely one lawful channel.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G11-01",
+  "bylaw": "2010/78/2246",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/78/2246",
+   "title": "Pravilnik o dobivanju odobrenja (licencije) za rad u casinu",
+   "id": "2010/78/2246#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5., čl. 12. st. 1., čl. 20.",
+   "bylaw_quote": "moraju ispunjavati i posebne uvjete koje internim aktom propisuje priređivač igara na sreću.",
+   "law_provision": "Zakon o igrama na sreću, čl. 44. (NN 87/09, 2009/87/2128)",
+   "law_quote": "Način i uvjete za dobivanje odobrenja o stručnoj osposobljenosti te posebne odredbe za zaposlene propisat će ministar financija.",
+   "explanation": "Art. 44 gives the power to set conditions and special provisions for casino employees to the minister. Art. 5 sub-delegates the setting of further conditions for working in a casino to each private operator's internal act (which need not be published anywhere, cf. Ustav čl. 90 st. 2), and art. 12 st. 1 makes the licence valid only while the holder meets the art. 4 AND art. 5 conditions, so that a private internal act can determine whether a licence holder keeps the right to work; art. 20 obliges operators to adopt the act within six months. Conditions for exercising a regulated activity (Ustav čl. 55, 16) cannot be handed over to private companies without a statutory authorisation, and the law gives none.",
+   "defence": "Art. 44 speaks of 'posebne odredbe za zaposlene', and operators also have legitimate employer discretion over hiring criteria; the internal-act conditions are in substance employment conditions, not conditions of the licence itself. The licence remains issued by the commission/Ministry.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G09-00",
+  "bylaw": "2013/97/2189",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/97/2189",
+   "title": "Uredba o uvjetima za dolazak i boravak stranih jahti i brodica namijenjenih sportu i razonodi u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske",
+   "id": "2013/97/2189#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 1 (with čl. 8 st. 2)",
+   "bylaw_quote": "Plovilo koje sudjeluje na sportskim natjecanjima, humanitarnim akcijama ili dolazi u Republiku Hrvatsku radi izlaganja na nautičkom sajmu, ne mora platiti propisane naknade iz članaka 4. i 5. ove Uredbe",
+   "law_provision": "Pomorski zakonik (NN 181/04 as amended), čl. 51 st. 8 and st. 10 (NN 17/2019 / 2019/17/360)",
+   "law_quote": "Iznimno od stavka 6. ovoga članka, naknadu za sigurnost plovidbe i zaštitu mora od onečišćenja ne plaćaju plovni objekti koji se koriste pravom neškodljivog prolaska teritorijalnim morem bez uplovljenja u luke i na sidrišta u Republici Hrvatskoj",
+   "explanation": "In force: the Uredba (NN 97/13) is amended by NN 50/2017 (2017/50/1139) and no later act repeals it; PZ čl. 12 still names a Vlada regulation on foreign yachts. The safety/pollution fee is a statutory charge (PZ čl. 51 st. 6-10) with a closed list of exemptions in st. 8 (innocent passage, extraordinary circumstances, SAR), and the fee base and extraordinary circumstances are delegated to a ministerial pravilnik with the finance minister's consent (st. 10). Čl. 10 st. 1 of the Uredba adds a further exemption (sports events, humanitarian actions, boat shows, conditional on registration five days ahead), and čl. 8 st. 2 fixes the fee period as the calendar year regardless of time spent in Croatian waters. Both are elements of a public charge fixed by a Vlada decree rather than by law or the minister's pravilnik. The exemption favours the payer, so the practical harm is revenue rather than a burden, but it is still a regulation derogating from a statutory charge.",
+   "defence": "PZ čl. 12 (as worded since NN 56/13) and čl. 134 of NN 56/2013 expressly delegate to the Vlada the whole regulation of arrival and stay of foreign yachts, and exemptions for events can be seen as defining 'okolnosti koje nisu redovita plovidba' in a broad sense; the calendar-year fee period was the then-valid scheme and can be seen as an implementation detail. The 2017 amendment also narrowed the definition of 'plovilo' to non-commercial use.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G22-00",
+  "bylaw": "2013/108/2414",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/108/2414",
+   "title": "Pravilnik o provođenju obveznog označavanja i registracije goveda",
+   "id": "2013/108/2414#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula (čl. 40. st. 9. i čl. 41. st. 3. Zakona o veterinarstvu)",
+   "bylaw_quote": "Na temelju članka 40. stavka 9. i članka 41. stavka 3. Zakona o veterinarstvu",
+   "law_provision": "Zakon o zdravlju životinja, čl. 115. st. 1. (NN 152/22, eli 2022/152/2373); čl. 61. st. 3.; čl. 113. st. 2.",
+   "law_quote": "članci 36. do 43., članci 45., 46., 47., 49., 51., 52., 77., 134.",
+   "explanation": "The legal basis named in the preamble (ZoV čl. 40 and 41) was repealed by the Zakon o zdravlju životinja from its entry into force. The ZZŽ lists in čl. 115. st. 2 the bylaws that fall with it (pigs, brucellosis, farm register and others) but not this Pravilnik, and has no clause saving it; instead čl. 61. st. 3 (cattle registration, deadlines, means of marking) and čl. 58. st. 7 give the minister a new, differently worded authorisation, with a two-year deadline (čl. 113. st. 2) that has passed; I found no new cattle Pravilnik by title in nn_index. The text still builds on Uprava, HPA, the ZoV institutions and Reg. 1760/2000 and 911/2004. It is formally unrepealed but rests on no existing authorisation and its content is no longer tied to the law it was issued under.",
+   "defence": "A bylaw does not fall automatically when its authorising article is repealed; the ZZŽ gives the same minister the same subject matter (čl. 61. st. 3, 58. st. 7) and gave two years to replace it (čl. 113. st. 2), so the Pravilnik can be read as continuing in the interim.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G19-00",
+  "bylaw": "2008/25/844",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/25/844",
+   "title": "Pravilnik o izdavanju pisanog ili izricanju usmenog upozorenja",
+   "id": "2008/25/844#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 1 (as amended by NN 2022/155/2456)",
+   "bylaw_quote": "u članku 2. stavku 1. riječi: »1.000,00 kuna« zamjenjuju se riječima: »132,72 eura«",
+   "law_provision": "Prekršajni zakon, čl. 245 st. 8 (amount changed to 300,00 eura by NN 2026/86/1073, čl. 19)",
+   "law_quote": "U stavku 8. riječi: »132,72 eura« zamjenjuju se riječima: »300,00 eura«.",
+   "explanation": "The law (čl. 245 st. 8 PZ) lets police issue a written or oral warning for an offence punishable only by a fine up to 300,00 eura. The bylaw, last amended in 2022 for the euro, still caps the warning at 132,72 eura, and the printed form MUP RH R 129 repeats that figure. Since 2026 the bylaw withholds from police and offenders part of the range that the law opens (fines of 132,73 to 300,00 eura), so the bylaw is narrower than the law it implements and was not aligned after the 2026 amendment. Fine amounts of this size are decided by the law, not by a ministerial rulebook.",
+   "defence": "A bylaw that 'potanko uređuje postupanje' may narrow a discretionary power ('može'), and a stricter ceiling only restricts a benefit, not a right; the police remain free to prosecute normally.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G01-24",
+  "bylaw": "2026/52/652",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/52/652",
+   "title": "Pravilnik o provedbi podintervencije 76.01.01. »Osiguranje poljoprivredne proizvodnje«",
+   "id": "2026/52/652#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 30 st. 1",
+   "bylaw_quote": "Agencija za plaćanja će društvima za osiguranje dostaviti popis zaprimljenih zahtjeva za isplatu potpore, s imenom i",
+   "law_provision": "Ustav čl. 37 st. 1; Zakon o poljoprivredi čl. 8.d, 15 (no provision for disclosure to insurers)",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The bylaw orders the Agency to hand insurers a list of applicants with name and OIB and the list of rejected requests. Personal data may be processed only under conditions set by law (Ustav čl. 37; GDPR art. 6(3) requires the basis to be in Union or national law), and the Zakon contains no provision on disclosure of beneficiary data to insurers. The bylaw cannot itself supply the basis; the disclosure of rejected requests also reveals the outcome of an administrative procedure to a private party.",
+   "defence": "The data come from policies the insurers themselves issued, so disclosure is limited to their own clients; processing is necessary for the performance of a public task (GDPR art. 6(1)(e)) and the beneficiary consents by applying.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G11-11",
+  "bylaw": "2010/78/2247",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/78/2247",
+   "title": "Pravilnik o priređivanju igara na sreću u casinima putem interaktivnih prodajnih kanala on-line igranja",
+   "id": "2010/78/2247#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1.",
+   "bylaw_quote": "dopušteno je isključivo onim priređivačima koji za vrijeme priređivanja igara na sreću u casinima putem interaktivnih prodajnih kanala on-line igranja imaju otvoren barem jedan casino na području Republike Hrvatske.",
+   "law_provision": "Zakon o igrama na sreću, čl. 35. st. 2. (NN 87/09, 2009/87/2128)",
+   "law_quote": "Trgovačkim društvima koja na temelju ovoga Zakona ili odluke iz stavka 1. ovoga članka imaju pravo na priređivanje igara na sreću u casinima može se odobriti pravo priređivanja igara na sreću u casinima putem interaktivnih prodajnih kanala on-line igranja.",
+   "explanation": "The law makes the right to be approved for online casino games dependent on holding the right to run casino games (art. 35 st. 2) and delegates only technical standards. The bylaw adds a substantive eligibility condition, that the company has at least one physical casino OPEN in Croatia at all times, which the law does not set. A company holding the right but, for example, with a casino temporarily closed or not yet opened (closure for relocation, art. 42 law; seasonal casinos, art. 36 st. 2) would lose the online right. That restricts freedom of enterprise (Ustav čl. 49) by a bylaw.",
+   "defence": "Art. 35 st. 2 speaks of 'ostalo' and the whole scheme (online casino as extension of a land-based casino right, equal 'zasebni casino' record) supports the condition; the condition only restates that the right-holder must actually operate casinos.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G23-02",
+  "bylaw": "1998/75/968",
+  "kind": "single",
+  "a": {
+   "bylaw": "1998/75/968",
+   "title": "Uredba o osnivanju Visoke učiteljske škole u Zagrebu",
+   "id": "1998/75/968#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 2, čl. 14, čl. 7",
+   "bylaw_quote": "Sveučilište solidarno i neograničeno odgovara za obveze Škole.",
+   "law_provision": "Zakon o ustanovama, čl. 59 st. 2 (NN 1993/76/1548); Ustav RH čl. 68",
+   "law_quote": "Osnivač ustanove solidarno i neograničeno odgovara za njene obaveze.",
+   "explanation": "Zakon o ustanovama makes the founder liable for the ustanova's obligations (čl. 59 st. 2) and the founder appoints the temporary head (čl. 15). The Uredba imposes unlimited joint liability (čl. 13 st. 2), a 15-day appointment duty (čl. 14) and consent/approval roles (čl. 6, 7) on the Sveučilište, an autonomous legal person (Ustav čl. 68), from the day of entry into force, while by čl. 18 the transfer of founding rights, which is what makes the Sveučilište the 'osnivač', becomes valid only once the Sveučilište consents. Until then the founder is the Republika, and a Government decree cannot burden a separate legal person with liability and duties it has not accepted.",
+   "defence": "Once the transfer is valid the Sveučilište is the osnivač and čl. 13 st. 2 only restates čl. 59 st. 2 Zakona o ustanovama; čl. 18 conditions only čl. 2, and the Sveučilište is in practice the actor on whose request the decree was made. A statutory power (ZVU čl. 10 st. 3) to place a school in the university may itself carry these incidents.",
+   "confidence": "pitanje",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "G06-16",
+  "bylaw": "2018/46/889",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/46/889",
+   "title": "Pravilnik o stručnom nadzoru nad radom stanica za tehnički pregled vozila",
+   "id": "2018/46/889#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 4 st. 1 i 2",
+   "bylaw_quote": "dužne su postupati u skladu s odredbama Zakona, podzakonskih propisa, te općih akata i uputa koje donose stručne organizacije iz članka 273. istog Zakona",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 273. st. 5. (2008/67/2224); Ustav čl. 90 st. 2",
+   "law_quote": "Opći akti objavljuju se u »Narodnim novinama«.",
+   "explanation": "Art. 4 binds the holders of authorisations for technical inspection, under threat of 'odgovornost' (st. 2), to follow not only the law and the published general acts but also 'upute' (instructions) of the Centar za vozila Hrvatske and the Hrvatski autoklub. The law gives the organisation power only to adopt general acts, which must be published in NN (art. 273 st. 5, and art. 269 refers to 'općim aktima'). Binding instructions that are not published cannot create duties (Ustav čl. 90 st. 2: regulations of bodies with public powers must be published before entry into force).",
+   "defence": "'Upute' may be mere explanatory guidance, and the duty to follow them concerns the technical performance of tasks the stations carry out as delegates of the organisation.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G17-12",
+  "bylaw": "2024/126/2095",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/126/2095",
+   "title": "Pravilnik o provedbi intervencije 77.04. Potpora za kratke lance opskrbe i lokalna tržišta iz Strateškog plana ZPP RH 2023. – 2027.",
+   "id": "2024/126/2095#6",
+   "category": "remedies",
+   "bylaw_provision": "čl. 37. st. 6.",
+   "bylaw_quote": "Na akte iz stavka 5. ovoga članka korisnik ne može izjaviti žalbu.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.a st. 28. (NN 152/24, ELI 2024/152/2517)",
+   "law_quote": "te način izjavljivanja žalbi korisnika",
+   "explanation": "Čl. 37. st. 5. covers the 'pismo odbijanja zahtjeva za produženje roka'; čl. 38. st. 18. also uses a 'pismo odbijanja zahtjeva za promjenu' (including a change of partner), which may lead to termination (st. 19.). The bylaw excludes an appeal although čl. 8.a st. 28. authorises only the manner of lodging appeals. If these acts decide rights, no bylaw can remove the remedy (Ustav čl. 18.).",
+   "defence": "These are procedural letters; the final consequences are decided in appealable decisions.",
+   "confidence": "pitanje",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "G25-12",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 3",
+   "bylaw_quote": "ako izmjerena količina vode nije u skladu s bilancom vode (ulazna količina vode –",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 31. st. 2 (NN 153/09)",
+   "law_quote": "Ako se količina ispuštene vode iz bilo kojih razloga ne može izmjeriti (ne postoji mjerač protoka, nije ispravan, ne koristi se ili dr.), smatra se da je količina ispuštene otpadne vode jednaka količini zahvaćene ili isporučene vode obvezniku",
+   "explanation": "The law lets Hrvatske vode replace the discharged quantity by the quantity of water supplied or abstracted only where the discharge 'cannot be measured' (no, defective or unused meter), and čl. 33 st. 4 says the levy is computed 'prema stvarnim podacima o osnovici'. The Pravilnik extends the substitution to cases where a working meter has measured the discharge but the result does not fit the obligor's water balance (inflow minus water consumed in the process). The measured value is then discarded in favour of a presumption, which usually raises the fee (the delivered quantity less only the fixed technological loss).",
+   "defence": "The law's 'iz bilo kojih razloga ... ili dr.' is open-ended; a measurement that conflicts with the water balance is in practice unreliable, so it is a case where measurement is not possible.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G22-05",
+  "bylaw": "2013/108/2414",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/108/2414",
+   "title": "Pravilnik o provođenju obveznog označavanja i registracije goveda",
+   "id": "2013/108/2414#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 36. st. 5. i 6. (uz čl. 30.)",
+   "bylaw_quote": "koja će po podmirenju zavisnih troškova izdavanja iste, biti izdana od HPA",
+   "law_provision": "Zakon o zdravlju životinja, čl. 58. st. 5. i 7. (eli 2022/152/2373)",
+   "law_quote": "visinu naknada za označavanje i registraciju",
+   "explanation": "Slaughterhouses and registered traders must obtain an IKK/IKG card from HPA 'after paying the dependent costs of issuing it'; the Pravilnik states no amount and no basis for the charge, and čl. 30 spreads the costs of marking and registration to fair/collection-centre owners, slaughterers and carriers. The law (ZZŽ čl. 58. st. 5 and 7) puts costs on 'subjekti' and reserves the amount of fees for marking and registration to a ministerial Pravilnik, yet the amount is left to HPA. A duty to pay an undetermined fee to a body to which the law gives no such power is not authorised.",
+   "defence": "ZZŽ čl. 58. st. 5 makes all 'subjekti' bear the costs, so the allocation in čl. 30 is covered; 'zavisni troškovi' means actual cost recovery by the agency and is determinable.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G21-17",
+  "bylaw": "2014/55/1042",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/55/1042",
+   "title": "Pravilnik o načinu i uvjetima postupanja sa skladišnicom za žitarice i industrijsko bilje",
+   "id": "2014/55/1042#11",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7",
+   "bylaw_quote": "Obrasce skladišnice ovlaštene osobe zadužuju u Ministarstvu.",
+   "law_provision": "Zakon o uskladištenju i skladišnici, čl. 11 st. 3 (2009/79/1878)",
+   "law_quote": "Obrazac skladišnice tiskan je u prilogu ovoga Zakona i čini njegov sastavni dio.",
+   "explanation": "The Zakon prints the form of the skladišnica in its annex, and čl. 5 st. 2 says that by entry in the Upisnik the keeper acquires the right to issue skladišnice. The Pravilnik makes the issuing of skladišnice depend on a request to the Ministry (form no. 4) and on taking over the blank forms from the Ministry. A condition and a step for exercising a statutory right that the Zakon neither provides nor authorises; it also creates a state monopoly of the blank forms (the Uredba speaks of 'bjanko skladišnice').",
+   "defence": "The security-paper character of a skladišnica (vrijednosni papir) justifies controlled forms, and the Zakon's čl. 11 st. 3 only prescribes the content; tracking of blank forms is a natural part of the Ministry's monitoring.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G23-25",
+  "bylaw": "1998/75/972",
+  "kind": "single",
+  "a": {
+   "bylaw": "1998/75/972",
+   "title": "Uredba o osnivanju Visoke učiteljske škole u Splitu",
+   "id": "1998/75/972#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 3 (i čl. 9 al. 3)",
+   "bylaw_quote": "Nastavni program donosi senat Sveučilišta.",
+   "law_provision": "Zakon o visokim učilištima (pročišćeni tekst), čl. 39 st. 1 (NN 1996/59/1187)",
+   "law_quote": "Nastavne programe visoke škole donosi nastavničko vijeće visoke škole.",
+   "explanation": "ZVU čl. 39 st. 1 vests adoption of a visoka škola's nastavni programi in its own nastavničko vijeće (with ministry consent for programmes under st. 2). The Uredba gives the power to the Sveučilište's senat and reduces the nastavničko vijeće to a proposer (čl. 9). A Government uredba, issued as a bylaw to execute the law, cannot move a statutory competence from one body to another. The Ustav čl. 68 st. 2 also leaves the structure of the university to the law, not to a Government decree.",
+   "defence": "ZVU čl. 10 st. 3 / čl. 13 st. 2 allow the Škola to be a component of the university, and čl. 39 st. 1 first sentence gives programmes of university components to the university's stručno vijeće (st. 4: components only propose), so senat adoption could be read as an incident of being in sastav. The senat is not however the 'stručno vijeće'.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "G06-24",
+  "bylaw": "2022/138/2079",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/138/2079",
+   "title": "Pravilnik o načinu postupanja ovlaštenih službenih osoba vojne policije u provedbi nadzora vojnog prometa i upravljanja prometom",
+   "id": "2022/138/2079#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 28 st. 8 (i st. 5-7)",
+   "bylaw_quote": "Ovlaštena službena osoba vojne policije odvest će na vađenje krvi i uzimanje urina radi analize ili na liječnički pregled osobu iz stavka 1. ovoga članka",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 4. st. 5. (2008/67/2224)",
+   "law_quote": "Na području gdje se nalaze vojni objekti, pri kretanju vojnih postrojbi i vozila, prometom vozila na cestama upravljaju i nadzor vojnih vozila obavljaju pripadnici vojne policije, na način propisan posebnim propisom",
+   "explanation": "Art. 4 st. 5 authorises military police to direct traffic and to supervise military vehicles. The Pravilnik, citing only that provision, gives them coercive powers over persons: breath/drug testing, taking a driver to give blood and urine or to a medical examination, temporarily seizing the driving licence and even the vehicle (st. 5-8). In the ZSPC compelled transport for blood tests is a power of the policijski službenik (art. 181 st. 2-9). The Zakon o obrani (art. 110-111) gives military police general powers (e.g. 'pregled osoba, predmeta i prometnih sredstava', 'privremeno oduzimanje predmeta') and allows action outside military sites for 'nadzor vojnih vozila', but it does not list taking blood and urine, and the preamble does not cite it.",
+   "defence": "Art. 108(4) and art. 111 of the Zakon o obrani give military police the generic powers (provjera, pregled, privremeno oduzimanje, privođenje, uporaba sredstava prisile) and the Pravilnik only details how they are used; ZSPC art. 181 st. 9 itself speaks of forced transport.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  }
+ }
+]

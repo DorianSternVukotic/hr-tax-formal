@@ -1,0 +1,224 @@
+[
+ {
+  "cid": "C03497408",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 57/2018 deleted stavak 2 of članak 14, but the transitional article 31 still cites 'članka 14. stavka 2.'; the reference now points to a non-existent stavak.",
+  "evidence": {
+   "citing_eli": "2013/93/2072",
+   "citing_quote": "naputak iz članka 13. stavka 2. i članka 14. stavka 2. ovoga Zakona",
+   "target_eli": "2018/57/1158",
+   "target_quote": "U članku 14. stavak 2. briše se."
+  }
+ },
+ {
+  "cid": "C5031926a",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 98/2019 replaced članak 3 by a single unnumbered paragraph (no stavak 2), but transitional članak 42 stavak 1 still refers to 'članka 3. stavka 2.' (the former office-inspector competence).",
+  "evidence": {
+   "citing_eli": "2018/15/314",
+   "citing_quote": "poslove upravne inspekcije iz članka 3. stavka 2. ovoga Zakona obavljat će državna upravna inspekcija",
+   "target_eli": "2019/98/1938",
+   "target_quote": "»Upravni inspektor provodi inspekcijski nadzor nad:"
+  }
+ },
+ {
+  "cid": "Cefea2227",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "The 'članka 30.' is part of words quoted from the Zakon o osnovnim pravima iz mirovinskog i invalidskog osiguranja (art. 30a), not a reference to this law."
+ },
+ {
+  "cid": "C6fbef771",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci (1996 act)",
+  "explanation": "Članak 35 of the 1996 act has seven unnumbered paragraphs, so stavci 1, 2, 6 and 7 exist as printed; the detector's complaint about 'članak 34 stavak 6' is a misattribution."
+ },
+ {
+  "cid": "C7a917b57",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Članak 15.o stavak 2 lists five dash items, so 'podstavak' 3, 4, 5 by position exist."
+ },
+ {
+  "cid": "Cdca46926",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Članak 15.o stavak 2 lists five dash items, so 'podstavak' 3, 4, 5 by position exist."
+ },
+ {
+  "cid": "Ccc820413",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Članak 15.o stavak 2 lists five dash items, so 'podstavak' 3, 4, 5 by position exist."
+ },
+ {
+  "cid": "C1c0ec00d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "The amending act expressly inserts stavak 15 ('Iza stavka 14. dodaje se stavak 15') and renumbers the old stavak 12 as 16; our consolidation lost the new stavak 15."
+ },
+ {
+  "cid": "C8fbe1448",
+  "verdict": "artefact",
+  "artefact_cause": "parser: decimal-numbered subpoints (3.1., 3.2.)",
+  "explanation": "Točka 3 of the article is printed with podtočke 3.1., 3.2., 3.3., so 'podtočaka 3.1. i 3.2.' exist; the parser did not recognise them."
+ },
+ {
+  "cid": "Cbf37281a",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "substantive",
+  "explanation": "Članak 211 stavak 1 točka 3 cites 'članka 210. stavka 8.' but članak 210 has only seven stavaka (the obligations of a holder of the decision are not in any stavak 8); no amendment added one.",
+  "evidence": {
+   "citing_eli": "2019/66/1285",
+   "citing_quote": "obveze iz članka 210. stavka 8. ovoga Zakona",
+   "target_eli": "2019/66/1285",
+   "target_quote": "(7) Protiv rješenja iz stavka 3. ovoga članka žalba nije dopuštena, ali se može pokrenuti upravni spor."
+  }
+ },
+ {
+  "cid": "C5829c7a8",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavak belongs to a different article in the list",
+  "explanation": "'stavaka 1. i 4.' belongs to članak 217 (which has stavci 1-4), not to članak 215."
+ },
+ {
+  "cid": "C64a25ac1",
+  "verdict": "artefact",
+  "artefact_cause": "parser: numbered points under lettered point",
+  "explanation": "Točka f) of stavak 1 contains numbered subpoints 1. to 7., so podtočke 3. and 4. exist."
+ },
+ {
+  "cid": "C548a3e24",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavak belongs to a different article in the list",
+  "explanation": "The cited stavak 3 belongs to članak 35 (which has it); članak 31 is cited without a stavak. (Čl. 45 st. 5 may be semantically odd, but the unit exists.)"
+ },
+ {
+  "cid": "Cef1a2a52",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavak belongs to a different article in the list",
+  "explanation": "Članak 35 stavak 3 exists; članak 31 is cited without a stavak, so nothing is dangling."
+ },
+ {
+  "cid": "Cb6b49661",
+  "verdict": "unclear",
+  "artefact_cause": "digitisation: paragraph breaks possibly lost",
+  "explanation": "The 1994 act's članak 2 is printed as one block whose sentences correspond to stavci (the sixth sentence matches the 'međudržavni ugovor' reference); the stavak structure was probably lost in digitisation."
+ },
+ {
+  "cid": "C7cf75fdf",
+  "verdict": "unclear",
+  "artefact_cause": "digitisation: paragraph breaks possibly lost",
+  "explanation": "The 1994 act's članak 2 is printed as one block whose sentences correspond to stavci (the sixth sentence matches the 'međudržavni ugovor' reference); the stavak structure was probably lost in digitisation."
+ },
+ {
+  "cid": "C639144f0",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 174/2004 deleted stavci 5 and 6 of članak 6, but članak 20 stavak 3 still refers to 'članka 6. stavka 5.'.",
+  "evidence": {
+   "citing_eli": "1996/91/1599",
+   "citing_quote": "Zakupniku iz članka 6. stavka 5. ovoga Zakona nije dopušteno",
+   "target_eli": "2004/174/3012",
+   "target_quote": "U članku 6. stavak 5. i 6. brišu se."
+  }
+ },
+ {
+  "cid": "C29bc4a1a",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 14/2021 deleted točka 5 of članak 19 stavak 1 and renumbered points 6-9 as 5-8, so točka 9 no longer exists; članak 16 (and its reference to stavci 5 and 6, now 6 and 7) was not updated.",
+  "evidence": {
+   "citing_eli": "2018/114/2199",
+   "citing_quote": "predlagati pokretanje prekršajnog postupka sukladno članku 19. stavku 1. točkama 1., 2., 3., 4. i 9. ovoga Zakona",
+   "target_eli": "2021/14/272",
+   "target_quote": "Dosadašnje točke 6. do 9. postaju točke 5. do 8."
+  }
+ },
+ {
+  "cid": "Ce2acaed0",
+  "verdict": "artefact",
+  "artefact_cause": "detector: stavak belongs to a different article in the list",
+  "explanation": "'stavka 3.' belongs to članak 10 (which has stavak 3); članak 9 is cited without stavak."
+ },
+ {
+  "cid": "Cd4e17339",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 118/2018 deleted članak 248 stavak 6, but the transitional članak 269 still lists 'članka 248. stavka 6.' as a regulation to be issued.",
+  "evidence": {
+   "citing_eli": "2013/80/1659",
+   "citing_quote": "članka 226. stavka 3. i članka 248. stavka 6. ovoga Zakona",
+   "target_eli": "2018/118/2345",
+   "target_quote": "U članku 248. stavak 6. briše se."
+  }
+ },
+ {
+  "cid": "C091eb1c5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "C89336a99",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "C9a6ac4f5",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "Ca1595da0",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "C07401358",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "C8296e660",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "Cc628f21e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "C13c1110b",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "C27e428e9",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ },
+ {
+  "cid": "Cf93b8213",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "NN 59/2026 itself inserts članci 112.a-112.g (articles 45-47 of the amending act); our consolidation did not apply the insertions."
+ }
+]

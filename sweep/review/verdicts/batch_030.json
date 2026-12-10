@@ -1,0 +1,231 @@
+[
+ {
+  "cid": "Cdeff2f3a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amending act's own article appended",
+  "explanation": "The second 'Članak 5.' is article 5 (entry into force) of the 2001 amending act, merged into the consolidated article 5; not a duplicate in the published text."
+ },
+ {
+  "cid": "C79b0cf5a",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "Two consecutive articles of NN 53/1991 are both numbered 'Članak 45.' (authorisation to publish a consolidated text, then entry into force); the last was presumably meant to be 46.",
+  "evidence": {
+   "citing_eli": "1991/53/1301",
+   "citing_quote": "Ovlašćuje se Zakonodavno-pravna komisija Sabora Republike Hrvatske da utvrdi i izda pročišćeni tekst ovoga zakona.",
+   "target_eli": "1991/53/1301",
+   "target_quote": "Ovaj zakon stupa na snagu danom objave"
+  }
+ },
+ {
+  "cid": "C5f2ab775",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amending act's own article appended",
+  "explanation": "The second 'Članak 4.' is an article of an amending act (entry into force) merged into the consolidated text."
+ },
+ {
+  "cid": "C7c9e8dc0",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: amending act's own article appended",
+  "explanation": "The second 'Članak 11.' is a transitional article of an amending act merged into the consolidated text."
+ },
+ {
+  "cid": "C07ebba62",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering not applied",
+  "explanation": "NN 141/2006 says old stavak 3 becomes stavak 5 and old 4 and 5 become 6 and 7; our consolidation did not relabel old stavak 3, hence two '(3)'. The published instruction is coherent."
+ },
+ {
+  "cid": "Cc5f63b28",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading with lj not split",
+  "explanation": "'Članak 21.lj' (letter lj suffix) was not recognised as an article heading and was merged into 21.l, giving repeated stavci."
+ },
+ {
+  "cid": "C0c3bab38",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading with nj not split",
+  "explanation": "'Članak 24.nj' was not recognised as an article heading and was merged into 24.n, giving repeated stavci."
+ },
+ {
+  "cid": "C5bbd87c9",
+  "verdict": "artefact",
+  "artefact_cause": "annotated consolidated text keeps deleted stavak",
+  "explanation": "The source is an annotated consolidated text where '(14) Brisan' is kept next to the annotation and the renumbered new (14); the amending act (NN 86/12) itself is consistent."
+ },
+ {
+  "cid": "C21256e7d",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading with č/ć suffix not split",
+  "explanation": "'Članak 673.č' and '673.ć' headings were not recognised and merged into 673.c, repeating stavak labels."
+ },
+ {
+  "cid": "C01186812",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading with č/ć suffix not split",
+  "explanation": "'Članak 55.č' and '55.ć' headings were not recognised and merged into 55.c."
+ },
+ {
+  "cid": "C8a9d556e",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading with č/ć suffix not split",
+  "explanation": "'Članak 384.č' and '384.ć' headings were not recognised and merged into 384.c."
+ },
+ {
+  "cid": "Cae9ee59c",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "In article 229 of NN 83/2023 the first paragraph is labelled (3) instead of (1); the article then has (2), (3), (4) and (4) refers to 'Zakona iz stavka 1.', which is the first paragraph.",
+  "evidence": {
+   "citing_eli": "2023/83/1293",
+   "citing_quote": "(3) Vlada Republike Hrvatske će radi usklađivanja s odredbama ovoga Zakona predložiti izmjene Zakona o morskom ribarstvu",
+   "target_eli": "2023/83/1293",
+   "target_quote": "(3) Ministar će u roku od godinu dana od dana stupanja na snagu ovoga Zakona donijeti odluke iz članka 84. stavka 5."
+  }
+ },
+ {
+  "cid": "Ca078d1e8",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "NN 152/2024 inserts new stavci 6, 7 and 8 after stavak 5 of article 19 but gives no instruction renumbering the existing stavak 6 (coefficients by Government decree), so two stavci 6 result; it should become stavak 9.",
+  "evidence": {
+   "citing_eli": "2024/152/2507",
+   "citing_quote": "Iza stavka 5. dodaju se stavci 6., 7. i 8. koji glase:",
+   "target_eli": "2016/115/2520",
+   "target_quote": "(6) Koeficijent složenosti poslova, dodatak za uvjete rada te kriteriji i najviši mogući iznos dodatka"
+  }
+ },
+ {
+  "cid": "C670456a3",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "NN 53/2022 inserts new stavci 5 and 6 and renumbers old 5 and 6 to 7 and 8, but forgets old stavak 7 (exception to article 17), which remains '(7)' next to the renumbered (7); it should become 9.",
+  "evidence": {
+   "citing_eli": "2022/53/682",
+   "citing_quote": "U dosadašnjem stavku 6., koji postaje stavak 8., riječi: »iz stavka 4. ovoga članka« zamjenjuju se riječima: »iz stavaka 4., 5. i 6. ovoga članka«.",
+   "target_eli": "2012/143/3030",
+   "target_quote": "(7) Iznimno od članka 17. stavka 1. ovoga Zakona, ako rehabilitacija nastupi za vrijeme trajanja sigurnosne mjere"
+  }
+ },
+ {
+  "cid": "Cf8c60409",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavak label mishandled",
+  "explanation": "The published amending acts (NN 136/2024, 77/2026) print this paragraph as '(2) Za prekršaje iz stavka 1.'; our consolidated text shows it as '(1)'."
+ },
+ {
+  "cid": "C85d7efd1",
+  "verdict": "artefact",
+  "artefact_cause": "parser: article heading merged in hard-wrapped line",
+  "explanation": "Article 57 heading and its stavak (1) sit inside the hard-wrapped text of article 56 of the 1995 act (digitised text), so '(1)' appears twice."
+ },
+ {
+  "cid": "C3e359af7",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering not applied consistently",
+  "explanation": "NN 83/2021 and NN 126/2025 renumber stavci of article 295 coherently (deleting 13-15 and shifting); our consolidation left stale and mixed labels."
+ },
+ {
+  "cid": "Ce9df38a6",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "NN 67/2025 inserts a new stavak 4 (appeal) after stavak 3 of article 48 without renumbering the existing stavci 4, 5 and 6, so two stavci 4 result.",
+  "evidence": {
+   "citing_eli": "2025/67/858",
+   "citing_quote": "Iza stavka 3. dodaje se stavak 4. koji glasi:",
+   "target_eli": "2015/95/1827",
+   "target_quote": "(4) Pri provedbi inspekcijskog nadzora iz stavka 2. ovoga članka, tržišni inspektori Ministarstva provode nadzor"
+  }
+ },
+ {
+  "cid": "Cbc95baa6",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "Uredba NN 102/2014 made article 53 have 13 stavci (old 6-12 became 7-13); NN 95/2015 then inserts new stavci 13, 14, 15 'iza stavka 12' without renumbering the existing stavak 13, so two stavci 13 result.",
+  "evidence": {
+   "citing_eli": "2015/95/1827",
+   "citing_quote": "U članku 53. iza stavka 12. dodaju se stavci 13., 14. i 15. koji glase:",
+   "target_eli": "2014/102/1988",
+   "target_quote": "Dosadašnji stavci 6. do 12. postaju stavci 7. do 13."
+  }
+ },
+ {
+  "cid": "C42123b0c",
+  "verdict": "fault",
+  "fault_type": "duplicate-label",
+  "severity": "clerical",
+  "explanation": "Article 108 of NN 115/2018 lists two points numbered '3.'; the numbering should run 1-7.",
+  "evidence": {
+   "citing_eli": "2018/115/2243",
+   "citing_quote": "3. otklanjanje oštećenja na postojećoj građevini",
+   "target_eli": "2018/115/2243",
+   "target_quote": "3. usklađivanje građenja"
+  }
+ },
+ {
+  "cid": "Ce25ceecb",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: point renumbering not applied",
+  "explanation": "NN 45/2026 art. 28 deletes and renumbers points of article 169(1) coherently (resulting in 1-11); our consolidation left stale labels."
+ },
+ {
+  "cid": "C99d90c5e",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: deletion/renumbering not applied",
+  "explanation": "NN 16/2007 art. 72 says 'Točka 3. briše se' and old 4 and 5 become 3 and 4 in stavak 5; our consolidation did not apply it, leaving two '3)'. The act itself is coherent."
+ },
+ {
+  "cid": "C8587ee25",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested sub-points flattened",
+  "explanation": "The definitions use 1), 2)... with nested sub-items '1.', '2.'; the parser flattened them so the numbers appear repeated. No duplicate label in the published text."
+ },
+ {
+  "cid": "C2e5a8d75",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested sub-points flattened",
+  "explanation": "The definitions use 1), 2)... with nested sub-items '1.', '2.'; the parser flattened them so the numbers appear repeated. No duplicate label in the published text."
+ },
+ {
+  "cid": "C5921bc1b",
+  "verdict": "artefact",
+  "artefact_cause": "parser: nested sub-points flattened",
+  "explanation": "The definitions use 1), 2)... with nested sub-items '1.', '2.'; the parser flattened them so the numbers appear repeated. No duplicate label in the published text."
+ },
+ {
+  "cid": "Ceb361d1e",
+  "verdict": "artefact",
+  "artefact_cause": "parser: following section heading absorbed into article",
+  "explanation": "'2. Popis ostaviteljeve imovine' is a section heading following the article, not a točka of article 193."
+ },
+ {
+  "cid": "C6e53c6cf",
+  "verdict": "artefact",
+  "artefact_cause": "parser: following section heading absorbed into article",
+  "explanation": "'3. PRISTANCI ZA POSVOJENJE I POSTUPAK DAVANJA PRISTANKA' is a section heading, not a točka of article 187."
+ },
+ {
+  "cid": "C568a2cae",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering not applied",
+  "explanation": "NN 56/2013 art. 68 inserts a new točka 3 and renumbers the following points; our consolidation did not renumber. The amending act is coherent."
+ },
+ {
+  "cid": "Cb934ba29",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering not applied",
+  "explanation": "NN 14/2019 art. 4 deletes točka 1 and renumbers the others; our consolidation applied it incompletely."
+ },
+ {
+  "cid": "Ccaf0fd96",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering not applied",
+  "explanation": "NN 18/2022 art. 5 deletes točka 1 and renumbers the others (resulting 1-6); our consolidation applied it incompletely."
+ }
+]

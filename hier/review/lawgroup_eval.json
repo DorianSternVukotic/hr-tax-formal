@@ -1,0 +1,489 @@
+{
+ "calibration_bylaws": 30,
+ "new_bylaws": 45,
+ "not_in_force_per_new_reviewer": {
+  "2014/114/2182": "Repealed by 2022/152/2373. Art. 115(2) point 4 of the Zakon o zdravlju životinja lists this Pravilnik (NN 114/14) among the bylaws made under the Zakon o veteri",
+  "2021/28/608": "Repealed by 2023/62/1032. Art. 6 of the Naredba (NN 62/23) states that the Naredba NN 28/21 ceases to apply on the day of its publication, except Art. 3(2), whi",
+  "1998/75/971": "Lapsed: the institution created by this Uredba (Visoka učiteljska škola u Puli, operating within Sveučilište u Rijeci) was merged into the new Sveučilište Jurja",
+  "2004/101/1946": "Lapsed (superseded): from the entry into force of NN 45/09 the Agency set up by this Uredba was transformed into a statutory Agency, organised by that Zakon (čl",
+  "2013/83/1801": "Repealed by 2019/33/705 (implied; no express repeal clause found in NN 33/2019): the authorising provision it was issued under (Zakon o lijekovima čl. 188 st. 5",
+  "2013/83/1803": "Repealed by 2019/33/706 (implied; no express repeal clause found in NN 33/2019): Zakon NN 100/18 rewrote the authorisation (now čl. 191 st. 7: criteria for the ",
+  "2020/25/620": "Lapsed: the Povjerenstvo for the završni ispit (old art. 28/43 of the Law) and the završni ispit itself (arts 24-27) no longer exist in the Law. The authorising",
+  "2023/81/1285": "Lapsed: its sole legal basis, art. 23.a st. 7 (and the whole of art. 22, 22.a, 23, 23.a on Škola training and final grade), was deleted. The authorising provisi",
+  "2023/81/1286": "Lapsed: its sole legal basis, art. 26 st. 2 (content, time and manner of the završni ispit), was deleted. The authorising provisions of the Zakon o Pravosudnoj ",
+  "2023/111/1590": "Lapsed: its sole legal basis, art. 23 st. 5 (mentors in the Škola), was deleted. The authorising provisions of the Zakon o Pravosudnoj akademiji were deleted wi",
+  "2013/93/2107": "Lapsed: superseded, not reviewed further. No express repeal clause found, but it was issued under art. 51 and 55.a st. 8 of the 2013 text of the ZDSV, which no ",
+  "2019/116/2319": "Repealed by 2022/68/1009 (Pravilnik ... u Ministarstvu pravosuđa i uprave), čl. 19: 'Stupanjem na snagu ovog Pravilnika prestaju važiti pravilnici o načinu imen"
+ },
+ "not_in_force_confirmed": {
+  "2014/114/2182": "repealed",
+  "2021/28/608": "repealed",
+  "1998/75/971": "lapsed",
+  "2004/101/1946": "lapsed",
+  "2013/83/1801": "lapsed",
+  "2013/83/1803": "lapsed",
+  "2020/25/620": "lapsed",
+  "2023/81/1285": "lapsed",
+  "2023/81/1286": "lapsed",
+  "2023/111/1590": "lapsed",
+  "2013/93/2107": "lapsed",
+  "2019/116/2319": "repealed",
+  "2008/94/2964": "lapsed",
+  "2010/80/2301": "lapsed",
+  "2011/6/120": "lapsed",
+  "2011/6/121": "lapsed",
+  "2011/8/189": "lapsed",
+  "2012/49/1167": "repealed",
+  "2010/55/1323": "repealed",
+  "1998/75/968": "lapsed",
+  "1998/75/969": "lapsed",
+  "1998/75/970": "lapsed",
+  "1998/75/972": "lapsed",
+  "1998/75/973": "lapsed",
+  "1998/75/974": "lapsed",
+  "2022/40/497": "lapsed",
+  "2014/107/2077": "lapsed",
+  "2007/80/2515": "repealed",
+  "2013/160/3368": "repealed",
+  "1996/10/140": "lapsed",
+  "1997/101/1574": "lapsed",
+  "2017/1/7": "repealed"
+ },
+ "reference_on_lapsed_bylaws": [],
+ "recall": {
+  "high": {
+   "reference": 10,
+   "found_by_reviewer": 9,
+   "confirmed_again": 9
+  },
+  "medium": {
+   "reference": 25,
+   "found_by_reviewer": 17,
+   "confirmed_again": 13
+  },
+  "low": {
+   "reference": 19,
+   "found_by_reviewer": 10,
+   "confirmed_again": 4
+  }
+ },
+ "extra_on_calibration": [
+  {
+   "key": "G01-07",
+   "bylaw": "2024/35/553",
+   "sev": "high",
+   "prov": "čl. 47 st. 6 (with st. 1 and 5)",
+   "one_line": "The genetic-resources rulebook forbids appeals against the Agency's refusal to extend deadlines set in its own grant decision, although the Agriculture Act gives an appeal and only a law could remove it."
+  },
+  {
+   "key": "G01-08",
+   "bylaw": "2024/150/2462",
+   "sev": "high",
+   "prov": "čl. 35 st. 6 (with st. 1 and 5)",
+   "one_line": "The forest-conversion rulebook forbids appeals against the Agency's refusal to extend a deadline after force majeure, which in effect ends the grant, without any law allowing that appeal to be removed."
+  },
+  {
+   "key": "G01-09",
+   "bylaw": "2024/153/2540",
+   "sev": "high",
+   "prov": "čl. 45 st. 6 (with st. 1 and 5)",
+   "one_line": "The forestry-machinery rulebook forbids appeals against the Agency's refusal to extend a deadline after force majeure, which in effect ends the grant, without any law allowing that appeal to be removed."
+  },
+  {
+   "key": "G03-05",
+   "bylaw": "1999/115/1848",
+   "sev": "medium",
+   "prov": "čl. 2 st. 2, čl. 6 (with čl. 17)",
+   "one_line": "The government's founding regulation itself assigns the Croatian Association of the Blind half the founding costs and the duty to provide premises, although the law says co-founders settle such duties among themselves by contract."
+  },
+  {
+   "key": "G06-16",
+   "bylaw": "2018/46/889",
+   "sev": "medium",
+   "prov": "čl. 4 st. 1 i 2",
+   "one_line": "The rulebook makes inspection stations answerable for following unpublished instructions, although the law binds them only to regulations and to general acts published in the official gazette."
+  },
+  {
+   "key": "G06-18",
+   "bylaw": "2018/46/889",
+   "sev": "medium",
+   "prov": "čl. 22 st. 5 (uz čl. 22 st. 1-2 i čl. 23)",
+   "one_line": "The law says the supervising organisation must tell the Ministry at once when a station breaks the rules, but its rulebook lets the station hold that report back for weeks by objecting."
+  },
+  {
+   "key": "G09-07",
+   "bylaw": "2020/13/223",
+   "sev": "high",
+   "prov": "čl. 7 st. 2 (and st. 1 as to third persons at sea)",
+   "one_line": "A ministry rulebook orders anyone who hears of even a minor boating incident at sea to report it to the harbour office within 12 hours, a duty the Maritime Code does not impose."
+  },
+  {
+   "key": "G09-08",
+   "bylaw": "2020/13/223",
+   "sev": "high",
+   "prov": "čl. 8",
+   "one_line": "A ministry rulebook makes owners of inland-water motorboats over 15 kW buy liability insurance, although no law requires insurance for those boats."
+  },
+  {
+   "key": "G10-18",
+   "bylaw": "2023/86/1346",
+   "sev": "high",
+   "prov": "čl. 27 st. 3 (with st. 5)",
+   "one_line": "The rules make operators pay customers 30 euros a day for late fault repairs, a payment duty the law does not let the regulator create."
+  }
+ ],
+ "unmatched_reference": [
+  {
+   "ref": "R105",
+   "bylaw": "2025/133/1954",
+   "sev": "medium",
+   "prov": "čl. 2-24 (e.g. čl. 3); no notification clause anywhere in čl. 1-30",
+   "one_line": "The bus equipment rules are EU 'technical regulations' that had to be notified to the Commission, and the rulebook carries no statement that they were.",
+   "raw_match": "G06-27",
+   "raw_match_verdict": "REJECTED",
+   "raw_match_sev": "medium"
+  },
+  {
+   "ref": "S01-17",
+   "bylaw": "2024/153/2540",
+   "sev": "high",
+   "prov": "čl. 37 st. 8 (u vezi s čl. 37 st. 1 d)-e), čl. 51 st. 5, čl. 5 st. 3)",
+   "one_line": "The forestry-grant rulebook bars administrative appeals against a 'deemed withdrawal' and against suspension of a grant during criminal proceedings, although only a law may remove an appeal and the law does not.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S01-19",
+   "bylaw": "2024/153/2540",
+   "sev": "medium",
+   "prov": "čl. 33 st. 7; čl. 42 st. 3; čl. 30 st. 1",
+   "one_line": "The agriculture law lets grant applicants file on paper or online, but the forestry-grant rulebook allows only online filing with a national e-ID login.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S02-13",
+   "bylaw": "2024/150/2462",
+   "sev": "medium",
+   "prov": "čl. 23 st. 3, 7–8; čl. 32 st. 1, 3–4 (not changed by 2025/149/2208)",
+   "one_line": "The forest-support rules accept applications only online through NIAS, although since 2025 the law also lets applicants file on paper.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S02-17",
+   "bylaw": "2024/35/553",
+   "sev": "medium",
+   "prov": "čl. 5 st. 7–8 (original text, in force 23.3.2024–23.5.2025; replaced by 2025/83/1109 čl. 3, whose čl. 18 keeps the old text for procedures already started)",
+   "one_line": "For over a year the genetic-resources support rules barred convicted beneficiaries and their related companies from all EU farm funds without a law allowing it, and older cases can still fall under that rule.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S02-18",
+   "bylaw": "2024/35/553",
+   "sev": "medium",
+   "prov": "čl. 29 st. 3, 7–8; čl. 44 st. 1, 3–4 (not changed by 2025/83/1109)",
+   "one_line": "The genetic-resources support rules accept applications and payment claims only online through NIAS, although since 2025 the law also allows paper filing.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S03-10",
+   "bylaw": "2024/21/345",
+   "sev": "medium",
+   "prov": "čl. 25 st. 1 t. 1-3 (also čl. 11 st. 4, čl. 27 st. 2)",
+   "one_line": "The ministry's rules let it cancel a seafarer-placement licence on grounds the statute does not provide and without the remedy period the statute requires.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S03-17",
+   "bylaw": "2020/13/223",
+   "sev": "medium",
+   "prov": "čl. 5 st. 3-6",
+   "one_line": "A technical boat-safety regulation forbids private boats from sailing without the owner, close family or a notarised proxy on board, which the Maritime Code does not authorise.",
+   "raw_match": "G09-10",
+   "raw_match_verdict": "REJECTED",
+   "raw_match_sev": "medium"
+  },
+  {
+   "ref": "S03-18",
+   "bylaw": "2020/13/223",
+   "sev": "medium",
+   "prov": "čl. 40 st. 9 (vs čl. 26 st. 5, čl. 25 st. 6, čl. 9 st. 2 t. 6)",
+   "one_line": "The boat rules both allow and forbid selling a home-built boat within five years, and the outright ban contradicts the EU directive the rules transpose.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S04-10",
+   "bylaw": "2020/2/24",
+   "sev": "medium",
+   "prov": "čl. 58 (cf. čl. 59 st. 1)",
+   "one_line": "The pension-company rulebook tells the regulator to handle whistleblower data under the rules for criminal proceedings, although the law says the regulator's data processing follows the GDPR.",
+   "raw_match": "G15-19",
+   "raw_match_verdict": null,
+   "raw_match_sev": "low"
+  },
+  {
+   "ref": "S08-02",
+   "bylaw": "2023/45/782",
+   "sev": "medium",
+   "prov": "čl. 14 st. 3",
+   "one_line": "When several charities want the same 116 helpline number, an unnamed government body's opinion decides, with no published criteria, although the law requires objective and transparent assignment.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S08-15",
+   "bylaw": "2026/56/700",
+   "sev": "medium",
+   "prov": "čl. 13 st. 2-3",
+   "one_line": "Croatian citizens who finished school abroad take the matura for free, but other EU citizens in exactly the same position must pay, which EU law forbids.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S15-15",
+   "bylaw": "2026/4/18",
+   "sev": "medium",
+   "prov": "čl. 5 st. 4",
+   "one_line": "The mussel-farm aid rulebook says the detailed rules on who is excluded from aid are in a document on a ministry website, not in the Official Gazette where binding rules must be published.",
+   "raw_match": "G14-15",
+   "raw_match_verdict": "UNSURE",
+   "raw_match_sev": "medium"
+  },
+  {
+   "ref": "S01-09",
+   "bylaw": "2023/86/1346",
+   "sev": "low",
+   "prov": "čl. 18 st. 4 (i čl. 81 st. 1)",
+   "one_line": "The rulebook's 3-day deadline for moving a deceased customer's contract to heirs refers to the wrong paragraph; the meaning is still clear.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S03-12",
+   "bylaw": "2024/21/345",
+   "sev": "low",
+   "prov": "čl. 9 st. 2, čl. 11 st. 4, čl. 12 st. 3, čl. 25 st. 1-2, čl. 27 st. 2; čl. 7 st. 2",
+   "one_line": "Six provisions refer to the wrong paragraph for the licence decision they mean; the intended paragraph is obvious.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S03-19",
+   "bylaw": "2020/13/223",
+   "sev": "low",
+   "prov": "čl. 37 st. 6, čl. 42 st. 6, čl. 33 st. 3, čl. 48 st. 9",
+   "one_line": "Several cross-references in the boat rules point to the wrong article, though the intended article is easy to find.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S04-11",
+   "bylaw": "2020/2/24",
+   "sev": "low",
+   "prov": "čl. 26 st. 3 (former čl. 27 st. 3) as amended by 2024/70/1206 čl. 11; čl. 62 st. 1 as replaced by 2024/70/1206 čl. 29",
+   "one_line": "Since a 2024 renumbering, the rule on how pension companies report risk-policy changes points to the whistleblower article, and the delivery article points back to a liquidity rule instead of the notice duty.",
+   "raw_match": "G15-15",
+   "raw_match_verdict": "UNSURE",
+   "raw_match_sev": "medium"
+  },
+  {
+   "ref": "S04-21",
+   "bylaw": "2023/96/1433",
+   "sev": "low",
+   "prov": "čl. 9 st. 3",
+   "one_line": "The conflict-of-interest ban for EU emissions-registry staff points to the definition of a carbon-credit unit instead of the definition of an account representative.",
+   "raw_match": "G13-06",
+   "raw_match_verdict": "REJECTED",
+   "raw_match_sev": "medium"
+  },
+  {
+   "ref": "S04-22",
+   "bylaw": "2023/96/1433",
+   "sev": "low",
+   "prov": "čl. 18 st. 3",
+   "one_line": "The rule that the registry administrator enters emissions for an insolvent operator cites the article on suspending representatives instead of the article on insolvency.",
+   "raw_match": "G13-07",
+   "raw_match_verdict": null,
+   "raw_match_sev": "low"
+  },
+  {
+   "ref": "S04-23",
+   "bylaw": "2023/96/1433",
+   "sev": "low",
+   "prov": "čl. 21 st. 1",
+   "one_line": "The duty of an aircraft operator moving to the Croatian registry cites the article on State accounts and the article on account documents instead of the rules on operator accounts and on representatives.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S08-16",
+   "bylaw": "2026/56/700",
+   "sev": "low",
+   "prov": "čl. 13 st. 5; čl. 12 st. 8",
+   "one_line": "Two cross-references in the matura regulation point to the wrong paragraphs, although the intended ones are clear from the context.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S14-11",
+   "bylaw": "2016/82/1836",
+   "sev": "low",
+   "prov": "čl. 28",
+   "one_line": "The rulebook took effect four days after publication when the law then required at least eight; the early start ended in 2016 and has no effect today.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S14-13",
+   "bylaw": "2016/82/1836",
+   "sev": "low",
+   "prov": "čl. 10 st. 4",
+   "one_line": "A paragraph of the ship-equipment rulebook refers to itself instead of the paragraph before it; the meaning is clear but the reference is wrong.",
+   "raw_match": "G09-02",
+   "raw_match_verdict": null,
+   "raw_match_sev": "low"
+  },
+  {
+   "ref": "S14-14",
+   "bylaw": "2016/82/1836",
+   "sev": "low",
+   "prov": "amending act NN 145/21 (eli 2021/145/2508), čl. 1",
+   "one_line": "The 2021 amendment cites the wrong issue of the Official Gazette (83/16 instead of 82/16) for the rulebook it amends.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S15-03",
+   "bylaw": "2018/46/889",
+   "sev": "low",
+   "prov": "čl. 6 st. 5",
+   "one_line": "A definition in the inspection-supervision rules refers to paragraph 1 for a term that actually appears in paragraph 4 of the same article.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S32-05",
+   "bylaw": "2013/103/2321",
+   "sev": "low",
+   "prov": "čl. 46 al. 5",
+   "one_line": "The rulebook still requires control-body vets to meet an article of an EU regulation repealed in 2019; the replacement rules are easy to find, so this is a stale reference.",
+   "raw_match": "G02-03",
+   "raw_match_verdict": null,
+   "raw_match_sev": "low"
+  },
+  {
+   "ref": "S33-11",
+   "bylaw": "2008/148/4071",
+   "sev": "low",
+   "prov": "čl. 16 t. 2 and čl. 17 t. 2",
+   "one_line": "The youth traffic-unit uniform rules point to Article 4 for the sleeve badge, but the badge is described in Article 15; Article 4 is about where the units work.",
+   "raw_match": null,
+   "raw_match_verdict": null,
+   "raw_match_sev": null
+  },
+  {
+   "ref": "S33-12",
+   "bylaw": "2008/148/4071",
+   "sev": "low",
+   "prov": "čl. 19 st. 1",
+   "one_line": "The rule on the yellow reflective vests points to the wrong articles (a membership rule and a belt) for which vests it covers, a leftover from the 2004 rulebook's numbering.",
+   "raw_match": "G06-02",
+   "raw_match_verdict": null,
+   "raw_match_sev": "low"
+  }
+ ],
+ "new_bylaws_confirmed": {
+  "high": 33,
+  "medium": 13
+ },
+ "new_bylaws_with_finding": 23,
+ "raw_counts": {
+  "medium/pitanje": 65,
+  "medium/argument": 64,
+  "low/pitanje": 59,
+  "high/argument": 40,
+  "low/sigurno": 20,
+  "low/argument": 9,
+  "medium/sigurno": 2,
+  "high/sigurno": 2,
+  "high/pitanje": 1
+ },
+ "adjudicated": {
+  "CONFIRMED": 260,
+  "REJECTED": 307,
+  "UNSURE": 28
+ },
+ "cost": {
+  "old_review": {
+   "agents": 36,
+   "total": 660745308,
+   "output": 3988123,
+   "req:claude-opus-5-5": 3550,
+   "req:<synthetic>": 9
+  },
+  "old_adjudication": {
+   "agents": 42,
+   "total": 409574695,
+   "output": 2984535,
+   "req:claude-opus-5-5": 2548,
+   "req:<synthetic>": 9
+  },
+  "new_review": {
+   "agents": 15,
+   "total": 92597835,
+   "output": 675227,
+   "req:claude-sonnet-5-5": 622
+  },
+  "new_adjudication": {
+   "agents": 15,
+   "total": 200743221,
+   "output": 1441024,
+   "req:claude-opus-5-5": 1157
+  }
+ },
+ "per_bylaw": {
+  "new_review": 1234638,
+  "new_adjudication": 2676576,
+  "old_review": 3670807,
+  "old_adjudication": 2275415
+ },
+ "batches": [
+  "G01",
+  "G02",
+  "G03",
+  "G04",
+  "G05",
+  "G06",
+  "G07",
+  "G08",
+  "G09",
+  "G10",
+  "G11",
+  "G12",
+  "G13",
+  "G14",
+  "G15"
+ ]
+}

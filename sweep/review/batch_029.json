@@ -1,0 +1,1329 @@
+[
+ {
+  "cid": "C2914cf64",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o elektroničkim medijima",
+  "slug": "elektronickim-medijima-2021",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2022/114/1727 čl. 2",
+  "from": "2022-10-11",
+  "instruction": "U članku 98. stavku 1. riječi: »od 100.000,00 do 1.000.000,00 kuna« zamjenjuju se riječima: »od 13.270,00 do 132.720,00 eura«.",
+  "status": "failed",
+  "why": "target not found in čl. 98 [('st', '1')]: od 100.000,00 do 1.000.000,00 kuna",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "98",
+   "st1"
+  ],
+  "law_sources": [
+   "2021/111/1942",
+   "2022/114/1727"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2022-10-11",
+    "nn": "2022/114/1727",
+    "status": "failed",
+    "text": "U članku 98. stavku 1. riječi: »od 100.000,00 do 1.000.000,00 kuna« zamjenjuju se riječima: »od 13.270,00 do 132.720,00 eura«."
+   },
+   {
+    "eff": "2022-10-11",
+    "nn": "2022/114/1727",
+    "status": "applied",
+    "text": "U stavku 2. riječi: »od 10.000,00 do 50.000,00 kuna« zamjenjuju se riječima: »od 1320,00 do 6630,00 eura«."
+   },
+   {
+    "eff": "2022-10-11",
+    "nn": "2022/114/1727",
+    "status": "applied",
+    "text": "U stavku 3. riječi: »od 20.000,00 do 100.000,00 kuna« zamjenjuju se riječima: »od 2650,00 do 13.270,00 eura«."
+   },
+   {
+    "eff": "2022-10-11",
+    "nn": "2022/114/1727",
+    "status": "applied",
+    "text": "U stavku 4. riječi: »od 10.000,00 do 50.000,00 kuna« zamjenjuju se riječima: »od 1320,00 do 6630,00 eura«."
+   }
+  ],
+  "article_before": [
+   "(1) Novčanom kaznom u iznosu od 100.000,00 do 1,000.000,00 kuna kaznit će se za prekršaj pravna osoba koja:",
+   "1. obavlja djelatnost pružanja audio ili audiovizualnih medijskih usluga odnosno pružanja usluga elektroničkih publikacija, a nije kao pružatelj medijskih usluga odnosno pružatelj elektroničkih publikacija upisana u sudski ili drugi propisani registar (članak 6.)",
+   "2. programe i audiovizualne medijske usluge prenosi uz skraćivanje i/ili mijenjanje, kao i s prekrivanjem nadodanim elementima iz komercijalnih razloga, bez izričite suglasnosti pružatelja medijskih usluga (članak 8.)",
+   "3. obavlja djelatnost pružanja medijskih usluga, a za trajanja velikih prirodnih nepogoda ili velikih nesreća, katastrofa ili epidemija zaraznih bolesti prema posebnom zakonu ne objavi ili odbije objaviti bez naknade proglase i/ili službena priopćenja nadležnih državnih tijela sukladno naredbi ministra (članak 20. stavak 1.)",
+   "4. objavi audiovizualnu komercijalnu komunikaciju koja nije odmah prepoznatljiva kao takva (članak 21. stavak 1.)",
+   "5. objavi prikrivenu audiovizualnu komercijalnu komunikaciju (članak 21. stavak 2.)",
+   "6. objavi audiovizualnu komercijalnu komunikaciju koja koristi podsvjesne tehnike (članak 21. stavak 3.)",
+   "7. objavi audiovizualnu komercijalnu komunikaciju koja dovodi u pitanje poštivanje ljudskog dostojanstva (članak 21. stavak 4. podstavak 1.)",
+   "8. objavi audiovizualnu komercijalnu komunikaciju koja uključuje ili promiče bilo kakvu diskriminaciju na temelju rase ili etničke pripadnosti ili boje kože, spola, jezika, vjere, političkog ili drugog uvjerenja, nacionalnosti ili socijalnog podrijetla, imovnog stanja, članstva u sindikatu, obrazovanja, društvenog položaja, bračnog ili obiteljskog statusa, dobi, zdravstvenog stanja, invaliditeta, genetskog nasljeđa, rodnog identiteta, izražavanja ili spolne orijentacije (članak 21. stavak 4. podstavak 2.)",
+   "9. objavi audiovizualnu komercijalnu komunikaciju koja potiče ponašanje koje je štetno za zdravlje ili sigurnost (članak 21. stavak 4. podstavak 3.)",
+   "10. objavi audiovizualnu komercijalnu komunikaciju koja potiče ponašanje koje uvelike šteti zaštiti okoliša (članak 21. stavak 4. podstavak 4.)",
+   "11. objavi audiovizualnu komercijalnu komunikaciju koja promiče cigarete i druge duhanske proizvode, kao i elektroničke cigarete i spremnike za njihovo ponovno punjenje (članak 21. stavak 5.)",
+   "12. objavi audiovizualnu komercijalnu komunikaciju koja promiče alkoholna pića, a koja je posebno usmjerena na maloljetnike i potiče na neumjerenu konzumaciju takvih pića (članak 21. stavak 6.)",
+   "13. objavi audiovizualnu komercijalnu komunikaciju koja promiče lijekove i liječenje koji su dostupni samo na liječnički recept (članak 21. stavak 7.)",
+   "14. objavi audiovizualnu komercijalnu komunikaciju koja će prouzročiti fizičku, psihičku ili moralnu štetu maloljetnicima (članak 21. stavak 8. podstavak 1.)",
+   "15. objavi audiovizualnu komercijalnu komunikaciju koja izravno potiče maloljetnike na kupnju ili unajmljivanje proizvoda ili usluge, iskorištavajući njihovo neiskustvo ili lakovjernost (članak 21. stavak 8. podstavak 2.)",
+   "16. objavi audiovizualnu komercijalnu komunikaciju koja iskorištava posebno povjerenje koje maloljetnici imaju u roditelje, učitelje ili druge osobe (članak 21. stavak 8. podstavak 4.)",
+   "17. objavi audiovizualnu komercijalnu komunikaciju koja neopravdano pokazuje maloljetnike u opasnim prilikama (članak 21. stavak 8. podstavak 5.)",
+   "18. objavi audiovizualnu komercijalnu komunikaciju koja promiče alkoholna pića u audiovizualnim medijskim uslugama na zahtjev, a ne ispunjava propisane kriterije (članak 21. stavak 9.)",
+   "19. objavi audiovizualne medijske usluge i programe koji su pod pokroviteljstvom gospodarskog subjekta čija je glavna djelatnost proizvodnja ili prodaja cigareta i drugih duhanskih proizvoda, kao i elektroničkih cigareta i spremnika za ponovno punjenje (članak 22. stavak 2.)",
+   "20. objavi audiovizualne medijske usluge koje promiču određene lijekove ili liječenja dostupnih isključivo na liječnički recept (članak 22. stavka 3.)",
+   "21. objavi vijesti i program o tekućim događanjima koji ima pokrovitelja (članak 22. stavak 4.)",
+   "22. objavi znak tvrtke ili žig pokrovitelja tijekom dječjih, dokumentarnih i vjerskih programa (članak 22. stavak 5.)",
+   "23. objavi plasman proizvoda u vijestima i programima o tekućim događanjima, programima o potrošačkim pitanjima, vjerskom programu i dječjem programu (članak 23. stavak 1.)",
+   "24. objavi audiovizualni program koji sadrži plasman proizvoda koji na njihov sadržaj i organizaciju u okviru rasporeda, u slučaju televizijskog emitiranja, ili u okviru kataloga, u slučaju audiovizualnih medijskih usluga na zahtjev, utječe na način kojim se utječe na odgovornost i uredničku neovisnost pružatelja medijskih usluga (članak 23. stavak 2. podstavak 1.)",
+   "25. objavi audiovizualni program koji sadrži plasman proizvoda, a koji izravno potiče na kupnju ili najam robe ili usluga, osobito posebnim promotivnim upućivanjem na tu robu ili usluge (članak 23. stavak 2. podstavak 2.)",
+   "26. objavi audiovizualni program koji sadrži plasman proizvoda te neprilično ističe dotični proizvod (članak 23. stavak 2. podstavak 3.)",
+   "27. objavi audiovizualni program koji sadrži plasman proizvoda, a gledatelj nije jasno obavješten o postojanju plasmana proizvoda na najavnoj i/li odjavnoj špici te kada se audiovizualni program nastavi nakon stanke za oglašavanje (članak 23. stavak 2. podstavak 4.)",
+   "28. objavi audiovizualni program koji sadrži plasman proizvoda cigareta i drugih duhanskih proizvoda, kao i elektroničkih cigareta i spremnika za njihovo ponovno punjenje ili plasman proizvoda gospodarskog subjekta čija je glavna djelatnost proizvodnja cigareta i drugih duhanskih proizvoda, kao i elektroničkih cigareta i spremnika za njihovo ponovno punjenje (članak 23. stavak 4. podstavak 1.)",
+   "29. objavi audiovizualni program koji sadrži plasman proizvoda posebnih lijekova ili liječenja dostupnih samo na liječnički recept (članak 23. stavak 4. podstavak 2.)",
+   "30. objavi u audiovizualnim medijskim uslugama i/ili radijskom programu te sadržajima elektroničkih publikacija sadržaj koji potiče građane, a posebice djecu i mladež, na uporabu duhanskih proizvoda, alkohola ili droga (članak 24. stavak 1. podstavak 3.)",
+   "31. objavi u audiovizualnim medijskim uslugama i/ili radijskom programu te sadržajima elektroničkih publikacija sadržaj koji može ozbiljno naštetiti fizičkom, mentalnom ili moralnom razvoju maloljetnika, posebno onaj koji uključuje bezrazložno nasilje (članak 24. stavak 2.)",
+   "32. objavi u audiovizualnim medijskim uslugama i/ili radijskom programu sadržaje za koje je vjerojatno da bi mogli naštetiti fizičkom, mentalnom ili moralnom razvoju maloljetnika, a pri tome pružatelj medijske usluge nije osigurao, odabirom vremena emitiranja, alatima za provjeru dobi ili bilo kojom tehničkom mjerom, da ih maloljetnici u području prijenosa neće, obično, čuti ili gledati (članak 24. stavak 3.)",
+   "33. ne dostavi najkasnije do 10. svibnja tekuće godine putem informacijskog sustava pružatelja medijskih usluga na mrežnim stranicama Agencije izvješće o ostvarenim prihodima za prethodnu godinu (članak 25. stavak 1.)",
+   "34. obavlja djelatnost pružanja audio i/ili audiovizualnih medijskih usluga na zahtjev bez dopuštenja (članak 26. stavak 1.)",
+   "35. prenese dopuštenja za obavljanje djelatnosti pružanja audio i/ili audiovizualnih medijskih usluga na zahtjev na drugu osobu (članak 26. stavak 7.)",
+   "36. ne postigne opseg udjela europskih audiovizualnih djela (članak 27. stavak 1.)",
+   "37. ne dostavi izvješće o udjelima europskih audiovizualnih djela najkasnije do 31. siječnja (članak 27. stavak 5.)",
+   "38. obavlja djelatnost pružanja medijskih usluga televizije i/ili rada bez ugovora o koncesiji za obavljanje djelatnosti (članak 29. stavak 1.)",
+   "39. obavlja djelatnost pružanja audio ili audiovizualnih medijskih usluga, a ne ispunjava posebne tehničke, prostorne, financijske i kadrovske uvjete (članak 29. stavak 2.)",
+   "40. promijeni programsku osnovu za više od 10 % njezina sadržaja na temelju kojeg je dana koncesija bez suglasnosti Vijeća (članak 30. stavak 8.)",
+   "41. objavi oglašavanje i teletrgovinu koji nisu lako prepoznatljivi i ne razlikuju se od uredničkog sadržaja (članak 33. stavak 1.)",
+   "42. objavi, kao iznimku, pojedinačni kratki televizijski oglas i kratki oglas za teletrgovinu u programima koji nisu sportski (članak 33. stavak 2.)",
+   "43. obavi usporedno oglašavanje suprotno pretpostavkama propisanim zakonom kojim se uređuju pitanja nedopuštenog oglašavanja (članak 33. stavak 3.)",
+   "44. u oglašavanju i teletrgovini namijenjenim maloljetnicima ili koja koristi maloljetnike objavi ono što bi moglo nauditi njihovim interesima te prouzroči moralnu ili fizičku štetu maloljetnicima (članak 34. stavak 1.)",
+   "45. objavi oglas u kojem se žene i muškarci prikazuju na uvredljiv ili ponižavajući način s obzirom na spol ili spolnu orijentaciju (članak 34. stavak 2.)",
+   "46. objavi oglas političkih stranaka, koalicija i nezavisnih zastupnika u Hrvatskome saboru te članova predstavničkih tijela jedinica lokalne i područne (regionalne) samouprave izabranih s liste grupe birača mimo vremena izborne promidžbe sukladno posebnom zakonu (članak 34. stavak 3.)",
+   "47. objavi teletrgovinu lijekova i liječenja (članak 35. stavak 3.)",
+   "48. oglašava i objavi teletrgovinu alkohola i alkoholnih pića, osim ako posebnim propisima nije drukčije propisano (članak 35. stavak 4.)",
+   "49. objavi oglašavanje i teletrgovinu alkohola i alkoholnih pića koje je usmjereno na maloljetnike ili prikazuje maloljetnike koji konzumiraju takva pića (članak 35. stavak 5. podstavak 1.)",
+   "50. objavi oglašavanje i teletrgovinu alkohola i alkoholnih pića koje povezuje konzumiranje alkohola s poboljšanim fizičkim stanjem ili vožnjom (članak 35. stavak 5. podstavak 2.)",
+   "51. objavi oglašavanje i teletrgovinu alkohola i alkoholnih pića koje ostvaruje dojam da potrošnja alkohola pridonosi društvenom ili seksualnom uspjehu (članak 35. stavak 5. podstavak 3.)",
+   "52. objavi oglašavanje i teletrgovinu alkohola i alkoholnih pića s tvrdnjom da alkohol ima ljekovita svojstva ili da je stimulans, sedativ ili sredstvo za rješavanje osobnih problema (članak 35. stavak 5. podstavak 4.)",
+   "53. objavi oglašavanje i teletrgovinu alkohola i alkoholnih pića koje potiče neumjerenu potrošnju alkohola ili prikazuje apstinenciju ili umjerenost u negativnom smislu (članak 35. stavak 5. podstavak 5.)",
+   "54. objavi oglašavanje i teletrgovinu alkohola i alkoholnih pića i stavlja naglasak na visok sadržaj alkohola kao pozitivno svojstvo pića (članak 35. stavak 5. podstavak 6.)",
+   "55. emitira kratke televizijske oglase i kratke oglase za teletrgovinu u razdoblju između 6 i 18 sati te u razdoblju između 18 i 24 sata u trajanju većem od 20 % tog razdoblja (članak 36. stavak 1.)",
+   "56. umetne oglašavanje i teletrgovinu u vrijeme audiovizualnog programa i pri tome ne uzme u obzir prirodne stanke u programu, kao i trajanje i značaj programa te ošteti integritet programa i prava nositelja prava (članak 36. stavak 4.)",
+   "57. emitira oglašavanje i/ili teletrgovinu više od jednom u svakom predviđenom razdoblju od najmanje 30 minuta prilikom prijenosa filmova snimljenih za televiziju, kinematografskih djela i vijesti (članak 36. stavak 5.)",
+   "58. emitira oglašavanje i teletrgovnu u prijenosu vjerskih službi (članak 36. stavak 6.)",
+   "59. emitira kratke televizijske oglase u programu za djecu koji su kraći od 30 minuta ili prekine oglašavanjem program za djecu više od jednom za svako predviđeno razdoblje od najmanje 30 minuta (članak 36. stavak 7.)",
+   "60. emitira teletrgovinu tijekom cijelog trajanja programa za djecu ili deset minuta prije početka i poslije završetka dječjeg programa (članak 36. stavak 8.)",
+   "61. emitira izloge namijenjene teletrgovini u trajanju kraćem od 15 minuta (članak 40. stavak 1.)",
+   "62. objavi programe pod pokroviteljstvom političke stranke, nezavisnih zastupnika u Hrvatskome saboru i članova predstavničkih tijela jedinica lokalne i područne (regionalne) samouprave izabranih s liste grupe birača i koalicija mimo izborne promidžbe sukladno posebnom zakonu (članak 41.)",
+   "63. ne izvrši obvezu objavljivanja radijskog programa od najmanje 18 sati dnevno ili šest sati radijskog programa dnevno (članak 42. stavak 3.)",
+   "64. ne izvrši obvezu objavljivanja audiovizualnog programa od najmanje 12 sati dnevno ili šest sati audiovizualnog programa dnevno (članak 42. stavak 4.)",
+   "65. ne izvrši obvezu objavljivanja najmanje 4 % ukupnog tjednog audiovizualnog i/ili radijskog programa posvećenog priopćavanju vijesti i obavijesti na području koncesije (članak 42. stavak 5.)",
+   "66. ne izvrši obvezu objavljivanja najmanje 5 % ukupnog tjednog audiovizualnog i/ili radijskog programa posvećenog priopćavanju vijesti i obavijesti na području koncesije (članak 42. stavak 6.)",
+   "67. ne izvrši obvezu objavljivanja najmanje 6 % ukupnog tjednog audiovizualnog i/ili radijskog programa posvećenog priopćavanju vijesti i obavijesti na području koncesije (članak 42. stavak 7.)",
+   "68. ne izvrši obvezu objavljivanja najmanje 7 % ukupnog tjednog audiovizualnog i/ili radijskog programa posvećenog priopćavanju vijesti i obavijesti na području koncesije (članak 42. stavak 8.)",
+   "69. ne izvrši obvezu dnevnog objavljivanja informativnog programa u trajanju od najmanje 30 minuta (članak 42. stavak 9.)",
+   "70. ne izvrši obvezu dnevnog objavljivanja jedne informativne emisije u trajanju od najmanje 15 minuta (članak 42. stavak 10.)",
+   "71. ne izvrši obvezu o propisanom minimalnom udjelu vlastite proizvodnje u razdoblju od 15. lipnja do 15. rujna i od 15. prosinca do 15. siječnja (članak 44. stavak 1.)",
+   "72. ne izvrši obvezu o propisanom minimalnom udjelu vlastite proizvodnje u razdoblju od 16. rujna do 14. prosinca i od 16. siječnja do 14. lipnja (članak 44. stavak 2.)",
+   "73. ne izvrši obvezu o propisanom udjelu vlastite proizvodnje od najmanje 30 % tjednog vremena objavljivanja svakog radijskog programa nakladnika radija (članak 44. stavak 3.)",
+   "74. ne izvrši obvezu o propisanom minimalnom udjelu hrvatske glazbe (članak 45. stavak 1.)",
+   "75. ne postigne opseg udjela europskih djela od 50 % godišnjeg vremena objavljivanja, a od čega su polovina hrvatska audiovizualna djela (članak 48. stavak 1.)",
+   "76. ne dostavi Vijeću izvješće o godišnjem udjelu europskih djela do 31. siječnja na obrascima koje je utvrdilo Vijeće (članak 48. stavak 4.)",
+   "77. ne postigne najmanji početni udio europskih djela od 20 % ili ne poveća udio tih djela u odnosu na prošlu godinu sukladno kriterijima i načinima utvrđenim pravilnikom (članak 48. stavak 8.)",
+   "78. ne postigne udio europskih djela neovisnih proizvođača u godišnjem vremenu objavljivanja (članak 50. stavak 1.)",
+   "79. ne poveća udio europskih djela neovisnih proizvođača (članak 50. stavak 2.)",
+   "80. ne postigne udio europskih djela neovisnih proizvođača proizvedenih u posljednjih pet godina (članak 50. stavak 3.)",
+   "81. ne dostavi Vijeću izvješće i dokaze o udjelu europskih djela neovisnih proizvođača u godišnjem audiovizualnom programu (članak 50. stavak 5.)",
+   "82. ne postigne udio hrvatskih neovisnih proizvođača u godišnjem audiovizualnom programu (članak 51. stavak 1.)",
+   "83. ne dostavi Vijeću izvješće i dokaze o udjelu hrvatskih neovisnih proizvođača u godišnjem audiovizualnom programu (članak 51. stavak 4.)",
+   "84. kratke isječke o događajima od velikog interesa za javnost ne koristi isključivo za programe općih vijesti ili ako ih u audiovizualnim medijskih uslugama na zahtjev koristi isti pružatelj medijske usluge bez vremenske odgode (članak 52. stavak 4.)",
+   "85. kao naknadu za prijenos događaja od velikog interesa za javnost od drugog nakladnika televizije i/ili radija traži plaćanje ne samo stvarno nastalih troškova (članak 52. stavak 6.)",
+   "86. pravo na kratku informaciju izvrši na način da prekida tijek događaja (članak 52. stavak 7.)",
+   "87. kao nakladnik televizije i/ili radija koji je iskoristio pravo na kratku informaciju ne omogući jednokratno korištenje snimke drugom nakladniku televizije i/li radija koji događaj nije mogao snimiti (članak 52. stavak 10.)",
+   "88. na temelju dobivenih isključivih prava emitira događaje za koje se smatra da su od velike važnosti za društvo na način kojim bi znatnom dijelu javnosti u Republici Hrvatskoj uskratio mogućnost praćenja takvih događaja putem izravnog prijenosa ili odgođenog prijenosa na televiziji slobodnog pristupa (članak 53. stavak 1.)",
+   "89. koristi isključiva prava koja su kupili na način da znatnom dijelu javnosti u drugoj državi članici Europske unije ili državi potpisnici međunarodnog ugovora koji obvezuje Republiku Hrvatsku uskrati mogućnost praćenja događaja koji su od velike važnosti za društvo sukladno njezinu nacionalnom zakonodavstvu (članak 53. stavak 4.)",
+   "90. se poveže u audiovizualnu i/ili radijsku programsku mrežu bez prethodne suglasnosti Vijeća i ne ispunjava uvjete (članak 54. stavak 1.)",
+   "91. objavi promidžbene poruke u trajanju duljem od tri minute u jednom satu (članak 55. stavak 7.)",
+   "92. ne izvrši obvezu dostave podataka o imateljima dionica i udjela nakon upozorenja Vijeća (članak 61. stavak 1.)",
+   "93. ne dostavi ovjerene preslike isprava o stjecanju dionica ili udjela u pružatelju medijskih usluga nakon upozorenja Vijeća (članak 61. stavak 2.)",
+   "94. ne objavi u »Narodnim novinama« svaku promjenu podataka vezanu za vlasničku strukturu (članak 61. stavak 4.)",
+   "95. ne izvrši obvezu prijave promjene vlasništva (članak 63. stavak 1.)",
+   "96. ima koncesiju na državnoj razini i ima udio u drugom nakladniku iste razine ili nižim razinama s više od 25 % i obrnuto (članak 64. stavak 1. podstavak 1.)",
+   "97. ima koncesiju na državnoj razini i ima udio u kapitalu nakladnika koji izdaje dnevne novine« koje se tiskaju u više od 3000 primjeraka s udjelom većim od 10 % i obrnuto (članak 64. stavak 1. podstavak 2.)",
+   "98. ima koncesiju na državnoj razini i istodobno izdaje dnevne novine« koje se tiskaju u nakladi većoj od 3000 primjeraka (članak 64. stavak 1. podstavak 3.)",
+   "99. ima koncesiju na regionalnoj ili lokalnoj razini i ima udio u drugom nakladniku na istom području odnosno području više ili niže razine s više od 30 % i obrnuto (članak 64. stavak 1. podstavak 4.)",
+   "100. ima koncesiju i ima udio u pravnoj osobi čija je djelatnost prikupljanje, oblikovanje i posredovanje oglasa s više od 10 % i obrnuto (članak 64. stavak 1. podstavak 5.)",
+   "101. prenese koncesiju za obavljanje djelatnosti pružanja medijskih usluga televizije i radija na drugu fizičku ili pravnu osobu (članak 87. stavak 5.)",
+   "102. obavlja satelitski, internetski, kabelski ili drugi oblik prijenosa audiovizualnog i/ili radijskog programa bez dopuštenja (članak 92. stavak 1.)",
+   "103. prenese dopuštenje na drugu osobu (članak 92. stavak 7.).",
+   "(2) Za prekršaj iz stavka 1. ovoga članka kaznit će se i odgovorna osoba u pravnoj osobi novčanom kaznom u iznosu od 10.000,00 do 50.000,00 kuna.",
+   "(3) Ako prekršaj iz stavka 1. ovoga članka počini fizička osoba obrtnik, kaznit će se novčanom kaznom u iznosu od 20.000,00 do 100.000,00 kuna.",
+   "(4) Ako prekršaj iz stavka 1. točke 1. ovoga članka počini fizička osoba, kaznit će se novčanom kaznom u iznosu od 10.000,00 do 50.000,00 kuna."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C26f23262",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o Hrvatskoj agenciji za nadzor financijskih usluga",
+  "slug": "hrvatskoj-agenciji-za-nadzor-financijskih-usluga-2005",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2012/12/333 čl. 2",
+  "from": "2012-01-26",
+  "instruction": "U stavku 3. u drugoj rečenici riječi: »u 'Narodnim novinama'« zamjenjuju se riječima: »na internetskoj stranici Agencije«.",
+  "status": "failed",
+  "why": "target not found in čl. 8 [('st', '3')]: u 'Narodnim novinama'",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "8",
+   "st3"
+  ],
+  "law_sources": [
+   "2005/140/2639",
+   "2011/154/3210",
+   "2012/12/333"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2012-01-26",
+    "nn": "2012/12/333",
+    "status": "applied",
+    "text": "U članku 8. stavku 1. iza riječi: »nadležnosti Agencije« dodaju se riječi: »iz članka 15. ovoga Zakona«."
+   },
+   {
+    "eff": "2012-01-26",
+    "nn": "2012/12/333",
+    "status": "failed",
+    "text": "U stavku 3. u drugoj rečenici riječi: »u 'Narodnim novinama'« zamjenjuju se riječima: »na internetskoj stranici Agencije«."
+   }
+  ],
+  "article_before": [
+   "(1) Sve odluke iz djelokruga i nadležnosti Agencije, Uprava donosi na sjednicama većinom od najmanje tri glasa s tim da predsjednik ili član Uprave Agencije ne mogu biti suzdržani od glasovanja.",
+   "(2) Tri člana Uprave Agencije čine kvorum potreban za donošenje odluka, a svakoj sjednici Uprave Agencije obvezno mora prisustvovati predsjednik ili u njegovoj odsutnosti zamjenik.",
+   "(3) Opći akti Agencije prije stupanja na snagu objavljuju se u »Narodnim novinama«. Svi pojedinačni akti Agencije kojima se odlučuje o nečijim pravima ili obvezama, objavljuju se nakon njihove konačnosti u »Narodnim novinama«.",
+   "(4) Ako Agencija ocijeni da objava pojedinačnog akta ne bi bitno utjecala na interese korisnika financijskih usluga, takav se akt ne mora objaviti ili se može objaviti samo njegova izrijeka."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C6b8049d8",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o javnom bilježništvu",
+  "slug": "javnom-biljeznistvu-1993",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2007/16/652 čl. 41",
+  "from": "2007-02-17",
+  "instruction": "U članku 82. stavku 1. riječi: »70. do 81.« zamjenjuje se riječima: »59. i 74. do 81.«, a riječi: »(članak 74. stavak 6., članak 75. stavak 2., članak 76. stavak 3.)« brišu se.",
+  "status": "failed",
+  "why": "target not found in čl. 82 [('st', '1')]: (članak 74. stavak 6., članak 75. stavak 2., članak 76. stavak 3.)",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "82",
+   "st1"
+  ],
+  "law_sources": [
+   "1993/78/1599",
+   "1994/29/513",
+   "2007/16/652",
+   "2009/75/1787",
+   "2016/120/2613",
+   "2022/57/807"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2007-02-17",
+    "nn": "2007/16/652",
+    "status": "failed",
+    "text": "U članku 82. stavku 1. riječi: »70. do 81.« zamjenjuje se riječima: »59. i 74. do 81.«, a riječi: »(članak 74. stavak 6., članak 75. stavak 2., članak 76. stavak 3.)« brišu se."
+   }
+  ],
+  "article_before": [
+   "(1) O službenim radnjama po odredbama članka 70. do 81. ovoga Zaknna neće se, u pravilu, napisati posebni zapisnici, već će se o tome te o izdanim ovjerama i potvrdama voditi poseban upisnik o ovjerama i potvrdama (članak 74 stavak 6., članak 75. stavak 2., članak 76. stavak 3.). Sudionici i svjedoci moraju potpisati ono što je uneseno u upisnik.",
+   "(2) Ako je to potrebno, može se o službenim radnjama iz stavka 1. ovoga Zakona napisati i poseban zapisnik koji će potpisati sudionici i svjedoci, što će se naznačiti u upisniku."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C0ffb0d77",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o javnom bilježništvu",
+  "slug": "javnom-biljeznistvu-1993",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2007/16/652 čl. 50",
+  "from": "2007-02-17",
+  "instruction": "U članku 108. stavku 3. riječi: »(članak 140.)« zamjenjuju se riječima: »(članak 141.)«.",
+  "status": "failed",
+  "why": "target not found in čl. 108 [('st', '3')]: (članak 140.)",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "108",
+   "st3"
+  ],
+  "law_sources": [
+   "1993/78/1599",
+   "1994/29/513",
+   "2007/16/652",
+   "2009/75/1787",
+   "2016/120/2613",
+   "2022/57/807"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2007-02-17",
+    "nn": "2007/16/652",
+    "status": "failed",
+    "text": "U članku 108. stavku 3. riječi: »(članak 140.)« zamjenjuju se riječima: »(članak 141.)«."
+   }
+  ],
+  "article_before": [
+   "(1) Nezadovoljna stranka ima pravo pritužbe predsjedniku suda na području kojega je sjedište javnog bilježnika zbog toga što javni bilježnik nije poduzeo traženu službenu radnju, ili zbog toga što je u sadržajnom i formalnom pogledu nije poduzeo u skladu sa zakonom ili zbog toga što odugovlači s njenim poduzimanjem.",
+   "(2) Predsjednik suda će rješenjem narediti javnom bilježniku da poduzme traženu službenu radnju. Žalba protiv rješenja ne odgađa njegovo izvršenje. Izvršenje se provodi po službenoj dužnosti. Primjerak rješenja dostavit će se i Komori.",
+   "(3) Nezadovoljna stranka može zatražiti od Komore da prisili javnog bilježnika (članak 140) na vršenje njegovih dužnosti odnosno da naloži drugom javnom bilježniku da ih izvrši na trošak nemarnog javnog bilježnika.",
+   "5. Preuzimanje isprava, novca i vrijednosnih papira radi čuvanja i predaje"
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C24a23bb4",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o obrani",
+  "slug": "obrani-2013",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2018/30/606 čl. 3",
+  "from": "2018-04-07",
+  "instruction": "U članku 19. riječi: »,uključivanjem u Oružane snage,« brišu se.",
+  "status": "failed",
+  "why": "target not found in čl. 19 []: ,uključivanjem u Oružane snage,",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "19"
+  ],
+  "law_sources": [
+   "2013/73/1452",
+   "2015/75/1430",
+   "2016/27/785",
+   "2018/30/606",
+   "2019/70/1451",
+   "2025/136/2011"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2018-04-07",
+    "nn": "2018/30/606",
+    "status": "failed",
+    "text": "U članku 19. riječi: »,uključivanjem u Oružane snage,« brišu se."
+   }
+  ],
+  "article_before": [
+   "Vojna obveza dužnost je osposobljavanja, pripremanja i sudjelovanja u obrani na organiziran način, uključivanjem u Oružane snage, svih za to sposobnih državljana Republike Hrvatske."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "Cbb09a770",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o obveznim mirovinskim fondovima",
+  "slug": "obveznim-mirovinskim-fondovima-2014",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2018/64/1308 čl. 22",
+  "from": "2018-07-26",
+  "instruction": "U točki 2. riječi: »ili je izdavatelj javno međunarodno tijelo kojemu pripadaju jedna ili više država članica, odnosno kojemu pripada jedna ili više država članica OECD-a.« zamjenjuju se riječima: »ili javno međunarodno tijelo kojemu pripadaju jedna ili više država članica.«.",
+  "status": "failed",
+  "why": "target not found in čl. 125 [('to', '2')]: ili je izdavatelj javno međunarodno tijelo kojemu pripadaju jedna ili više država članica, odnosno kojemu pripada jedna ili više država članica OECD-a.",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "125",
+   "to2"
+  ],
+  "law_sources": [
+   "2014/19/361",
+   "2015/93/1791",
+   "2018/64/1308",
+   "2018/115/2237",
+   "2020/58/1161",
+   "2023/156/2392"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "U članku 125. ispred riječi: »Imovina« dodaje se oznaka stavka koja glasi: »(1)«."
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "U točki 1. iza riječi: »OECD-a« dodaju se riječi: »odnosno javno međunarodno tijelo kojemu pripada većina država članica.«."
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "failed",
+    "text": "U točki 2. riječi: »ili je izdavatelj javno međunarodno tijelo kojemu pripadaju jedna ili više država članica, odnosno kojemu pripada jedna ili više država članica OECD-a.« zamjenjuju se riječima: »ili javno međunarodno "
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "failed",
+    "text": "U točki 7. riječi: »koji su odobrenje za rad dobili u Republici Hrvatskoj, drugoj državi članici ili odgovarajućih fondova koji su odobrenje za rad dobili u državi članici OECD-a pod uvjetom da su provođenje nadzora nad "
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "Točka 10. mijenja se i glasi: »10. novca na računima«."
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "U stavku 2. točki 2. riječi: »ako zadovoljavaju sljedeće uvjete« zamjenjuju se riječju: »ako:«."
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "U podtočki a) iza riječi: »tržište« stavlja se zarez i dodaju se riječi: »a uvrštenje će se izvršiti u roku od jedne godine od dana izdanja ili«."
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "Podtočka b) mijenja se i glasi:"
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "Iza stavka 2. dodaje se novi stavak 3. i stavak 4. koji glase:"
+   },
+   {
+    "eff": "2018-07-26",
+    "nn": "2018/64/1308",
+    "status": "applied",
+    "text": "U dosadašnjem stavku 3., koji postaje stavak 5., iza riječi: »zadovoljavati« riječ: »drugi« briše se, a iza riječi: »mora zadovoljavati« riječ: »druga« briše se."
+   }
+  ],
+  "article_before": [
+   "Imovina mirovinskog fonda može se sastojati isključivo od:",
+   "1. prenosivih dužničkih vrijednosnih papira i instrumenata tržišta novca čiji je izdavatelj Republika Hrvatska, druga država članica ili država članica Organizacije za gospodarsku suradnju i razvoj (u daljnjem tekstu: OECD) te Hrvatska narodna banka ili središnja banka druge države članice, odnosno države članice OECD-a",
+   "2. prenosivih dužničkih vrijednosnih papira i instrumenata tržišta novca za koje jamči Republika Hrvatska, druga država članica, država članica OECD-a, Hrvatska narodna banka, ili središnja banka druge države članice, odnosno države članice OECD-a, ili je izdavatelj javno međunarodno tijelo kojemu pripadaju jedna ili više država članica, odnosno kojemu pripada jedna ili više država članica OECD-a",
+   "3. prenosivih dužničkih vrijednosnih papira i instrumenata tržišta novca uvrštenih na uređeno tržište u smislu odredbi zakona koji uređuje tržište kapitala, čiji je izdavatelj jedinica lokalne i područne (regionalne) samouprave u Republici Hrvatskoj, drugoj državi članici ili državi članici OECD-a",
+   "4. prenosivih dužničkih vrijednosnih papira i instrumenata tržišta novca uvrštenih na uređeno tržište u smislu odredbi zakona koji uređuje tržište kapitala, čiji izdavatelj ima sjedište u Republici Hrvatskoj, drugoj državi članici ili državi članici OECD-a",
+   "5. prenosivih vlasničkih vrijednosnih papira uvrštenih na uređeno tržište u smislu odredbi zakona koji uređuje tržište kapitala, čiji je izdavatelj dioničko društvo sa sjedištem u Republici Hrvatskoj, drugoj državi članici ili državi članici OECD-a",
+   "6. udjela UCITS fondova koji su odobrenje za rad dobili u Republici Hrvatskoj ili drugoj državi članici ili odgovarajućih fondova koji su odobrenje za rad dobili u državi članici OECD-a, pod uvjetom da su provođenje nadzora nad tim fondovima i razina zaštite ulagatelja istovjetni onima propisanim zakonom koji uređuje osnivanje i rad otvorenih investicijskih fondova s javnom ponudom",
+   "7. udjela ili dionica u otvorenim alternativnim investicijskim fondovima, odnosno dionica ili poslovnih udjela u zatvorenim alternativnim investicijskim fondovima koji su odobrenje za rad dobili u Republici Hrvatskoj, drugoj državi članici ili odgovarajućih fondova koji su odobrenje za rad dobili u državi članici OECD-a, pod uvjetom da su provođenje nadzora nad tim fondovima i razina zaštite ulagatelja istovjetni onima propisanim zakonom koji uređuje osnivanje i upravljanje alternativnim investicijskim fondovima",
+   "8. depozita kod kreditnih institucija koji su povratni na zahtjev te koji dospijevaju za najviše 12 mjeseci, pod uvjetom da kreditna institucija ima registrirano sjedište u Republici Hrvatskoj ili drugoj državi članici ili državi članici OECD-a, pod uvjetom da su provođenje nadzora nad tom kreditnom institucijom i razina zaštite deponenata istovjetni onima propisanima zakonom koji uređuje poslovanje kreditnih institucija",
+   "9. izvedenih financijskih instrumenata kojima se trguje na uređenim tržištima u smislu odredbi zakona koji uređuje tržište kapitala ili izvedenih financijskih instrumenata kojima se trguje izvan uređenih tržišta (neuvrštene OTC izvedenice) pod sljedećim uvjetima:",
+   "a) temeljna imovina izvedenice sastoji se od financijskih instrumenata obuhvaćenih točkama 1. do 5. ovoga stavka, financijskih indeksa, kamatnih stopa, deviznih tečajeva ili valuta, u koje mirovinski fond može ulagati u skladu s odredbama ovoga Zakona i propisa donesenih na temelju ovoga Zakona",
+   "b) druge ugovorne strane u transakcijama s neuvrštenim (OTC) izvedenicama su institucije koje podliježu bonitetnom nadzoru te pripadaju kategorijama koje može dodatno propisati Agencija i",
+   "c) neuvrštene (OTC) izvedenice podliježu svakodnevnom pouzdanom i povjerljivom vrednovanju, te ih je u svakom trenutku moguće prodati, likvidirati ili zatvoriti prijebojnom transakcijom po njihovoj fer vrijednosti na zahtjev mirovinskog fonda",
+   "10. novca na transakcijskom računu za poslovne namjene mirovinskog fonda otvorenog kod depozitara te na drugim računima kada je to potrebno radi realizacije ulaganja",
+   "11. drugih vrsta imovine koja je proizašla iz imovine iz točaka 1. do 10. ovoga stavka.",
+   "(2) Imovina iz stavka 1. ovoga članka mora ispunjavati sljedeće uvjete:",
+   "1. izdavatelj, odnosno jamac iz stavka 1. točaka 1. i 2. ovoga članka mora imati kreditni rejting za dugoročni dug izdan u stranoj valuti najmanje jednak rejtingu koji ima Republika Hrvatska prema ocjeni najmanje dvije globalno priznate rejting agencije",
+   "2. iznimno od odredbi stavka 1. ovoga članka, prenosivi dužnički vrijednosni papiri i instrumenti tržišta novca iz stavka 1. točaka 3. i 4. ovoga članka te prenosivi vlasnički vrijednosni papiri iz stavka 1. točke 5. ovoga članka ne moraju biti uvršteni na uređeno tržište u trenutku njihova stjecanja ako zadovoljavaju sljedeće uvjete:",
+   "a) uvjeti izdanja uključuju obvezu da će izdavatelj podnijeti zahtjev za uvrštenje na uređeno tržište",
+   "b) uvrštenje će se izvršiti u roku od jedne godine od izdanja.",
+   "U protivnom će se vrijednosni papiri i instrumenti tržišta novca smatrati neuvrštenima.",
+   "(3) Agencija će pravilnikom odrediti dodatne uvjete koje mora zadovoljavati imovina iz ovoga članka, uvjete koje moraju zadovoljavati drugi računi iz stavka 1. točke 10. ovoga članka te uvjete koje mora zadovoljavati druga ugovorna strana u transakciji mirovinskog fonda."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "Cf53e49eb",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o odvjetništvu",
+  "slug": "odvjetnistvu-1994",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2008/117/3374 čl. 26",
+  "from": "2008-10-21",
+  "instruction": "U članku 80. stavku 1. riječi: »u protuvrijednosti domaće valute od 5000 do 15.000 DEM« zamjenjuju se riječima: »u iznosu od 35.000,00 do 350.000,00 kuna«.",
+  "status": "failed",
+  "why": "target not found in čl. 80 [('st', '1')]: u protuvrijednosti domaće valute od 5000 do 15.000 DEM",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "80",
+   "st1"
+  ],
+  "law_sources": [
+   "1994/9/157",
+   "2008/117/3374",
+   "2009/75/1786",
+   "2011/18/313",
+   "2021/126/2133",
+   "2025/98/1358",
+   "2026/59/730"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2008-10-21",
+    "nn": "2008/117/3374",
+    "status": "failed",
+    "text": "U članku 80. stavku 1. riječi: »u protuvrijednosti domaće valute od 5000 do 15.000 DEM« zamjenjuju se riječima: »u iznosu od 35.000,00 do 350.000,00 kuna«."
+   }
+  ],
+  "article_before": [
+   "Za pružanje pravne pomoći suprotno odredbama ovoga Zakona (članak 5. i članak 29.) kaznit će se za prekršaj pravna osoba novčanom kaznom u protuvrijednosti domaće valute od 5.000 do 15.000 DEM. Za prekršaj iz stavka 1. ovoga članka kaznit će se odgovorna osoba u pravnoj osobi novčanom kaznom u protuvrijednosti domaće valute od 500 do 2.500 DEM. Za prekršaj iz stavka ovoga članka počinjenog drugi put uz novčanu kaznu izreći će se pravnoj osobi mjera oduzimanja dozvole obavljanja djelatnosti u trajanju do šest mjeseci, a za prekršaj počinjen treći put uz novčanu kaznu izreći će se mjera trajnog oduzimanja dozvole za obavljanje djelatnosti."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C16d4506d",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o odvjetništvu",
+  "slug": "odvjetnistvu-1994",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2008/117/3374 čl. 27",
+  "from": "2008-10-21",
+  "instruction": "U članku 81. stavku 1. riječi: »protuvrijednosti domaće valute od 1000 do 5000 DEM« zamjenjuju se riječima: »iznosu od 8.000,00 do 50.000,00 kuna«.",
+  "status": "failed",
+  "why": "target not found in čl. 81 [('st', '1')]: protuvrijednosti domaće valute od 1000 do 5000 DEM",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "81",
+   "st1"
+  ],
+  "law_sources": [
+   "1994/9/157",
+   "2008/117/3374",
+   "2009/75/1786",
+   "2011/18/313",
+   "2021/126/2133",
+   "2025/98/1358",
+   "2026/59/730"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2008-10-21",
+    "nn": "2008/117/3374",
+    "status": "failed",
+    "text": "U članku 81. stavku 1. riječi: »protuvrijednosti domaće valute od 1000 do 5000 DEM« zamjenjuju se riječima: »iznosu od 8.000,00 do 50.000,00 kuna«."
+   }
+  ],
+  "article_before": [
+   "Za pružanje pravne pomoći suprotno odredbama ovoga Zakona kaznit će se za prekršaj fizička osoba novčanom kaznom u protuvrijednosti domaće valute od 1.000 do 5.000 DEM."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "Ce13629d9",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Ovršni zakon",
+  "slug": "ovrsni-zakon-2012",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2014/93/1877 čl. 79",
+  "from": "2014-09-01",
+  "instruction": "U članku 362. stavku 1. iza riječi: »Zakona« stavlja se točka, a riječi: »te prema članku 20. točki 6. Zakona o sudovima (»Narodne novine«, br. 150/05., 16/07., 113/08., 153/09., 116/10 i 130/11.).« brišu se.",
+  "status": "failed",
+  "why": "target not found in čl. 362 [('st', '1')]: te prema članku 20. točki 6. Zakona o sudovima (»Narodne novine«, br. 150/05., 16/07., 113/08., 153/09., 116/10 i 130/11.).",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "362",
+   "st1"
+  ],
+  "law_sources": [
+   "2012/112/2421",
+   "2014/93/1877",
+   "2017/73/1770",
+   "2020/131/2487",
+   "2022/114/1716"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2014-09-01",
+    "nn": "2014/93/1877",
+    "status": "failed",
+    "text": "U članku 362. stavku 1. iza riječi: »Zakona« stavlja se točka, a riječi: »te prema članku 20. točki 6. Zakona o sudovima (»Narodne novine«, br. 150/05., 16/07., 113/08., 153/09., 116/10 i 130/11.).« brišu se."
+   }
+  ],
+  "article_before": [
+   "(1) Za odlučivanje o prijedlogu za ovrhu na temelju europskoga ovršnog naloga, o pravnim lijekovima ovršenika protiv rješenja o ovrsi donesenog na temelju te isprave prema odredbi članka 21. Uredbe te o njegovim prijedlozima za odgodu, obustavu i ograničenje ovrhe prema odredbama članka 23. Uredbe stvarno je nadležan sud koji je za odlučivanje o tim prijedlozima, odnosno pravnim lijekovima nadležan prema odredbama članka 37. i 43. ovoga Zakona te prema članku 20. točki 6. Zakona o sudovima (»Narodne novine«, br. 150/05., 16/07., 113/08., 153/09., 116/10. i 130/11.).",
+   "(2) Mjesna nadležnost suda za donošenje odluka iz stavka 1. ovoga članka određuje se po odredbama ovoga Zakona o mjesnoj nadležnosti suda u ovršnom postupku.",
+   "(3) O prijedlozima, odnosno pravnim lijekovima iz stavka 1. ovoga članka sud odlučuje prema pravilima ovoga Zakona."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C9c2eb99b",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o postupanju s nezakonito izgrađenim zgradama",
+  "slug": "postupanju-s-nezakonito-izgradenim-zgradama-2012",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2026/48/583 čl. 19",
+  "from": "2026-05-16",
+  "instruction": "U članku 28. stavku 2. riječi: »1.500,00 kuna« zamjenjuju se riječima: »500,00 eura«.",
+  "status": "failed",
+  "why": "target not found in čl. 28 [('st', '2')]: 1.500,00 kuna",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "28",
+   "st2"
+  ],
+  "law_sources": [
+   "2012/86/1963",
+   "2013/143/3070",
+   "2017/65/1495",
+   "2019/14/280",
+   "2026/48/583"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2026-05-16",
+    "nn": "2026/48/583",
+    "status": "failed",
+    "text": "U članku 28. stavku 2. riječi: »1.500,00 kuna« zamjenjuju se riječima: »500,00 eura«."
+   }
+  ],
+  "article_before": [
+   "(1) Naknadu podnositelj zahtjeva, odnosno vlasnici zgrade plaćaju jednokratno u roku od 30 dana od dana izvršnosti rješenja o obračunu naknade ili obročno.",
+   "(2) Obročna otplata odobrava se rješenjem o obračunu naknade na zahtjev podnositelja zahtjeva, odnosno vlasnika zgrade ako je njezin iznos veći od 1.500, 00 kuna."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "Cebad8fcf",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o preuzimanju Zakona o obveznim odnosima",
+  "slug": "preuzimanju-zakona-o-obveznim-odnosima-1991",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 1991/73/1888 čl. 1",
+  "from": "1991-12-31",
+  "instruction": "U Zakonu o preuzimanju Zakona o obveznim odnosima (»Narodne novine«, br. 53/91) u članku 3., stavku 2., alineji 2. riječi: »te u Odjeljku 3. Stjecanje bez osnove: Odsjek 1.- Opće pravilo i članak 210.« brišu se.",
+  "status": "failed",
+  "why": "target not found in čl. 3 [('st', '2'), ('al', '2')]: te u Odjeljku 3. Stjecanje bez osnove: Odsjek 1.- Opće pravilo i članak 210.",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "3",
+   "st2",
+   "al2"
+  ],
+  "law_sources": [
+   "1991/53/1305",
+   "1991/73/1888"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "1991-12-31",
+    "nn": "1991/73/1888",
+    "status": "failed",
+    "text": "U Zakonu o preuzimanju Zakona o obveznim odnosima (»Narodne novine«, br. 53/91) u članku 3., stavku 2., alineji 2. riječi: »te u Odjeljku 3. Stjecanje bez osnove: Odsjek 1.- Opće pravilo i članak 210.« brišu se."
+   }
+  ],
+  "article_before": [
+   "Stavljaju se izvan snage slijedeće odredbe zakona iz članka 1. ovoga zakona:",
+   "U Dijelu prvom - Osnove obveznih odnosa (Opći dio),",
+   "- U Glavi I - Osnovna načela; članci 3. do 9., 13. stavak 2., 14. i 23.;",
+   "- U Glavi 11- Nastanak obveza, Odjeljku 1. - Ugovor",
+   "Odsjeku 4. - Nevažnost ugovora: točka III - Ugovori koji nisu u suglasnosti sa samoupravnim sporazumom i članci 118. do 120. te u Odjeljku 3. Stjecanje bez osnove: Odsjek 1.",
+   "- Opće pravilo i članak 210.;",
+   "- U Glavi XXVIII - Zalog, Odjeljku 1. - Opće odredbe: podnaslov \"Zalaganje stvari u društvenom vlasništvu\" i članak 967.;",
+   "Dio treći - Mjerodavno pravo u slučaju sukoba republičkih odnosno pokrajinskih zakona i članak 1099. do 1105. u cijelosti."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C94d06b8f",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o zadrugama",
+  "slug": "zadrugama-2011",
+  "notes": [
+   "target present up to spacing/punctuation"
+  ],
+  "where": "NN 2014/76/1415 čl. 3",
+  "from": "2014-07-02",
+  "instruction": "U članku 21. stavku 3. riječi: »,upravitelj zadruge te Hrvatski savez zadruga« zamjenjuju se riječima: »i upravitelj zadruge«.",
+  "status": "failed",
+  "why": "target not found in čl. 21 [('st', '3')]: ,upravitelj zadruge te Hrvatski savez zadruga",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "21",
+   "st3"
+  ],
+  "law_sources": [
+   "2011/34/764",
+   "2013/125/2679",
+   "2014/76/1415",
+   "2018/114/2213",
+   "2019/98/1963"
+  ],
+  "target_in_published_acts": [],
+  "article_change_log": [
+   {
+    "eff": "2014-07-02",
+    "nn": "2014/76/1415",
+    "status": "failed",
+    "text": "U članku 21. stavku 3. riječi: »,upravitelj zadruge te Hrvatski savez zadruga« zamjenjuju se riječima: »i upravitelj zadruge«."
+   }
+  ],
+  "article_before": [
+   "(1) Odluka skupštine je ništetna ako je protivna zadružnim vrednotama ili načelima pa se zbog toga protivi biti zadruge ili je protivna Ustavu Republike Hrvatske, prisilnim propisima ili poslovnom moralu, propisima kojima se isključivo ili pretežito štite interesi vjerovnika ili su doneseni radi zaštite javnog interesa.",
+   "(2) Ništetnost se može isticati tužbom nadležnom sudu.",
+   "(3) Utvrđenje ništetnosti može zatražiti svaki član zadruge, nadzorni odbor, upravitelj zadruge te Hrvatski savez zadruga."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C70faf89e",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o zaštiti pučanstva od zaraznih bolesti",
+  "slug": "zastiti-pucanstva-od-zaraznih-bolesti-2007",
+  "notes": [
+   "quoted text appears in published act(s) 2007/79/2486: consolidation may have lost it"
+  ],
+  "where": "NN 2008/113/3286 čl. 7",
+  "from": "2008-10-11",
+  "instruction": "U članku 28. stavku 1. točki 1. riječi: »točke 1.-5.« brišu se.",
+  "status": "failed",
+  "why": "target not found in čl. 28 [('st', '1'), ('to', '1')]: točke 1.-5.",
+  "auto_triage": "target present up to spacing/punctuation",
+  "locator": [
+   "28",
+   "st1",
+   "to1"
+  ],
+  "law_sources": [
+   "2007/79/2486",
+   "2008/113/3286",
+   "2009/43/985",
+   "2017/130/2987",
+   "2018/114/2205",
+   "2020/47/954",
+   "2020/134/2550",
+   "2021/143/2436"
+  ],
+  "target_in_published_acts": [
+   "2007/79/2486"
+  ],
+  "article_change_log": [
+   {
+    "eff": "2008-10-11",
+    "nn": "2008/113/3286",
+    "status": "failed",
+    "text": "U članku 28. stavku 1. točki 1. riječi: »točke 1.-5.« brišu se."
+   }
+  ],
+  "article_before": [
+   "Zdravstveni nadzor obuhvaća:",
+   "1. zdravstveni pregled prije stupanja u radni odnos osoba iz članka 26. točke 1. – 5. ovoga Zakona,",
+   "2. povremene zdravstvene preglede tijekom radnog odnosa,",
+   "3. zdravstveni pregled poslije preboljenih zaraznih bolesti iz članka 3. ovoga Zakona,",
+   "4. zdravstveni pregled nakon ulaska u Republiku Hrvatsku i tijekom razdoblja inkubacije, ovisno o zaraznoj bolesti.",
+   "Povremeni zdravstveni pregled tijekom radnog odnosa za osobe koje obavljaju poslove u proizvodnji ili prometu hrane ili opskrbi pučanstva pitkom vodom iz članka 26. točke 1. ovoga Zakona, obavlja se na kliconoštvo svakih šest mjeseci, a ostali zdravstveni pregledi jedanput godišnje. Zdravstveni pregledi tih osoba obavljaju se i kada se zarazne bolesti pojave na radnom mjestu ili u njihovom kućanstvu te kada za to postoje epidemiološke indikacije, a na prijedlog nadležnog sanitarnog inspektora, doktora opće (obiteljske) medicine, odnosno doktora medicine specijalista epidemiologije. Povremeni zdravstveni pregled tijekom radnog odnosa za osobe iz članka 26. točke 2. – 6. ovoga Zakona obavlja se jedanput godišnje.",
+   "Povremeni zdravstveni pregled tijekom radnog odnosa za osobe iz članka 26. točke 7. ovoga Zakona obavlja se dva puta godišnje.",
+   "Zdravstveni pregled osoba iz članka 26. točke 8., 9. i 10. ovoga Zakona obavlja se odmah pri ulasku u Republiku Hrvatsku, a nadzor traje tijekom razdoblja inkubacije određenog za pojedinu zaraznu bolest.",
+   "Zdravstveni pregledi iz stavka 1. točke 1. – 4. ovoga članka obavljaju se u zavodima za javno zdravstvo županija, odnosno Grada Zagreba i u Hrvatskom zavodu za javno zdravstvo."
+  ],
+  "review_category": "B F3 target present up to spacing/punctuation"
+ },
+ {
+  "cid": "C8cd490d0",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o doprinosima",
+  "slug": "doprinosima-2008",
+  "notes": [
+   "repaired by a known-fault rule"
+  ],
+  "where": "NN 2012/22/572 čl. 8",
+  "from": "2012-03-01",
+  "instruction": "U članku 62. riječi: »točke 1., 2. i 3.« zamjenjuju se riječima: »točke 1., 2., 3., 4. i 5«, a riječi: »točke 4.« zamjenuju se riječima: »točke 6.«.",
+  "status": "repaired",
+  "why": "",
+  "auto_triage": "verified: operative verb misspelt 'zamjenuju' (for 'zamjenjuju'); the first replacement text »točke 1., 2., 3., 4. i 5« also lacks its final dot",
+  "locator": [
+   "62"
+  ],
+  "law_sources": [
+   "2008/84/2716",
+   "2008/152/4157",
+   "2009/94/2363",
+   "2011/18/316",
+   "2012/22/572",
+   "2012/144/3077",
+   "2013/148/3140",
+   "2014/41/732",
+   "2014/143/2680",
+   "2016/115/2528",
+   "2018/106/2063",
+   "2023/33/579",
+   "2023/114/1611",
+   "2024/152/2506"
+  ],
+  "target_in_published_acts": null,
+  "article_change_log": [
+   {
+    "eff": "2012-03-01",
+    "nn": "2012/22/572",
+    "status": "repaired",
+    "text": "U članku 62. riječi: »točke 1., 2. i 3.« zamjenjuju se riječima: »točke 1., 2., 3., 4. i 5«, a riječi: »točke 4.« zamjenuju se riječima: »točke 6.«."
+   }
+  ],
+  "article_before": [
+   "Doprinosi iz članka 61. točke 1., 2. i 3. ovoga Zakona dospijevaju na naplatu do 15. dana u mjesecu za prethodni mjesec, a doprinos iz članka 61. točke 4. ovoga Zakona do 15. dana u mjesecu za prethodno tromjesečje."
+  ],
+  "review_category": "B F3 verified: operative verb misspelt 'zamje"
+ },
+ {
+  "cid": "C41da0024",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Opći porezni zakon",
+  "slug": "opci-porezni-zakon-2016",
+  "notes": [
+   "repaired by a known-fault rule"
+  ],
+  "where": "NN 2022/114/1677 čl. 2",
+  "from": "2022-10-03",
+  "instruction": "U stavku 3. riječi: »iznos od 10,000.000,00 kuna« zamjenjuju se riječima: »iznos od 1.327.228,08 eura«.",
+  "status": "repaired",
+  "why": "",
+  "auto_triage": "verified: quoted amount '10,000.000,00 kuna' has a comma as thousands separator; čl. 132 st. 3 reads '10.000.000,00 kuna', so the instruction does not apply literally and the paragraph keeps a kuna amount",
+  "locator": [
+   "132",
+   "st3"
+  ],
+  "law_sources": [
+   "2016/115/2519",
+   "2018/106/2065",
+   "2019/121/2386",
+   "2020/32/691",
+   "2020/42/882",
+   "2022/114/1677",
+   "2024/152/2509",
+   "2025/151/2263"
+  ],
+  "target_in_published_acts": null,
+  "article_change_log": [
+   {
+    "eff": "2019-01-01",
+    "nn": "2018/106/2065",
+    "status": "applied",
+    "text": "U članku 132. stavak 2. mijenja se i glasi:"
+   },
+   {
+    "eff": "2022-10-03",
+    "nn": "2022/114/1677",
+    "status": "applied",
+    "text": "U članku 132. stavku 2. riječi: »iznos od 10.000.000,00 kuna« zamjenjuju se riječima: »iznos od 1.327.228,08 eura«."
+   },
+   {
+    "eff": "2022-10-03",
+    "nn": "2022/114/1677",
+    "status": "repaired",
+    "text": "U stavku 3. riječi: »iznos od 10,000.000,00 kuna« zamjenjuju se riječima: »iznos od 1.327.228,08 eura«."
+   }
+  ],
+  "article_before": [
+   "(1) Osim u slučajevima utvrđenima ovim Zakonom, Vlada Republike Hrvatske može na prijedlog ministra financija donijeti odluku o prodaji ili otpisu poreznog duga iz porezno-dužničkog odnosa.",
+   "(2) Pravima poreznog tijela iz porezno-dužničkog odnosa u postupku koji se provodi prema odredbama zakona kojim se uređuje stečaj potrošača te u postupku predstečajne nagodbe, odnosno predstečajnom i stečajnom postupku, čija vrijednost predmeta, odnosno visina ukupne obveze dužnika prelazi iznos od 10.000.000,00 kuna, ovlašten je raspolagati ministar financija.",
+   "(3) Pravima poreznog tijela iz porezno-dužničkog odnosa u postupku koji se provodi prema odredbama Zakona o stečaju potrošača te u postupku predstečajne nagodbe, odnosno predstečajnom i stečajnom postupku, čija vrijednost predmeta, odnosno visina ukupne obveze dužnika ne prelazi iznos od 10.000.000,00 kuna, ovlašten je raspolagati čelnik poreznog tijela, odnosno nadležno tijelo određeno zakonom i drugim propisima utemeljenim zakonom.",
+   "(4) U iznimnim slučajevima, kada je to od interesa za Republiku Hrvatsku, o čemu prethodno mišljenje daje tijelo nadležno za upravljanje državnom imovinom, Vlada Republike Hrvatske, na prijedlog ministra financija, može donijeti odluku o potpunom ili djelomičnom namirenju poreznog duga ustupanjem nekretnina."
+  ],
+  "review_category": "B F3 verified: quoted amount '10,000.000,00 k"
+ },
+ {
+  "cid": "Ca01c4b82",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o doprinosima",
+  "slug": "doprinosima-2008",
+  "notes": [
+   "repaired by a known-fault rule"
+  ],
+  "where": "NN 2013/148/3140 čl. 30",
+  "from": "2013-12-19",
+  "instruction": "U točki 2. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«.",
+  "status": "repaired",
+  "why": "",
+  "auto_triage": "verified: quoted text capitalised »Članka 248.a«; čl. 252.a reads 'članka 248.a'",
+  "locator": [
+   "252a",
+   "st1",
+   "to2"
+  ],
+  "law_sources": [
+   "2008/84/2716",
+   "2008/152/4157",
+   "2009/94/2363",
+   "2011/18/316",
+   "2012/22/572",
+   "2012/144/3077",
+   "2013/148/3140",
+   "2014/41/732",
+   "2014/143/2680",
+   "2016/115/2528",
+   "2018/106/2063",
+   "2023/33/579",
+   "2023/114/1611",
+   "2024/152/2506"
+  ],
+  "target_in_published_acts": null,
+  "article_change_log": [
+   {
+    "eff": "2012-03-01",
+    "nn": "2012/22/572",
+    "status": "applied",
+    "text": "Iza članka 252. dodaje se članak 252.a koji glasi:"
+   },
+   {
+    "eff": "2013-12-19",
+    "nn": "2013/148/3140",
+    "status": "repaired",
+    "text": "U članku 252.a stavku 1. točki 1. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«."
+   },
+   {
+    "eff": "2013-12-19",
+    "nn": "2013/148/3140",
+    "status": "repaired",
+    "text": "U točki 2. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«."
+   }
+  ],
+  "article_before": [
+   "(1) Novčanom kaznom u iznosu od 100.000,00 do 1.000.000,00 kuna kaznit će se za prekršaj:",
+   "1. subjekt provedbe plaćanje doprinosa koji ne provodi plaćanje doprinosa, sukladno Uredbi iz članka 248.a ovoga Zakona,",
+   "2. obveznik izvješćivanja koji ne podnese izvješće sukladno Uredbi iz članka 248.a ovoga Zakona.",
+   "(2) Novčanom kaznom u iznosu od 5.000,00 do 20.000,00 kaznit će se za prekršaj iz stavka 1. ovoga članka i odgovorna osoba u pravnoj osobi."
+  ],
+  "review_category": "B F3 verified: quoted text capitalised »Člank"
+ },
+ {
+  "cid": "C7097fc5c",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Zakon o doprinosima",
+  "slug": "doprinosima-2008",
+  "notes": [
+   "repaired by a known-fault rule"
+  ],
+  "where": "NN 2013/148/3140 čl. 30",
+  "from": "2013-12-19",
+  "instruction": "U članku 252.a stavku 1. točki 1. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«.",
+  "status": "repaired",
+  "why": "",
+  "auto_triage": "verified: quoted text capitalised »Članka 248.a«; čl. 252.a reads 'članka 248.a'",
+  "locator": [
+   "252a",
+   "st1",
+   "to1"
+  ],
+  "law_sources": [
+   "2008/84/2716",
+   "2008/152/4157",
+   "2009/94/2363",
+   "2011/18/316",
+   "2012/22/572",
+   "2012/144/3077",
+   "2013/148/3140",
+   "2014/41/732",
+   "2014/143/2680",
+   "2016/115/2528",
+   "2018/106/2063",
+   "2023/33/579",
+   "2023/114/1611",
+   "2024/152/2506"
+  ],
+  "target_in_published_acts": null,
+  "article_change_log": [
+   {
+    "eff": "2012-03-01",
+    "nn": "2012/22/572",
+    "status": "applied",
+    "text": "Iza članka 252. dodaje se članak 252.a koji glasi:"
+   },
+   {
+    "eff": "2013-12-19",
+    "nn": "2013/148/3140",
+    "status": "repaired",
+    "text": "U članku 252.a stavku 1. točki 1. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«."
+   },
+   {
+    "eff": "2013-12-19",
+    "nn": "2013/148/3140",
+    "status": "repaired",
+    "text": "U točki 2. riječi: »Članka 248.a« zamjenjuju se riječima: »Članka 248.b«."
+   }
+  ],
+  "article_before": [
+   "(1) Novčanom kaznom u iznosu od 100.000,00 do 1.000.000,00 kuna kaznit će se za prekršaj:",
+   "1. subjekt provedbe plaćanje doprinosa koji ne provodi plaćanje doprinosa, sukladno Uredbi iz članka 248.a ovoga Zakona,",
+   "2. obveznik izvješćivanja koji ne podnese izvješće sukladno Uredbi iz članka 248.a ovoga Zakona.",
+   "(2) Novčanom kaznom u iznosu od 5.000,00 do 20.000,00 kaznit će se za prekršaj iz stavka 1. ovoga članka i odgovorna osoba u pravnoj osobi."
+  ],
+  "review_category": "B F3 verified: quoted text capitalised »Člank"
+ },
+ {
+  "cid": "C9b7f8f71",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Opći porezni zakon",
+  "slug": "opci-porezni-zakon-2016",
+  "notes": [
+   "repaired by a known-fault rule"
+  ],
+  "where": "NN 2018/106/2065 čl. 46",
+  "from": "2019-01-01",
+  "instruction": "Stavak 3. mijenja se i glasi:",
+  "status": "repaired",
+  "why": "",
+  "auto_triage": "verified: the new text of čl. 193 st. 3 is published without its paragraph label (3)",
+  "locator": [
+   "193",
+   "st3"
+  ],
+  "law_sources": [
+   "2016/115/2519",
+   "2018/106/2065",
+   "2019/121/2386",
+   "2020/32/691",
+   "2020/42/882",
+   "2022/114/1677",
+   "2024/152/2509",
+   "2025/151/2263"
+  ],
+  "target_in_published_acts": null,
+  "article_change_log": [
+   {
+    "eff": "2019-01-01",
+    "nn": "2018/106/2065",
+    "status": "applied",
+    "text": "U članku 193. stavku 1. dodaju se nove točke 1. i 2. koje glase:"
+   },
+   {
+    "eff": "2019-01-01",
+    "nn": "2018/106/2065",
+    "status": "applied",
+    "text": "Dosadašnje točke 1. do 13. postaju točke 3. do 15."
+   },
+   {
+    "eff": "2019-01-01",
+    "nn": "2018/106/2065",
+    "status": "repaired",
+    "text": "Stavak 3. mijenja se i glasi:"
+   }
+  ],
+  "article_before": [
+   "(1) Novčanom kaznom u iznosu od 5000,00 do 300.000,00 kuna kaznit će se pravna osoba:",
+   "1. ako evidencije o dnevnom gotovinskom prometu ne vodi na mjestu na kojem se ti primici ostvaruju ili ne osigurava dostupnost evidencija poreznom tijelu (članak 66. stavak 5.)",
+   "2. ako poslovne knjige i druge evidencije ne vodi u skladu s načinom oporezivanja (članak 66. stavak 7.)",
+   "3. ako pri vođenju poslovnih knjiga i drugih evidencija u elektroničkom obliku ne osigura raspoložive, čitljive i sustavne podatke (članak 66. stavak 8.)",
+   "4. ako ne prijavi činjenice bitne za utvrđivanje njegove porezne obveze u zakonskom roku (članak 68. stavak 4.)",
+   "5. ako ne podnese poreznu prijavu na poziv poreznog tijela (članak 73. stavak 2.)",
+   "6. ako ne podnese poreznu prijavu poreznom tijelu u propisanom roku (članak 73. stavak 4.)",
+   "7. ako uz poreznu prijavu ne priloži dokumentaciju sukladno poreznim propisima (članak 74. stavak 3.)",
+   "8. ako ne podnese elektroničkim putem poreznu prijavu ili druge podatke potrebne za oporezivanje (članak 74. stavak 6.)",
+   "9. ako ne omogući pristup i preuzimanje dokumenata koji su pohranjeni u u elektroničkom obliku (članak 74. stavak 9.)",
+   "10. ako ne izvrši ispravak prijave u roku od 15 dana od dana izvršnosti odluke kada je temeljem činjenica utvrđenih rješenjem poreznog nadzora ili drugog tijela nužno izvršiti ispravak prijave ili ako ne izvrši ispravak prijave u roku od 15 dana od dana pravomoćnosti sudske odluke (članak 76. stavak 7. i 8.)",
+   "11. ako na zahtjev poreznog tijela ne dostavi podatke potrebne za utvrđivanje porezne obveze, provedbu ovrhe i mjera osiguranja (članak 79. stavak 1.)",
+   "12. ako ne omogući obavljanje poreznog nadzora ovlaštenoj osobi za provođenje nadzora na njezin zahtjev (članak 121. stavak 4.)",
+   "13. ako ne sudjeluje u utvrđivanju činjeničnog stanja bitnog za njegovo oporezivanje na način da ne da obavijesti i ne predoči poslovnu dokumentaciju na zahtjev poreznog tijela, ne imenuje osobu koja će to raditi u njegovo ime (članak 122. stavak 1.).",
+   "(2) Novčanom kaznom u iznosu od 2000,00 do 200.000,00 kuna za prekršaj iz stavka 1. ovoga članka kaznit će se fizička osoba obrtnik i fizička osoba koja obavlja drugu samostalnu djelatnost.",
+   "(3) Novčanom kaznom u iznosu od 500,00 do 30.000,00 kuna za prekršaj iz stavka 1. točke 4., 5., 6., 7., 8., 9., 10., 11. i 12. ovoga članka kaznit će se fizička osoba.",
+   "(4) Novčanom kaznom u iznosu od 3000,00 do 30.000,00 kuna kaznit će se i odgovorna osoba u pravnoj osobi za prekršaje iz stavka 1. ovoga članka.",
+   "(5) Za ponovljeni prekršaj iz stavka 1. ovoga članka kaznit će se za prekršaj pravna osoba novčanom u iznosu od 8000,00 do 400.000,00 kuna, fizička osoba obrtnik i fizička osoba koja obavlja drugu samostalnu djelatnost novčanom kaznom u iznosu od 3000,00 do 300.000,00 kuna, fizička osoba novčanom kaznom u iznosu od 1000,00 do 40.000,00 kuna, a odgovorna osoba u pravnoj osobi novčanom kaznom u iznosu od 5000,00 do 50.000,00 kuna."
+  ],
+  "review_category": "B F3 verified: the new text of čl. 193 st. 3 "
+ },
+ {
+  "cid": "C6451ee73",
+  "kind": "F3",
+  "tier": "B",
+  "law": "Opći porezni zakon",
+  "slug": "opci-porezni-zakon-2016",
+  "notes": [
+   "repaired by a known-fault rule"
+  ],
+  "where": "NN 2018/106/2065 čl. 14",
+  "from": "2019-01-01",
+  "instruction": "Iza dosadašnjeg članka 17., koji postaje stavak 18., dodaje se stavak 19. koji glasi:",
+  "status": "repaired",
+  "why": "",
+  "auto_triage": "verified: wrong level word: 'dosadašnjeg članka 17.' inside an instruction on stavci of čl. 66 (meant 'stavka 17.'); the preceding renumbering 'stavci 3. do 16. postaju 4. do 17.' also leaves the old stavak 17 out",
+  "locator": [
+   "66",
+   "+st"
+  ],
+  "law_sources": [
+   "2016/115/2519",
+   "2018/106/2065",
+   "2019/121/2386",
+   "2020/32/691",
+   "2020/42/882",
+   "2022/114/1677",
+   "2024/152/2509",
+   "2025/151/2263"
+  ],
+  "target_in_published_acts": null,
+  "article_change_log": [
+   {
+    "eff": "2019-01-01",
+    "nn": "2018/106/2065",
+    "status": "applied",
+    "text": "U članku 66. iza stavka 2. dodaje se novi stavak 3. koji glasi:"
+   },
+   {
+    "eff": "2019-01-01",
+    "nn": "2018/106/2065",
+    "status": "applied",
+    "text": "Dosadašnji stavci 3. do 16. postaju stavci 4. do 17."
+   },
+   {
+    "eff": "2019-01-01",
+    "nn": "2018/106/2065",
+    "status": "repaired",
+    "text": "Iza dosadašnjeg članka 17., koji postaje stavak 18., dodaje se stavak 19. koji glasi:"
+   }
+  ],
+  "article_before": [
+   "(1) Knjiženja i druga evidentiranja treba obavljati potpuno, točno, pravodobno i uredno. Primitke i izdatke blagajne (gotovinski promet) treba bilježiti slijedom njihova nastanka svakodnevno.",
+   "(2) Bilježenje podataka u poslovne knjige mora se temeljiti na urednim i vjerodostojnim knjigovodstvenim ispravama.",
+   "(3) Smatra se da je isprava za knjiženje uredna kad se iz nje nedvosmisleno može utvrditi mjesto i vrijeme njezina sastavljanja i njezin materijalni sadržaj, što znači narav, vrijednost i vrijeme nastanka poslovne promjene povodom koje je sastavljena. Vjerodostojna je isprava ona koja potpuno i istinito odražava nastali poslovni događaj.",
+   "(4) Knjiženja i druga evidentiranja ne smiju se mijenjati na način da se prvotni sadržaj više ne može utvrditi. Ne smiju se obaviti ni izmjene takvog značaja da je neizvjesno jesu li provedene odmah ili naknadno.",
+   "(5) Evidencije o dnevnom gotovinskom prometu moraju se voditi na mjestu na kojem se ti primici ostvaruju i u svakom trenutku moraju biti dostupne poreznom tijelu u postupku poreznog nadzora.",
+   "(6) Smatra se da se poslovne knjige, osim evidencija o dnevnom gotovinskom prometu, vode pravodobno ako se njima osiguravaju podaci bitni za pravodobno utvrđivanje i prijavljivanje (izvješćivanje) te plaćanje poreznih obveza.",
+   "(7) Poslovne knjige i druge evidencije moraju se voditi u skladu s načinom oporezivanja poreznog obveznika i prema temeljnim načelima urednog knjigovodstva. Obveznici poreza na dohodak vode jednostavno knjigovodstvo, a obveznici poreza na dobit dvojno knjigovodstvo.",
+   "(8) Poslovne knjige i druge evidencije mogu se voditi i u elektroničkom obliku ako ti oblici knjigovodstva, zajedno s pritom primijenjenim postupcima, odgovaraju temeljnim načelima urednoga knjigovodstva. Kod evidencija koje se vode samo prema poreznim propisima način vođenja mora odgovarati svrsi koju evidencije trebaju ispuniti za oporezivanje. Pri vođenju poslovnih knjiga i drugih evidencija u elektroničkom obliku mora se osigurati da podaci u roku čuvanja budu raspoloživi i da se u svako doba unutar primjerenog roka mogu učiniti čitljivima. Tijek postupka mora se zajedno sa svim promjenama dokazati pomoću sustavne dokumentacije.",
+   "(9) Poslovne knjige i druge evidencije s pripadajućom dokumentacijom moraju se voditi i čuvati na način da su dostupne poreznim tijelima, i to:",
+   "1. u poslovnim prostorijama ili ako nema poslovnih prostorija, u stanu poreznog obveznika ili",
+   "2. kod opunomoćenika ili",
+   "3. kod osobe koja za poreznog obveznika vodi poslovne knjige.",
+   "(10) Ako za stalne poslovne jedinice u inozemstvu, prema inozemnim propisima, postoji obveza vođenja knjigovodstva koju porezni obveznik ispunjava, poslovne se knjige i druge evidencije ne moraju voditi i čuvati u tuzemstvu. U tom se slučaju stanja i poslovni rezultati iz knjigovodstva u inozemstvu moraju preuzeti u knjigovodstvo tuzemnoga poreznog obveznika ako su bitni za oporezivanje, uz naznaku i obrazloženje određenih prilagodbi tuzemnim poreznim propisima.",
+   "(11) Ako porezni obveznik vodi knjige i druge evidencije koje nisu zakonom propisane kao obvezne, a koristi ih za utvrđivanje porezne obveze, dužan ih je voditi u skladu s odredbama ovoga članka.",
+   "(12) Ako se za knjiženja ili druga evidentiranja koristi jezik i pismo koji nisu u službenoj uporabi, porezno tijelo zatražit će ovjereni prijevod na hrvatski jezik i latinično pismo. Ako se koriste kratice, brojke, slova ili simboli, onda njihovo značenje mora biti jednoznačno utvrđeno.",
+   "(13) Na početku poslovanja porezni obveznik mora popisati svu imovinu i obveze te navesti njihove pojedinačne vrijednosti. Takav se popis mora sastaviti i krajem svake poslovne godine kao godišnji popis.",
+   "(14) Osim godišnjeg popisa, porezni obveznik mora popisati imovinu i obveze i u drugim slučajevima, a posebno po nalogu poreznog tijela u postupku poreznog nadzora, pri promjenama cijena dobara ili poreznih stopa ako je to bitno za oporezivanje isporuka tih dobara, kod statusnih promjena i kod otvaranja postupka stečaja ili postupka likvidacije ili prestanka obavljanja djelatnosti.",
+   "(15) Kod promjene cijena dobara iz stavka 14. ovog članka nije nužan popis imovine ako se u knjigovodstvenim evidencijama mogu osigurati podaci o vrijednosti robe na zalihi.",
+   "(16) Popisne liste smatraju se knjigovodstvenim ispravama.",
+   "(17) Evidencije i isprave o dnevnom gotovinskom prometu, poslovne knjige i knjigovodstvene isprave te druge evidencije čuvaju se deset godina od početka tijeka zastare, ako posebnim propisom nisu propisani dulji rokovi."
+  ],
+  "review_category": "B F3 verified: wrong level word: 'dosadašnjeg"
+ },
+ {
+  "cid": "Cd6436ab3",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o državnom odvjetništvu",
+  "slug": "drzavnom-odvjetnistvu-2018",
+  "notes": [],
+  "where": "čl. 18",
+  "from": "2025-11-13",
+  "to": "2025-11-13",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "Cca7e24e1",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o izborima zastupnika u Hrvatski sabor (pročišćeni tekst)",
+  "slug": "izborima-zastupnika-u-hrvatski-sabor-procisceni-tekst-2003",
+  "notes": [],
+  "where": "čl. 31",
+  "from": "2015-06-23",
+  "to": "2020-01-01",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "Cfbdc2c48",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o izborima zastupnika u Hrvatski sabor (pročišćeni tekst)",
+  "slug": "izborima-zastupnika-u-hrvatski-sabor-procisceni-tekst-2003",
+  "notes": [],
+  "where": "čl. 52",
+  "from": "2015-06-23",
+  "to": "2020-01-01",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "Ccbce1105",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o lokalnoj i područnoj (regionalnoj) samoupravi",
+  "slug": "lokalnoj-i-podrucnoj-regionalnoj-samoupravi-2001",
+  "notes": [],
+  "where": "čl. 3",
+  "from": "2013-02-26",
+  "to": "2020-12-24",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "C19a31837",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o lokalnoj i područnoj (regionalnoj) samoupravi",
+  "slug": "lokalnoj-i-podrucnoj-regionalnoj-samoupravi-2001",
+  "notes": [],
+  "where": "čl. 24",
+  "from": "2013-02-26",
+  "to": "2020-12-24",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "Ca74c8963",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o lokalnoj i područnoj (regionalnoj) samoupravi",
+  "slug": "lokalnoj-i-podrucnoj-regionalnoj-samoupravi-2001",
+  "notes": [],
+  "where": "čl. 32",
+  "from": "2013-02-26",
+  "to": "2020-12-24",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "C5e001d8e",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o lokalnoj i područnoj (regionalnoj) samoupravi",
+  "slug": "lokalnoj-i-podrucnoj-regionalnoj-samoupravi-2001",
+  "notes": [],
+  "where": "čl. 55",
+  "from": "2013-02-26",
+  "to": "2020-12-24",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "C4a268bad",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o mirovinskim osiguravajućim društvima",
+  "slug": "mirovinskim-osiguravajucim-drustvima-2014",
+  "notes": [],
+  "where": "čl. 9",
+  "from": "2018-03-28",
+  "to": "2030-01-10",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "C299dab3a",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o morskim lukama",
+  "slug": "morskim-lukama-1995",
+  "notes": [],
+  "where": "čl. 41",
+  "from": "1996-01-05",
+  "to": "2000-09-30",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "Ce7a4d49d",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi",
+  "slug": "odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-2008",
+  "notes": [],
+  "where": "čl. 13",
+  "from": "2012-11-24",
+  "to": "2027-09-01",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ },
+ {
+  "cid": "C9578c9a3",
+  "kind": "F4",
+  "tier": "B",
+  "law": "Zakon o porezu na dobit",
+  "slug": "porezu-na-dobit-2004",
+  "notes": [],
+  "where": "čl. 4",
+  "from": "2016-06-01",
+  "to": "2026-01-01",
+  "live": true,
+  "evidence": {
+   "type": "dup-article"
+  },
+  "auto_triage": "",
+  "review_category": "B F4 dup-article"
+ }
+]

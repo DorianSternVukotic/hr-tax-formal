@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G04-07",
+  "bylaw": "2011/141/2824",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 9 st. 1",
+  "bylaw_quote": "Provjera projekta (revizija) provodi se za najzahtjevnije građevine u pogledu zaštite od požara, koje ispunjavaju najmanje jedan od sljedećih uvjeta:",
+  "law_provision": "Zakon o zaštiti od požara čl. 29 st. 1, 2 and 7 (2010/92/2588)",
+  "law_quote": "vrstu građevina za koje provjeru projekata provodi jedan ili više revidenata",
+  "reason": "ZZOP čl. 29 st. 1 states the principle that the main project is reviewed, st. 2 says the review is done by 'jedan ili više ovlaštenih revidenata', and st. 7 lets the minister set 'vrstu građevina za koje provjeru projekata provodi jedan ili više revidenata'. Read with st. 2, st. 7 hands the bylaw the choice of which building types are subject to review. Otherwise there would be nothing left to delegate, and every building's main project would need a review by a small pool of revidenti with ten years' experience, which is unworkable. The bylaw's čl. 1 and čl. 9 implement that delegation, and čl. 9 st. 2-3 separately cover one or several revidenti. Pravilnik 2011/88/1880 governs only the content and manner of the review, not its scope, so nothing conflicts. The bylaw is in force.",
+  "one_line": "Limiting fire-safety design reviews to the most demanding buildings is what the law asked the minister to decide, not a cut to the law's scope."
+ },
+ {
+  "key": "G04-15",
+  "bylaw": "2011/141/2825",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "remedies",
+  "bylaw_provision": "čl. 8 st. 4",
+  "bylaw_quote": "Protiv rješenja o prestaknu važenja odnosno oduzimanju ovlaštenja ne može se izjaviti žalba.",
+  "law_provision": "ZUP čl. 105 st. 1 and čl. 12 st. 2 (2009/47/1065); Zakon o zaštiti od požara čl. 28 st. 6-7 (2010/92/2588)",
+  "law_quote": "Protiv prvostupanjskog rješenja stranka ima pravo izjaviti žalbu drugostupanjskom tijelu, ako zakonom žalba nije isključena.",
+  "reason": "For revocation, the law itself excludes the žalba and leaves upravni spor (ZZOP čl. 28 st. 7). For the bylaw-only decision on 'prestanak važenja', the decision-maker is again the Ministry at the centre (bylaw čl. 8 st. 3). No body sits above it, and ZUP čl. 105 st. 1 gives a žalba only to a 'drugostupanjsko tijelo'; where none exists, ZUP čl. 12 st. 2 allows a direct upravni spor, which the bylaw does not exclude. The sentence therefore states the consequence of the law rather than removing a remedy. The real defect is that the 'prestanak važenja' category itself lacks a legal basis, which G04-11 covers, not the remedy clause.",
+  "one_line": "Saying there is no internal appeal against the ministry's decision ending a licence takes nothing away, because no higher body exists and a court action stays open."
+ },
+ {
+  "key": "G04-20",
+  "bylaw": "2011/88/1882",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 st. 3 (with st. 2)",
+  "bylaw_quote": "Troškove oglašavanja u »Narodnim novinama« i troškove izdavanja nove iskaznice podmiruje nositelj iskaznice koji je iskaznicu izgubio ili na drugi način ostao bez nje.",
+  "law_provision": "Zakon o zaštiti od požara čl. 47 st. 3 (2010/92/2588); cf. ZUP čl. 162 st. 3 (2009/47/1065)",
+  "law_quote": "Ministar pravilnikom propisuje obrazac iskaznice kojom se utvrđuje identitet osobe ovlaštene za obavljanje poslova kontrole, ovlaštenja te način njezinog izdavanja.",
+  "reason": "ZZOP čl. 47 st. 3 lets the minister prescribe the card's form, the powers it shows and the manner of issue; nothing in the law puts any cost on the individual holder. Čl. 8 st. 3 makes the holder, a natural person who did not request the card (the local or regional unit does, čl. 2 st. 2), pay both the NN notice of invalidity and the price of the new card set by the minister. It applies whenever the card is lost 'ili na drugi način', so also after theft, without any fault. Even ZUP lets procedural costs be shifted to a participant only for 'krivnjom ili obiješću' (čl. 162 st. 3). A payment duty on an individual needs a statutory basis, and none exists here.",
+  "one_line": "A firefighter whose control ID card is lost or even stolen must pay for the newspaper notice and the new card, although no law puts that cost on him."
+ },
+ {
+  "key": "G04-21",
+  "bylaw": "2011/88/1882",
+  "verdict": "CONFIRMED",
+  "confidence": "pitanje",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 7 st. 2 (čl. 9 not itself a defect)",
+  "bylaw_quote": "Ako se utvrde nepravilnosti kod obavljanja radnji kontrole propisanih mjera zaštite od požara, nadležna policijska uprava oduzeti će ovlaštenje, odnosno iskaznicu nositelju iskaznice sukladno posebnim propisima.",
+  "law_provision": "Zakon o zaštiti od požara čl. 47 st. 1-3 (2010/92/2588); ZUP čl. 130 st. 1 (2009/47/1065)",
+  "law_quote": "Ministar pravilnikom propisuje obrazac iskaznice kojom se utvrđuje identitet osobe ovlaštene za obavljanje poslova kontrole, ovlaštenja te način njezinog izdavanja.",
+  "reason": "Under ZZOP čl. 47 the power to carry out checks comes from the local or regional unit's decision, which the police administration only approves in advance (st. 1). St. 3 lets the minister regulate only the card's form, the powers it shows and the manner of issue. Čl. 7 st. 2 sets its own ground ('nepravilnosti' in carrying out checks) and its own body (the police administration) for withdrawing 'ovlaštenje, odnosno iskaznicu'. No law gives the police that power: the ZZOP and the Zakon o vatrogastvu (2004/139/2431, 2019/125/2486) are silent. ZUP čl. 130 st. 1 t. 1 lets a lawful act conferring a right be revoked only where 'dopušteno zakonom', and Ustav čl. 137 confines state intervention in local fire-protection work to supervision by bodies authorised by law. Doubt remains because 'sukladno posebnim propisima' can be read as a mere reference with no force of its own, though in practice the bylaw is the only text naming the ground and the body. The duty to return the card within 8 days once the authority has ended (čl. 9) belongs to the life cycle of the document and is not a defect.",
+  "one_line": "The rulebook lets the police strip firefighters of their authority to carry out fire-safety checks for 'irregularities', a power no law gives the police."
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "key": "G32-00",
+  "bylaw": "2023/146/2029",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/146/2029",
+   "title": "Pravilnik o provedbi intervencija 77.01. i 77.02. iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/146/2029#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 54. st. 5.-6.",
+   "bylaw_quote": "Na akte iz stavka 5. ovoga članka korisnik ne može izjaviti žalbu.",
+   "law_provision": "Zakon o poljoprivredi, čl. 15. st. 5. (NN 52/21)",
+   "law_quote": "Na odluke koje donosi Agencija za plaćanja u provedbi mjera iz članka 8. ovoga Zakona korisnik može izjaviti žalbu.",
+   "explanation": "Čl. 54. st. 5. lets the Agencija issue a 'pismo odbijanja zahtjeva za produženje roka' when a beneficiary asks for more time because of force majeure; st. 6. excludes any appeal. The Zakon excludes an appeal only for the decisions named in čl. 8.a st. 15 and čl. 8.c st. 8 (neither covers an extension refusal) and gives an appeal against every Agencija decision in implementing a measure (čl. 15. st. 5). Ustav čl. 18. st. 2 allows the appeal to be excluded only by law, and ZUP likewise. The refusal decides a claim tied to čl. 8.g (retention of the right to aid in force majeure). I searched čl. 8.a, 8.c, 15, 16 and 144 of the Zakon for an exclusion covering extension refusals and found none.",
+   "defence": "The refusal is a letter/notice, not a rješenje, and the party can contest the underlying issue (force majeure) in the appeal against the later decision that rejects the payment request or orders recovery, so no remedy is lost; extension of a contractual deadline is a matter of discretion within the intervention.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-01",
+  "bylaw": "2023/146/2029",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/146/2029",
+   "title": "Pravilnik o provedbi intervencija 77.01. i 77.02. iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/146/2029#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 61. st. 9.",
+   "bylaw_quote": "Žalba izjavljena na odluke Agencije ne odgađa izvršenje pobijane odluke.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.a st. 20. (NN 152/24); čl. 16.",
+   "law_quote": "(20) Žalba na odluku iz stavka 18. ovoga članka ne odgađa izvršenje pobijane odluke.",
+   "explanation": "The Zakon removes the suspensive effect of an appeal only for decisions on payment requests (čl. 8.a st. 20), on rejection, reduction, revocation and recovery under čl. 8.a st. 24 (st. 26) and, in čl. 16, for market, direct-support and IACS decisions. Čl. 61. st. 9. applies the rule to every Agencija decision, including decisions on the support application (odluka o rezultatu administrativne kontrole, odluka o odbijanju). Under ZUP an appeal suspends execution unless a law says otherwise, so the bylaw widens the exception beyond the law.",
+   "defence": "Most other decisions are negative or preliminary and have nothing to execute, so the practical effect is small; the recovery and payment decisions that matter are covered by the Zakon.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-02",
+  "bylaw": "2023/146/2029",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/146/2029",
+   "title": "Pravilnik o provedbi intervencija 77.01. i 77.02. iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/146/2029#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 51. st. 20.",
+   "bylaw_quote": "U slučaju da korisnik ne dostavi zahtjev za isplatu dvije godine za redom raskida se ugovor o financiranju te se odlukom o povratu zahtijeva povrat svih do tada isplaćenih sredstava.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 2. (NN 152/24)",
+   "law_quote": "osigurati da su administrativne kazne, sankcije, umanjenja potpore i financijske korekcije, koje se primjenjuju, proporcionalne i stupnjevane s obzirom na težinu, opseg, trajanje ili ponavljanje utvrđene nesukladnosti i/ili nepravilnosti.",
+   "explanation": "Čl. 51. st. 20. prescribes automatic termination and recovery of everything paid so far when no payment request is filed in two successive years, whatever the reason, the amount or the share of the project already delivered. Čl. 8.c st. 2 now obliges the Agencija and the Ministry to apply only sanctions, reductions and corrections that are proportionate and graduated by gravity, extent, duration or repetition. A fixed all-or-nothing recovery is not graduated. The Prilog 6 scale of corrections is not applied to this case, and force majeure is not mentioned in this paragraph.",
+   "defence": "Two missed years is repetition and duration, which čl. 8.c st. 2 names as grounds for a harsher response; Reg. 2021/2116 permits recovery where a beneficiary does not meet commitments, and čl. 8.a st. 24 allows full recovery.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-03",
+  "bylaw": "2023/38/657",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/38/657",
+   "title": "Pravilnik o provedbi intervencije 76.01. »Osiguranje poljoprivredne proizvodnje« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/38/657#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 1. toč. a)-c)",
+   "bylaw_quote": "c) sumnja na prijevaru koju je potvrdilo nadležno tijelo",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 9. i st. 10. (NN 152/24)",
+   "law_quote": "neovisno o udjelu vlasničkih ili upravljačkih prava, u kalendarskoj godini donošenja pravomoćne presude i u sljedeće tri kalendarske godine isključuju se iz mogućnosti dodjele potpore iz EPFRR-a i EFJP-a.",
+   "explanation": "Čl. 9. st. 1. (as amended by NN 32/24, which deleted the 'calendar year and next year' limit) rejects the payment request and excludes the beneficiary 'iz sudjelovanja u postupku dodjele potpore' with no stated duration, where false data, artificial creation of conditions or a fraud suspicion 'confirmed by a competent body' is found. The Zakon sets its own exclusion regime: čl. 8.c st. 9 excludes only persons finally convicted (pravomoćna presuda), for the year of the judgment and the next three years. For artificial creation of conditions čl. 8.c st. 10 provides only rejection of the claim or withdrawal of the benefit created, and for a mere suspicion čl. 8.c st. 4-6 provide suspension, not exclusion. The bylaw therefore adds an open-ended exclusion sanction on grounds and for a duration the Zakon does not provide. I checked čl. 8.c st. 11 (minister prescribes administrative measures): it authorises implementation but does not override st. 9-10.",
+   "defence": "Čl. 8.c st. 11 lets the minister prescribe 'administrativne mjere' by pravilnik and Reg. (EU) 2021/2116 requires effective penalties; the exclusion could be read as such a measure limited to the list of exclusion. Note also that NN 52/2026 (2026/52/652) regulates the same sub-intervention 76.01.01 and may implicitly replace this bylaw; no express repeal was found.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-04",
+  "bylaw": "2023/38/657",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/38/657",
+   "title": "Pravilnik o provedbi intervencije 76.01. »Osiguranje poljoprivredne proizvodnje« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/38/657#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 22. st. 1.",
+   "bylaw_quote": "Korisnik podnosi zahtjev za isplatu potpore Agenciji za plaćanja isključivo elektronički, putem AGRONET-a u periodu propisanom natječajem.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.a st. 9. (NN 152/24)",
+   "law_quote": "(9) Zahtjev za potporu i zahtjev za isplatu Agenciji za plaćanja podnosi korisnik na jedan od sljedećih načina:",
+   "explanation": "Since 1 January 2025 čl. 8.a st. 9 gives the beneficiary a choice of three ways to file a support request and a payment request with the Agencija: paper original by registered mail or in person, AGRONET plus signed 'Potvrda o podnošenju' sent in the original, or AGRONET with NIAS. Čl. 22. st. 1. of the bylaw allows 'isključivo' electronic filing through AGRONET and leaves only the time and 'način, uvjeti i rokovi' to the natječaj, so the paper route is closed to the payment request. The bylaw was never aligned with the 2024 amendment, although NN 152/24 čl. 37. st. 1 ordered the minister to issue new pravilnici under čl. 8.a st. 27 within one year (by the end of 2025).",
+   "defence": "Čl. 8.a st. 27-28 delegate the procedure of awarding aid to the pravilnik and 'način' of filing could be seen as covered; the natječaj may allow the Potvrda route, and NN 152/24 čl. 38. st. 1 keeps the old pravilnici in force until replaced.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-05",
+  "bylaw": "2023/69/1140",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/69/1140",
+   "title": "Pravilnik o provedbi intervencije 77.06. »Potpora LEADER (CLLD) pristupu« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/69/1140#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 17. st. 1. i st. 4.; čl. 47. st. 3.",
+   "bylaw_quote": "Uputa za izradu LRS i LAG intervencija 2023. – 2027. stupa na snagu danom objave na mrežnoj stranici Strateškog plana – www.ruralnirazvoj.hr.",
+   "law_provision": "Ustav RH, čl. 90. st. 1.-2.",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "Čl. 17 makes the content of every LRS depend on an 'Uputa' that the Upravljačko tijelo issues, publishes only on a website and that enters into force on web publication; čl. 47. st. 3 requires LAGs to comply during the whole implementation period with the conditions and criteria set in that Uputa and čl. 43. st. 5 makes it a criterion of evaluation. A document binding LAGs (and deciding whether an LRS is approved) is thus created without publication in Narodne novine and without any law authorising a sub-delegation (čl. 8.a st. 27-28 name the pravilnik, not the Uputa). The original čl. 13-15 (LEADER operativna pravila, binding on LAGs and beneficiaries and in force on web publication) had the same defect but were deleted by NN 90/2024.",
+   "defence": "The Uputa is a technical template and procedure guide for LRS drafting; the mandatory chapters are in Prilog 1 and the criteria in Prilog 3, which are printed in NN; čl. 90 st. 2 Ustava only requires publication 'na dostupan način' for bodies with public powers.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-06",
+  "bylaw": "2023/69/1140",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/69/1140",
+   "title": "Pravilnik o provedbi intervencije 77.06. »Potpora LEADER (CLLD) pristupu« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/69/1140#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12. st. 2. u vezi s čl. 11. st. 2.",
+   "bylaw_quote": "U slučaju da se LAG-u utvrdi umjetno stvaranje uvjeta iz stavka 1. ovog članka, na odgovarajući način se primjenjuje kazna iz članka 11. stavka 2. ovog Pravilnika.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 10. (NN 152/24)",
+   "law_quote": "(10) Posljedica u slučaju utvrđenog umjetnog stvaranja uvjeta u skladu s člankom 62. Uredbe (EU) br. 2021/2116 je odbijanje zahtjeva korisnika ili ukidanje pogodnosti koje su umjetno stvorene.",
+   "explanation": "Čl. 12. st. 2 applies to artificial creation of conditions the 'kazna' of čl. 11. st. 2: rejection of every pending request, termination of the financing contract with recovery of everything paid, and a ban on aid in the year of the finding and the next year. Čl. 8.c st. 10 of the Zakon states that the consequence of established artificial creation of conditions is rejection of the claim or withdrawal of the benefit that was created artificially, and čl. 8.c st. 9 reserves exclusion for persons finally convicted. The bylaw thus adds a ban and total recovery that the Zakon does not provide and that is not tied to a court finding; čl. 11. st. 2 itself also gives the ban a different length (two years) than čl. 8.c st. 9 (the year of the judgment plus three).",
+   "defence": "Čl. 8.c st. 11 lets the minister prescribe administrative measures by pravilnik, and Reg. (EU) 2021/2116 čl. 62 only fixes the minimum consequence (no benefit).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-07",
+  "bylaw": "2023/69/1140",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/69/1140",
+   "title": "Pravilnik o provedbi intervencije 77.06. »Potpora LEADER (CLLD) pristupu« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/69/1140#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 58. st. 1.-2.",
+   "bylaw_quote": "U slučaju raskida Ugovora o financiranju sukladno stavku 1. ovog članka, LAG-u se šalje Izjava o raskidu ugovora i odluka o povratu sredstava kojom se od LAG-a traži povrat cjelokupnog iznosa već isplaćenih sredstava.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 2. (NN 152/24)",
+   "law_quote": "osigurati da su administrativne kazne, sankcije, umanjenja potpore i financijske korekcije, koje se primjenjuju, proporcionalne i stupnjevane s obzirom na težinu, opseg, trajanje ili ponavljanje utvrđene nesukladnosti i/ili nepravilnosti.",
+   "explanation": "Čl. 58. lists twelve grounds on which the contract can be terminated, from bankruptcy to a late report or a missed deadline for notifying a change of data, and st. 2 attaches the same consequence to all of them: recovery of the whole amount already paid. Čl. 8.c st. 2 of the Zakon requires sanctions, reductions and corrections to be proportionate and graduated by gravity, extent, duration or repetition. Total recovery for a minor late filing is not graduated and the bylaw contains no scale for it.",
+   "defence": "Čl. 58 st. 1 says the Agencija 'može' terminate, leaving discretion to apply proportionality; čl. 8.a st. 24 allows recovery of 'djelomičnog ili cjelokupnog iznosa'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-08",
+  "bylaw": "2023/69/1140",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/69/1140",
+   "title": "Pravilnik o provedbi intervencije 77.06. »Potpora LEADER (CLLD) pristupu« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2023/69/1140#4",
+   "category": "remedies",
+   "bylaw_provision": "čl. 60. st. 4.-5.",
+   "bylaw_quote": "Na obavijest iz stavka 4. ovoga članka LAG ne može izjaviti žalbu.",
+   "law_provision": "Zakon o poljoprivredi, čl. 15. st. 5. (NN 52/21)",
+   "law_quote": "Na odluke koje donosi Agencija za plaćanja u provedbi mjera iz članka 8. ovoga Zakona korisnik može izjaviti žalbu.",
+   "explanation": "The Agencija's 'Obavijest o neprihvaćanju zahtjeva za produženje roka' (force majeure) cannot be appealed. The Zakon excludes appeal only in čl. 8.a st. 15 and čl. 8.c st. 8; čl. 15. st. 5 gives an appeal against Agencija decisions in implementing measures, and Ustav čl. 18. st. 2 permits exclusion only by law. Same defect as in the sister bylaws (čl. 54. st. 6. of 2023/146/2029, čl. 38. st. 6. of 2024/99/1755, čl. 81. st. 6. of 2024/113/1908).",
+   "defence": "The refusal is a letter/notice, not a rješenje, and the party can contest the underlying issue (force majeure) in the appeal against the later decision that rejects the payment request or orders recovery, so no remedy is lost; extension of a contractual deadline is a matter of discretion within the intervention.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-12",
+  "bylaw": "2024/99/1755",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/99/1755",
+   "title": "Pravilnik o provedbi intervencije 75.01. Uspostava mladih poljoprivrednika iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2024/99/1755#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 42. st. 4.; čl. 43. st. 1.",
+   "bylaw_quote": "Neispunjenje obveza u trogodišnjem razdoblju nakon konačne isplate potpore rezultirat će izdavanjem odluke o povratu cjelokupnog iznosa isplaćene potpore.",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 2. (NN 152/24)",
+   "law_quote": "osigurati da su administrativne kazne, sankcije, umanjenja potpore i financijske korekcije, koje se primjenjuju, proporcionalne i stupnjevane s obzirom na težinu, opseg, trajanje ili ponavljanje utvrđene nesukladnosti i/ili nepravilnosti.",
+   "explanation": "Čl. 42. st. 3-4. and čl. 43. st. 1. make any breach of any obligation in the three years after final payment (including a minor one, such as a missed duty under čl. 42. st. 1. toč. a) 'sve obveze propisane ovim Pravilnikom') lead to recovery or financial correction of the whole aid paid. The bylaw has no annex scale of corrections (Prilozi 1 and 2 are selection criteria and other documents). Čl. 8.c st. 2 of the Zakon, in force since 1 January 2025, requires penalties, reductions and corrections to be proportionate and graduated by gravity, extent, duration or repetition, and čl. 4. toč. e) of the bylaw itself states the proportionality principle. The all-or-nothing consequence cannot be graduated. For a sanction of this size, a conflict with the statutory standard is serious.",
+   "defence": "Čl. 42. st. 2 allows the Agencija to ask for clarification and give 'primjeren rok', čl. 42. st. 1. toč. c) names the substantial breaches (change of purpose, ownership, lease), and čl. 43. st. 2 allows deviations for force majeure; the young-farmer premium is a lump-sum payment linked to a business plan, where Reg. 2021/2115 treats a breach of commitments as grounds for full recovery.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-13",
+  "bylaw": "2024/99/1755",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/99/1755",
+   "title": "Pravilnik o provedbi intervencije 75.01. Uspostava mladih poljoprivrednika iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2024/99/1755#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 27. st. 6. i čl. 35. st. 3.",
+   "bylaw_quote": "Nakon popunjavanja zahtjeva za potporu u AGRONET-u, zahtjev za potporu elektronički podnosi isključivo korisnik putem NIAS-a",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.a st. 9. (NN 152/24)",
+   "law_quote": "(9) Zahtjev za potporu i zahtjev za isplatu Agenciji za plaćanja podnosi korisnik na jedan od sljedećih načina:",
+   "explanation": "Čl. 8.a st. 9, in force since 1 January 2025, lets the beneficiary choose among a paper original, AGRONET with a signed Potvrda sent in the original, and AGRONET with NIAS. The bylaw (čl. 27. st. 6. for support requests, čl. 35. st. 3. for payment requests) allows only the third route and says 'isključivo'. A beneficiary without NIAS credentials of the required level is left without the two other statutory routes. The bylaw dates from August 2024 and was never aligned with the later amendment (NN 152/24 čl. 37. st. 1 required new pravilnici within a year, i.e. by the end of 2025).",
+   "defence": "The natječaj may add a paper route; čl. 8.a st. 27-28 give the minister the procedure of awarding aid, and NN 152/24 čl. 38. st. 1 leaves existing pravilnici in force.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-14",
+  "bylaw": "2024/99/1755",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/99/1755",
+   "title": "Pravilnik o provedbi intervencije 75.01. Uspostava mladih poljoprivrednika iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2024/99/1755#3",
+   "category": "remedies",
+   "bylaw_provision": "čl. 38. st. 5.-6.",
+   "bylaw_quote": "Na akte iz stavka 5. ovoga članka korisnik ne može izjaviti žalbu.",
+   "law_provision": "Zakon o poljoprivredi, čl. 15. st. 5. (NN 52/21)",
+   "law_quote": "Na odluke koje donosi Agencija za plaćanja u provedbi mjera iz članka 8. ovoga Zakona korisnik može izjaviti žalbu.",
+   "explanation": "The 'pismo odbijanja zahtjeva za produženje roka' (force majeure extension) is removed from appeal. The Zakon excludes appeals only in čl. 8.a st. 15 and čl. 8.c st. 8; čl. 15. st. 5 gives an appeal against Agencija decisions in implementing measures, and Ustav čl. 18. st. 2 permits exclusion only by law.",
+   "defence": "The refusal is a letter/notice, not a rješenje, and the party can contest the underlying issue (force majeure) in the appeal against the later decision that rejects the payment request or orders recovery, so no remedy is lost; extension of a contractual deadline is a matter of discretion within the intervention.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-16",
+  "bylaw": "2024/113/1908",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/113/1908",
+   "title": "Pravilnik o provedbi lokalnih razvojnih strategija unutar intervencije 77.06. »Potpora LEADER (CLLD) pristupu« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2024/113/1908#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 43. st. 15.",
+   "bylaw_quote": "Odluka tijela LAG-a nadležnog za prigovore je konačna i nije moguće izjaviti daljnju žalbu prema nadležnim tijelima.",
+   "law_provision": "Ustav RH, čl. 18. st. 2.",
+   "law_quote": "Pravo na žalbu može biti iznimno isključeno u slučajevima određenima zakonom ako je osigurana druga pravna zaštita.",
+   "explanation": "The LAG selects or rejects projects (čl. 41-42), the only remedy is an internal 'prigovor' to a LAG body, and čl. 43. st. 15 declares that decision final with no further appeal 'prema nadležnim tijelima'. The LAG acts on a power derived from čl. 8.a st. 4 and the Strateški plan and its rejection ends the applicant's access to aid; the Agencija's later decisions are appealable only by the LAG (čl. 88. st. 2.). The Zakon contains no provision excluding appeal for LAG decisions (I searched čl. 8.a, 8.c, 15), and Ustav čl. 18 st. 2 allows exclusion of the appeal only by law. Čl. 19 st. 2 Ustava also guarantees judicial review of acts of bodies with public powers, which the 'konačna' wording may be read to close.",
+   "defence": "A LAG is a private association and its decision is not an upravni akt, so ZUP and Ustav čl. 18 do not apply; the prigovor is a voluntary extra, and a court claim remains open.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-17",
+  "bylaw": "2024/113/1908",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/113/1908",
+   "title": "Pravilnik o provedbi lokalnih razvojnih strategija unutar intervencije 77.06. »Potpora LEADER (CLLD) pristupu« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2024/113/1908#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 90. st. 1. u vezi s čl. 20. st. 6., 47. st. 3., 53. st. 5., 55. st. 1., 61. st. 2., 63. st. 2. i 77. st. 2.",
+   "bylaw_quote": "Priloge iz članka 20. stavka 6., članka 47. stavka 3., članka 53. stavak 5., članka 55. stavka 1., članka 61. stavka 2., članka 63. stavka 2. ovog Pravilnika te obrasce iz članka 21. stavaka 9. i 12. ovog Pravilnika, Agencija za plaćanja obvezna je javno objaviti na svojoj mrežnoj stranici",
+   "law_provision": "Ustav RH, čl. 90. st. 1.",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The documents a beneficiary must file with a support, change or payment request (čl. 20. st. 6., 47. st. 3., 55. st. 1., 61. st. 2., 63. st. 2.) and the procurement rules for non-obliged beneficiaries (čl. 53. st. 5.) are set out in 'prilozi' that the Agencija publishes only on its website, in a folder named in the article, within 30 days of entry into force. They are binding conditions for receiving or keeping aid, and a missing document leads to rejection (čl. 78). They are separate from the Prilozi 1-4 printed in NN (čl. 90. st. 3). A minister's bylaw has to be published in NN before it takes effect (Ustav čl. 90 st. 1) and an agency's web page is not a substitute.",
+   "defence": "The lists of documents are technical forms and the Zakon (čl. 8.a st. 28) lets the natječaj and annexes fix the documentation; Ustav čl. 90 st. 2 requires only 'dostupan način' for bodies with public powers, and the Agencija is such a body.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G32-18",
+  "bylaw": "2024/113/1908",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/113/1908",
+   "title": "Pravilnik o provedbi lokalnih razvojnih strategija unutar intervencije 77.06. »Potpora LEADER (CLLD) pristupu« iz Strateškog plana ZPP RH 2023. - 2027.",
+   "id": "2024/113/1908#3",
+   "category": "remedies",
+   "bylaw_provision": "čl. 81. st. 5.-6.",
+   "bylaw_quote": "Na akte iz prethodnog stavka korisnik ne može izjaviti žalbu.",
+   "law_provision": "Zakon o poljoprivredi, čl. 15. st. 5. (NN 52/21)",
+   "law_quote": "Na odluke koje donosi Agencija za plaćanja u provedbi mjera iz članka 8. ovoga Zakona korisnik može izjaviti žalbu.",
+   "explanation": "The 'pismo odbijanja zahtjeva za produljenjem roka' (force majeure) cannot be appealed. The Zakon excludes appeals only in čl. 8.a st. 15 and čl. 8.c st. 8, čl. 15. st. 5 gives an appeal against Agencija decisions in implementing measures, and Ustav čl. 18. st. 2 permits exclusion only by law. The sister bylaws have the same clause.",
+   "defence": "The refusal is a letter/notice, not a rješenje, and the party can contest the underlying issue (force majeure) in the appeal against the later decision that rejects the payment request or orders recovery, so no remedy is lost; extension of a contractual deadline is a matter of discretion within the intervention.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

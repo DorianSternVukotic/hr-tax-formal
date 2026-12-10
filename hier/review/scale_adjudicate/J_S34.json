@@ -1,0 +1,162 @@
+[
+ {
+  "key": "S34-01",
+  "bylaw": "2003/17/219",
+  "kind": "single",
+  "a": {
+   "bylaw": "2003/17/219",
+   "title": "Uredba o utvrđivanju naoružanja i vojne opreme za potrebe Oružanih snaga Republike Hrvatske i Ministarstva unutarnjih poslova",
+   "id": "2003/17/219#2",
+   "category": "internal",
+   "bylaw_provision": "čl. 3 st. 4 (and čl. 2 st. 1 t. 1)",
+   "bylaw_quote": "izrađena po Hrvatskim vojnim normama, Tehničkim uvjetima ili po drugim normama koje utvrdi Državni zavod za normizaciju i mjeriteljstvo, na prijedlog Ministarstvo obrane ili Ministarstva unutarnjih poslova",
+   "law_provision": "Zakon o izmjenama i dopunama Zakona o proizvodnji, remontu i prometu naoružanja i vojne opreme, čl. 24 st. 2 (2019/17/359); Zakon o normizaciji, čl. 19 (2003/163/2342)",
+   "law_quote": "(2) Provedbeni propisi doneseni na temelju ovlasti iz Zakona o proizvodnji, remontu i prometu naoružanja i vojne opreme (»Narodne novine«, br. 33/02., 173/03. i 146/08.) uskladit će se s odredbama ovoga Zakona u roku od šest mjeseci od dana stupanja na snagu ovoga Zakona.",
+   "explanation": "The last paragraph of čl. 3 defines part of military equipment by norms 'koje utvrdi Državni zavod za normizaciju i mjeriteljstvo'. That body lost its standardisation role when the Hrvatski zavod za norme took over (Zakon o normizaciji 2003/163/2342, čl. 19, applied from 2005). Čl. 2 t. 1 still refers to the 'Zakon o oružju', which was replaced by the Zakon o nabavi i posjedovanju oružja građana (2018/94/1816). The 2019 amending act required implementing regulations to be aligned within six months (čl. 24 st. 2), but the Uredba was never amended. One limb of the definition therefore points to an authority that no longer exists. The paragraph also makes the scope of military equipment depend on items 'određena materijalnim ustrojem' of the armed forces and police and on military technical conditions, none of which are published in NN.",
+   "defence": "Stale names of bodies and laws are read as references to their legal successors. The materijalni ustroj limb only concerns items made for the armed forces and police under contract, so the producers concerned know which items are covered. The core lists in čl. 2 and čl. 3 st. 1 are unaffected.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S34-02",
+  "bylaw": "2013/144/3086",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/144/3086",
+   "title": "Pravilnik o strogo zaštićenim vrstama",
+   "id": "2013/144/3086#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 4 (added by 2016/73/1745, čl. 2)",
+   "bylaw_quote": "Strogo zaštićenom vrstom smatra se i križanac kojem jedan ili oba roditelja pripadaju strogo zaštićenim vrstama.",
+   "law_provision": "Zakon o zaštiti prirode, čl. 151 st. 1 (2013/80/1658); čl. 9 st. 1 t. 4 and t. 51 (2018/15/316)",
+   "law_quote": "(1) Strogo zaštićenim vrstama proglašavaju se zavičajne divlje vrste koje su ugrožene ili su usko rasprostranjeni endemi ili divlje vrste za koje je takav način zaštite propisan propisima Europske unije kojima se uređuje očuvanje divljih biljnih i životinjskih vrsta",
+   "explanation": "The Law lets the minister proclaim as strictly protected only 'zavičajne divlje vrste' that are threatened, narrow endemics, or protected under EU law or treaties (čl. 151 st. 1–2). A 'vrsta' is a taxonomic unit and, in the Law, covers 'vrste i niže sistematske kategorije' (čl. 9 t. 51), and a 'divlja vrsta' excludes products of artificial selection (čl. 9 t. 4). The 2016 amendment declares every hybrid with at least one strictly protected parent a strictly protected species by a general clause. That includes crosses with domestic animals such as wolf × dog, which are neither a taxon nor wild nor native, and none of which is listed in Prilog I or assessed on the Red List. All prohibitions of čl. 153 and the misdemeanours in čl. 228 (as replaced by 2018/15/316) thereby extend to animals the Law does not cover. Under Ustav čl. 16 and the principle that offences need a legal basis, the bylaw cannot widen that circle.",
+   "defence": "Čl. 151 st. 2 tells the minister to apply the precautionary principle, and čl. 151 st. 3 lets the pravilnik set 'druga pravila postupanja sa strogo zaštićenim vrstama'. Treating hybrids as protected stops protected specimens being passed off as hybrids and guards against genetic pollution. Hybrids of two protected species are arguably still lower categories of protected taxa.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S34-03",
+  "bylaw": "2013/144/3086",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/144/3086",
+   "title": "Pravilnik o strogo zaštićenim vrstama",
+   "id": "2013/144/3086#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 1, 2, 4 and 5; čl. 8 (as amended by 2016/73/1745, čl. 3–5)",
+   "bylaw_quote": "(5) Nalaznik je dužan Zavodu dojaviti pronalazak mrtve, ozlijeđene ili bolesne strogo zaštićene životinje putem obrasca za dojavu ili telefonski u roku od 24 sata od trenutka pronalaska.",
+   "law_provision": "Zakon o zaštiti prirode, čl. 154 st. 1 and 3 (as amended by 2019/14/276, čl. 36)",
+   "law_quote": "»(3) Ministarstvo vodi sustav za dojavu i praćenje uhvaćenih, usmrćenih, ozlijeđenih i bolesnih strogo zaštićenih životinja i evidenciju te utvrđuje mjere zaštite u cilju sprječavanja negativnog utjecaja na pojedine vrste.«",
+   "explanation": "The Pravilnik gives the reporting and monitoring system to the Državni zavod za zaštitu prirode. The 2016 amendment replaced that body with the Hrvatska agencija za okoliš i prirodu (čl. 3–4 of 2016/73/1745). Finders must report to that body within 24 hours, and it drafts the protocols and management plans. Since 2019/14/276 (čl. 36, and čl. 35 for čl. 151), the Law says reports go to the Ministry, which runs the system, and the Agency has been removed from the Law. The Agency itself was wound up (2018/118/2345, čl. 73). The bylaw still names a body that no longer exists as the addressee of a citizen's reporting duty, and was never aligned with the Law.",
+   "defence": "Under čl. 73 of the Zakon o izmjenama i dopunama Zakona o zaštiti okoliša (2018/118/2345), the Ministry took over all of the Agency's tasks, and the Agency was struck off. A reference to the Agency is read as a reference to the Ministry, and the Law itself now tells finders whom to report to, so nobody is misled about substance.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S34-04",
+  "bylaw": "2013/144/3086",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/144/3086",
+   "title": "Pravilnik o strogo zaštićenim vrstama",
+   "id": "2013/144/3086#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 5 st. 1 and st. 3 (uvodna rečenica, t. 4)",
+   "bylaw_quote": "4) razlogu iz članka 155. stavka 2. Zakona zbog kojeg se traži dopuštenje;",
+   "law_provision": "Zakon o izmjenama i dopunama Zakona o zaštiti prirode, čl. 80 (2018/15/316); čl. 37 (2019/14/276)",
+   "law_quote": "U članku 155. stavak 1. briše se. U dosadašnjem stavku 2., koji postaje stavak 1.,",
+   "explanation": "Čl. 5 of the Pravilnik refers to 'članka 155. stavka 2.' of the Law in two places: as the list of permissible reasons for a derogation, and as the permit for prohibited acts. It also refers to 'člankom 156. stavkom 1.' for the statutory content of the application. In 2018 old stavak 1 of čl. 155 was deleted and the reasons moved to stavak 1, while the new stavak 2 restricts derogations for birds. In 2019 the paragraph numbering of čl. 156 was removed. The bylaw's cross-references now point to the bird restriction and to a non-existent paragraph, so the required content of the application must be reconstructed.",
+   "defence": "The intended targets (the list of derogation reasons and the statutory application content) are obvious from context, and the Ministry's application form fills the gap. The renumbering is the legislator's doing, not a defect of the bylaw as adopted.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "S34-06",
+  "bylaw": "1992/46/1195",
+  "kind": "single",
+  "a": {
+   "bylaw": "1992/46/1195",
+   "title": "Pravilnik o radu Odbora \"Nagrade Vladimir Nazor\"",
+   "id": "1992/46/1195#1",
+   "category": "procedure",
+   "bylaw_provision": "uvod (preamble)",
+   "bylaw_quote": "i članka 7. stavka 1. Zakona o \"Nagradi Vladimir Nazor\" (\"Narodne novine\", br. 27/91), ministar prosvjete, kulture i športa donosi",
+   "law_provision": "Zakon o \"Nagradi Vladimir Nazor\", čl. 7 (1991/27/757)",
+   "law_quote": "Prijedlog pravilnika utvrđuje Odbor, po prethodno pribavljenom mišljenju nadležnog radnog tijela Sabora Republike Hrvatske.",
+   "explanation": "The Law sets a specific adoption procedure. The Odbor (appointed by the Sabor) determines the draft, after a prior opinion of the competent Sabor working body, and the minister then adopts it. The preamble names only the minister acting under čl. 7 and the old Zakon o upravi. It mentions neither the Odbor's proposal nor the Sabor body's opinion. If either step was skipped, the whole Pravilnik was adopted in breach of the procedure the Law prescribes.",
+   "defence": "Neither the Law nor any general rule in 1992 required the preamble to recite the proposal and opinion. The Odbor may well have prepared the text, and the minister's adoption presupposes it. The Pravilnik has been applied without challenge for over three decades by successive Sabor-appointed Boards.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S34-09",
+  "bylaw": "2011/121/2415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/121/2415",
+   "title": "Pravilnik o načinu prikupljanja podataka te sadržaju i načinu vođenja zbirke podataka",
+   "id": "2011/121/2415#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4",
+   "bylaw_quote": "Privatni detektiv smije objavljivati slike i podatke u sredstvima javnog priopćavanja radi traganja za nestalim osobama i predmetima ili radi pribavljanja podataka i informacija.",
+   "law_provision": "Zakon o privatnim detektivima, čl. 19 st. 3 and čl. 7 st. 1 podst. 3 (2009/24/528)",
+   "law_quote": "Privatni detektiv ne smije objavljivati niti na bilo koji drugi način učiniti dostupnima podatke do kojih je došao obavljanjem ugovorenog posla niti drugoj osobi omogućiti objavljivanje tih podataka.",
+   "explanation": "The Law flatly forbids a detective to publish or otherwise make available data obtained in performing a contracted job. Under čl. 7 st. 1, publishing or making such data available is a ground for revoking the detective's licence. The Pravilnik expressly permits publishing images and data in the media, both to trace missing persons and things and, generally, 'radi pribavljanja podataka i informacija'. A bylaw cannot turn a statutory prohibition into a permission. The provision also authorises publication of third parties' personal data without a statutory basis (Ustav čl. 35 and 37). A detective relying on it risks losing the licence under the Law.",
+   "defence": "Read narrowly, čl. 4 concerns material the client supplies for a public appeal (for example a photo of a missing relative), which is arguably not data the detective obtained by performing the job. Such appeals are a recognised, socially useful method. Čl. 34 authorises the minister to regulate the 'način prikupljanja podataka'.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S34-10",
+  "bylaw": "2011/121/2415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/121/2415",
+   "title": "Pravilnik o načinu prikupljanja podataka te sadržaju i načinu vođenja zbirke podataka",
+   "id": "2011/121/2415#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 podst. 5",
+   "bylaw_quote": "– kandidate za zapošljavanje i radnike samo uz njihov pristanak,",
+   "law_provision": "Zakon o privatnim detektivima, čl. 9 st. 2 podst. 8 (2009/24/528)",
+   "law_quote": "– kandidatima za zapošljavanje i radnicima samo uz njihov pisani pristanak, a koje je prema posebnom propisu ovlašten prikupljati poslodavac,",
+   "explanation": "The Law allows information about job candidates and employees to be collected only with their written consent, and only information that the employer itself may collect under special regulations. The Pravilnik restates the rule as requiring only 'pristanak' (any consent, including oral or implied) and drops the limit to data the employer may lawfully collect. Both are safeguards of the persons' privacy and personal data (Ustav čl. 35, 37). Restated in the bylaw without them, the rule is wider than the Law allows.",
+   "defence": "Čl. 7 of the Pravilnik is only a descriptive list ('mogu se odnositi na'); the Law applies directly and its stricter conditions prevail. A reader of the Law loses nothing.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S34-11",
+  "bylaw": "2011/121/2415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/121/2415",
+   "title": "Pravilnik o načinu prikupljanja podataka te sadržaju i načinu vođenja zbirke podataka",
+   "id": "2011/121/2415#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 podst. 7 and 11–18",
+   "bylaw_quote": "– prijevare u gospodarstvu, – prijevare pri osiguranju, – izbjegavanje obveza dužnika po kreditima, – kršenje bračnih ugovora,",
+   "law_provision": "Zakon o privatnim detektivima, čl. 9 st. 2 and čl. 8 st. 2 (2009/24/528)",
+   "law_quote": "Ne smije se sklopiti ugovor o obavljanju poslova koji nisu dopušteni ovim Zakonom i onih poslova kojima bi bila ugrožena ljudska prava i temeljne slobode drugih osoba",
+   "explanation": "The Law lists the matters on which a detective may collect information (čl. 9 st. 2). Contracts for work the Law does not permit are prohibited, void (čl. 8 st. 2 and 4) and a misdemeanour (čl. 35 t. 4). As to crimes, the Law admits only those prosecuted by private action (čl. 9) and requires ex officio crimes to be reported to the police or DORH (čl. 11 st. 2). The Pravilnik's čl. 7 adds subjects not in the Law: breach of contracts and business secrets, threats and harassment, IP infringement, the grey economy and undeclared work, economic and insurance fraud (ex officio crimes), evasion of loan obligations, breach of marriage contracts, and locating addresses. Read with čl. 8 st. 2, this purports to widen by bylaw the lawful scope of private investigation into other people's private lives (Ustav čl. 35, 37).",
+   "defence": "Most added items can be read into the Law's own categories, such as persons who caused damage to the client, the personal and property status of citizens, evidence needed before courts, or the business performance of companies. The list only describes what collected data 'may relate to' and grants no investigative powers beyond čl. 9–12 of the Law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

@@ -1,0 +1,231 @@
+[
+ {
+  "cid": "C16332e18",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "Article 112.g is inserted by art. 47 of the same amending act (NN 59/2026) that contains the citing penal provision; our consolidation did not apply the insert, so the target looks missing.",
+  "evidence": {
+   "citing_eli": "2026/59/728",
+   "citing_quote": "primjenjuje ugovorne odredbe, hardverske ili softverske tehnike koje otežavaju pružanje usluge popravka robe u suprotnosti s člankom 112.g stavkom 1. ovoga Zakona",
+   "target_eli": "2026/59/728",
+   "target_quote": "(1) Proizvođač tvorac ne smije primjenjivati ugovorne odredbe, ni hardverske ni softverske tehnike koje otežavaju pružanje usluge popravka robe"
+  }
+ },
+ {
+  "cid": "C7935e686",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: insert not applied",
+  "explanation": "Article 112.g (stavak 2 on independent repairers) is inserted by the same amending act NN 59/2026; our consolidation missed the insertion.",
+  "evidence": {
+   "citing_eli": "2026/59/728",
+   "citing_quote": "sprječava neovisne servisere da upotrebljavaju rezervne dijelove za pružanje usluge u suprotnosti s člankom 112.g stavcima 2. ovoga Zakona",
+   "target_eli": "2026/59/728",
+   "target_quote": "(2) Osim obveza koje proizlaze iz propisa kojima se uređuje zaštita prava intelektualnog vlasništva, proizvođač tvorac ne smije sprečavati neovisne servisere"
+  }
+ },
+ {
+  "cid": "C9fed6931",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parsing",
+  "explanation": "The phrase is a list 'članka 54. stavka 4. podstavka 1. i stavka 5., članka 70. stavka 5.'; the bare 'stavka 5.' belongs to article 54 (which has stavak 5), not article 37. All cited units exist.",
+  "evidence": {
+   "citing_eli": "2013/80/1658",
+   "citing_quote": "članka 54. stavka 4. podstavka 1. i stavka 5., članka 70. stavka 5., članka 71. stavka 2. i članka 197. ovoga Zakona"
+  }
+ },
+ {
+  "cid": "C7a665a68",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parsing",
+  "explanation": "'stavaka 1. i 5.' belongs to članka 175 (which has stavci 1-6), not to the preceding article 50."
+ },
+ {
+  "cid": "Cc8f5a248",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parsing",
+  "explanation": "'stavaka 1., 2., 3. i 5.' belongs to članka 175 (stavci 1-6 exist), not to article 50."
+ },
+ {
+  "cid": "C4b0aa577",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Transitional article 246(5) still cites 'članka 24. stavka 5.' (pravilnik on content of the request), but NN 15/2018 replaced article 24 with a text of only three stavci without that paragraph, and did not amend article 246. The reference now points to a non-existent stavak.",
+  "evidence": {
+   "citing_eli": "2013/80/1658",
+   "citing_quote": "(5) Ministar će propise iz članka 24. stavka 5., članka 52. stavka 5.",
+   "target_eli": "2018/15/316",
+   "target_quote": "(3) Ocjena prihvatljivosti ne provodi se za strategiju, plan, program ili zahvat neposredno povezane i nužne za upravljanje područjem ekološke mreže."
+  }
+ },
+ {
+  "cid": "Cc0c91f13",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parsing",
+  "explanation": "'stavka 8.' belongs to članka 48 (which has stavci 1-11 incl. 8); 'članka 23.' is cited without a stavak. All cited units exist."
+ },
+ {
+  "cid": "C960619c7",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Article 25 still refers to the pravilnik under 'članka 11. stavka 4.', but NN 76/2007 deleted stavak 4 of article 11 and left article 25 unchanged.",
+  "evidence": {
+   "citing_eli": "2003/173/2497",
+   "citing_quote": "Pravilnik kojim se uređuju pitanja iz članka 7. stavka 5. i članka 11. stavka 4. ovoga Zakona",
+   "target_eli": "2007/76/2412",
+   "target_quote": "U članku 11. stavak 4. briše se."
+  }
+ },
+ {
+  "cid": "C182cb87d",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parsing",
+  "explanation": "'stavka 1. točke 8.' belongs to članka 86 (st. 1 has numbered točke 1-..., incl. 8), not to article 70. Cited units exist."
+ },
+ {
+  "cid": "C99183f98",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parsing",
+  "explanation": "'stavka 3.' belongs to članka 32 (stavak 3 exists: 'Program mjerenja donosi ministar'); članak 23 is cited without a stavak."
+ },
+ {
+  "cid": "Ceb75a3ea",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C3e50233a",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "Cdc65fe9b",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C59fbd2ee",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C29e45dc3",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C470da428",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 90. stavka 2. i članka 105. Uredbe (EU) 2016/429' refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C6aab0552",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 84. stavka 2. točkama a) i b)' is followed by 'Uredbe (EU) 2016/429' and refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C3fbd3dd9",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "Cbc8cbe0d",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "Cd928bad3",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "Cf96f92bd",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C99b76af4",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 10. stavka 5.' is cited together with 'Uredbe (EU) 2016/429'; it refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C7cbb9532",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 90. stavka 2. i članka 105. Uredbe (EU) 2016/429' refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "C491cc084",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law",
+  "explanation": "'članka 84. stavka 2. točkama a) i b)' is followed by 'Uredbe (EU) 2016/429' and refers to the EU Regulation, not to this Law."
+ },
+ {
+  "cid": "Cd473992c",
+  "verdict": "artefact",
+  "artefact_cause": "parser: point 4 merged into point 3 line",
+  "explanation": "The 1991 text of art. 220 stavak 2 contains point '4. kad je osoba umrla u organizaciji zdravstva' but printed on the same line as point 3, so the parser missed point 4; the reference is valid."
+ },
+ {
+  "cid": "Cdfaa6f3a",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: unlabelled remaining sentence of stavak 3",
+  "explanation": "Stavak 3 of art. 190 exists (the 2024 amendment only deletes its first sentence, 'U stavku 3. prva rečenica briše se'); our consolidation lost its '(3)' label, so the reference to stavak 3 is valid.",
+  "evidence": {
+   "citing_eli": "2024/127/2097",
+   "citing_quote": "U stavku 3. prva rečenica briše se."
+  }
+ },
+ {
+  "cid": "C8185e586",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: unlabelled remaining sentence of stavak 3",
+  "explanation": "Stavak 3 of art. 190 exists (the 2024 amendment only deletes its first sentence, 'U stavku 3. prva rečenica briše se'); our consolidation lost its '(3)' label, so the reference to stavak 3 is valid.",
+  "evidence": {
+   "citing_eli": "2024/127/2097",
+   "citing_quote": "U stavku 3. prva rečenica briše se."
+  }
+ },
+ {
+  "cid": "Ceab27a70",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: unlabelled remaining sentence of stavak 3",
+  "explanation": "Stavak 3 of art. 190 exists (the 2024 amendment only deletes its first sentence, 'U stavku 3. prva rečenica briše se'); our consolidation lost its '(3)' label, so the reference to stavak 3 is valid.",
+  "evidence": {
+   "citing_eli": "2024/127/2097",
+   "citing_quote": "U stavku 3. prva rečenica briše se."
+  }
+ },
+ {
+  "cid": "Ccea33ef0",
+  "verdict": "artefact",
+  "artefact_cause": "detector: list parsing",
+  "explanation": "'stavaka 1., 3. i 6.' belongs to članka 47 (stavci 1-6 exist), and 'članka 21.' is cited without stavak. All cited units exist."
+ },
+ {
+  "cid": "C33422719",
+  "verdict": "fault",
+  "fault_type": "reference-to-deleted-unit",
+  "severity": "clerical",
+  "explanation": "The entry-into-force exception covers 'članaka 127. – 145.', but NN 110/2021 deleted article 145 (now 'Brisan.') without adjusting article 297; the range now includes a deleted article.",
+  "evidence": {
+   "citing_eli": "2018/21/419",
+   "citing_quote": "osim članaka 127. – 145. ovoga Zakona koji stupaju na snagu na dan koji će biti određen",
+   "target_eli": "2021/110/1928",
+   "target_quote": "Članak 145. briše se."
+  }
+ }
+]

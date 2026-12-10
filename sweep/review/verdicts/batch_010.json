@@ -1,0 +1,308 @@
+[
+ {
+  "cid": "Ce039bf9f",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article consists of a single unnumbered paragraph (no numbered stavci); the cited stavak 2 exists only as the second sentence, which was probably meant.",
+  "evidence": {
+   "citing_eli": "1991/18/577",
+   "citing_quote": "Ako predškolska organizacija u određenom roku ne ispuni potrebne uvjete prema stavku 2. ovoga članka",
+   "target_eli": "1991/18/577",
+   "target_quote": "Ako prosvjetna inspekcija ili općinski orgeni uprave nadležni za poslove obrazovanja utvrde da ne postoje uvjeti za rad predškolske organizacije"
+  }
+ },
+ {
+  "cid": "C9b395fdb",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 77 is one unnumbered paragraph; 'stavka 1. i 2.' can only mean its first two sentences.",
+  "evidence": {
+   "citing_eli": "1991/18/577",
+   "citing_quote": "Odredbe stavka 1. i 2. ovoga članka shodno se primjenjuju i na radnike zaposlene kod osobe",
+   "target_eli": "1991/18/577",
+   "target_quote": "Ako je stručnim nalazom i mišljenjem liječničke komisije utvrđeno da je fizičko ili psihičko zdravlje osobe iz stavka 1. ovoga članka bitno narušeno"
+  }
+ },
+ {
+  "cid": "C8418e3e7",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "substantive",
+  "explanation": "Article 35 (definition of temeljni upis) has no točke and nothing about prekršaji; the third paragraph is a verbatim copy of the last paragraph of the penal article 46, where stavak 1 points 1 and 2 do exist. Stray/misplaced paragraph in art. 35.",
+  "evidence": {
+   "citing_eli": "1993/96/1878",
+   "citing_quote": "Protiv učinitelja prekršaja iz stavka 1. točke 1. i 2. ovoga članka neće se voditi postupak ako je prijavljivanje pravovremeno izvršila druga osoba.",
+   "target_eli": "1993/96/1878",
+   "target_quote": "2. tko sahranu umrle osobe bez dozvole nadležnog tijela izvrši prije prijavljivanja činjenice smrti matičaru (članak 23.)."
+  }
+ },
+ {
+  "cid": "C8b74cf64",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Transitional art. 190 cites članak 54. stavak 11 (naknada decision); NN 152/2024 replaced art. 54 with a single-paragraph text, so stavak 11 no longer exists, yet art. 190 was left unchanged.",
+  "evidence": {
+   "citing_eli": "2018/112/2167",
+   "citing_quote": "Ravnatelj će donijeti odluku iz članka 54. stavka 11. ovoga Zakona u roku od mjesec dana",
+   "target_eli": "2024/152/2503",
+   "target_quote": "Na temelju potvrđenog elaborata katastarske izmjere i podataka iz obnovljene/osnovane odnosno dopunjene zemljišne knjige izrađuje se katastarski operat katastra nekretnina."
+  }
+ },
+ {
+  "cid": "C6df7f70b",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Art. 133(2) refers to članak 6. stavak 12 (ministerial pravilnik on data management); NN 67/2023 replaced art. 6 with a text of 10 stavaka, so the cited stavak is gone and art. 133 was not updated.",
+  "evidence": {
+   "citing_eli": "2018/115/2243",
+   "citing_quote": "Ministar nadležan za poljoprivredu donijet će pravilnike iz članka 6. stavka 12., članka 7. stavka 8. i članka 8. stavka 4. ovoga Zakona",
+   "target_eli": "2023/67/1102",
+   "target_quote": "(10) Granične prijelaze i carinska mjesta iz stavka 7. ovoga članka uredit će uredbom Vlada Republike Hrvatske."
+  }
+ },
+ {
+  "cid": "C116a872d",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "Art. 97(1) requires the Pravilnik from članak 87. stavak 3, but NN 67/2018 replaced art. 87 with two stavci (the stavak on the Council's form of the property report was dropped); art. 97 was not updated.",
+  "evidence": {
+   "citing_eli": "2010/116/3051",
+   "citing_quote": "Vijeće će Pravilnik iz članka 87. stavka 3. i članka 89. stavka 3. ovoga Zakona donijeti u roku od tri mjeseca",
+   "target_eli": "2018/67/1363",
+   "target_quote": "(2) Ako je tijekom godine došlo do bitne promjene u imovini suca i osoba iz stavka 1. ovoga članka"
+  }
+ },
+ {
+  "cid": "Ce72ae70b",
+  "verdict": "artefact",
+  "artefact_cause": "detector: cross-product of stavci/podstavci list",
+  "explanation": "'stavcima 3. i 4. podstavcima 3. i 4.' is read as the existing units (st. 3 pod. 3; st. 4 pod. 3 and 4); stavak 3 has 3 podstavci but the reading is not unambiguously wrong."
+ },
+ {
+  "cid": "C3a995268",
+  "verdict": "artefact",
+  "artefact_cause": "detector: misattributed article (točka belongs to čl. 119 st. 4)",
+  "explanation": "Reference is 'članka 119. stavka 2. i stavka 4. točke 2.'; čl. 119 st. 4 has točka 2."
+ },
+ {
+  "cid": "C79e4787a",
+  "verdict": "artefact",
+  "artefact_cause": "detector: misattributed article (točke belong to čl. 70 st. 1 / čl. 127 st. 5, which have točka 2)",
+  "explanation": "All cited units exist: 70(1)(2), 127(5)(2), 55(6), 67(1), 95(4), 155(11), 161(7),(9), 162(6)."
+ },
+ {
+  "cid": "Cb3534bb7",
+  "verdict": "artefact",
+  "artefact_cause": "detector: elided 'članka' in list of articles",
+  "explanation": "'članka 47. stavka 5., 85. stavka 4., 87. stavka 6. i 88. stavka 2.' - all four units exist."
+ },
+ {
+  "cid": "C99315390",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Art. 58(3)(7)(d) cites članak 51. stavak 8 (and (e) stavak 10), but art. 51 has only 7 stavci; the lettered items seem to follow an older draft numbering (the duties are in art. 51 st. 4-6).",
+  "evidence": {
+   "citing_eli": "2025/155/2318",
+   "citing_quote": "d) ispunjavaju zahtjeve iz članka 51. stavka 8. ovoga Zakona",
+   "target_eli": "2025/155/2318",
+   "target_quote": "(7) Mjere iz stavka 6. ovoga članka smatraju se alternativnim mjerama politike za postizanje dijela obveznog kumulativnog cilja ušteda energije iz članka 44. ovoga Zakona."
+  }
+ },
+ {
+  "cid": "Ca437347c",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 41 st. 2 has three dash items (50/35/20 GWh); 'točke 2.' = second dash item."
+ },
+ {
+  "cid": "C62be99d0",
+  "verdict": "artefact",
+  "artefact_cause": "detector: positional dash item",
+  "explanation": "Art. 41 st. 2 has three dash items; 'točke 3.' = third dash item."
+ },
+ {
+  "cid": "C67a04f68",
+  "verdict": "artefact",
+  "artefact_cause": "detector: misattributed article (točka 4 belongs to čl. 64 st. 1)",
+  "explanation": "'64. stavka 1. točke 4.' exists in art. 64."
+ },
+ {
+  "cid": "Cfa0ff1f7",
+  "verdict": "artefact",
+  "artefact_cause": "detector: misattributed units in a list (točke 3,5,6,7 belong to čl. 23 st. 1)",
+  "explanation": "Art. 23 st. 1 and 2 have points 3, 5, 6, 7; the list is correctly drafted."
+ },
+ {
+  "cid": "C36deb8a7",
+  "verdict": "artefact",
+  "artefact_cause": "detector: misattributed units in a list (točke 3,5,6,7 belong to čl. 23 st. 2)",
+  "explanation": "Art. 23 st. 2 has points 3, 5, 6, 7."
+ },
+ {
+  "cid": "C328083d3",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 13 is one unnumbered paragraph of four sentences; 'stavka 2.' evidently means the second sentence (all revenues and expenditures set by the budget).",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Iz ukupnih prihoda iz stavka 2. ovoga članka financiraju se javne potrebe utvrđene ovim zakonom",
+   "target_eli": "1990/58/1136",
+   "target_quote": "Svi prihodi i rashodi društveno-političke zajednice utvrđuju se budžetom."
+  }
+ },
+ {
+  "cid": "C0319f8e3",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 16 is a single paragraph of three sentences; 'stavaka 1 i 2.' evidently means the first two sentences.",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Sredstva za namjene iz stavaka 1 i 2. ovoga članka daju se po jedinstvenim kriterijima",
+   "target_eli": "1990/58/1136",
+   "target_quote": "Sredstva za rad društvenih djelatnosti osiguravaju se u budžetu društvenu-političke zajednice"
+  }
+ },
+ {
+  "cid": "C385ed941",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 33 is a single paragraph; 'stavka 2.' evidently means the second sentence (provisional financing for up to three months).",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Privremeno financiranje, prema odredbi stavka 2. ovoga članka, može se vršiti najviše do svote",
+   "target_eli": "1990/58/1136",
+   "target_quote": "uvodi se privremeno financiranje, i to najduže za razdoblje od tri mjeseca"
+  }
+ },
+ {
+  "cid": "Cc41cade1",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 37 is a single paragraph; 'stavaka 1. i 2.' evidently means its first two sentences.",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Sredstva za druge javne potrebe, osim sredstava iz stavaka 1. i 2. ovoga članka",
+   "target_eli": "1990/58/1136",
+   "target_quote": "Sredstva za posebne namjene organa društveno-političke zajednice mogu se koristiti izravno sa žiro-računa budžeta"
+  }
+ },
+ {
+  "cid": "C77781e34",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 44 is a single paragraph; 'stavka 3' evidently means the third sentence (revenues not collected in the planned amount).",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Prihodi iz stavka 3 ovoga članka mogu se do ostvarenja u planiranom iznosu",
+   "target_eli": "1990/58/1136",
+   "target_quote": "Ako se budžetski prihodi društveno-političke zajednice ne naplate u planiranom iznosu do 31. prosinca"
+  }
+ },
+ {
+  "cid": "Cb50827a8",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 55 is a single paragraph; 'stavka 2.' evidently means the second sentence (deadline of 15 April).",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Prijedlog završnog računa budžeta i izvještaj organa iz stavka 2. ovoga članka o pregledu",
+   "target_eli": "1990/58/1136",
+   "target_quote": "Prijedlog završnog računa budžeta treba dostaviti organu nadležnom za kontrolu raspolaganja sredstvima radi pregleda do 15. travnja tekuće godine."
+  }
+ },
+ {
+  "cid": "C44584d6b",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 74 is a single paragraph; 'stavka 3.' evidently means the third sentence (ban on borrowing for regular activity).",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Izuzetno od odredbe stavka 3. ovoga članka, društveno-politička zajednica može se kratkoročno zaduživati",
+   "target_eli": "1990/58/1136",
+   "target_quote": "Društveno-politička zajednica ne može se zaduživati radi financiranja redovne djelatnosti organa društveno-političke zajednice"
+  }
+ },
+ {
+  "cid": "C4017b00a",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "clerical",
+  "explanation": "Article 74 is a single paragraph; 'stavka 4.' evidently means the fourth sentence (short-term borrowing).",
+  "evidence": {
+   "citing_eli": "1990/58/1136",
+   "citing_quote": "Skupština društveno-političke zajednice može ovlastiti Vladu ili izvršno vijeće da donese odluku iz stavka 4. ovoga članka.",
+   "target_eli": "1990/58/1136",
+   "target_quote": "Izuzetno od odredbe stavka 3. ovoga članka, društveno-politička zajednica može se kratkoročno zaduživati"
+  }
+ },
+ {
+  "cid": "C3d01e2d6",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Art. 4 consists of numbered točke 1-15 (only točka 1 has podstavci); 'podstavka 10. i 11.' means točke 10 and 11 (korištenje, promet).",
+  "evidence": {
+   "citing_eli": "2013/127/2751",
+   "citing_quote": "nositelj aktivnosti iz podstavka 10. i 11. ovoga članka",
+   "target_eli": "2013/127/2751",
+   "target_quote": "10. Korištenje otrovnih kemikalija i njihovih prekursora je pretvorba u drugu kemikaliju kemijskom reakcijom"
+  }
+ },
+ {
+  "cid": "C5731eaa4",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Art. 4 has numbered točke, not podstavci; 'podstavka 12.' means točka 12 (posebna aktivnost).",
+  "evidence": {
+   "citing_eli": "2013/127/2751",
+   "citing_quote": "posebne aktivnosti iz članka 4. podstavka 12. ovoga Zakona",
+   "target_eli": "2013/127/2751",
+   "target_quote": "12. Posebna aktivnost je svaka aktivnost koja uključuje znanstveno istraživanje"
+  }
+ },
+ {
+  "cid": "C2a49789b",
+  "verdict": "artefact",
+  "artefact_cause": "detector: misparse of article list (čl. 16 read as stavak of čl. 8)",
+  "explanation": "'članaka 8., 12., 15. stavka 4., 16., 18. i 23.' - art. 15 has stavak 4."
+ },
+ {
+  "cid": "C5f7f5cd3",
+  "verdict": "fault",
+  "fault_type": "reference-to-nonexistent-unit",
+  "severity": "substantive",
+  "explanation": "Penal art. 166(1) refers to implementing regulations 'iz članka 184. stavak 1. i 2.', but art. 184 is a single-sentence transitional provision about packaging and contains no stavci or regulation-making power; the cross-reference is to the wrong article.",
+  "evidence": {
+   "citing_eli": "2021/84/1554",
+   "citing_quote": "provedbenim propisima iz članka 184. stavak 1. i 2. ovoga Zakona u utvrđenom roku",
+   "target_eli": "2021/84/1554",
+   "target_quote": "Ambalaža koja se stavlja na tržište Republike Hrvatske mora biti obuhvaćena sustavom proširene odgovornosti proizvođača"
+  }
+ },
+ {
+  "cid": "C1a0c0c7b",
+  "verdict": "artefact",
+  "artefact_cause": "parser/consolidation: inserted article labels '61.b'-'61.d' not recognised",
+  "explanation": "NN 145/2024 inserts članci 61.a-61.d, which exist in the published amendment."
+ },
+ {
+  "cid": "Cec4598c4",
+  "verdict": "artefact",
+  "artefact_cause": "detector: elided 'članka' in list of articles",
+  "explanation": "'članka 43. stavka 1. i 44. stavka 6.' - both units exist."
+ }
+]

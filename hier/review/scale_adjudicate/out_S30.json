@@ -1,0 +1,30 @@
+[
+ {
+  "key": "S30-06",
+  "bylaw": "2013/83/1804",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "low",
+  "category": "internal: wrong cross-reference",
+  "bylaw_provision": "čl. 5 st. 5 (st. 7 as published in 2013/83/1804; renumbered by čl. 3 st. 5 of 2018/59/1234)",
+  "bylaw_quote": "Protiv rješenja iz stavka 7. ovoga članka nije dopuštena žalba, već se može pokrenuti upravni spor.",
+  "law_provision": "n/a (internal); Pravilnik o izmjenama i dopunama, čl. 3 st. 5 (NN 59/2018, 2018/59/1234)",
+  "law_quote": "Dosadašnji stavci 5., 6. i 7. postaju stavci 3., 4. i 5.",
+  "reason": "The bylaw is still in force: nn_index and the local cache show no repealing or replacing act after its only amendment (2018/59/1234), and the authorising Zakon (39/13, 114/18) is still in force. As published, čl. 5 st. 7 referred to itself ('rješenja iz stavka 7.'), although the only rješenje in the article is the one in st. 6 ('Ministarstvo donosi rješenje kojim dozvoljava ili odbija zahtjev'). NN 59/2018 deleted st. 3-4 and renumbered st. 5-7 as st. 3-5 without changing the reference, so today st. 5 points to a stavak 7 that does not exist, while the rješenje is in st. 4. The intended target is clear: it is the only rješenje in the article, and čl. 8 st. 5 uses the same wording correctly ('Protiv rješenja iz stavka 4. ovoga članka'). The reference is wrong but easy to resolve, so the severity is low. The no-appeal effect does not depend on this provision, because a first-instance ministry rješenje has no second-instance body under ZUP čl. 105 st. 1.",
+  "one_line": "The no-appeal rule for decisions on including a product in the monitoring programme refers to a paragraph number that is wrong (it pointed to itself, and after 2018 to a paragraph that no longer exists), although it is obvious which decision is meant."
+ },
+ {
+  "key": "S30-07",
+  "bylaw": "2013/83/1804",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "internal: wrong cross-reference",
+  "bylaw_provision": "čl. 4 st. 5 (added by čl. 2 st. 4 of 2018/59/1234); secondarily čl. 9 st. 3",
+  "bylaw_quote": "Dodaci prehrani iz stavka 1. ovoga članka za koje je dostavljena obavijest i sva propisana dokumentacija prema stavcima 2. i 3. ovog članka smatraju se uvrštenim u program monitoringa te se mogu staviti na tržište Republike Hrvatske.",
+  "law_provision": "n/a (internal); Pravilnik o izmjenama i dopunama, čl. 2 st. 2-4 (NN 59/2018, 2018/59/1234)",
+  "law_quote": "U dosadašnjem stavku 4. koji postaje stavak 3. brišu se riječi: »elektroničkim putem«.",
+  "reason": "The bylaw is still in force (see S30-06). The same 2018 instrument that added čl. 4 st. 5 deleted old st. 3, which set how 'obavijest iz stavka 1.' and 'dokumentaciju iz stavka 2.' are submitted (that rule moved to the new čl. 2 st. 4, SISSI). It also renumbered old st. 4 as st. 3, so 'dokumentacija prema stavcima 2. i 3.' now points to the paragraph on the Ministry issuing a potvrda, which prescribes no documentation. The intended object is clear from the wording 'dostavljena obavijest i sva propisana dokumentacija': the st. 2 attachments submitted in the prescribed way. That makes this a wrong cross-reference. I reject the claim in the finding that market access becomes unclear: st. 5 makes inclusion depend on what the operator submits ('smatraju se uvrštenim'), not on a potvrda being issued, and the offence in the Zakon (čl. 12 st. 1 t. 9) is marketing 'bez prijave'. A reader therefore resolves it, so the severity is low. Separately, čl. 9 st. 3 still lists 'proizvode iz članka 4., 5., 7. i 8.' although čl. 7 was deleted by 2018/59/1234 čl. 4. That reference is stale and has no operative effect.",
+  "one_line": "A 2018 amendment says supplements may be sold once the notice and 'documents under paragraphs 2 and 3' are filed, but paragraph 3 is now about the ministry's confirmation and lists no documents; what is meant is still clear."
+ }
+]

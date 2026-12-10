@@ -1,0 +1,186 @@
+# Pipeline status (orchestrator notes; updated 2026-12-04 ~21:00 CET)
+
+## Standing rules
+- User: check usage every 30 min (cron job at :13/:43 runs mcp__ccd_session_mgmt__get_usage); at >=70% of any
+  applicable plan limit, wrap up and pause (stop new agents, regenerate report, record what is left).
+- Track tokens: `python -I -X utf8 hier/token_usage.py`; report section in REPORT.md.
+- No contact with authorities; publish nothing without permission; NN_OFFLINE=1 for agents; one NN fetch process.
+- Build adjudication inputs only after the reviewer's completion notification:
+  `python -I -X utf8 hier/review/make_scale_adjudication.py S25` (batch ids as args).
+
+## Scale review (30 batches S00-S29; S24-S29 random stratum mostly)
+- Reviews done: all 30.
+- Adjudications done: all done (37 files).
+- Side findings verified (verdicts_h/side.json: 12 conf incl. our-data row 12, 1 FP) -> Appendix B5.
+- To do after each review: make_scale_adjudication.py <id>, then launch adjudicator (prompt template =
+  ADJ_BRIEF + SCALE_ADJ_NOTE, output out_<id>.json, scratch adj_<id>/).
+
+## After all adjudications
+1. Blind re-check: `python -I -X utf8 hier/review/make_recheck.py 30 2` -> J_RC0/J_RC1 in
+   scale_adjudicate/recheck/; launch two fresh adjudicators (output recheck/out_RC<i>.json); then
+   `make_recheck.py --compare` -> compare.json. Add agreement rate to the report (S07 11/11 and S08 15/15
+   confirmed raised the question of lenient adjudicators).
+2. `python -I -X utf8 hier/report_tables.py` then `hier/report_main.py` -> hier/out/report/REPORT.md.
+3. Side findings in hier/review/side_findings.md: quote-check them (one small verifier) before Appendix B.
+4. Token usage final: hier/token_usage.py; REPORT.md token section.
+5. Private doc via docs connector (not shared); final reply to user.
+
+## Verifiers
+- H packs: h1_0 h1_1 h2_0 h2_1 h2_2 h6 hx_0 hx_1 all done (verdicts_h/).
+- Ustav: ustav_0 done (17 conf), ustav_1 done (2 conf: abortion law 1978, public order law 1977 never
+  replaced), ustav_2 done, ustav_3 done (6 conf, 3 fixed later).
+
+## Catalogue
+- Rebuilt with list-aware repeals + list-item fix (run_catalog3.log): 10,245 bylaw acts, 5,717 base,
+  3,370 in force?; 2023/96/1433 correctly in force. Checks rerun (run_bylaw_checks4.log).
+- NN old-bylaw fetch (b19kve9t1) status unknown; check before final numbers; rerun catalogue+checks if more cached.
+
+## Notes for the report
+- Adjudicators' severity calibration varies (brief: any fee/sanction without basis = high).
+- H2: survival clauses missed by detector; overdue successor bylaws are the systemic issue.
+- U4 detector: most "nalaže se" are case-level orders (19/26 false positives).
+- strata: exclude bylaws whose 'none' entry says repealed/lapsed (S10 2023/81/1286, S15 2019/116/2319, S20 2016/72/1710, ...) from denominators
+- S14-09 rejection cites Reg. 2019/1020 Art. 14(4)(h), 16(5) and Dir. 2014/90/EU in Annex I from memory: check via EUR-Lex SPARQL (CELEX 32019R1020) before relying on it.
+- S14 side note (not reviewed): 2025/104/1464 čl. 11 uses 20-6 h night for pupils; ZoR čl. 69 st. 2 uses 19-7 h for minors in industry.
+- S22-04 UNSURE because 2023/21/365 (Izmjene Pravila HOK) is not cached; S23-22 correction 2026/135/1681 not cached.
+- Dedupe in narrative: U2L_41 = U1_08 (electoral districts gap 2023-10-01..11-02); U2L_02 = U1_01 (Prekrižje Plešivičko); U2B_05 = U4_07 (school enrolment).
+- Our consolidated Zakon o cestama still has 2011 čl. 71 st. 1 ('obvezujuće'), replaced by 2013/54 čl. 31 (found by adj S28) -> Limits section.
+- ~20:30: all 37 scale adjudications done; recheck J_RC0/J_RC1 (30 items) running -> then make_recheck.py --compare, report_tables, report_main (recheck line auto-added).
+- report_main now has: Ustav highlights section (hand-written, USTAV_HIGHLIGHTS), dedupe map USTAV_SAME (28 distinct cases), limits on severity calibration and our data errors. report_tables: B5 side findings; zombie laws excluded from laws total (87 confirmed).
+## Done (2026-12-04 evening)
+- All 30 reviews, 37 adjudications, recheck (26/30 = 87%), side findings (B5), ustav_0..3 done.
+- NN fetch finished (32,097 acts); catalogue rebuilt (run_catalog4.log: 21,853 acts, 13,718 base, 6,690 in force?), checks rerun (run_bylaw_checks5.log).
+- Projection frame frozen: hier/out/bylaw_candidates_frame.json (candidates the samples were drawn from); population recount in scale_population.json (2015+ frame 1,829; 795 pre-2015 not sampled).
+- Private doc: (private doc, not in the repo) (not shared).
+- Open follow-ups: H2 pool now 3,239 (3,015 pre-2015) unverified; pre-2015 bylaws not sampled; S14-09 EU citations from memory.
+## Round 2 (user: "Only review the currently in force ones")
+- Older in-force sample: select_old.py -> old_bylaws.json (30 of 794 eligible), batches S30-S35 (stratum random_old), reviewers running; old_frame=794 in scale_population.json; report_tables projects random_old.
+- Fetched 23 missing acts (scratch/fetch_missing.py); resolver running -> verdicts_h/resolve_missing.json (apply to out_*/ustav_2 after).
+- S14-09: SPARQL shows 32019R1020 cdm:work_cites_work 32014L0090 (fits Annex I listing); article points 14(4)(h)/16(5) still from memory.
+- Next: sample of new H3/H4 candidates (in-force bylaws only), then adjudicate S30-S35, report + doc update.
+- Resolver applied (apply_resolve.py; backups in $TEMP/bylaw_bak/resolve): S22-04 -> CONFIRMED medium; S23-22/S27-00/S12-12 caveats cleared; U2B_23/24/29 -> FALSE_POSITIVE. Side note: Vrhovine 2004/8/245 applied taxes from 1.1.2004 but entered into force 29.1.2004 (before the ruling; replaced 2007) - historical, not added.
+- Older sample: catalogue misses found by reviewers: 1992/44/1099 repealed by name by Uredba NN 59/1993 čl. 20; 2011/1/8 repealed by 2013/76/1549 čl. 5; lapsed without express repeal: 1992/13/281, 2014/55/1032, 2011/38/915, 2009/97/2478. -> Limits: "in force" for older bylaws overstates.
+
+## Round 2 finished (2026-12-04, ~22:10 UTC)
+- Older random stratum (S30-S35, pre-2015): 30 drawn, 6 repealed/lapsed (in-force share 80%, CI 63-90%), 24 reviewed.
+  17/24 with a defect, 8/24 medium or high, 4/24 high. Projection to 794 catalogued (~635 in force): ~450 / 212 / 106.
+  New high findings: S34-09 detectives may publish data (2011/121/2415 čl. 4), S34-02 hybrids strictly protected
+  (2013/144/3086 čl. 4 st. 4), S32-10 treatment team sets length of minors' compulsory treatment (2013/150/3177 čl. 9),
+  S33-05 medical-device maker registration conditions (2013/84/1875 čl. 12-13). S34-06 UNSURE (Nazor award procedure).
+- Scaled review totals: 180 bylaws, 308 confirmed (51 high, 144 medium, 113 low). All bylaw findings: 500 (71 high).
+- Seafarers' contribution-base orders: verdicts_h/seafarers.json. Order in force (2025/156/2357) not retroactive;
+  10 of 12 orders 2015-2026 applied retroactively from 1 January (pattern note only, not counted).
+- Report regenerated (report_tables, token_usage, report_main); private doc updated (rev 14).
+- Tokens to 21:59 UTC: 2,106,692,318 in 11,472 requests; 123 sub-agents.
+- Not done, by decision: H2's 3,239 candidates (bylaws on a repealed law: not validly in force, out of scope).
+
+## Round 3: cheaper law-grouped pipeline (started 2026-12-05 ~00:00 local)
+User asked: implement the cheaper pipeline, run another batch, report back.
+- New files: select_lawgroup.py (law-grouped, risk-ordered batches), make_group_texts.py (inputs, law once per batch),
+  LAWGROUP_BRIEF.md (Sonnet reviewer brief), make_group_adjudication.py (only medium/high + lapse claims),
+  LAWGROUP_ADJ_NOTE.md, eval_lawgroup.py (recall vs earlier confirmed findings + cost), scratch/usage_window.py.
+- Batch: 15 groups G01-G15, 75 bylaws (30 calibration = reviewed before, 45 new). lawgroup_bylaws.json / lawgroup_batches.json.
+- Reviewers: Sonnet (model "sonnet"), outputs lawgroup_out/G*.json, all 15 done. Adjudicators: Opus, lawgroup_adjudicate/out_G*.json.
+- Reviewer cost: 92.2M tokens for 75 bylaws = 1.23M/bylaw (old Opus scale review 3.67M/bylaw; old adjudication 2.28M/bylaw).
+- G07: all 4 Judicial Academy bylaws lapsed 1.9.2026 (2026/77/904 čl. 7 deleted arts 21-31). Earlier HIGH finding S13-00
+  (2023/81/1285) is therefore on a lapsed bylaw: mark it in report/doc as no longer in force.
+- Usage: weekly 27% before batch, 31% at ~01:45 local.
+- Next: when all out_G*.json exist -> token_usage.py, eval_lawgroup.py (manual check of unmatched), report back
+  (recall by severity, cost per bylaw, new findings on the 45 new bylaws, full-run estimate). Cron a5543955 = usage check.
+
+## Round 3 finished (2026-12-05)
+- All 15 adjudications in. Eval: lawgroup_eval.json (manual: lawgroup_eval_manual.json, S08-15/S08-16 spurious matches -> null).
+- Lapses: 12 lapse claims, 12 confirmed (9 lapsed, 3 repealed); 11 of 45 new bylaws (24%) not in force; plus G09-03
+  rejected because 2019/97/1896 čl. 12 was a spent one-off. Calibration: 2023/81/1285 lapsed (S13-00 high + S13-02 drop).
+- Adjudicated findings: 109 -> 64 CONFIRMED (45 high, 19 medium), 41 REJECTED, 4 UNSURE.
+- New bylaws (34 in force): 37 confirmed (28 high, 9 medium) on 19 bylaws.
+- Recall vs reference (excl. lapsed): high 10 ref / 9 found / 8 confirmed; medium 25 / 17 / 10; low 19 / 10 / 4.
+  Misses: 7 of 15 unmatched medium + 1 of 2 high were FOUND but rated medium/pitanje -> filtered out of adjudication
+  (65 medium/pitanje rows overall). Missed outright: NIAS online-only pattern x3 (S01-19, S02-13, S02-18), S01-17,
+  S03-10, S03-18, S08-02, S08-15; S02-17 is about a past version (out of today's scope).
+- Extra confirmed on calibration bylaws (missed by the old 2x Opus pipeline): 9 (6 high: G01-07/08/09, G09-07/08, G10-18).
+- Cost: review 92.2M + adjudication 128.0M = 220.2M for 75 bylaws = 2.94M/bylaw (old 5.95M, -51%).
+  Adding medium/pitanje to adjudication: est. +0.9M/bylaw -> ~3.9M.
+- Usage: weekly 33% (all models), 25% Fable at end.
+- Open: S13-00 correction in report/doc; fold round-3 findings into report/doc; decide on adjudicating the 65
+  medium/pitanje rows.
+- Candidate (not adjudicated, raised by G05p adjudicator): 2019/33/705 čl. 25 portal-only filing vs ZUP čl. 71 st. 3 / čl. 3 st. 1.
+
+## Round 3 extra + round 4 (2026-12-05, ~02:30 local)
+- User: "Yes do both, implement the better filter and start on another batch of cheaper, improved pipelines".
+- Filter widened (make_group_adjudication.py: every medium+high; `--extra` built J_G<nn>p for round 3's 65 medium/pitanje
+  rows, adjudicated by resuming the original adjudicators -> out_G<nn>p.json, all 13 done).
+  Round 3 final (eval_lawgroup.py G01-G15): recall high 9/10, medium 13/25 (found 17); low 4/19. New bylaws (34 in force):
+  33 high + 13 medium on 23 bylaws. p rows: 14 of 65 confirmed. Cost round 3: review 1.23M + adjudication 2.68M = 3.91M/bylaw
+  (old 5.95M); resuming adjudicators was NOT cheaper per row (~1.1M/row).
+- LAWGROUP_BRIEF.md: "Lessons from the first round" section added (amendments, authorisation elsewhere, declaratory
+  no-appeal, sister rulebooks, law changed after bylaw, EU law, literal severity). G17 reviewer then caught the NIAS pattern.
+- select_lawgroup.py `new TARGET PER_GROUP` mode (from 1995, MIN_GROUP=3). Round 4 = G16-G31, 86 new bylaws, all reviewed
+  (Sonnet), all J_G16..J_G31 built, adjudicators launched. Done so far: G16 G18 G19 G20 G21 G23 G27 G28 G30.
+  Pending: G17 G22 G24 G25 G26 G29 G31. G23 = six 1998 founding decrees, all lapsed (status_check rows "G23-S-...").
+  Lesson: exclude one-off founding decrees (Uredba o osnivanju) of old institutions from future selection.
+- report_tables.py: not_in_force_now() drops earlier findings on bylaws later confirmed lapsed (S13-00/S13-02 dropped),
+  lawgroup_findings() -> final_lawgroup_findings.json + appendix A3 + stats["lawgroup_review"]; report_main.py has the
+  law-grouped paragraph + correction line; top_findings includes lawgroup. Backups in scratch/bak_r4/.
+- eval_lawgroup.py takes a batch range (G01-G15 -> lawgroup_eval.json; others -> lawgroup_eval_Gxx_Gyy.json).
+- Doc (private doc, node b3c3e39c-55fb, rev 14, copy scratch/doc_rev14.txt) NOT yet updated: plan one
+  update after round 4: table .806 (scaled row 306/50/144/112 + law-grouped row), paragraph after .1199 (law-grouped +
+  correction), .5023 "Sixteen high... all 71" + new rows in table .5109, cost section .11752/.12004, method .9896, limits .10891.
+- Usage: weekly 42% all models / 27% Fable at ~02:30.
+
+## Doc refresh (2026-12-05, ~11:30 local)
+- Session ended before round-4 adjudicators G22 G24 G25 G26 G31 finished: NO out_G22/24/25/26/31.json. 30 bylaws,
+  104 medium/high rows await adjudication (J_G*.json exist). Resume = relaunch fresh adjudicators on those J files.
+- Round 4 adjudicated so far (G16-G21, G23, G27-G30; 56 bylaws): 15 lapsed/repealed, 41 in force, 27 high + 17 medium +
+  3 low on 23 bylaws (lawgroup_eval_G16_G31.json). Law-grouped totals (rounds 3-4): 104 final (66/35/3), new 91 on 46 bylaws.
+- All bylaw findings: 602 (136 high / 280 medium / 186 low) in 214 bylaws. Laws: 87 confirmed, 78 distinct.
+- Tokens: 2.78 billion, 15,389 requests, as of 2026-12-05 10:14 UTC (token_usage.json).
+- Doc (private doc) now: main tab b3c3e39c-55fb has "Top 20 findings, ranked" and "Attorney's test case:
+  Zakon o medijaciji" (34 findings from the private mediation review) at the top; results/cost/method/limits/appendix
+  updated; old 16-item list removed. New tab "All findings" (file 1f44fe27-d2af, node 11843fd7-ae63) holds every confirmed
+  finding, built from scratch/allf/*.md by scratch/build_all_findings.py.
+- Corpus pipeline found all ten part-A mediation findings again (R281-R288, R271-R274, by provision).
+
+## Round 4 completed (2026-12-08, ~17:45 local)
+- User: "proceed without usage limits". Re-ran the 5 adjudicators stopped on 12-05 (G22, G24, G25, G26, G31); no usage cron.
+- Results (confirmed / high): G22 10 (6 high, 4 on two orphan bylaws), G24 7 (1) + 1 lapsed, G25 7 (3) + 1 lapsed, G26 7 (6), G31 11 (9).
+- Fix: "orphan" status (basis repealed, bylaw never repealed) now counts as in force in report_tables.not_in_force_now()
+  and eval_lawgroup (backups in scratch/bak_r5/). Orphans: 2013/108/2414, 2018/68/1404.
+- Totals: 644 bylaw findings in 237 bylaws (161 high, 297 medium, 186 low); law-grouped 146 (91/52/3) on 132 bylaws;
+  131 new bylaws: 28 lapsed/repealed, 103 in force, 69 with a defect. 78 distinct law defects (unchanged).
+- Tokens: 2.91 B, 16,011 requests to 12-08 16:30 UTC; law-grouped 67 agents 711.4 M = 4.4 M per bylaw
+  (incl. ~60 M in the five stopped runs).
+- Doc rev 56 (main) / 35 (All findings): 42 rows inserted in place; counts, cost table, date chip updated;
+  Top-20 #20 swapped (veteran's carer -> cattle destroyed without compensation, G22-02). Export check: 722/722 rows,
+  8 diffs = earlier deliberate law-row fixes.
+
+## Round 5 (2026-12-10; user: "review the method of finding faults, make improvements if any, then do another batch
+## using a cheaper method. Do not go over 70% usage")
+- Usage at start: weekly all-models 42%. Cron f0328e2e checks every 20 min (stop new agents at 65%, stop all at 69%).
+- Method review (scratch/method_review.py, rounds 3-4): adjudication 483M vs review 228M tokens; 1.0M per adjudicated row.
+  Reviewer precision: high/argument 72%, medium/argument 37%, medium/pitanje 16% (28/173), high/pitanje 14% (3/22).
+  Rejection causes (257): authorisation elsewhere 35%, bylaw/provision not in force 15%, stale law text 14%,
+  restates law/ZUP 10%, EU basis 4%. Adjudicators raised 28 medium -> high.
+- Improvements: (1) make_shaky.py writes law_<slug>_SHAKY.txt per batch (failed/unparsed amendment instructions from
+  sweep/corpus/<slug>/log.json + unmerged amending acts), called by make_group_texts.py; (2) LAWGROUP_BRIEF.md: lessons
+  from rounds 3-4, SHAKY input, date from the task; (3) pitanje findings no longer adjudicated
+  (make_group_adjudication.needs: confidence != pitanje). Backups in scratch/bak_r5/.
+- Tried and dropped: Sonnet triage before Opus (TRIAGE_BRIEF.md; blind test on 36 adjudicated rows, 18 confirmed +
+  18 rejected: 0 rejects, so no saving). Files: lawgroup_triage/J_CAL*.json, T_CAL*.json, scratch/triage_cal_truth.json.
+- Batch: select_lawgroup.py new 60 6 -> G32-G43 (12 batches, 64 bylaws), texts built. Next: Sonnet reviewers
+  ("Law-group review Gxx"), then make_group_adjudication.py G32..G43, Opus adjudicators ("Adjudicate law-group Gxx",
+  same prompt as round 4 + today's date), then token_usage.py, eval_lawgroup.py G32-G43 (and G01-G15 last),
+  report_tables.py, report_main.py, build_all_findings.py (snapshot allf -> allf_prev first), doc rows via
+  scratch/ids_lookup.py + gen_ops.py, then report.
+- Results (2026-12-10): 12 reviewers (Sonnet), 118 rows adjudicated (Opus): 64 confirmed, 50 rejected, 4 unsure
+  (54% confirmed; rounds 3-4: 41%). 64 new bylaws, 3 lapsed/repealed (1996/10/140, 1997/101/1574, 2017/1/7),
+  33 with a confirmed defect: 61 findings (48 high, 11 medium, 2 low). Report now 704 bylaw findings (209/307/188).
+- Cost (lawgroup_eval_G32_G43.json): review 89.2M, adjudication 130.4M tokens = 3.43M per bylaw (round 4: 4.86M),
+  about 3.6M per confirmed defect (round 4: 4.7M). Triage calibration 5.3M extra. Weekly usage 42% -> 46%.
+- Follow-ups: 2026/52/652 tacitly replaced 2023/38/657 and carries over its two defects (exclusion on a fraud
+  "suspicion", electronic-only filing) -> review it. G41: the toll-service chapter of Zakon o naplati cestarine
+  applies only from 2027-03-01 while the old Zakon o cestama rules stopped on 2026-01-01 (gap noted, not a finding).
+  Consolidation errors found by reviewers/adjudicators: ZKP čl. 409.a (postponed), čl. 142, čl. 139 st. 5; ZOR
+  čl. 221.a-p, 18.a, 88 (NN 151/22); Zakon o službi u OSRH čl. 87, 88 st. 2 (NN 125/19 čl. 58-59 misapplied);
+  ZAIF 2020/2022 renumberings in bylaws 2019/26/541 and 2019/28/598.
+- Repo: git initialised (main), allowlist .gitignore, AGENTS.md (rules + task board), tools/task.py, PROMPTS.md.

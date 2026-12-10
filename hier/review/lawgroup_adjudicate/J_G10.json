@@ -1,0 +1,242 @@
+[
+ {
+  "key": "G10-00",
+  "bylaw": "2022/150/2313",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/150/2313",
+   "title": "Pravilnik o amaterskim radijskim komunikacijama",
+   "id": "2022/150/2313#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 2",
+   "bylaw_quote": "Kandidati su obvezni prilikom podnošenja zahtjeva za polaganje ispita za A razred uplatiti u korist Saveza naknadu za sudjelovanje na ispitu u iznosu koji određuje Savez, a rješenjem potvrđuje Agencija.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 69. st. 22. (NN 2022/76/1116)",
+   "law_quote": "polaganje radioamaterskog ispita, tehnički i drugi uvjeti uporabe amaterskih radijskih postaja i opreme propisuju se pravilnikom koji donosi Vijeće Agencije",
+   "explanation": "The bylaw obliges candidates to pay a fee to a private association (Savez), in an amount the association itself sets and the Agency merely confirms by rješenje (čl. 11 st. 1 does the same for the examination board's remuneration). The law authorises the bylaw to regulate the 'polaganje radioamaterskog ispita' but names no fee, no payee and no delegation of fee-setting to a private body. A monetary duty on citizens, with its amount left to a non-state body, is a limit on rights that Ustav čl. 16 and 90 reserve to the law (or at least to a bylaw that fixes it).",
+   "defence": "Art. 69(22) covers the conditions of the exam and the Savez is the traditional examiner; the Agency's confirmation by rješenje (appealable) supplies public control over the amount, and a cost-recovery fee is an incident of regulating the exam.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-02",
+  "bylaw": "2023/40/720",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/40/720",
+   "title": "Pravilnik o uvjetima dodjele i uporabe radiofrekvencijskog spektra",
+   "id": "2023/40/720#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 23 st. 6",
+   "bylaw_quote": "U slučaju pojave smetnji koje ugrožavaju rad drugih radiokomunikacijskih službi, Agencija će nositelju dozvole oduzeti dozvolu",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 84. st. 1. (NN 2022/76/1116)",
+   "law_quote": "Agencija će donijeti odluku o oduzimanju dozvole za uporabu radiofrekvencijskog spektra ako utvrdi da je ispunjen bilo koji od sljedećih uvjeta",
+   "explanation": "The bylaw makes interference with other services a direct ground for revoking a licence (the same bylaw also revokes on ITU cancellation, čl. 20 st. 9). ZEK čl. 84 st. 1 lists the grounds for revocation, and the grounds that deal with breach of licence conditions require prior measures of the inspector (points 2-4). Revocation as an immediate consequence of interference, without those prior measures, adds a ground for loss of the right that the law does not contain.",
+   "defence": "Point 5 and 6 of čl. 84 st. 1 (effective use of spectrum, protection against interference) can be read to cover interference, and the bylaw only specifies how the priority among licences is applied.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-04",
+  "bylaw": "2023/40/720",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/40/720",
+   "title": "Pravilnik o uvjetima dodjele i uporabe radiofrekvencijskog spektra",
+   "id": "2023/40/720#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16 st. 3 t. 2",
+   "bylaw_quote": "koja mora biti diplomirani inženjer elektrotehničke struke, s odgovarajućim uvjerenjem o položenom stručnom ispitu, u skladu s posebnim propisima",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 68. st. 5. (NN 2022/76/1116)",
+   "law_quote": "odgovarajuću tehničku dokumentaciju koja se prilaže zahtjevu za izdavanje dozvola iz članka 77. ovoga Zakona",
+   "explanation": "The bylaw requires the author of the technical documentation to hold a specific professional qualification (university engineer of electrical engineering plus a professional exam). The law authorises the bylaw to prescribe the 'odgovarajuća tehnička dokumentacija' but not to restrict who may prepare it; restricting an activity to a profession interferes with the freedom of work and enterprise (Ustav čl. 49, 54) and needs a statutory basis. The bylaw refers to 'posebni propisi' without naming any.",
+   "defence": "The bylaw only repeats qualification rules that sector laws on professional practice already impose ('u skladu s posebnim propisima'), so it adds nothing.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-07",
+  "bylaw": "2023/45/782",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/45/782",
+   "title": "Pravilnik o dodjeli adresa i brojeva",
+   "id": "2023/45/782#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 2",
+   "bylaw_quote": "Pravo iz stavka 1. ovog članka može steći operator uz uvjete propisane Zakonom i ovim pravilnikom.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 127. st. 2. (NN 2022/76/1116)",
+   "law_quote": "Pravo na podnošenje zahtjeva ima i poduzetnik koji nije operator elektroničkih komunikacijskih mreža i/ili usluga, u svrhu pružanja posebnih usluga.",
+   "explanation": "The bylaw limits the right to acquire addresses and numbers to 'operator', whereas the law also gives the right to submit an application to an undertaking that is not an operator, for the purpose of providing special services. The bylaw narrows the personal scope of a statutory right; the text otherwise (čl. 8) also provides for non-operators as secondary allocatees.",
+   "defence": "Čl. 3 st. 2 concerns the acquisition of the right of use in general, and the bylaw's later provisions admit non-operators in the specific procedures where the law does so.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-08",
+  "bylaw": "2023/45/782",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/45/782",
+   "title": "Pravilnik o dodjeli adresa i brojeva",
+   "id": "2023/45/782#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 4 st. 1",
+   "bylaw_quote": "Zahtjev za primarnu dodjelu adresa i/ili brojeva podnosi se Agenciji elektroničkim putem na obrascu koji propisuje Agencija i to putem sustava e-Operator.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 127. st. 4. (NN 2022/76/1116)",
+   "law_quote": "Način i postupak u vezi s dodjelom adresa i brojeva te sadržaj elektroničkog obrasca zahtjeva iz članaka 129. i 134. ovoga Zakona propisuju se pravilnikom koji donosi Vijeće Agencije.",
+   "explanation": "The law requires the pravilnik itself to set the content of the electronic application form, and čl. 1 says the bylaw prescribes 'izgled i sadržaj obrasca'. Instead čl. 4, 10, 13 leave the form to 'obrazac koji propisuje Agencija', published on its website; čl. 13 st. 4 even places the conditions for allocation of 116XXX numbers in that form. The content is thus delegated to an instrument outside the bylaw, which is neither the Vijeće's pravilnik nor published in NN (Ustav čl. 90 st. 2).",
+   "defence": "Art. 129(2) of the law lists the data to be given, so the form only implements the law's content; forms are technical.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-13",
+  "bylaw": "2023/83/1330",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/83/1330",
+   "title": "Pravilnik o ustrojstvu i upravljanju vršnom nacionalnom internetskom domenom",
+   "id": "2023/83/1330#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 3",
+   "bylaw_quote": "u interesu uređenosti domenskog prostora na prijedlog Povjerenstva, ravnatelj CARNET-a može donijeti odluku o prestanku prava korisnika na korištenje pojedine domene",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 138. st. 2. (NN 2022/76/1116)",
+   "law_quote": "prava i obveze javne ustanove iz stavka 1. ovoga članka i korisnika domena unutar vršne nacionalne internetske domene",
+   "explanation": "The director of CARNET may end acquired domain rights 'in the interest of an orderly domain space', contradicting the protection of acquired rights in st. 1-2 of the same article, with only a replacement domain as compensation. The law lets the pravilnik regulate the rights and duties of users but does not authorise termination of an acquired right on a general-interest clause decided by the director; deprivation of acquired rights is an interference with property (Ustav čl. 48, 50) reserved to the law.",
+   "defence": "Domain names are not property; the user holds a contractual right and the pravilnik defines its content, including a power to reorganise the domain space.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-17",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 11",
+   "bylaw_quote": "ima pravo na naknadu zbog kašnjenja u realizaciji usluge u iznosu od 30,00 eura po danu za svaki započeti dan kašnjenja do dana realizacije usluge",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 152. st. 17. (NN 2022/76/1116)",
+   "law_quote": "pravila o nadoknadi koju krajnjim korisnicima plaćaju operatori u slučaju neispunjavanja obveza utvrđenih ovim člankom te u slučaju odgode ili propuštanja rokova u postupku prijenosa broja i promjene operatora",
+   "explanation": "The bylaw imposes a fixed compensation of EUR 30 per day on operators for delay in realising a service that does not involve a change of operator. The law authorises compensation rules only for number portability and change of operator. A statutory authorisation of a monetary duty is narrowly read, and a general compensation duty is not within it; the same applies to the repair-delay compensation in čl. 27 st. 3.",
+   "defence": "The pravilnik under čl. 35 sets service-quality and consumer-protection conditions, and compensation is a means to enforce deadlines; the amount is a liquidated-damages rule the operator can contract around.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-18",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 27 st. 3",
+   "bylaw_quote": "krajnji korisnik ima pravo na naknadu za nepravovremeni otklon kvara u iznosu od 30,00 eura po danu za svaki započeti dan kašnjenja do dana otklona kvara",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 152. st. 17. (NN 2022/76/1116)",
+   "law_quote": "pravila o nadoknadi koju krajnjim korisnicima plaćaju operatori u slučaju neispunjavanja obveza utvrđenih ovim člankom te u slučaju odgode ili propuštanja rokova u postupku prijenosa broja i promjene operatora",
+   "explanation": "A fixed daily compensation of EUR 30 is imposed on operators for late repair of faults. Čl. 152 st. 17 authorises compensation rules only for portability and operator change, so a fee-like duty for a different situation lacks a legal basis.",
+   "defence": "The Agency and the law elsewhere treat quality of service as regulable by the pravilnik; compensation merely sanctions breach of the repair deadlines it sets.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-19",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 4 t. 10",
+   "bylaw_quote": "a protekom kojeg operator javno dostupnih elektroničkih komunikacijskih usluga neće biti odgovoran za neizvršavanje povrata novčanih sredstava.",
+   "law_provision": "Zakon o zaštiti potrošača, čl. 83. st. 1. (NN 2022/19/203)",
+   "law_quote": "trgovac mora bez odgađanja, a najkasnije u roku od 14 dana od dana kad je zaprimio obavijest o odluci potrošača da raskida ugovor",
+   "explanation": "The bylaw requires distance contracts to tell the consumer that, if he does not supply refund data within 90 days of returning the goods, the operator is not liable for failing to refund. Under ZZP the trader must refund within 14 days of the withdrawal notice and the duty does not lapse because of the consumer's silence for 90 days. The clause extinguishes a consumer right created by law (and by Directive 2011/83/EU art. 13) and is a limit on a right without a legal basis.",
+   "defence": "The consumer has to provide the bank details for the refund; a reasonable period for that is not a loss of the right but a condition of performance.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-20",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 29 st. 3",
+   "bylaw_quote": "Krajnji korisnik može zatražiti povrat ili naknadu neiskorištenog novčanog iznosa za javne elektroničke komunikacijske usluge najkasnije 30 dana od dana kada je broj prenesen u drugu mrežu.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 152. st. 16. (NN 2022/76/1116)",
+   "law_quote": "Postojeći operator daje potrošačima, na njihov zahtjev, povrat cjelokupnog preostalog iznosa unaprijed plaćenih usluga",
+   "explanation": "The law gives consumers a right to a refund of the whole remaining prepaid balance on request, without a time limit, and the fee is limited to actual costs. The bylaw adds a 30-day preclusive deadline and the duty to present documents, so that the right lapses. This narrows a statutory right.",
+   "defence": "Čl. 152 st. 17 authorises the pravilnik to regulate the 'način, uvjeti i postupak' of operator change, which includes time limits for requests.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-21",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22 st. 1 t. 3",
+   "bylaw_quote": "operator javno dostupnih elektroničkih komunikacijskih usluga u pokretnoj elektroničkoj komunikacijskoj mreži obvezan je krajnjem korisniku obustaviti pružanje usluge ako je navedeno korištenje četverostruko veće od prosječnog iznosa računa",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 146. st. 2. (NN 2022/76/1116)",
+   "law_quote": "Operatori javno dostupnih elektroničkih komunikacijskih usluga obvezni su pratiti potrošnju usluga svojih krajnjih korisnika u svrhu njihove zaštite, te ih na odgovarajući način obavijestiti o potrošnji i iskorištenosti ugovorenih usluga.",
+   "explanation": "The bylaw makes it a duty to cut off service when consumption exceeds four times the average bill. The law provides only for monitoring and notification of consumption, with the pravilnik specifying the manner and conditions of notification; mandatory suspension of a paid service is an additional restriction of the user's contract rights.",
+   "defence": "Protection of the consumer against excessive consumption is the very purpose of the authorisation and the measure is protective.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G10-24",
+  "bylaw": "2023/86/1346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/86/1346",
+   "title": "Pravilnik o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+   "id": "2023/86/1346#8",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 74",
+   "bylaw_quote": "provjeriti jesu li ispunjeni svi uvjeti iz Zakona za izdavanje potvrde, te ovisno o tome izdati potvrdu",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 24. st. 4. (NN 2022/76/1116)",
+   "law_quote": "Poduzetnik može započeti s pružanjem mreža i/ili usluga nakon dostave prethodne obavijesti Agenciji.",
+   "explanation": "The bylaw has the Agency verify conditions and issue the confirmation 'depending on that', turning the notification into a conditional approval. Under the law the undertaking may start after submitting the notification and the confirmation of receipt 'nije upravni akt' (čl. 24 st. 7), so a substantive check conditioning the confirmation contradicts the notification regime.",
+   "defence": "The check concerns the completeness and the legal conditions of the notification, and the Agency confirms receipt; the entrepreneur may still start under čl. 24 st. 4.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

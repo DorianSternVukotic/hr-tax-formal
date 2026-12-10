@@ -1,0 +1,282 @@
+[
+ {
+  "key": "G19-00",
+  "bylaw": "2008/25/844",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/25/844",
+   "title": "Pravilnik o izdavanju pisanog ili izricanju usmenog upozorenja",
+   "id": "2008/25/844#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 1 (as amended by NN 2022/155/2456)",
+   "bylaw_quote": "u članku 2. stavku 1. riječi: »1.000,00 kuna« zamjenjuju se riječima: »132,72 eura«",
+   "law_provision": "Prekršajni zakon, čl. 245 st. 8 (amount changed to 300,00 eura by NN 2026/86/1073, čl. 19)",
+   "law_quote": "U stavku 8. riječi: »132,72 eura« zamjenjuju se riječima: »300,00 eura«.",
+   "explanation": "The law (čl. 245 st. 8 PZ) lets police issue a written or oral warning for an offence punishable only by a fine up to 300,00 eura. The bylaw, last amended in 2022 for the euro, still caps the warning at 132,72 eura, and the printed form MUP RH R 129 repeats that figure. Since 2026 the bylaw withholds from police and offenders part of the range that the law opens (fines of 132,73 to 300,00 eura), so the bylaw is narrower than the law it implements and was not aligned after the 2026 amendment. Fine amounts of this size are decided by the law, not by a ministerial rulebook.",
+   "defence": "A bylaw that 'potanko uređuje postupanje' may narrow a discretionary power ('može'), and a stricter ceiling only restricts a benefit, not a right; the police remain free to prosecute normally.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-01",
+  "bylaw": "2008/25/844",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/25/844",
+   "title": "Pravilnik o izdavanju pisanog ili izricanju usmenog upozorenja",
+   "id": "2008/25/844#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 2",
+   "bylaw_quote": "ako počinitelj prekršaja u zadnjih 12 mjeseci nije evidentiran da je počinio prekršaj iz istog propisa za koji mu je pravomoćno određena prekršajnopravna sankcija ili izdano pisano, odnosno izrečeno usmeno upozorenje",
+   "law_provision": "Prekršajni zakon, čl. 245 st. 8",
+   "law_quote": "i da počinitelj nije prije činio slične prekršaje",
+   "explanation": "The law allows a warning only if the offender 'nije prije činio slične prekršaje', with no time limit and no restriction to the same regulation. The bylaw redefines the condition: only an offence under the same propis within the last 12 months blocks a warning, so a repeat offender whose earlier similar offence is older than 12 months, or arises under another regulation, can still be warned instead of sanctioned. This widens the statutory exemption from prosecution by a ministerial rulebook. The effect favours offenders, but it substitutes a different condition for the one the law set and lets the police waive prosecution outside the legal conditions.",
+   "defence": "'Slične prekršaje' is open; the bylaw only concretises 'similar' as same-propis and a reasonable look-back period, and the authorisation is to regulate the police procedure 'potanko'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-02",
+  "bylaw": "2008/25/844",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/25/844",
+   "title": "Pravilnik o izdavanju pisanog ili izricanju usmenog upozorenja",
+   "id": "2008/25/844#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7",
+   "bylaw_quote": "O izdanim pisanim, odnosno izrečenim usmenim upozorenjima na Informacijskom sustavu Ministarstva vodi se evidencija.",
+   "law_provision": "Prekršajni zakon, čl. 245 st. 7 in 2007/107/3125 (now st. 9); Ustav čl. 37",
+   "law_quote": "Postupanje policije prema stavku 6. ovoga članka potanko će se urediti pravilnikom ministra nadležnog za unutarnje poslove.",
+   "explanation": "Čl. 245 st. 9 PZ (st. 7 in the base act) authorises a rulebook on the police procedure for warnings. Art. 7 creates a personal-data register (name, parent's name, date of birth, residence, vehicle plate, officer) that the police then consult under art. 3 to deny later warnings, which is a consequence for the person. Ustav čl. 37 requires that personal data may be collected and used only under conditions set by law; the PZ names no such register and no retention, access or purpose rules for it. Whether another law (police powers/data protection acts) supplies the basis is the open point.",
+   "defence": "Keeping a record of what the police did is part of 'postupanje policije'; general police-data provisions (Zakon o policijskim poslovima i ovlastima) and the GDPR implementation act can supply the legal basis for the processing.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-04",
+  "bylaw": "2008/86/2766",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/86/2766",
+   "title": "Pravilnik o načinu provedbe posebne mjere premještanja vozila kojim je upravljao vozač pod utjecajem opojnih sredstava",
+   "id": "2008/86/2766#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 1 and the Naredba form",
+   "bylaw_quote": "Kada policija tijekom obavljanja poslova nadzora prometa na cestama zatekne vozača pod utjecajem opojnih sredstava u počinjenju prekršaja, a osobite okolnosti upućuju da će nastaviti s činjenjem prekršaja, može mu odrediti posebnu mjeru premještanja motornog vozila",
+   "law_provision": "Prekršajni zakon, čl. 137 st. 1 (as amended by NN 2015/110/2131); čl. 137 st. 2",
+   "law_quote": "ili osobi koja pokazuje znakove utjecaja opojnih sredstava, a odbija se podvrgnuti utvr",
+   "explanation": "Since the 2015 amendment čl. 137 st. 1 PZ allows the vehicle-relocation measure only against a person under the influence of intoxicants (or showing signs) who refuses to be tested, and st. 2 authorises a rulebook on the implementation of that measure. The bylaw (2008, never amended) lets police order the measure against any driver caught under the influence, and its form recites that the alcohol concentration was measured with a device, a situation in which the person did not refuse testing and PZ čl. 137 no longer applies. The bylaw also cites PZ 137(1)(2) as the legal basis of the order. The only other basis, čl. 282 st. 8 ZSPC (named in the preamble), authorises the measure but contains no authorisation for a ministerial rulebook, so the extended scope rests on a rulebook basis that covers only the narrower group.",
+   "defence": "Čl. 282 st. 8 ZSPC independently lets police order the relocation for any driver under the influence, and the preamble cites it ('u svezi s'); the bylaw is merely the implementing procedure for both laws.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-06",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 12 st. 3-4",
+   "bylaw_quote": "Na predmetno rješenje nije dozvoljena žalba niti se može voditi spor. Ministarstvo može, uz obrazloženje, uvijek ukinuti rješenje iz stavka 3. ovog članka.",
+   "law_provision": "Ustav čl. 19 st. 2; Prekršajni zakon, čl. 78 st. 2",
+   "law_quote": "Zajamčuje se sudska kontrola zakonitosti pojedinačnih akata upravnih vlasti i tijela koja imaju javne ovlasti.",
+   "explanation": "Art. 12 st. 3 has the Ministry decide by an individual 'izvanupravno rješenje' whether a body may have direct online access to the register, and st. 4 declares that neither an appeal nor 'spor' is possible and lets the Ministry revoke it at will. Only a law may exclude an appeal (Ustav čl. 18) or an administrative dispute (čl. 19 st. 2; ZUS); čl. 153 PZ gives no such exclusion. If the decision is an individual act of an authority with public powers affecting the recipient body (or the persons whose data are opened), the bylaw removes judicial review without a statutory basis. The label 'izvanupravno' does not by itself take the act out of Ustav čl. 19.",
+   "defence": "The decision is an internal act between state bodies and not an upravni akt concerning a 'stranka', so ZUP/ZUS do not apply and no appeal lies against a decision of the Ministry (highest authority) anyway; the clause restates this.",
+   "confidence": "pitanje",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-07",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 st. 1-3",
+   "bylaw_quote": "Prekršajnim sudovima i drugim pravosudnim i državnoodvjetničkim tijelima i tijelima državne uprave koja vode prekršajni i upravni postupak može se omogućiti izravan uvid u evidenciju putem elektroničkih sredstava komunikacije na daljinu.",
+   "law_provision": "Prekršajni zakon, čl. 78 st. 1-2",
+   "law_quote": "Podaci iz prekršajne evidencije mogu se dati i drugim državnim tijelima na njihov obrazloženi zahtjev",
+   "explanation": "Čl. 78 PZ closed-lists the recipients: courts, administrative bodies conducting the misdemeanour proceedings and authorised prosecutors only for the proceeding against the person concerned, and other state bodies only on a reasoned request for a defined purpose. The bylaw instead allows standing direct electronic access for all judicial and prosecutorial bodies and for administrative bodies conducting any administrative procedure, decided by the Ministry's own rješenje, without a case-by-case reasoned request. That widens access to personal data beyond what the law allows and is not a matter of 'način' only (Ustav čl. 37).",
+   "defence": "Direct access is a technical form of 'dati podatke'; art. 12 st. 2 limits the content by competence, and the Ministry's rješenje replaces the reasoned request.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-08",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 1-2",
+   "bylaw_quote": "Tijekom postupka javne nabave, javni naručitelj može zatražiti podatke o prekršajnoj kažnjavanosti natjecatelja ili ponuditelja.",
+   "law_provision": "Prekršajni zakon, čl. 78 st. 2 (second sentence)",
+   "law_quote": "U postupku javne nabave tijela koja je provode mogu zatražiti podatke iz prekršajne evidencije samo putem nadležnog tijela državne uprave.",
+   "explanation": "Čl. 78 st. 2 PZ lets procurement bodies obtain register data 'samo putem nadležnog tijela državne uprave'. Art. 10 st. 2 lets any 'javni naručitelj' request the data without that restriction. At the same time art. 10 st. 1 narrows the recipients of the general rule (it omits the statutory recipients 'drugim državnim tijelima' for entrusting state-service posts and requires a 'posebni propis' as basis, which the law does not), so the bylaw deviates from the law in both directions. The practical risk is wider disclosure of conviction data of natural persons to contracting authorities than the law allows.",
+   "defence": "Art. 10 st. 2 can be read as the ordinary request that the law itself permits 'putem nadležnog tijela', and the Ministry is that body; art. 10 st. 1 restates the principle of limited disclosure.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-09",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 1",
+   "bylaw_quote": "Evidencija, i spisi na temelju kojih se podaci upisuju u evidenciju su službena tajna.",
+   "law_provision": "Prekršajni zakon, čl. 153 st. 4 (introduced by NN 2018/118/2354, čl. 19)",
+   "law_quote": "Podaci iz prekršajne evidencije su neklasificirani podaci u smislu posebnog zakona",
+   "explanation": "Since 2018 čl. 153 st. 4 PZ declares the register data 'neklasificirani podaci' that may be used only for official purposes. The bylaw (2014, never amended on this point) declares the register and the underlying case files 'službena tajna'. Čl. 78 st. 3 PZ only calls data used by the interior-ministry bodies 'službena tajna'. The bylaw label therefore contradicts the later statutory classification and extends secrecy to the case files, which are court files, by rulebook.",
+   "defence": "'Službena tajna' in the bylaw may be understood loosely as the duty of confidentiality that čl. 153 st. 4 (official use only) and čl. 78 already impose; the classification regime of the Zakon o tajnosti podataka is not truly applied.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-10",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17",
+   "bylaw_quote": "Podaci iz Registra brišu se: – plaćanjem novčane kazne – nastupom zastare izvršenja naplate novčane kazne – izvršenjem kazne zatvora ili rada za opće dobro u slučaju da je došlo do zamjene novčane kazne.",
+   "law_provision": "Prekršajni zakon, čl. 152.k (st. 5 and 7 as published in NN 2013/39/728; st. 4 and 6 in the later numbering)",
+   "law_quote": "Ako osuđena osoba u međuvremenu uplati novčanu kaznu ili je tijelo nadležno za ovrhu naplati, bez odgode će se o tome obavijestiti Registar.",
+   "explanation": "Čl. 152.k st. 4 and 6 PZ tie the registration (and the withholding of the driving licence and vehicle registration under čl. 152.j) to non-payment and end it on payment, forced collection by the enforcement authority, or limitation. Art. 17 of the bylaw (as supplemented in 2018) lists payment, limitation, serving the substitute sanction, death and insolvency events, but not collection by enforcement, nor other ends of the debt (e.g. waiver). A person whose fine was collected by ovrha is not expressly entitled to deletion, so the denial of documents could continue past the point the law sets.",
+   "defence": "'Plaćanje' naturally includes payment by forced collection, and the 2018 amendment shows that the list is supplemented as needed; the law (152.k st. 5) delegates deletion rules to the Minister.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-11",
+  "bylaw": "2014/1/33",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/1/33",
+   "title": "Pravilnik o prekršajnoj evidenciji i Registru neplaćenih kazni",
+   "id": "2014/1/33#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6",
+   "bylaw_quote": "ime i prezime osobe, spol, imeroditelja, rođeno prezime majke, datum, mjesto i državu rođenja, državljanstvo, MBG, OIB, broj putovnice ili druge isprave za strane državljane, zanimanje i prebivalište.",
+   "law_provision": "Prekršajni zakon, čl. 153 st. 1; Ustav čl. 37",
+   "law_quote": "Prekršajnu evidenciju ustrojava i vodi ministarstvo nadležno za poslove pravosuđa prema pravilniku kojeg donosi ministar nadležan za poslove pravosuđa.",
+   "explanation": "Čl. 153 PZ says only that the Ministry runs the register according to a rulebook; it does not list the categories of personal data, the purposes or the retention. The bylaw fixes the entire catalogue of personal data (including OIB, MBG, passport number, occupation) of persons convicted of misdemeanours. Ustav čl. 37 and Art. 6(3) GDPR / the law-enforcement Directive 2016/680 require the essential elements of such processing to be set in a law. Whether 'prema pravilniku' is a sufficient delegation of the data catalogue is open.",
+   "defence": "Čl. 153 st. 1 and čl. 152.k st. 5 expressly delegate organisation and the technical rules of the register to the Minister; the data are the necessary identification data and are processed in a statutory register for statutory purposes.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-13",
+  "bylaw": "2014/38/678",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/38/678",
+   "title": "Pravilnik o načinu postupanja s predmetima oduzetim u prekršajnim postupcima koji su postali vlasništvo Republike Hrvatske",
+   "id": "2014/38/678#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2-3, čl. 6 st. 3 t. 1, čl. 17 st. 2",
+   "bylaw_quote": "Prekršajno tijelo koje je prije pravomoćnosti odluke o prekršaju kojom se trajno oduzimaju predmeti donijelo naredbu za postupanje s predmetima koji mogu biti od utjecaja na zdravlje i život ljudi te zaštitu prirode i okoliša će odmah po donošenju naredbe dostaviti",
+   "law_provision": "Prekršajni zakon, čl. 76.a st. 4, 6 and 7 (st. 7 added by NN 2013/157/3294)",
+   "law_quote": "Ministar nadležan za pravosuđe u suradnji s ministrom nadležnim za financije pravilnikom će urediti način postupanja s oduzetim predmetima u prekršajnim postupcima koji su postali vlasništvo Republike Hrvatske.",
+   "explanation": "The authorisation in čl. 76.a st. 7 covers the handling of seized objects 'koji su postali vlasništvo Republike Hrvatske', that is, after the final decision (st. 4). The bylaw also covers objects taken before the decision becomes final (perishable goods, animals, plants, food, 'drugi osobito opravdani razlozi'), hands them to a tax/customs commission, and lets that commission sell them by direct agreement (čl. 6 st. 3 t. 1), give them away free (čl. 17 st. 2) or destroy them (čl. 20). The law allows pre-final destruction only by a court order on the prosecutor's proposal for items posing a direct danger to life and health (čl. 76.a st. 3 and 6), and no pre-final sale or free assignment at all. So the bylaw deprives the owner of property (Ustav čl. 48, 16) before a final decision, with no statutory basis; an acquitted owner would find the object sold.",
+   "defence": "The rulebook covers 'način postupanja' with objects seized in proceedings; for perishables, a procedure is necessary and the prekršajno tijelo's order is a judicial/administrative decision; it is the practical implementation of čl. 76.a.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-15",
+  "bylaw": "2015/123/2334",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/123/2334",
+   "title": "Pravilnik o naknadi troškova u prekršajnom postupku",
+   "id": "2015/123/2334#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 22 st. 2, 3 and 6",
+   "bylaw_quote": "Ako zahtjev iz stavka 1. ovog članka iz opravdanih razloga nije moguće podnijeti u propisanom roku, isti se sudu može podnijeti u roku od mjesec dana od donošenja odluke o prekršaju.",
+   "law_provision": "Prekršajni zakon, čl. 140 st. 5-6",
+   "law_quote": "Iznimno, ako te osobe nemaju sve podatke potrebne za izračun troška, sud može odobriti da zahtjev postave u roku koji odredi sud, a najdulje u roku od tri mjeseca.",
+   "explanation": "Čl. 140 st. 5-6 PZ set the preclusion: persons entitled to costs must claim immediately, the court may allow a period it determines up to three months, and a person who misses it loses the right. The bylaw replaces the court-set period (up to 3 months) by a fixed month after the decision (st. 2), adds a flat one-month deadline for a witness's lost wage or earnings (st. 3), and a 30-day deadline for state bodies, legal persons and institutions claiming expert or treatment costs (st. 6). Čl. 2 st. 2 then warns of loss of the right. These are shorter, differently triggered preclusive periods that the law does not contain, so entitlements the law preserves for up to three months can lapse earlier.",
+   "defence": "Čl. 138 st. 7 authorises the Minister to regulate 'naknadu troškova' ('uvjete, visinu i način isplate' per čl. 1) in detail, and deadlines are part of how the claim is made; the bylaw only fixes the period that the law leaves to the court.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-16",
+  "bylaw": "2015/123/2334",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/123/2334",
+   "title": "Pravilnik o naknadi troškova u prekršajnom postupku",
+   "id": "2015/123/2334#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20 st. 2 and 4",
+   "bylaw_quote": "Odredbe stavaka 1. i 2. ovog članka primjenjuju se i u slučaju izdavanja prekršajnog naloga prije pokretanja prekršajnog postupka od strane ovlaštenog tužitelja.",
+   "law_provision": "Prekršajni zakon, čl. 139 st. 7-8 (added by NN 2015/110/2131)",
+   "law_quote": "Kada sud okrivljenika proglasi krivim, odlukom o prekršaju kojom su oduzeti predmeti prekršaja, može odrediti da podmiri troškove uništenja predmeta prekršaja",
+   "explanation": "Čl. 139 st. 7 PZ lets the court charge the convicted offender with the destruction costs of seized objects in its decision. The bylaw (art. 20 st. 4) extends this charge to a prekršajni nalog issued by an authorised prosecutor before any proceeding, though čl. 234 st. 3 PZ lists only the lump sum for issuing the nalog and the costs of technical means and analyses among the costs a nalog may impose. Art. 20 st. 2 further defines the cost as covering 'prijevoz, čuvanje i uništenje', whereas the law speaks only of the 'izdaci za uništenje' (čl. 138 st. 1). This imposes a payment duty on offenders through a nalog by a ministerial rulebook.",
+   "defence": "Čl. 138 st. 1 counts destruction costs among the costs of proceedings generally, and a nalog is an expedited form of the proceedings; the rulebook merely harmonises how costs are determined.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G19-17",
+  "bylaw": "2015/123/2334",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/123/2334",
+   "title": "Pravilnik o naknadi troškova u prekršajnom postupku",
+   "id": "2015/123/2334#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1 and čl. 9 st. 1",
+   "bylaw_quote": "Naknadu izgubljene plaće iz članka 8. stavka 1. ovog Pravilnika isplaćuje poslodavac, nakon čega stječe pravo sudu postaviti zahtjev za naknadu isplaćenog iznosa.",
+   "law_provision": "Prekršajni zakon, čl. 138 st. 2 t. 2 and st. 7",
+   "law_quote": "Ministar nadležan za poslove pravosuđa potanje pravilnikom propisuje naknadu troškova u prekršajnom postupku.",
+   "explanation": "The bylaw obliges private employers to pay the witness's lost wages for the period of attending court and only then claim reimbursement from the court. Čl. 138 PZ says the court pays witnesses' costs from its budget and authorises the Minister to regulate the compensation of costs; it creates no duty for employers to advance wages. I found no provision in PZ, ZKP or Zakon o radu imposing that duty, so a burden on third parties (employers, property and entrepreneurial freedom, Ustav čl. 49) seems to arise from the bylaw alone.",
+   "defence": "The witness's right to wage compensation and the employer's role follow from the general rule that an employee called by a court is absent with pay under the collective/labour rules, and the bylaw merely arranges reimbursement; PZ čl. 140 st. 9 also applies the ZKP by analogy.",
+   "confidence": "pitanje",
+   "severity": "high"
+  },
+  "b": null
+ }
+]

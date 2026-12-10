@@ -1,0 +1,277 @@
+[
+ {
+  "cid": "C05858c80",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: points a)-f) wrongly placed in stavak 3",
+  "explanation": "In the published act the points a) to f) follow stavak (4) of članak 4, so the reference to stavka 4. točaka a) do d) is correct."
+ },
+ {
+  "cid": "Ca776eae4",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Članak 92 stavak 1 has no points; the points 2. to 9. are in stavak 2 (register duties of legal persons and craftsmen). Stavka 2. točaka 2. do 9. was meant.",
+  "evidence": {
+   "citing_eli": "2020/16/327",
+   "citing_quote": "Pravne osobe i obrtnici koji imaju unutarnje službe zaštite vode upisnike iz stavka 1. točaka 2. do 9. ovoga članka.",
+   "target_eli": "2020/16/327",
+   "target_quote": "2. zdravstvenim pregledima čuvara, zaštitara, zaštitara specijalista, sukladno odredbi članka 26. stavka 1. ovoga Zakona"
+  }
+ },
+ {
+  "cid": "Cdb1314dc",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: renumbering 'dosadašnji stavak 3 postaje stavak 5' not applied",
+  "explanation": "NN 70/2021 inserts new stavci 3 and 4 in članak 95 and says the former stavak 3 becomes stavak 5, so stavak 5 točka 3 exists in the published text; our consolidation kept a duplicate (3)."
+ },
+ {
+  "cid": "C1627e3ee",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 127/2017 replaced članak 151 and dropped the arbitration stavci (old stavak 7 on the arbitrators' pravilnik); članak 221 stavak 9 still cites članak 151 stavak 7, which no longer exists (151 now ends at stavak 6).",
+  "evidence": {
+   "citing_eli": "2014/93/1872",
+   "citing_quote": "pravilnik o načinu izbora arbitara i postupka arbitraže iz članka 151. stavka 7. ovoga Zakona",
+   "target_eli": "2017/127/2877",
+   "target_quote": "(6) Sporazumom poslodavca s radničkim vijećem mogu se utvrditi i druga pitanja o kojima poslodavac može donijeti odluku samo uz prethodnu suglasnost radničkog vijeća"
+  }
+ },
+ {
+  "cid": "C91492030",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Stavak 1 of članak 52 has only točke 1 and 2; the circumstance concerning the parent company instruments is točka 4 of stavak 6. Stavka 6. točke 4. was probably meant.",
+  "evidence": {
+   "citing_eli": "2020/146/2827",
+   "citing_quote": "mjerodavno je tijelo za utvrđenje okolnosti iz stavka 1. točke 4. ovoga članka",
+   "target_eli": "2020/146/2827",
+   "target_quote": "4. u slučaju relevantnih instrumenata kapitala koje je izdalo matično društvo sa sjedištem u Republici Hrvatskoj"
+  }
+ },
+ {
+  "cid": "C3fb9716f",
+  "verdict": "artefact",
+  "artefact_cause": "parser: unlabelled stavci (1991 act); intro and points 1-6 form stavak 1",
+  "explanation": "In članak 106 the opening sentence with the numbered točke 1-6 is stavak 1 and the later paragraphs are unlabelled stavci, so točka 5 of stavak 1 exists."
+ },
+ {
+  "cid": "C62945643",
+  "verdict": "artefact",
+  "artefact_cause": "parser: stavak numbering of članak 16 misassigned",
+  "explanation": "In the published act the points a) and b) belong to stavak (3) of članak 16, so 'stavka 3. točaka a) i b)' is correct."
+ },
+ {
+  "cid": "Cacb97339",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 34/2022 inserted new stavci 6 and 7 in članak 70 and renumbered old 6-15 as 8-17, but stavak 9 (now 11) and the later stavak still cite 'stavka 6. točke 3.'; the objection grounds are now in stavak 8 točka 3.",
+  "evidence": {
+   "citing_eli": "2013/148/3145",
+   "citing_quote": "Ako je prigovor izjavljen zbog postojanja razloga iz stavka 6. točke 3. ovoga članka",
+   "target_eli": "2022/34/397",
+   "target_quote": "Dosadašnji stavci 6. do 15. postaju stavci 8. do 17."
+  }
+ },
+ {
+  "cid": "C1af18d09",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: stavak 2 of čl. 247.a mislabelled in amending act ('2)' not '(2)')",
+  "explanation": "NN 130/2023 replaces stavak 2 of članak 247.a (text printed as '2) Nadzorni odbor ...' with a missing bracket) so the stavak exists in the published text; our parser did not recognise the label."
+ },
+ {
+  "cid": "C98771d4d",
+  "verdict": "artefact",
+  "artefact_cause": "scope: another law (old Zakon o trošarinama, NN 22/13)",
+  "explanation": "The reference is to članak 84 of the earlier Zakon o trošarinama (NN 22/13 ...) named at the end of the sentence, not to this Zakon."
+ },
+ {
+  "cid": "C22eaaabe",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Članak 41 stavak 4 has no points; točke 4. and 5. (movement to the exit place / exit customs office) are in stavak 1. Stavka 1. točaka 4. i 5. was meant.",
+  "evidence": {
+   "citing_eli": "2021/144/2463",
+   "citing_quote": "U slučajevima iz članka 41. stavka 4. točaka 4. i 5. i članka 42. stavka 1. točke 1. podtočaka e) i g) ovoga Zakona",
+   "target_eli": "2018/106/2058",
+   "target_quote": "4. u mjesto na teritoriju Republike Hrvatske na kojem trošarinski proizvodi napuštaju teritorij Europske unije."
+  }
+ },
+ {
+  "cid": "C8206c0c3",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 144/2021 deleted several stavci cited in članak 148 (e.g. 'Stavak 4. briše se.' in članak 7, and also stavci of članci 25, 46, 54, 80), but the transitional provision still requires pravilnici under those stavci.",
+  "evidence": {
+   "citing_eli": "2018/106/2058",
+   "citing_quote": "Ministar financija donijet će pravilnik iz članka 7. stavka 4., članka 12. stavka 6.",
+   "target_eli": "2021/144/2463",
+   "target_quote": "Stavak 4. briše se."
+  }
+ },
+ {
+  "cid": "C13256c99",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Članak 99 stavak 1 has no points; the funds for future investment projects are točka 4 of stavak 3. Stavka 3. točke 4. was meant.",
+  "evidence": {
+   "citing_eli": "2021/111/1940",
+   "citing_quote": "Neovisni operator prijenosa obavještava Agenciju o financijskim sredstvima iz članka 99. stavka 1. točke 4. ovoga Zakona",
+   "target_eli": "2021/111/1940",
+   "target_quote": "4. ne dovodeći u pitanje odluke nadzornog odbora iz članka 102. ovoga Zakona"
+  }
+ },
+ {
+  "cid": "C0bc0a546",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: točka 9 of članak 405 stavak 1 misassigned",
+  "explanation": "Published članak 405 stavak 1 contains točke 1 to 9 (točka 9 on the public offer under Uredba 2017/1129), so the reference is correct."
+ },
+ {
+  "cid": "C9333db2d",
+  "verdict": "artefact",
+  "artefact_cause": "consolidation: točka 2 of članak 94 stavak 1 misassigned",
+  "explanation": "Published članak 94 stavak 1 has točka 2 (payments through a separate research account), so 'stavka 1. točke 2.' is correct."
+ },
+ {
+  "cid": "C0ecf3a02",
+  "verdict": "fault",
+  "fault_type": "wrong-unit-level",
+  "severity": "clerical",
+  "explanation": "Članak 24 stavak 1 has no points; the certification types are points 1-3 of stavak 2 (point 2 being the independent system operator, cf. stavak 18). Stavka 2. točke 2. was probably meant.",
+  "evidence": {
+   "citing_eli": "2018/18/372",
+   "citing_quote": "pri certificiranju u skladu s odredbom stavka 1. točke 2. ovoga članka Agencija je obvezna uvažiti mišljenje Europske komisije",
+   "target_eli": "2018/18/372",
+   "target_quote": "2. neovisnom operatoru sustava sukladno odredbama članaka 16. do 18. ovoga Zakona ili"
+  }
+ },
+ {
+  "cid": "C9fe32e84",
+  "verdict": "fault",
+  "fault_type": "dangling-after-amendment",
+  "severity": "clerical",
+  "explanation": "NN 152/2024 inserted a new stavak 2 in članak 46, so the insured-time points moved to stavak 3, but članak 100 stavak 1 still cites 'članka 46. stavka 2. točke 2.' (should now be stavka 3. točke 2.).",
+  "evidence": {
+   "citing_eli": "2018/118/2333",
+   "citing_quote": "iz članka 46. stavka 2. točke 2. i članka 54. stavka 4. ovoga Zakona",
+   "target_eli": "2024/152/2516",
+   "target_quote": "(3) Kao vrijeme provedeno na radu iz stavaka 1. i 2. ovoga članka smatra se:"
+  }
+ },
+ {
+  "cid": "C234f034d",
+  "verdict": "fault",
+  "fault_type": "wrong-article-number",
+  "severity": "clerical",
+  "explanation": "Članak 24 deals with electronic data exchange and has no evidence register; the register of approvals for customs representation is in članak 23 stavak 2 točka 1. Članka 23. was meant.",
+  "evidence": {
+   "citing_eli": "2018/57/1154",
+   "citing_quote": "3. evidencijski broj iz evidencije propisane člankom 24. stavkom 2. točkom 1. ovoga Zakona",
+   "target_eli": "2018/57/1154",
+   "target_quote": "1. izdanim odobrenjima za pružanje usluga carinskog zastupanja"
+  }
+ },
+ {
+  "cid": "C78ba2a3a",
+  "verdict": "artefact",
+  "artefact_cause": "detector: cited title identical to the title of NN 121/17",
+  "explanation": "The citation 'Zakon o hrvatskim braniteljima iz Domovinskog rata i članovima njihovih obitelji (NN 121/17)' matches the act's title and issue."
+ },
+ {
+  "cid": "C6eb500b9",
+  "verdict": "fault",
+  "fault_type": "misnamed-law",
+  "severity": "clerical",
+  "explanation": "The law is cited as 'Zakon o pravima hrvatskih branitelja iz Domovinskog rata i članovima njihovih obitelji' but its title is '... i članova njihovih obitelji'.",
+  "evidence": {
+   "citing_eli": "2021/84/1556",
+   "citing_quote": "Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članovima njihovih obitelji (»Narodne novine«, br. 174/04.",
+   "target_eli": "2004/174/3010",
+   "target_quote": "Proglašavam Zakon o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji"
+  }
+ },
+ {
+  "cid": "Cd811d553",
+  "verdict": "fault",
+  "fault_type": "misnamed-law",
+  "severity": "clerical",
+  "explanation": "The law is cited as 'Zakon o pravima hrvatskih branitelja iz Domovinskog rata i članovima njihovih obitelji' but its title is '... i članova njihovih obitelji'.",
+  "evidence": {
+   "citing_eli": "2021/84/1556",
+   "citing_quote": "Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članovima njihovih obitelji (»Narodne novine«, br. 174/04.",
+   "target_eli": "2004/174/3010",
+   "target_quote": "Proglašavam Zakon o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji"
+  }
+ },
+ {
+  "cid": "C5517de05",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: index title has typo 'održavanja'; cited title is the act's real title",
+  "explanation": "The act proclaimed in NN 31/11 is titled 'Zakon o pronalaženju, obilježavanju i održavanju grobova ...', exactly as cited."
+ },
+ {
+  "cid": "C1ca9f58f",
+  "verdict": "artefact",
+  "artefact_cause": "detector: cited title matches (only a comma missing)",
+  "explanation": "The cited title agrees with the title of the NN 91/92 act apart from a missing comma after 'interniraca'; same law, correct issue."
+ },
+ {
+  "cid": "C6792f50c",
+  "verdict": "unclear",
+  "explanation": "The amending act prints the title as 'zaslupnika' for 'zastupnika', which looks like a transcription slip in the 1990 web text; the original print cannot be checked."
+ },
+ {
+  "cid": "Cf5e8f325",
+  "verdict": "fault",
+  "fault_type": "misnamed-law",
+  "severity": "clerical",
+  "explanation": "The 2007 act misspells the title of the earlier law as 'Zakona o prijevozu opsnih tvari' (opasnih) in članak 61(5), while citing it correctly in stavak 3.",
+  "evidence": {
+   "citing_eli": "2007/79/2480",
+   "citing_quote": "Zakona o prijevozu opsnih tvari",
+   "target_eli": "2007/79/2480",
+   "target_quote": "sukladno ovlaštenjima iz Zakona o prijevozu opasnih tvari"
+  }
+ },
+ {
+  "cid": "C037a9859",
+  "verdict": "unclear",
+  "explanation": "The 1992 text reads 'prlihoda' for 'prihoda' in the law title; likely a transcription slip in the old web text, cannot be settled from the cache."
+ },
+ {
+  "cid": "C2d4d433d",
+  "verdict": "artefact",
+  "artefact_cause": "detector: cited title identical to title of NN 92/14 act",
+  "explanation": "'Zakon o privremenom uzdržavanju (NN 92/14)' is the correct title and issue (a stray full stop before the bracket is only punctuation)."
+ },
+ {
+  "cid": "C49cc21a7",
+  "verdict": "unclear",
+  "explanation": "Title is cited correctly (comma aside), but the cached index lists in NN 89/97 only appointment decisions and no act of this law; the issue number may be wrong or the index incomplete."
+ },
+ {
+  "cid": "C085edf09",
+  "verdict": "artefact",
+  "artefact_cause": "catalogue: index title has typo 'invallidskog'; cited title is correct",
+  "explanation": "The cited title and NN 102/98 match the real act."
+ },
+ {
+  "cid": "Cae9671e8",
+  "verdict": "fault",
+  "fault_type": "misnamed-law",
+  "severity": "clerical",
+  "explanation": "The law is cited repeatedly as '... i reprezentativnost za kolektivno pregovaranje', but its title is '... i reprezentativnosti za kolektivno pregovaranje' (NN 82/12; NN 88/12 is an ispravak).",
+  "evidence": {
+   "citing_eli": "2014/93/1875",
+   "citing_quote": "Zakona o kriterijima za sudjelovanje u tripartitnim tijelima i reprezentativnost za kolektivno pregovaranje",
+   "target_eli": "2012/82/1909",
+   "target_quote": "Proglašavam Zakon o kriterijima za sudjelovanje u tripartitnim tijelima i reprezentativnosti za kolektivno pregovaranje"
+  }
+ }
+]

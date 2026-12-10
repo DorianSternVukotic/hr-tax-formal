@@ -1,0 +1,222 @@
+[
+ {
+  "key": "S12-00",
+  "bylaw": "2019/25/505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/25/505",
+   "title": "Pravilnik o kriterijima za ispunjavanje uvjeta za imenovanje vezanog zastupnika i registru vezanih zastupnika",
+   "id": "2019/25/505#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 2 t. 2",
+   "bylaw_quote": "protiv koje je pokrenuta istraga ili protiv koje je potvrđena optužnica odnosno protiv kojega se vodi kazneni postupak ili je pravomoćno osuđena za kaznena djela iz Kaznenog zakona",
+   "law_provision": "Zakon o tržištu kapitala, čl. 127 st. 1 (and st. 5) (NN 2018/65/1329); cf. čl. 636 st. 1 t. 6 (same act); Ustav čl. 16, čl. 55",
+   "law_quote": "koja ispunjava sljedeće uvjete: ima dovoljno dobar ugled i odgovarajuće opće, poslovno i stručno znanje",
+   "explanation": "ZTK čl. 127 st. 1 makes 'dovoljno dobar ugled' a condition for acting as a tied agent, and st. 5 lets HANFA specify 'kriterije za ispunjavanje uvjeta'. Čl. 3 st. 2 t. 2 goes further. It deems that any natural person under investigation, under a confirmed indictment or in pending criminal proceedings for the listed offences lacks good repute. Unlike t. 3-5, it does not add the qualifier 'ako to može dovesti u sumnju ugled'. The result is an automatic bar to the occupation before any final judgment. Where the legislature itself set criminal-record bars in the same Act (čl. 636 st. 1 t. 6, CSD board members), it used only final convictions ('pravomoćno osuđena'). An automatic exclusion from an occupation based on non-final proceedings limits the freedom of work (Ustav čl. 55) and sits badly with the presumption of innocence. Under Ustav čl. 16 such a limitation needs a statutory basis, not a delegated 'criteria' clause.",
+   "defence": "The Act expressly delegates the criteria for good repute to HANFA, and fit-and-proper assessment is not a criminal determination. EU/ESMA fit-and-proper practice treats pending proceedings as relevant. HANFA could also argue that 'smatra se' sets a rebuttable presumption applied by the investment firm, which must assess the agent before appointment.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-04",
+  "bylaw": "2023/56/970",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/56/970",
+   "title": "Pravilnik o određivanju visine stvarnih troškova izdavanja i uvjeta korištenja podataka",
+   "id": "2023/56/970#1",
+   "category": "contra_legem",
+   "bylaw_provision": "Prilog 2. t. 8.2 (CROPOS GPPS, Napomena), as published and as replaced by čl. 4 of NN 2025/106/1505",
+   "bylaw_quote": "Troškovi registracije iznose 40 EUR i naplaćuju se jednokratno prilikom podnošenja zahtjeva za registraciju, bez obzira na zahtijevani broj servisa.",
+   "law_provision": "Zakon o državnoj izmjeri i katastru nekretnina, čl. 171 st. 3 (NN 2022/39/477); čl. 10, čl. 13 st. 1 (NN 2018/112/2167)",
+   "law_quote": "Za pristup i korištenje podataka iz članka 6. stavka 1. ovoga Zakona putem mrežnih usluga ili druge elektroničke točke za pristup podacima ne naplaćuju se stvarni troškovi.",
+   "explanation": "Since the 2022 amendment, ZDIKN čl. 171 st. 3 provides that no actual costs are charged for access to and use of čl. 6 st. 1 data through network services or another electronic access point. CROPOS is part of the osnovni geodetski radovi and thus of državna izmjera (čl. 10, čl. 13 st. 1), so its data are čl. 6 st. 1 data. Prilog 2 t. 8.2 nevertheless charges 0,06 EUR per minute for the online CROPOS GPPS RINEX/RINEX VRS service and a one-off 40 EUR registration fee, by filing the service under 'tehničke radnje'. A registration fee for access to an online service is not a technical action performed on a party's request (čl. 171 st. 5 and 9). The only textual support for web-access fees, čl. 175 st. 3, was deleted by NN 2024/152/2503 čl. 81. NN 2025/106/1505 then re-enacted the same fees.",
+   "defence": "GPPS post-processing data, especially virtual reference station RINEX, are computed on demand, which can be treated as a chargeable 'tehnička radnja' under čl. 171 st. 5 and 9. In 2023, čl. 175 st. 3 still envisaged a fee for access via the website and geoportal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-05",
+  "bylaw": "2023/56/970",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/56/970",
+   "title": "Pravilnik o određivanju visine stvarnih troškova izdavanja i uvjeta korištenja podataka",
+   "id": "2023/56/970#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 19 st. 9",
+   "bylaw_quote": "Državna geodetska uprava nije odgovorna ni za kakvu štetu korisniku koja eventualno nastane korištenjem ili zbog korištenja preuzetih podataka i metapodataka.",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 14 (NN 2019/66/1290); ZDIKN čl. 171 st. 8 (NN 2022/39/477)",
+   "law_quote": "Štetu koja fizičkoj ili pravnoj osobi nastane nezakonitim ili nepravilnim obavljanjem poslova državne uprave nadoknađuje Republika Hrvatska.",
+   "explanation": "Čl. 19 st. 9 excludes any liability for any damage to users from use of the data the DGU issues. These are official data of public registers kept and issued as a state-administration task (ZDIKN čl. 6, čl. 160 t. 5). ZSDU čl. 14 makes the Republic of Croatia liable for damage caused by unlawful or irregular performance of such tasks. A bylaw authorised only to set 'uvjete korištenja' (ZDIKN čl. 171 st. 8) cannot exclude a statutory liability rule. Read literally, the clause would also cover damage caused by errors in the official data themselves.",
+   "defence": "The clause can be read narrowly as a standard open-data 'as is' disclaimer that covers only the consequences of the user's own processing. On that reading state liability under ZSDU čl. 14 stays intact. Also, the DGU is not a legal person, so the clause may only state that it is not the liable party.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-09",
+  "bylaw": "2019/81/1700",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/81/1700",
+   "title": "Pravilnik o polaganju pravosudnog ispita",
+   "id": "2019/81/1700#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 19 st. 3 (with st. 1); unchanged by NN 2020/141/2739, 2023/123/1712, 2024/82/1405",
+   "bylaw_quote": "Kandidati iz stavka 1. ovog članka ponovnom polaganju pravosudnog ispita mogu pristupiti nakon isteka roka od godine dana od dana polaganja.",
+   "law_provision": "Zakon o vježbenicima u pravosudnim tijelima i pravosudnom ispitu, čl. 35 st. 1 (NN 2019/14/273); čl. 33 st. 1 t. 2-3 and čl. 35 st. 2 as amended (NN 2023/30/512)",
+   "law_quote": "Kandidat koji ne položi ispit može ponovno pristupiti ispitu nakon isteka roka od četiri mjeseca od dana polaganja.",
+   "explanation": "Under čl. 19 st. 1-3, a candidate removed from the written part for using unauthorised aids, disturbing the exam or leaving the room without approval may retake the exam only after one year. ZVPTPI čl. 35 st. 1 sets a four-month waiting period for any candidate who fails. Until March 2023 the Act had no other waiting period, so the one-year bar was contra legem in all three cases. Since NN 2023/30/512, čl. 35 st. 2 sets one year only for čl. 33 st. 1 t. 2 (unauthorised aids). Leaving without permission is a separate failure ground (t. 3) that stays under the four-month rule, and disturbance is not a statutory ground at all. The 2023 amending bylaw (2023/123/1712), adopted to harmonise with that Act, left čl. 19 st. 3 unchanged, so the conflict persists today. (The ispravak NN 2023/128/1782 is not in the local cache.)",
+   "defence": "The minister may regulate 'nadzor nad pisanim dijelom ispita' (čl. 27 st. 4), and removal for misconduct could be seen as a supervisory measure rather than a statutory 'failure'. Since 2023, the Act itself shows the legislature's will to punish cheating with a one-year bar.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-10",
+  "bylaw": "2019/81/1700",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/81/1700",
+   "title": "Pravilnik o polaganju pravosudnog ispita",
+   "id": "2019/81/1700#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 2",
+   "bylaw_quote": "Kandidat koji ne postupi sukladno stavku 1. ovog članka i ne pristupi pisanom dijelu pravosudnog ispita ponovnom polaganju pravosudnog ispita može pristupiti protekom najmanje tri mjeseca od dana kada je trebao pristupiti polaganju.",
+   "law_provision": "Zakon o vježbenicima u pravosudnim tijelima i pravosudnom ispitu, čl. 27 st. 4 (NN 2019/14/273); čl. 33, čl. 35 (NN 2019/14/273, 2023/30/512); Ustav čl. 16, čl. 55",
+   "law_quote": "Ministar nadležan za poslove pravosuđa pravilnikom određuje način izbora predmeta za pisane radnje, dopuštena pomagala, vrijeme i mjesto pisanja radnji, nadzor nad pisanim dijelom ispita i vrijeme dopušteno za pisanje predmetnih radnji.",
+   "explanation": "Čl. 12 st. 2 bars a candidate who misses the written part without notifying the ministry from retaking the exam for at least three months. ZVPTPI does not treat non-appearance at the written part as a failure: čl. 33 st. 1 covers abandoning a started written part and not appearing at the oral or the retake. The Act sets waiting periods only in čl. 35. The authorisations cited in the preamble do not cover sanctions that limit access to the exam: čl. 25 st. 3 (application procedure), čl. 27 st. 4 (manner, aids, time, place and supervision of the written part), čl. 30 st. 5 and čl. 31 st. 5. Access to the exam is a precondition for the legal professions (Ustav čl. 55, čl. 16).",
+   "defence": "Rules on application and scheduling ('postupak prijave', 'vrijeme i mjesto pisanja radnji') can include reasonable consequences for blocking an exam slot without notice. Three months is shorter than the statutory four-month period after a failure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-11",
+  "bylaw": "2019/81/1700",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/81/1700",
+   "title": "Pravilnik o polaganju pravosudnog ispita",
+   "id": "2019/81/1700#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 31 st. 4 as replaced by čl. 10 of NN 2023/123/1712 (original 2019 text: continuation 'samo jednom')",
+   "bylaw_quote": "Ako kandidat ne pristupi polaganju pravosudnog ispita u roku iz stavka 3. ovoga članka, smatra se da ispit nije položio.",
+   "law_provision": "Zakon o vježbenicima u pravosudnim tijelima i pravosudnom ispitu, čl. 34 st. 1-3 (NN 2019/14/273); čl. 33 st. 1 t. 5 and 8 (NN 2023/30/512)",
+   "law_quote": "Ako kandidat ne podnese molbu za nastavak ispita u roku iz stavka 2. ovoga članka ili ako mu je molba odbijena, smatra se da ispit nije položio.",
+   "explanation": "As amended in 2023, čl. 31 st. 4 deems a candidate who has been granted continuation to have failed if they do not appear in the rescheduled slot, whatever the reason. The 2019 text reached a similar result by allowing continuation 'samo jednom'. ZVPTPI čl. 34 permits postponement for illness or other justified reasons. Its st. 3 deems failure only where no request is filed within eight days or the request is rejected. Čl. 33 st. 1 makes non-appearance at the oral or the retake a failure only when it is 'bez opravdanog razloga'. The bylaw thus adds a failure ground the Act does not contain and excludes a justified absence from the second slot.",
+   "defence": "Čl. 34 speaks of postponing a started exam once, and the bylaw only organises rescheduling. A candidate prevented again may file a new request under čl. 34 st. 2, which st. 4 does not expressly exclude.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-12",
+  "bylaw": "2019/81/1700",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/81/1700",
+   "title": "Pravilnik o polaganju pravosudnog ispita",
+   "id": "2019/81/1700#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21.a (added by čl. 4 of NN 2023/123/1712)",
+   "bylaw_quote": "Tijek pisanog dijela pravosudnog ispita snima se nadzornim kamerama i prati na središnjem računalu radi sprječavanja korištenja nedopuštenih pomagala te cjelovitog nadzora pravilnosti provedbe ispita koji se ne može osigurati drugim mjerama.",
+   "law_provision": "Zakon o provedbi Opće uredbe o zaštiti podataka, čl. 25 st. 2 and čl. 26 st. 1 (NN 2018/42/805); Ustav čl. 37",
+   "law_quote": "Obrada osobnih podataka putem videonadzora može se provoditi samo u svrhu koja je nužna i opravdana za zaštitu osoba i imovine, ako ne prevladavaju interesi ispitanika koji su u suprotnosti s obradom podataka putem videonadzora.",
+   "explanation": "Čl. 21.a introduces video recording of candidates during the written exam to prevent cheating and for 'cjelovit nadzor pravilnosti provedbe ispita'. It sets the data categories, access rights and a retention period of up to six months. Under ZPOUZP čl. 25 st. 2 and čl. 26 st. 1, video surveillance may serve only the protection of persons and property, unless another law provides otherwise. ZVPTPI, including the 2023 amendment (2023/30/512), contains no such provision. Ustav čl. 37 requires processing conditions to be set by law. A bylaw that sets a new purpose for video surveillance therefore lacks a statutory basis and contradicts ZPOUZP.",
+   "defence": "ZVPTPI čl. 27 st. 4 authorises the minister to regulate 'nadzor nad pisanim dijelom ispita', and exam integrity is a legitimate public task. Processing necessary for a public task (GDPR čl. 6(1)(e)) may rest on a basis that is not an act of parliament (recital 41), and the bylaw contains safeguards on access and retention.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-15",
+  "bylaw": "2022/103/1509",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/103/1509",
+   "title": "Pravilnik o stručnoj osposobljenosti osoba koje sudjeluju u prijevozu opasnih tvari unutarnjim vodnim putovima",
+   "id": "2022/103/1509#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17 st. 2 (with čl. 1 st. 1, čl. 8 st. 2, čl. 31 st. 3, čl. 42 st. 2)",
+   "bylaw_quote": "Članove ispitnog povjerenstava na rok od pet godina imenuje čelnik nadležnoga tijela, na prijedlog čelnika ustrojstvene jedinice nadležne za unutarnju plovidbu.",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 31 st. 4-6 (NN 2007/79/2480); cf. Zakon o plovidbi i lukama unutarnjih voda, čl. 74 st. 5, čl. 76 st. 2 (NN 2021/144/2459)",
+   "law_quote": "Ispit iz stručne poduke osoba iz stavka 1. ovoga članka provodi Ispitno tijelo ustanove iz stavka 3. ovoga članka. O položenom ispitu izdaje se uvjerenje, a o izdanim uvjerenjima vodi se očevidnik.",
+   "explanation": "ZPOT čl. 31 st. 4 assigns the exam for persons involved in the carriage of dangerous goods to the 'Ispitno tijelo' of the institution authorised by the education ministry, which issues the uvjerenje and keeps the očevidnik. The bylaw is adopted only under ZPOT čl. 31 st. 5-6, yet it moves the exam to a commission appointed by the head of the inland-navigation ministry (čl. 17 st. 2). It also gives that ministry the issuing of the certificate (čl. 1 st. 1, čl. 31 st. 3), supervision of the institutions (čl. 8 st. 2) and the register (čl. 42 st. 2). This changes the competent body set by the Act. If ZPLUV were the real basis (čl. 74 st. 5 and čl. 76 st. 2: exams before a ministry commission for crew qualifications), the competent rule-maker would be the navigation minister under ZPLUV, not the education minister under ZPOT.",
+   "defence": "ADN 8.2.2 allows the competent authority to organise exams and issue certificates, and ADN as a ratified treaty prevails over ZPOT (Ustav čl. 141). ZPLUV 2021, as the later and special law for inland navigation, gives the navigation ministry exam and certificate competence for supplementary crew qualifications.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-16",
+  "bylaw": "2022/103/1509",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/103/1509",
+   "title": "Pravilnik o stručnoj osposobljenosti osoba koje sudjeluju u prijevozu opasnih tvari unutarnjim vodnim putovima",
+   "id": "2022/103/1509#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 30 st. 1-3, čl. 31 st. 3, Prilog 4",
+   "bylaw_quote": "Svjedodžbe iz stavka 1. i 2. ovoga članka izdaje nadležno tijelo kojemu pripada naknada za obrazac svjedodžbe, a koja je propisana u Prilogu 4.",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 31 st. 5-6 (NN 2007/79/2480); cf. čl. 30 st. 2 and 4 (same act)",
+   "law_quote": "Oblik i sadržaj uvjerenja, način i postupak izdavanja uvjerenja o položenom ispitu osoba iz stavka 1. ovoga članka, kao i uvjete koje moraju ispunjavati ustanove iz stavka 3. ovoga članka, propisuje ministar nadležan za obrazovanje.",
+   "explanation": "Čl. 30 and Prilog 4 make candidates pay exam fees: 100 EUR for basic or specialist, 80 EUR for renewal, 60 EUR for a retake. Čl. 31 st. 3 gives the ministry a 10 EUR fee for the certificate form. ZPOT čl. 31 st. 5-6 authorises the education minister to regulate the programme, the conduct of training and exams, the certificate and the conditions for institutions, but not fees. Where ZPOT wanted fees, it said so expressly: čl. 30 st. 2 and 4 provide for a 'propisana naknada' for safety-adviser exams. A pecuniary charge payable to a state body needs a statutory basis.",
+   "defence": "Exam costs are cost recovery for a service the candidate requests and can be seen as part of 'način provedbe ispita'. Commission fees for crew and seafarer exams are customary in the navigation sector.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-17",
+  "bylaw": "2022/103/1509",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/103/1509",
+   "title": "Pravilnik o stručnoj osposobljenosti osoba koje sudjeluju u prijevozu opasnih tvari unutarnjim vodnim putovima",
+   "id": "2022/103/1509#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 41 st. 1",
+   "bylaw_quote": "Nadležno tijelo donijet će rješenje kojim se svjedodžba proglašava ništavnom i ADN stručnjaku oduzeti svjedodžbu ako:",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 128 st. 1 t. 6 (NN 2009/47/1065); cf. ZPLUV čl. 80 st. 1 t. 2 (NN 2021/144/2459)",
+   "law_quote": "ako sadržava nepravilnost koja je po izričitoj zakonskoj odredbi razlog za ništavost rješenja.",
+   "explanation": "Čl. 41 st. 1 makes the ministry declare a certificate 'ništavnom' if it was obtained with forged or untrue evidence, or if a misdemeanour or criminal court orders its withdrawal. Under ZUP čl. 128 st. 1, a decision is void only on the grounds listed there; t. 6 requires an express statutory provision ('izričita zakonska odredba'). A bylaw cannot create a ground of nullity. ZUP handles decisions obtained by false evidence through renewal of the procedure and annulment. ZPLUV čl. 80 st. 1 t. 2 follows the same model for crew certificates ('u obnovljenom postupku ... poništava'). Nullity can be declared at any time and erases all effects (ZUP čl. 128 st. 2 and 4), so the bylaw worsens the holder's position beyond what the law allows.",
+   "defence": "The intended result, withdrawing a fraudulently obtained certificate, is lawful under ZUP anyway. 'Ništavnom' can be read as a loose term for annulment, and ADN expects withdrawal in such cases.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "S12-19",
+  "bylaw": "2024/103/1791",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/103/1791",
+   "title": "Pravilnik o provedbi državne potpore za štete od zaštićenih životinja na šaranskim ribnjacima",
+   "id": "2024/103/1791#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5 st. 3 (with st. 2)",
+   "bylaw_quote": "Detaljne odredbe za primjenu uvjeta prihvatljivosti iz stavka 2. ovoga članka propisane su Pravilima prihvatljivosti i sukladnosti zahtjeva za potporu u okviru Europskog fonda za pomorstvo, ribarstvo i akvakulturu",
+   "law_provision": "Zakon o akvakulturi, čl. 28 st. 7 (NN 2017/130/2983 as st. 6; renumbered by NN 2020/144/2765); Ustav čl. 90 st. 1",
+   "law_quote": "Uvjete, kriterije i način dodjele potpora u akvakulturi iz stavka 1. ovoga članka propisat će ministar pravilnikom.",
+   "explanation": "Čl. 5 st. 2 makes requests inadmissible where the applicant committed listed environmental offences or fraud under the EMFF/EMFAF. St. 3 provides that the 'detailed provisions' for applying these conditions are in the 'Pravila prihvatljivosti i sukladnosti', available only on euribarstvo.hr. These rules decide whether an applicant loses access to the aid, yet they are not published in NN. The Act (čl. 28 st. 7) requires the conditions and criteria to be prescribed by the minister 'pravilnikom'. Ustav čl. 90 st. 1 requires publication in NN before entry into force.",
+   "defence": "The periods of inadmissibility are set by Delegated Regulation (EU) 2022/2181, which applies directly. The web rules only operationalise EU law, add nothing binding of their own, and state aid is not a subjective right.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

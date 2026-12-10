@@ -1,0 +1,19 @@
+[
+ {"eli": "2018/106/2065", "art": "14", "match": "Iza dosadašnjeg članka 17.,",
+  "replace": ["dosadašnjeg članka 17.", "dosadašnjeg stavka 17."],
+  "fault": "wrong level word: 'dosadašnjeg članka 17.' inside an instruction on stavci of čl. 66 (meant 'stavka 17.'); the preceding renumbering 'stavci 3. do 16. postaju 4. do 17.' also leaves the old stavak 17 out", "kind": "F5"},
+ {"eli": "2018/106/2065", "art": "46", "match": "Stavak 3. mijenja se i glasi:", "payload_prefix": "(3) ",
+  "fault": "the new text of čl. 193 st. 3 is published without its paragraph label (3)", "kind": "F5"},
+ {"eli": "2012/22/572", "art": "8", "match": "zamjenuju se",
+  "replace": ["zamjenuju se", "zamjenjuju se"],
+  "fault": "operative verb misspelt 'zamjenuju' (for 'zamjenjuju'); the first replacement text »točke 1., 2., 3., 4. i 5« also lacks its final dot", "kind": "F5"},
+ {"eli": "2022/114/1677", "art": "2", "match": "10,000.000,00",
+  "replace": ["10,000.000,00", "10.000.000,00"],
+  "fault": "quoted amount '10,000.000,00 kuna' has a comma as thousands separator; čl. 132 st. 3 reads '10.000.000,00 kuna', so the instruction does not apply literally and the paragraph keeps a kuna amount", "kind": "F3"},
+ {"eli": "2023/114/1611", "art": "25", "match": "5.000,00 do 20.000,00 kuna",
+  "replace": ["»5.000,00 do 20.000,00 kuna«", "»5.000,00 do 20.000,00«"],
+  "fault": "quoted text ends in 'kuna', but čl. 252.a st. 2 (inserted by NN 22/12) never named a currency: 'u iznosu od 5.000,00 do 20.000,00 kaznit će se'", "kind": "F3"},
+ {"eli": "2013/148/3140", "art": "30", "match": "»Članka 248.a«",
+  "replace": ["»Članka 248.a« zamjenjuju se riječima: »Članka 248.b«", "»članka 248.a« zamjenjuju se riječima: »članka 248.b«"],
+  "fault": "quoted text capitalised »Članka 248.a«; čl. 252.a reads 'članka 248.a'", "kind": "F3"}
+]

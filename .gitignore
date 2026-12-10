@@ -1,0 +1,60 @@
+# This repository is public. Everything is ignored unless it is listed below; to publish a new top-level folder,
+# add it here on purpose. Bulk data (the NN cache and the corpora built from it) is shared separately: see AGENTS.md.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/CLAUDE.md
+!/GEMINI.md
+!/tasks/
+!/tools/
+!/hier/
+!/sweep/
+!/ingest/
+!/audit/
+!/lean/
+!/model/
+!/oracles/
+!/findings/
+!/literature/
+!/crosscheck/
+
+# everywhere
+__pycache__/
+*.pyc
+*.log
+*.err
+*.bak
+*.bak.*
+.env
+*.secret
+
+# bulk or derived data (rebuilt from the NN cache, or in the data bundle)
+/hier/bylaw_corpus/
+/hier/out/*
+!/hier/out/report/
+!/hier/out/token_usage.json
+/sweep/corpus/
+/sweep/corpus_stale/
+/sweep/page/
+/lean/.lake/
+/audit/out/
+
+# per-batch text bundles built by make_*_texts.py from the cache
+/hier/review/lawgroup/
+/hier/review/pilot/
+/hier/review/scale/
+
+# agents' working files; only the shared top-level helper scripts are kept
+/hier/review/scratch/*
+!/hier/review/scratch/*.py
+/hier/review/scratch/bak_*/
+
+# not ours to publish: third-party consolidated texts and fetched web pages, test material from others
+/crosscheck/*
+!/crosscheck/*.py
+!/crosscheck/CROSSCHECK.md
+/hier/gold/
+/hier/review/scratch/get_adj_prompts.py
+/hier/review/scratch/tx_user.py

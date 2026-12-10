@@ -1,0 +1,402 @@
+[
+ {
+  "key": "G25-00",
+  "bylaw": "2010/82/2334",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/82/2334",
+   "title": "Uredba o visini naknade za zaštitu voda",
+   "id": "2010/82/2334#1",
+   "category": "retroactive",
+   "bylaw_provision": "čl. 3 Uredbe o izmjenama Uredbe o visini naknade za zaštitu voda (NN 116/2018, 2018/116/2303)",
+   "bylaw_quote": "Odredbe ove Uredbe primjenjuju se i na obračun naknade za zaštitu voda koja se odnosi na obračunsko razdoblje od 1. siječnja do 31. prosinca 2018. godine.",
+   "law_provision": "Ustav RH, čl. 90. st. 4",
+   "law_quote": "Zakoni i drugi propisi državnih tijela i tijela koja imaju javne ovlasti ne mogu imati povratno djelovanje.",
+   "explanation": "The 2018 amendment (published 21 Dec 2018, in force on the 8th day) rewrote čl. 4 and 5 of the Uredba, introducing the k3 coefficient and the fixed k1 values of 1, 1.2, 3, 3x-highest and 4, and then orders that these rules apply to the whole 2018 accounting period, i.e. back to 1 January 2018. A Government uredba is a propis of a state body and Ustav čl. 90 st. 4 forbids retroactive effect for all such acts (only individual provisions of a zakon may be retroactive, st. 5). For obligors who fell under the new penalty values of k1 (3, 3x-highest, 4) the retroactivity is to their detriment.",
+   "defence": "The fee for 2018 is only fixed in the final rješenje issued after the year ends (Zakon čl. 33 st. 4), so the obligation was not yet 'concluded' and the rule is arguably only an immediate application to a pending, open accounting period (so-called false retroactivity); some elements (k3) are favourable. Against this, the accounting period was already over when the rule entered into force and the penalty values depend on what the obligor did (or failed to submit) during 2018.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-01",
+  "bylaw": "2010/82/2334",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/82/2334",
+   "title": "Uredba o visini naknade za zaštitu voda",
+   "id": "2010/82/2334#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 3 toč. 3.-5. (as rewritten by čl. 2 of 2018/116/2303)",
+   "bylaw_quote": "k₁ je jednak 4 obvezniku koji nema vodopravnu dozvolu za ispuštanje otpadnih voda ili drugi upravni akt kojim se dopušta ispuštanje otpadnih voda, a dužan je imati jedan od tih akata.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 32. st. 2 (NN 153/09)",
+   "law_quote": "Korekcijski koeficijenti izražavaju sastav otpadnih voda kroz pokazatelje onečišćenja voda, a osobito prisutnost opasnih i drugih onečišćujućih tvari u otpadnim vodama.",
+   "explanation": "Under čl. 32 the Uredba may set coefficients that express the composition of the waste water through pollution indicators (and the treatment level, st. 3). The 2018 text instead fixes k1 at 3, at three times the highest k1 of the previous three years, or at 4, where the obligor did not deliver the prescribed number of analyses or has no water permit. These multipliers do not measure composition at all: they punish a failure to perform a duty under the permit (or the water legislation) by raising the levy several-fold. The law punishes those failures by misdemeanour provisions (čl. 85) and by inspection measures (čl. 81); a coefficient-based surcharge is a sanction and an increase of a public levy not authorised by čl. 32 (Ustav čl. 16, čl. 51 st. 1 and 2).",
+   "defence": "čl. 32 st. 1 expressly allows coefficients that 'uvećava' the fee and st. 2 says 'osobito'; without analyses the composition is unknown, so a conservative presumptive k1 (like the fixed k1 for a missing permit) is a lawful way to estimate pollution, in line with the polluter-pays principle and čl. 3.a.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-03",
+  "bylaw": "2010/83/2376",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/83/2376",
+   "title": "Pravilnik o uvjetima i mjerilima za sufinanciranje gradnje građevina za navodnjavanje u vlasništvu fizičkih i pravnih osoba",
+   "id": "2010/83/2376#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9–11, čl. 14 st. 1 (postupak, Hrvatske vode, Povjerenstvo, prigovor)",
+   "bylaw_quote": "Na rješenja iz stavka 3. i 4. ovoga članka podnositelj prijave može uložiti prigovor u roku od 15 dana od dana primitka rješenja, Povjerenstvu za rješavanje po prigovorima koje imenuje Ministar.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 65. st. 2 (NN 153/09)",
+   "law_quote": "Propis o uvjetima i mjerilima za sufinanciranje gradnje građevina za navodnjavanje u vlasništvu fizičkih i pravnih osoba iz državnoga proračuna donosi ministar.",
+   "explanation": "The authorisation is to prescribe 'uvjete i mjerila' for co-financing. The Pravilnik goes further and builds a whole administrative procedure: Hrvatske vode run the public call, receive and reject ('odbaciti') applications and inspect on site on behalf of the Ministry (čl. 9, 11 st. 2, 14 st. 1), a ministerial commission prepares the decisions, and a new remedy (prigovor within 15 days to a commission, then a final ministerial decision) is created. Conferring decision-making powers on a legal person with public authority and designing remedies is a matter for law (Ustav čl. 118 st. 2, čl. 18–19) and for ZUP, not for a ministerial pravilnik authorised only to set conditions and criteria; the law gives Hrvatske vode no task in čl. 65.",
+   "defence": "A subsidy scheme needs an implementing procedure, the Ministry may organise its own administration through Hrvatske vode (whose tasks include financing of water management, čl. 3 and 65 of the Zakon), and the prigovor only adds a favourable internal review without removing the administrative dispute against the minister's final decision.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-04",
+  "bylaw": "2010/83/2376",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/83/2376",
+   "title": "Pravilnik o uvjetima i mjerilima za sufinanciranje gradnje građevina za navodnjavanje u vlasništvu fizičkih i pravnih osoba",
+   "id": "2010/83/2376#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 4 i čl. 15",
+   "bylaw_quote": "Korisnik koji je ostvario pravo na sredstva državne potpore sufinanciranjem ne smije ni na koji način otuđiti predmetno ulaganje, 5 godina od odobrenja isplate, niti se ulaganju može promijeniti namjena najmanje 20 godina od odobrenja isplate",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 65. st. 1 i 2 (NN 153/09)",
+   "law_quote": "Propis o uvjetima i mjerilima za sufinanciranje gradnje građevina za navodnjavanje u vlasništvu fizičkih i pravnih osoba iz državnoga proračuna donosi ministar.",
+   "explanation": "The Pravilnik forbids the beneficiary to dispose of the co-financed irrigation works for 5 years and to change their purpose for 20 years, and čl. 15 orders repayment by a ministerial rješenje within 15 days of receipt if the ban is breached (and in cases of 'administrative error' or 'unlawfully obtained' funds). A restriction on an owner's right of disposal for up to 20 years and an enforceable repayment duty go beyond 'uvjeti i mjerila' for granting a subsidy; the law contains no clawback, no restriction of ownership and no basis for a ministerial order to repay (Ustav čl. 48, čl. 50 st. 1: property may be limited only by law).",
+   "defence": "These are ordinary conditions of a voluntary subsidy that the beneficiary accepts by applying; 'uvjeti' under čl. 65 st. 2 naturally includes use and retention conditions, and recovery of unduly paid budget funds is anyway required by the budget rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-05",
+  "bylaw": "2010/83/2376",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/83/2376",
+   "title": "Pravilnik o uvjetima i mjerilima za sufinanciranje gradnje građevina za navodnjavanje u vlasništvu fizičkih i pravnih osoba",
+   "id": "2010/83/2376#3",
+   "category": "eu",
+   "bylaw_provision": "čl. 1, 6, 13 st. 4 (state aid scheme)",
+   "bylaw_quote": "Sufinanciranje gradnje građevina za navodnjavanje u vlasništvu fizičkih i pravnih osoba podrazumijeva dodjelu nepovratnih sredstava iz državnog proračuna Republike Hrvatske za gradnju građevina za navodnjavanje u vlasništvu fizičkih i pravnih osoba.",
+   "law_provision": "Ugovor o funkcioniranju Europske unije, čl. 107.–108. (državne potpore); Uredba (EU) br. 702/2014 / 2022/2472 (ABER)",
+   "law_quote": "",
+   "explanation": "The Pravilnik hands out non-repayable grants of 30–80 percent (up to 10 million kuna) to farmers and companies and itself calls them 'državna potpora' (čl. 13 st. 4), but it names no state-aid legal basis (block exemption, de minimis, or a decision of the Commission or, in 2010, of the Agency for Competition), no cumulation rule, no intensity ceilings tied to a regulation and no standstill clause. As Croatia is an EU member, an aid scheme implemented without notification or a block-exemption basis would be unlawful aid (Art. 108(3) TFEU). I cannot tell from the cache whether the scheme was ever notified or still operates, hence only a question.",
+   "defence": "The scheme may have been approved through the Programme (Nacionalni program navodnjavanja) or notified separately; a pravilnik need not repeat the legal basis, and the scheme may be dormant (kuna ceilings, no calls).",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-06",
+  "bylaw": "2010/83/2379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/83/2379",
+   "title": "Pravilnik o obračunu i naplati naknade za uređenje voda",
+   "id": "2010/83/2379#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1 i 4",
+   "bylaw_quote": "Tijela odnosno pravne osobe iz stavka 1. ovog članka dostavljaju na traženje Hrvatskih voda u digitalnom obliku podatke koje vode u svojim očevidnicima a bitne su za ustanovljenje podataka o obvezniku ili osnovici naknade za uređenje voda.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 19. st. 1 i 2 (NN 153/09, 56/13)",
+   "law_quote": "Tijela odnosno osobe koje vode katastar dužne su dostaviti Hrvatskim vodama u digitalnom obliku sve podatke koji su nužni za vođenje očevidnika, do 15. ožujka svake godine.",
+   "explanation": "The law imposes a data-supply duty on only two groups, the cadastre bodies and local self-government units (čl. 19, with a misdemeanour in čl. 85a). Čl. 5 of the Pravilnik extends the duty, on request of Hrvatske vode, to a list of 'tijela i pravne osobe' that includes electricity suppliers, the Porezna uprava, the Ministry of the Interior and payment-service organisations, and čl. 6 turns the data (OIB, residence, business account) into the register. A duty on private companies (electricity suppliers, banks/payment organisations) to hand over personal and customer data, and the processing of it, needs a legal basis in a law (Ustav čl. 37 st. 1, čl. 16); čl. 18 st. 3 only authorises the pravilnik to say which data the očevidnik holds and how it is established.",
+   "defence": "Čl. 76 lets the minister regulate 'ustanovljavanje i vođenje očevidnika' and čl. 18 st. 3 'način njegovog uspostavljanja'; for public bodies (Porezna uprava, MUP) other laws oblige co-operation with other authorities (ZUP, data exchange), so the provision mostly restates a general duty. The weakest part of the defence is the private entities (electricity suppliers, payment organisations).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-07",
+  "bylaw": "2010/83/2379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/83/2379",
+   "title": "Pravilnik o obračunu i naplati naknade za uređenje voda",
+   "id": "2010/83/2379#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 2 (posljednji stavak)",
+   "bylaw_quote": "U slučaju neusklađenosti podataka o nekretninama pribavljenih od osoba iz članka 5. ovog Pravilnika u Očevidnik se upisuje podatak s većom površinom nekretnine.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 15. (NN 153/09)",
+   "law_quote": "Osnovica za obračun naknade za uređenje voda četvorni je metar (m²) predmetne nekretnine.",
+   "explanation": "The base of the levy is the area of the property concerned (čl. 15). Where sources disagree, the Pravilnik does not require the actual area to be established; it prescribes that the larger figure is entered, and the register entry has the force of a public document (čl. 18 st. 2) and is the basis of the rješenje (čl. 16). A rule that always resolves doubt against the obligor (and raises the fee) is a presumption that the law does not contain and is contrary to the duty to establish the real facts (ZUP čl. 8, čl. 50) and to čl. 15.",
+   "defence": "Čl. 18 st. 3 authorises the pravilnik to regulate how the register is established and changed, an entry rule for conflicting sources is a technical choice and the obligor can still prove the true area (and have the rješenje changed under čl. 16 st. 2).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-08",
+  "bylaw": "2010/83/2379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/83/2379",
+   "title": "Pravilnik o obračunu i naplati naknade za uređenje voda",
+   "id": "2010/83/2379#3",
+   "category": "missing_content",
+   "bylaw_provision": "cijeli Pravilnik (čl. 4–5, 8); nema odredbe o doznačivanju i naknadi JLS",
+   "bylaw_quote": "Naknada za uređenje voda koja se obračunava i naplaćuje uz komunalnu naknadu obračunava se i plaća u rokovima dospjeća iznosa komunalne naknade.",
+   "law_provision": "Zakon o izmjenama i dopunama Zakona o financiranju vodnoga gospodarstva (NN 127/17), čl. 22 (in connection with čl. 17 st. 5 i 6 ZFVG, as amended by čl. 8 of the same act)",
+   "law_quote": "Ministar će u roku od tri mjeseca od dana stupanja na snagu ovoga Zakona uskladiti s odredbama ovoga Zakona:",
+   "explanation": "Čl. 22 of the 2017 amendment (NN 127/17) ordered the minister to bring this very Pravilnik (named there as NN 83/10 and 126/13) into line with the amended law within three months; the cache shows no later act, so it was never done. Since that amendment the law leaves to the pravilnik under čl. 76 'the manner and deadlines' for the local units' remittance of the collected levy to Hrvatske vode and the amount of the fee the local unit receives per decision delivered to the obligor (čl. 17 st. 5 and 6). The Pravilnik (last amended 2013, in force from 1.1.2014) was never brought into line and says nothing on either; čl. 9 of the Uredba (2010/82/2336) leaves 'prijenos podataka... snošenje materijalnih troškova' to a contract, but the Uredba is not the propis named in čl. 17. The mandatory content is therefore missing, and the misdemeanour in čl. 85a (čl. 17 st. 1, 5, 7) rests on a rule with no implementing detail.",
+   "defence": "St. 5 already fixes the remittance rhythm by itself ('jednom tjedno'), and the per-decision fee and the 10 percent can be handled by the contracts with Hrvatske vode, so the gap may be harmless; the law's phrasing is 'uređenim', not an obligation to regulate.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-09",
+  "bylaw": "2010/83/2379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/83/2379",
+   "title": "Pravilnik o obračunu i naplati naknade za uređenje voda",
+   "id": "2010/83/2379#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7",
+   "bylaw_quote": "Izvadak iz Očevidnika može se izdati samo obvezniku na njegov usmeni ili pisani zahtjev.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 18. st. 2 (NN 153/09; 'Podaci' replaced by 'Potvrde o činjenicama' in NN 56/13)",
+   "law_quote": "Podaci iz očevidnika imaju, u upravnom i sudskom postupku, dokaznu snagu javne isprave.",
+   "explanation": "The law gives certificates from the register the force of a public document in administrative and court proceedings, but the Pravilnik allows an extract to be issued only to the obligor. Co-owners, successors in title, heirs, a buyer of the property, notaries, courts or the local unit that has to prove the levy status cannot obtain it, which is a limitation of access to information (Ustav čl. 38 st. 4; Zakon o pravu na pristup informacijama) that the law does not provide for. The authorisation covers the data held and the manner of establishing and changing it, not the circle of persons entitled to an extract.",
+   "defence": "Personal data (OIB, residence, business account) is held in the register, so limiting extracts to the data subject protects privacy (Ustav čl. 37); other persons can still apply under the access-to-information law.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-11",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 (korekcijski koeficijent k1, izrazi (3) i (4)) i čl. 2",
+   "bylaw_quote": "Korekcijski koeficijent k1 (varijabilni k1) utvrđuje se prema izrazu:",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 32. st. 1 (NN 153/09)",
+   "law_quote": "Propisom iz članka 36. ovoga Zakona propisuju se korekcijski koeficijenti kojima se umanjuje ili uvećava iznos naknade za zaštitu voda iz članka 30. podstavka 1. ovoga Zakona.",
+   "explanation": "Čl. 32 reserves the coefficients of the water-protection levy to the Uredba of the Government (čl. 36). The Uredba (čl. 5 st. 1, as rewritten in 2018) only says that k1 is 'utvrđuje kao varijabilni sukladno propisu kojim se određuje obračunavanje i plaćanje naknade', and the ministerial Pravilnik then supplies the formula itself: the exponents, the ratio B/Bd, the biodegradability factor R and the rule that the five highest ratios OTi/OTdi enter the formula. These choices decide the size of the levy by several multiples, so the Uredba delegates to the minister a matter the law gave to the Government; the explicit authorisation in čl. 76 for coefficients covered only the vodni doprinos (deleted 2024), none for the naknada za zaštitu voda, which is an argument that the omission was deliberate.",
+   "defence": "Čl. 76 lets the minister regulate 'način obračuna', 'osnovicu' and 'privremeni i konačni obračun', and the formula is only the technical way to express the pollution indicators that čl. 32 st. 2 requires; the Uredba fixes the parameters (T, k2, k3 and the fixed values of k1) and the pravilnik only calculates.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-12",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 3",
+   "bylaw_quote": "ako izmjerena količina vode nije u skladu s bilancom vode (ulazna količina vode –",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 31. st. 2 (NN 153/09)",
+   "law_quote": "Ako se količina ispuštene vode iz bilo kojih razloga ne može izmjeriti (ne postoji mjerač protoka, nije ispravan, ne koristi se ili dr.), smatra se da je količina ispuštene otpadne vode jednaka količini zahvaćene ili isporučene vode obvezniku",
+   "explanation": "The law lets Hrvatske vode replace the discharged quantity by the quantity of water supplied or abstracted only where the discharge 'cannot be measured' (no, defective or unused meter), and čl. 33 st. 4 says the levy is computed 'prema stvarnim podacima o osnovici'. The Pravilnik extends the substitution to cases where a working meter has measured the discharge but the result does not fit the obligor's water balance (inflow minus water consumed in the process). The measured value is then discarded in favour of a presumption, which usually raises the fee (the delivered quantity less only the fixed technological loss).",
+   "defence": "The law's 'iz bilo kojih razloga ... ili dr.' is open-ended; a measurement that conflicts with the water balance is in practice unreliable, so it is a case where measurement is not possible.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-13",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#3",
+   "category": "missing_content",
+   "bylaw_provision": "cijeli Pravilnik (nema odredbe o prijavi gnojiva i o doznačivanju)",
+   "bylaw_quote": "Očevidnik o obračunu naknade za mineralna gnojiva kojeg vode Hrvatske vode sadržava naziv obveznika koji je stavio proizvod u promet na tržištu Republike Hrvatske",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 34. st. 2 i 3 (NN 153/09)",
+   "law_quote": "Osobe koje proizvode mineralna gnojiva i sredstva za zaštitu bilja dužna su, sukladno propisu iz članka 76. ovoga Zakona, prijaviti Hrvatskim vodama vrstu i količinu mineralnih gnojiva i sredstava za zaštitu bilja stavljenih na tržište na području Republike Hrvatske.",
+   "explanation": "Čl. 34 st. 2 and 3 make the producers' notification of the type and quantity of fertiliser, and the customs administration's notification of importers, a duty 'sukladno propisu iz članka 76'; a breach of st. 2 is a misdemeanour (čl. 85). The Pravilnik regulates only the register kept by Hrvatske vode (čl. 13 st. 6) and the formula for Ng; it has no provision on who must notify, what, in which form and by when. The same applies to the deadlines and manner of remitting to Hrvatske vode the amounts collected by water suppliers (čl. 33 st. 3: 'u rokovima i na način određen propisom iz članka 76.'): čl. 10 only names the transitional account, and čl. 11 and 12 set payment dates for obligors, not for the suppliers' remittance. A duty and a sanction that the law delegates to the pravilnik are therefore left without content.",
+   "defence": "The duties follow from the Zakon itself (čl. 34 st. 2) and the register of Hrvatske vode (čl. 13 st. 6) and the transitional account (čl. 10 st. 2) may be read as the 'način'; the notification form may be given in the Uredba or in other acts not found in the cache.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-14",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 i čl. 12 st. 1",
+   "bylaw_quote": "Obveza uplate iznosa naknade dospijeva u rokovima naznačenim na uplatnicama obračuna naknade, odnosno u roku od 30 dana od dana izdavanja rješenja.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 70. st. 3 (NN 56/13)",
+   "law_quote": "Žalba protiv rješenja o obračunu vodnih naknada ne odgađa njegovo izvršenje.",
+   "explanation": "The payment deadline runs from the date the rješenje is 'issued', not from service (dostava) or from the rješenje becoming executable. Under ZUP a decision binds the party only when delivered, so the obligor can be in default (zatezna kamata, čl. 75 of the Zakon) before he has received the decision; čl. 8 st. 3 / 7 st. 4 also fix instalment dates by reference to the decision. The authorisation to set 'rokove plaćanja' does not allow a time limit to start before the person can know of the duty (Ustav čl. 3 and čl. 90: legal certainty).",
+   "defence": "'Izdavanje' is commonly read as the issue of the decision to the party (delivery), and the rješenje is enforceable only after delivery in any case, so default interest cannot run before then.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-15",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#5",
+   "category": "remedies",
+   "bylaw_provision": "čl. 12 st. 2–4",
+   "bylaw_quote": "Obveznici koji su na temelju izdanog rješenja o obračunu naknade za zaštitu voda pretplatili iznos naknade određen u tom rješenju imaju pravo na povrat preplaćenog iznosa, ako u roku od 15 dana od primitka rješenja podnesu zahtjev za povrat preplaćenog iznosa.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 74. st. 1 i čl. 76. (NN 153/09)",
+   "law_quote": "Na zastaru obračuna i ovrhe vodnih naknada, osim naknada iz stavka 2. ovoga članka, primjenjuje se Opći porezni zakon.",
+   "explanation": "The law authorises the minister to regulate 'način ostvarenja prava na povrat preplaćenih iznosa', and applies the Opći porezni zakon to limitation (čl. 74). The Pravilnik makes the refund right depend on a request within 15 days of receiving the rješenje, and otherwise converts it into a credit against the next period (st. 4). An obligor who stops discharging (or whose obligation ends) can no longer recover the overpayment, so a short preclusive deadline has in effect extinguished a claim that the general tax rules would keep for the limitation period. A preclusion limits a right and must come from the law.",
+   "defence": "'Način ostvarenja prava na povrat' expressly includes the procedure and time limit of a refund request, and the overpayment is not lost but credited to the next period; the obligor may still ask for a refund under general rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-16",
+  "bylaw": "2019/48/939",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/48/939",
+   "title": "Pravilnik o obračunavanju i plaćanju naknade za zaštitu voda",
+   "id": "2019/48/939#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 1",
+   "bylaw_quote": "Hrvatske vode obračunavaju naknadu obvezniku koji je nositelj prava i uvjeta ispuštanja te obveza i mjera iz vodopravne dozvole za ispuštanje otpadnih voda ili drugog upravnog akta kojim se dopušta ispuštanje otpadnih voda.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 30. st. 1 (NN 153/09)",
+   "law_quote": "Obveznici naknade za zaštitu voda su: – osobe koje ispuštaju otpadne vode i",
+   "explanation": "The law makes each person who discharges waste water an obligor. Where several persons discharge through one outlet, the Pravilnik charges the whole levy to the permit holder alone and tells the others to settle it among themselves. The permit holder thereby becomes liable for the discharge of others, a liability the law does not create (no solidarity is provided for in čl. 30), while the actual dischargers are not obligors towards Hrvatske vode.",
+   "defence": "Čl. 76 expressly allows the minister to regulate 'obveznike' in detail; designating one billing party for a shared outlet is a practical way of identifying the obligor, and the permit holder controls the discharge conditions.",
+   "confidence": "pitanje",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-18",
+  "bylaw": "2020/36/765",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/36/765",
+   "title": "Pravilnik o obračunu i naplati naknade za korištenje voda",
+   "id": "2020/36/765#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 toč. 10. i 11., čl. 4 st. 7. i 8.",
+   "bylaw_quote": "koriste vodu za splavarenje, uključujući i rafting, vožnju kanuima i drugim sličnim plovilima, ako se te djelatnosti obavljaju kao gospodarske, osim ako se navedene aktivnosti obavljaju u cijelosti ili dijelom, unutar nacionalnog parka ili parka prirode",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 23. i 24. (NN 153/09, 127/17)",
+   "law_quote": "Obveznici naknade za korištenje voda su: 1. pravne i fizičke osobe koje zahvaćaju vodu iz tijela površinskih i/ili podzemnih voda radi njihovog korištenja za različite namjene, osim javne vodoopskrbe i osim voda na koje se ne odnosi Zakon o vodama,",
+   "explanation": "Čl. 23 names three groups of obligors: those who abstract water, those who use hydropower and public water suppliers; čl. 24 fixes the base as abstracted volume, produced kWh or installed kW (or hectares of irrigated land). The Pravilnik adds two new groups of obligors, operators of rafting, canoe and similar boats (base: number of passenger seats in the water permit) and holders of floating objects for catering or business (base: m² of occupied water surface), who abstract no water. A new class of payers and new tax bases for a public levy (javno davanje, čl. 5 st. 2) cannot be created by a ministerial rulebook; the law ('zahvaćanje i drugo korištenje voda', čl. 22) neither lists them in čl. 23 nor names such a base in čl. 24 (Ustav čl. 51 and čl. 16; levies by law only).",
+   "defence": "Čl. 22 imposes the levy for 'zahvaćanje i drugo korištenje voda', and rafting or a floating restaurant is a form of 'drugo korištenje'; čl. 76 expressly lets the minister regulate 'obveznike' and 'osnovicu', and the amounts are set by the Government in the Uredba o visini naknade (2025/158/2390, čl. 8 and 9), which is itself an act authorised by čl. 27. The weak point is that čl. 23 and 24 read as a closed list.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-19",
+  "bylaw": "2020/36/765",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/36/765",
+   "title": "Pravilnik o obračunu i naplati naknade za korištenje voda",
+   "id": "2020/36/765#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1–4 (stupa na snagu 1. siječnja 2023.)",
+   "bylaw_quote": "Obveznici iz članka 2. točka 1. ovoga Pravilnika samostalno obračunavaju naknadu za korištenje voda tijekom kalendarske godine, u mjesečnim obračunskim razdobljima.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 25. st. 1, 3. i 5. (NN 153/09, 56/13)",
+   "law_quote": "Naknadu za korištenje voda obračunavaju i naplaćuju od obveznika Hrvatske vode.",
+   "explanation": "The law has Hrvatske vode compute and collect the levy (čl. 25 st. 1), by rješenje after the final account or by an 'obračunski list' for a provisional account (st. 5). Self-assessment 'bez posebnoga rješenja' is allowed only for hydropower producers (st. 3). The Pravilnik makes public water suppliers (the obligors under čl. 23 t. 3) assess the levy themselves monthly, pay it daily through a transitional account, file a monthly report by the 10th, and be charged default interest from that date (st. 4). A new self-assessment duty, a payment duty with a daily rhythm and the start of default interest are outside 'rokovi plaćanja' and change who computes the levy (Ustav čl. 16, čl. 51).",
+   "defence": "Čl. 76 expressly lets the minister regulate 'obračun', 'privremeni i konačni obračun' and 'rokove plaćanja', čl. 25 st. 2 allows provisional computation, and a final rješenje still follows under st. 5 (čl. 8 st. 5 of the Pravilnik); daily instalment payments are only a manner of paying a provisional amount.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-20",
+  "bylaw": "2020/36/765",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/36/765",
+   "title": "Pravilnik o obračunu i naplati naknade za korištenje voda",
+   "id": "2020/36/765#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7",
+   "bylaw_quote": "Hrvatske vode će naknadu obračunati na temelju podataka nadzora ili najviše dopuštenih količina iz ugovora o koncesiji i/ili vodopravnog akta",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 24. st. 1 i čl. 25. st. 2 (NN 153/09)",
+   "law_quote": "Naknada za korištenje voda obračunava se i plaća prema stvarno zahvaćenim količinama vode u slučajevima iz članka 23. točke 1. i 3. ovoga Zakona, ali se za kraće razdoblje od jedne godine može plaćati i po procijenjenim količinama zahvaćene vode (privremeni obračun).",
+   "explanation": "The law bases the levy on the water actually abstracted and permits an estimate only for a provisional account within a year. Where an obligor does not give access to the meters, delivers late or delivers obviously wrong data, the Pravilnik allows Hrvatske vode to charge the maximum quantities permitted by the concession or the water permit (and, for hydropower, 'financial and technical documentation'). The maximum permitted quantity can be many times the real one, and the rule has no correction on final accounting; it works as a penalty on non-delivery of data that the law does not provide (the law punishes it as a misdemeanour, čl. 85 and čl. 80).",
+   "defence": "Čl. 25 st. 2 and čl. 76 allow estimates, a presumptive basis is needed against obligors who obstruct the metering, and the first alternative 'podataka nadzora' is the real measured or inspected data, with the maximum as a last resort.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-21",
+  "bylaw": "2020/36/765",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/36/765",
+   "title": "Pravilnik o obračunu i naplati naknade za korištenje voda",
+   "id": "2020/36/765#4",
+   "category": "remedies",
+   "bylaw_provision": "čl. 12 st. 2 i 3",
+   "bylaw_quote": "Zahtjev za povrat preplaćenog iznosa iz stavka 1. ovoga članka, obveznik iz članka 2. točke 2. ovog Pravilnika može postaviti u roku od 15 dana nakon primitka rješenja o konačnom obračunu naknade.",
+   "law_provision": "Zakon o financiranju vodnoga gospodarstva, čl. 74. st. 1 i čl. 76. (NN 153/09)",
+   "law_quote": "Na zastaru obračuna i ovrhe vodnih naknada, osim naknada iz stavka 2. ovoga članka, primjenjuje se Opći porezni zakon.",
+   "explanation": "The same short preclusive deadline as in the sister Pravilnik on the water-protection levy: the refund request must be made within 15 days of the final rješenje, otherwise the overpayment is only credited against the next period. Here the rule applies to hydropower producers only (čl. 2 t. 2), so other obligors have no regulated refund path at all, although čl. 76 requires the pravilnik to regulate the way the right to a refund of overpaid levies is exercised for all obligors.",
+   "defence": "As in the sister rulebook, the provision regulates the 'način ostvarenja prava na povrat' which the law delegates, and the overpayment is credited, not lost; other obligors are covered by the general tax rules on refund.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G25-10",
+  "bylaw": "2014/107/2077",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2014/107/2077",
+   "title": "Pravilnik o obračunu i naplati vodnoga doprinosa",
+   "id": "2014/107/2077#1",
+   "category": "none",
+   "bylaw_provision": "-",
+   "bylaw_quote": "",
+   "law_provision": "Zakon o izmjenama i dopuni Zakona o financiranju vodnoga gospodarstva (NN 36/24), čl. 2 i čl. 4",
+   "law_quote": "Naslov iznad članka 6. te članci 6. do 12. brišu se.",
+   "explanation": "Lapsed: the vodni doprinos itself was abolished with effect from 1 July 2024. Čl. 2 of 2024/36/577 deleted čl. 6–12 of the Zakon (the vodni doprinos), čl. 1 deleted it from the list of vodne naknade in čl. 5, and čl. 4 deleted the words 'korekcijske koeficijente za obračun vodnoga doprinosa' from čl. 76, the authorisation on which this Pravilnik rests. The Pravilnik no longer has a legal basis or a subject matter; I found no later act that formally repeals it (it should be repealed, together with the Uredba o visini vodnoga doprinosa). Only čl. 7 of the 2024 act (procedures started before 1 July 2024 are finished under the old law) may still keep it applicable to pending procedures and refunds, so it was not reviewed further. Note: our consolidated text of the Zakon still shows čl. 6–12; that consolidation is wrong.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
