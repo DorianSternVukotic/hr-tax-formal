@@ -148,8 +148,9 @@ def cmd_list(a):
         rows.append((p.stem, st, m.get("owner", ""), m.get("heartbeat", ""), m.get("depends", ""), m.get("title", "")))
     if not rows:
         print("no tasks")
+    w = max([len(r[0]) for r in rows] + [2])
     for r in rows:
-        print(f"{r[0]:14s} {r[1]:18s} {r[2]:24s} {r[3]:18s} {('after ' + r[4]) if r[4] else '':14s} {r[5]}")
+        print(f"{r[0]:{w}s}  {r[1]:18s} {r[2]:24s} {r[3]:18s} {('after ' + r[4]) if r[4] else '':14s} {r[5]}")
 
 
 def cmd_show(a):
