@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G67-02",
+  "bylaw": "2006/112/2474",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/112/2474",
+   "title": "Pravilnik o postupku i načinu davanja suglasnosti za obavljanje poslova dobrovoljnoga zdravstvenog osiguranja",
+   "id": "2006/112/2474#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7.",
+   "bylaw_quote": "O prestanku važenja dozvole nadzornog tijela za obavljanje poslova dobrovoljnoga zdravstvenog osiguranja osiguravatelj je obvezan u roku od 15 dana izvijestiti ministarstvo nadležno za zdravstvo.",
+   "law_provision": "Zakon o dobrovoljnom zdravstvenom osiguranju, čl. 9. st. 2. (NN 85/06)",
+   "law_quote": "Postupak i način davanja suglasnosti iz stavka 1. ovoga članka propisat će pravilnikom ministar nadležan za zdravstvo.",
+   "explanation": "The authorisation (čl. 9 st. 2) covers the procedure and manner of GIVING the consent to start business. Čl. 7 of the pravilnik creates a continuing duty of the insurer, after the consent has been given, to report within 15 days the loss of its supervisory licence, with a fixed deadline. The law does not set this duty, and the misdemeanour provision (čl. 35 st. 1) lists only specific breaches, none of which is this reporting (čl. 35 t. 6 covers only data under čl. 24 and 33). I searched all articles of the ZDZO for dozvola, prestanak, izvijestiti, obavijestiti: no basis. Not checked: whether the Zakon o osiguranju gives the health ministry a notification right. Because the rule imposes a duty without express legal basis it is rated medium-to-high; I chose medium because no sanction attaches to it in the law.",
+   "defence": "The duty is ancillary to the consent regime (the consent presupposes a valid licence, so the ministry must learn of its loss) and falls within 'postupak', read broadly; it carries no sanction.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G67-03",
+  "bylaw": "2009/2/49",
+  "kind": "single",
+  "a": {
+   "bylaw": "2009/2/49",
+   "title": "Pravilnik o uvjetima i načinu provođenja dopunskoga zdravstvenog osiguranja",
+   "id": "2009/2/49#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 2. i 3.",
+   "bylaw_quote": "u visini od 0,45% od proračunske osnovice za:",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 19. st. 4. i 5. (NN 80/13, izmijenjen NN 33/23), na koji upućuje ZDZO čl. 5.",
+   "law_quote": "(4) Osigurane osobe obvezne su sudjelovati u visini od 0,30 % proračunske osnovice za:",
+   "explanation": "ZDZO čl. 5 and 10 define dopunsko osiguranje as cover of the participation under ZOZO čl. 19 st. 3 and 4 and čl. 20 st. 5, so the content of the cover is fixed by the ZOZO. The pravilnik (2009) still states the amounts of the repealed ZOZO NN 150/08: čl. 6 st. 2 says cover of 0,45% of the budget base (ZOZO today: 0,30%); čl. 6 st. 3 caps the cover at 90,20% per invoice (ZOZO čl. 19 st. 5 today: participation up to 120,26%); čl. 6 st. 1 t. 2-8 give floor percentages (0,75%, 1,50%, 1,50%, 0,75%, 3,01%, 30,07%, 15,03%) against 1%, 2%, 2%, 1%, 4,01%, 40,09%, 20,04% in ZOZO čl. 19 st. 3 (NN 33/23). Even under the base ZOZO of 2013 the 0,45% and 90,20% did not match (0,30% and 60,13%). The bylaw therefore contradicts the law it implements: it fixes a maximum cover that leaves part of the statutory participation uncovered, and a different minimum cover per service. Not an older-version point: čl. 6 is applied against the ZOZO as it stands today.",
+   "defence": "The pravilnik gives minimum cover floors which an insurer may exceed; the ZOZO percentages are the law's own and prevail by hierarchy, so the pravilnik is simply to be read as updated (ZDZO čl. 5 is the operative definition).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G67-05",
+  "bylaw": "2011/1/26",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/1/26",
+   "title": "Pravila uspostavljanja i provođenja dodatnog zdravstvenog osiguranja Hrvatskog zavoda za zdravstveno osiguranje",
+   "id": "2011/1/26#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 4. i čl. 7. st. 3.",
+   "bylaw_quote": "Zavod obvezno odbija ponudu osigurane osobe koja na dan zaprimanja ponude u Zavodu ima nepodmirenih tražbina odnosno dospjelih, a neplaćenih premija iz ugovora o dopunskom i/ili dodatnom zdravstvenom osiguranju",
+   "law_provision": "Zakon o dobrovoljnom zdravstvenom osiguranju, čl. 20. st. 2. al. 1. (NN 85/06)",
+   "law_quote": "sklopiti ugovor o osiguranju sa svakom osiguranom osobom Zavoda koja se želi osigurati za prava iz dodatnoga zdravstvenog osiguranja po programima osiguravatelja",
+   "explanation": "The law obliges the Zavod to conclude a contract of additional insurance with every insured person who wishes to be insured (čl. 20 st. 2 al. 1; the same duty in pravilnik NN 112/06 čl. 10 st. 2). The only condition the law sets for the status of insured is status in compulsory insurance (čl. 19 st. 2). Čl. 6 st. 4 of the Pravila makes it mandatory for the Zavod to refuse the offer of anyone with an unpaid claim or premium, even one arising from a different contract (dopunsko), and čl. 7 st. 3 denies the status of insured or policyholder to such a person. A ground for refusing the contract, and so for denying a person a statutory right to insurance, is thus created by a Zavod general act, not by the law; Ustav čl. 16 requires limits on rights to come from a law. I searched the whole ZDZO for other grounds for refusal (odbiti, odbij, dug, nepodmiren): none. The law's duty is also mirrored in čl. 14 st. 3 for dopunsko, which the Pravila for dopunsko do not purport to restrict in this way (the 2013 Pravila dropped the rule).",
+   "defence": "Freedom of contract and the general rule of ZOO (a party may refuse performance while the other is in default) allow an insurer to refuse a debtor; the law's 'every insured person' means every eligible person, not every person regardless of debts to the same insurer.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G67-08",
+  "bylaw": "2013/91/2063",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/91/2063",
+   "title": "Pravila uspostavljanja i provođenja dopunskog zdravstvenog osiguranja",
+   "id": "2013/91/2063#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 2.",
+   "bylaw_quote": "Ponuda je prihvaćena ako Zavod u roku od osam dana od dana zaprimanja ne odbije ponudu u kojem je slučaju Zavod obvezan podnositelju ponude dostaviti bez odgađanja potpisanu policu.",
+   "law_provision": "Zakon o dobrovoljnom zdravstvenom osiguranju, čl. 14. st. 3. al. 1.",
+   "law_quote": "sklopiti ugovor o osiguranju sa svakom osiguranom osobom Zavoda koja se želi osigurati za prava iz dopunskoga zdravstvenog osiguranja po programima osiguravatelja",
+   "explanation": "The law obliges the Zavod to conclude a dopunsko contract with every insured person who wishes it. Čl. 6 st. 2 of the Pravila makes an offer accepted only if the Zavod does not 'refuse' it within eight days and so presupposes a power to refuse without stating any ground (the 2011 dodatno Pravila at least name one). The law names no ground for refusal and the only statutory condition is status in compulsory insurance (čl. 13 st. 2); a refusal power at the Zavod's discretion contradicts the duty to contract. Čl. 6 as it stood was not changed by the amendments NN 136/13, 21/14, 135/14, 144/14, 42/18, 26/23, 55/23 (read; NN 42/18 is not in the cache). I searched the ZDZO for other grounds for refusal: none.",
+   "defence": "The clause only describes how the contract is formed (silent acceptance) and the power to refuse is limited to ineligible or incomplete offers; the duty in the law stays in force.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G67-09",
+  "bylaw": "2013/91/2063",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/91/2063",
+   "title": "Pravila uspostavljanja i provođenja dopunskog zdravstvenog osiguranja",
+   "id": "2013/91/2063#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 27. st. 1., 3. i 4.",
+   "bylaw_quote": "zaštite prava na povrat neopravdano naplaćenog sudjelovanja u troškovima zdravstvene zaštite iz obveznog zdravstvenog osiguranja iz članka 19. stavka 2. ovih Pravila, te na povrat unaprijed plaćene premije iz članka 22. stavka 3. ovih Pravila.",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 97. st. 4. (javne ovlasti Zavoda); ZDZO čl. 14.g",
+   "law_quote": "U rješavanju o pravima i obvezama osiguranih osoba iz obveznoga zdravstvenog osiguranja Zavod ima javne ovlasti.",
+   "explanation": "Čl. 27 gives the insured a two-instance administrative procedure under the ZUP ('rješenje', appeal to the Direkcija) for claims to the refund of participation wrongly collected by a provider and refund of prepaid premium. These are claims arising from a private-law insurance contract. Under ZUP čl. 5 st. 1 a public-law body decides an administrative matter on the basis of laws and of general acts adopted under 'zakonom utvrđenih javnih ovlasti' (powers set by law), and Ustav čl. 19 requires individual acts of public-power bodies to rest on a law. The ZOZO čl. 97 st. 4 gives the Zavod public powers only for rights of insured persons in COMPULSORY insurance, and the ZDZO contains no public power at all (I searched it for ovlast, upravn, žalb, rješenj): the only procedural delegation is čl. 14.g, limited to the premium paid from the budget. So for the two refund claims the Pravila create an administrative procedure and a public-power decision without legal basis; the first indent (right to budget-paid premium) is arguably covered by čl. 14.g. (The Zavod's Statut NN 74/25 itself says the Zavod has public powers for dopunsko, but a statute cannot confer them.)",
+   "defence": "Čl. 14.g lets the Zavod's general act regulate the procedure for the premium right and the refunds are part of the same procedure; a more protective internal appeal does no harm to the insured; ZUP čl. 3 st. 3 also applies the ZUP, mutatis mutandis, to providers of public services deciding on users' rights.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G67-12",
+  "bylaw": "2026/56/704",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/56/704",
+   "title": "Pravilnik o plaćanju premije dopunskoga zdravstvenog osiguranja iz državnog proračuna",
+   "id": "2026/56/704#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 1. t. 1.",
+   "bylaw_quote": "te osobe s tjelesnim, intelektualnim, osjetilnim ili mentalnim oštećenjem zbog kojih ne mogu samostalno izvoditi aktivnosti primjerene životnoj dobi",
+   "law_provision": "Zakon o dobrovoljnom zdravstvenom osiguranju, čl. 14.a t. 1. (NN 71/10, 2010/71/2140)",
+   "law_quote": "te osobe s tjelesnim ili mentalnim oštećenjem ili psihičkom bolešću zbog kojih ne mogu samostalno izvoditi aktivnosti primjerene životnoj dobi",
+   "explanation": "The law lists three groups in čl. 14.a t. 1: persons with a physical or mental impairment OR a psychic illness who cannot independently perform age-appropriate activities. The pravilnik, which says it is applying 'članak 14.a točka 1.', restates the group as physical, intellectual, sensory or mental impairment and drops 'psihička bolest'. It thus adds groups (intellectual, sensory) and omits one the law names (persons with a psychic illness not amounting to a 'mental impairment'), so that the premium right of the latter is limited by a Zavod act. I checked the later amendments of the law (NN 53/20, 120/21, 23/23): none changes this wording.",
+   "defence": "'Mentalno oštećenje' covers psychic illness in the language of the social-care law and the extra groups only follow the same social-care rules the law invokes ('sukladno propisima o socijalnoj skrbi').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G67-13",
+  "bylaw": "2026/56/704",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/56/704",
+   "title": "Pravilnik o plaćanju premije dopunskoga zdravstvenog osiguranja iz državnog proračuna",
+   "id": "2026/56/704#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 3.",
+   "bylaw_quote": "Kućanstvo iz stavka 1. ovoga članka čine jedna osoba ili dvije osobe – par odnosno više osoba, koje zajedno žive, privređuju i zajedno troše ostvareni prihod",
+   "law_provision": "Zakon o dobrovoljnom zdravstvenom osiguranju, čl. 14.f (NN 150/08, izmijenjen NN 53/20)",
+   "law_quote": "neovisno o tome jesu li zdravstveno osigurani kao članovi obitelji, jesu li sposobni za samostalan život i rad i imaju li sredstva za uzdržavanje",
+   "explanation": "Čl. 14.f defines the family for the income test: spouses and the other members of the family listed in ZOZO čl. 10 st. 1 who live in a joint household, regardless of whether they are insured as family members, capable of independent life and work or have means of support. The pravilnik, which cites čl. 14.f, defines the household instead by joint living, joint earning ('privređuju') and joint spending, and by reference to čl. 23-24 of the Zakon o Središnjem registru stanovništva (NN 67/25), whose household is a couple with or without children. Which persons are counted in the income per family member (čl. 14.b), and therefore who qualifies for the budget-paid premium, is thus decided by criteria the law does not contain, and which can exclude family members the law names (e.g. a parent or sibling who does not earn or spend jointly) or include persons it does not.",
+   "defence": "The pravilnik says it applies 'u skladu s člankom 14.f' and the SRS definition is the official household record the Zavod can use; the law's 'zajedničko kućanstvo' has no definition of its own.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
