@@ -29,6 +29,13 @@ It is research, not legal advice: consolidated texts marked `UNVERIFIED` are mac
    delete someone else's work.
 10. When unsure whether something is allowed, do not do it: `task.py block` the task with your question.
 
+## First time in this repository
+
+1. Accept the GitHub invitation (write access), clone, and work in the repository root.
+2. `git config user.email <your GitHub noreply address>` and `git config task.owner "<you>/<agent>"`.
+3. `python -I -X utf8 tools/get_data.py` (0.75 GB download, 6.4 GB on disk).
+4. `python -I -X utf8 tools/task.py list`, pick a task, `claim` it, then read the briefs it needs.
+
 ## 2. Coordination: claim first, push as you go
 
 The task board is `tasks/<ID>.md`, one file per task, kept with `tools/task.py`. Every command pulls first and
@@ -103,6 +110,8 @@ python -I -X utf8 hier/review/scratch/build_all_findings.py
 ```
 
 Then add a short round section to `hier/review/STATUS.md` (what changed, counts, cost) in the same push.
+`hier/token_usage.py` reads the maintainer's own Claude Code transcripts, so token totals from other machines
+come from the `tokens:` field that each `task.py done` records.
 
 ## 4. Notes per agent
 

@@ -5,7 +5,7 @@ Croatian law in force (texts from Narodne novine, NN).  For each candidate
 decide whether it is a **real drafting fault in the published text** or an
 **artefact of our pipeline** (parsing / consolidation / detector logic).
 
-Working directory: `C:\Devstuff\politics\hr-tax-formal`.  Run Python as
+Working directory: the repository root.  Run Python as
 `python -I -X utf8 …` (Git Bash).  **No network access**: use only the tools
 below, which read the local cache.  Do not edit any file except your own
 verdict file(s).

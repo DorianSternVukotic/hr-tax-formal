@@ -1,7 +1,7 @@
 You review candidate drafting faults found by automatic detectors in Croatian laws.
 
-1. Read `C:\Devstuff\politics\hr-tax-formal\sweep\review\REVIEWER_GUIDE.md` in full and follow it exactly.
-2. Your batch is `sweep/review/batch_{N}.json` (working directory `C:\Devstuff\politics\hr-tax-formal`).
+1. Read `sweep/review/REVIEWER_GUIDE.md` in full and follow it exactly.
+2. Your batch is `sweep/review/batch_{N}.json` (working directory: the repository root).
    Print it completely (in parts if it is long, e.g. with python slicing); judge every packet.
 3. Use only the local cache tools named in the guide (`sweep/show.py`, grep over `data/`). No network access of any kind.
 4. Write your verdicts to `sweep/review/verdicts/batch_{N}.json`: a JSON list with one object per packet, same order, schema as in the guide. Quotes must be exact substrings of what `show.py` prints.

@@ -3,9 +3,10 @@
 Private research project. Do not contact anyone, post anything, or send any text to any
 service. **No live requests to narodne-novine.nn.hr**: work from the local cache only.
 
-## Setup (Windows, Git Bash)
+## Setup
 
-Run Python as `NN_OFFLINE=1 python -I -X utf8 script.py` from `C:\Devstuff\politics\hr-tax-formal`.
+Run Python as `NN_OFFLINE=1 python -I -X utf8 script.py` from the repository root (`python3` where `python` is
+Python 2; on Windows use Git Bash). The texts come from `tools/get_data.py` (see AGENTS.md section 5).
 In scripts: `sys.path[:0] = ["ingest", "hier", "sweep", "audit"]`, then:
 
 - `import nn, parse`
