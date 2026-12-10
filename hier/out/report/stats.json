@@ -173,13 +173,13 @@
   }
  },
  "lawgroup_review": {
-  "adjudicated:CONFIRMED": 300,
+  "adjudicated:CONFIRMED": 301,
   "adjudicated:REJECTED": 366,
   "adjudicated:UNSURE": 32,
   "merged_duplicates:": 5,
   "not_adjudicated:argument": 66,
   "not_adjudicated:pitanje": 200,
-  "not_adjudicated:sigurno": 74,
+  "not_adjudicated:sigurno": 73,
   "same_as_earlier_round:": 18,
   "batches": 54,
   "bylaws": 286,
@@ -187,16 +187,16 @@
   "new": 256,
   "new_not_in_force": 35,
   "new_in_force_reviewed": 221,
-  "final": 277,
+  "final": 278,
   "final_by_severity": {
-   "high": 174,
+   "high": 175,
    "medium": 96,
    "low": 7
   },
   "new_bylaws_with_finding": 140,
   "new_bylaws_with_high": 103,
   "new_bylaws_final_by_severity": {
-   "high": 166,
+   "high": 167,
    "medium": 91,
    "low": 7
   },

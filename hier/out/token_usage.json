@@ -1,33 +1,33 @@
 {
  "task_start_utc": "2026-12-04T13:36:25Z",
- "as_of_utc": "2026-12-10T15:09:44+00:00",
+ "as_of_utc": "2026-12-10T15:50:21+00:00",
  "total": {
-  "input_tokens": 38322,
-  "cache_creation_input_tokens": 87603072,
-  "cache_read_input_tokens": 3356702965,
-  "output_tokens": 21941704,
-  "requests": 19107,
-  "thinking_tokens": 13408153,
-  "total": 3466286063
+  "input_tokens": 38556,
+  "cache_creation_input_tokens": 88106632,
+  "cache_read_input_tokens": 3375667223,
+  "output_tokens": 22069700,
+  "requests": 19222,
+  "thinking_tokens": 13459043,
+  "total": 3485882111
  },
  "main_session": {
-  "input_tokens": 2722,
-  "cache_creation_input_tokens": 4521789,
-  "cache_read_input_tokens": 314007436,
-  "output_tokens": 1140076,
-  "requests": 1363,
-  "thinking_tokens": 390146,
-  "total": 319672023
+  "input_tokens": 2784,
+  "cache_creation_input_tokens": 4566404,
+  "cache_read_input_tokens": 321077114,
+  "output_tokens": 1156914,
+  "requests": 1394,
+  "thinking_tokens": 394411,
+  "total": 326803216
  },
  "subagents": {
-  "count": 240,
-  "input_tokens": 35600,
-  "cache_creation_input_tokens": 83081283,
-  "cache_read_input_tokens": 3042695529,
-  "output_tokens": 20801628,
-  "requests": 17744,
-  "thinking_tokens": 13018007,
-  "total": 3146614040
+  "count": 242,
+  "input_tokens": 35772,
+  "cache_creation_input_tokens": 83540228,
+  "cache_read_input_tokens": 3054590109,
+  "output_tokens": 20912786,
+  "requests": 17828,
+  "thinking_tokens": 13064632,
+  "total": 3159078895
  },
  "by_group": {
   "Adjudicate law-group": {
@@ -290,6 +290,16 @@
    "thinking_tokens": 60581,
    "total": 11446553
   },
+  "Fold round 6 into private doc": {
+   "agents": 1,
+   "input_tokens": 106,
+   "cache_creation_input_tokens": 269142,
+   "cache_read_input_tokens": 8004576,
+   "output_tokens": 77950,
+   "requests": 51,
+   "thinking_tokens": 29223,
+   "total": 8351774
+  },
   "Quote-check side findings": {
    "agents": 1,
    "input_tokens": 144,
@@ -329,6 +339,16 @@
    "requests": 39,
    "thinking_tokens": 14717,
    "total": 4117036
+  },
+  "Adjudicate 2026/52/652 e-filing": {
+   "agents": 1,
+   "input_tokens": 66,
+   "cache_creation_input_tokens": 189803,
+   "cache_read_input_tokens": 3890004,
+   "output_tokens": 33208,
+   "requests": 33,
+   "thinking_tokens": 17402,
+   "total": 4113081
   },
   "Fill All-findings doc tab": {
    "agents": 1,
@@ -4462,6 +4482,40 @@
    "total": 17878737,
    "agent": "agent-a562ffdba48f5079d",
    "description": "Adjudicate law-group G47",
+   "model_requested": "claude-opus-5-5"
+  },
+  {
+   "input_tokens": 106,
+   "cache_creation_input_tokens": 269142,
+   "cache_read_input_tokens": 8004576,
+   "output_tokens": 77950,
+   "requests": 51,
+   "thinking_tokens": 29223,
+   "first": "2026-12-10T15:10:51.549Z",
+   "last": "2026-12-10T15:21:14.726Z",
+   "models": {
+    "claude-opus-5-5": 51
+   },
+   "total": 8351774,
+   "agent": "agent-a6bfd80564306d48d",
+   "description": "Fold round 6 into private doc",
+   "model_requested": "claude-opus-5-5"
+  },
+  {
+   "input_tokens": 66,
+   "cache_creation_input_tokens": 189803,
+   "cache_read_input_tokens": 3890004,
+   "output_tokens": 33208,
+   "requests": 33,
+   "thinking_tokens": 17402,
+   "first": "2026-12-10T15:44:50.179Z",
+   "last": "2026-12-10T15:50:05.253Z",
+   "models": {
+    "claude-opus-5-5": 33
+   },
+   "total": 4113081,
+   "agent": "agent-a42cf848d015966df",
+   "description": "Adjudicate 2026/52/652 e-filing",
    "model_requested": "claude-opus-5-5"
   }
  ]
