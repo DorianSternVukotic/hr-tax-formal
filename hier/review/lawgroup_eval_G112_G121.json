@@ -1,0 +1,123 @@
+{
+ "calibration_bylaws": 0,
+ "new_bylaws": 49,
+ "not_in_force_per_new_reviewer": {
+  "2013/113/2464": "Repealed by 2021/52/1050: čl. 90 of the Zakon o službenim kontrolama i drugim službenim aktivnostima (published NN 52/2021, in force on the eighth day after pub"
+ },
+ "not_in_force_confirmed": {
+  "2014/114/2182": "repealed",
+  "2021/28/608": "repealed",
+  "1998/75/971": "lapsed",
+  "2004/101/1946": "lapsed",
+  "2013/83/1801": "lapsed",
+  "2013/83/1803": "lapsed",
+  "2020/25/620": "lapsed",
+  "2023/81/1285": "lapsed",
+  "2023/81/1286": "lapsed",
+  "2023/111/1590": "lapsed",
+  "2013/93/2107": "lapsed",
+  "2007/109/3200": "lapsed",
+  "2012/22/592": "repealed",
+  "2020/145/2807": "lapsed",
+  "2022/79/1150": "lapsed",
+  "2000/3/20": "repealed",
+  "2013/113/2464": "repealed",
+  "2019/116/2319": "repealed",
+  "2008/94/2964": "lapsed",
+  "2010/80/2301": "lapsed",
+  "2011/6/120": "lapsed",
+  "2011/6/121": "lapsed",
+  "2011/8/189": "lapsed",
+  "2012/49/1167": "repealed",
+  "2010/55/1323": "repealed",
+  "1998/75/968": "lapsed",
+  "1998/75/969": "lapsed",
+  "1998/75/970": "lapsed",
+  "1998/75/972": "lapsed",
+  "1998/75/973": "lapsed",
+  "1998/75/974": "lapsed",
+  "2022/40/497": "lapsed",
+  "2014/107/2077": "lapsed",
+  "2007/80/2515": "repealed",
+  "2013/160/3368": "repealed",
+  "1996/10/140": "lapsed",
+  "1997/101/1574": "lapsed",
+  "2017/1/7": "repealed",
+  "2021/100/1802": "lapsed",
+  "2022/119/1843": "lapsed",
+  "2023/115/1642": "lapsed",
+  "2007/5/277": "repealed",
+  "2022/118/1822": "lapsed",
+  "2021/137/2261": "lapsed",
+  "2021/49/1008": "lapsed",
+  "2023/135/1843": "lapsed",
+  "2025/137/2054": "lapsed",
+  "2023/141/1922": "lapsed",
+  "2022/52/673": "lapsed",
+  "1997/51/757": "lapsed",
+  "2003/167/2413": "lapsed",
+  "2021/131/2203": "lapsed",
+  "2022/38/472": "lapsed",
+  "2023/157/2416": "lapsed",
+  "2024/38/668": "lapsed",
+  "2013/48/940": "lapsed"
+ },
+ "reference_on_lapsed_bylaws": [],
+ "recall": {},
+ "extra_on_calibration": [],
+ "unmatched_reference": [],
+ "new_bylaws_confirmed": {
+  "high": 29,
+  "medium": 31,
+  "low": 5
+ },
+ "new_bylaws_with_finding": 34,
+ "raw_counts": {
+  "medium/argument": 54,
+  "high/argument": 41,
+  "low/pitanje": 32,
+  "medium/pitanje": 15,
+  "low/argument": 15,
+  "low/sigurno": 14,
+  "medium/sigurno": 1
+ },
+ "adjudicated": {
+  "CONFIRMED": 727,
+  "REJECTED": 627,
+  "UNSURE": 71
+ },
+ "cost": {
+  "old_review": {
+   "agents": 36,
+   "total": 660745308,
+   "output": 3988123,
+   "req:claude-opus-5-5": 3550,
+   "req:<synthetic>": 9
+  },
+  "old_adjudication": {
+   "agents": 42,
+   "total": 409574695,
+   "output": 2984535,
+   "req:claude-opus-5-5": 2548,
+   "req:<synthetic>": 9
+  }
+ },
+ "per_bylaw": {
+  "new_review": 0,
+  "new_adjudication": 0,
+  "old_review": 3670807,
+  "old_adjudication": 2275415
+ },
+ "batches": [
+  "G112",
+  "G113",
+  "G114",
+  "G115",
+  "G116",
+  "G117",
+  "G118",
+  "G119",
+  "G120",
+  "G121"
+ ]
+}

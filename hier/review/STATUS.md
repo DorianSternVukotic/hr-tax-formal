@@ -389,3 +389,30 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   2009/96/2395 (produženi stručni postupak) kept as an orphan with its authorisation removed by NN 152/14 (G110-00).
 - Not cached: text of 2017/105/2412; Rješenja NN 68/2016 and 155/2022 on deminer card costs; Državni pedagoški
   standard NN 63/08; EU texts (Reg. 165/2014, 2201/2003, 2019/1111, Dir. 2023/1791, 2010/63) only as metadata.
+
+## Round 13 (2026-12-11; matija/claude-code, chained after round 12)
+- plan-r13: select_lawgroup.py new 49 6 -> G112-G121 (10 batches, 49 bylaws): veterinarstvo, hrvatski branitelji,
+  zapaljive tekućine i plinovi, izvršavanje sankcija maloljetnicima, dadilje, eksplozivne tvari i oružje, komasacija
+  poljoprivrednog zemljišta, stambeno zbrinjavanje na potpomognutim područjima, morsko ribarstvo, visoko obrazovanje.
+  Same setup as rounds 10-12 (reviewer Sonnet, adjudicator Opus, effort medium, at most 3 agents at once).
+- Results: 97 rows adjudicated: 66 confirmed (65 findings + 1 lapse claim: 2013/113/2464 repealed by 2021/52/1050),
+  28 rejected, 3 unsure (GDPR not checked for G113-22 and G120-14; G118-13 depends on whether 2015-law
+  consolidation proceedings were still running in 2023). Report +63 rows: law-group final 642 (368/244/30) over 637
+  bylaws; 348 of 552 new bylaws in force have a confirmed defect (227 a high one).
+  Strongest: veterinary Pravilnik whose only basis (ZoV čl. 11) lapsed with the Zakon o zdravlju životinja (G112-01);
+  branitelji rulebooks narrowing statutory rights to aid, stipends and grants and adding repayment grounds beyond
+  čl. 189 (G113-00/03/05); a 1999 Pravilnik still defining 16 misdemeanours itself (G114-04); juvenile-sanction
+  rules on letters and costs beyond the ZIKZ (G115-01/04); dadilje premises and household rules the Zakon settles
+  (G116-00/01/02); Ministry may order surrender or destruction of a failed weapon (G117-00) and range approvals
+  lapse without a decision (G117-03); komasacija commission bars and a duty for owners to attend (G118-02/04);
+  officials may enter a tenant's home without consent, Ustav čl. 34 (G119-05) and a void-sale sanction beyond the
+  price authorisation (G119-15); permanent ban on transferring state fishing licences against ZMR čl. 17 (G120-05);
+  student-card fee and diploma-correction fee against "bez naknade" (G121-00/17).
+- Cost: 3.80M subagent tokens recorded with task.py done (G112-G121). Weekly usage 47% at the start of the round's
+  agents after the 18:30 reset and 54% at integration (21:35); 5-hour window 31%.
+- Notes: Zakon o komasaciji amended by NN 78/2025 (čl. 25 st. 2: bylaws to be aligned within six months; not
+  done for 2022/146/2209 and 2023/120/1670). ZVOZD amended by NN 2026/110/1308 (čl. 73 and čl. 40 st. 15 not
+  merged in our consolidation). Bylaw consolidations 2023/143/1959 and 2024/3/71 only partly apply their 2026
+  amendments (2026/88/1111, 2026/88/1110). Zakon o slatkovodnom ribarstvu 2001 repealed by NN 63/19, so 2019/46/908
+  cites a stale basis. G117 done message gave 4/4; the script count is 5 confirmed, 3 rejected (noted on the task).
+- Not checked: EU texts (GDPR, fisheries regulations, Smjernice SL C 107/2023), Zakon o proračunu exceptions.

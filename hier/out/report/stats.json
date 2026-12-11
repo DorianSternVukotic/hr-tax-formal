@@ -173,38 +173,38 @@
   }
  },
  "lawgroup_review": {
-  "adjudicated:CONFIRMED": 605,
-  "adjudicated:REJECTED": 597,
-  "adjudicated:UNSURE": 68,
-  "merged_duplicates:": 8,
-  "not_adjudicated:argument": 194,
-  "not_adjudicated:pitanje": 503,
-  "not_adjudicated:sigurno": 160,
+  "adjudicated:CONFIRMED": 670,
+  "adjudicated:REJECTED": 625,
+  "adjudicated:UNSURE": 71,
+  "merged_duplicates:": 10,
+  "not_adjudicated:argument": 209,
+  "not_adjudicated:pitanje": 550,
+  "not_adjudicated:sigurno": 174,
   "same_as_earlier_round:": 18,
-  "batches": 111,
-  "bylaws": 588,
+  "batches": 121,
+  "bylaws": 637,
   "calibration": 30,
-  "new": 558,
-  "new_not_in_force": 54,
-  "new_in_force_reviewed": 504,
-  "final": 579,
+  "new": 607,
+  "new_not_in_force": 55,
+  "new_in_force_reviewed": 552,
+  "final": 642,
   "final_by_severity": {
-   "high": 339,
-   "medium": 215,
-   "low": 25
+   "high": 368,
+   "medium": 244,
+   "low": 30
   },
-  "new_bylaws_with_finding": 314,
-  "new_bylaws_with_high": 208,
+  "new_bylaws_with_finding": 348,
+  "new_bylaws_with_high": 227,
   "new_bylaws_final_by_severity": {
-   "high": 331,
-   "medium": 210,
-   "low": 25
+   "high": 360,
+   "medium": 239,
+   "low": 30
   },
   "calibration_extra_by_severity": {
    "high": 8,
    "medium": 5
   },
-  "not_in_force_found": 55,
+  "not_in_force_found": 56,
   "calibration_recall": {
    "high": {
     "reference": 10,
@@ -246,6 +246,7 @@
   "2020/145/2807": "lapsed: The bylaw only implements one Government programme (Odluka of 23 December 2020) for fattening pigs delivered to slaughter between 15 September and 15 December 2020 (čl. 3, 5, 6); support is a one-off ",
   "2022/79/1150": "lapsed: The bylaw implements a single Government programme decision of 21 April 2022 (čl. 1) with a kuna price per jar (čl. 7: 27 HRK), i.e. the 2022 honey day. Each later year has its own Government programm",
   "2000/3/20": "repealed: repealed by 2017/105/2412. The NN index lists 'Odluka o prestanku važenja Pravilnika o obrascima za dostavljanje statističkih podataka tijelima koja obavljaju poslove državne statistike', whose title ",
+  "2013/113/2464": "repealed: Repealed by 2021/52/1050: čl. 90 provides that on the day the Zakon enters into force (8th day after publication in NN 52/2021, čl. 91) this Pravilnik, cited as NN 113/13 with its exact title, ceases ",
   "2019/116/2319": "repealed: Repealed by 2022/68/1009 čl. 19: the Ministarstvo pravosuđa i uprave pravilnik (published 15 June 2022, in force eight days later) ends the pravilnici on appointing the confidential person and interna",
   "2008/94/2964": "lapsed: The authorising 1999 law was repealed by ZMOD čl. 212, and ZMOD čl. 210 st. 2 kept the old pravilnici only until pravilnici under the new law entered into force. The whole subject of this bylaw (finan",
   "2010/80/2301": "lapsed: The bylaw implemented the licence regime of čl. 10 of the 1999 law, which ZMOD čl. 212 repealed. ZMOD replaced the licence with an exam (čl. 38 st. 6-7), treated old licences as a passed exam (čl. 209",
