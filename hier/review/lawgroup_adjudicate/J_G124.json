@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G124-00",
+  "bylaw": "2015/107/2093",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/107/2093",
+   "title": "Pravilnik o načinu označivanja i pečaćenja mjerila i pretpakovina",
+   "id": "2015/107/2093#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3",
+   "bylaw_quote": "stranci se nalaže da isprazni te prostorije ili objekte od svih roba i predmeta koje bi se mogle pokvariti, kao i da poduzme i osigura sigurnosne i druge mjere",
+   "law_provision": "Zakon o mjeriteljstvu, čl. 60 (NN 74/14)",
+   "law_quote": "Kada se rješenja donesena na temelju ovoga Zakona ili drugih zakona izvršavaju pečaćenjem način pečaćenja propisat će pravilnikom ravnatelj Zavoda.",
+   "explanation": "Čl. 60 delegates only the 'način pečaćenja' (the manner of sealing); čl. 59 st. 3 delegates the manner of marking meters/prepackages. Čl. 3 of the Pravilnik goes beyond that and imposes duties on the party (empty the premises, switch off power/gas/water, arrange fire protection, take measures against damage), and čl. 2 st. 2 extends sealing to premises, which čl. 59 st. 1 t. 2 (meters, prepackages, bottles) does not mention. Searched the whole law for 'pečat'/'prostorij': no other basis. Duties of a party in enforcement are normally set by ZUP/the law, not by a pravilnik.",
+   "defence": "Premises sealing is still 'pečaćenje' within čl. 60, and the duties are ancillary to the manner of carrying it out; ZUP rules on enforcement (izvršenje) and the inspector's powers under čl. 53 of the Zakon (entering premises) can be read together with it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G124-01",
+  "bylaw": "2016/21/593",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/21/593",
+   "title": "Pravilnik o tehničkim i mjeriteljskim zahtjevima koji se odnose na mjerila",
+   "id": "2016/21/593#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 24-41 (notifying authority, notified bodies, notification procedure)",
+   "bylaw_quote": "Središnje tijelo državne uprave nadležno za mjeriteljstvo je ujedno i tijelo koje provodi prijavljivanje u području mjeriteljstva i odgovorno je za utvrđivanje i provedbu postupaka potrebnih za ocjenjivanje i prijavljivanje tijela za ocjenjivanje sukladnosti",
+   "law_provision": "Zakon o tehničkim zahtjevima za proizvode i ocjenjivanju sukladnosti, čl. 13 st. 10 (NN 80/13); now čl. 19 st. 9 (NN 126/21)",
+   "law_quote": "Postupak prijavljivanja iz stavka 8. ovoga članka kao i zahtjevi koji se odnose na tijela koja provode prijavljivanje te zahtjevi koji se odnose na prijavljena tijela pravilnikom propisuje ministar nadležan za gospodarstvo.",
+   "explanation": "The notification procedure, the requirements on the notifying authority and the requirements on notified bodies are reserved by ZTZPOS to a pravilnik of the minister competent for the economy (čl. 13 st. 10 of the 2013 Zakon; čl. 19 st. 9 of the 2021 Zakon: 'čelnik tijela državne uprave nadležan za gospodarstvo'). The Pravilnik, issued by the ravnatelj of Državni zavod za mjeriteljstvo, regulates exactly these in čl. 24-41 (e.g. čl. 28 requirements for notified bodies, čl. 32-35 notification procedure, čl. 37 and 39 duties of notified bodies). The general Pravilnik o prijavljivanju tijela za ocjenjivanje sukladnosti (NN 34/11) is kept in force by čl. 35 of the 2021 Zakon, so the two regimes overlap. Duties are placed on conformity assessment bodies by an authority that was not given the power.",
+   "defence": "Čl. 4 st. 1 ZTZPOS lets the head of the competent central body adopt technical regulations, which may include conformity assessment; the Pravilnik literally transposes Directive 2014/32/EU (Chapter on notification), and čl. 35 of the 2021 Zakon keeps it in force until replaced. Čl. 13 st. 10 may be read as a general ministerial rule that the sector pravilnik supplements.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G124-05",
+  "bylaw": "2016/21/594",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/21/594",
+   "title": "Pravilnik o mjeriteljskim i temeljnim zahtjevima za neautomatske vage",
+   "id": "2016/21/594#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 22-35 (notifying authority, notified bodies, notification procedure)",
+   "bylaw_quote": "Središnje tijelo državne uprave nadležno za mjeriteljstvo je ujedno i tijelo koje provodi prijavljivanje i odgovorno je za utvrđivanje i provedbu postupaka potrebnih za ocjenjivanje i prijavljivanje tijela za ocjenjivanje sukladnosti",
+   "law_provision": "Zakon o tehničkim zahtjevima za proizvode i ocjenjivanju sukladnosti, čl. 13 st. 10 (NN 80/13); now čl. 19 st. 9 (NN 126/21)",
+   "law_quote": "Postupak prijavljivanja iz stavka 8. ovoga članka kao i zahtjevi koji se odnose na tijela koja provode prijavljivanje te zahtjevi koji se odnose na prijavljena tijela pravilnikom propisuje ministar nadležan za gospodarstvo.",
+   "explanation": "Same defect as in the sister Pravilnik NN 21/16 (593): the notification procedure and the requirements on notified bodies (čl. 25 conditions, čl. 28-31 notification, čl. 33 operational duties, čl. 35 duties to inform) are reserved by ZTZPOS to a pravilnik of the minister for the economy, yet are set here by the ravnatelj of the Zavod. The general ministerial Pravilnik (NN 34/11) remains in force under čl. 35 of the 2021 Zakon, so the rules overlap.",
+   "defence": "Čl. 4 ZTZPOS allows the sector regulator to issue technical regulations including conformity assessment, the Pravilnik transposes Directive 2014/31/EU, and the 2021 Zakon keeps it in force.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G124-08",
+  "bylaw": "2020/5/67",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/5/67",
+   "title": "Pravilnik o državnim etalonima",
+   "id": "2020/5/67#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1, 6-8, 14",
+   "bylaw_quote": "razlozi za ukidanje odluke o proglašenju državnog etalona",
+   "law_provision": "Zakon o mjeriteljstvu, čl. 17 st. 5 (NN 74/14, 111/18)",
+   "law_quote": "razloge za ukidanje odluke o proglašenju državnog etalona, obvezu održavanja i uporabe državnog etalona propisat će pravilnikom ravnatelj Zavoda",
+   "explanation": "Čl. 17 st. 5 requires the Pravilnik to regulate the grounds for revoking the decision declaring a national standard. Čl. 1 announces that it does so, but no article lists grounds for revoking (ukidanje) the rješenje: čl. 6 st. 3 and čl. 8 only set a 5-year term and extension, and čl. 14 only provides that the Zavod 'jednostrano će raskinuti ugovor' when the laboratory does not store/maintain the etalon. Searched the text for 'ukid', 'oduzim', 'prestaje': only čl. 1 matches. The status of the rješenje after a contract termination, and revocation for other reasons (loss of accreditation, of key staff, of Upisnik entry; conditions in čl. 4 st. 1), are left open.",
+   "defence": "Čl. 6 st. 3 (term of 5 years), čl. 8 (extension only if conditions unchanged) and čl. 14 (termination for breach) together imply the grounds; the general rules of ZUP on poništavanje/ukidanje rješenja also apply.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G124-12",
+  "bylaw": "2023/154/2323",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/154/2323",
+   "title": "Pravilnik o uvjetima i načinu polaganja ispita za ovlaštenog mjeritelja i ovlaštenog servisera te obliku i sadržaju službene iskaznice ovlaštenog mjeritelja i ovlaštenog servisera ovlaštenog tijela",
+   "id": "2023/154/2323#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 1, 3, 4; čl. 15 st. 3-4; čl. 16 st. 3; čl. 17 st. 2",
+   "bylaw_quote": "Troškove polaganja ispita snosi ovlašteno tijelo u kojem je kandidat zaposlen.",
+   "law_provision": "Zakon o mjeriteljstvu, čl. 13 st. 4 (NN 74/14); čl. 47 st. 1, 4",
+   "law_quote": "Uvjete i način polaganja ispita za ovlaštenog mjeritelja te oblik i sadržaj službene iskaznice ovlaštenog mjeritelja propisat će pravilnikom ravnatelj Zavoda.",
+   "explanation": "Čl. 9 st. 3 sets an exam fee of 46,45 EUR (39,82 EUR for further exam types in čl. 16 st. 3; the fee is re-charged in čl. 15 st. 4 and čl. 17 st. 2) payable to the State budget. The authorisation in čl. 13 st. 4 and čl. 14 st. 3 covers only 'uvjete i način polaganja ispita' and the card. Čl. 47 st. 1 of the Zakon lists the procedures for which a naknada is payable (approval of authorised bodies, ovjeravanje, izvanredno ispitivanje, conformity assessment, calibration, type testing, prepackages, official measurements) and does not include the exam of an ovlašteni mjeritelj or serviser; čl. 47 st. 4-5 give the ravnatelj the power to set the 'visina i način plaćanja naknade' in a separate pravilnik. I checked the Pravilnik o visini i načinu plaćanja naknade (NN 121/14 and amendments 66/18, 133/20, 150/22): none mentions the exam. So a payment duty, imposed on the employer as a condition of sitting the exam, rests on no listed legal basis (Ustav čl. 16, 51: public charges only by law).",
+   "defence": "Čl. 13 st. 4 'uvjeti i način polaganja' can include the costs of the exam; čl. 8 st. 4 and čl. 47 st. 4 let the ravnatelj prescribe costs and naknade for tasks of the Zavod, and the fee covers the cost of the committee.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G124-13",
+  "bylaw": "2023/154/2323",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/154/2323",
+   "title": "Pravilnik o uvjetima i načinu polaganja ispita za ovlaštenog mjeritelja i ovlaštenog servisera te obliku i sadržaju službene iskaznice ovlaštenog mjeritelja i ovlaštenog servisera ovlaštenog tijela",
+   "id": "2023/154/2323#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 23",
+   "bylaw_quote": "datum rođenja, broj osobne iskaznice i naziv policijske uprave odnosno policijske postaje koja izdaje osobnu iskaznicu",
+   "law_provision": "Zakon o mjeriteljstvu, čl. 13 st. 3-4, čl. 14 st. 2-3 (NN 74/14); Ustav čl. 37",
+   "law_quote": "Ovlašteni mjeritelj ima službenu iskaznicu koju izdaje Zavod.",
+   "explanation": "Čl. 23 makes the Zavod keep a register of exam certificates and cards which includes place and date of birth, the ID card number and the police station that issued the ID card. The Zakon provides evidence only on approval decisions (čl. 7 st. 5-6) and says nothing on a register of mjeritelji/serviseri; čl. 13 st. 4 covers only 'uvjeti i način polaganja' and 'oblik i sadržaj iskaznice'. The data go well beyond what a card or exam certificate requires (the card itself shows name, photo, number), so there is no statutory basis for processing and the data minimisation principle is not met (Ustav čl. 37; Opća uredba o zaštiti podataka čl. 5 st. 1 t. c and čl. 6 st. 3, not verified verbatim). Searched the Zakon for 'evidencij', 'osobn', 'registar': no basis.",
+   "defence": "Čl. 6 t. 16 of the Zakon says the Zavod 'vodi propisane evidencije', and the evidence supports the official task of issuing cards (public task, GDPR čl. 6 st. 1 t. e); identity data is needed to avoid duplicates.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
