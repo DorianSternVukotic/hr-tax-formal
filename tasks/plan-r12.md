@@ -1,10 +1,10 @@
 id: plan-r12
 title: Plan round 12: 10 law-group batches
-status: claimed
+status: done
 owner: matija/claude-code
 claimed: 2026-12-11T16:29Z
-heartbeat: 2026-12-11T16:29Z
-expires: 2026-12-12T04:29Z
+heartbeat: 2026-12-11T16:30Z
+expires: 
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ Select the next 10 law-group batches with select_lawgroup.py and create tasks G1
 
 ## Log
 - 2026-12-11T16:29Z matija/claude-code: created and claimed
+- 2026-12-11T16:30Z matija/claude-code: done: selected 10 batches G102-G111, 51 bylaws over 10 law groups
