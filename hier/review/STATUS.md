@@ -287,3 +287,26 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   Vlada zaključak, fee rješenja 2009/55/1272, 2024/107/1833, 2009/33/745, 2022/139/2111.
 - Side findings noticed by adjudicators, not reviewed: 2024/63/1110 čl. 2 st. 2 (own vs earmarked revenue, Zakon o
   vatrogastvu čl. 10 st. 5-6); 2025/95/1300 čl. 9 st. 1 (3-day deadline shorter than the law's own).
+
+## NN 140-142/2026 and re-check (2026-12-11)
+- fetch-nn-2026-140: index and texts of NN 140-142/2026 (43 acts; 143 not yet out). fetch-nn-gaps-1211: 8 acts the
+  re-checks needed (corrections 2026/56/707, 2019/26/547, 2014/60/1132; 2017/20/490; matura fee decisions
+  2018/110/2127, 2019/107/2144; USRH 2024/3/82, 2025/93/1274). None changes a finding.
+- Impact of NN 140-142 (22 findings whose bylaw or law the new acts touch; Opus check, quotes verified):
+  S26-10 holds until 31.12.2026 (new Zakon o ugostiteljskoj djelatnosti 2026/142/1782 čl. 20 st. 4 gives the Ministry
+  that power from 1.1.2027; pending cases stay under the old law, čl. 75). S26-09 still holds; from 1.1.2027 cite
+  the new law (old bylaw kept in force by čl. 89 st. 2 t. 4 until new pravilnici). S10-05 holds; its "čl. 87 st. 6"
+  has been st. 7 since 2020/138/2625. The other 19 (S31-04/05, G73-02/08/23, G29-00/01/09/12, G65-01, S10-00/01/02,
+  S17-08/10, G18-03/06, S00-06/08) are unaffected. Alignment orders: Pravilnik o porezu na dohodak within 90 days
+  of 1.1.2027 (2026/142/1785 čl. 20); Pravilnik o porezu na dobit within 90 days of 17.12.2026 (2026/142/1786 čl. 9).
+- Re-check of 35 selected findings against NN up to 142/2026 (five Opus checkers; all quotes re-verified): all
+  bylaws in force. Narrower than adjudicated: S23-16 (equipment damage from intent or gross negligence is
+  compensated, čl. 43 st. 2), G46-09 (cut-off about six years after the injury, not three), G61-01/07/13 (ZZPN
+  čl. 21 st. 4: conflicting internal acts have no effect, so protection survives; internal handling stops), R184
+  (ZPPI čl. 10 st. 1 t. 8 and čl. 16 st. 3 cover naming recipients; only refused applicants remain), G43-12 (since
+  NN 40/2026 not conscripts or civilian staff), G76-16 (only firefighters still under ZV čl. 76). Wording or
+  citation fixes: G19-13 ("if the confiscation does not stand", "before the decision is final"), G43-06 (ZSOS
+  čl. 182 st. 5), S01-01/S01-02 sanction points renumbered (ZEK t. 115, ZZP t. 83), G58-17 law quote now čl. 50 st. 1.
+  G31-03: caps apply from 1.1.2027. G06-08 mainly formal; G70-00 scope narrower than "high" suggests; G22-02 unsure
+  (EU cattle-identification rules not cached). Same donor-publication clause as G64-02/08/11/14 in six unreviewed
+  rulebooks: 2022/87/1353, 2022/132/1983, 2023/12/236, 2023/38/660, 2024/48/829, 2026/31/373.
