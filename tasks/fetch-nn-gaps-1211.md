@@ -1,10 +1,10 @@
 id: fetch-nn-gaps-1211
 title: Fetch acts the re-checks of 11 Dec found uncached
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-11T00:21Z
+heartbeat: 2026-12-11T00:21Z
+expires: 2026-12-11T12:21Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ tokens:
 
 ## Log
 - 2026-12-11T00:21Z dorian/claude-code: created
+- 2026-12-11T00:21Z dorian/claude-code: claimed
