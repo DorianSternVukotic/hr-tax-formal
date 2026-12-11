@@ -282,7 +282,14 @@ def text_op(lines: list[Line], lo: int, hi: int, op: dict, heading: list | None 
             L.t = _tidy(t)
             return True
         if kind in ("insert_after", "insert_before"):
-            sp = _span(t, op["anchor"])
+            sp = None
+            if kind == "insert_after" and op.get("drop_after"):
+                # 'iza riječi: »odgovor« briše se točka': the anchor is the word before that dot, not
+                # 'odgovor' inside 'odgovoriti' earlier in the sentence (NN 151/22, porez čl. 17 st. 5)
+                sp = _span(t, op["anchor"] + op["drop_after"])
+                if sp:
+                    sp = (sp[0], sp[1] - len(op["drop_after"]))
+            sp = sp or _span(t, op["anchor"])
             if not sp:
                 continue
             if kind == "insert_after":
@@ -422,8 +429,14 @@ OPS = [
     ("del_after_words2", re.compile(r"^iza\s+" + WORD + r":?\s*" + Q + r"\s*" + WORD + r":?\s*" + Q + r"\s*briš[eu]\s+se$", re.I)),
     ("del_after_punct", re.compile(r"^iza\s+" + WORD + r":?\s*" + Q + r"\s*briš[eu]\s+se\s+(zarez|točka|točka sa zarezom)$", re.I)),
     ("word_del_then_punct", re.compile(r"^iza\s+" + WORD + r":?\s*" + Q + r"\s*(?:briše\s+se\s+)?" + WORD + r":?\s*" + Q + r"\s*(?:briše\s+se\s*,?\s*)?(?:i\s+)?stavlja\s+(?:se\s+)?(točka|zarez|točka sa zarezom)$", re.I)),
+    # 'iza riječi: »s braniteljem« briše se točka, stavlja zarez i dodaju riječi: »koji …«' (NN 80/22 čl. 15)
+    ("dot_comma_add", re.compile(r"^iza\s+" + WORD + r":?\s*" + Q + r"\s*briše\s+se\s+točka\s*,?\s*(?:i\s+)?stavlja\s+(?:se\s+)?zarez\s+(?:i|te)\s+(?:se\s+)?dodaj[eu](?:\s+se)?\s+" + WORD + r"(?:\s+koje?\s+glas[ie])?:?\s*" + Q + r"$", re.I)),
+    # 'iza riječi: »zaštitu« stavlja se zarez i briše riječ: »i«'
+    ("comma_del_word", re.compile(r"^iza\s+" + WORD + r":?\s*" + Q + r"\s*stavlja\s+se\s+zarez\s+i\s+briš[eu]\s+(?:se\s+)?" + WORD + r":?\s*" + Q + r"$", re.I)),
+    # 'iza riječi: »vode« briše se točka i stavlja se zarez'
+    ("after_dot_to", re.compile(r"^iza\s+" + WORD + r":?\s*" + Q + r"\s*briše\s+se\s+točka\s+i\s+stavlja\s+se\s+(zarez|točka\s+sa\s+zarezom)$", re.I)),
     ("dot_then_add", re.compile(r"^iza\s+" + WORD + r":?\s*" + Q + r"\s*briše\s+se\s+(točka|zarez)\s*(?:i\s+)?(?:stavlja se zarez\s+i\s+)?(?:se\s+)?dodaj[eu](?:\s+se)?\s+" + WORD + r"(?:\s+koje?\s+glas[ie])?:?\s*" + Q + r"$", re.I)),
-    ("end_add", re.compile(r"^(?:na\s+kraju\s*(?:rečenice|stavka|točke|teksta|podstavka|podtočke|članka)?|iza\s+točke)\s*,?\s*(briše se točka\s+i\s+|umjesto točke stavlja se zarez\s+i\s+|umjesto točke stavlja se točka sa zarezom\s+i\s+)?(?:se\s+)?dodaj[eu](?:\s+se)?\s+(?:nova\s+)?(?:rečenica|rečenice|riječi|riječ|tekst)(?:\s+koj[aie]\s+glas[ie])?:?\s*(?:" + Q + r")?$", re.I)),
+    ("end_add", re.compile(r"^(?:na\s+kraju\s*(?:rečenice|stavka|točke|teksta|podstavka|podtočke|članka)?|iza\s+točke)\s*,?\s*(briše se točka\s+(?:i|te)\s+|umjesto točke stavlja se zarez\s+(?:i|te)\s+|umjesto točke stavlja se točka sa zarezom\s+(?:i|te)\s+)?(?:se\s+)?dodaj[eu](?:\s+se)?\s+(?:nova\s+)?(?:rečenica|rečenice|riječi|riječ|tekst)(?:\s+koj[aie]\s+glas[ie])?:?\s*(?:" + Q + r")?$", re.I)),
     ("sentence", re.compile(r"^(prva|druga|treća|četvrta|peta|šesta|zadnja|posljednja)\s+rečenica\s+(mijenja se i glasi|briše se)\s*:?\s*(?:" + Q + r")?$", re.I)),
     ("sentence_ins", re.compile(r"^(iza|ispred)\s+(prve|druge|treće|četvrte|pete|šeste|zadnje|posljednje)\s+rečenice\s+dodaje\s+se\s+(?:nova\s+)?(?:\w+\s+)?rečenica\s+koja\s+glasi\s*:?\s*(?:" + Q + r")?$", re.I)),
     ("label_del", re.compile(r"^oznaka\s+stavka\s+(\d+)\.\s+briše\s+se$", re.I)),
@@ -553,7 +566,7 @@ class Consolidator:
                 item, repair = apply_repair(amend["eli"], art["num"], item)
                 try:
                     res = self.apply_one(item, key, ctx)
-                    if res["status"] != "own":
+                    if res["status"] not in ("own", "amending-act") and not item.get("amending_act"):
                         self.implicit_renumber(ACT_PREFIX.sub("", item["text"]), key, ctx, token=f"{key}.{n}")
                 except Exception as e:  # never let one instruction kill the build
                     res = {"status": "failed", "why": f"exception: {e!r}"}
@@ -578,7 +591,7 @@ class Consolidator:
                 or re.match(r"^(?:U\s+)?(?:naslovu|nazivu|Naslov|Naziv)\s+(?:glave|poglavlja|odjeljka|dijela|Glave|Poglavlja|Odjeljka|Dijela|GLAVE|POGLAVLJA|ODJELJKA|DIJELA)\b", text):
             if not re.search(r"\bčlan(?:ak|ci|ke|aka)\s+(?:od\s+)?\d", text[12:]):  # inserting articles too: not ignorable
                 return [dict(item, text=text, ignore="part/chapter heading (not modelled)")]
-        m = re.match(r"^Naslov(?:i)?\s+(?:iznad|ispred)\s+član(?:ka|aka)\s+(?:" + NUM + r"\.?\s+)?i\s+(članak|članci)\s+(.+?)\s+(briš[eu]\s+se|mijenja(?:ju)?\s+se\s+i\s+glas[ie])(.*)$", text, re.S)
+        m = re.match(r"^Naslov(?:i)?\s+(?:iznad|ispred)\s+član(?:ka|aka)\s+(?:" + NUM + r"\.?\s+)?(?:i|te)\s+(članak|članci)\s+(.+?)\s+(briš[eu]\s+se|mijenja(?:ju)?\s+se\s+i\s+glas[ie])(.*)$", text, re.S)
         if m:
             unit = m.group(1)[0].upper() + m.group(1)[1:]
             if m.group(3).startswith("briš"):
@@ -608,6 +621,8 @@ class Consolidator:
     def apply_one(self, item: dict, key: str, ctx: dict) -> dict:
         if item.get("ignore"):
             return {"status": "ignored", "why": item["ignore"]}
+        if item.get("amending_act"):  # amends an earlier amending act, not the law (patch_amending_acts)
+            return dict(item["amending_act"])
         # a stray opening quote mark before the instruction ("»Članak 125. mijenja se i glasi:")
         text = re.sub(r"^[»„\"“]\s*(?=Članak\s+\d)", "", item["text"].strip())
         payload = item["payload"]
@@ -619,6 +634,9 @@ class Consolidator:
             return self.global_replace(re.sub(r"^u\s+cijelom\s+tekstu\s*(?:ovoga\s+Zakona\s*)?,?\s*", "", t_noact, flags=re.I))
         if GLOBAL_PREFIX.match(text):
             return self.global_replace(GLOBAL_PREFIX.sub("", text))
+        res = self.insert_after_part(t_noact, key, ctx, payload)
+        if res is not None:
+            return res
         loc, rest, dosad = parse_locator(text)
         head = next((v for k, v in loc if k == "head"), None)
         art = next((v for k, v in loc if k == "art"), None)
@@ -684,6 +702,43 @@ class Consolidator:
                 continue
             statuses.append(self.exec_op(A, pranges, op, key, psub))
         return self._summ(statuses, [ctx["art"]] + [f"{k}{v}" for k, v in sub])
+
+    PART_WORD = {"glave": "GLAVA", "dijela": "DIO", "poglavlja": "POGLAVLJE", "odjeljka": "ODJELJAK"}
+
+    def insert_after_part(self, text: str, key: str, ctx: dict, payload) -> dict | None:
+        """'Iza glave IV. dodaju se glava IV.a s nazivom glave, poglavlja 1. do 4. … te članci 221.a do 221.p
+        s naslovima iznad članaka koji glase:' (NN 151/22 čl. 56): the new articles go after the last article
+        of glava IV; the new glava's own title becomes their chapter."""
+        m = re.match(r"^Iza\s+(glave|dijela|poglavlja|odjeljka)\s+([IVXLC]+|\d+)\.?\s+dodaj[eu]\s+se\s+.*?\bčlan(?:ak|ci)\s+"
+                     + NUM + r"\.?.*?\bglas[ie]\s*:?\s*$", text, re.S)
+        if not m or not payload:
+            return None
+        word, num = self.PART_WORD[m.group(1)], m.group(2)
+        # 'GLAVA IV. …' or just 'IX. KABOTAŽA'
+        rx = re.compile(r"^\s*(?:" + word + r"\s+)?" + re.escape(num) + r"\.?(?![\w.])", re.I)
+        last, field = None, "chapter"
+        for fld in (("chapter", "part") if word in ("GLAVA", "POGLAVLJE", "ODJELJAK") else ("part", "chapter")):
+            hits = [i for i, A in enumerate(self.act.articles) if rx.match(getattr(A, fld) or "")]
+            if hits:
+                last, field = hits[-1], fld
+                break
+        if last is None:
+            return {"status": "failed", "why": f"{m.group(1)} {num} not found"}
+        arts = self.payload_articles(payload, key)
+        if not arts:
+            return {"status": "failed", "why": "no articles in the payload"}
+        ref = self.act.articles[last]
+        lines = self.payload_lines(payload)
+        new_part = " ".join(t for k, t in lines[:1] if k == "title"
+                            and re.match(r"^\s*(?:" + word + r"\s+)?[IVXLC\d]+\.?\s*[a-z]?\b", t, re.I))
+        for a in arts:
+            a.part = ref.part
+            a.chapter = re.sub(r"\s+", " ", new_part) if new_part and field == "chapter" else ref.chapter
+            if new_part and field == "part":
+                a.part = re.sub(r"\s+", " ", new_part)
+        self.act.articles[last + 1:last + 1] = arts
+        ctx["art"], ctx["st"] = arts[0].num, None
+        return {"status": "applied", "loc": [a.num for a in arts]}
 
     def _struct_part(self, part, sub, key, ctx, payload, dosad):
         """A structural tail of a compound instruction ('..., a točka 4. briše se'):
@@ -842,6 +897,11 @@ class Consolidator:
             if name == "word_del_then_punct":
                 p = {"zarez": ",", "točka": ".", "točka sa zarezom": ";"}[g[2].lower()]
                 return {"op": "replace", "old": g[0] + " " + g[1], "new": g[0] + p}
+            if name == "dot_comma_add":
+                return {"op": "insert_after", "anchor": g[0], "new": ", " + g[1].lstrip(", "), "drop_after": ".",
+                        "append_lines": [Line(l.t, "payload") for l in tail]}
+            if name == "comma_del_word":
+                return {"op": "replace", "old": g[0] + " " + g[1], "new": g[0] + ","}
             if name == "dot_then_add":
                 drop = "." if g[1].lower().startswith("točka") else ","
                 return {"op": "insert_after", "anchor": g[0], "new": g[2], "drop_after": drop,
@@ -1050,10 +1110,10 @@ class Consolidator:
             new = m.group(2) if m.group(2) is not None else " ".join(t for _, t in self.payload_lines(payload))
             self.act.articles[ai].heading = new
             return {"status": "applied", "loc": [m.group(1), "heading"]}
-        m = re.match(r"^Naslov\s+(?:iznad|ispred)\s+članka\s+(" + NUM + r")\.?\s*i\s+članak\s+" + NUM + r"\.?\s*briš[eu]\s+se", r, re.I)
+        m = re.match(r"^(?:Naslov|Naziv\s+(?:glave|poglavlja|odjeljka|dijela)\s+\S+)\s+(?:iznad|ispred)\s+članka\s+(" + NUM + r")\.?\s*(?:i|te)\s+članak\s+" + NUM + r"\.?\s*briš[eu]\s+se", r, re.I)
         if m:
             return self.delete_unit("članak", [nnum(m.group(1))], sub, key, ctx)
-        m = re.match(r"^Naslov\s+(?:iznad|ispred)\s+članka\s+" + NUM + r"\.?\s*i\s+članci\s+" + NUMLIST + r"\s*briš[eu]\s+se", r, re.I)
+        m = re.match(r"^(?:Naslov|Naziv\s+(?:glave|poglavlja|odjeljka|dijela)\s+\S+)\s+(?:iznad|ispred)\s+članka\s+" + NUM + r"\.?\s*(?:i|te)\s+članci\s+" + NUMLIST + r"\s*briš[eu]\s+se", r, re.I)
         if m:
             return self.delete_unit("članci", parse_numlist(m.group(1)), sub, key, ctx)
         m = re.match(r"^(?:Na\s+kraju\s+članka\s+)?dodaj[eu]\s+se\s+(?:nov[iae]\s+)?(stav(?:ak|ci)|točk[ae])\s+([\d.\si]+?)\s*koj[iae]\s+glas[ie]\s*:?$", r, re.I)
@@ -1364,24 +1424,177 @@ def entry_into_force(amend: dict, published: str) -> dict:
             if date is None and re.search(r"stupa(?:ju)?\s+na\s+snagu\s+(?:danom|na dan)\s+objave", main):
                 date = pub
             exc = []
-            for em in re.finditer(r"(?:osim|izuzev|te)\s+(.*?)\s+koj\w+\s+stupa\w*\s+na\s+snagu\s+(\d{1,2})\.\s*(\w+)\s+(\d{4})", t):
-                if em.group(3) in MONTHS:
-                    arts = _exception_articles(em.group(1))
-                    exc.append({"what": em.group(1)[:200], "articles": arts,
-                                "date": dt.date(int(em.group(4)), MONTHS[em.group(3)], int(em.group(2))).isoformat()})
+            tail = r"\s+(.*?)\s+koj\w+\s+stupa\w*\s+na\s+snagu\s+(\d{1,2})\.\s*(\w+)\s+(\d{4})"
+            pos = 0
+            while True:
+                em = re.compile(r"(?:osim|izuzev|te)" + tail).search(t, pos)
+                if not em:
+                    break
+                while em:
+                    if em.group(3) in MONTHS:
+                        arts = _exception_articles(em.group(1))
+                        exc.append({"what": em.group(1)[:200], "articles": arts,
+                                    "date": dt.date(int(em.group(4)), MONTHS[em.group(3)], int(em.group(2))).isoformat()})
+                    pos = em.end()
+                    # '..., osim članka 55. … koji stupa na snagu 1. srpnja 2023. i članka 56. … koji stupa
+                    # na snagu 1. siječnja 2024.' (NN 151/22): the next exception follows with 'i' / ','
+                    em = re.compile(r"\.?\s*(?:,\s*)?(?:i|te|a|kao\s+i)" + tail).match(t, pos)
             return {"date": (date or pub).isoformat(), "exceptions": exc, "raw": t[:600], "parsed": date is not None}
     return {"date": published, "exceptions": [], "raw": "", "parsed": False}
+
+
+# ---------------------------------------------------------------- amendments of amending acts
+
+# 'U Zakonu o izmjenama i dopunama Zakona o kaznenom postupku (»Narodne novine«, br. 80/22.) u članku 49. …'
+AMENDING_REF = re.compile(
+    r"^U\s+(?:Zakonu|Uredbi)\s+o\s+(?:izmjeni|izmjenama|dopuni|dopunama)(?:\s+i\s+(?:izmjeni|izmjenama|dopuni|dopunama))?"
+    r"\s+.{0,300}?\(\s*»?\s*Narodne\s+novine\s*«?\s*,?\s*(?:br\.?|broj)?\s*([^)]*)\)\s*,?\s*", re.S)
+
+
+def _own_article(art: dict) -> bool:
+    """An article of an amending act that changes no text of the law (transitional, final, entry into force)."""
+    for it in art["items"]:
+        if AMENDING_REF.match(it["text"].strip()):
+            return True  # it amends another amending act (a deferral): no text of the law either
+        t = ACT_PREFIX.sub("", it["text"].strip())
+        if not (re.match(r"^(Ovaj|Ova|Ovim|Odredbe|Odredba)\s", t) or re.match(r"^\(\d+\)", t) or not re.search(
+                r"(zamjenjuj|dodaj|briš|mijenja|glasi|glase|postaj|stavlja|umeć)", t)):
+            return False
+    return True
+
+
+def _patch_one(target: dict, art_num: str, text: str, payload, ctx: dict) -> tuple[str, str]:
+    """Apply one instruction to an article of an amending act (its items' text). Returns (status, why)."""
+    arts = target["articles"]
+    m = re.match(r"^član(?:ak|ci)\s+" + NUMLIST + r"\s*briš[eu]\s+se\.?$", text, re.I)
+    if m:
+        nums = parse_numlist(m.group(1))
+        before = len(arts)
+        target["articles"] = [a for a in arts if a["num"] not in nums]
+        return ("amending-act", "") if len(target["articles"]) < before else ("failed", f"article {nums} not in the amending act")
+    m = re.match(r"^u\s+članku\s+(" + NUM + r")\.?\s*,?\s*(.*)$", text, re.I | re.S)
+    if m:
+        art_num, text = nnum(m.group(1)), m.group(2)
+    A = next((a for a in arts if a["num"] == art_num), None) if art_num else None
+    if A is None:
+        return ("failed", f"article {art_num} not in the amending act")
+    ctx["art"] = art_num
+    m = re.match(r"^(?:u\s+)?stavk(?:u|a)\s+(\d+)\.\s*,?\s*(.*)$", text, re.I | re.S)
+    st = None
+    if m:
+        st, text = m.group(1), m.group(2)
+    items = A["items"]
+    if st is not None:
+        items = [it for it in items if it["text"].startswith(f"({st})")] or items
+    m = re.match(r"^oznaka\s+stavka:?\s*»\s*\((\d+)\)\s*«\s*briše\s+se\.?$", text, re.I)
+    if m:
+        for it in items:
+            if it["text"].startswith(f"({m.group(1)})"):
+                it["text"] = it["text"][len(m.group(1)) + 2:].lstrip()
+                return ("amending-act", "")
+        return ("failed", f"stavak ({m.group(1)}) not in article {art_num} of the amending act")
+    m = re.match(r"^stavak\s+(\d+)\.\s*briše\s+se\.?$", text, re.I)
+    if m:
+        keep = [it for it in A["items"] if not it["text"].startswith(f"({m.group(1)})")]
+        if len(keep) == len(A["items"]):
+            return ("failed", f"stavak ({m.group(1)}) not in article {art_num} of the amending act")
+        A["items"] = keep
+        return ("amending-act", "")
+    m = re.match(r"^" + WORD + r":?\s*" + Q + r"\s*,?\s*zamjenjuj[eu]\s+se\s+" + WORDS_TO + r":?\s*" + Q + r"\.?$", text, re.I)
+    if m:
+        old, new = m.group(1), m.group(2)
+        for it in items:
+            if old in it["text"]:
+                it["text"] = it["text"].replace(old, new)
+                return ("amending-act", "")
+            for j, (k, t) in enumerate(it["payload"] or []):
+                if old in t:
+                    it["payload"][j] = (k, t.replace(old, new))
+                    return ("amending-act", "")
+        return ("failed", f"'{old}' not in article {art_num} of the amending act")
+    return ("failed", "instruction amending an amending act: form not modelled")
+
+
+def patch_amending_acts(amendments: list[tuple[dict, dict]]) -> dict:
+    """Apply instructions that amend an earlier amending act of the same law to that act, never to the law.
+
+    Such an instruction names the amending act ('U Zakonu o izmjenama i dopunama … (»Narodne novine«, br. 80/22.)
+    u članku 49. riječi: »1. listopada 2024.« zamjenjuju se riječima: »1. svibnja 2025.«', NN 36/24 čl. 29), so
+    applying it to the law's article of the same number corrupts the text (Zakon o službi u OSRH čl. 87 and 88
+    by NN 125/19 čl. 58-59). Newer acts are processed first, so a chain of deferrals (NN 72/25 -> 36/24 -> 80/22)
+    ends in the last date. A change is made only while it can still matter: to an article that changes no text
+    of the law (entry into force, transitional), and, for a replaced date, before that date passes; to an
+    instruction article, only if the patch takes effect no later than that article.
+    Returns {id(item): result row} for the patched instructions; the amendments are changed in place."""
+    out: dict = {}
+    order = sorted(range(len(amendments)), key=lambda i: amendments[i][1]["date_publication"], reverse=True)
+    for i in order:
+        am, md = amendments[i]
+        pub = md["date_publication"]
+        own_eif = entry_into_force(am, pub)["date"]
+        for art in am["articles"]:
+            target, ctx = None, {"art": None}
+            for it in art["items"]:
+                m = AMENDING_REF.match(it["text"].strip())
+                if m:
+                    refs = re.findall(r"(\d+)\s*/\s*(\d{2,4})", m.group(1))
+                    cands = []
+                    for no, yy in refs:
+                        y = int(yy) if len(yy) == 4 else (2000 + int(yy) if int(yy) < 50 else 1900 + int(yy))
+                        cands += [(a, d) for a, d in amendments if a["eli"].startswith(f"{y}/{int(no)}/")]
+                    target = cands[-1] if cands else None
+                    ctx = {"art": None}
+                    if target is None:
+                        out[id(it)] = {"status": "failed", "why": f"amends an amending act not merged into this law ({m.group(1).strip()})"}
+                        continue
+                    text = it["text"].strip()[m.end():]
+                elif target is not None:
+                    text = it["text"].strip()
+                else:
+                    continue
+                tam, tmd = target
+                text = re.sub(r"\s+", " ", text)
+                mm = re.match(r"^u\s+članku\s+(" + NUM + r")", text, re.I) or re.match(r"^član(?:ak|ci)\s+(" + NUM + r")", text, re.I)
+                anum = nnum(mm.group(1)) if mm else ctx.get("art")
+                tart = next((a for a in tam["articles"] if a["num"] == anum), None)
+                if tart is not None and not _own_article(tart):
+                    teif = entry_into_force(tam, tmd["date_publication"])
+                    t_eff = next((e["date"] for e in teif["exceptions"] if anum in e.get("articles", [])), teif["date"])
+                    if own_eif > t_eff:
+                        out[id(it)] = {"status": "failed", "why": f"amends {tam['eli']} čl. {anum} after it took effect ({t_eff}); not modelled"}
+                        continue
+                dates = re.findall(r"»\s*(\d{1,2})\.\s*(\w+)\s+(\d{4})\.?\s*«", text)
+                if dates and dates[0][1] in MONTHS:
+                    d, mo, y = dates[0]
+                    if pub >= dt.date(int(y), MONTHS[mo], int(d)).isoformat():
+                        out[id(it)] = {"status": "failed", "why": f"changes a date in {tam['eli']} after it passed; not modelled"}
+                        continue
+                status, why = _patch_one(tam, anum, text, it.get("payload"), ctx)
+                out[id(it)] = {"status": status, "why": (why + "; " if why else "") + f"applied to {tam['eli']} čl. {anum}",
+                               "loc": None}
+    return out
 
 
 def consolidate(base: dict, amendments: list[tuple[dict, dict]]):
     """Yield (effective_date, amend_eli, Act snapshot, results, eif) in date order."""
     act = Act.from_parsed(base)
     c = Consolidator(act)
+    amendments = [(copy.deepcopy(am), md) for am, md in amendments]
+    patched = patch_amending_acts(amendments)
+    for am, _md in amendments:
+        for art in am["articles"]:
+            for it in art["items"]:
+                if id(it) in patched:
+                    it["amending_act"] = patched[id(it)]
     seq = []
     for am, md in amendments:
         eif = entry_into_force(am, md["date_publication"])
         # articles of the amending act that enter into force on their own date
-        later = {a: e["date"] for e in eif["exceptions"] for a in e.get("articles", [])}
+        later: dict = {}
+        for e in eif["exceptions"]:
+            for a in e.get("articles", []):
+                # one amending article named in two exceptions (parts of it on two dates): keep the earlier
+                later[a] = min(later.get(a, e["date"]), e["date"])
         main_arts = [a for a in am["articles"] if a["num"] not in later]
         seq.append((eif["date"], md["date_publication"], dict(am, articles=main_arts), md, eif))
         for d in sorted(set(later.values())):

@@ -122,7 +122,10 @@ def blocks(doc: str) -> list[tuple[str, str]]:
                     out.append(("text", txt))
             continue
         txt = pieces[0]
-        if "Clanak" in cls or ART_RE.match(txt):
+        if ART_RE.match(txt) or ("Clanak" in cls and not re.search(
+                r"\s(?:mijenja|mijenjaju|briše|brišu|dodaje|dodaju|glasi|glase|zamjenjuj\w+|postaje|postaju)\b", txt)):
+            # an instruction set in the article-number style ('Članak 142. mijenja se i glasi:',
+            # NN 70/17 čl. 47) is text, not a header
             kind = "art"
         elif "kurz" in cls:
             kind = "heading"
