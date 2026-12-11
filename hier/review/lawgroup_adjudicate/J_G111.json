@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G111-01",
+  "bylaw": "2013/91/2049",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/91/2049",
+   "title": "Pravilnik o obrascu matice vjenčanih, izvacima i potvrdama koji se izdaju na temelju državnih matica",
+   "id": "2013/91/2049#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1 st. 2 and čl. 2",
+   "bylaw_quote": "Matica vjenčanih osim u elektroničkom obliku vodi se i na propisanom obrascu i ispisuje trajnom tintom.",
+   "law_provision": "Zakon o državnim maticama, čl. 5 st. 2 (NN 76/13, čl. 2); former čl. 5 st. 4 deleted by NN 98/19, čl. 2 (in force 1 Jan 2020)",
+   "law_quote": "Državne matice vode se u elektroničkom obliku.",
+   "explanation": "NN 76/13 gave the paper matica vjenčanih its own legal basis in čl. 5 st. 4 ZDM: 'Iznimno od stavka 2. ovoga članka, matica vjenčanih se osim u elektroničkom obliku vodi i na propisanom obrascu i ispisuje trajnom tintom. Obrazac će biti propisan posebnim pravilnikom.' NN 98/19 čl. 2 deleted that stavak ('U članku 5. stavak 4. briše se.') with effect from 1 Jan 2020, so čl. 5 st. 2 ('Državne matice vode se u elektroničkom obliku') now has no exception. The pravilnik still orders a parallel paper matica (bound, sewn and sealed book, Obrazac br. 2, permanent ink) and so imposes on every matičar a duty the law no longer allows. NN 98/19 čl. 11 st. 2 required the minister to bring this pravilnik into line within six months; no amending act is in data/nn_index.jsonl. I searched ZDM for any other paragraph that keeps a paper matica (čl. 5, 53, transitional articles) and found none; čl. 53 lets the minister prescribe 'obrasce' but not override the form of keeping fixed in čl. 5 st. 2.",
+   "defence": "ZDM čl. 53 st. 1 still authorises the minister to prescribe 'obrasce državnih matica'; a paper print-out or back-up could be said to be a form within that power; the deletion may have been meant only to drop the mandatory paper duty from the law's text.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G111-03",
+  "bylaw": "2014/132/2487",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2487",
+   "title": "Pravilnik o načinu prikupljanja medicinske dokumentacije te utvrđivanju uvjeta i pretpostavki za promjenu spola ili o životu u drugom rodnom identitetu",
+   "id": "2014/132/2487#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2, 3 and 6; čl. 6 st. 2",
+   "bylaw_quote": "te Mišljenje kliničkog psihologa i Izvješće nadležnog centra za socijalnu skrb o osobnim i obiteljskim prilikama.",
+   "law_provision": "Zakon o državnim maticama, čl. 9.a st. 1 and 2 (NN 76/13, čl. 7)",
+   "law_quote": "sukladno medicinskoj dokumentaciji nadležnog liječnika ili zdravstvene ustanove.",
+   "explanation": "Čl. 9.a st. 1 ZDM makes the opinion of the 'nadležno tijelo' depend on 'medicinska dokumentacija nadležnog liječnika ili zdravstvene ustanove'; st. 2 delegates only 'način prikupljanja medicinske dokumentacije' and 'utvrđivanje uvjeta i pretpostavki' for the change of sex. The pravilnik adds two non-medical documents as a precondition of the right to have the sex entry changed (psychologist's opinion and a social-welfare centre report on personal and family circumstances), for adults and children, and obliges the Centar za socijalnu skrb to draw up the report on a prescribed form (čl. 4 st. 6). Neither is in ZDM, nor in the Zakon o zdravstvenoj zaštiti (NZV competence, 'davanje mišljenja vezano uz promjenu spola'), nor in the Zakon o socijalnoj skrbi (NN 18/22: I searched it for 'promjen... spola' and 'rodn... identitet' with no hit). Making a limitation of the right to legal recognition of gender (Ustav čl. 16, 35) depend on documents and a body's duty not named in the law is a high-severity ultra vires point.",
+   "defence": "'Uvjeti i pretpostavke' in st. 2 is wide and a gender-identity assessment is normally multi-disciplinary; the psychologist is a health worker whose opinion is medical documentation, and the social centre report is a safeguard for children.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G111-04",
+  "bylaw": "2014/132/2487",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2487",
+   "title": "Pravilnik o načinu prikupljanja medicinske dokumentacije te utvrđivanju uvjeta i pretpostavki za promjenu spola ili o životu u drugom rodnom identitetu",
+   "id": "2014/132/2487#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "Podnositelj zahtjeva obvezan je pribaviti medicinsku i drugu dokumentaciju iz članka 4. ovoga Pravilnika od stručnjaka s iskustvom i edukacijom iz područja zdravstvene zaštite transrodnih osoba, uvrštenih na Listu stručnjaka koju donosi ministar nadležan za zdravlje.",
+   "law_provision": "Zakon o državnim maticama, čl. 9.a st. 1 (NN 76/13, čl. 7)",
+   "law_quote": "sukladno medicinskoj dokumentaciji nadležnog liječnika ili zdravstvene ustanove.",
+   "explanation": "The law refers to the documentation of the 'nadležni liječnik ili zdravstvena ustanova'. The pravilnik narrows this to practitioners on a list the minister alone compiles (čl. 5 st. 1, 11, 7), so an applicant's own doctor or a health institution not on the list cannot supply the opinion; only foreign experts are exempted (st. 4). The criteria for entering the list are not in the pravilnik or in the law, so access to the right depends on an unregulated ministerial act. I searched ZDM and the Zakon o zdravstvenoj zaštiti for a list or licensing of such experts and found none.",
+   "defence": "'Način prikupljanja medicinske dokumentacije' and 'uvjeti i pretpostavke' plausibly include who may give the opinion; and the Lista was in fact published in NN 59/2015 (2015/59/1154), so it is not a website-only list.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G111-05",
+  "bylaw": "2014/132/2487",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2487",
+   "title": "Pravilnik o načinu prikupljanja medicinske dokumentacije te utvrđivanju uvjeta i pretpostavki za promjenu spola ili o životu u drugom rodnom identitetu",
+   "id": "2014/132/2487#3",
+   "category": "procedure",
+   "bylaw_provision": "čl. 6 st. 2 and čl. 12 (second limb)",
+   "bylaw_quote": "Ministar nadležan za socijalnu skrb utvrđuje stručne smjernice za izradu Izvješća centra za socijalnu skrb o osobnim i obiteljskim prilikama iz članka 4. stavka 6. ovoga Pravilnika.",
+   "law_provision": "Zakon o državnim maticama, čl. 36 st. 2 of NN 76/13 (transitional provision)",
+   "law_quote": "Ministar nadležan za poslove zdravlja donijet će u roku od šest mjeseci od dana stupanja na snagu ovog Zakona poseban propis o načinu prikupljanja medicinske dokumentacije",
+   "explanation": "The law assigns the special regulation solely to the health minister. This pravilnik, issued by the health minister, directs another minister (social welfare) to adopt binding professional guidelines within 60 days (čl. 12) and thereby binds a body of another sector; no 'uz suglasnost' of that minister is stated in the preamble and no law gives the health minister power over the social-welfare sector. A rulebook of one minister cannot create duties for another minister (Zakon o sustavu državne uprave, čl. 36 st. 2 in NN 66/19: 'Pravilnikom se detaljnije razrađuju pojedine odredbe zakona radi njihove primjene').",
+   "defence": "The provision may be read as a mere reference to a power the social-welfare minister already has, with no independent binding force.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G111-06",
+  "bylaw": "2014/132/2487",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2487",
+   "title": "Pravilnik o načinu prikupljanja medicinske dokumentacije te utvrđivanju uvjeta i pretpostavki za promjenu spola ili o životu u drugom rodnom identitetu",
+   "id": "2014/132/2487#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10",
+   "bylaw_quote": "Ministarstvo nadležno za zdravlje vodi Evidenciju o izdanim Mišljenjima Nacionalnog zdravstvenog vijeća.",
+   "law_provision": "Ustav RH, čl. 37 st. 1",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The pravilnik creates a ministry-held register of every opinion on change of sex or life in another gender identity, i.e. a register of data on gender identity and health, without stating its content, purpose, retention or access. Ustav čl. 37 requires the conditions for processing personal data to be set by law, and the Zakon o provedbi Opće uredbe o zaštiti podataka needs a legal basis for special categories. ZDM čl. 9.a authorises only the manner of collecting medical documentation and the conditions of the change, and the Zakon o zdravstvenoj zaštiti gives the NZV the task of opinions but, as far as I searched, no register at the ministry.",
+   "defence": "The register is a natural consequence of the NZV's statutory task and of ZDM čl. 9.a; the 2011 pravilnik had the same record and the ministry may keep records of its own procedure under the general data-protection law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G111-09",
+  "bylaw": "2021/117/2012",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/117/2012",
+   "title": "Naputak za provedbu Zakona o državnim maticama",
+   "id": "2021/117/2012#1",
+   "category": "eu",
+   "bylaw_provision": "čl. 59 st. 1",
+   "bylaw_quote": "upisat će se u državne matice u Republici Hrvatskoj samo ako su priznate rješenjem nadležnog suda u Republici Hrvatskoj.",
+   "law_provision": "Zakon o međunarodnom privatnom pravu, čl. 65 (NN 101/17), read with Uredba (EZ) 2201/2003 čl. 21 st. 2 and Uredba (EU) 2019/1111",
+   "law_quote": "Odredbe ovoga dijela Zakona ne primjenjuju se na priznanje i ovrhu stranih sudskih odluka u dijelu u kojem je to regulirano sljedećim propisima, a unutar njihovog polja primjene:",
+   "explanation": "The rule requires a court recognition ruling before any foreign decision on marriage, parent-child relations or adoption is entered in the matice, without distinguishing decisions of other EU Member States. ZMPP čl. 66 st. 1 (court recognition) does not apply where an EU regulation governs recognition (čl. 65, which lists Uredba 2201/2003). Under Reg. 2201/2003 čl. 21 (and its successor, Reg. 2019/1111, čl. 30, applicable from 1 Aug 2022) divorce, separation and annulment decisions of another Member State are recognised without any special procedure and 'no special procedure shall be required for updating the civil-status records' on the basis of a final decision. I did not check the EU wording against EUR-Lex (cited from memory, so treat as unverified); the Naputak itself cites Reg. 2201/2003 in st. 2. As a result a party needing a registry entry after a Member State divorce must first run a court recognition procedure the regulation excludes, a cost and delay with no basis in the law the Naputak implements (ZDM čl. 53 gives only 'način rada' and issuing of documents). I searched the Zakon o provedbi Uredbe 2019/1111 (NN 83/22) for 'matic' and 'upis' and found no rule on registry entries.",
+   "defence": "For non-EU decisions st. 1 correctly restates ZMPP čl. 66 st. 1; st. 2 refers to the regulation, so st. 1 can be read as limited to decisions outside the regulations' scope.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G111-13",
+  "bylaw": "2023/97/1439",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/97/1439",
+   "title": "Uredba o područjima matičnih ureda",
+   "id": "2023/97/1439#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1, čl. 6 st. 2-3 and čl. 7",
+   "bylaw_quote": "Županije, odnosno Grad Zagreb obavještavaju tijelo državne uprave nadležno za poslove opće uprave o promjenama sljedećih podataka matičnog ureda:",
+   "law_provision": "Zakon o državnim maticama, čl. 3 st. 2 (NN 133/22, čl. 1)",
+   "law_quote": "Matična područja određuje Vlada Republike Hrvatske, na prijedlog tijela državne uprave nadležnog za poslove opće uprave.",
+   "explanation": "The delegation in ZDM čl. 3 st. 2 is limited to determining the matična područja. The Uredba also regulates the working days of matični uredi (county or mayor sets 'uredovni dani', at least one a week, čl. 6) and imposes on counties and Grad Zagreb a duty to notify the ministry within three days of changes of seat, e-mail, telephone, working hours and the registrar's name (čl. 7). The law gives the ministry only upravni nadzor (čl. 45) and treats county work as delegated state work (čl. 4), and says nothing about such notices. I searched ZDM and found no other paragraph giving this power. The Zakon o Vladi čl. 30 st. 1 only says the Government issues uredbe 'u skladu s Ustavom i zakonom'.",
+   "defence": "Uredbe may elaborate a law for its execution (Ustav, Vlada 'donosi uredbe za izvršenje zakona'); organising the offices where matice are kept is part of executing čl. 3-4, and the duties are procedural and affect only state bodies.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G111-00",
+  "bylaw": "2000/3/20",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2000/3/20",
+   "title": "Pravilnik o obrascima za dostavljanje statističkih podataka tijelima koja obavljaju poslove državne statistike",
+   "id": "2000/3/20#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Repealed by 2017/105/2412 (Odluka o prestanku važenja Pravilnika o obrascima za dostavljanje statističkih podataka tijelima koja obavljaju poslove državne statistike, NN 105/2017). The index title of that act names this exact pravilnik; its text is not in the local cache, so the repeal is established from the title only. Not reviewed further. Basis was ZDM čl. 53 st. 4 (the Director General of the Državni zavod za statistiku prescribes statistical forms), which would have been adequate.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
