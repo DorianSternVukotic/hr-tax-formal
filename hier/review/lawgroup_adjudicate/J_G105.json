@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G105-00",
+  "bylaw": "2019/50/962",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/50/962",
+   "title": "Uredba o središnjem informacijsko-tehnološkom sustavu elektroničke naplate upravnih pristojbi",
+   "id": "2019/50/962#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 4 st. 3-4, čl. 6 st. 11-12 i čl. 8 st. 2",
+   "bylaw_quote": "Tehničke i druge pretpostavke za povezivanje javnopravnih tijela i njihovih usluga sa sustavom e-Pristojbe te za korištenje sustava e-Pristojbe, utvrđuje čelnik tijela državne uprave nadležnog za",
+   "law_provision": "Zakon o upravnim pristojbama, čl. 14 st. 3 (NN 115/16)",
+   "law_quote": "Način rada sustava e-Pristojbe, način plaćanja kroz sustav e-Pristojbe i početak primjene sustava e-Pristojbe propisuju se propisom iz stavka 1. ovoga članka.",
+   "explanation": "ZUP čl. 14 st. 3 delegates the rules on how the e-Pristojbe system works to the Uredba itself. The Uredba hands the binding content (technical and other prerequisites for connecting, the data structure, the source of initial data, which body may order FINA to change data) to an odluka of the head of the digital-society body, which čl. 4 st. 3 and čl. 6 st. 11 require only to be posted on that body's website, and čl. 8 st. 2 makes compliance with it a duty of every javnopravno tijelo. No law authorises a head of a state body to set such binding conditions (ZSDU čl. 36 gives only pravilnik and naputak), and I found no publication of these odluke in the Narodne novine (no title in data/nn_index.jsonl). Ustav čl. 90 st. 1 requires regulations of state bodies to be published in NN before they take effect and čl. 5 requires them to rest on the law. Searched ZUP čl. 13-14 and 17 and the Uredba for any other basis.",
+   "defence": "The delegated content is purely technical (interface specifications) and could be seen as an internal instruction of the state administration, not a regulation; the Uredba itself is published in NN and ZUP čl. 14 st. 3 plausibly covers 'način rada'. The odluke may also have been published in NN under a title not matching my search of the index.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G105-01",
+  "bylaw": "2019/50/962",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/50/962",
+   "title": "Uredba o središnjem informacijsko-tehnološkom sustavu elektroničke naplate upravnih pristojbi",
+   "id": "2019/50/962#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 st. 2 i čl. 8 st. 1",
+   "bylaw_quote": "Javnopravna tijela dužna su pristojbenom obvezniku omogućiti plaćanje pristojbe i/ili naknade putem sustava e-Pristojbe.",
+   "law_provision": "Zakon o upravnim pristojbama, čl. 13 st. 3 i čl. 14 st. 3 (NN 115/16)",
+   "law_quote": "Ako za pojedine slučajeve ovim Zakonom nije propisano drugačije, pristojbe se mogu plaćati i putem sustava e-Pristojbe.",
+   "explanation": "ZUP makes payment through e-Pristojbe a possibility for upravne pristojbe ('mogu se plaćati') and lets the Uredba regulate how the system works, how payment runs and when it starts. Čl. 8 st. 1 turns this into an unconditional duty of all 'javnopravna tijela', defined in čl. 2 t. 1 as every body before which pristojbe are paid, so it also binds local and regional self-government units (Ustav čl. 133-136) and bodies with public powers, and it extends to 'naknade', which ZUP does not cover at all (ZUP čl. 9 st. 2 t. 4 treats naknade as something other than pristojbe). The Uredba also fixes a start date only for the uredi državne uprave u županijama (čl. 14), so for everyone else the duty has no start date although ZUP čl. 14 st. 3 requires the Uredba to regulate 'početak primjene'. I searched ZUP and the Zakon o Vladi for a basis for imposing the duty on other bodies and found none beyond čl. 13-14.",
+   "defence": "ZUP čl. 14 st. 1 and 3 clearly contemplate a central mandatory-in-practice system run by FINA and give the Vlada power to regulate its operation; connecting the bodies is part of 'način rada'. Duties on local units to cooperate with a state IT system could be seen as an incidental rule of execution.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G105-05",
+  "bylaw": "2025/8/57",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/8/57",
+   "title": "Uredba o Uredu za socijalno partnerstvo",
+   "id": "2025/8/57#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 t. 1 i t. 10, čl. 5 t. 2 i t. 6",
+   "bylaw_quote": "promiče trostrani i dvostrani socijalni dijalog i socijalno partnerstvo na svim razinama (nacionalnoj, lokalnoj i područnoj (regionalnoj), sektorskoj, granskoj i razini poduzeća)",
+   "law_provision": "Zakon o Vladi Republike Hrvatske, čl. 21.c st. 2 (NN 78/24)",
+   "law_quote": "koji se odnose na stvaranje uvjeta za unaprjeđenje socijalnog dijaloga i partnerstva u Republici Hrvatskoj na nacionalnoj razini",
+   "explanation": "Čl. 21.c st. 2 limits the Ured's tasks to creating conditions for social dialogue and partnership 'na nacionalnoj razini'. Čl. 21.c st. 6 authorises the Uredba only to regulate internal organisation and manner of work. Čl. 4 t. 1 gives the Služba the task of promoting social dialogue on all levels (local, regional, sector, branch and company), and čl. 4 t. 10 and čl. 5 t. 2 and 6 extend to sector councils and to the economic-social councils of local and regional units. These tasks go beyond the statutory scope. I checked the transitional čl. 5 of NN 78/24, which transfers 'poslove iz djelokruga' of the former Služba za socijalno partnerstvo (whose Uredba, NN 97/20 čl. 147, covered 'od lokalne do nacionalne razine').",
+   "defence": "Čl. 5 st. 1 of NN 78/24 hands over all tasks of the Ministry's Služba, including the local and sector ones, and a promotion of lower-level dialogue can be read as one way of creating conditions for dialogue at national level; the Uredba only elaborates the djelokrug.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
