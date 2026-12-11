@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G132-00",
+  "bylaw": "2022/151/2359",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/151/2359",
+   "title": "Pravilnik o plaćanju naknada za pravo uporabe adresa, brojeva i radiofrekvencijskog spektra",
+   "id": "2022_151_2359#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17. st. 8. i 9.",
+   "bylaw_quote": "Ako se utvrdi da se radiofrekvencijski spektar upotrebljava bez valjane dozvole za uporabu radiofrekvencijskog spektra, Agencija će donijeti odluku o plaćanju naknade dospjele u razdoblju uporabe radiofrekvencijskog spektra bez valjane dozvole.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 70. st. 1. (NN 76/22)",
+   "law_quote": "Za uporabu radiofrekvencijskog spektra plaća se naknada, a izračun i visina naknade te način plaćanja naknade propisuju se:",
+   "explanation": "The ministerial pravilnik creates a new individual decision of the Agency and a new payment duty: a fee for the period of use without a licence, with a floor of a full annual fee when the period cannot be established (st. 9). Čl. 70 st. 1. authorises the minister to set 'izračun i visina naknade te način plaćanja' for the right to use spectrum; it does not say that unlicensed use is charged, and the law deals with unlicensed use through inspection and the offence provisions (čl. 69 lists the lawful ways of use; the offences are in the penal part), not through a fee decision. A retrospective charge, with a minimum amount, functions as a sanction, and Ustav čl. 16 and 31 allow duties and penalties only by law. I searched the whole law for 'bez dozvole', 'naknad' and 'plaćanj' and found no provision charging unlicensed use; čl. 84 st. 1. t. 7 covers only revocation after a warning for non-payment.",
+   "defence": "'Za uporabu radiofrekvencijskog spektra plaća se naknada' covers actual use, licensed or not; 'način plaćanja' lets the minister say who is charged and when, and the Agency's decision is the invoicing step. The fee is not a penalty if it equals the ordinary annual fee.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-01",
+  "bylaw": "2022/151/2359",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/151/2359",
+   "title": "Pravilnik o plaćanju naknada za pravo uporabe adresa, brojeva i radiofrekvencijskog spektra",
+   "id": "2022_151_2359#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15. st. 8. i čl. 17. st. 7.",
+   "bylaw_quote": "Ako se operator/poduzetnik u pisanom obliku ne odrekne uporabe dodijeljenih adresa ili brojeva u skladu sa Zakonom prije početka sljedećeg obračunskog razdoblja, obvezan je platiti godišnju naknadu za uporabu adresa ili brojeva za sljedeće obračunsko razdoblje.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 127. st. 5. (NN 76/22)",
+   "law_quote": "Za uporabu adresa i brojeva, koji su dodijeljeni operatoru ili poduzetniku odlukom Agencije, plaća se naknada, a izračun i visina naknade te način plaćanja naknade propisuju se:",
+   "explanation": "Both articles make the payment duty for the next period depend on a written renunciation 'u skladu sa Zakonom' before the period starts. I searched the law for 'odrek', 'odustan', 'prestanak' and 'na zahtjev nositelja' and found no provision that gives the holder of numbers, addresses or a spectrum licence a right of renunciation or sets a procedure or cut-off date for it. The bylaw therefore imposes a forfeiture-like consequence (a full year's fee) by reference to a legal institution the law does not contain, and the holder cannot know how to avoid it. This adds a duty to pay beyond 'izračun, visina i način plaćanja'.",
+   "defence": "The fee is for holding the allocation; as long as the licence or allocation continues the fee is owed, so the clause only states that and the reference to 'Zakon' is imprecise. Revocation under čl. 84 is possible, and renunciation can be accepted as a general principle.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-05",
+  "bylaw": "2023/58/992",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/58/992",
+   "title": "Pravilnik o univerzalnim uslugama u elektroničkim komunikacijama",
+   "id": "2023_58_992#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 7. (od 2024/82/1414: st. 6.)",
+   "bylaw_quote": "pri čemu troškove pregleda snosi operator univerzalnih usluga, ukoliko se podaci razlikuju od podatka iskazanih u izvješću operatora univerzalnih usluga",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 117. st. 6. (NN 76/22)",
+   "law_quote": "Opseg univerzalnih usluga, način pružanja te mjerila kakvoće univerzalnih usluga pobliže se propisuju pravilnikom koji donosi Vijeće Agencije.",
+   "explanation": "The bylaw puts the cost of the Agency's (or its delegate's) inspection of the operator's measurement records on the operator whenever the data differ from the report. Čl. 117 st. 6. authorises the Vijeće to regulate the scope, manner of provision and quality criteria of the universal service; it says nothing about who bears the cost of the Agency's verification. I searched the law for 'snosi', 'trošk' with 'pregled', 'nadzor', 'mjerenj': the only cost-bearing rules for operators are the security audit (formerly čl. 41 st. 11, repealed by the Zakon o kibernetičkoj sigurnosti, NN 14/24) and cost-oriented pricing. A new money duty of the operator without a statutory base is high under the brief's scale. Note: our consolidated text of this bylaw does not apply 2024/82/1414 (see list); the clause survives as st. 6.",
+   "defence": "Čl. 28 gives the Agency power to demand data and inspect documents of operators, and bearing the cost of a verification that shows false data follows the causation principle; the pravilnik may regulate the 'način' of verification of quality criteria.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-09",
+  "bylaw": "2023/66/1094",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/66/1094",
+   "title": "Pravilnik o načinu i uvjetima pristupa, kolokacije i zajedničkog korištenja elektroničke komunikacijske infrastrukture i druge povezane opreme",
+   "id": "2023_66_1094#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. st. 3. i čl. 14. st. 2.",
+   "bylaw_quote": "U slučaju da se infrastrukturni operator ili operator korisnik ne očituje o davanju suglasnosti unutar roka iz stavka 2. ovoga članka, smatra se da je suglasnost dana.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 65. st. 10. (NN 76/22)",
+   "law_quote": "Ako infrastrukturni operator iz stavka 5. ovoga članka ne odgovori na zahtjev operatora korisnika u roku od 30 dana od dana podnošenja toga zahtjeva, smatra se da je odbio sklopiti ugovor u smislu odredbe stavka 9. ovoga članka.",
+   "explanation": "Under čl. 11 st. 2-3 silence for 3 working days on the technical solution counts as consent, and čl. 14 st. 1-2 turns that into a concluded contract ('smatra se sklopljenim istekom tog roka'). The law requires access 'na temelju sklopljenog ugovora' (čl. 65 st. 5. and 6.) and attaches to silence only the opposite fiction (deemed refusal after 30 days, čl. 65 st. 10.), which opens the Agency route. Čl. 65 st. 2. authorises the pravilnik to set the 'način i uvjete pristupa' and the 'temeljne sastavnice ugovora', not to create contracts by silence. A deemed contract binds an infrastructure operator (and the user) to terms, including cost refunds, by mere lapse of three working days, which is a duty imposed without a legal basis and departs from the general contract rules (general contract law on silence not being acceptance; ZOO article not checked offline).",
+   "defence": "The deemed consent concerns only the technical solution after the request has been accepted and the pravilnik may fix 'način' and deadlines of the procedure; either side can still refuse with reasons and go to HAKOM, so the clause is procedural.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-10",
+  "bylaw": "2023/66/1094",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/66/1094",
+   "title": "Pravilnik o načinu i uvjetima pristupa, kolokacije i zajedničkog korištenja elektroničke komunikacijske infrastrukture i druge povezane opreme",
+   "id": "2023_66_1094#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 13.",
+   "bylaw_quote": "Naknada za pristup i zajedničko korištenje kabelske kanalizacije obračunava se po stvarno korištenom prostoru, tj. računajući prostor kojeg zauzima cijev najmanjeg promjera u koju je moguće uvući predmetni kabel, neovisno o stvarnom promjeru cijevi u koju je uvučen predmetni kabel.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 65. st. 2. (NN 76/22)",
+   "law_quote": "Način i uvjeti pristupa, kolokacije i zajedničkog korištenja elektroničke komunikacijske infrastrukture i druge povezane opreme, razina raspoloživosti slobodnog prostora u toj infrastrukturi i temeljne sastavnice ugovora",
+   "explanation": "The bylaw fixes the pricing base for the access fee. Čl. 65 st. 5. says access is 'uz naknadu'; čl. 65 st. 7. lets the Agency impose cost-orientation on an operator by individual decision (after the market procedure), and čl. 65 st. 11. makes the fee a matter for dispute resolution. The delegation in st. 2. lists 'način i uvjete pristupa', 'razinu raspoloživosti slobodnog prostora' and 'temeljne sastavnice ugovora' and does not mention the calculation of the fee. A general rule that limits the owner's price to the smallest-pipe space interferes with the owner's property and entrepreneurial freedom (Ustav čl. 48, 49, 16). I searched the law for other provisions on the fee for access to infrastructure and found only čl. 63-64 (right-of-way fee, a different fee).",
+   "defence": "The fee is an 'uvjet pristupa' and the 'iznos i način plaćanja naknade' is a basic component of the contract (bylaw čl. 4 d)); the rule only states which space is chargeable and implements the cost-orientation principle in čl. 65 st. 4. (objectivity, proportionality).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-14",
+  "bylaw": "2024/2/52",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/2/52",
+   "title": "Pravilnik o načinu i uvjetima pristupa i korištenja pristupne točke i fizičke infrastrukture unutar stambenih i poslovnih zgrada",
+   "id": "2024_2_52#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13. st. 4., 9., 10. i 11.",
+   "bylaw_quote": "u roku od tri radna dana od dana zaprimanja tehničkog rješenja, sporazum se smatra sklopljenim istekom tog roka.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 57. st. 1. (NN 76/22; brisan NN 45/26)",
+   "law_quote": "na temelju sporazuma o pristupu s vlasnicima ili nositeljima prava korištenja pristupne točke i fizičke infrastrukture unutar zgrade",
+   "explanation": "The bylaw deems the 'sporazum o pristupu i korištenju' concluded when the holder of the right (who by čl. 2 t. 3 may be the building owner, i.e. a private person or a co-owners' body) or the operator is silent for three working days after receiving the technical solution (st. 4, 10), and payment starts from that day (st. 11). The law required access 'na temelju sporazuma' and, when no agreement is reached within 60 days, a dispute before the Agency (čl. 57 st. 3. as it stood); it gave no deemed agreement. The authorisation (čl. 55 st. 9/10: 'tehničke, uporabne i druge uvjete za pristup fizičkoj infrastrukturi unutar zgrade') does not extend to creating contracts and money duties for owners by silence. This binds private owners to a contract and a fee on a three-day deadline (Ustav čl. 48, 16; general contract law, not checked offline).",
+   "defence": "The pravilnik may regulate the procedure of access, including deadlines for consent, and the owner can refuse with reasons and go to HAKOM; the deemed consent mirrors a technical-solution step after an agreement in principle (čl. 3 st. 3.).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-15",
+  "bylaw": "2024/2/52",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/2/52",
+   "title": "Pravilnik o načinu i uvjetima pristupa i korištenja pristupne točke i fizičke infrastrukture unutar stambenih i poslovnih zgrada",
+   "id": "2024_2_52#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1., 3. i čl. 4. st. 4.",
+   "bylaw_quote": "vlasnici mogu zabraniti postavljanje fizičke infrastrukture samo za potrebe pojedinačnih krajnjih korisnika usluga isključivo ako:",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 55. st. 10. (od 7.5.2026.; prije st. 9.) (NN 76/22, 45/26)",
+   "law_quote": "kao i tehničke, uporabne i druge uvjete za pristup fizičkoj infrastrukturi unutar zgrade",
+   "explanation": "The bylaw's čl. 3 (right of all operators to access, owners' duty to meet 'svaki razumni zahtjev' on fair terms and price) and čl. 4 (right to terminate the network at the end user's premises; limit on co-owners' power to prohibit) restate the former čl. 57 of the law. Čl. 15 of NN 45/26 deleted čl. 57 from 7 May 2026 and čl. 12 st. 1. now carves in-building access disputes out of the Council's competence by reference to čl. 11 of Uredba (EU) 2024/1309. What is left in the law is only the delegation in čl. 55 for 'tehničke, uporabne i druge uvjete', which does not cover rights and duties of owners and co-owners; Ustav čl. 16 and 48 require a law. The right to access and the limits on owners can therefore stand only if Uredba 2024/1309 (art. 11) itself provides them directly; I could not check the EU text offline (the adjudicator should compare art. 11 and 13 with bylaw čl. 3-4 and 13).",
+   "defence": "If Uredba (EU) 2024/1309 art. 11 gives the same right and the same limits directly, the bylaw only restates directly applicable EU law (not a defect) and čl. 55 still supports its technical parts.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-18",
+  "bylaw": "2024/146/2421",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/146/2421",
+   "title": "Pravilnik o načinu i uvjetima određivanja zone elektroničke komunikacijske infrastrukture i druge povezane opreme, zaštitne zone i radijskog koridora te obvezama operatora, investitora radova ili građevine",
+   "id": "2024_146_2421#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 19. st. 3.",
+   "bylaw_quote": "Ako infrastrukturni operator ne dostavi uporabnu dozvolu i/ili drugu relevantnu dokumentaciju u propisanom roku smatrat će se da EKI/EKV nije izgrađena u skladu sa ZEK-om i posebnim propisima.",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 61. st. 4. (NN 76/22)",
+   "law_quote": "koja je izgrađena u skladu s ovim Zakonom i posebnim propisima. U protivnom, trošak zaštite ili premještanja te infrastrukture i opreme snosi infrastrukturni operator.",
+   "explanation": "Under the law the allocation of the cost depends on a fact: whether the infrastructure was built in accordance with the law and special rules. The bylaw replaces that fact with an irrebuttable fiction triggered by a 15-day delay in handing over documents, and čl. 18 st. 1. t. 2. then puts all costs (design, material, works, supervision) and the duty to execute within 30 days on the operator. Čl. 61 st. 5. authorises the pravilnik to regulate the 'način određivanja zone' and the 'pobliže obveze investitora', not to change the criterion by which the law distributes the cost. An operator with a valid permit who is late by one day bears the whole cost; this is a duty and a sanction without a legal basis (Ustav čl. 16, 48).",
+   "defence": "The rule is a procedural presumption that gives the operator a strong reason to produce the documents; the operator can still challenge the allocation before the Agency under st. 5 and the fiction is limited to this procedure.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-19",
+  "bylaw": "2024/146/2421",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/146/2421",
+   "title": "Pravilnik o načinu i uvjetima određivanja zone elektroničke komunikacijske infrastrukture i druge povezane opreme, zaštitne zone i radijskog koridora te obvezama operatora, investitora radova ili građevine",
+   "id": "2024_146_2421#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 5.",
+   "bylaw_quote": "Krajnji korisnici usluga koji su osobe starije životne dobi i osobe s invaliditetom imaju prioritet kod uklanjanja kvarova na pristupnim vodovima:",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 35. st. 3. i 4. (NN 76/22)",
+   "law_quote": "Pravilnikom iz stavka 1. ovoga članka mogu se propisati i temeljni zahtjevi za pokazatelje kakvoće usluge, kako bi se onemogućilo umanjivanje razine kakvoće usluge te sprječavanje ili usporavanje prometa u elektroničkim komunikacijskim mrežama.",
+   "explanation": "The bylaw sets binding repair times (95% within 24 h, 100% within 72 h) and a priority class of end users. This is a quality-of-service requirement, which the law places in the pravilnik under čl. 35 and, for the requirements in st. 3., makes subject to notification to the Commission and BEREC (st. 4.). The preamble relies only on čl. 55 st. 9/10 (technical and operating conditions for networks and infrastructure) and not on čl. 35, and no notification is shown. I searched the law for 'kvar' and 'otklanjanj': čl. 59 st. 10-11 require maintenance, but no repair deadlines.",
+   "defence": "Repair deadlines are 'uporabni i drugi uvjeti' for the maintenance duty in čl. 59 st. 11., and the priority for elderly persons and persons with disabilities implements čl. 35 st. 2. (equal access) in a way the Vijeće itself may regulate.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G132-23",
+  "bylaw": "2024/63/1125",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/63/1125",
+   "title": "Pravilnik o svjetlovodnim distribucijskim mrežama",
+   "id": "2024_63_1125#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 1., 7. i 8., čl. 10. st. 1. i čl. 14. st. 6.",
+   "bylaw_quote": "ne može zatražiti njegovo proširenje u razdoblju od dvije godine nakon objave namjere o proširenju distribucijskog čvora",
+   "law_provision": "Zakon o elektroničkim komunikacijama, čl. 55. st. 10. (NN 76/22, 45/26)",
+   "law_quote": "tehničke, uporabne i druge uvjete za određene vrste elektroničkih komunikacijskih mreža, elektroničke komunikacijske infrastrukture i druge povezane opreme",
+   "explanation": "By its own čl. 1 the bylaw regulates 'tehnički uvjeti planiranja, projektiranja, postavljanja, uporabe i održavanja'. Alongside the technical rules it creates an access and co-use regime: a 45-day announcement duty, a 15-day window after which users who did not declare interest are pushed to later contracting (čl. 10), a two-year bar on a user's request for expansion of the node (čl. 14 st. 6, a claim ended by lapse of time), a three-year completion deadline (čl. 9 st. 7) and a 30-day connection duty towards end users (čl. 9 st. 8). Access to infrastructure is regulated in čl. 65 (a pravilnik of the Vijeće without the minister's consent, with 'način i uvjeti pristupa' and 'temeljne sastavnice ugovora', and a consultation under čl. 65 st. 3.), which the preamble does not cite. A deadline that extinguishes a user's claim and duties with time limits for investors need a legal basis (Ustav čl. 16, 49). I searched čl. 55-65 and 129 for a delegation covering announcement or co-investment rules and found none.",
+   "defence": "'Uporabni i drugi uvjeti' for a type of network can include open access and announcement duties; čl. 65 st. 1. and the cost-sharing principle in the EU Code (art. 76 on co-investment, not verified) support them, and the user can still contract later (čl. 10 st. 6.).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
