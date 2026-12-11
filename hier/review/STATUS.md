@@ -416,3 +416,35 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   amendments (2026/88/1111, 2026/88/1110). Zakon o slatkovodnom ribarstvu 2001 repealed by NN 63/19, so 2019/46/908
   cites a stale basis. G117 done message gave 4/4; the script count is 5 confirmed, 3 rejected (noted on the task).
 - Not checked: EU texts (GDPR, fisheries regulations, Smjernice SL C 107/2023), Zakon o proračunu exceptions.
+
+## Round 14 (2026-12-11; matija/claude-code, chained after round 13)
+- plan-r14: select_lawgroup.py new 49 6 -> G122-G130 (9 batches, 52 bylaws): lijekovi, poljoprivredno zemljište,
+  mjeriteljstvo, poljoprivreda (State aid, farmer register), sustav državne uprave (energy efficiency, fuel GHG,
+  official cards, earmarked pay), Kazneni zakon (security measures), sigurnost prometa na cestama, biljno zdravstvo,
+  zaštita okoliša. Same setup as rounds 10-13. Planned before integrate-r13; round 13 integrated first.
+- Results: 85 rows adjudicated: 43 confirmed (38 findings + 5 lapse claims: 2021/9/176, 2022/73/1083,
+  2022/139/2093, 2023/53/930 spent; 2014/156/2949 repealed by 2019/84/1730), 36 rejected, 6 unsure (Reg. 536/2014
+  application to old clinical-trial rules, HZZO contract template, Reg. 2016/2031, MF prior consent not visible,
+  unpublished MUP rješenje of 1993 on HAK). Report +38 rows: law-group final 680 (383/266/31) over 689 bylaws;
+  374 of 599 new bylaws in force have a confirmed defect (239 a high one).
+  Strongest: HZZO may delete a medicine from the reimbursement list as a penalty, the law allows deletion only at
+  the holder's request (G122-12); active-substance traders struck off the register with no statutory basis
+  (G122-00); upkeep declaration demanded in State land sales though the law limits it to leases (G123-17) and
+  pasture lessees made to meet lease conditions and file reports the law does not apply to them (G123-22/23); exam
+  fee for metrology verifiers with no basis in čl. 47 (G124-12); orphan fuel-GHG pravilnik after the 2019 climate
+  law was repealed (G126-17) and a "whole unmet saving" payment to the Fond (G126-10); telecom operators made to
+  cancel the offender's subscription and charge remaining fees (G127-00/01) and a permanent bar for anyone merely
+  prosecuted (G127-10); 8-day appeal in the HAK exam rules against ZUP's 15 (G128-01) and a HAK-set exam fee
+  (G128-00); Naredba ordering clearance of abandoned private vineyards without a decision (G129-12); eco-label
+  award declared "nije upravni akt" by a pravilnik (G130-10).
+- Cost: 3.55M subagent tokens recorded with task.py done (G122-G130). Weekly usage 54% at the start of the round
+  and 58% at integration (22:20); 5-hour window 58%.
+- Notes: the 2013 ZEU was repealed by 2025/155/2318, which keeps 2021/98/1772 in force pending a replacement whose
+  six-month deadline has passed; Zakon o slatkovodnom ribarstvu already noted in round 13. Bylaw consolidations
+  missing or garbled: 2019/62/1219, 2013/83/1798, 2013/83/1802, 2013/80/1693 (none), 2022/104/1541 and
+  2017/132/3037 čl. 9 (garbled). Law consolidation gaps: ZOPZ čl. 7 st. 6 ("i zakupu za ribnjake"), KZ čl. 383 and
+  čl. 74 st. 5-6, ZSPC definitions 107-113 from NN 145/24.
+- Report build: G131's review landed during integration; report_tables counts landed reviews, so the report was
+  built with G131.json set aside and it enters with round 15.
+- Not checked: EU texts (Dir. 2001/83, 89/105, 2010/75, 2014/32, 2014/31; Reg. 536/2014, 2016/2031, 66/2010,
+  1221/2009, 2022/2472), ZEK 2008, Prekršajni zakon general items, Vlada programme decisions for State aid.
