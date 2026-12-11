@@ -1,0 +1,44 @@
+[
+ {
+  "key": "G114-02",
+  "bylaw": "1998/93/1255",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "preambula",
+  "bylaw_quote": "Na temelju članka 21. stavka 2. Zakona o zapaljivim tekućinama i plinovima (\"Narodne novine\", broj 108/95) ministar unutarnjih poslova donosi",
+  "law_provision": "Zakon o gradnji čl. 4. st. 3. i 4. (2025/155/2316)",
+  "law_quote": "Pravilnici i tehnički propisi iz stavka 3. ovoga članka koji nisu doneseni uz prethodnu suglasnost ministra ne primjenjuju se u provedbi ovoga Zakona.",
+  "reason": "The Pravilnik was adopted on 2 March 1998 under ZZTP čl. 21 st. 2, which requires no consent; no building law then required the construction minister's consent (the first such rule, a deemed-given prior opinion, came with Zakon o gradnji 1999/52/962 čl. 15). ZG 2025 čl. 4 st. 3 is a rule on how such pravilnici are adopted ('donose se uz prethodnu suglasnost ministra') and st. 4 attaches its sanction to pravilnici 'iz stavka 3.', i.e. those whose adoption required consent; it does not retroactively invalidate a bylaw lawfully adopted under the procedure of its time. ZG čl. 157-158 only keep ZG's own pravilnici and tehnički propisi in force, so their silence on MUP bylaws proves nothing. Moreover both amendments (2007/116/3396 and 2008/141/3932) were adopted 'uz suglasnost ministrice zaštite okoliša, prostornog uređenja i graditeljstva' under ZPUG čl. 22, and the 2026 hydrogen pravilnik (2026/114/1372), adopted with the construction minister's consent under ZG 2025 čl. 4 st. 3, is issued 'u vezi s člankom 1. stavkom 2. Pravilnika o postajama'. Whether building authorities apply it is an applicability question, not a hierarchy defect of the bylaw.",
+  "one_line": "The 1998 fuel-station rulebook predates the rule that building-related rulebooks need the construction minister's consent, and its later amendments did get that consent, so it is not defective."
+ },
+ {
+  "key": "G114-03",
+  "bylaw": "1999/54/1028",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "preambula",
+  "bylaw_quote": "Na temelju članka 6. stavka 3. Zakona o zapaljivim tekućinama i plinovima (\"Narodne novine\", broj 108/95) ministar unutarnjih poslova donosi",
+  "law_provision": "Zakon o gradnji čl. 4. st. 3. i 4. (2025/155/2316); Zakon o gradnji 1999 čl. 15, čl. 126 (1999/52/962)",
+  "law_quote": "Pravilnici i tehnički propisi iz stavka 3. ovoga članka koji nisu doneseni uz prethodnu suglasnost ministra ne primjenjuju se u provedbi ovoga Zakona.",
+  "reason": "The Pravilnik was signed on 17 May 1999 under ZZTP čl. 6 st. 3, which requires no consent. The first rule involving the construction minister (Zakon o gradnji 1999/52/962 čl. 15: only a prior opinion, deemed given after 30 days) was published in NN 52/99 and 'primjenjuje se od 1. listopada 1999.', so it did not bind this adoption; the consent rule with the 'ne primjenjuju se' sanction dates from ZG 2013 čl. 5 st. 2-3. ZG 2025 čl. 4 st. 3-4 governs how such pravilnici are adopted and sanctions those adopted in breach of that duty; read with tempus regit actum it does not strip a bylaw lawfully adopted before any consent duty existed. ZG čl. 157-158 save only ZG's own bylaws and are irrelevant here. The 2022 amendment (2022/155/2454) touched only fine amounts, not building conditions. No hierarchy defect of the bylaw against its authorising law is shown; at most an open question of applicability in ZG procedures.",
+  "one_line": "The 1999 flammable-liquids rulebook was adopted before any law required the construction minister's consent, so the 2025 building law's consent rule does not make it defective."
+ },
+ {
+  "key": "G114-04",
+  "bylaw": "1999/54/1028",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 254. st. 1. i 2., čl. 255. (iznosi izmijenjeni 2022/155/2454)",
+  "bylaw_quote": "Novčanom kaznom u iznosu od 10.000 do 15.000 kuna kaznit će se korisnik građevine i/ili postrojenja ako:",
+  "law_provision": "Prekršajni zakon čl. 2. st. 1. i 3., čl. 257. st. 1. (2007/107/3125); ZZTP čl. 25. st. 2. (1995/108/1778)",
+  "law_quote": "Prekršaji i prekršajnopravne sankcije mogu se propisivati zakonom i odlukama jedinica lokalne i područne (regionalne) samouprave.",
+  "reason": "Čl. 254-255 of this ministerial Pravilnik themselves define 16 misdemeanours and their fines. Since 1 Jan 2008 PZ čl. 2 st. 1 allows misdemeanours and sanctions only in a law or in local/regional decisions, st. 3 forbids punishment for an act not 'zakonom ... određeno kao prekršaj', and čl. 257 st. 1 makes PZ prevail over contrary material provisions of other regulations on misdemeanours. ZZTP čl. 25 st. 2 ('uređuje prekršaje i propisuje kazne') is a 1995 delegation that the later PZ principle of legality no longer admits; the defence that it survives as lex specialis is weakened because the minister re-enacted the fines in 2022 (2022/155/2454, citing only ZZTP čl. 6 st. 3) after PZ, and because the same conduct is already punishable under ZZTP čl. 23 st. 1 t. 4 and čl. 24 t. 1 with different ranges (EUR 1320-5300 vs 1320-1990). MUP itself deleted the parallel penal chapter of the fuel-station Pravilnik in 2007 (2007/116/3396 čl. 10). A sanction set by bylaw without a valid statutory basis is high on the scale.",
+  "one_line": "A ministry rulebook on flammable liquids itself creates offences and fines, although since 2008 the Misdemeanours Act allows offences only in laws and local-government decisions."
+ }
+]
