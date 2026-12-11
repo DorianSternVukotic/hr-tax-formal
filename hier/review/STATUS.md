@@ -310,3 +310,29 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   G31-03: caps apply from 1.1.2027. G06-08 mainly formal; G70-00 scope narrower than "high" suggests; G22-02 unsure
   (EU cattle-identification rules not cached). Same donor-publication clause as G64-02/08/11/14 in six unreviewed
   rulebooks: 2022/87/1353, 2022/132/1983, 2023/12/236, 2023/38/660, 2024/48/829, 2026/31/373.
+
+## Round 10 (2026-12-11; matija/claude-code, maintainer: "keep going and taking new batches", user: 10 batches)
+- plan-r10: select_lawgroup.py new 49 6 -> G82-G91 (10 batches, 49 bylaws): poljoprivreda, pomorsko dobro i morske
+  luke, pravo na pristup informacijama, strateške robne zalihe, podaci u zdravstvu, izvršavanje kazne zatvora,
+  faktoring, ustanove, zaštita prirode, međunarodna i privremena zaštita. At most three agents at a time (reviewer
+  Sonnet, adjudicator Opus, both effort medium); each adjudication started as its review landed. The batch texts were
+  built from the corpus with the fix-consolidation changes (not yet in corpora.zip).
+- Results: 113 rows adjudicated: 59 confirmed (56 findings + lapses of 2022/52/673, 1997/51/757, 2003/167/2413),
+  39 rejected, 7 unsure (EU texts not cached; Državni inspektorat consent not visible). Report +56 rows: law-group
+  final 505 (307/182/16) over 487 bylaws; 267 of 413 new bylaws in force have a confirmed defect (183 a high one).
+  Strongest: prison security pravilnik (G87: force for "samovoljno udaljavanje", firearms at the "vanjska ograda"
+  instead of the "vanjski zid", tattoo as teška povreda, holding any person whose identity is in doubt); home entry
+  by the e-monitoring service (G87-16); national-park pravilnici letting the park do habitat work on private land
+  with no decision or remedy, and closing visits by the director instead of a published ministerial order (G90);
+  Velebit ban on filming whose subject "ne pridonose očuvanju" (G90-14); asylum reception and legal-aid pravilnici
+  not aligned with NN 59/2026 after the 180-day deadline (G91-00/01/03/07/08/10); "nije upravni postupak" with no
+  appeal and removal of belongings "bez provedenog upravnog postupka" in maritime-domain pravilnici (G83-00/08);
+  25 % exposure cap with no basis in Zakon o faktoringu (G88-17); workers' representative on the Upravno vijeće
+  appointed by the founder (G89-10).
+- Cost: the tokens recorded with task.py done (3.8M in all) are the subagents' own totals as Claude Code reports
+  them, not the request-level counts of token_usage.py, so they are not comparable with earlier rounds. Weekly usage
+  on this account went 37% -> 42%. token_usage.py was not run (it reads the maintainer's transcripts);
+  build_all_findings.py and the private doc update are left to the maintainer.
+- Consolidation errors: bylaw 2023/97/1443 misses its amendment 2025/80/1059 (čl. 16, čl. 17 st. 2 and 6).
+- Not cached: the Government programme decisions behind 2024/25/386 and 2024/8/149; HANFA "Uputa" under
+  2016/41/1086 čl. 9 (G88-16 unsure); EU texts (Reg. 2024/1348, 2024/1143, 2016/1191, GDPR, TFEU) only as metadata.
