@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G103-00",
+  "bylaw": "2012/88/2012",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/88/2012",
+   "title": "Uredba o provedbi projekata javno-privatnog partnerstva",
+   "id": "2012/88/2012#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 (also čl. 3 st. 2, čl. 9 st. 4, čl. 10)",
+   "bylaw_quote": "U postupku odobravanja prijedloga projekta JPP-a, Agencija za javno-privatno partnerstvo, uz kriterije propisane Zakonom, utvrđuje",
+   "law_provision": "Zakon o izmjenama Zakona o javno-privatnom partnerstvu, čl. 2 (NN 114/2018, in force 1 Jan 2019)",
+   "law_quote": "U cijelom tekstu Zakona o javno-privatnom partnerstvu riječ: »Agencija« u određenom padežu zamjenjuje se riječima: »ministarstvo nadležno za gospodarstvo« u odgovarajućem padežu.",
+   "explanation": "Since 1 Jan 2019 the Zakon gives every function of the Agency (approval of projects, Registar, monitoring, consent to contract changes, discount-rate and reports) to the ministry competent for the economy. The Uredba, as amended by NN 15/2015 (which replaced the Agency's name by 'Agencija za investicije i konkurentnost'), still assigns approval criteria checks (čl. 6), receipt of the information on intent (čl. 3 st. 2), publication of the discount rate (čl. 9 st. 4) and assessment of contract changes (čl. 10) to that Agency. Čl. 3 of NN 114/2018 ordered the Vlada to bring the Uredba into line within 60 days; no amending act exists in the index after NN 15/2015. The Uredba therefore names a competent body different from the one the law names (wrong competent body, contra legem); which legal person must act is unclear. Searched data/nn_index.jsonl for later Uredba amendments and for a law moving these tasks elsewhere: none found (I did not verify the Agency's formal dissolution).",
+   "defence": "Courts and practice read the old name as the successor body (the Agency was merged/abolished, the ministry took over the tasks), so the Uredba works by implication; the 2018 act's general replacement rule applies to the Zakon only, and a name is an administrative matter.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G103-01",
+  "bylaw": "2012/88/2012",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/88/2012",
+   "title": "Uredba o provedbi projekata javno-privatnog partnerstva",
+   "id": "2012/88/2012#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 3",
+   "bylaw_quote": "Uz izvješće o provedbi projekata JPP-a jednom godišnje dostavlja se i službeno godišnje financijsko izvješće društva posebne namjene odnosno zajedničkog trgovačkog društva.",
+   "law_provision": "Zakon o javno-privatnom partnerstvu, čl. 18 st. 2 (NN 78/12)",
+   "law_quote": "Sadržaj izvješća iz stavka 1. ovoga članka propisuje Vlada Republike Hrvatske uredbom.",
+   "explanation": "Čl. 18 st. 2 authorises the Vlada to regulate the content of the report on implementation. Čl. 11 st. 3 creates a separate, free-standing duty to deliver every year the audited annual financial statements of the special purpose or joint company, which is not content of the report (čl. 11 st. 1 lists its content separately). The Zakon sets no such duty anywhere in čl. 16-18 (I searched čl. 4, 16, 17, 18, 19 and the closing provisions), yet failure to deliver the report is a misdemeanour under čl. 33 st. 1 t. 2, and the duty also reaches the data of a private company through the public partner. Ustav čl. 16 requires limits on rights (here business secrecy and freedom of enterprise) to be set by law.",
+   "defence": "A financial statement 'accompanying' the report can be regarded as an annex forming part of its content; the monitoring task in čl. 17 st. 2 (monitoring performance of both partners' obligations) justifies the data, and the duty falls on the public partner, who can demand it contractually.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G103-03",
+  "bylaw": "2013/16/277",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/16/277",
+   "title": "Pravilnik o ustroju i vođenju Registra ugovora o javno-privatnom partnerstvu",
+   "id": "2013/16/277#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 1, čl. 4 st. 2-5, čl. 5 st. 4 (e-mail registar@ajpp.hr), čl. 6",
+   "bylaw_quote": "Agencija za javno-privatno partnerstvo (dalje u tekstu: Agencija) ustrojava i vodi Registar.",
+   "law_provision": "Zakon o izmjenama Zakona o javno-privatnom partnerstvu, čl. 2 and čl. 3 st. 2 (NN 114/2018)",
+   "law_quote": "U cijelom tekstu Zakona o javno-privatnom partnerstvu riječ: »Agencija« u određenom padežu zamjenjuje se riječima: »ministarstvo nadležno za gospodarstvo« u odgovarajućem padežu.",
+   "explanation": "Čl. 16 st. 1 of the Zakon now reads that the ministry competent for the economy keeps the Registar, and the public partner delivers the contract copies to it (čl. 16 st. 2). The Pravilnik still names 'Agencija za javno-privatno partnerstvo' as keeper and as addressee of all submissions, with a mail address of the old Agency. Čl. 3 st. 2 of NN 114/2018 ordered the minister to harmonise the Pravilnik within 60 days; I found no later Pravilnik or amendment in data/nn_index.jsonl. As the duty to deliver is sanctioned (čl. 33 st. 1 t. 1), a public partner cannot tell to whom delivery in the Pravilnik's form is valid. Our consolidation of the Zakon did not apply this replacement (SHAKY item 1), so the wording above is from the amending act itself.",
+   "defence": "The name is a mere label; the Agency's legal successor is the same administrative body in substance and the Pravilnik keeps working as a procedure; the minister who issued it can apply it by reading the new name.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G103-04",
+  "bylaw": "2013/16/277",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/16/277",
+   "title": "Pravilnik o ustroju i vođenju Registra ugovora o javno-privatnom partnerstvu",
+   "id": "2013/16/277#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 4, rečenica 2",
+   "bylaw_quote": "Danom početka primjene ugovora o JPP-u smatra se dan sklapanja financijskog sporazuma.",
+   "law_provision": "Zakon o javno-privatnom partnerstvu, čl. 16 st. 2 and čl. 16 st. 5 (NN 78/12)",
+   "law_quote": "u roku od 30 dana od dana početka primjene ugovora o JPP-u, odnosno od dana nastanka promjene.",
+   "explanation": "The 30-day deadline in čl. 16 st. 2 runs from 'dan početka primjene ugovora', a notion the Zakon leaves to the contract. The Pravilnik, issued only for 'ustroj i vođenje Registra' (čl. 16 st. 5), fixes by itself the event that starts a statutory, misdemeanour-sanctioned deadline (čl. 33 st. 1 t. 1: fine of 50,000 to 1,000,000 kuna) as the signing of the financial agreement, regardless of what the parties agreed. A public partner whose contract starts to apply on another date (e.g. contract start date set in the contract) may be fined for lateness measured from a date the law does not name.",
+   "defence": "It is an interpretation of an undefined term serving the registry's practice, and a financing agreement is a natural start of application for project-financed JPP; no one is prejudiced where the contract says the same.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G103-05",
+  "bylaw": "2013/16/277",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/16/277",
+   "title": "Pravilnik o ustroju i vođenju Registra ugovora o javno-privatnom partnerstvu",
+   "id": "2013/16/277#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2 and čl. 6 st. 3",
+   "bylaw_quote": "Javni partner dužan je u roku 8 dana od primitka obavijesti iz stavka 2. ovog članka dostaviti novu prijavu.",
+   "law_provision": "Zakon o javno-privatnom partnerstvu, čl. 16 st. 5 (NN 78/12)",
+   "law_quote": "Ministar nadležan za gospodarstvo donosi pravilnik o ustroju i vođenju Registra ugovora o javno-privatnom partnerstvu.",
+   "explanation": "The authorisation covers the organisation and keeping of the Registar. The Pravilnik also imposes new duties on the public partner that the Zakon does not contain: filing seven prescribed forms with every contract (čl. 4 st. 2), a certified-copy duty with stamp (čl. 4 st. 4-5, čl. 5 st. 2) and an 8-day deadline to refile after an Agency notice (čl. 6 st. 3). Čl. 16 st. 2 requires only delivery of two copies of the contract and its changes within 30 days. Ustav čl. 16 allows limits on rights only by law, and the Zakon's misdemeanour provision (čl. 33) attaches to late delivery of the copies, so the added duties risk a de facto widening of the sanction. I searched the whole Zakon for forms or 'obrazac' and found no basis.",
+   "defence": "Registry forms and a time to correct them are the normal procedural content of 'vođenje Registra'; čl. 16 itself speaks of 'upisuju se u Registar', so the minister may regulate how data are entered; no sanction is attached to the 8-day deadline itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
