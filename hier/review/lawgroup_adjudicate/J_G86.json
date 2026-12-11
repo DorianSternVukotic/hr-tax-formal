@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G86-00",
+  "bylaw": "2023/74/1210",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/74/1210",
+   "title": "Pravilnik o opsegu i sadržaju podataka te načinu vođenja e-Kartona",
+   "id": "2023/74/1210#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16. st. 3.",
+   "bylaw_quote": "Zdravstveni radnici koji sudjeluju u postupku ocjene zdravstvene i radne sposobnosti pacijenta po posebnim propisima imaju uvid u podatke i dokumentaciju e-Kartona pacijenta putem CEZIH-a.",
+   "law_provision": "Zakon o podacima i informacijama u zdravstvu, čl. 22. st. 2. (NN 14/19)",
+   "law_quote": "e-Kartonu imaju pristup samo ovlašteni zdravstveni radnici koji sudjeluju u liječenju, zdravstvenoj njezi i skrbi za pacijenta te one ovlaštene osobe kojima je pacijent dao izričitu privolu.",
+   "explanation": "Čl. 22. st. 2. Zakona closes the circle of persons with access to the e-Karton ('samo'): health workers taking part in the patient's treatment, nursing or care, and other persons only on the patient's explicit consent. Čl. 16. st. 3. Pravilnika adds a third group, health workers who assess the patient's health and work capacity (expert assessment for disability, fitness for work, and the like), who do not treat the patient and need no consent. That widens access to special-category data beyond the statutory list, a limit on the right to confidentiality of personal data (Ustav čl. 37, čl. 16: only by law). I searched the whole Zakon (čl. 22, 27-32) and found no other access ground; čl. 30. st. 1. speaks of users with access 'u skladu s odredbama ovoga Zakona i drugih propisa', which does not enlarge čl. 22. st. 2. for the e-Karton.",
+   "defence": "'Po posebnim propisima' ties the access to other laws (e.g. disability, pension or occupational-health rules) that may themselves authorise assessment bodies to see health data; such assessment may be seen as part of 'skrb' for the patient; and the patient usually applies for the assessment, so consent may be implied. Also čl. 30. st. 1. Zakona allows users with access under 'drugih propisa'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G86-03",
+  "bylaw": "2024/117/1933",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/117/1933",
+   "title": "Pravilnik o procesnim, tehničkim, organizacijskim i semantičkim standardima obrade podataka za stručna i poslovna područja u zdravstvu",
+   "id": "2024/117/1933#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5.-9. i čl. 11.",
+   "bylaw_quote": "Procesni, tehnički, organizacijski i semantički standardi obrade podataka za stručna i poslovna područja u zdravstvu objavljuju se u Katalogu informacijskih standarda u zdravstvu (dalje u tekstu: Katalog), sukladno zakonu kojim se uređuju podaci i informacije u zdravstvu.",
+   "law_provision": "Zakon o podacima i informacijama u zdravstvu, čl. 17. st. 2. (NN 14/19)",
+   "law_quote": "Standarde iz stavka 1. ovoga članka pravilnikom propisuje ministar nadležan za zdravstvo na prijedlog nadležnih tijela iz stavka 1. ovoga članka.",
+   "explanation": "Čl. 17. st. 2. Zakona tells the minister to prescribe the standards themselves by pravilnik. The Pravilnik only lists the kinds of standards (čl. 5.-8. 'obuhvaćaju ...') and leaves the content to the Katalog, which čl. 9. and čl. 11. say will be published in the Katalog (a website document, Zakon čl. 24. st. 3.) within 12 months. Under čl. 24. st. 4. Zakona these Katalog standards bind providers, and failure to apply them is a prekršaj under čl. 35. st. 1. al. 4. So binding rules with sanctions sit in a document that is not published in Narodne novine, contrary to Ustav čl. 90. st. 1.-2. and the legality of sanctions (čl. 31.), and the delegation of čl. 17. st. 2. is not carried out. I searched the Zakon: čl. 24. itself provides for the Katalog, which is the strongest reply.",
+   "defence": "The Zakon itself creates the Katalog (čl. 24.), orders its publication on the websites of the Ministry and HZJZ and makes its standards binding (čl. 24. st. 4.); the Pravilnik only follows that scheme, and the technical standards (HL7, ISO and the like) are published in their own catalogues.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G86-04",
+  "bylaw": "2024/117/1933",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/117/1933",
+   "title": "Pravilnik o procesnim, tehničkim, organizacijskim i semantičkim standardima obrade podataka za stručna i poslovna područja u zdravstvu",
+   "id": "2024/117/1933#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 3.",
+   "bylaw_quote": "Pojedini standard u Katalogu označava se jednom od sljedećih oznaka: nacrt, preporuka, djelomična obveza primjene ili potpuna obveza primjene.",
+   "law_provision": "Zakon o podacima i informacijama u zdravstvu, čl. 24. st. 4. (NN 14/19)",
+   "law_quote": "Standarde objavljene u Katalogu informacijskih standarda u zdravstvu Republike Hrvatske u okvirima svoje redovite djelatnosti obvezno primjenjuju i odgovorni su za njihovu primjenu:",
+   "explanation": "Čl. 24. st. 4. Zakona makes every standard published in the Katalog binding on the listed bodies, and čl. 35. st. 1. al. 4. fines non-application. Čl. 9. st. 3. Pravilnika creates grades (draft, recommendation, partial obligation) that the Zakon does not know, so some published standards are not binding and the extent of a 'partial' obligation is not defined anywhere. This narrows the Zakon's rule by bylaw and leaves it unclear what is punishable under čl. 35., which a pravilnik cannot decide.",
+   "defence": "A 'nacrt' or 'preporuka' is arguably not yet a published 'standard' in the sense of čl. 24. st. 4., and the grading favours the regulated persons, so no one is harmed; the minister may specify how obligation applies.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G86-06",
+  "bylaw": "2024/150/2465",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/150/2465",
+   "title": "Pravilnik o načinu obrade zdravstvenih i drugih osobnih podataka u zdravstvenim nacionalnim i institucionalnim informacijskim sustavima u zdravstvu, načinu čuvanja i zaštite zdravstvenih podataka i izrade zdravstvenih pokazatelja, standardiziranim obrascima te registrima i evidencijama u zdravstvu",
+   "id": "2024/150/2465#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1. st. 1., čl. 16.-21., čl. 3.",
+   "bylaw_quote": "sadržaj, popis i opis zdravstvenih registara i evidencija u području zdravstva koje služe za zdravstvena statistička istraživanja",
+   "law_provision": "Zakon o podacima i informacijama u zdravstvu, čl. 19. st. 3. i čl. 29. st. 3. (NN 14/19)",
+   "law_quote": "sadržaj, popis i opis zdravstvenih registara i evidencija u području zdravstva koje služe za zdravstvena statistička istraživanja",
+   "explanation": "Čl. 19. st. 3. orders the minister to prescribe the content ('sadržaj'), list and description of the registers and records, the manner of storing and protecting health data and of producing health indicators; čl. 29. st. 3. says production of public-health indicators is set by this very pravilnik. Čl. 1. of the Pravilnik repeats the whole list as its subject, but čl. 16.-21. give only names of registers and records; they contain no content (data items), no description, no purpose or data controller duties, no retention periods (the Zakon fixes some only in čl. 28. st. 4. and čl. 29. st. 4.), and nothing at all on how indicators are produced (čl. 3. names only purposes). The four older pravilnici that provided this content are repealed by čl. 24. So the mandatory content is missing. I checked the Zakon for another instrument (čl. 24. Katalog) that could carry it; the Katalog covers 'opseg, sadržaj' of data, but čl. 19. st. 3. puts it in the pravilnik.",
+   "defence": "The Katalog (čl. 24. st. 2.: 'opseg, sadržaj, način obrade i čuvanja podataka', 'popis i definicije nacionalnih zdravstvenih pokazatelja') may carry the details, and each register's own law or pravilnik (Zakon o lijekovima, Zakon o krvi) defines its content.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G86-07",
+  "bylaw": "2024/150/2465",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/150/2465",
+   "title": "Pravilnik o načinu obrade zdravstvenih i drugih osobnih podataka u zdravstvenim nacionalnim i institucionalnim informacijskim sustavima u zdravstvu, načinu čuvanja i zaštite zdravstvenih podataka i izrade zdravstvenih pokazatelja, standardiziranim obrascima te registrima i evidencijama u zdravstvu",
+   "id": "2024/150/2465#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22. st. 1.",
+   "bylaw_quote": "Svi korisnici usluga CEZIH-a, NAJS-a i drugih zdravstvenih nacionalnih i institucionalnih informacijskih sustava obvezni su u roku od šest mjeseci od dana stupanja na snagu ovoga Pravilnika uskladiti propisane standardizirane obrasce koje koriste u okviru poslovnih procesa evidencije aktivnosti obrade osobnih podataka i objaviti ih u elektroničkom obliku na svojim mrežnim stranicama.",
+   "law_provision": "Zakon o podacima i informacijama u zdravstvu, čl. 19. st. 3. i čl. 44. (NN 14/19)",
+   "law_quote": "standardizirane obrasce za prikupljanje i obradu zdravstvenih podataka",
+   "explanation": "Čl. 19. st. 3. authorises standardised forms 'za prikupljanje i obradu zdravstvenih podataka'. Čl. 22. st. 1. instead imposes on all users of CEZIH, NAJS and other systems (providers, controllers, processors) a new duty with a deadline: to align their forms for 'evidencija aktivnosti obrade osobnih podataka' (GDPR čl. 30. records) and to publish them on their own websites. Neither the Zakon nor the GDPR requires publication of records of processing (čl. 30. GDPR: made available to the supervisory authority on request), and čl. 44. Zakona sets its own alignment duty with a different, six-months rule counted from the pravilnici of čl. 17., 19., 21. and 22. A duty imposed on citizens and legal persons without a legal basis is a limit by bylaw (Ustav čl. 16.). I searched čl. 30.-32. and 44. Zakona and found no publication duty.",
+   "defence": "Forms for records of processing are 'standardizirani obrasci ... za obradu', and čl. 19. st. 3. also covers the manner of processing and protection; publishing the forms (not the records) is a technical, low-burden implementation of the delegation.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G86-08",
+  "bylaw": "2024/150/2465",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/150/2465",
+   "title": "Pravilnik o načinu obrade zdravstvenih i drugih osobnih podataka u zdravstvenim nacionalnim i institucionalnim informacijskim sustavima u zdravstvu, načinu čuvanja i zaštite zdravstvenih podataka i izrade zdravstvenih pokazatelja, standardiziranim obrascima te registrima i evidencijama u zdravstvu",
+   "id": "2024/150/2465#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 15.",
+   "bylaw_quote": "Propisani standardizirani obrasci za prikupljanje i obradu zdravstvenih podataka u elektroničkom obliku i upute za njihovo popunjavanje i dostavu objavljuju se na mrežnim stranicama nadležnih tijela koja vode registre i evidencije u području zdravstva:",
+   "law_provision": "Zakon o podacima i informacijama u zdravstvu, čl. 19. st. 3. (NN 14/19)",
+   "law_quote": "standardizirane obrasce za prikupljanje i obradu zdravstvenih podataka",
+   "explanation": "Čl. 19. st. 3. makes the minister prescribe the standardised forms by pravilnik. Čl. 15. calls the forms 'propisani' but the Pravilnik does not contain or annex any form; it hands them to the websites of six bodies (Ministry, HZJZ, HZZO, HZHM, HZTM, HALMED), where each body may publish and change them. Only the Iskaznica has an annex (čl. 12. st. 3.). Binding forms that are valid only because a website says so are not published in Narodne novine (Ustav čl. 90. st. 1.-2.) and are not prescribed by the minister as the Zakon requires; and users who file them are bound by them (čl. 22.).",
+   "defence": "Forms are technical, change often and are attached to the electronic systems; many sector laws let the register keeper publish forms; Ustav čl. 90. st. 2. only requires accessible publication 'u skladu sa zakonom', which the Zakon's Katalog scheme (čl. 24. st. 3.) provides.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
