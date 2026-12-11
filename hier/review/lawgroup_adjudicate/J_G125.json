@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G125-00",
+  "bylaw": "2019/62/1219",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/62/1219",
+   "title": "Pravilnik o Upisniku poljoprivrednika",
+   "id": "2019/62/1219#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 4. st. 3. (also čl. 5. st. 3.)",
+   "bylaw_quote": "Elektronički popunjen i ispisan zahtjev za upis poljoprivrednik vlastoručno potpisuje i dostavlja neposredno ili poštom podružnici Agencije za plaćanja.",
+   "law_provision": "ZUP (NN 47/09), čl. 41. st. 1.",
+   "law_quote": "a može takav zahtjev poslati poštom ili dostaviti elektroničkim putem",
+   "explanation": "Čl. 3 st. 1 of the Pravilnik (as published) makes upis, brisanje and promjena an upravni postupak, so ZUP applies. ZUP čl. 41 st. 1 lets the party send the zahtjev by post or deliver it electronically, and čl. 75 st. 1 lets parties communicate in electronic form. The bylaw forces every applicant to print the AGRONET form, sign it by hand and deliver it on paper (čl. 4 st. 3; čl. 5 st. 3 for changes, which must be reported within 15 days), so electronic submission alone is never enough. A bylaw cannot take away an option ZUP gives (ZUP čl. 12 st. 1: only a 'zakon' may derogate). Zakon o poljoprivredi čl. 12 describes AGRONET as used for 'elektroničko popunjavanje i/ili podnošenje zahtjeva', which points the same way. Searched: čl. 118-120 and 12 of the law for a basis requiring paper; none found.",
+   "defence": "ZUP čl. 75 st. 2 treats an electronic submission as signed only with an electronic signature under the law, and AGRONET login may not be one; ZUP čl. 75 only says parties 'mogu' communicate electronically, so the body may prescribe the channel; the Zakon čl. 118 st. 10 authorises 'način vođenja' of the Upisnik.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G125-01",
+  "bylaw": "2019/62/1219",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/62/1219",
+   "title": "Pravilnik o Upisniku poljoprivrednika",
+   "id": "2019/62/1219#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14. st. 3. (st. 4. after NN 80/23)",
+   "bylaw_quote": "može koristiti i Ministarstvo i institucije kojima je povjereno obavljanje poslova iz nadležnosti Ministarstva za svoje poslovne potrebe, bez traženja prethodne posebne privole",
+   "law_provision": "Zakon o poljoprivredi, čl. 118.a st. 4. (added by NN 52/21)",
+   "law_quote": "Podaci iz Upisnika poljoprivrednika obrađuju se i javno objavljuju u svrhu kontrole mjera poljoprivredne politike, praćenja stanja poljoprivrede i planiranja poljoprivredne politike",
+   "explanation": "The bylaw says that data collected on entry in any register of the Ministry or its delegated institutions may be used by the Ministry 'za svoje poslovne potrebe' without consent, and describes this as 'U skladu sa Zakonom'. The law contains no rule on use without consent (no occurrence of 'privola' or 'poslovne potrebe' in the whole text) and čl. 118.a st. 4 lists purposes for Upisnik data: control of measures, monitoring and planning of policy, local strategies, projects of public interest and tourism promotion. Ustav čl. 37: without consent personal data may be used 'samo uz uvjete određene zakonom' and use contrary to the stated purpose is forbidden. A bylaw cannot widen the lawful purposes to an open 'business needs' clause. Searched the whole law (čl. 117, 118, 118.a, 137) for a consent exemption.",
+   "defence": "Čl. 137 st. 2-3 describe the information system as the central place for collecting and exchanging data for implementing agricultural policy, and čl. 118 st. 8 obliges the Upisnik to exchange data with all public bodies; the 'poslovne potrebe' of the Ministry are its statutory tasks, and GDPR art. 6(1)(e) needs no consent.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G125-02",
+  "bylaw": "2019/62/1219",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/62/1219",
+   "title": "Pravilnik o Upisniku poljoprivrednika",
+   "id": "2019/62/1219#3",
+   "category": "retroactive",
+   "bylaw_provision": "čl. 4. st. 9.",
+   "bylaw_quote": "u slučaju donošenja rješenja o ispisu na temelju zahtjeva poljoprivrednika datum ispisa iz Upisnika jest datum podnošenja zahtjeva",
+   "law_provision": "Ustav RH, čl. 90. st. 4.",
+   "law_quote": "Zakoni i drugi propisi državnih tijela i tijela koja imaju javne ovlasti ne mogu imati povratno djelovanje.",
+   "explanation": "Čl. 4 st. 8 makes the date of a registration or change the date of the rješenje, but st. 9 deems an ispis (deregistration) effective on the date the request was filed, i.e. before the rješenje that creates it. The legal effect of the decision (end of status as farmer in the Upisnik, with consequences for support eligibility, the obligation to return payments received after the request, and Iskaznica validity) is thereby backdated by a bylaw. Ustav čl. 90 st. 4 makes the ban on retroactivity absolute for bylaws and the law (čl. 118-120) contains no backdating rule.",
+   "defence": "The rule only fixes the date of a decision granting the party's own request, usually in the party's favour; it is part of 'način vođenja' of the Upisnik under čl. 118 st. 10; and administrative decisions on request often take effect from the request.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G125-07",
+  "bylaw": "2023/140/1908",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/140/1908",
+   "title": "Pravilnik o provedbi mjera Programa potpore uzgojnim udruženjima za provođenje genomskog vrednovanja kao nadogradnje genetskog vrednovanja grla za razdoblje od 2024. do 2026. godine",
+   "id": "2023/140/1908#8",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12. st. 4.-5.",
+   "bylaw_quote": "Povrat sredstava korisnik je dužan izvršiti u roku od 15 dana od dana traženje Ministarstva.",
+   "law_provision": "Zakon o poljoprivredi, čl. 144. st. 5.",
+   "law_quote": "Korisnik je dužan uplatiti sredstva utvrđena odlukom o povratu sredstava na račun Agencije za plaćanja u roku od 30 dana od dana njezine dostave korisniku.",
+   "explanation": "Čl. 144 of the law is the general repayment rule for 'neopravdano provedena plaćanja' and covers payments made contrary to 'propisa donesenih na temelju ovoga Zakona'; it gives the beneficiary 30 days from delivery of a decision on repayment (st. 5), with a right of appeal (st. 7) and instalments (čl. 146). The bylaw replaces this with a 15-day period after a mere 'traženje' of the Ministry (no decision, no appeal) and adds statutory default interest after 15 days (st. 5). Čl. 145 st. 2 gives interest only after the deadline set by the odluka o povratu. Searched: čl. 39-41 and 144-146 for a different rule for Programs of state aid paid by the Ministry; found none.",
+   "defence": "The Program is paid by the Ministry under a contract (čl. 7 st. 5), not by the Agency; čl. 144 concerns Agency decisions, so repayment follows the contract and the general law on obligations (default interest applies by law anyway).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G125-11",
+  "bylaw": "2025/40/548",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/40/548",
+   "title": "Pravilnik o provedbi Programa potpore za obnovu narušenog proizvodnog potencijala na području zone ograničenja III zbog pojave afričke svinjske kuge",
+   "id": "2025/40/548#12",
+   "category": "procedure",
+   "bylaw_provision": "čl. 11. st. 1.-2.",
+   "bylaw_quote": "Podnositelj je dužan dostaviti traženo u roku od osam dana od dana objave Poziva za dostavu dopune na mrežnim stranicama Agencije za plaćanja.",
+   "law_provision": "ZUP (NN 47/09), čl. 95. st. 3.",
+   "law_quote": "Dostava se smatra obavljenom istekom osmoga dana od dana javne objave.",
+   "explanation": "Requests to complete an application are delivered by publishing a list of applicants and their deficiencies on the Agency's website, and the eight-day deadline to complete runs from the publication. Under ZUP čl. 95 st. 3 delivery by public notice is complete only at the end of the eighth day after publication, so the applicant's period to comply would expire when delivery is first deemed made; ZUP čl. 47 st. 3 requires a 'zaključak' calling the party to produce evidence 'u primjerenom roku'. Čl. 10 st. 10 and 13 treat the procedure as ZUP-governed (rješenje o odbacivanju on ZUP čl. 41, žalba). The list also publishes each applicant's deficiencies (personal data of sole traders and farmers).",
+   "defence": "ZUP čl. 95 st. 1 allows public notice 'kad je to propisano', and a pravilnik prescribes it; the eight-day period for compliance is simply counted from publication, which is a rule of the bylaw, not delivery under ZUP.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G125-12",
+  "bylaw": "2025/40/548",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/40/548",
+   "title": "Pravilnik o provedbi Programa potpore za obnovu narušenog proizvodnog potencijala na području zone ograničenja III zbog pojave afričke svinjske kuge",
+   "id": "2025/40/548#13",
+   "category": "procedure",
+   "bylaw_provision": "čl. 9. st. 4. t. a)",
+   "bylaw_quote": "preslik rješenja o dozvoli dopreme svinja (repopulaciji) na registrirani objekt za koji/koje je podnio Zahtjev izdanog od strane Državnog inspektorata Republike Hrvatske",
+   "law_provision": "ZUP (NN 47/09), čl. 47. st. 2.",
+   "law_quote": "Službena osoba pribavit će po službenoj dužnosti podatke o činjenicama o kojima službenu evidenciju vodi javnopravno tijelo kod kojeg se vodi postupak, odnosno drugo javnopravno tijelo ili sud.",
+   "explanation": "The applicant must upload a copy of the Državni inspektorat's rješenje on repopulation, although čl. 5 c) makes that rješenje a condition of eligibility and čl. 10 st. 1 has the Ministry itself deliver eligibility data to the Agency. Čl. 10 st. 2-3 and 10 then reject or dismiss the whole application if the paper step (st. 2, 6: signed and stamped originals by post) is not done. ZUP čl. 47 st. 2 obliges the body to obtain facts from another public body's records ex officio. Combined with the postal-original requirement (čl. 9 st. 2 and 6) this removes the right to an electronic-only filing that ZUP čl. 41 st. 1 gives.",
+   "defence": "The rješenje is the party's own document and proof is the party's duty (ZUP čl. 47 st. 3); AGRONET filing plus paper originals is a legitimate form requirement under 'način i rokovi podnošenja'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G125-19",
+  "bylaw": "2026/136/1682",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/136/1682",
+   "title": "Pravilnik o provedbi Programa potpore za poljoprivredne sektore pogođene nepovoljnim klimatskim prilikama i prirodnim nepogodama u 2025. godini",
+   "id": "2026/136/1682#20",
+   "category": "web_only",
+   "bylaw_provision": "čl. 6. st. 6.",
+   "bylaw_quote": "Javnim pozivom iz stavka 5. ovoga članka određuje se: način, uvjeti i rok podnošenja zahtjeva, dokumentacija koju korisnik mora priložiti, administrativna kontrola zaprimljenih zahtjeva, odobrenje i isplata financijskih sredstava i povrat zaprimljenih sredstava te lista prihvatljivih korisnika.",
+   "law_provision": "Zakon o poljoprivredi, čl. 39. st. 5.",
+   "law_quote": "Provedbu mjera iz Programa državnih potpora ministar propisuje pravilnikom.",
+   "explanation": "The conditions of applying, the documents to be submitted and the terms of repayment are left to a Javni poziv that the Agency publishes on its own website (čl. 6 st. 5). Čl. 39 st. 5 gives the power to regulate implementation to the minister by pravilnik; here the minister hands the 'uvjeti' and 'povrat' to the Agency's call, which is not published in Narodne novine (Ustav čl. 90 st. 1-2). Searched čl. 8a st. 4, 15 and 41 of the law: the Agency may publish calls and čl. 15 st. 2 lets a pravilnik determine delivery, but I found no authorisation to set conditions by call in a national Program.",
+   "defence": "Čl. 41 st. 1 of the law lets the Agency 'objavljuje javne natječaje i pozive' and čl. 8a st. 4 recognises calls as the route to grants; the call is an individual invitation under the Program, not a general rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G125-06",
+  "bylaw": "2021/9/176",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2021/9/176",
+   "title": "Pravilnik o provedbi Programa pomoći u izravnoj prodaji poljoprivrednih proizvoda putem samoposlužnih uređaja u procesu fiskalizacije",
+   "id": "2021/9/176#7",
+   "category": "none",
+   "bylaw_provision": "čl. 6. st. 1.",
+   "bylaw_quote": "zahtjev za potporu do 31. ožujka 2021. godine",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: one-off 2021 Program; the only application window ended on 31 March 2021 (čl. 6 st. 1), the aid is capped per device and the Pravilnik has no later amendment in data/nn_index.jsonl. Remaining provisions (control, repayment by čl. 144-146 of the law) only run off payments already made. No review on the merits.",
+   "defence": "n/a",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
