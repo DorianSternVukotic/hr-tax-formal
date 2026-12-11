@@ -1,0 +1,44 @@
+[
+ {
+  "key": "G105-00",
+  "bylaw": "2019/50/962",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "web_only",
+  "bylaw_provision": "čl. 4 st. 3-4, čl. 6 st. 11-12 (prije NN 86/21: st. 10-11) i čl. 8 st. 2",
+  "bylaw_quote": "U svrhu ispunjenja dužnosti iz stavka 1. ovog članka javnopravno tijelo dužno je povezati se sa sustavom e-Pristojbe, u skladu s pretpostavkama utvrđenima odlukom iz članka 4. stavka 4. ove Uredbe.",
+  "law_provision": "Zakon o sustavu državne uprave čl. 37 st. 1 i čl. 38 st. 1 (2019/66/1290); Zakon o upravnim pristojbama čl. 14 st. 3 (2016/115/2521)",
+  "law_quote": "Provedbene propise donose čelnici tijela državne uprave kada su na to izrijekom zakonom ovlašteni, u granicama dane ovlasti.",
+  "reason": "ZUP čl. 14 st. 3 lets the Uredba itself (the 'propis iz stavka 1.') regulate how e-Pristojbe works; it does not let the Vlada pass that power to the head of the digital-society body. The Uredba (čl. 4 st. 4, čl. 6 st. 12 as amended by NN 86/21) does so: the head sets by odluka the technical and other prerequisites for connecting, the master-data structure and its source, published only on the body's website (čl. 4 st. 3, čl. 6 st. 11), and čl. 8 st. 2 makes compliance a legal duty of every javnopravno tijelo, including local units and legal persons with public powers. Under ZSDU čl. 37 st. 1 and čl. 38 st. 1 a head may issue binding implementing rules only on express statutory authorisation and must publish them in NN (Ustav čl. 90 st. 1). Refutation tried: the 2017 Uredba on DII standards (2017/60/1362 čl. 14) uses the same website model for SSI connection standards, but that is also a Vlada sub-delegation, and the ZDII (2014 čl. 4 st. 2; 2025 čl. 10) gives standard-setting to the Vlada by uredba, not to the head; the content is technical and addressed to public bodies, not citizens, and fees themselves come from the published Tarifa, hence medium, not high. No NN publication of the odluke appears in the index; whether they exist is a fact outside the texts but does not change the defect in the Uredba's design.",
+  "one_line": "The e-Pristojbe decree lets a ministry-level head set binding connection rules for all fee-collecting public bodies by a decision posted only on a website, although no law gives that head such power and binding rules must appear in the Official Gazette."
+ },
+ {
+  "key": "G105-01",
+  "bylaw": "2019/50/962",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 st. 1 u vezi s čl. 1 st. 2 i čl. 2 t. 4",
+  "bylaw_quote": "Javnopravna tijela dužna su pristojbenom obvezniku omogućiti plaćanje pristojbe i/ili naknade putem sustava e-Pristojbe.",
+  "law_provision": "Zakon o upravnim pristojbama čl. 1 st. 1, čl. 9 st. 2 t. 4, čl. 13 st. 3, čl. 14 st. 3 (2016/115/2521; NN 114/22 does not touch these)",
+  "law_quote": "Način rada sustava e-Pristojbe, način plaćanja kroz sustav e-Pristojbe i početak primjene sustava e-Pristojbe propisuju se propisom iz stavka 1. ovoga članka.",
+  "reason": "Confirmed only for 'naknade'. For upravne pristojbe the duty is refuted: ZUP čl. 13 st. 3 gives the payer the statutory option to pay through e-Pristojbe before every body in ZUP čl. 1 st. 1 (including local units and legal persons with public powers), so the bodies' duty to accept that channel follows from the law, and the start date (čl. 14) and 'način rada' are within čl. 14 st. 3. Naknade, however, are by the Uredba's own definition (čl. 2 t. 4) amounts 'različit od pristojbe' due under special regulations, which ZUP leaves outside its scope (čl. 9 st. 2 t. 4); yet čl. 1 st. 2 and čl. 8 st. 1 oblige all javnopravna tijela, unconditionally, to enable payment of naknade through e-Pristojbe, while čl. 1 st. 3 for 'other' charges at least requires 'ako je tako propisano'. A uredba issued under ZUP čl. 14 st. 3 (and Zakon o Vladi čl. 30 st. 1, which gives no substantive power) cannot impose that duty on bodies outside the state administration for revenues governed by other laws. Medium: it binds public bodies in their public function and gives payers an extra option; no right of a private person is limited.",
+  "one_line": "The fees law lets the government organise e-payment of administrative fees, but the decree also forces all public bodies, including municipalities, to accept other charges set by separate laws through the same system, which the fees law does not cover."
+ },
+ {
+  "key": "G105-05",
+  "bylaw": "2025/8/57",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 t. 1 i t. 10, čl. 5 t. 2 i t. 6",
+  "bylaw_quote": "promiče trostrani i dvostrani socijalni dijalog i socijalno partnerstvo na svim razinama (nacionalnoj, lokalnoj i područnoj (regionalnoj), sektorskoj, granskoj i razini poduzeća)",
+  "law_provision": "Zakon o Vladi čl. 21.c st. 2 i 6 (dodan 2024/78/1331 čl. 3) i čl. 5 st. 1 Zakona o izmjenama (2024/78/1331)",
+  "law_quote": "Danom stupanja na snagu ovoga Zakona Ured za socijalno partnerstvo preuzima poslove iz djelokruga Ministarstva rada, mirovinskoga sustava, obitelji i socijalne politike, Službe za socijalno partnerstvo",
+  "reason": "The Uredba is in force (no repeal or replacement in the index). Čl. 21.c st. 2 describes the Ured as a national-level body creating conditions for social dialogue 'na nacionalnoj razini', but the same amending act (čl. 5 st. 1) transfers to it the whole djelokrug of the Ministry's social-partnership unit, which (2020/97/1822 čl. 147) already covered tripartite dialogue 'od lokalne do nacionalne razine', support to local economic-social councils and sector councils. The contested tasks are promotion, advice, coordination and reporting on request; they confer no powers over local units, social partners or companies and impose no duties or limits on anyone, so they are a reasonable reading of 'stvaranje uvjeta za unaprjeđenje' dialogue by a national body. At most a drafting looseness, with no effect on how any rule is applied.",
+  "one_line": "The social-partnership office's tasks of promoting dialogue at local and sector level were handed to it by the same law that created it, and they bind no one, so there is no legal defect."
+ }
+]
