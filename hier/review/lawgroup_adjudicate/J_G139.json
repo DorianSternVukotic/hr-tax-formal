@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G139-00",
+  "bylaw": "2019/16/347",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/16/347",
+   "title": "Pravilnik o naknadi štete ulagateljima i/ili AIF-u",
+   "id": "2019/16/347#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 2 t. 1",
+   "bylaw_quote": "prekoračenje ograničenja ulaganja iznosi više od 10% od ukupno dozvoljenog ulaganja propisanog u skladu s člankom 217. stavak 1. Zakona",
+   "law_provision": "Zakon o AIF-ovima, čl. 217 st. 6 (NN 21/18); čl. 94 st. 5 i 7 (NN 21/18, 110/21)",
+   "law_quote": "UAIF je dužan AIF-u i/ili ulagateljima nadoknaditi tako nastalu štetu.",
+   "explanation": "The compensation procedure for a breach of investment limits caused by the UAIF's own transaction starts only if the breach exceeds 10% of the permitted investment and a loss arose (also t. 2). Čl. 217 st. 6 of the Law makes the UAIF liable for any damage caused by such a transaction, with no percentage threshold, and čl. 94 st. 5 requires the compensation procedure to cover that case. The Law lets Hanfa fix a minimum size only for a wrong price calculation (čl. 94 st. 7 t. 1) and 'bagatelne granice' for the cost of measures (t. 2); a 10% de minimis on the breach itself is not named. Searched the whole Law (čl. 94, 217, 165) and found no other basis for a threshold. The effect is that smaller breaches never enter the plan/notice/audit procedure.",
+   "defence": "Čl. 94 st. 7 t. 1-2 authorise thresholds and 'bagatelne granice' for the compensation procedure, and the civil claim under čl. 217 st. 6 survives untouched; the bylaw only defines when the formal procedure is run.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-01",
+  "bylaw": "2019/16/347",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/16/347",
+   "title": "Pravilnik o naknadi štete ulagateljima i/ili AIF-u",
+   "id": "2019/16/347#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 21 st. 2",
+   "bylaw_quote": "U slučajevima iz stavka 1. ovoga članka nije potrebno provoditi reviziju provedenih postupaka naknade štete u okviru revizije godišnjih izvještaja AIF-a.",
+   "law_provision": "Zakon o AIF-ovima, čl. 94 st. 6 (NN 21/18)",
+   "law_quote": "Postupke naknade štete iz stavka 5. ovoga članka mora revidirati revizor u okviru revizije godišnjih izvještaja AIF-a.",
+   "explanation": "Čl. 94 st. 6 says the auditor must review the compensation procedures, without exception. Čl. 21 st. 2 of the bylaw exempts all procedures below the amounts in st. 1 (10,000 / 15,000 / 27,000 EUR in total) from audit. Čl. 94 st. 7 t. 6 authorises only the 'sadržaj i opseg revizije', which can be read as scope but not as a blanket exemption of whole categories from a mandatory audit.",
+   "defence": "Čl. 94 st. 7 t. 2 and 6 allow bagatelle limits and the scope of the audit to be set by bylaw; the exemption can be read as a scope limit for immaterial cases.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-05",
+  "bylaw": "2019/20/432",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/20/432",
+   "title": "Pravilnik o statusnim promjenama AIF-ova bez pravne osobnosti te uvjetima za promjenu razlikovnosti i oblika AIF-a",
+   "id": "2019/20/432#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 15",
+   "bylaw_quote": "provedeno pripajanje nije moguće oglasiti ništetnim, niti je moguće osporavati pravne radnje izvršene radi provedbe pripajanja",
+   "law_provision": "Zakon o AIF-ovima, čl. 220 st. 5-6 (NN 21/18)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje posebna pravila za provođenje statusnih promjena AIF-ova.",
+   "explanation": "Čl. 15 bars any later challenge of a completed merger of AIF-ovi bez pravne osobnosti and of the acts done to carry it out. That removes a judicial remedy (Ustav čl. 18-19, čl. 16). The Law has no such rule: čl. 220 st. 5 sends only closed AIFs with legal personality to the company-law rules, and I found no provision in the whole Law (searched 'ništ', 'pripaj', 'spajanj') that makes mergers of AIFs without legal personality unchallengeable. Čl. 220 st. 6 authorises 'posebna pravila za provođenje', i.e. procedure, not exclusion of nullity and of the challenge of legal acts.",
+   "defence": "The rule mirrors the company-law consolidation of completed mergers (ZTD, not verified verbatim here) and is a 'posebno pravilo za provođenje'; a merger of funds without legal personality has no register entry to protect, so a statutory-looking finality rule is a reasonable gap-filler.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-06",
+  "bylaw": "2019/20/432",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/20/432",
+   "title": "Pravilnik o statusnim promjenama AIF-ova bez pravne osobnosti te uvjetima za promjenu razlikovnosti i oblika AIF-a",
+   "id": "2019/20/432#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 24 st. 1 i 3 (i čl. 25 st. 1 i 3)",
+   "bylaw_quote": "obavijest iz članka 219. stavka 2. Zakona dostavlja se ulagateljima u pisanom obliku (poštom ili kurirskom dostavom) ili putem elektroničke pošte",
+   "law_provision": "Zakon o AIF-ovima, čl. 96 st. 1-2 (as replaced by NN 13/26, čl. 52)",
+   "law_quote": "UAIF je dužan ulagateljima AIF-a sve informacije i/ili dokumente, koje mu je dužan dostaviti prema ovome Zakonu, dostaviti u elektroničkom obliku, osim ako je drukčije propisano ovim Zakonom.",
+   "explanation": "Since 14 Feb 2026 čl. 96 of the Law makes electronic delivery the rule and paper only on the investor's request (and free of charge). Čl. 24 st. 1 and 3 (and, by reference, čl. 25 st. 1 and 3) still let the UAIF choose post/courier or e-mail for the čl. 219 notices. NN 77/26 brought čl. 8 st. 7, čl. 14 st. 2 into line but left čl. 24 untouched, so the bylaw now offers a paper channel that the Law reserves to investors who ask for it. This is the 'law changed after the bylaw' case.",
+   "defence": "A čl. 219 notice does not necessarily fall under 'informacije koje mu je dužan dostaviti' of čl. 96, and delivery by e-mail is among the options the bylaw allows, so the two can be applied together.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-10",
+  "bylaw": "2019/25/504",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/25/504",
+   "title": "Pravilnik o sadržaju zahtjeva za izdavanje odobrenja za statusne promjene UAIF-a, potrebnoj dokumentaciji i sadržaju dokumentacije koja se prilaže zahtjevu",
+   "id": "2019/25/504#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8",
+   "bylaw_quote": "UAIF preuzimatelj, odnosno novi UAIF, dužno je Hanfi dostaviti rješenje o upisu statusne promjene u sudski registar, u roku od 2 dana od provođenja statusne promjene odnosno upisa u sudski registar.",
+   "law_provision": "Zakon o AIF-ovima, čl. 39 st. 4 (NN 21/18)",
+   "law_quote": "Sadržaj zahtjeva za izdavanje odobrenja Agencije za statusne promjene UAIF-a, potrebnu dokumentaciju koja se prilaže zahtjevu, kao i sadržaj te dokumentacije Agencija detaljnije propisuje pravilnikom.",
+   "explanation": "The only authorisation is for the content of the request and the documents attached to it. Čl. 8 imposes a new duty after the approval and the court-register entry: deliver the registration decision to Hanfa within two days. It is not part of a request for approval (the approval must precede registration under čl. 38), so čl. 39 st. 4 does not cover it. I searched the Law (čl. 38, 39, and the whole text for 'sudski registar' and 'rješenje o upisu') and found no duty to report the entry. The Law's misdemeanour provisions can make a breach of 'pravilnik' duties punishable, so the duty is not toothless.",
+   "defence": "Hanfa needs proof of the entry to complete its records; the duty is a documentation duty closely linked to the approval and čl. 39 st. 4 'potrebna dokumentacija' read broadly covers it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-13",
+  "bylaw": "2019/26/540",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/26/540",
+   "title": "Pravilnik o likvidaciji i produljenju trajanja AIF-a",
+   "id": "2019/26/540#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 13 (i čl. 1)",
+   "bylaw_quote": "Ako pravila AIF-a s privatnom ponudom koji je osnovan na određeno vrijeme predviđaju mogućnost produljenja trajanja AIF-a, onda se tim pravilima moraju urediti uvjeti i način produljenja trajanja tog AIF-a.",
+   "law_provision": "Zakon o AIF-ovima, čl. 229 st. 4 (NN 21/18, 110/21)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje način produljenja trajanja AIF-a osnovanog na određeno vrijeme.",
+   "explanation": "Čl. 229 st. 4 requires Hanfa to regulate the manner of extending a fixed-term AIF, and čl. 1 of the bylaw says it regulates 'uvjeti i način produljenja'. The only substantive provision for private AIFs is čl. 13, which hands the conditions and manner back to the AIF's own rules; čl. 5 refers open public AIFs to the UCITS pravilnik. No deadlines, content of the notice to investors, or procedure (čl. 229 st. 2-3) is specified, so the delegated content is, for private AIFs, missing. Checked the amending acts NN 137/21 and 77/26: neither adds it.",
+   "defence": "Čl. 229 itself already sets the notice and buy-back rules, the pravilnik need only fill gaps, and the AIF's rules are the natural place for private-fund conditions.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-14",
+  "bylaw": "2019/26/540",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/26/540",
+   "title": "Pravilnik o likvidaciji i produljenju trajanja AIF-a",
+   "id": "2019/26/540#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 5-6",
+   "bylaw_quote": "likvidator AIF-a s privatnom ponudom prije završetka postupka likvidacije može u pisanom obliku donijeti odluku o obustavi postupka likvidacije i nastavku poslovanja otvorenog AIF-a s privatnom ponudom",
+   "law_provision": "Zakon o AIF-ovima, čl. 222 st. 2 i čl. 225 st. 1 (NN 21/18)",
+   "law_quote": "Odmah nakon nastupa razloga za početak likvidacije likvidator donosi odluku o likvidaciji AIF-a.",
+   "explanation": "The Law makes liquidation follow automatically once a ground in čl. 222 st. 1 arises and prohibits issue and redemption after the decision (čl. 225 st. 1); it has no way back. The bylaw lets the liquidator (often the UAIF itself) halt the liquidation and resume business of an open private AIF. Čl. 227 authorises only costs, deadlines, reporting and the appointment of liquidators. Searched čl. 222-229 and the Law for a reversal of liquidation; none found. Because a ground such as loss of the UAIF's licence (čl. 222 st. 1 t. 3) can be present, this lets the bylaw override the statutory ground.",
+   "defence": "The rule is limited to cases the AIF's own rules allow and is in the investors' interest; čl. 222 st. 1 t. 5 refers to rules of the AIF as a source of liquidation grounds, which implies they can govern its termination.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-17",
+  "bylaw": "2024/89/1551",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/89/1551",
+   "title": "Pravilnik o utvrđivanju neto vrijednosti imovine AIF-a i cijene udjela AIF-a",
+   "id": "2024/89/1551#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 10 (druga rečenica)",
+   "bylaw_quote": "U slučaju nemogućnosti izrade procjene u navedenom roku UAIF je dužan obustaviti izdavanje i otkup udjela otvorenog AIF-a s javnom ponudom dok se navedena procjena fer vrijednosti ne izradi.",
+   "law_provision": "Zakon o AIF-ovima, čl. 162 st. 1, 3 i 7 (as replaced by NN 13/26, čl. 69)",
+   "law_quote": "UAIF-u je dopušteno koristiti obustavu izdavanja, otkupa i isplate udjela otvorenog AIF-a ili račune za odvajanje nelikvidne imovine samo u iznimnim slučajevima, kada to okolnosti zahtijevaju i kada je to opravdano s obzirom na interese ulagatelja AIF-a.",
+   "explanation": "The bylaw turns suspension of issue and redemption into a duty whenever the UAIF cannot finish a fair-value estimate in time. Čl. 162 makes suspension a discretionary tool, 'može', allowed only in exceptional cases and when justified by investors' interests, and its st. 7 authorises Hanfa to regulate only how requests are handled during a suspension, not when suspension is mandatory. Čl. 153 st. 15 t. a authorises 'kriteriji vezani za primjereno vrednovanje', which does not clearly extend to a rule that stops investors from redeeming. Searched the Law for 'obustav' and found suspension only in čl. 59.a, 79, 162 and the supervisory measures in čl. 255.",
+   "defence": "Without a valuation the UAIF cannot lawfully set a price, so suspension follows from the valuation criteria and čl. 154 (equal treatment); it protects investors and is within 'primjereno vrednovanje'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G139-22",
+  "bylaw": "2026/66/808",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/66/808",
+   "title": "Pravilnik o provođenju tajnog nadzora prema Zakonu o alternativnim investicijskim fondovima",
+   "id": "2026/66/808#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 1 t. 4 i čl. 8 st. 3",
+   "bylaw_quote": "ali taj ugovor ne proizvodi pravne učinke između ugovornih strana",
+   "law_provision": "Zakon o AIF-ovima, čl. 234 st. 4-5, čl. 237 st. 5, čl. 84 st. 1 (NN 21/18, 13/26)",
+   "law_quote": "Agencija će pravilnikom propisati način provođenja tajnog nadzora iz stavka 4. ovoga članka.",
+   "explanation": "Čl. 234 st. 5 authorises Hanfa to regulate how mystery shopping is conducted. The bylaw lets the secret buyer conclude an investment contract with the supervised entity (the Law itself assumes this in čl. 237 st. 5: 'od dana sklapanja ugovora iz članka 84.'), declares that contract without legal effect between the parties and, in čl. 8 st. 3, has Hanfa tell the entity how and when to return the money and dispose of the units. Whether a contract has effects, and the duty to refund, are matters of civil-law and of the Law; čl. 234 st. 4 mentions only contacting and observing the UAIF, its employees or distributors. Searched čl. 84, 234, 237 for the legal effect of such contracts; nothing found. This imposes a duty on the entity with no basis in the Law.",
+   "defence": "The purpose of mystery shopping is evidence, not a real investment, and a statutory supervisory power to conclude a test purchase carries the power to say it has no effect; the 'ugovor iz čl. 84' is mentioned in the Law, and the pravilnik only fills gaps on its handling.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
