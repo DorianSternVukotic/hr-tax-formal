@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G99-08",
+  "bylaw": "2020/2/29",
+  "kind": "single",
+  "a": {
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 5. and st. 6. t. 3.",
+   "bylaw_quote": "Društvo se uvijek smatra »poštanskim sandučićem« iz stavka 4. ovog članka u sljedećim situacijama",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 63. st. 1., 3. and 4. (NN 22/14)",
+   "law_quote": "Izdvajanje ključnih funkcija ili poslova nije moguće ako bi dovelo do:",
+   "explanation": "Čl. 3. st. 5. forbids outsourcing 'do te mjere' that the company is no longer a pension insurer, and st. 6. t. 3. deems it a letterbox 'uvijek' (irrebuttably) when outsourced business 'po svom opsegu značajno premašuju poslove koje obavlja samo Društvo'. The Zakon allows outsourcing 'u cijelosti ili djelomično' (čl. 63. st. 1.), takes the company's size into account (st. 3.) and lists the cases in which outsourcing of key functions is excluded (st. 4.: governance quality, operational risk, supervision, service to pensioners). A volume cap that bars outsourcing even where none of the st. 4. harms occur limits the freedom to run a business (Ustav čl. 49., 16.) by rulebook. I searched čl. 63., 64., 74. and found no letterbox rule; čl. 74. st. 1. t. 8. only authorises 'organizacijske zahtjeve s obzirom na izdvajanje poslova'.",
+   "defence": "Čl. 74. st. 1. t. 8. and čl. 64. st. 5. authorise detailed organisational requirements for outsourcing, and a letterbox ban is the usual way to apply čl. 63. st. 4. t. 1. and 4. and the EU principle that the undertaking stays responsible.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o organizacijskim uvjetima i dokumentaciji za izdvajanje poslova i funkcija mirovinskog osiguravajućeg društva",
+   "bylaw": "2020/2/29",
+   "id": "2020/2/29#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-14",
+  "bylaw": "2024/121/2022",
+  "kind": "single",
+  "a": {
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 3.",
+   "bylaw_quote": "ne smiju se objaviti sve dok Hanfa ne potvrdi Društvu da je korištenje predmetnih informacija dopušteno",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 74. st. 2. and čl. 69. (NN 22/14)",
+   "law_quote": "Agencija će pravilnikom propisati pravila promidžbenih aktivnosti Društva te dodatne podatke i informacije koje mora sadržavati mrežna stranica Društva.",
+   "explanation": "Čl. 3. st. 3. makes the company file any advertisement containing data on financial position, market position or results with Hanfa at least 15 days before use and, where it refers to the calculator, bars publication until Hanfa confirms it is permitted. This is a prior-approval regime for commercial communication with a fixed waiting period. I searched the whole Zakon for promidžb-: čl. 69. sets content standards (clear, true, not misleading) and sanctions breach afterwards (čl. 69. st. 3., misdemeanour provisions), čl. 74. st. 2. authorises 'pravila promidžbenih aktivnosti'; none gives the Agency an approval power over advertising. A restriction on expression and on business without a statutory basis conflicts with Ustav čl. 16. and 38. (censorship is prohibited) and čl. 49.",
+   "defence": "Čl. 74. st. 2. authorises the rules of advertising in general terms, and the clause is a notice-and-clearance rule limited to advertising of financial results to protect pensioners; it is not content censorship by an outside body but supervisory control.",
+   "confidence": "argument",
+   "severity": "high",
+   "title": "Pravilnik o promidžbenim aktivnostima i mrežnoj stranici mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/121/2022",
+   "id": "2024/121/2022#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-15",
+  "bylaw": "2024/121/2022",
+  "kind": "single",
+  "a": {
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 1. t. 11. and st. 3.",
+   "bylaw_quote": "kalkulator za informativni izračun mirovine dostupan svakoj zainteresiranoj osobi putem mrežne stranice Društva",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 70. and čl. 74. st. 2. (NN 22/14)",
+   "law_quote": "dodatne podatke i informacije koje mora sadržavati mrežna stranica Društva",
+   "explanation": "Čl. 74. st. 2. authorises 'dodatne podatke i informacije' that the website must contain. A working calculator open to everyone is a service, not a datum or information, and čl. 6. st. 3. adds a duty to obtain the internal auditor's opinion on it. The Zakon's own calculation rule (čl. 112. st. 11. to 17.) concerns an individual informative calculation on request of a member of a mandatory fund, with guidelines for it. I found no provision requiring a public calculator.",
+   "defence": "The calculator's output is information; čl. 74. st. 2. is broad, and čl. 112. st. 17. shows the legislator expects informative calculations.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o promidžbenim aktivnostima i mrežnoj stranici mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/121/2022",
+   "id": "2024/121/2022#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-16",
+  "bylaw": "2024/121/2022",
+  "kind": "single",
+  "a": {
+   "category": "web_only",
+   "bylaw_provision": "čl. 6. st. 1.",
+   "bylaw_quote": "podataka propisanih važećim Smjernicama za izradu informativnih izračuna mirovina iz obveznog mirovinskog osiguranja individualne kapitalizirane štednje i Smjernicama mirovinskim društvima i mirovinskim osiguravajućim društvima za osnaživanje financijske pismenosti građana Republike Hrvatske",
+   "law_provision": "Ustav, čl. 90. st. 2.",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "The mandatory content of the website is extended by reference to two sets of Hanfa guidelines ('važeće Smjernice'), which are not part of the rulebook and not published in Narodne novine. Čl. 113. st. 17. of the Zakon provides for guidelines only on principles for informative calculations; čl. 4.a concerns guidelines of the European supervisory authorities. For the financial-literacy guidelines I found no basis in the Zakon (čl. 49. st. 4. only requires spending on financial literacy), so the content of a binding duty is set in a document outside the rulebook.",
+   "defence": "Čl. 113. st. 17. expressly provides for Hanfa guidelines on informative calculations; website publication satisfies Ustav čl. 90. st. 2.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o promidžbenim aktivnostima i mrežnoj stranici mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/121/2022",
+   "id": "2024/121/2022#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-17",
+  "bylaw": "2024/121/2022",
+  "kind": "single",
+  "a": {
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 1. t. 16.",
+   "bylaw_quote": "podatke o svim oblicima naknada, bonusa ili nagrada članova uprave Društva za prethodnu godinu, najkasnije do 30. travnja tekuće godine",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 66. st. 5. (NN 22/14)",
+   "law_quote": "ukupni iznos bonusa i nagrada, odijeljenih na iznose koje su primili članovi uprave, nadzornog odbora, prokurist ili pak zaposlenici Društva čiji rad može imati materijalni utjecaj na profil rizičnosti Društva",
+   "explanation": "The Zakon chose aggregate disclosure of bonuses in the annual financial statements and reserved Regulation (EU) 2016/679. The rulebook obliges the company to publish on the website 'sve oblike naknada, bonusa ili nagrada članova uprave', which, read literally, means per-member remuneration data, a disclosure of personal data that čl. 66. st. 5. does not require. Ustav čl. 37. allows personal data to be processed only under conditions set by law, and čl. 74. st. 2. speaks only of 'dodatne podatke i informacije'. I searched the Zakon (čl. 66., 70., 74.) for individual remuneration disclosure and found none.",
+   "defence": "The text does not say 'individual'; it can be read as the aggregate total for the board, which is consistent with čl. 66. st. 5.; and čl. 74. st. 2. covers further website data.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o promidžbenim aktivnostima i mrežnoj stranici mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/121/2022",
+   "id": "2024/121/2022#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-18",
+  "bylaw": "2024/121/2022",
+  "kind": "single",
+  "a": {
+   "category": "remedies",
+   "bylaw_provision": "čl. 4. st. 6.",
+   "bylaw_quote": "Hanfa je ovlaštena zabraniti oglašavanje i usporedno oglašavanje koje ne ispunjava uvjete iz Zakona i ovoga Pravilnika.",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 74. st. 2. (NN 22/14)",
+   "law_quote": "Agencija će pravilnikom propisati pravila promidžbenih aktivnosti Društva",
+   "explanation": "The rulebook itself confers on Hanfa a power to ban advertising, with no procedure, form of decision or reference to the appeal and judicial review that attend the Agency's supervisory decisions. The Zakon's supervisory measures (searched: opomena with an order to cure, followed by a rješenje to remove irregularities, čl. 69. offences) are the statutory route; an Agency may not create powers for itself by rulebook (Ustav čl. 5., 16.).",
+   "defence": "The ban is exercised through the statutory rješenje for removing irregularities, so the clause merely names an existing power; ZUP supplies the remedies.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o promidžbenim aktivnostima i mrežnoj stranici mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/121/2022",
+   "id": "2024/121/2022#5"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-20",
+  "bylaw": "2024/152/2530",
+  "kind": "single",
+  "a": {
+   "category": "web_only",
+   "bylaw_provision": "čl. 10. st. 16. and čl. 13. st. 4.",
+   "bylaw_quote": "Smjernica o mjerenju rizika i izračunu ukupne izloženosti i rizika druge ugovorne strane za UCITS fondove, CESR/10-788 od 28. srpnja 2010.",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 93. st. 1. t. 17., čl. 93.a st. 2., čl. 93.b st. 2. (NN 156/23)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje ograničenja ulaganja imovine za pokriće tehničkih pričuva iz ovoga članka i način izračuna izloženosti",
+   "explanation": "The method for computing total exposure created by derivatives, which determines compliance with the statutory limits (čl. 93. st. 1. t. 17., čl. 93.c), is not set out in the rulebook but taken over from a 2010 CESR guideline for UCITS funds, including its Box 7 and Box 8 carve-outs. The authorisation (čl. 93.a st. 2., čl. 93.b st. 2.) is to prescribe 'način izračuna izloženosti' by rulebook; a foreign soft-law text, published only by the European authority and not in Narodne novine, becomes the binding calculation rule. Ustav čl. 90. requires publication of acts of bodies with public powers in an accessible manner 'u skladu sa zakonom'; the Zakon's čl. 4.a regulates only binding effect of ESA guidelines after Hanfa's declaration, which has not been shown here.",
+   "defence": "Incorporation by reference of a published technical standard is common; the Zakon uses the same technique with EU regulations, and čl. 4.a st. 4. makes the supervised entities follow adopted guidelines.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o dozvoljenim ulaganjima i ograničenjima ulaganja imovine za pokriće tehničkih pričuva mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/152/2530",
+   "id": "2024/152/2530#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-21",
+  "bylaw": "2024/152/2530",
+  "kind": "single",
+  "a": {
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 14. st. 5.",
+   "bylaw_quote": "Institucijama koje podliježu bonitetnom nadzoru iz članka 92. stavka 1. točke 5. podtočke c) Zakona smatrat će se kreditne institucije i investicijska društva te drugi regulirani subjekti financijskog sektora",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 92. st. 1. t. 15. podt. c) (NN 22/14, 115/18)",
+   "law_quote": "druge ugovorne strane u transakcijama s neuvrštenim (OTC) izvedenicama su institucije financijskog sektora koje imaju sjedište u državi članici ili državi članici OECD-a koje podliježu bonitetnom nadzoru te imaju zadovoljavajuću kreditnu kvalitetu",
+   "explanation": "Čl. 92. st. 1. t. 5. has no podtočka c); the OTC counterparty rule is t. 15. podt. c), so the reference is wrong. More than a slip: if t. 15. podt. c) is meant, čl. 14. st. 5. lets an institution qualify by meeting only one of three criteria, the third being 'imaju investicijski rejting', without the seat in a Member State or OECD state that the Zakon makes a condition (and that čl. 10. st. 11. t. 1. of the rulebook itself repeats). The two clauses of the rulebook contradict each other and the second widens the circle of permitted counterparties beyond čl. 92. st. 1. t. 15.",
+   "defence": "Čl. 92. st. 1. t. 15. podt. c) also admits 'druge vrste subjekata koje ispunjavaju ekvivalentne uvjete', which the rating criterion can be read to implement; čl. 14. st. 5. applies to the credit-rating test of the counterparty, not its seat.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o dozvoljenim ulaganjima i ograničenjima ulaganja imovine za pokriće tehničkih pričuva mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/152/2530",
+   "id": "2024/152/2530#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G99-22",
+  "bylaw": "2024/152/2530",
+  "kind": "single",
+  "a": {
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7., čl. 9. st. 3., čl. 10. st. 3., 6., 7., 12., 13. and čl. 11. st. 7. and 8.",
+   "bylaw_quote": "mirovinsko osiguravajuće društvo donosi interne akte o ulaganjima kojima određuje strategiju ulaganja, načela ulaganja, organizaciju, postupak ulaganja, praćenje i izvještavanje o ulaganjima te upravljanje rizicima koji proizlaze iz ulaganja",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 92. st. 4. (NN 22/14)",
+   "law_quote": "Agencija će pravilnikom propisati uvjete koje mora ispunjavati imovina iz ovoga članka, kao i uvjete koje mora zadovoljavati druga ugovorna strana u transakciji Društva.",
+   "explanation": "The preamble cites čl. 49. st. 9. (segregation criteria), čl. 92. st. 4. (conditions for assets and counterparties), čl. 93.a/93.b st. 2. (limits and calculation) and čl. 98. st. 4. t. 2. (reports). Many provisions regulate the company's internal organisation rather than any of these: mandatory content of internal investment acts (čl. 7.), board approval and quarterly review of derivative strategy (čl. 10. st. 6., 7., 13.), contract content for infrastructure investments (čl. 9. st. 3.), real-estate records (čl. 11. st. 7., 8.). I searched the Zakon: čl. 74. st. 1. t. 2., 7., 10. authorise a separate rulebook on risk-management and documentation requirements; čl. 91. sets the content of the investment statement and delegates nothing; čl. 90. only states principles.",
+   "defence": "Čl. 74. st. 1. t. 2. and 10. give the Agency the same power over risk-management and records requirements, and the conditions on assets under čl. 92. st. 4. naturally include how the company must assess an asset before buying it; a wrong preamble citation is not an ultra vires act.",
+   "confidence": "argument",
+   "severity": "medium",
+   "title": "Pravilnik o dozvoljenim ulaganjima i ograničenjima ulaganja imovine za pokriće tehničkih pričuva mirovinskog osiguravajućeg društva",
+   "bylaw": "2024/152/2530",
+   "id": "2024/152/2530#3"
+  },
+  "b": null
+ }
+]
