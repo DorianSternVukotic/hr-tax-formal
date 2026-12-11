@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G123-00",
+  "bylaw": "2019/47/918",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/47/918",
+   "title": "Pravilnik o metodologiji za praćenje stanja poljoprivrednog zemljišta",
+   "id": "2019/47/918#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 36 st. 4-5",
+   "bylaw_quote": "ovlaštenom laboratoriju, će se rješenjem oduzeti ovlaštenje za pojedine poslove ili dano ovlaštenje u cijelosti",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 8 st. 3 (NN 20/18)",
+   "law_quote": "detaljne uvjete koje moraju ispunjavati ovlašteni laboratoriji, zadaće referentnog laboratorija, kao i obveze laboratorija i institucija te način provedbe kontrole propisuje ministar pravilnikom",
+   "explanation": "The Pravilnik creates a power to revoke (in whole or in part) the authorisation of a laboratory and to strike it from the list, with the minister deciding on the Povjerenstvo's proposal. The law gives the minister power to prescribe conditions, duties and the manner of control (čl. 8 st. 3), and says the Ministry authorises laboratories for four years (čl. 7 st. 2), but nowhere provides for withdrawal of an authorisation, a sanction that ends a right to carry on a regulated activity (Ustav čl. 16, 49, 54). I searched the whole law for oduz-, ovlašten- and laborator- and found no revocation clause; the penal provisions concern other conduct. Revocation under the Pravilnik is therefore a sanction without a statutory basis.",
+   "defence": "Withdrawal is the necessary counterpart of a time-limited authorisation, and 'način provedbe kontrole' plus 'obveze laboratorija' can be read to cover the consequence of failing them; the act is also an administrative decision subject to administrative dispute.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-01",
+  "bylaw": "2019/47/918",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/47/918",
+   "title": "Pravilnik o metodologiji za praćenje stanja poljoprivrednog zemljišta",
+   "id": "2019/47/918#2",
+   "category": "eu",
+   "bylaw_provision": "čl. 34 st. 2",
+   "bylaw_quote": "naziv i sjedište podnositelja zahtjeva (sjedište na području RH)",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 7 st. 5 (NN 20/18)",
+   "law_quote": "Laboratoriji koji podnose zahtjev iz stavka 4. ovoga članka trebaju zadovoljavati prostorne uvjete, posjedovati odgovarajući osposobljen stručni kadar i tehničku opremu za provedbu ispitivanja te sudjelovati u međulaboratorijskim poredbenim ispitivanjima.",
+   "explanation": "The law lists the conditions a laboratory must meet (premises, staff, equipment, inter-laboratory tests) and no seat requirement. The Pravilnik adds a registered seat in the Republic of Croatia as content of the request (and čl. 49 requires the same of the reference laboratory). A seat-in-the-State condition for authorisation to provide laboratory services disadvantages providers established in other Member States and looks like a requirement Directive 2006/123/EC (services) prohibits in art. 14 point 1 and TFEU art. 49/56 (I could not check the EU text in the local cache). It also adds a condition the law does not contain (Ustav čl. 49).",
+   "defence": "Authorisation is for Croatian soil monitoring under public supervision; a Croatian establishment (not necessarily seat) can be justified for inspections, and the services directive has carve-outs for activities connected with the exercise of official authority.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-06",
+  "bylaw": "2019/84/1728",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/84/1728",
+   "title": "Pravilnik o načinu i uvjetima osnivanja prava građenja i prava služnosti na poljoprivrednom zemljištu u vlasništvu Republike Hrvatske",
+   "id": "2019/84/1728#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 2, 3, 5 i 6",
+   "bylaw_quote": "nakon isteka roka na koji je osnovano pravo građenja, Republici Hrvatskoj prelazi pravo vlasništva na nekretnini, slobodnoj od bilo kakvih tereta, osoba i stvari, bez obveze naknade tržišne vrijednosti iste nositelju prava građenja",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 82 (NN 20/18)",
+   "law_quote": "U odnosu na osnivanja prava građenja i prava služnosti na poljoprivrednom zemljištu u vlasništvu Republike Hrvatske, sadržaj zahtjeva i dokumentaciju te način plaćanja naknade propisuje ministar pravilnikom.",
+   "explanation": "The authorisation in čl. 82 is limited to the content of the request, the documentation and the manner of paying the fee. The Pravilnik (title: 'način i uvjeti') also dictates mandatory contract terms: reversion of the building to the State without compensation, fixed building deadlines whose breach means automatic rescission without compensation for works, removal of works at the builder's cost within 30 days, a clause allowing the Ministry to have the right deleted from the land register without further consent, and the right to pledge. The law itself (čl. 77-79) sets only the 99-year maximum, the fee, the proposal and the form of an enforceable instrument. Rules that strip a builder of property and remedies are matters for law (Ustav čl. 16, 48), not for a pravilnik with this narrow delegation. I searched čl. 77-82 and the rest of the law for any other basis and found none.",
+   "defence": "The State is also the contracting owner and may set its own contract terms; the Zakon o vlasništvu lets parties agree on the fate of the building on expiry, so the Pravilnik only fixes the Ministry's standard terms.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-07",
+  "bylaw": "2019/84/1728",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/84/1728",
+   "title": "Pravilnik o načinu i uvjetima osnivanja prava građenja i prava služnosti na poljoprivrednom zemljištu u vlasništvu Republike Hrvatske",
+   "id": "2019/84/1728#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2-4",
+   "bylaw_quote": "Nositelj prava građenja može prenijeti osnovano pravo građenja uz pisanu suglasnost Ministarstva prije isteka roka iz ugovora.",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 82 (NN 20/18)",
+   "law_quote": "U odnosu na osnivanja prava građenja i prava služnosti na poljoprivrednom zemljištu u vlasništvu Republike Hrvatske, sadržaj zahtjeva i dokumentaciju te način plaćanja naknade propisuje ministar pravilnikom.",
+   "explanation": "The Pravilnik makes transfer of a building right conditional on the Ministry's written consent, requires a solvency certificate and an assumption declaration from the transferor, and an immediate land-register entry by the acquirer. The law's delegation covers only the request, its documents and payment of the fee; čl. 77-80 say nothing on transfer or consent. A condition that restricts disposal of a registered right is a limitation of property (Ustav čl. 48) set without a statute.",
+   "defence": "The consent follows from the Ministry's position as landowner under the contract and the right is created by the contract, so the clause can be read as a contract term the Ministry must put in.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-08",
+  "bylaw": "2019/84/1728",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/84/1728",
+   "title": "Pravilnik o načinu i uvjetima osnivanja prava građenja i prava služnosti na poljoprivrednom zemljištu u vlasništvu Republike Hrvatske",
+   "id": "2019/84/1728#3",
+   "category": "remedies",
+   "bylaw_provision": "čl. 12 st. 2",
+   "bylaw_quote": "uz isključenje svake odgovornosti Ministarstva u slučaju da odluka ne bude donesena odnosno ugovor ne bude sklopljen",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 82 (NN 20/18)",
+   "law_quote": "U odnosu na osnivanja prava građenja i prava služnosti na poljoprivrednom zemljištu u vlasništvu Republike Hrvatske, sadržaj zahtjeva i dokumentaciju te način plaćanja naknade propisuje ministar pravilnikom.",
+   "explanation": "The Pravilnik lets the Ministry give a consent to apply for a location permit 'uz isključenje svake odgovornosti Ministarstva' if no decision or contract follows. A pravilnik cannot exclude the State's liability for damage (the applicant spends money on permits and designs in reliance on the Ministry's consent). The delegation (request, documents, payment) does not reach liability, and a limit on a remedy needs a statute.",
+   "defence": "The consent is an optional courtesy and the proposer accepts the risk by asking for it; the clause only records that the consent does not bind the Ministry (st. 3).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-11",
+  "bylaw": "2022/104/1541",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/104/1541",
+   "title": "Pravilnik o provođenju javnog natječaja za zakup poljoprivrednog zemljišta i zakup za ribnjake u vlasništvu Republike Hrvatske",
+   "id": "2022/104/1541#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 14 (as replaced by 2023/157/2417)",
+   "bylaw_quote": "Fizička ili pravna osoba može ostvariti bodove samo po jednom podstavku iz svih točaka iz članka 36. stavka 1. Zakona.",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 36 st. 2 (NN 20/18, as amended)",
+   "law_quote": "Fizička ili pravna osoba može ostvariti bodove samo po jednom podstavku iz stavka 1. točke b) ovoga članka.",
+   "explanation": "The law limits an applicant to one sub-item only within point b) (type of production); points under a), c), d), e), f), g), h) and i) accumulate up to 100. Read literally, the Pravilnik limits an applicant to one sub-item across all points of čl. 36 st. 1, which would cap the score and remove points the law grants. This is a limit on a statutory entitlement set by a bylaw whose delegation (čl. 34 st. 4) is documentation, deadlines and procedure.",
+   "defence": "The phrase can be read distributively ('po jednom podstavku iz svih točaka', one per point), which matches the law's own cap for b) and the law's 100-point system; the drafting is poor but not necessarily conflicting.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-12",
+  "bylaw": "2022/104/1541",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/104/1541",
+   "title": "Pravilnik o provođenju javnog natječaja za zakup poljoprivrednog zemljišta i zakup za ribnjake u vlasništvu Republike Hrvatske",
+   "id": "2022/104/1541#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 6",
+   "bylaw_quote": "Povezanim osobama, u smislu Zakona a u odnosu na primjenu članka 31. i 36. Zakona smatraju se fizičke i pravne osobe koje se bave poljoprivrednom proizvodnjom i kod kojih jedna osoba",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 31 st. 8 (NN 20/18)",
+   "law_quote": "pri čemu maksimalna površina koja se daje u zakup pojedinoj fizičkoj ili pravnoj osobi i s njom povezanim fizičkim i pravnim osobama ne može prelaziti 50% ukupne površine poljoprivrednog zemljišta u vlasništvu države",
+   "explanation": "The law uses 'povezane osobe' in čl. 31 (area cap) and čl. 36 (points) without defining them (I searched the whole law). The Pravilnik supplies a definition 'u smislu Zakona', including spouses, partners and persons who 'zajedno žive u istom kućanstvu, privređuju ... i troše ih zajedno'. The definition decides the area cap and the points and so who is excluded or ranked lower; that is a substantive rule that goes beyond 'dokumentacija, rokovi i postupak'.",
+   "defence": "The law gave no definition and the application needs one; the Pravilnik's definition is a gap-filling interpretation within procedure and documentation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-13",
+  "bylaw": "2022/104/1541",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/104/1541",
+   "title": "Pravilnik o provođenju javnog natječaja za zakup poljoprivrednog zemljišta i zakup za ribnjake u vlasništvu Republike Hrvatske",
+   "id": "2022/104/1541#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 6 (original numbering)",
+   "bylaw_quote": "Proizvodno-tehnološke cjeline (u daljnjem tekstu: PTC) ne mogu se uvećavati u odnosu na postojeće proizvodno-tehnološke cjeline za koje su sklopljeni ugovori na temelju prijašnjih Zakona o poljoprivrednom zemljištu.",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 31 st. 12 (NN 20/18)",
+   "law_quote": "Proizvodno-tehnološka cjelina iz stavka 11. ovoga članka označava jednu katastarsku česticu, ili skup katastarskih čestica poljoprivrednog zemljišta povezanih u jednu cjelinu radi racionalnije proizvodnje.",
+   "explanation": "The law defines a PTC by rational production and lets the local unit form it (čl. 31 st. 11-13). The Pravilnik forbids enlarging a PTC beyond the existing leased unit, a substantive restriction on how the tender object may be defined, not found in the law.",
+   "defence": "The restriction protects existing structures and the Ministry's oversight (st. 7), and is a procedural rule for preparing the tender.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-14",
+  "bylaw": "2022/104/1541",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/104/1541",
+   "title": "Pravilnik o provođenju javnog natječaja za zakup poljoprivrednog zemljišta i zakup za ribnjake u vlasništvu Republike Hrvatske",
+   "id": "2022/104/1541#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 15-16",
+   "bylaw_quote": "ne može ostvariti bodove po kriteriju stočar.",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 36 st. 8 (NN 20/18)",
+   "law_quote": "Ponuditeljima iz stavka 1. točke b) i točke f) podstavka 1. ovoga članka boduju se podaci za godinu koja prethodi objavi javnog natječaja.",
+   "explanation": "The law scores point b) on the data for the year before the tender (what the bidder does), while the Pravilnik withholds the points if the Gospodarski program does not state that the bidder will keep livestock at the required ratio (or the listed production on 20 % of the area). A bidder who meets the statutory test on past data loses the points for a drafting omission in a forward-looking plan. The law does set the ratio for the future in čl. 36 st. 4-5, but through the bidder's undertaking, not as a bar on points.",
+   "defence": "The Gospodarski program is by law part of the offer (čl. 35 st. 5-6) and contains the type of production planned, so the Pravilnik only links the points to it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-17",
+  "bylaw": "2022/134/2024",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/134/2024",
+   "title": "Pravilnik o provođenju javnog natječaja za prodaju poljoprivrednog zemljišta u vlasništvu Republike Hrvatske",
+   "id": "2022/134/2024#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 1 (as replaced by 2024/23/367)",
+   "bylaw_quote": "putem softverske aplikacije – eZakup dati izjavu da održava poljoprivredno zemljište u svom vlasništvu pogodnim za poljoprivrednu proizvodnju",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 63 st. 1-2 (NN 20/18)",
+   "law_quote": "Sudionik javnog natječaja za prodaju državnog poljoprivrednog zemljišta iz članka 59. stavka 1. ovoga Zakona mogu biti sve fizičke ili pravne osobe pod uvjetom iz članka 35. stavka 1. ovoga Zakona.",
+   "explanation": "For sale the law lets 'sve fizičke ili pravne osobe' take part on the condition of čl. 35 st. 1 only (no debts, no possession proceedings), and čl. 63 st. 2 adds one exclusion (sublease or unauthorised disposal). The exclusion for a bidder who does not keep his own land fit for production is in čl. 35 st. 2, which applies to zakup, and čl. 63 does not take it over. The Pravilnik makes the declaration that the bidder maintains his land a mandatory attachment to every sale offer, which adds a participation condition the law does not give. I searched čl. 59-69 and the law for another basis and found none.",
+   "defence": "Čl. 62 delegates 'dokumentaciju' and the declaration is only a document; the legislature copied the zakup rule into the sale pravilnik and the item serves land-policy goals.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-22",
+  "bylaw": "2023/24/392",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/24/392",
+   "title": "Pravilnik o dokumentaciji i postupku provođenja javnog natječaja za zakup zajedničkog pašnjaka u vlasništvu Republike Hrvatske",
+   "id": "2023/24/392#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 1, čl. 6 st. 5",
+   "bylaw_quote": "izjavu da održava poljoprivredno zemljište u svom vlasništvu pogodnim za poljoprivrednu proizvodnju",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 56 st. 7 (NN 20/18, 57/22)",
+   "law_quote": "Zajednički pašnjak daje se u zakup zainteresiranim ponuditeljima na temelju sljedećih kriterija:",
+   "explanation": "For common pastures the law fixes who may rent (owners of livestock and poultry registered in the Upisnik, or cooperatives, čl. 56 st. 3 and 7) and gives a residence preference (st. 6). Unlike zakup (čl. 35) and ribnjaci (čl. 53 st. 1, which expressly applies čl. 35), čl. 56 does not carry over the conditions of čl. 35 (no debts and no possession proceedings, tax certificate, upkeep of own land). The Pravilnik requires a Porezna uprava certificate, certificates and declarations on state-land debts and possession proceedings and the upkeep declaration, and čl. 6 st. 5 makes an offer without them invalid. These are participation conditions not in the law, imposed through a delegation limited to 'dokumentaciju i postupak' (čl. 56 st. 17). I searched čl. 55-57 and čl. 34-42 for a cross-reference to pašnjaci and found none.",
+   "defence": "'Dokumentacija' may include proof of eligibility, and the same set is used in zakup and sale tenders for the same State land; čl. 56 st. 2 itself requires performance of contract duties.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-23",
+  "bylaw": "2023/24/392",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/24/392",
+   "title": "Pravilnik o dokumentaciji i postupku provođenja javnog natječaja za zakup zajedničkog pašnjaka u vlasništvu Republike Hrvatske",
+   "id": "2023/24/392#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 6-7",
+   "bylaw_quote": "Sklopljeni sporazum te godišnje izvješće o njegovoj provedbi dostavljaju se jedinici lokalne samouprave, odnosno Gradu Zagrebu na čijem se području zemljište nalazi, Ministarstvu poljoprivrede i javnoj ustanovi",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 56 st. 17 (as changed by NN 57/22, čl. 31): minister prescribes documentation and procedure of the tender for zakup of zajednički pašnjak",
+   "law_quote": "Dokumentaciju i postupak za provođenje",
+   "explanation": "The delegation reaches the documentation and the procedure of the tender. The Pravilnik imposes on lessees, after the contract, an annual implementation report with an extract from the livestock register, to be filed by 31 March with three bodies. The law mentions only the lessees' agreement on use (st. 14-16). A recurring duty on contract parties is outside 'natječaj' documentation and procedure, and no law provision supports it.",
+   "defence": "The report supports monitoring of ecological network conditions (st. 13) and implements the content of the sporazum that the law says is published with the tender.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G123-24",
+  "bylaw": "2023/24/392",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/24/392",
+   "title": "Pravilnik o dokumentaciji i postupku provođenja javnog natječaja za zakup zajedničkog pašnjaka u vlasništvu Republike Hrvatske",
+   "id": "2023/24/392#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 1-3",
+   "bylaw_quote": "Ako korisnik zajedničkog pašnjaka odustane od površina koje je dobio u zakup, ta površina može se dati razmjerno korisnicima zajedničkog pašnjaka koji su povećali broj grla stoke",
+   "law_provision": "Zakon o poljoprivrednom zemljištu, čl. 56 st. 1 (NN 20/18)",
+   "law_quote": "Zajednički pašnjak daje se u zakup fizičkoj ili pravnoj osobi javnim natječajem na rok od deset godina s mogućnošću višekratnog produljenja.",
+   "explanation": "Under the law a common pasture is let by tender, each selected bidder receiving an area proportional to the livestock he owns (st. 3). The Pravilnik lets lessees raise the number of animals after the contract and gives land released by one lessee to other lessees by an annex signed by the municipality, with no tender. That is a disposal of State land outside the tender the law requires, and a change of the contract areas by bylaw, not documentation or procedure of the tender.",
+   "defence": "Extension in proportion to the number of animals follows the tender's allocation rule (st. 3) and the area stays within the maximum fixed by the tender.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
