@@ -336,3 +336,28 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Consolidation errors: bylaw 2023/97/1443 misses its amendment 2025/80/1059 (čl. 16, čl. 17 st. 2 and 6).
 - Not cached: the Government programme decisions behind 2024/25/386 and 2024/8/149; HANFA "Uputa" under
   2016/41/1086 čl. 9 (G88-16 unsure); EU texts (Reg. 2024/1348, 2024/1143, 2016/1191, GDPR, TFEU) only as metadata.
+
+## Round 11 (2026-12-11; matija/claude-code, user: 10 batches, then rounds 12 and 13 without a stop)
+- plan-r11: select_lawgroup.py new 49 6 -> G92-G101 (10 batches, 50 bylaws): predškolski odgoj, poljoprivreda
+  (state aid), državno odvjetništvo (EPPO candidates, ID cards), sprječavanje pranja novca, upravljanje državnom
+  imovinom, sigurnosno-obavještajni sustav, energija, mirovinska osiguravajuća društva, održiva uporaba pesticida,
+  sudski registar. Same setup as round 10: at most three agents (reviewer Sonnet, adjudicator Opus, effort medium).
+- Results: 76 rows adjudicated: 38 confirmed (31 findings + 7 lapse claims: 4 spent agricultural aid pravilnici
+  in G93, 2013/48/940, 2007/109/3200, and 2012/22/592 repealed by NN 123/23), 30 rejected, 8 unsure (EU texts not
+  cached; the Vlada Program behind 2023/141/1923 is not in NN; Savjet consent/proposal not visible in G97;
+  Hanfa guidelines in G99). Report +31 rows: law-group final 536 (319/198/19) over 537 bylaws; 287 of 456 new
+  bylaws in force have a confirmed defect (193 a high one).
+  Strongest: fees with no legal basis for the preschool stručni ispit (G92-00) and the energy installer exams
+  (G98-01), and register look-up fees left to a Fina price list (G95-02); striking off the trust/precious-metals
+  register for a late change report (G95-05); state-property decree letting the Ministry refuse or end the 5-year
+  lease the law guarantees civil-society tenants (G96-23/26) and charging the protustranka whose objection succeeded
+  (G96-02); lost-card costs charged to OTC officials regardless of fault (G97-09); Hanfa prior approval of pension
+  fund advertising (G99-14); "upravni spor nije dopušten" in the 1996 court-register naputak (G101-01).
+  G94 (EPPO candidate pravilnici): all 5 rejected; the reviewer had read the 2008 text of ZSD čl. 9 (replaced 2012).
+- Cost: 3.58M subagent tokens recorded with task.py done (same basis as round 10). Weekly usage on this account
+  went 43% -> 47% while other sessions also ran.
+- Consolidation errors: Zakon o predškolskom odgoju consolidation stops at 2014 (rebuilt from 2007/107, 2013/94,
+  2019/98, 2022/57, 2023/101, 2026/22 in G92).
+- Tooling: eval_lawgroup.py sorts batch ids numerically (G100 sorted before G92 and named the file
+  lawgroup_eval_G100_G99.json); report_tables.py counts only batches whose review has landed, so batches planned
+  for the next round no longer inflate the bylaw count.

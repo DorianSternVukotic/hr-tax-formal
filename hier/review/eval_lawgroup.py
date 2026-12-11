@@ -143,8 +143,10 @@ def main() -> None:
             "new_adjudication": round(cost["new_adjudication"]["total"] / max(n_new, 1)),
             "old_review": round(cost["old_review"]["total"] / max(n_old, 1)),
             "old_adjudication": round(cost["old_adjudication"]["total"] / max(n_old, 1))}
-    res["batches"] = sorted(bs) if bs else "all"
-    out = HERE / ("lawgroup_eval.json" if bs is None or "G01" in bs else f"lawgroup_eval_{min(bs)}_{max(bs)}.json")
+    num = lambda b: int(b[1:])  # G100 sorts after G99
+    res["batches"] = sorted(bs, key=num) if bs else "all"
+    out = HERE / ("lawgroup_eval.json" if bs is None or "G01" in bs
+                  else f"lawgroup_eval_{min(bs, key=num)}_{max(bs, key=num)}.json")
     out.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({k: v for k, v in res.items() if k not in ("unmatched_reference", "extra_on_calibration")},
                      ensure_ascii=False, indent=1))

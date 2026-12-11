@@ -148,6 +148,8 @@ def lawgroup_findings(stats: dict, T: dict, earlier: list[dict]) -> list[dict]:
     medium/high finding and every claim that a bylaw is not in force. Findings on bylaws reviewed earlier are kept
     only when no earlier final finding covers the same provision (dedupe key as above)."""
     picks = load(REV / "lawgroup_bylaws.json")
+    # only batches whose review has landed: planned batches of the next round are not counted as reviewed
+    picks = [p for p in picks or [] if (REV / "lawgroup_out" / f"{p['batch']}.json").exists()]
     if not picks:
         return []
     import importlib.util
