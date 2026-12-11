@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G92-00",
+  "bylaw": "2024/84/1466",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/84/1466",
+   "title": "Pravilnik o načinu i uvjetima polaganja stručnoga ispita odgojitelja i stručnih suradnika u dječjem vrtiću",
+   "id": "2024/84/1466#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16 st. 1 i 3; čl. 15 st. 3 podst. 4",
+   "bylaw_quote": "Troškove ponovnog polaganja stručnoga ispita snosi pripravnik u iznosu koji utvrdi Ministarstvo nadležno za obrazovanje.",
+   "law_provision": "Zakon o predškolskom odgoju i naobrazbi, čl. 28. st. 7 (NN 10/97; today st. 9 after NN 57/22)",
+   "law_quote": "Način i uvjete polaganja stručnog ispita, kao i program pripravničkog staža propisuje ministar prosvjete i športa.",
+   "explanation": "Čl. 16 makes the vrtić pay the first sitting and the pripravnik pay every retake, each 'in an amount set by the Ministry', and čl. 15 st. 3 makes proof of payment a condition of entering the exam. This is a money charge on a private person (and on a public institution) and a precondition to practise as odgojitelj (a pripravnik loses the job under čl. 28 st. 4 ZPOO if the exam is not passed within a year). The law authorises only 'način i uvjete polaganja' and the pripravnički program; I searched ZPOO (all articles, incl. 2022 text), Zakon o Agenciji za odgoj i obrazovanje (čl. 4 gives the Agency the exam, čl. 7 only budget funding and 'prihodi iz drugih izvora u skladu sa zakonom') and found no provision setting or authorising a fee or cost recovery for the stručni ispit. The amount is not in the pravilnik and no NN act sets it (no Odluka in data/nn_index.jsonl). Ustav čl. 16 (limits only by law) and čl. 90 st. 1-2 (prescribed duties must be published).",
+   "defence": "'Uvjeti polaganja' can be read to include cost-bearing; the 1997 pravilnik had the same rule for 27 years; the Agency may charge for a service under general rules on public institutions; the amount is an administrative tariff.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-03",
+  "bylaw": "2024/83/1421",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/83/1421",
+   "title": "Pravilnik o postupku, načinu i uvjetima za napredovanje u struci i stjecanje položajnih zvanja odgojitelja, stručnih suradnika i ravnatelja u dječjem vrtiću",
+   "id": "2024/83/1421#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18",
+   "bylaw_quote": "Radnik koji je napredovao u zvanje sukladno odredbama ovoga Pravilnika stječe pravo i obvezu na rad dio radnog vremena za potrebe nadležnog Ministarstva, Agencije i osnivača.",
+   "law_provision": "Zakon o predškolskom odgoju i naobrazbi, čl. 30. st. 2 (NN 10/97; today st. 3 after NN 98/19)",
+   "law_quote": "Postupak, način i uvjete za napredovanje u struci i stjecanje položajnih zvanja propisuje ministar prosvjete i športa.",
+   "explanation": "Čl. 18 imposes a standing duty on every promoted worker to work part of working time for the Ministry, the Agency and the osnivač, with no limit, no consent, no pay rule and no link to the employer (the osnivač is the employer only in some vrtići, and the Ministry and the Agency never). The authorisation covers 'postupak, način i uvjete' for advancement, not the content of the employment relationship (Zakon o radu) or duties owed to third parties. I searched ZPOO for 'radnog vremena', 'napredovan', 'položajn' and the Agency law (čl. 4: it 'provodi postupak stručnog napredovanja' only) and found no basis. Ustav čl. 16 and čl. 54 (freedom of work).",
+   "defence": "The duty comes with a benefit chosen by the worker (only those who apply and are promoted); similar clauses exist in the school-sector pravilnik; 'uvjeti napredovanja' can include obligations of title-holders (čl. 19-21 are of the same kind).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-04",
+  "bylaw": "2024/83/1421",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/83/1421",
+   "title": "Pravilnik o postupku, načinu i uvjetima za napredovanje u struci i stjecanje položajnih zvanja odgojitelja, stručnih suradnika i ravnatelja u dječjem vrtiću",
+   "id": "2024/83/1421#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 15 st. 3-6",
+   "bylaw_quote": "dužan je u roku od 10 dana od dana nastanka okolnosti iz stavka 3. ovoga članka",
+   "law_provision": "Zakon o izmjenama i dopunama ZPOO, čl. 18 (new čl. 30. st. 2 ZPOO; NN 57/22)",
+   "law_quote": "produljuje rok na koji su izabrani u odgovarajuće zvanje za onoliko vremena koliko je trajala privremena odsutnost s rada",
+   "explanation": "The law gives the extension of the term of the zvanje directly ('produljuje se'), for exactly the time of absence. The pravilnik turns it into a right that must be claimed within 10 days of the start of the absence (3 days after the cause ceases, st. 5) and that the Agency's ravnatelj 'utvrđuje' (st. 6). A worker on sick leave or starting maternity leave is thus put under a short deadline for a right the law grants without one; the pravilnik does not say what happens if the deadline is missed, which leaves the worker exposed to loss of the extension (and of the zvanje, when čl. 17 deadlines then run). The 'postupak' authorisation (čl. 30 st. 3) allows a procedure, not preclusive conditions on a statutory right.",
+   "defence": "The authorisation covers 'postupak'; the pravilnik does not state that the extension is lost, and the Agency can accept a late request as 'opravdana okolnost' (st. 5).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-05",
+  "bylaw": "2024/83/1421",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/83/1421",
+   "title": "Pravilnik o postupku, načinu i uvjetima za napredovanje u struci i stjecanje položajnih zvanja odgojitelja, stručnih suradnika i ravnatelja u dječjem vrtiću",
+   "id": "2024/83/1421#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 st. 1, čl. 13 st. 1, čl. 14 st. 1",
+   "bylaw_quote": "viši savjetnik Agencije razmatra zaprimljeni zahtjev i dokumentaciju te u roku od 90 dana obavlja uvid u stručno-pedagoški rad",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 101. st. 2 (NN 47/09)",
+   "law_quote": "Službena osoba dužna je u slučajevima vođenja ispitnog postupka na zahtjev stranke rješenje donijeti i dostaviti ga stranci najkasnije u roku od 60 dana od dana podnošenja urednog zahtjeva.",
+   "explanation": "The Agency, a legal person with public powers (ZUP čl. 1), decides on a worker's right to a zvanje on request, applying law and pravilnik. The pravilnik's own steps: 15 days (čl. 11 st. 2), 90 days for the uvid (čl. 12 st. 1), 30 days for the mišljenje (čl. 13 st. 1), 8+7+15 days for prigovor, then 15 days for the odluka (čl. 14 st. 1): well over 150 days against the 60 days of ZUP čl. 101 st. 2. ZUP čl. 3 st. 1 allows departures only by law, not by a ministerial pravilnik, and ZUP čl. 101 st. 3 gives the remedy for missing the deadline. ZPOO čl. 30 authorises 'postupak', which does not reach statutory deadlines of the general administrative procedure.",
+   "defence": "It may be argued that the advancement is not a 'upravna stvar' but a professional evaluation, so ZUP applies only 'na odgovarajući način' (čl. 3 st. 2) and the specific step deadlines are a lex specialis; no law provides different deadlines for this procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-06",
+  "bylaw": "2024/83/1421",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/83/1421",
+   "title": "Pravilnik o postupku, načinu i uvjetima za napredovanje u struci i stjecanje položajnih zvanja odgojitelja, stručnih suradnika i ravnatelja u dječjem vrtiću",
+   "id": "2024/83/1421#4",
+   "category": "remedies",
+   "bylaw_provision": "čl. 11 st. 3-4",
+   "bylaw_quote": "Ako odgojno-obrazovni radnik u roku iz stavka 3. ovoga članka ne dopuni zahtjev, isti se neće razmatrati.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 73. st. 2 (NN 47/09)",
+   "law_quote": "Ako se nedostaci ne otklone u određenom roku, a po podnesku se ne može postupiti, službena osoba rješenjem će odbaciti podnesak.",
+   "explanation": "ZUP čl. 73: an incomplete request is answered by a zaključak with a warning of consequences and, if not completed, by a rješenje on rejection, which can be appealed. The pravilnik instead says the request 'neće se razmatrati' after a fixed 8-day deadline (ZUP lets the body set a reasonable deadline), with no decision and so nothing to appeal or take to the Upravni sud. For a worker who lacks e.g. an HZMO certificate this removes the remedy and the five-year clock of čl. 17 keeps running.",
+   "defence": "The pravilnik cannot displace ZUP, which applies directly; 'neće se razmatrati' can be read as shorthand for the ZUP rejection; the short deadline is chosen by the Agency within its discretion.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-10",
+  "bylaw": "2021/84/1570",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/84/1570",
+   "title": "Pravilnik o posebnim uvjetima i mjerilima ostvarivanja programa predškolskog odgoja i obrazovanja",
+   "id": "2021/84/1570#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 2",
+   "bylaw_quote": "u dobi od šest mjeseci do polaska u školu",
+   "law_provision": "Zakon o izmjenama i dopunama ZPOO, čl. 9 (new čl. 23. st. 2 podst. 1 ZPOO; NN 57/22)",
+   "law_quote": "za djecu predškolske dobi stariju od 36 mjeseci, a iznimno u područjima rijetke naseljenosti i za djecu rane dobi u skladu s odredbama ovoga Zakona",
+   "explanation": "Čl. 23 st. 2 ZPOO, as amended in 2022 (after the pravilnik), lets programmes at primary schools run for children over 36 months, and for younger children only 'iznimno u područjima rijetke naseljenosti'; non-school institutions (health, social, cultural) may run only 'kraće programe' (podst. 2). Čl. 3 st. 2 of the pravilnik allows a school with special programmes, and an institution of social or health care, to run special programmes for children with disabilities from six months, in any area and without the 'kraći' limit. The pravilnik was never brought into line with the new age limit. Čl. 3 st. 1 (from the third year) fits the new rule.",
+   "defence": "At adoption (2021) the law had no age limit; special programmes for children with disabilities (čl. 15.a st. 1 al. 2) are a distinct programme type and čl. 23.b ZPOO only requires the Ministry's consent and an Agency opinion; the 2022 text can be read to concern regular programmes only.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-13",
+  "bylaw": "2004/46/1090",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/46/1090",
+   "title": "Pravilnik o vježbaonicama i pokusnim programima u dječjim vrtićima te o dječjim vrtićima kao stručno-razvojnim centrima",
+   "id": "2004/46/1090#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2 t. 4, čl. 7 st. 5, čl. 9 t. d",
+   "bylaw_quote": "obveze visokog učilišta za plaćanje rada mentora i drugih osoba na organizaciji i izvedbi rada te kriterije i način izvršavanja tih obveza.",
+   "law_provision": "Zakon o predškolskom odgoju i naobrazbi, čl. 33. st. 2 (as amended by NN 107/07)",
+   "law_quote": "Način rada i mjerila financiranja dječjih vrtića koji ostvaruju programe iz stavka 1. ovoga članka propisuje ministar nadležan za obrazovanje.",
+   "explanation": "The authorisation covers the way of work and funding criteria 'dječjih vrtića'. The pravilnik also prescribes the content of the contract between vrtić and higher education institution and obliges the visoko učilište to pay mentors (čl. 6 st. 2 t. 4, čl. 7 st. 5 'pravo na novčanu naknadu', čl. 9 t. d 'način i dinamika plaćanja'). A university is not a subject of ZPOO and a minister's pravilnik issued under it cannot create payment duties for it; I searched the law (čl. 33 and all articles for 'visoko', 'vježbaon') and found no other basis. The same text is in 2004/49.",
+   "defence": "These are 'mjerila financiranja' of the vrtić (a vrtić can be financed only if the university pays), and the obligation is contractual, agreed by the university in the ugovor.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-15",
+  "bylaw": "2004/49/1135",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/49/1135",
+   "title": "Pravilnik o vježbaonicama i pokusnim programima u dječjim vrtićima te u dječjim vtićima kao stručno-razvojnim centrima",
+   "id": "2004/49/1135#1",
+   "category": "internal",
+   "bylaw_provision": "naslov; čl. 1; čl. 10-16 (nedostaju čl. 11-15)",
+   "bylaw_quote": "Dječjem vrtiću u kojem se provodi pokusni program osiguravaju se dodatna financijska sredstva:",
+   "law_provision": "Pravilnik NN 46/2004 (2004/46/1090), čl. 11-15 (pokusni programi)",
+   "law_quote": "Pokusne programe odobrava Ministarstvo znanosti, obrazovanja i športa na zahtjev dječjeg vrtića koji će provoditi pokusni program.",
+   "explanation": "NN 49/2004 republishes, a week after NN 46/2004, the same pravilnik with the same title (apart from a typo 'vtićima'), the same preamble and minor wording changes, but jumps from čl. 10 straight to čl. 16 and so omits čl. 11-15 (network of vježbaonice, and the whole regulation of pokusni programi: who may run them, approval, content, duration of two years, final report). The title, čl. 1 and čl. 16 still speak of pokusni programi, so čl. 16 refers to a programme type that this text never defines. Neither act repeals the other and neither is marked as a correction (no 'ispravak' in data/nn_index.jsonl), so two competing versions exist and it is unclear whether the shorter one replaced the longer. The law (čl. 33 st. 1 and 2) mandates regulation of 'način rada i mjerila financiranja' of pokusni programmes as well.",
+   "defence": "NN 49/2004 can be read as the correct and final text, with pokusni programi regulated elsewhere (čl. 15 st. 10 ZPOO since 2022 now requires the Ministry's consent for experimental kurikulum).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G92-16",
+  "bylaw": "2004/49/1135",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/49/1135",
+   "title": "Pravilnik o vježbaonicama i pokusnim programima u dječjim vrtićima te u dječjim vtićima kao stručno-razvojnim centrima",
+   "id": "2004/49/1135#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2 t. 4, čl. 7 st. 5, čl. 9 t. d",
+   "bylaw_quote": "obveze visokog učilišta za plaćanje rada mentora i drugih osoba na organizaciji i izvedbi rada te kriterije i način izvršavanja tih obveza.",
+   "law_provision": "Zakon o predškolskom odgoju i naobrazbi, čl. 33. st. 2 (as amended by NN 107/07)",
+   "law_quote": "Način rada i mjerila financiranja dječjih vrtića koji ostvaruju programe iz stavka 1. ovoga članka propisuje ministar nadležan za obrazovanje.",
+   "explanation": "Identical to the finding on NN 46/2004: the pravilnik sets payment duties of the visoko učilište towards mentors although the authorisation concerns the way of work and financing of dječji vrtići only.",
+   "defence": "The same defence: mjerila financiranja of the vrtić, contractual obligation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
