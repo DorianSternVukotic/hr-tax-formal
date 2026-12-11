@@ -1,0 +1,342 @@
+[
+ {
+  "key": "G87-00",
+  "bylaw": "2021/123/2109",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/123/2109",
+   "title": "Pravilnik o tretmanu zatvorenika",
+   "id": "2021/123/2109#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 26 st. 4",
+   "bylaw_quote": "Troškove nastale u svezi s korištenjem pogodnosti iz stavka 1. ovog članka snosi zatvorenik.",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 10 (NN 14/21)",
+   "law_quote": "Zatvorenici ne snose troškove izvršavanja kazne zatvora niti plaćaju pristojbe na podneske, službene radnje i odluke u svezi s primjenom ovoga Zakona, osim ako ovim Zakonom nije drukčije propisano.",
+   "explanation": "Čl. 10 ZIKZ sets the rule that prisoners do not bear costs of execution unless the Law itself says so. Čl. 138-140 (the delegation in čl. 27 st. 9 and čl. 140 st. 6 covers the procedure and the scope of pogodnosti) contain no cost rule; the only cost rules I found in the whole Law are specific ones (čl. 90 st. 2 accommodation costs of a prisoner running his own business, čl. 159 st. 3 transfer costs after escape or abuse of pogodnosti). The bylaw adds a general, open-ended duty to pay all costs 'u svezi s korištenjem pogodnosti', which includes pogodnosti granted inside the prison (extra parcels, own TV, kitchen use, supervised visits). A duty to pay without a statutory basis is a literal high-severity case (Ustav čl. 16).",
+   "defence": "Costs of a pogodnost (e.g. own travel on leave) are personal expenses of the prisoner and not 'troškovi izvršavanja kazne'; the pogodnost is voluntary and discretionary, so the prisoner can decline it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-01",
+  "bylaw": "2021/123/2109",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/123/2109",
+   "title": "Pravilnik o tretmanu zatvorenika",
+   "id": "2021/123/2109#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 36 st. 3",
+   "bylaw_quote": "U slučaju saznanja o počinjenom stegovnom prijestupu, zatvoreniku se privremeno uskraćuje korištenje pogodnosti češćih dodira s vanjskim svijetom izvan kaznionice, odnosno zatvora, do donošenja pravomoćne odluke u stegovnom postupku.",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 154 st. 2 t. 3 (NN 14/21)",
+   "law_quote": "uskrata pojedinih ili svih pogodnosti iz članka 138. ovoga Zakona do tri mjeseca, istekom kojeg roka se pogodnosti mogu odobravati postupno ovisno o uspješnosti u provođenju programa izvršavanja",
+   "explanation": "The Law makes denial of pogodnosti a stegovna mjera: it is imposed only after a stegovni postupak (čl. 156: oral hearing, rješenje, žalba sucu izvršenja within 3 days), for at most 3 months. The only pre-decision measure the Law allows during a stegovni postupak is separation of the prisoner (čl. 156 st. 10 with čl. 143-144). Čl. 36 st. 3 of the Pravilnik creates an automatic, mandatory ('se uskraćuje') interim suspension triggered by mere 'saznanje' of an offence, of unlimited duration (until a pravomoćna odluka), without decision, hearing or remedy. In effect it imposes the sanction of čl. 154 before and without the procedure that the Law attaches to it (Ustav čl. 16, 18).",
+   "defence": "Pogodnosti are discretionary; čl. 140 st. 1 lets the upravitelj decide on the basis of risk and a new offence is a risk indicator, so a temporary hold is only a risk-management decision, not a sanction.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-02",
+  "bylaw": "2021/123/2109",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/123/2109",
+   "title": "Pravilnik o tretmanu zatvorenika",
+   "id": "2021/123/2109#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 24 st. 2",
+   "bylaw_quote": "može se odobriti sukladno procjeni rizika, u pravilu na vlastiti trošak zatvorenika",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 99 st. 3 i čl. 10 (NN 14/21)",
+   "law_quote": "Obrazovanje se organizira u kaznionici odnosno zatvoru i izvan kaznionice odnosno zatvora u skladu s općim propisima iz područja obrazovanja.",
+   "explanation": "Čl. 99 obliges the prison to organise primary and secondary education and čl. 99 st. 3 expressly includes education outside the prison; čl. 10 bars charging prisoners for execution costs; the Law puts education at the prisoner's own cost only for higher education (čl. 100 st. 3). The Pravilnik makes leave to attend lessons or exams outside the prison payable by the prisoner 'u pravilu', for all levels of education, with no statutory basis.",
+   "defence": "'Na vlastiti trošak' can be read as only travel and fees the prisoner would also bear outside; 'u pravilu' leaves the upravitelj discretion.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-03",
+  "bylaw": "2021/136/2247",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/136/2247",
+   "title": "Pravilnik o stručnom usavršavanju u zatvorskom sustavu",
+   "id": "2021/136/2247#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 15 st. 1",
+   "bylaw_quote": "Radi izobrazbe službenika se privremeno premješta na rad u Centar, odnosno drugo tijelo zatvorskog sustava u kojem se provodi temeljni tečaj, za vrijeme trajanja temeljnog tečaja, o čemu rješenje donosi ministar nadležan za poslove pravosuđa.",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 37 st. 8 (NN 14/21)",
+   "law_quote": "privremeno premjestiti na rad u drugu kaznionicu, zatvor odnosno centar do tri mjeseca, a uz njegovu suglasnost do 12 mjeseci tijekom kalendarske godine",
+   "explanation": "Čl. 37 st. 8 ZIKZ is the Law's own rule on temporary transfers of prison staff to another institution: up to three months without consent, up to 12 months only with consent. The Pravilnik orders a temporary transfer 'za vrijeme trajanja temeljnog tečaja' with no time limit and no consent, so a course longer than three months (the course includes a vježbenički staž of 12 months, čl. 42 st. 2 ZIKZ) can move a trainee against his will for longer than the Law allows. The ZDS rules on privremeni premještaj (čl. 85) are also not mentioned.",
+   "defence": "The Pravilnik only names the purpose; the limits in čl. 37 st. 8 apply directly and a course shorter than three months stays within them.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-04",
+  "bylaw": "2021/136/2247",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/136/2247",
+   "title": "Pravilnik o stručnom usavršavanju u zatvorskom sustavu",
+   "id": "2021/136/2247#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 5",
+   "bylaw_quote": "Visinu naknade za pripremu i obavljeni rad, odnosno za sudjelovanje u stručnom osposobljavanju i usavršavanju službenika, osobama iz ovoga članka posebnom Odlukom će utvrditi upravitelj Centra, uz prethodnu suglasnost ravnatelja nadležnog za zatvorski sustav.",
+   "law_provision": "Zakon o državnim službenicima, čl. 12 st. 3 (NN 155/23)",
+   "law_quote": "Plaće i druga materijalna prava državnih službenika uređuju se posebnim zakonom.",
+   "explanation": "Čl. 10 st. 1-5 give servants (providers of training, members of exam boards, programme developers) a right to a 'naknada' whose amount is set by an internal decision of the Centre's head. ZDS čl. 12 st. 3 reserves pay and other material rights of civil servants to a special law (and st. 4 to collective agreements). I searched ZIKZ (čl. 38, 47: 'troškovi usavršavanja' as a budget item) and the Zakon o plaćama u državnoj službi i javnim službama (NN 155/23) for a remuneration for training or boards and found none; čl. 38 st. 4 ZIKZ authorises the pravilnik for 'stalno stručno usavršavanje', not for pay.",
+   "defence": "Čl. 47 ZIKZ funds 'troškovi usavršavanja' and external lecturers are paid by contract; for servants the amount may rest on the general pay rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-06",
+  "bylaw": "2022/16/161",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/16/161",
+   "title": "Pravilnik o poslovima osiguranja u zatvorskom sustavu",
+   "id": "2022/16/161#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 85 st. 5",
+   "bylaw_quote": "Ako službenik ne postupi sukladno odredbi stavka 4. ovog članka čini tešku povredu službene dužnosti.",
+   "law_provision": "Zakon o državnim službenicima, čl. 112 st. 1 t. 19 (NN 155/23)",
+   "law_quote": "druge teške povrede službene dužnosti koje su propisane zakonom",
+   "explanation": "Teške povrede službene dužnosti are listed by ZDS čl. 112 and 'druge' only if 'propisane zakonom'; ZIKZ čl. 44 adds its own list (none concerns appearance). The Pravilnik, a ministerial act, creates a new teška povreda (failure to remove or alter a visible tattoo within 6 months of a written warning) which carries the heaviest disciplinary sanctions including loss of service. Čl. 85 st. 1-4 also impose duties on private life (hair, beard, moustache, piercings, tattoos, jewellery) although ZIKZ čl. 41 st. 8 and st. 11 authorise only uniform ('jednako odjeveni'), equipment and vehicles; a duty to remove or alter a tattoo restricts personal life and bodily integrity (Ustav čl. 16, 35) and needs a statute. Lakše povrede may be set by a pravilnik čelnika tijela (ZDS), teške may not.",
+   "defence": "ZIKZ čl. 41 st. 11 delegates the 'službene odore' and čl. 41 st. 8 requires uniform appearance; grooming rules are an ordinary part of uniform standards and the 6-month period is generous.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-07",
+  "bylaw": "2022/16/161",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/16/161",
+   "title": "Pravilnik o poslovima osiguranja u zatvorskom sustavu",
+   "id": "2022/16/161#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 61 st. 1 i 3",
+   "bylaw_quote": "radi sprječavanja samovoljnog udaljavanja osobe s određenog mjesta",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 150 st. 1 (NN 14/21)",
+   "law_quote": "Sredstva prisile mogu se primijeniti samo kad je to nužno da se spriječi bijeg osobe lišene slobode, tjelesni napad na službene ili druge osobe, nanošenje ozljeda drugim osobama, samoozljeđivanje, namjerno prouzrokovanje materijalne štete odnosno radi svladavanja pasivnog ili aktivnog otpora osobe lišene slobode.",
+   "explanation": "Čl. 150 st. 1 uses 'samo' and gives an exhaustive list of grounds for coercion; čl. 151 st. 5 repeats it. Čl. 61 st. 1 of the Pravilnik adds a further ground (preventing 'samovoljno udaljavanje' from a place, which is not bijeg as defined in čl. 149 st. 4, 'udaljenje iz kaznionice') and st. 3 allows coercion against remote-controlled or autonomous devices, which the Law does not mention. Use of force limits bodily integrity and may only be set by law (Ustav čl. 16); čl. 151 st. 10 delegates only 'način primjene'.",
+   "defence": "'Samovoljno udaljavanje' can be read as an element of aktivni otpor (ignoring a lawful order) and 'bijeg'; devices threatening security are covered by property protection.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-08",
+  "bylaw": "2022/16/161",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/16/161",
+   "title": "Pravilnik o poslovima osiguranja u zatvorskom sustavu",
+   "id": "2022/16/161#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 66 st. 1 t. 1",
+   "bylaw_quote": "pri svladavanju vanjskog kružnog zida ili vanjske ograde kaznenog tijela",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 152 st. 1 t. 2 (NN 14/21)",
+   "law_quote": "radi onemogućavanja bijega zatvorenika iz kaznionice zatvorenog tipa odnosno zatvora pri svladavanju vanjskog zida, a drugim se sredstvom ne može onemogućiti bijeg",
+   "explanation": "Čl. 152 st. 1 ('samo') allows firearms against an escape only while the prisoner is overcoming the outer wall; the Pravilnik widens this to the outer fence ('vanjska ograda'), which the Law does not name. Firearm use touches the right to life, so any widening of the statutory case needs a law (čl. 152 st. 3 delegates the 'način primjene', not the cases).",
+   "defence": "A perimeter fence performs the same function as a wall, so 'vanjski zid' read purposively includes it; the other conditions of čl. 152 st. 1 t. 2 still apply.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-09",
+  "bylaw": "2022/16/161",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/16/161",
+   "title": "Pravilnik o poslovima osiguranja u zatvorskom sustavu",
+   "id": "2022/16/161#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 54 st. 1 t. 3 i 4",
+   "bylaw_quote": "posjedovanje alkohola i/ili droga, psihotropnih tvari i lijekova koji utječu na psihofizičke sposobnosti u prostoru ili objektu kaznenog tijela",
+   "law_provision": "Zakon o državnim službenicima, čl. 112 st. 7 (NN 155/23)",
+   "law_quote": "Testiranje na alkohol i droge provest će se samo ako se osnovano sumnja da je državni službenik pod utjecajem alkohola ili droga.",
+   "explanation": "ZDS čl. 112 st. 7 allows testing of a civil servant only on reasonable suspicion that he is under the influence of alcohol or drugs; ZIKZ čl. 44 t. 10-11 likewise concerns coming to or working under the influence (and only 'ovlaštene službene osobe'), čl. 148 allows testing of prisoners only. Čl. 54 st. 1 t. 3-4 lets police officers test any servant or employee (namještenik) also for mere possession or bringing in of substances, and for 'lijekovi'. Testing intrudes on bodily integrity and private life (Ustav čl. 35, 37) and may be broader than the law only if a law says so.",
+   "defence": "Čl. 54 st. 1 t. 3-4 can be read as a trigger of 'sumnja' that the servant is under the influence; the Pravilnik ties itself to 'sumnja' and the ZDS framework.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-10",
+  "bylaw": "2022/16/161",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/16/161",
+   "title": "Pravilnik o poslovima osiguranja u zatvorskom sustavu",
+   "id": "2022/16/161#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 54 st. 3",
+   "bylaw_quote": "troškove ponovljenog testiranja i s time povezane troškove snosi ta osoba",
+   "law_provision": "Zakon o državnim službenicima, čl. 112 st. 7 (NN 155/23)",
+   "law_quote": "Testiranje na alkohol i droge provest će se samo ako se osnovano sumnja da je državni službenik pod utjecajem alkohola ili droga.",
+   "explanation": "The Pravilnik shifts the costs of a repeated test and 'related costs' to the tested person (prisoner, servant or employee) when the second test confirms the first. Neither ZIKZ (čl. 10 for prisoners) nor ZDS (čl. 112, 129-132: damages only on intent or gross negligence, set by the head of the body) contains a cost rule; for prisoners čl. 10 ZIKZ forbids charging unless the Law says so. A duty to pay without statutory basis is high severity.",
+   "defence": "The cost follows the person who caused the second test by disputing a correct first result; it can be seen as a rule of procedure.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-11",
+  "bylaw": "2022/16/161",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/16/161",
+   "title": "Pravilnik o poslovima osiguranja u zatvorskom sustavu",
+   "id": "2022/16/161#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 50 st. 5",
+   "bylaw_quote": "takve osobe se zadržava te se bez odgode o tome obavještava nadležnu policijsku postaju prema sjedištu kaznenog tijela zbog poduzimanja mjere s ciljem utvrđivanja njezina identiteta i istovjetnosti",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 150 st. 2 (NN 14/21)",
+   "law_quote": "Takva osoba zadržava se do dolaska ovlaštenih osoba ministarstva nadležnog za unutarnje poslove.",
+   "explanation": "The Law lets officers hold a person only in the cases of čl. 150 st. 2 (a person who frees or attacks prisoners, enters unlawfully or is present without authority) and čl. 64 st. 3 (a person reporting to serve a sentence whose identity is in doubt). Čl. 50 st. 5 lets a prison officer hold any person 'u prostoru ili objektu kaznenog tijela ili drugom mjestu na kojem su zatečene' when identity is in doubt, including lawful visitors, lawyers and servants, and anywhere outside the prison. This is a deprivation of liberty without a legal basis (Ustav čl. 16, 22).",
+   "defence": "The provision applies only when identity checks are 'nužna iz sigurnosnih razloga' and the holding ends on the arrival of police; it is a lesser measure than the arrest that officers may make as citizens.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-12",
+  "bylaw": "2022/16/161",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/16/161",
+   "title": "Pravilnik o poslovima osiguranja u zatvorskom sustavu",
+   "id": "2022/16/161#7",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 76 st. 3",
+   "bylaw_quote": "štetu nadoknađuje u visini nabavne cijene novog dijela",
+   "law_provision": "Zakon o državnim službenicima, čl. 130 st. 1 (NN 155/23)",
+   "law_quote": "Nastanak štete, njezinu visinu i okolnosti pod kojima je nastala utvrđuje čelnik tijela odnosno osoba koju on ovlasti odlukom koja nije upravni akt.",
+   "explanation": "ZDS čl. 129-131 make the servant liable only for damage caused with intent or gross negligence (čl. 129 st. 3 also binds special rules to this fault) and leave the amount to be determined by the head of the body after hearing the servant. The Pravilnik fixes the amount in advance as the price of a new part, whatever the age or wear of the part and whatever the fault (uniform parts have use periods of 12-36 months, čl. 77), so the fixed sum can exceed the real damage.",
+   "defence": "The rule presupposes an existing duty to pay ('koji je obvezan nadoknaditi štetu') and only gives a standard measure for it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-15",
+  "bylaw": "2022/67/998",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/67/998",
+   "title": "Pravilnik o radu i raspolaganju novcem zatvorenika",
+   "id": "2022/67/998#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19 st. 6",
+   "bylaw_quote": "Zatvoreniku kojem upravitelj odlukom prekida rad gubi mogućnost korištenja godišnjeg odmora.",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 95 st. 2 (NN 14/21)",
+   "law_quote": "U slučaju iz stavka 1. ovoga članka zatvoreniku se može za svaki započeti sat kašnjenja na posao ili neopravdanog izostanka s posla od naknade za rad odbiti razmjerni dio, može ga se premjestiti na druge poslove te prekinuti rad.",
+   "explanation": "Čl. 91 ZIKZ gives prisoners who work an annual leave of 4 weeks to 30 working days. Čl. 95 st. 2 lists the consequences of violations of work duties (deduction, transfer, ending of work); losing leave is not among them. Čl. 19 st. 6 of the Pravilnik attaches the loss of the accrued leave to any decision to end work, and čl. 21 st. 2 allows such a decision also without fault (prisoner no longer wants to work, incapacity over two months, security, change of programme). This removes a statutory right with no legal basis (Ustav čl. 16).",
+   "defence": "Leave is earned by continuous work (čl. 19 st. 1) and the rule only states that an interruption restarts the qualifying period; čl. 91 st. 4 delegates the details to this pravilnik.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-16",
+  "bylaw": "2022/78/1134",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/78/1134",
+   "title": "Pravilnik o uvjetnom otpustu uz elektronički nadzor",
+   "id": "2022/78/1134#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 7",
+   "bylaw_quote": "U slučaju potrebe, nadzor se može obaviti i ulaskom u dom osuđenika uz asistenciju policije i ostvarivanjem neposrednog kontakta s osuđenikom.",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 169 st. 2 (NN 14/21)",
+   "law_quote": "Način provođenja elektroničkog nadzora iz stavka 1. ovoga članka propisat će se pravilnikom o uvjetnom otpustu pod elektroničkim nadzorom koji donosi ministar nadležan za poslove pravosuđa.",
+   "explanation": "Ustav čl. 34: 'Dom je nepovrediv'; entering a home is possible only under the conditions of the Ustav and by law (court order for a search; entry without order for police only in the cases that the law sets). Čl. 169 st. 1-2 ZIKZ allow the court to order electronic monitoring with the prisoner's written consent and delegate only the 'način provođenja'. I searched ZIKZ (all articles on uvjetni otpust, čl. 163-175) and found no power to enter the home; the consent in čl. 169 st. 1 is to monitoring, not to entry. Čl. 4 st. 7 gives the monitoring service a power of entry, with police 'assistance', whenever it sees a 'potreba', without a court order and without criteria. That is a limitation of a constitutional right set by a ministerial act (Ustav čl. 16, 34).",
+   "defence": "The prisoner has consented to the monitoring regime, installation in the home (čl. 4 st. 2-5) and the court has ordered it; entry is a method of the supervision and police entry is separately governed by the police law.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-17",
+  "bylaw": "2024/22/355",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/22/355",
+   "title": "Uredba o zvanjima, znakovlju i uvjetima stjecanja zvanja službenika pravosudne policije u zatvorskom sustavu",
+   "id": "2024/22/355#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 14 st. 3-6",
+   "bylaw_quote": "Ukoliko državni službenik iz stavka 1. ovoga članka ne završi potrebno stručno usavršavanje ili ne položi ispit za zvanje rasporedit će se na radno mjesto za koje ispunjava uvjete, a ako nema odgovarajućeg radnog mjesta, primjenjuju se odredbe zakona kojim se uređuju službenički odnosi o stavljanju državnog službenika na raspolaganje.",
+   "law_provision": "Zakon o izvršavanju kazne zatvora, čl. 42 st. 3 (NN 14/21)",
+   "law_quote": "Državni službenik koji se premješta na poslove službenika pravosudne policije dužan je u roku od 12 mjeseci od dana premještaja pohađati i završiti osposobljavanje i položiti ispit za zvanje, u protivnom državnom službeniku istekom navedenog roka prestaje državna služba, po sili zakona.",
+   "explanation": "The Law attaches a fixed consequence to failing within 12 months: the service ends by force of law. The Uredba (issued under čl. 41 st. 10, which delegates 'zvanja, znakovlje i uvjeti stjecanja zvanja') replaces that consequence with re-assignment or 'stavljanje na raspolaganje' (st. 6) and lets the 12-month period be prolonged on request (st. 4, and for vježbenici st. 5 against čl. 42 st. 2: 'najkasnije u roku od godine dana'). A bylaw may not change a deadline or a statutory consequence set by the law it implements, even if the change favours the servant.",
+   "defence": "The Uredba is more favourable to the servant and fills a gap about illness and parental leave, to which general ZDS rules (suspension of deadlines) apply; 'uvjeti stjecanja zvanja' arguably includes consequences of failing.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-18",
+  "bylaw": "2024/22/355",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/22/355",
+   "title": "Uredba o zvanjima, znakovlju i uvjetima stjecanja zvanja službenika pravosudne policije u zatvorskom sustavu",
+   "id": "2024/22/355#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 22 st. 4",
+   "bylaw_quote": "Ostvarivanje prava i obveza u svezi polaganja ispita za zvanje nije upravna stvar te se primjenjuju opći propisi o radu kojima se uređuje ostvarivanje prava i obveza iz radnog odnosa.",
+   "law_provision": "Zakon o državnim službenicima, čl. 42 st. 1 i 3 (NN 155/23)",
+   "law_quote": "Odlučivanje o prijmu u državnu službu, rasporedu na radno mjesto, premještaju, napredovanju, plaći, produženju roka za polaganje državnog ispita, stavljanju na raspolaganje te prestanku državne službe upravna je stvar o kojoj odlučuje rješenjem čelnik tijela ili službena osoba u čijem je opisu poslova rješavanje o upravnoj stvari, sukladno propisima o ustrojstvu državnog tijela.",
+   "explanation": "ZDS čl. 42 st. 1 declares decisions on napredovanje, raspored and prestanak službe to be 'upravna stvar' decided by rješenje, with a žalba to the Odbor za državnu službu (st. 3) and an upravni spor (st. 5). The ispit za zvanje is a condition of promotion in zvanje (čl. 9, 11) and of the end of service of trainees and transferees (ZIKZ čl. 42), and čl. 7 st. 2 of the same Uredba itself orders the placement in zvanje by rješenje. A bylaw cannot declare that a decision (refusal to admit to the exam, approval by the ravnatelj, čl. 22 st. 3) is not an upravna stvar and so exclude žalba and upravni spor (Ustav čl. 18, 19).",
+   "defence": "The exam itself is an assessment, not a decision on napredovanje; ZDS čl. 42 st. 2 sends other rights to labour-law remedies, so a court remedy remains.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G87-19",
+  "bylaw": "2024/22/355",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/22/355",
+   "title": "Uredba o zvanjima, znakovlju i uvjetima stjecanja zvanja službenika pravosudne policije u zatvorskom sustavu",
+   "id": "2024/22/355#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20",
+   "bylaw_quote": "Novčanu naknadu za rad u Povjerenstvu članovima i tajnicima Povjerenstva utvrđuje ministar odlukom.",
+   "law_provision": "Zakon o državnim službenicima, čl. 12 st. 3 (NN 155/23)",
+   "law_quote": "Plaće i druga materijalna prava državnih službenika uređuju se posebnim zakonom.",
+   "explanation": "Members and secretaries of the exam board are state servants (čl. 17 st. 3, 19 st. 2); their pay and other material rights are reserved to a special law and collective agreements (ZDS čl. 12 st. 3-4). The Uredba lets the minister set a money payment by decision, without a rule on entitlement, amount or limit. I found no authorisation in ZIKZ čl. 41 st. 10 (zvanja, znakovlje, uvjeti), čl. 47 or the Zakon o plaćama (NN 155/23).",
+   "defence": "The payment is a compensation for extra work outside normal duties and the ministry's budget law supports it; čl. 41 st. 10 ZIKZ covers 'način polaganja ispita'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
