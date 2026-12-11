@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G84-06",
+  "bylaw": "2022/123/1883",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/123/1883",
+   "title": "Pravilnik o Središnjem katalogu službenih dokumenata Republike Hrvatske",
+   "id": "2022/123/1883#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 2.",
+   "bylaw_quote": "najkasnije u roku od pet dana od dana objave dokumenta",
+   "law_provision": "Zakon o pravu na pristup informacijama, čl. 10.a st. 1. i 3. (NN 69/22)",
+   "law_quote": "dužne su dokumente iz članka 10. stavka 1. točaka 2. i 4. ovoga Zakona u elektroničkom obliku dostavljati u Središnji katalog službenih dokumenata Republike Hrvatske radi njihove trajne dostupnosti.",
+   "explanation": "Art. 10a(1) sets the duty to deliver but no deadline, and art. 10a(3) delegates only 'način ustrojavanja i vođenja' of the Katalog. A hard 5-day delivery deadline for every state body, local unit and founded legal person is a new substantive duty on third parties, not the organisation of the Katalog. Failure is not itself penalised (law art. 62 lists other omissions), which limits the impact, but the duty and the deadline are set solely by the pravilnik.",
+   "defence": "A delivery deadline is part of the 'način' of keeping the Katalog, 'bez odgađanja' is the real standard, and a bare duty to deliver without any time limit would be unworkable; the law leaves the manner of operating the Katalog wholly to the issuing body.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G84-07",
+  "bylaw": "2022/123/1883",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/123/1883",
+   "title": "Pravilnik o Središnjem katalogu službenih dokumenata Republike Hrvatske",
+   "id": "2022/123/1883#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 3.",
+   "bylaw_quote": "dokumenti objavljeni u službenom glasilu Republike Hrvatske odnosno službenom glasilu jedinice lokalne i područne (regionalne) samouprave, smatraju se uredno dostavljenima u Središnji katalog",
+   "law_provision": "Zakon o pravu na pristup informacijama, čl. 10.a st. 1. (NN 69/22)",
+   "law_quote": "dužne su dokumente iz članka 10. stavka 1. točaka 2. i 4. ovoga Zakona u elektroničkom obliku dostavljati u Središnji katalog službenih dokumenata Republike Hrvatske radi njihove trajne dostupnosti.",
+   "explanation": "The law obliges the bodies to deliver opći akti and odluke (art. 10(1)(2)) to the Katalog and offers no exception for acts published in an official gazette. The pravilnik fictitiously treats gazette publication as delivery and shifts the duty to the gazette publisher (st. 4), thereby narrowing a statutory duty and moving it to a body (the publisher) that art. 10a(1) does not necessarily name. I searched art. 10, 10a and 17 for a gazette exception: none.",
+   "defence": "The exception only relieves bodies of a duplicate burden and the content is still available in the Katalog through the publisher's delivery; it is within the 'način' of operating the system and favours the obliged bodies.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
