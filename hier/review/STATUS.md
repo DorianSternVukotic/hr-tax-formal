@@ -317,7 +317,7 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   faktoring, ustanove, zaštita prirode, međunarodna i privremena zaštita. At most three agents at a time (reviewer
   Sonnet, adjudicator Opus, both effort medium); each adjudication started as its review landed. The batch texts were
   built from the corpus with the fix-consolidation changes (not yet in corpora.zip).
-- Results: 113 rows adjudicated: 59 confirmed (56 findings + lapses of 2022/52/673, 1997/51/757, 2003/167/2413),
+- Results: 105 rows adjudicated: 59 confirmed (56 findings + lapses of 2022/52/673, 1997/51/757, 2003/167/2413),
   39 rejected, 7 unsure (EU texts not cached; Državni inspektorat consent not visible). Report +56 rows: law-group
   final 505 (307/182/16) over 487 bylaws; 267 of 413 new bylaws in force have a confirmed defect (183 a high one).
   Strongest: prison security pravilnik (G87: force for "samovoljno udaljavanje", firearms at the "vanjska ograda"
