@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G97-04",
+  "bylaw": "2006/124/2743",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 st. 3",
+  "bylaw_quote": "Troškove oglašavanja u »Narodnim novinama« i troškove izdavanja nove iskaznice i/ili značke snosi službena osoba koja je iskaznicu i/ili značku izgubila ili ostala bez nje svojom krivnjom.",
+  "law_provision": "Zakon o državnim službenicima čl. 129 st. 1 (2023/155/2358), applied through ZSOS čl. 68 st. 1 (2006/79/1912); for military staff Zakon o službi u OSRH čl. 194 st. 1 (2013/73/1453)",
+  "law_quote": "Državni službenik dužan je naknaditi štetu koju u službi ili u svezi sa službom namjerno ili iz krajnje nepažnje nanese državnom tijelu.",
+  "reason": "ZSOS čl. 62 st. 1 authorises the Uredba to set the look, content and use of the card, not the staff's liability for damage; ZSOS čl. 68 st. 1 sends that to the Zakon o državnim službenicima (and, for military staff, the Zakon o službi u OSRH). Both limit an employee's duty to compensate the employer to intent or gross negligence (ZDS 2023 čl. 129 st. 1, earlier ZDS 2005 čl. 116 st. 1; ZSOSRH čl. 194 st. 1) and require a decision after hearing the employee (ZDS čl. 130; ZSOSRH čl. 195). The Uredba charges the replacement costs for any fault ('svojom krivnjom'), so it covers ordinary negligence too and skips the statutory procedure. The fault condition and the cost-recovery aim have a basis, so the defect is the wider standard, not the duty as such: medium. ZSOS čl. 87, cited by the reviewer, concerns damage to third parties and is not the decisive text.",
+  "one_line": "The VSOA card regulation makes officers pay for a lost card whenever they are at fault at all, while the civil-service and armed-forces laws let the state recover damage only for intent or gross negligence."
+ },
+ {
+  "key": "G97-08",
+  "bylaw": "2008/129/3712",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "preamble",
+  "bylaw_quote": "Na temelju članka 21. stavka 1. i članka 22. stavka 2. Zakona o sigurnosno-obavještajnom sustavu Republike Hrvatske",
+  "law_provision": "ZSOS čl. 22 st. 2 (2006/79/1912)",
+  "law_quote": "te druga pitanja od značaja za rad OTC-a koja nisu uređena ovim Zakonom ili uredbom iz stavka 1. ovoga članka, uredit će se Pravilnikom o unutarnjem redu koji donosi ravnatelj OTC-a uz suglasnost Savjeta za koordinaciju sigurnosno-obavještajnih agencija.",
+  "reason": "The OTC director does have a rule-making power for 'druga pitanja od značaja za rad OTC-a' (čl. 22 st. 2), and ZSOS has no specific provision on OTC cards (čl. 62 covers only SOA and VSOA), so an ID card falls within that catch-all; adopting it as a separate rulebook rather than inside the Pravilnik o unutarnjem redu is a matter of form. The one condition the law sets is the consent of the Savjet za koordinaciju; the preamble does not mention it, but a preamble's silence does not prove the consent was lacking. Whether the Savjet consented is a fact not in the published texts; if it did not, the whole Pravilnik lacks its statutory condition. čl. 21 st. 1 (appointment of the director) is indeed no rule-making basis, but citing it is harmless.",
+  "one_line": "The OTC card rulebook rests on a power the law gives the OTC director only with the consent of a coordination council; whether that consent was given cannot be seen from the published text."
+ },
+ {
+  "key": "G97-09",
+  "bylaw": "2008/129/3712",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 10 st. 3",
+  "bylaw_quote": "Službena osoba koja je izgubila iskaznicu odnosno značku snosi troškove oglasa i izrade nove iskaznice odnosno značke.",
+  "law_provision": "Zakon o državnim službenicima čl. 129 st. 1 and čl. 130 (2023/155/2358), applied through ZSOS čl. 22 st. 3 and čl. 68 st. 1 (2006/79/1912)",
+  "law_quote": "Državni službenik dužan je naknaditi štetu koju u službi ili u svezi sa službom namjerno ili iz krajnje nepažnje nanese državnom tijelu.",
+  "reason": "The director's rulebook puts the cost of the NN notice and of a new card and badge on every official who lost them, with no fault condition at all. OTC staff fall under ZSOS Glava VII and otherwise the Zakon o državnim službenicima (ZSOS čl. 22 st. 3, čl. 68 st. 1), which makes an official liable to the employer only for damage caused intentionally or by gross negligence (ZDS 2023 čl. 129 st. 1; ZDS 2005 čl. 116 st. 1 when adopted) and only after the head of body establishes it after hearing the official (čl. 130). čl. 22 st. 2 lets the director regulate the OTC's work and staff 'odgovornosti' only for matters not regulated by law, and liability for damage is regulated by the ZDS. The defence that the clause merely restates ordinary liability fails because it drops the statutory fault threshold, so it imposes a money duty on staff without a legal basis.",
+  "one_line": "The OTC director's rulebook makes any official who loses a card pay for its replacement regardless of fault, although the civil-service law allows recovery only for intent or gross negligence."
+ },
+ {
+  "key": "G97-11",
+  "bylaw": "2008/64/2178",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "preamble",
+  "bylaw_quote": "Vlada Republike Hrvatske je, na sjednici održanoj 29. svibnja 2008. godine donijela",
+  "law_provision": "ZSOS čl. 20 st. 1 (2006/79/1912)",
+  "law_quote": "propisat će se Uredbom Vlade o obvezama iz područja nacionalne sigurnosti za pravne i fizičke osobe u telekomunikacijama, koju Vlada donosi na prijedlog Savjeta za koordinaciju sigurnosno-obavještajnih agencija.",
+  "reason": "čl. 20 st. 1 does require a proposal of the Savjet za koordinaciju, and neither the 2008 preamble nor the 2013 amending Uredba (2013/76/1539) records one, while sister uredbe of 2006 name their proposer. But a preamble that omits the proposer does not show that no proposal was made; Croatian law sets no rule that a missing mention voids the act. Whether the Savjet proposed the Uredba is a fact in the Government's session files, not in the published texts. The Uredba is still in force (ZEK 2022 čl. 52-54 refer to it as the 'posebni propis').",
+  "one_line": "The law says the Government adopts this telecom-surveillance regulation on the proposal of a security council; the preamble does not mention such a proposal, but whether one existed cannot be checked from the published texts."
+ },
+ {
+  "key": "G97-12",
+  "bylaw": "2008/64/2178",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu",
+  "bylaw_provision": "čl. 1.a (added by 2013/76/1539 čl. 1); čl. 20 st. 1",
+  "bylaw_quote": "Ovom Uredbom se u pravni poredak Republike Hrvatske prenosi Direktiva 2006/24/EZ Europskog parlamenta i Vijeća od 15. ožujka 2006.",
+  "law_provision": "ZSOS čl. 19 st. 5 (2006/79/1912); Zakon o elektroničkim komunikacijama čl. 53 st. 1 and čl. 54 st. 4 (2022/76/1116); Directive 2006/24/EZ (not checked)",
+  "law_quote": "Pravne i fizičke osobe iz članka 18. stavka 1. ovoga Zakona dužne su čuvati podatke o ostvarenom telekomunikacijskom prometu koji se odnose na korisnike usluga kroz vremensko razdoblje od godinu dana.",
+  "reason": "Under Croatian law alone there is no hierarchy defect: the retention duty comes from the laws themselves (ZSOS čl. 19 st. 5, one year; ZEK 2022 čl. 53 st. 1), and ZEK čl. 54 st. 4 expressly sends the detailed categories to this 'posebni propis', which the Uredba supplies. The finding rests entirely on the invalidity of Directive 2006/24/EZ and on CJEU case law on general retention (C-293/12 and later), which the reviewer cited from memory and which cannot be checked from the cache (EUR-Lex data here is metadata only). Whether a general 12-month retention for national-security purposes is compatible with Directive 2002/58 and the Charter is an EU-law question; it would also affect the laws, not only the Uredba.",
+  "one_line": "The telecom regulation's data-retention rules follow Croatian laws; whether general retention breaches EU law after the CJEU judgments is an EU-law question that could not be checked here."
+ }
+]
