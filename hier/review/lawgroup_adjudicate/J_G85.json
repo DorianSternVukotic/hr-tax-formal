@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G85-00",
+  "bylaw": "2023/53/925",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/925",
+   "title": "Pravilnik o upravljanju i obnavljanju robnih zaliha",
+   "id": "2023/53/925#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 2",
+   "bylaw_quote": "Iznimno, robne zalihe mogu se stjecati i sukladno odluci Vlade Republike Hrvatske bez provođenja postupka javne nabave, kad to nalaže žurnost djelovanja",
+   "law_provision": "Zakon o javnoj nabavi (NN 120/16), čl. 131. st. 1. t. 3.",
+   "law_quote": "u onoj mjeri u kojoj je to prijeko potrebno ako, iz razloga iznimne žurnosti izazvane događajima koje javni naručitelj nije mogao predvidjeti, nije moguće pridržavati se rokova propisanih za otvorene ili ograničene postupke",
+   "explanation": "A ministerial rulebook allows goods to be acquired 'without a public procurement procedure' on a Government decision whenever 'urgency' requires. Neither the Zakon o strateškim robnim zalihama (checked all articles: čl. 4. st. 2, 5. st. 6, 13) nor ZJN contains such an exemption; ZJN permits urgency only as a negotiated procedure without prior publication (čl. 131), under strict conditions (unforeseeable events, minimum necessary), which is still a procurement procedure. I found no exemption for robne zalihe in ZJN (searched 'robne zalihe', exemptions in čl. 41-43). The bylaw thus widens the grounds beyond ZJN and EU Directive 2014/24 art. 32 by a Government decision; a bylaw cannot derogate from a statute.",
+   "defence": "Read together with the cross-reference to 'žurnost' and čl. 5. st. 6 of the Zakon, the clause may be shorthand for the ZJN urgency procedure, and the Government decision must still respect ZJN.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G85-02",
+  "bylaw": "2023/53/925",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/925",
+   "title": "Pravilnik o upravljanju i obnavljanju robnih zaliha",
+   "id": "2023/53/925#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1 and 6",
+   "bylaw_quote": "pravom korištenja od 30 % – 50 % ukupno uskladištene količine robe, koju skladištar nadomješta istovrsnom robom",
+   "law_provision": "Zakon o strateškim robnim zalihama (NN 141/22), čl. 13. st. 3 and čl. 10",
+   "law_quote": "Roba koja čini robne zalihe obnavlja se prodajom i kupnjom robe te davanjem u zajam radi obnavljanja robnih zaliha.",
+   "explanation": "The law lists three ways of renewing stocks: sale, purchase and loan; sales are decided by the Government (čl. 10). The bylaw adds a fourth, a 'right of use' of 30-50% of the stored state-owned goods for the warehouse keeper, with no price, no security and no Government decision, and obliges the keeper to hold the full quantity on 1-31 December. Čl. 13. st. 6 delegates the 'postupak', not new modes of disposing of state property. The same scheme in 926 čl. 18 st. 2 serves as payment in kind in place of the storage fee.",
+   "defence": "The right of use is a loan in disguise (zajam, čl. 13. st. 3), with replacement in kind, and čl. 13. st. 6 expressly covers 'sve druge potrebne radnje'; the Government's Godišnji program can approve it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G85-04",
+  "bylaw": "2023/53/926",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/926",
+   "title": "Pravilnik o skladištenju robnih zaliha",
+   "id": "2023/53/926#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 4",
+   "bylaw_quote": "Skladištari iz stavka 1. ovog članka ne mogu biti pravne i fizičke osobe koje su u prijašnjem poslovanju robnim zalihama s Ravnateljstvom otuđili robne zalihe ili mu na bilo koji način nanijele štetu.",
+   "law_provision": "Zakon o strateškim robnim zalihama (NN 141/22), čl. 15. st. 1 and 3",
+   "law_quote": "Poslovi skladištenja ne mogu se povjeriti pravnim i fizičkim osobama kojima je u posljednjih pet godina pravomoćnom sudskom odlukom ili rješenjem o prekršaju izrečena zaštitna mjera",
+   "explanation": "Čl. 15. st. 3 of the law is a closed list of grounds excluding a person from warehousing: a protective measure in the last five years, or negligence causing a quality fall. The bylaw adds a new permanent ground, any past damage 'in any way' to Ravnateljstvo, without time limit, finding of fault or court decision, and decided by Ravnateljstvo. This limits a person's access to a business activity (Ustav čl. 49, 16) beyond what the law provides; the delegation in čl. 16. st. 4 covers a rulebook on warehousing, not new exclusion grounds, and čl. 15. st. 1 only refers to 'uvjeti' (qualifications).",
+   "defence": "Čl. 15. st. 1 leaves 'uvjeti za obavljanje tih poslova' open and čl. 16. st. 4 authorises the rulebook, so integrity conditions may be set; čl. 15. st. 3 may be read as a minimum, not an exhaustive list.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G85-05",
+  "bylaw": "2023/53/926",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/926",
+   "title": "Pravilnik o skladištenju robnih zaliha",
+   "id": "2023/53/926#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 3",
+   "bylaw_quote": "Ukoliko Skladištar propusti poduzeti radnje u rok iz stavka 2. ovog članka, nastalu štetu snosi Skladištar.",
+   "law_provision": "Zakon o strateškim robnim zalihama (NN 141/22), čl. 15. st. 2 and čl. 17. st. 3",
+   "law_quote": "Prava i obveze u svezi sa skladištenjem iz stavka 1. ovoga članka uređuju se ugovorom između skladištara i Ravnateljstva.",
+   "explanation": "The bylaw makes the warehouse keeper bear the whole damage whenever it misses a 24-hour/3-day notice deadline, regardless of who caused the damage or whether the late notice caused any loss. A liability (a sanction-like duty to compensate) is created by a ministerial rulebook although the law leaves rights and duties of storage to the contract (čl. 15. st. 2) and liability to general law (ZOO). I searched the law for liability rules for skladištari: only čl. 17 (contract duties) and čl. 22-23 (misdemeanours) exist.",
+   "defence": "The rule only describes consequences already accepted in the storage contract and may be read as limited to the damage caused by the delay (ZOO).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G85-06",
+  "bylaw": "2023/53/926",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/926",
+   "title": "Pravilnik o skladištenju robnih zaliha",
+   "id": "2023/53/926#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18 st. 1-2 and čl. 17 st. 1",
+   "bylaw_quote": "Umjesto naknade (skladišnine) Skladištar ima pravo korištenje od 30 % do 50 % ukupno uskladištene količine robe",
+   "law_provision": "Zakon o strateškim robnim zalihama (NN 141/22), čl. 13. st. 3 and čl. 15. st. 2",
+   "law_quote": "Roba koja čini robne zalihe obnavlja se prodajom i kupnjom robe te davanjem u zajam radi obnavljanja robnih zaliha.",
+   "explanation": "The rulebook removes the keeper's right to a storage fee for goods that must be renewed and pays in kind with a right to use 30-50% of the state's goods (see 925 čl. 8). The law contains no such form of remuneration or disposal; fee and rights are to be set by contract (čl. 15. st. 2). In addition, čl. 17. st. 1 sets the fee by an individual 'Rješenje Ravnateljstva', a unilateral act with no statutory basis (the law gives Ravnateljstvo no power to decide fees; čl. 4. st. 2 lists only procurement, warehousing, lease and renewal) and čl. 17 and 18 are inconsistent in scope.",
+   "defence": "Remuneration in kind is a contract term agreed with the keeper; the rulebook only describes the usual contract.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G85-07",
+  "bylaw": "2023/53/926",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/926",
+   "title": "Pravilnik o skladištenju robnih zaliha",
+   "id": "2023/53/926#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 1-2",
+   "bylaw_quote": "Skladištar je dužan dostaviti Ravnateljstvu sredstva osiguranja plaćanja u vrijednosti robe koja se skladišti kao što su: bjanko akceptirane mjenice",
+   "law_provision": "Zakon o strateškim robnim zalihama (NN 141/22), čl. 13. st. 6 and čl. 16. st. 4",
+   "law_quote": "davanje instrumenata osiguranja za robne zalihe i sve druge potrebne radnje propisuje ministar nadležan za gospodarstvo pravilnikom o upravljanju i obnavljanju robnih zaliha",
+   "explanation": "The law delegates security instruments to the rulebook on management and renewal (čl. 13. st. 6, i.e. 925), whereas this rulebook, issued under čl. 16. st. 4 (warehousing and lease), imposes on every keeper blank bills of exchange, notarised statements, annual BON-1 and solvency data. Čl. 16. st. 4 does not name security or financial reporting duties. The duty to hand over blank bills and notarised promissory notes burdens property and enterprise without clear statutory basis.",
+   "defence": "Security for stored goods is a core 'postupak skladištenja' and 925 čl. 9 treats it similarly; čl. 16. st. 4 is wide.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G85-11",
+  "bylaw": "2023/53/927",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/927",
+   "title": "Pravilnik o zakupu skladišta",
+   "id": "2023/53/927#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 t. 2",
+   "bylaw_quote": "Izjavu pravne i fizičke osobe s ovjerenim potpisom kod javnog bilježnika, kojom se dokazuje da u posljednjih pet godina pravomoćnom sudskom odlukom ili rješenjem o prekršaju nije izrečena zaštitna mjera zabrane obavljanja određenih djelatnosti",
+   "law_provision": "Zakon o strateškim robnim zalihama (NN 141/22), čl. 15. st. 3 and čl. 16. st. 1",
+   "law_quote": "Neiskorištena skladišta i oprema u vlasništvu Republike Hrvatske, a kojima raspolaže Ravnateljstvo, mogu se dati u zakup pravnim i fizičkim osobama na određeno vrijeme.",
+   "explanation": "Čl. 15. st. 3 of the law bars persons with protective measures only from entrusting WAREHOUSING (skladištenje); it does not apply to lessees (čl. 16 has no such bar). The rulebook demands from every bidder a notarised statement (cost) that no such measure was imposed in five years, and the sentence ends in a garbled reference to 'skladištarima'. Čl. 7 is also an exclusion criterion for bidders, which the law does not provide.",
+   "defence": "A lease tender may require integrity evidence as a condition of the tender (čl. 16. st. 4 'pravilnik o zakupu'), ZZKPP čl. 4. st. 2 permits conditions of this kind for debts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G85-12",
+  "bylaw": "2023/53/927",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/927",
+   "title": "Pravilnik o zakupu skladišta",
+   "id": "2023/53/927#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1-2",
+   "bylaw_quote": "Pravo podnošenja ponude za sudjelovanje na javnom natječaju, imaju sve fizičke i pravne osobe, državljani Republike Hrvatske i državljani država članica Europske unije",
+   "law_provision": "Zakon o strateškim robnim zalihama (NN 141/22), čl. 16. st. 1",
+   "law_quote": "mogu se dati u zakup pravnim i fizičkim osobama na određeno vrijeme",
+   "explanation": "The law lets Ravnateljstvo lease to legal and natural persons without distinction of nationality. The rulebook limits natural persons to Croatian and EU citizens, and makes other persons bid only if they meet the conditions for acquiring ownership of real estate in Croatia (reciprocity), although a lease does not transfer ownership. This limits access to state premises (Ustav čl. 49) without legal basis; EU citizens are equal, so no EU-law issue arises. I searched ZZKPP (čl. 4, 6): no nationality condition.",
+   "defence": "Reciprocity for acquiring rights in real estate is a policy choice within 'uvjeti natječaja'; ZV čl. 354 may be applied by analogy.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
