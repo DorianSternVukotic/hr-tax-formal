@@ -361,3 +361,31 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Tooling: eval_lawgroup.py sorts batch ids numerically (G100 sorted before G92 and named the file
   lawgroup_eval_G100_G99.json); report_tables.py counts only batches whose review has landed, so batches planned
   for the next round no longer inflate the bylaw count.
+
+## Round 12 (2026-12-11; matija/claude-code, chained after round 11)
+- plan-r12: select_lawgroup.py new 49 6 -> G102-G111 (10 batches, 51 bylaws): zaštita životinja, javno-privatno
+  partnerstvo, carinska služba, Vlada (uredbe o uredima, e-Pristojbe), tržište toplinske energije, poljoprivreda
+  (classification, school scheme, direct support), radno vrijeme mobilnih radnika (tahografi), protuminsko
+  djelovanje, odgoj i obrazovanje u osnovnoj i srednjoj školi, državne matice. Same setup as rounds 10-11. The
+  5-hour usage limit stopped the G109/G111 adjudications mid-run at 18:10; they were resumed after the reset.
+- Results: 91 rows adjudicated: 46 confirmed (43 findings + 3 lapse claims: 2020/145/2807, 2022/79/1150 spent;
+  2000/3/20 repealed by 2017/105/2412, title only, text not cached), 35 rejected, 10 unsure (EU texts not cached;
+  ZSDU čl. 38 st. 3 consent not visible; school-scheme penalties that may restate EU rules). Report +43 rows:
+  law-group final 579 (339/215/25) over 588 bylaws; 314 of 504 new bylaws in force have a confirmed defect
+  (208 a high one).
+  Strongest: Naredba ordering sterilisation of owned dogs in 12 Međimurje settlements (G102-01, Ustavni sud
+  U-I-702/2018 confirms only an inspector may order it for owned animals); bans for people with convictions or
+  pending proceedings in animal shelters and boarding facilities without a law (G102-09/14); pet sales only
+  "izravno iz uzgoja" (G102-17); customs officers' firearms against any "izravni napad" (G104-06) and physical
+  force on grounds the law gives only for orders (G104-00); heat suppliers made the licensing authority for meter
+  installers, and an appeal to HERA the law does not give (G106-05/04); school-scheme supplier exclusions with no
+  basis (G107-07); tachograph workshops forced to have a test track though the law allows rollers (G108-03);
+  deminer card costs and trainee insurance shifted onto individuals (G109-00/03); promoted teachers obliged to work
+  for the Ministry without consent (G110-11); paper matica vjenčanih still required after NN 98/19 (G111-01).
+- Cost: 3.99M subagent tokens recorded with task.py done. Weekly usage on this account 47% at the end of round 11
+  and 47% after the 18:30 reset of the 5-hour window (the 5-hour limit, not the weekly one, was the constraint).
+- Notes: NN 78/2024 holds no ZZŽ amendment (only U-I-702/2018), so the ZZŽ consolidation is complete; Agencija za
+  JPP / AIK ceased 1 Jan 2019 (2018/115/2242) and the JPP Uredba and register Pravilnik were never aligned (G103);
+  2009/96/2395 (produženi stručni postupak) kept as an orphan with its authorisation removed by NN 152/14 (G110-00).
+- Not cached: text of 2017/105/2412; Rješenja NN 68/2016 and 155/2022 on deminer card costs; Državni pedagoški
+  standard NN 63/08; EU texts (Reg. 165/2014, 2201/2003, 2019/1111, Dir. 2023/1791, 2010/63) only as metadata.
