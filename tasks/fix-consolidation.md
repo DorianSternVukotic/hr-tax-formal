@@ -1,10 +1,10 @@
 id: fix-consolidation
 title: Fix known errors in our consolidated law texts
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: ms/claude-code
+claimed: 2026-12-11T08:02Z
+heartbeat: 2026-12-11T08:02Z
+expires: 2026-12-11T20:02Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ Stale law text caused 14% of adjudicator rejections in rounds 3-4. Known errors 
 
 ## Log
 - 2026-12-10T12:00Z dorian/claude-code: created
+- 2026-12-11T08:02Z ms/claude-code: claimed
