@@ -8,7 +8,7 @@ bylaws that are dead letters.
 - **Results:** [`hier/out/report/REPORT.md`](hier/out/report/REPORT.md) with the full lists in the same folder
   (`high_findings.md`, `appendix_A_bylaws.md`, `final_*_findings.json`).
 - **Method and history:** [`hier/review/STATUS.md`](hier/review/STATUS.md); the reviewer and adjudicator briefs
-  are in [`hier/review/`](hier/review/).
+  are in [`hier/review/`](hier/review/). The data flow, in diagrams: [`hier/PIPELINE.md`](hier/PIPELINE.md).
 - **How findings are made:** a reviewer reads a group of bylaws against their law and reports conflicts with
   verbatim quotes; a separate adjudicator, on a stronger model, tries to refute each medium or high finding from
   the official texts and confirms, rejects or leaves it unsure. Every quote is checked by script against the
