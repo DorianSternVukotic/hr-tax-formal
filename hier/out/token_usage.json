@@ -1,23 +1,23 @@
 {
  "task_start_utc": "2026-12-04T13:36:25Z",
- "as_of_utc": "2026-12-12T01:11:04+00:00",
+ "as_of_utc": "2026-12-12T01:13:36+00:00",
  "total": {
-  "input_tokens": 48450,
-  "cache_creation_input_tokens": 112169856,
-  "cache_read_input_tokens": 4227809200,
-  "output_tokens": 28267827,
-  "requests": 24154,
-  "thinking_tokens": 17116005,
-  "total": 4368295333
+  "input_tokens": 48466,
+  "cache_creation_input_tokens": 112182083,
+  "cache_read_input_tokens": 4230575750,
+  "output_tokens": 28276076,
+  "requests": 24162,
+  "thinking_tokens": 17119345,
+  "total": 4371082375
  },
  "main_session": {
-  "input_tokens": 3622,
-  "cache_creation_input_tokens": 5893872,
-  "cache_read_input_tokens": 417460386,
-  "output_tokens": 1416954,
-  "requests": 1813,
-  "thinking_tokens": 471484,
-  "total": 424774834
+  "input_tokens": 3638,
+  "cache_creation_input_tokens": 5906099,
+  "cache_read_input_tokens": 420226936,
+  "output_tokens": 1425203,
+  "requests": 1821,
+  "thinking_tokens": 474824,
+  "total": 427561876
  },
  "subagents": {
   "count": 328,
@@ -79,6 +79,16 @@
    "requests": 1621,
    "thinking_tokens": 1555551,
    "total": 305857824
+  },
+  "Maintainer's private work (not in this repository)": {
+   "agents": 15,
+   "input_tokens": 1422,
+   "cache_creation_input_tokens": 3967639,
+   "cache_read_input_tokens": 118028191,
+   "output_tokens": 1030196,
+   "requests": 699,
+   "thinking_tokens": 408181,
+   "total": 123027448
   },
   "Adjudicate pilot batch": {
    "agents": 6,
@@ -200,16 +210,6 @@
    "thinking_tokens": 43068,
    "total": 22577717
   },
-  "Verify news picks batch D": {
-   "agents": 1,
-   "input_tokens": 210,
-   "cache_creation_input_tokens": 348120,
-   "cache_read_input_tokens": 20477030,
-   "output_tokens": 105665,
-   "requests": 104,
-   "thinking_tokens": 54261,
-   "total": 20931025
-  },
   "Verify stale law refs pack": {
    "agents": 1,
    "input_tokens": 202,
@@ -219,26 +219,6 @@
    "requests": 101,
    "thinking_tokens": 56856,
    "total": 20645155
-  },
-  "Verify news picks batch B": {
-   "agents": 1,
-   "input_tokens": 222,
-   "cache_creation_input_tokens": 510520,
-   "cache_read_input_tokens": 19296982,
-   "output_tokens": 119901,
-   "requests": 110,
-   "thinking_tokens": 75631,
-   "total": 19927625
-  },
-  "Verify news picks batch C": {
-   "agents": 1,
-   "input_tokens": 198,
-   "cache_creation_input_tokens": 328877,
-   "cache_read_input_tokens": 17118010,
-   "output_tokens": 87189,
-   "requests": 97,
-   "thinking_tokens": 40938,
-   "total": 17534274
   },
   "Blind re-check adjudication RC0": {
    "agents": 1,
@@ -280,16 +260,6 @@
    "thinking_tokens": 47787,
    "total": 15280898
   },
-  "Verify news picks batch E": {
-   "agents": 1,
-   "input_tokens": 142,
-   "cache_creation_input_tokens": 521509,
-   "cache_read_input_tokens": 12780108,
-   "output_tokens": 147657,
-   "requests": 71,
-   "thinking_tokens": 85487,
-   "total": 13449416
-  },
   "Verify abolished bodies pack HX-1": {
    "agents": 1,
    "input_tokens": 166,
@@ -299,16 +269,6 @@
    "requests": 83,
    "thinking_tokens": 37195,
    "total": 13313723
-  },
-  "Update private doc with round": {
-   "agents": 1,
-   "input_tokens": 130,
-   "cache_creation_input_tokens": 488221,
-   "cache_read_input_tokens": 11822427,
-   "output_tokens": 88178,
-   "requests": 63,
-   "thinking_tokens": 36741,
-   "total": 12398956
   },
   "Verify Ustavni sud warnings (U4)": {
    "agents": 1,
@@ -320,16 +280,6 @@
    "thinking_tokens": 23158,
    "total": 11597807
   },
-  "Verify news picks batch A": {
-   "agents": 1,
-   "input_tokens": 122,
-   "cache_creation_input_tokens": 339684,
-   "cache_read_input_tokens": 11020758,
-   "output_tokens": 104252,
-   "requests": 60,
-   "thinking_tokens": 55014,
-   "total": 11464816
-  },
   "Verify descriptive law references": {
    "agents": 1,
    "input_tokens": 128,
@@ -339,16 +289,6 @@
    "requests": 64,
    "thinking_tokens": 60581,
    "total": 11446553
-  },
-  "Fold round 6 into private doc": {
-   "agents": 1,
-   "input_tokens": 106,
-   "cache_creation_input_tokens": 269142,
-   "cache_read_input_tokens": 8004576,
-   "output_tokens": 77950,
-   "requests": 51,
-   "thinking_tokens": 29223,
-   "total": 8351774
   },
   "Quote-check side findings": {
    "agents": 1,
@@ -370,16 +310,6 @@
    "thinking_tokens": 27131,
    "total": 6264055
   },
-  "Fold round 9 into private doc": {
-   "agents": 1,
-   "input_tokens": 80,
-   "cache_creation_input_tokens": 246749,
-   "cache_read_input_tokens": 5847128,
-   "output_tokens": 69505,
-   "requests": 39,
-   "thinking_tokens": 6214,
-   "total": 6163462
-  },
   "Triage calibration CAL1": {
    "agents": 1,
    "input_tokens": 80,
@@ -389,16 +319,6 @@
    "requests": 40,
    "thinking_tokens": 6985,
    "total": 4299503
-  },
-  "Fold round 8 into private doc": {
-   "agents": 1,
-   "input_tokens": 58,
-   "cache_creation_input_tokens": 223093,
-   "cache_read_input_tokens": 3938438,
-   "output_tokens": 42175,
-   "requests": 28,
-   "thinking_tokens": 6737,
-   "total": 4203764
   },
   "Resolve items blocked by missing acts": {
    "agents": 1,
@@ -430,16 +350,6 @@
    "thinking_tokens": 17402,
    "total": 4113081
   },
-  "Fill All-findings doc tab": {
-   "agents": 1,
-   "input_tokens": 46,
-   "cache_creation_input_tokens": 240606,
-   "cache_read_input_tokens": 2944066,
-   "output_tokens": 103593,
-   "requests": 23,
-   "thinking_tokens": 1318,
-   "total": 3288311
-  },
   "Triage calibration CAL2": {
    "agents": 1,
    "input_tokens": 54,
@@ -449,56 +359,6 @@
    "requests": 27,
    "thinking_tokens": 4626,
    "total": 2704078
-  },
-  "Fold round 7 into private doc": {
-   "agents": 1,
-   "input_tokens": 42,
-   "cache_creation_input_tokens": 182002,
-   "cache_read_input_tokens": 2077453,
-   "output_tokens": 20267,
-   "requests": 20,
-   "thinking_tokens": 3653,
-   "total": 2279764
-  },
-  "Add News shortlist tab to doc": {
-   "agents": 1,
-   "input_tokens": 32,
-   "cache_creation_input_tokens": 153388,
-   "cache_read_input_tokens": 1571774,
-   "output_tokens": 37382,
-   "requests": 16,
-   "thinking_tokens": 804,
-   "total": 1762576
-  },
-  "Add G01-25 row to private doc": {
-   "agents": 1,
-   "input_tokens": 28,
-   "cache_creation_input_tokens": 87620,
-   "cache_read_input_tokens": 926458,
-   "output_tokens": 8953,
-   "requests": 14,
-   "thinking_tokens": 1098,
-   "total": 1023059
-  },
-  "Independent review of mediation law": {
-   "agents": 1,
-   "input_tokens": 2,
-   "cache_creation_input_tokens": 6712,
-   "cache_read_input_tokens": 199097,
-   "output_tokens": 14348,
-   "requests": 1,
-   "thinking_tokens": 9890,
-   "total": 220159
-  },
-  "Read Prekrižje Plešivičko wiki page": {
-   "agents": 1,
-   "input_tokens": 4,
-   "cache_creation_input_tokens": 21396,
-   "cache_read_input_tokens": 3886,
-   "output_tokens": 3181,
-   "requests": 2,
-   "thinking_tokens": 1172,
-   "total": 28467
   }
  },
  "agents": [
@@ -516,7 +376,7 @@
    },
    "total": 220159,
    "agent": "agent-abde6b9b507306aea",
-   "description": "Independent review of mediation law",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "claude-opus-5-5"
   },
   {
@@ -3683,7 +3543,7 @@
    },
    "total": 3288311,
    "agent": "agent-a9ca66e90548a92cc",
-   "description": "Fill All-findings doc tab",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "sonnet"
   },
   {
@@ -4227,7 +4087,7 @@
    },
    "total": 12398956,
    "agent": "agent-ad87e2cc6bb409fc0",
-   "description": "Update private doc with round 5",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "claude-opus-5-5"
   },
   {
@@ -4618,7 +4478,7 @@
    },
    "total": 8351774,
    "agent": "agent-a6bfd80564306d48d",
-   "description": "Fold round 6 into private doc",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "claude-opus-5-5"
   },
   {
@@ -4652,7 +4512,7 @@
    },
    "total": 1023059,
    "agent": "agent-a24405ef21931c076",
-   "description": "Add G01-25 row to private doc",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "sonnet"
   },
   {
@@ -4737,7 +4597,7 @@
    },
    "total": 2279764,
    "agent": "agent-acf31b8d50ddb45e6",
-   "description": "Fold round 7 into private doc",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "sonnet"
   },
   {
@@ -4924,7 +4784,7 @@
    },
    "total": 4203764,
    "agent": "agent-a45a0c6ccbd3fc68f",
-   "description": "Fold round 8 into private doc",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "sonnet"
   },
   {
@@ -5621,7 +5481,7 @@
    },
    "total": 6163462,
    "agent": "agent-a2a43705d4d02796a",
-   "description": "Fold round 9 into private doc",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "sonnet"
   },
   {
@@ -5638,7 +5498,7 @@
    },
    "total": 20931025,
    "agent": "agent-a3c7b8368656821b3",
-   "description": "Verify news picks batch D",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "opus"
   },
   {
@@ -5655,7 +5515,7 @@
    },
    "total": 11464816,
    "agent": "agent-a8b12c7932f63ea9b",
-   "description": "Verify news picks batch A",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "opus"
   },
   {
@@ -5672,7 +5532,7 @@
    },
    "total": 19927625,
    "agent": "agent-ac6f3682936800881",
-   "description": "Verify news picks batch B",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "opus"
   },
   {
@@ -5689,7 +5549,7 @@
    },
    "total": 13449416,
    "agent": "agent-ac1d29178f484804c",
-   "description": "Verify news picks batch E",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "opus"
   },
   {
@@ -5706,7 +5566,7 @@
    },
    "total": 17534274,
    "agent": "agent-a31763f0a58fcf7e4",
-   "description": "Verify news picks batch C",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "opus"
   },
   {
@@ -5740,7 +5600,7 @@
    },
    "total": 1762576,
    "agent": "agent-a0ce11fe67a81202f",
-   "description": "Add News shortlist tab to doc",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "sonnet"
   },
   {
@@ -5757,7 +5617,7 @@
    },
    "total": 28467,
    "agent": "agent-af28dd508d58e01c8",
-   "description": "Read Prekrižje Plešivičko wiki page",
+   "description": "Maintainer's private work (not in this repository)",
    "model_requested": "claude-haiku-5-5"
   },
   {

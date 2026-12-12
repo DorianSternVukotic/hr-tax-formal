@@ -70,6 +70,9 @@ def main(start: str) -> None:
         meta = p.with_name(p.stem + ".meta.json")
         m = json.loads(meta.read_text(encoding="utf-8")) if meta.exists() else {}
         desc = m.get("description") or p.stem
+        # this file is published: work outside the repository (private notes, other projects) gets a neutral label
+        if re.search(r"\bdoc\b|news|mediation|wiki|shortlist", desc, re.I):
+            desc = "Maintainer's private work (not in this repository)"
         t |= {"agent": p.stem, "description": desc, "model_requested": m.get("model")}
         agents.append(t)
         add(groups[re.sub(r"\s+[A-Z]?\d+[a-z]?(?::.*)?$", "", desc).strip() or desc], t)
