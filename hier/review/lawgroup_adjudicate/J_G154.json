@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G154-00",
+  "bylaw": "2025/110/1575",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/110/1575",
+   "title": "Pravilnik o evidencijama Hrvatskoga zavoda za zapošljavanje",
+   "id": "2025/110/1575#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 43. st. 3. toč. 6., 8. i 9.",
+   "bylaw_quote": "broj zaposlenih radnika državljana Republike Hrvatske odnosno državljana države članice EGP-a ili Švicarske Konfederacije na puno radno vrijeme u trenutku podnošenja zahtjeva je najmanje 16 % broja zaposlenih radnika državljana trećih zemalja",
+   "law_provision": "Zakon o strancima, čl. 99. st. 11. (NN 55/2026, čl. 26., in force from 2026-06-04) and Zakon o tržištu rada čl. 20 / ZoS čl. 99. st. 17.",
+   "law_quote": "u trenutku podnošenja zahtjeva najmanje 20 % broja zaposlenih radnika državljana trećih zemalja",
+   "explanation": "The Pravilnik (NN 110/25) mirrors art. 99 of the Zakon o strancima as it stood after NN 40/25 (16 % / 8 % ratios; turnover of 10,000 EUR monthly for 6 months). NN 55/2026 rewrote art. 99: the ratios are now 20 % (st. 11) and 10 % (st. 12), the money test is an inflow on the transaction account of at least 100,000 EUR (legal person) or 40,000 EUR (natural person) over 12 months (st. 1 toč. 7), and new conditions were added (no blocked account for over 30 days, active activity linked to the occupation, all tax returns filed). Art. 69. st. 5 of NN 55/2026 ordered the minister to align the Pravilnik within six months of entry into force (NN 55/2026 was published 2026-05-27, in force 2026-06-04, so the deadline ran out about 2026-12-04). No amending pravilnik is in the cache (index search of titles up to NN 142/2026). Art. 43. st. 3 therefore states conditions for the HZZ opinion that differ from the statute (16 %/8 % instead of 20 %/10 %, turnover instead of inflow, missing new conditions); as a bylaw it cannot override the statute, and HZZ staff reading it would apply wrong thresholds. The same drift affects art. 43 st. 3 toč. 3 (one year employment) only in wording, which matches.",
+   "defence": "The statute prevails automatically as lex superior and the minister's six-month alignment duty has only just run; HZZ may apply art. 99 directly. The defect is a missed alignment, not a bad delegation.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G154-01",
+  "bylaw": "2025/110/1575",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/110/1575",
+   "title": "Pravilnik o evidencijama Hrvatskoga zavoda za zapošljavanje",
+   "id": "2025/110/1575#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 38. st. 1.",
+   "bylaw_quote": "Prijavu potrebe za radnikom (Obrazac PR) dostavlja poslodavac Zavodu elektroničkim putem portala Burza rada.",
+   "law_provision": "Zakon o tržištu rada, čl. 32. st. 1. (NN 118/18)",
+   "law_quote": "Poslodavac može potrebu za radnikom dostaviti Zavodu osobno, poštom, elektroničkim putem ili na drugi način.",
+   "explanation": "Art. 32. st. 1 ZTR gives the employer a free choice of channel (in person, post, electronic or otherwise) and only requires the prescribed form where a public competition is legally mandatory (st. 2). The Pravilnik, issued under art. 20 ZTR (manner of registration and keeping of records), makes the Burza rada portal the only channel for every employer. Art. 38. st. 3 also lets HZZ publish the notice of an employer under a duty to hold a public competition without the agreement that art. 32. st. 3 ZTR requires ('U dogovoru s poslodavcem'). Searched ZTR for other basis (art. 20, 32, 33; sector provisions): none allows excluding the other channels.",
+   "defence": "Art. 20 ZTR delegates the 'način prijavljivanja' and record-keeping, and a portal-only rule can be read as such a modality; the law's 'ili na drugi način' could be satisfied by a portal login for employers without access.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G154-02",
+  "bylaw": "2025/110/1575",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/110/1575",
+   "title": "Pravilnik o evidencijama Hrvatskoga zavoda za zapošljavanje",
+   "id": "2025/110/1575#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 25. toč. 1.",
+   "bylaw_quote": "Ostali tražitelji zaposlenja prestaju se voditi u evidenciji Zavoda u sljedećim slučajevima: 1. ako ne daju podatke za popunjavanje obrazaca iz članka 11. ovoga Pravilnika",
+   "law_provision": "Zakon o tržištu rada, čl. 18. (NN 118/18)",
+   "law_quote": "Zavod prestaje voditi ostalog tražitelja zaposlenja u evidenciji ako se ta osoba: 1. ne javi Zavodu u roku od šest mjeseci od zadnje prijave ili 2. odjavi s evidencije.",
+   "explanation": "Art. 18 ZTR lists two grounds on which HZZ stops recording an 'ostali tražitelj zaposlenja' (no contact within six months of the last registration; deregistration). Art. 25 of the Pravilnik adds a third ground, refusal to give the data for the Radni profil (Obrazac P-2), and ties the six-month period to the date the forms were filled in rather than the last registration. Ending a person's status is a limitation of a position the statute regulates exhaustively; art. 20 ZTR only authorises the manner of registration and the keeping of records. Compare art. 17 st. 1 ZTR, which for unemployed persons lists 23 grounds and does not include refusal to give data either.",
+   "defence": "Without the data the record cannot be kept, so non-cooperation can be read as an implicit deregistration or as part of the 'način vođenja' of records; the person can re-register at once.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G154-05",
+  "bylaw": "2019/28/586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/586",
+   "title": "Pravilnik o aktivnom traženju posla i raspoloživosti za rad",
+   "id": "2019/28/586#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21. toč. 4., 9. i 10.",
+   "bylaw_quote": "ako odbije sudjelovanje u postupku profesionalne selekcije iz članka 17. ovoga Pravilnika",
+   "law_provision": "Zakon o tržištu rada, čl. 11. st. 1. i 3. (NN 118/18) and čl. 17. st. 1. toč. 19.-20.",
+   "law_quote": "Smatra se da nezaposlena osoba aktivno traži posao ako: – provodi aktivnosti radi utvrđivanja profesionalnog plana traženja posla odnosno sporazuma za uključivanje na tržište rada iz članka 24. ovoga Zakona",
+   "explanation": "Art. 11. st. 1 ZTR defines active job search by three criteria (carrying out activities to establish the plan, adhering to the plan or agreement, applying to employers/answering adverts); st. 3 authorises the minister to set only the 'način provođenja' of those activities. Art. 21 of the Pravilnik lists eleven cases in which a person 'ne ispunjava uvjete o aktivnom traženju posla', which under art. 17. st. 1 toč. 20 ZTR ends the unemployed status (and under art. 58. st. 1 toč. 14 the cash benefit, with a three-month bar under art. 19. st. 1 toč. 3). Several of those cases are not tied to the statutory criteria: non-attendance at group information (toč. 4), refusal to take part in professional selection (toč. 9) and professional orientation (toč. 10, which per art. 18. st. 2 may include 'psihološko-medicinsku obradu'), which are not part of any plan activity unless the advisor put them there. The statute names refusal only of an educational programme (art. 17. st. 1 toč. 19) as a separate ground. Loss of status and benefit are created by a bylaw.",
+   "defence": "Art. 17. st. 1 toč. 20 and art. 11 ZTR leave 'aktivnosti' open and art. 3 st. 1 toč. 9 of the Pravilnik can be read as listing activities the plan or the Zavod's call (art. 11. st. 2 raspoloživost) may require; professional orientation and selection are named in art. 21-22 ZTR as part of preparation for employment.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G154-06",
+  "bylaw": "2019/28/586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/586",
+   "title": "Pravilnik o aktivnom traženju posla i raspoloživosti za rad",
+   "id": "2019/28/586#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1. toč. 5. i čl. 21. toč. 6.",
+   "bylaw_quote": "ako odbije dati podatke iz članka 5. stavka 1. ovoga Pravilnika zbog čega se ne može utvrditi Profesionalni plan iz članka 10. ovoga Pravilnika",
+   "law_provision": "Zakon o tržištu rada, čl. 24. st. 1. i 3. (NN 118/18); Ustav čl. 37.",
+   "law_quote": "Zavod u suradnji s nezaposlenom osobom utvrđuje profesionalni plan nezaposlene osobe radi pripreme za zapošljavanje i traženja posla u roku od 60 dana od dana prijave nezaposlene osobe Zavodu",
+   "explanation": "Art. 5. st. 1 toč. 5 of the Pravilnik has the advisor collect data on a person's 'socijalnim i zdravstvenim prilikama', and art. 21 toč. 6 treats refusal to provide any of the listed data as failure to seek work actively, i.e. a ground for loss of unemployed status (art. 17. st. 1 toč. 20 ZTR) and of the benefit. Art. 24. st. 3 ZTR says the plan contains occupations and activities according to the person's professional, work and personal abilities; ZTR mentions health status only for professional selection ('po potrebi zdravstvenog stanja', art. 25 as in force) and for rehabilitation, not as data every unemployed person must disclose. Health data are special-category data; Ustav čl. 37 requires the conditions of processing to be set by law, and the sanction for refusal is created by the bylaw. Searched ZTR for 'zdravstven' and 'osobni podaci': no general duty to disclose.",
+   "defence": "Social and health circumstances are relevant to the person's abilities (art. 24. st. 3 ZTR) and to exemptions (e.g. art. 17. st. 3), and HZZ processes data under its statutory tasks; the Pravilnik only says what the advisor collects.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G154-07",
+  "bylaw": "2019/28/586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/586",
+   "title": "Pravilnik o aktivnom traženju posla i raspoloživosti za rad",
+   "id": "2019/28/586#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 6. st. 2., 3. i 4.",
+   "bylaw_quote": "Individualne konzultacije nezaposlena osoba i savjetnik za zapošljavanje obavljaju u dogovorenom vremenu jedanput tjedno, a najduže u roku od osam tjedana.",
+   "law_provision": "Pravilnik o aktivnom traženju posla, čl. 6. st. 2. (same act)",
+   "law_quote": "uz obvezu izvršavanja individualnih konzultacija osobnim dolaskom najmanje jedanput unutar 12 tjedana.",
+   "explanation": "Art. 6 gives three different intervals: st. 2 requires attendance in person at least once within 12 weeks, st. 3 says consultations take place once a week 'a najduže u roku od osam tjedana', and st. 4 sets four weeks for benefit recipients 'iznimno od stavka 2.'. St. 3 is not framed as an exception, so a person who attends every 10 weeks satisfies st. 2 and breaches st. 3. Because art. 21 toč. 3 makes a missed consultation a ground for loss of status and benefit, the ambiguity matters. Text that would settle it: an amendment or a statement in the Profesionalni plan form.",
+   "defence": "St. 3 can be read as the advisor's scheduling duty and st. 2 as the person's minimum, and the plan itself sets the frequency.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G154-08",
+  "bylaw": "2019/28/587",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/587",
+   "title": "Pravilnik o odgovarajućem smještaju",
+   "id": "2019/28/587#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1. i 2.",
+   "bylaw_quote": "Podatke i fotografije iz stavka 1. ovoga članka poslodavac je dužan dostaviti Zavodu u roku od pet dana od dana primitka zahtjeva.",
+   "law_provision": "Zakon o tržištu rada, čl. 17. st. 5. (NN 118/18)",
+   "law_quote": "Ministar nadležan za rad pravilnikom će propisati što se smatra odgovarajućim smještajem u smislu stavka 2. točke 3. ovoga članka.",
+   "explanation": "The authorisation in art. 17. st. 5 ZTR is limited to defining what counts as suitable accommodation for the rule in art. 17. st. 2 toč. 3 (a refusal of a job away from home without accommodation does not end the unemployed status). Art. 4 of the Pravilnik instead imposes a duty on private employers to deliver data and photographs of the accommodation to HZZ within five days of a request. That duty, with a deadline, is not a definition and is not in the statute. I searched ZTR for 'smještaj', 'fotograf' and employer duties to supply data: the only employer provisions are art. 32 (optional notice of vacancy) and the sanctions article; the ZoS is unrelated. The Pravilnik gives no consequence for non-delivery, but the duty is stated in mandatory terms ('dužan'). Ustav čl. 16 and 50 (limits on enterprise freedom only by law).",
+   "defence": "The data are needed so HZZ can verify the statutory condition 'osiguran odgovarajući smještaj'; an employer who wants HZZ to refer unemployed people to a post away from home has a practical interest, and it is a modality of the definition.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G154-10",
+  "bylaw": "2019/28/592",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/592",
+   "title": "Pravilnik o sadržaju i obliku ugovora o sezonskom radu u poljoprivredi",
+   "id": "2019/28/592#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7.",
+   "bylaw_quote": "Poslodavac za sezonske radnike u poljoprivredi nema obvezu voditi evidenciju o radnicima, niti im dostavljati isprave o plaći prema općim propisima o radu.",
+   "law_provision": "Zakon o tržištu rada, čl. 79. st. 6. i čl. 80. st. 1. (NN 118/18); Zakon o radu, čl. 5. st. 1. i čl. 93. st. 1. (NN 93/14)",
+   "law_quote": "Poslodavac je dužan voditi evidenciju o radnicima koji su kod njega zaposleni.",
+   "explanation": "The authorisation in art. 79. st. 6 ZTR is for the 'sadržaj i oblik' of the seasonal contract. Art. 7 of the Pravilnik instead exempts agricultural employers from two duties the Zakon o radu imposes: keeping the evidence of workers (art. 5. st. 1, which also requires working-time data) and delivering a payslip within 15 days of payment (art. 93. st. 1). Art. 80. st. 1 ZTR says the general labour law applies to the protection of the seasonal worker's rights, and art. 80. st. 2 lists the only exemptions (loss of unemployed status, benefit suspension, pension payment); neither art. 79 nor art. 80 releases the employer from the Zakon o radu duties. A bylaw cannot disapply duties set by a statute and removes a right of the worker (payslip) without a statutory basis. Zakon o radu art. 5. st. 4 and art. 93 as quoted are from NN 93/14; I did not check whether later amendments changed them.",
+   "defence": "The coupon-based contract is a special regime and the Pravilnik only clarifies that the simplified regime replaces the general documents; art. 80. st. 1 ZTR applies general labour rules only 'na odgovarajući način'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
