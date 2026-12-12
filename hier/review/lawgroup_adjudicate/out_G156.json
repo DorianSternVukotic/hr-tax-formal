@@ -1,0 +1,47 @@
+[
+ {
+  "key": "G156-00",
+  "bylaw": "1999/17/348",
+  "verdict": "CONFIRMED",
+  "status": "orphan",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "no_legal_basis",
+  "bylaw_provision": "preamble",
+  "bylaw_quote": "Na temelju članka 67. stavka 1. točke 23. Zakona o Hrvatskoj narodnoj banci (\"Narodne novine\" 35/95 - pročišćeni tekst) i članka 70. Zakona o bankama (\"Narodne novine\" 161/98)",
+  "law_provision": "Zakon o kreditnim institucijama 2008, čl. 373 st. 4 (2008/117/3371)",
+  "law_quote": "Do stupanja na snagu propisa na temelju ovoga Zakona na odgovarajući se način primjenjuju propisi doneseni na temelju Zakona o bankama (»Narodne novine«, br. 84/02. i 141/06.).",
+  "reason": "The card form implemented čl. 70 st. 1 ZoB 1998 (1998/161/1983), under which inspectors acted on an authorisation of the governor 'uz predočenje službene iskaznice inspektora Hrvatske narodne banke'. ZoB 2002 (2002/84/1388) repealed that law (čl. 192 st. 1) and its čl. 118 st. 1, like every later law up to ZKI 2026 čl. 304 st. 2 (2026/22/254), requires only an authorisation of the governor and no card. The only bridge, ZoB 2002 čl. 192 st. 3, fell with ZoB 2002 on 1.1.2009: ZKI 2008 čl. 373 st. 4 carries over only regulations made under ZoB 84/02 and 141/06, and on the HNB-law side ZoHNB 2008 čl. 116 (2008/75/2484) carries over only acts made under ZoHNB 36/01 and 135/06; ZKI 2013 čl. 388 and ZKI 2026 čl. 388 keep closed lists that omit it. No cached NN act repeals or replaces it (text search of the whole cache for its title and for references to NN 17/99), so it is an orphan, not formally repealed. It imposes no duty on banks or the public and limits no outside right: its duties (report a lost card, hand it back, temporary withdrawal) bind only HNB staff, so the residual defect is a dead, unrepealed act in NN.",
+  "one_line": "The 1999 rule on the HNB inspector ID card rests on a 1998 banking-law article that no longer exists and no transitional clause keeps it, so it is a dead act that was never formally repealed; it only affects HNB's own staff."
+ },
+ {
+  "key": "G156-01",
+  "bylaw": "1999/32/642",
+  "verdict": "CONFIRMED",
+  "status": "orphan",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "no_legal_basis",
+  "bylaw_provision": "čl. 4 st. 2",
+  "bylaw_quote": "Uz prijavu za polaganje stručnog bankarskog ispita kandidat je dužan podnijeti i dokaze da ispunjava uvjete iz članka 2. ovog Pravilnika, te platiti naknadu za troškove polaganja stručnog bankarskog ispita čiju visinu utvrđuje Savjet Hrvatske narodne banke.",
+  "law_provision": "Zakon o bankama 2002, čl. 192 st. 1 (2002/84/1388)",
+  "law_quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti Zakon o bankama (»Narodne novine«, br. 161/98.).",
+  "reason": "The exam existed only because čl. 24 st. 2 ZoB 1998 required candidates to prove their qualifications 'uspješnim polaganjem stručnog bankarskog ispita'; ZoB 2002 repealed that law from 25.7.2002 (čl. 192 st. 1) and its conditions for board members (čl. 25) contain no exam, nor does any later law (ZKI 2008, 2013, 2026 have no such provision). The bridge in ZoB 2002 čl. 192 st. 3 applied old rules only mutatis mutandis, and an exam rule had nothing to apply to once the exam was gone; the bridge itself ended with ZoB 2002 on 1.1.2009, since ZKI 2008 čl. 373 st. 4 covers only rules made under ZoB 84/02 and 141/06; ZoHNB 2008 čl. 116 covers only acts under ZoHNB 36/01 and 135/06. No cached act repeals it (whole-cache search; the 2003/95/1213 and 2009/1/29 HNB decisions are not cached and could contain an express repeal, which would make the status 'repealed'). As an unrepealed orphan its text still imposes duties without any legal basis: every proposed board candidate must apply for the exam and pay a fee (čl. 2, čl. 4) and may not retake it for six months (čl. 9); no current law or HNB act makes the exam a condition, so in practice it is dead letter.",
+  "one_line": "The 1999 banking-exam rule implements an exam that the law abolished in 2002 and nothing has kept it alive since 2009, yet it was never repealed and its text still tells board candidates to apply and pay a fee."
+ },
+ {
+  "key": "G156-02",
+  "bylaw": "1999/32/643",
+  "verdict": "CONFIRMED",
+  "status": "lapsed",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "lapsed",
+  "bylaw_provision": "preamble",
+  "bylaw_quote": "Na temelju članka 67. stavak 1. točka 23. Zakona o Hrvatskoj narodnoj banci (\"Narodne novine\" br. 35/95) i članka 24. stavak 2. Zakona o bankama (\"Narodne novine\" br. 161/98)",
+  "law_provision": "Zakon o kreditnim institucijama 2026, čl. 388 st. 4 t. 3 (2026/22/254)",
+  "law_quote": "Odluka o procjeni primjerenosti predsjednika uprave, člana uprave, člana nadzornog odbora i nositelja ključne funkcije u kreditnoj instituciji (»Narodne novine«, br. 20/21. i 104/22.)",
+  "reason": "Its basis, čl. 24 ZoB 1998, was repealed by ZoB 2002 čl. 192 st. 1 from 25.7.2002; čl. 192 st. 3 kept the old rules only until rules were made under ZoB 2002, and HNB then adopted a decision on the same subject, 'Odluka o postupku izdavanja prethodne suglasnosti Hrvatske narodne banke za imenovanje člana uprave banke' (2003/95/1213; title as in data/nn_index.jsonl, text not cached), followed by 2009/1/29 under ZKI 2008. In any case nothing has carried it over since 1.1.2009: ZKI 2008 čl. 373 st. 4 covers only rules made under ZoB 84/02 and 141/06, ZoHNB 2008 čl. 116 only acts under ZoHNB 36/01 and 135/06, and today prior approval of board members is governed by ZKI 2026 with the HNB Odluka o procjeni primjerenosti kept in force by čl. 388 st. 4 t. 3. Its exam requirement (čl. 3 t. 5, čl. 8 st. 2) already lacked a basis under ZoB 2002 čl. 25, which lists the conditions without any exam. The pravilnik is replaced and no longer in force; the express repeal clause of the 2003 decision could not be read.",
+  "one_line": "The 1999 rule on HNB approval of bank board members was replaced by later HNB decisions under the 2002 and later banking laws and is no longer in force."
+ }
+]
