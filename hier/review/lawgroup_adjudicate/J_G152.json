@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G152-01",
+  "bylaw": "2019/108/2175",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/108/2175",
+   "title": "Pravilnik o lovniku",
+   "id": "2019/108/2175#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1.",
+   "bylaw_quote": "Pravo na osposobljavanje za lovnika ima svaka osoba koja je državljanin Republike Hrvatske i koja ima položen lovački ispit te ispunjava uvjete za držanje i nošenje lovačkog oružja.",
+   "law_provision": "Zakon o lovstvu, čl. 59. st. 2. (NN 99/18)",
+   "law_quote": "Poslove lovnika obavlja osoba koja je osposobljena za poslove lovnika, posjeduje važeću lovačku iskaznicu i iskaznicu lovnika koju izdaje HLS te ima važeći oružni list za držanje i nošenje oružja u svrhu lova.",
+   "explanation": "Čl. 59 st. 2 lists the conditions for a lovnik exhaustively: training, a valid hunting card, a lovnik card and a gun licence. It contains no citizenship condition and does not require a Croatian lovački ispit (a valid card is enough, and a foreign hunting card under Pravilnik 2022/48/604 čl. 9 is a valid card). The Pravilnik adds both conditions as a gate to the training itself, so persons who meet every condition of the Zakon (e.g. an EU national with a hunting card and a gun licence) can never become lovnici. When the legislator wanted citizenship it said so (čl. 73 st. 3, training for lovac: 'državljanin Republike Hrvatske'); čl. 59 st. 5 only authorises 'uvjete i način izobrazbe'. Limiting access to a function by nationality is a limit of a right that only a law may set (Ustav čl. 16, čl. 55) and may also engage the free movement of EU workers/establishment (TFEU, not checked here). Breach of the lovnik's duties is now sanctioned (Zakon čl. 96 as rewritten by 2026/128/1518), so the extra conditions have real effect.",
+   "defence": "Čl. 59 st. 5 authorises 'uvjete i način izobrazbe' and entry conditions to a course are naturally 'uvjeti izobrazbe'; the lovnik handles weapons and the same Zakon limits the lovac course to citizens (čl. 73 st. 3), so the ministry may have mirrored that.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-02",
+  "bylaw": "2019/108/2175",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/108/2175",
+   "title": "Pravilnik o lovniku",
+   "id": "2019/108/2175#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 1.-3., čl. 11., čl. 13. st. 2.-5.",
+   "bylaw_quote": "HLS je dužan najkasnije u roku od 30 dana od dana podnošenja urednog zahtjeva iz stavka 2. ovoga članka izdati iskaznicu lovnika.",
+   "law_provision": "Zakon o lovstvu, čl. 59. st. 5. (NN 99/18)",
+   "law_quote": "Uvjete i način izobrazbe, izgled uvjerenja o osposobljenosti i iskaznice lovnika te dužnosti lovnika ministar propisuje pravilnikom.",
+   "explanation": "Čl. 59 st. 5 authorises four things: conditions and manner of training, the look of the certificate and of the card, and the duties of the lovnik. It does not authorise the manner of issuing, validity, loss or return of the card. Where the legislator wanted that it said so expressly: čl. 67 st. 5 ('način izdavanja lovačke iskaznice') and čl. 70 st. 7 ('način izdavanja sokolarske iskaznice'). Still the Pravilnik regulates the whole life cycle of the card: request by the lovoovlaštenik with a list of documents (a photo, copy of the gun licence), HLS duty to check the SLE and to issue within 30 days (čl. 13), validity tied to the hunting contract (čl. 10 st. 1-2), a duty of the lovnik to return the card at once and of the lovoovlaštenik to return it to HLS within 30 days (čl. 10 st. 3), duty to report loss and to publish the loss in Narodne novine before a new card is issued (čl. 11). These impose duties on private parties (and the lovnik is sanctioned for breaching duties under the Pravilnik, čl. 96 Zakona as rewritten in 2026) without an authorisation. Searched the whole Zakon for 'iskaznic', 'lovnik' and HLS: no other delegation.",
+   "defence": "'Izgled ... iskaznice' and 'dužnosti lovnika' can be read broadly: a card cannot work without rules on who requests it and when it expires, and čl. 59 st. 2 itself says HLS 'izdaje' the card, so the executing rules are implied.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-03",
+  "bylaw": "2019/108/2175",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/108/2175",
+   "title": "Pravilnik o lovniku",
+   "id": "2019/108/2175#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1.-2.",
+   "bylaw_quote": "Osposobljavanje za lovnika provodi Hrvatski lovački savez (u daljnjem tekstu: HLS) na temelju programa osposobljavanja kojega donosi i javno objavljuje HLS.",
+   "law_provision": "Zakon o lovstvu, čl. 59. st. 5. (NN 99/18)",
+   "law_quote": "Uvjete i način izobrazbe, izgled uvjerenja o osposobljenosti i iskaznice lovnika te dužnosti lovnika ministar propisuje pravilnikom.",
+   "explanation": "The Zakon gives the content of the training (conditions and manner) to the minister's pravilnik. The Pravilnik hands the training programme (content, duration, form of delivery, method of checking, staffing and premises, st. 2) to HLS, a voluntary association, with no approval by the Ministry and with publication left unspecified ('javno objavljuje', not Narodne novine). The binding content of the training that leads to a status needed to work as lovnik is thus set by a private body in a document that is not a propis published under Ustav čl. 90. Compare čl. 73 st. 7 Zakona, where the programme for lovac/lovočuvar training is prescribed by the minister's pravilnik. This is a sub-delegation the Zakon does not provide (HLS only 'provodi' the training, čl. 59 st. 4; its public powers are those 'povjerene ovim Zakonom', čl. 10 st. 3).",
+   "defence": "HLS 'provodi' the training under čl. 59 st. 4, and drawing up a curriculum is an implementing detail; the Pravilnik still fixes the structure (st. 2-4) and requires exam and certificate.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-04",
+  "bylaw": "2019/108/2175",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/108/2175",
+   "title": "Pravilnik o lovniku",
+   "id": "2019/108/2175#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 1.-2., čl. 14. st. 1.",
+   "bylaw_quote": "Evidenciju o izdanim iskaznicama lovnika vodi HLS, a evidencija sadrži:",
+   "law_provision": "Zakon o lovstvu, čl. 73. st. 7. (NN 99/18)",
+   "law_quote": "način vođenja upisnika o izdanim uvjerenjima o osposobljenosti ministar propisuje pravilnikom.",
+   "explanation": "Čl. 8 (register of certificates, including the OIB of each participant) and čl. 14 (register of lovnik cards with name, address, hunting ground, dates) create two registers of personal data kept by HLS. Čl. 59 st. 5 does not authorise any register. The Zakon authorises a 'upisnik o izdanim uvjerenjima' only for the lovac, lovočuvar and trophy-assessor courses (čl. 73 st. 7), which shows that the legislator names registers when it wants them. Under Ustav čl. 37 personal data may be collected and processed without consent only 'uz uvjete određene zakonom'; a Pravilnik that sets up a register with OIB and addresses with no word in the Zakon does not meet that. Čl. 14 st. 2 also imposes a duty on HLS to show the register to the Ministry.",
+   "defence": "Keeping a record of cards issued is inherent in 'izdavanje' by an authority with public powers (čl. 10 st. 3), the data are minimal, and the processing is covered by the GDPR basis of a task in the public interest.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-06",
+  "bylaw": "2019/108/2176",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/108/2176",
+   "title": "Pravilnik o lovačkim psima",
+   "id": "2019/108/2176#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 3. st. 2., čl. 2. st. 2.",
+   "bylaw_quote": "Popis pasmina lovačkih pasa po skupinama kao i izmjenu i dopunu popisa objavljuje ministarstvo nadležno za poslove lovstva na svojim mrežnim stranicama.",
+   "law_provision": "Zakon o lovstvu, čl. 69. st. 4. (NN 99/18)",
+   "law_quote": "Uvjete i način korištenja lovačkih pasa u lovu ministar propisuje pravilnikom.",
+   "explanation": "Čl. 3 st. 1 allows only 'pasmine ... koje je dopušteno koristiti u lovu' and čl. 2 st. 2 allows only pedigree ('čistokrvni') trained dogs; which breeds belong to which group (and therefore which dogs may be used for which game, čl. 5) is left to a list that the Ministry publishes, and later changes, on its website. The Zakon assigns this to the minister's pravilnik (čl. 69 st. 4), and breaching it is a misdemeanour (čl. 93 st. 1 t. 18 Zakona, 'ako dopusti lov sa psom suprotno podzakonskom propisu iz članka 69. stavka 4.'). A norm that determines what is permitted or punishable must be published in Narodne novine before it takes effect (Ustav čl. 90 st. 1-2); a list that exists only on a web page and can be changed by the Ministry without any act is not. The Pravilnik has no annex with the list. The Zakon also does not require pedigree dogs (čl. 69 st. 1: 'lovački psi'), so čl. 2 st. 2 narrows the Zakon through this list.",
+   "defence": "The list is an expert catalogue (breed classification follows the kennel-club register), not a legal rule; the rule is the group scheme in the Pravilnik itself, and publishing a reference list online is only a technical convenience.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-07",
+  "bylaw": "2019/108/2176",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/108/2176",
+   "title": "Pravilnik o lovačkim psima",
+   "id": "2019/108/2176#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 1.-2.",
+   "bylaw_quote": "Lovnu obuku lovačkih pasa smije provoditi lovac koji ima uza se važeću lovačku iskaznicu i prethodno izdano pisano dopuštenje lovoovlaštenika.",
+   "law_provision": "Zakon o lovstvu, čl. 69. st. 4. (NN 99/18)",
+   "law_quote": "Uvjete i način korištenja lovačkih pasa u lovu ministar propisuje pravilnikom.",
+   "explanation": "The authorisation covers use of dogs 'u lovu'. Čl. 7 regulates training of dogs, which by the bylaw's own terms happens without catching or shooting game ('bez hvatanja ili odstrjela divljači') and so is not hunting: it requires a hunting card and the lovoovlaštenik's written permission, and limits the area to 100 ha chosen by the lovoovlaštenik. The Zakon treats training as separate from hunting (čl. 63 st. 1 t. 2 lets the Ministry by rješenje allow hunting in the closed season for 'lovne obuke ... lovačkih pasa'). Čl. 7 thus makes a lawful activity (training one's own dog) depend on a private person's permit and on a card, a limit of a right set by bylaw only. I searched the whole Zakon ('obuk', 'pas'): no other authorisation.",
+   "defence": "'Korištenje u lovu' presupposes trained dogs, and rules on training are a condition of use; the lovoovlaštenik controls access to the hunting ground anyway, so the permit only restates his property/hunting right.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-11",
+  "bylaw": "2022/48/604",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/48/604",
+   "title": "Pravilnik o uvjetima i načinu lova",
+   "id": "2022/48/604#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 6., čl. 9. t. 1.",
+   "bylaw_quote": "Cijenu lovačke iskaznice određuje HLS.",
+   "law_provision": "Zakon o lovstvu, čl. 67. st. 4. i čl. 10. st. 3. (NN 99/18; čl. 67 rewritten by 2026/128/1518 čl. 20)",
+   "law_quote": "Lovačku iskaznicu izdaje HLS osobi koja je položila lovački ispit.",
+   "explanation": "The hunting card is the document without which nobody may hunt (čl. 67 st. 1 Zakona) and HLS issues it as a public power ('ostale poslove koji su mu kao javne ovlasti povjerene ovim Zakonom', čl. 10 st. 3). The Zakon says nothing on a price; čl. 67 st. 5 (st. 7 when the Pravilnik was made) authorises the minister to prescribe the 'način izdavanja'. The Pravilnik lets HLS alone set the price of the card, with no cap, no criteria and no approval, and čl. 9 t. 1 adds that the Croatian card is valid only 'uz važeću identifikacijsku markicu koja se izdaje za svaku pojedinu lovnu godinu', a yearly additional document that the Zakon does not know. A payment that every hunter must make to obtain a right to hunt, fixed by the recipient and not by law, is a fee imposed without a legal basis (Ustav čl. 16; čl. 19 on bodies with public powers). Searched the whole Zakon for 'cijen', 'naknad', HLS: no authorisation to set a price for the card or marker.",
+   "defence": "HLS is an association and may charge for its services; the Pravilnik only records who sets the price, and 'način izdavanja' includes the economic conditions of issue.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-12",
+  "bylaw": "2022/48/604",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/48/604",
+   "title": "Pravilnik o uvjetima i načinu lova",
+   "id": "2022/48/604#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 2., čl. 9. t. 2., čl. 11.",
+   "bylaw_quote": "a stranim državljanima na temelju dokaza o ispunjavanju uvjeta za lov prema propisima zemlje iz koje dolaze",
+   "law_provision": "Zakon o lovstvu, čl. 67. st. 5. (NN 99/18, valid when the Pravilnik was made)",
+   "law_quote": "HLS smije izdati lovačku iskaznicu osobi koja je položila lovački ispit i navršila 17 godina i šest mjeseci života.",
+   "explanation": "The Zakon lets HLS issue a hunting card only to a person who has passed the lovački ispit (čl. 67 st. 5 at the time, čl. 67 st. 4 today: 'osobi koja je položila lovački ispit'), and the course for that exam is open to Croatian citizens only (čl. 73 st. 3). The Pravilnik creates a separate card for foreigners (30 days, 3 days for falconry, one year; čl. 9 t. 2, čl. 11) issued on proof of the conditions in the home country, with no Croatian exam. That may be sensible, but it contradicts the wording of the Zakon and is not a matter of 'način izdavanja'. The Zakon has no provision on foreign hunters (searched 'stran', 'inozem'). The point matters because the Zakon sanctions hunting without a card (čl. 92 st. 1 t. 17) and the foreign-hunter system depends entirely on the bylaw.",
+   "defence": "Čl. 67 st. 5 authorises 'uvjete i način lova' and 'način izdavanja lovačke iskaznice'; hunting by foreigners is a long-standing practice (the earlier Pravilnik NN 70/10 had it) and refusing it would conflict with EU free movement of services.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-13",
+  "bylaw": "2022/48/604",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/48/604",
+   "title": "Pravilnik o uvjetima i načinu lova",
+   "id": "2022/48/604#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16. st. 12.-14. (izmijenjen 2025/84/1120 čl. 4.)",
+   "bylaw_quote": "Knjižne blokove iz članka 1. stavka 1. točke 2. i članka 4. stavka 9. ovog Pravilnika tiska HLS i distribuira ih ovlaštenicima prava lova.",
+   "law_provision": "Zakon o lovstvu, čl. 10. st. 3. (NN 99/18)",
+   "law_quote": "HLS u smislu ovoga Zakona obavlja poslove u provedbi projekata osiguranja šteta u lovištima te ostale poslove koji su mu kao javne ovlasti povjerene ovim Zakonom.",
+   "explanation": "The paper hunting-permit books must be used until 31 March 2028 (2025/84/1120 čl. 5 as extended by 2026/28/326) and by this rule only HLS may print and distribute them; every lovoovlaštenik must obtain them from HLS, which keeps a register of who got which book (st. 13) and lets the Ministry and inspection see it (st. 14). Čl. 67 st. 5 Zakona gives the minister the 'obrazac dopuštenja za lov' and the 'način izdavanja ... obrasca dopuštenja', but not the right to give a private association an exclusive position to print and distribute them. The Zakon lists HLS's public tasks (čl. 10 st. 3: only those conferred by the Zakon; čl. 67 st. 4 and 59 and 73 name its tasks) and printing/distribution of hunting forms is not among them. A compulsory single supplier is a duty on all lovoovlaštenici and restricts competition without a legal basis.",
+   "defence": "Standardised numbered forms need a central printer to prevent forgery, and the minister may organise 'način izdavanja' of the permit form in this way.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-17",
+  "bylaw": "2026/107/1287",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/107/1287",
+   "title": "Pravilnik o sokolarstvu",
+   "id": "2026/107/1287#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2. st. 1. t. 1. i 3., čl. 7. st. 2., čl. 9. st. 2., 4.-5., čl. 13., čl. 14.",
+   "bylaw_quote": "Kandidat koji ne podnese uredan zahtjev, ne priloži dokaze iz stavka 4. ovoga članka ili ne podnese zahtjev u propisanom roku, ne može pristupiti polaganju sokolarskog ispita.",
+   "law_provision": "Zakon o lovstvu, čl. 70. st. 7. (NN 99/18)",
+   "law_quote": "Način lova pticama grabljivicama i program polaganja sokolarskog ispita, visinu troškova sokolarskog ispita, obrazac sokolarske iskaznice i način izdavanja sokolarske iskaznice ministar propisuje pravilnikom.",
+   "explanation": "Čl. 70 st. 7 authorises five items: manner of hunting with raptors, the programme of the exam, the amount of the costs, the form of the card and the manner of issuing the card. It does not authorise the procedure of the exam or conditions for sitting it. The Pravilnik nonetheless sets: a prerequisite hunting exam and a mentor with five years of practice whose statement must be attached (čl. 2, 7, 9 st. 4); an application window of 1 September to 15 December, only electronic through SLE and after registering on ePoljoprivreda, with loss of the right to sit the exam if missed (čl. 9 st. 2-5); a single postponement, deemed failure on non-appearance or withdrawal (čl. 14); retake only at the next sitting (čl. 13). The legislator knew how to give 'način polaganja ispita' to the minister (čl. 73 st. 7 for the lovac exam) and did not do it here. Rules that end a person's right to sit the exam, or deem it failed, limit a right and must rest on a law (Ustav čl. 16). The Zakon also has no condition that a falconer first pass the hunting exam beyond using raptors 'u lovu' (čl. 70 st. 2).",
+   "defence": "'Program polaganja' and 'način izdavanja iskaznice' reasonably include the organisation of the exam and the conditions of access; an exam cannot be run without a deadline and consequences of absence, and the prior mentoring is part of the programme.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-18",
+  "bylaw": "2026/107/1287",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/107/1287",
+   "title": "Pravilnik o sokolarstvu",
+   "id": "2026/107/1287#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 3.",
+   "bylaw_quote": "Strane osobe mogu sokolariti u Republici Hrvatskoj ako su stekle uvjete za sokolarstvo prema propisima zemlje iz koje dolaze i iste uvjete mogu dokazati.",
+   "law_provision": "Zakon o lovstvu, čl. 70. st. 2.-3. (NN 99/18)",
+   "law_quote": "Osoba koja koristi ptice grabljivice u lovu, uz ispunjavanje uvjeta propisanih odredbom članka 67. stavka 1. ovoga Zakona, mora imati i sokolarsku iskaznicu.",
+   "explanation": "Čl. 70 st. 2 applies to 'osoba' without distinction: whoever hunts with raptors needs a sokolarska iskaznica, which the Ministry issues only after a passed falconry exam (st. 3). Čl. 4 st. 1 of the Pravilnik repeats this for hunting, but st. 3 lets foreigners 'sokolariti' (defined in čl. 2 st. 1 t. 7 as training and hunting) on proof of qualifications from their country, without the Croatian card. The 2024 amendment of Pravilnik 2022/48/604 (3-day foreign card 'SAMO ZA LOV SA SOKOLARSKOM PTICOM') shows that foreigners hunt with raptors in Croatia. The bylaw thus exempts a class of persons from a legal requirement.",
+   "defence": "St. 3 is about training and recognition of foreign qualifications, not a waiver of the card for hunting, and in practice EU rules on recognition and equal treatment would require such an alternative.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-19",
+  "bylaw": "2026/107/1287",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/107/1287",
+   "title": "Pravilnik o sokolarstvu",
+   "id": "2026/107/1287#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17. st. 1.-3.",
+   "bylaw_quote": "Iznimno od stavka 2. ovoga članka, za prvo pristupanje sokolarskom ispitu iznos troška iz stavka 1. ovoga članka financira se sredstvima državnog proračuna Republike Hrvatske.",
+   "law_provision": "Zakon o lovstvu, čl. 70. st. 6. (NN 99/18)",
+   "law_quote": "Troškove polaganja sokolarskog ispita snosi kandidat.",
+   "explanation": "The Zakon says the candidate bears the exam costs, and authorises the minister to fix only the amount (st. 7). The Pravilnik makes the first sitting free to the candidate and charged to the state budget, so a minister creates an expense of the state budget and displaces a legal duty of the candidate. Čl. 9 st. 4 ('ako je kandidat obvezan snositi troškove') and čl. 17 st. 3 (payment details) assume a payer, which makes the rule hard to apply. The paragraph is also internally mis-referenced ('Iznimno od stavka 2.' in st. 2 itself; st. 1 is meant).",
+   "defence": "A minister may fix 'visinu troškova' at zero for the first attempt, and the exception favours the candidate; the budget item is a matter of the budget law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G152-20",
+  "bylaw": "2026/107/1287",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/107/1287",
+   "title": "Pravilnik o sokolarstvu",
+   "id": "2026/107/1287#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 1., 6., čl. 14. st. 1., čl. 15. st. 1., čl. 19. st. 5.",
+   "bylaw_quote": "Ministarstvo vodi evidenciju o izdanim uvjerenjima i sokolarskim iskaznicama putem SLE-a.",
+   "law_provision": "Zakon o lovstvu, čl. 51. st. 5. (NN 99/18)",
+   "law_quote": "Način vođenja Središnje lovne evidencije, obveznike upisa u evidenciju, način unosa podataka i vrste podataka koji se upisuju u evidenciju te druga pitanja s tim u vezi ministar propisuje pravilnikom.",
+   "explanation": "Under čl. 51 st. 5 the SLE content (which data go in it) is regulated by the SLE Pravilnik. That Pravilnik (čl. 4, as amended 2025) lists the groups of data: lovišta, ugovori, lovoovlaštenici, markice, dopuštenja za lov. It has no group for candidates, exam applications, exam records, certificates or falconry cards. The Pravilnik o sokolarstvu, issued under čl. 70 st. 7 (which says nothing about the SLE), nevertheless makes the SLE the only channel for applications, postponement, withdrawal and notifications (čl. 9, 14, 15) and the register of falconry certificates and cards (čl. 19 st. 5), with personal data of private persons. Both bylaws are of the same rank, but the basis for putting such data in the SLE is only in the SLE Pravilnik, which does not contain it. The mandatory electronic-only channel is also a duty on candidates.",
+   "defence": "The same minister issued both acts and the later act can be read as extending the SLE; čl. 51 st. 5 'druga pitanja s tim u vezi' is wide.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
