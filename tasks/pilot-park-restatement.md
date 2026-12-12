@@ -1,10 +1,10 @@
 id: pilot-park-restatement
 title: Pilot: one common rulebook for the park protection pravilnici
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-12T14:28Z
+heartbeat: 2026-12-12T14:28Z
+expires: 2026-12-13T02:28Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ Nine Pravilnici o zaštiti i očuvanju (national and nature parks, ZZP čl. 142)
 
 ## Log
 - 2026-12-12T14:28Z dorian/claude-code: created
+- 2026-12-12T14:28Z dorian/claude-code: claimed
