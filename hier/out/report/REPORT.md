@@ -4,7 +4,7 @@ Private working report. Not for publication or for sending to any authority with
 
 ## What was checked
 
-The order Ustav > international treaties and EU law > zakoni > podzakonski propisi, over the whole Narodne novine corpus in our cache (98,366 acts indexed). Five questions:
+The order Ustav > international treaties and EU law > zakoni > podzakonski propisi, over the whole Narodne novine corpus in our cache (98,409 acts indexed). Five questions:
 
 1. Do bylaws stay within their laws, the Ustav and EU law? (semantic review by reviewers who read both texts)
 2. Are the bylaws a law requires actually adopted, on time? Do bylaws outlive the law they rest on? (mechanical checks H1–H6, verified by sample)
@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 689 bylaws in 130 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 659 were new. Of the new ones, 60 turned out repealed or lapsed; of the 599 in force, 374 have a confirmed defect (239 a high one): 375 high and 261 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
+- **Law-grouped review, 794 bylaws in 149 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 764 were new. Of the new ones, 62 turned out repealed or lapsed; of the 702 in force, 441 have a confirmed defect (278 a high one): 439 high and 312 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -52,6 +52,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
 
 ## The most serious confirmed defects (one per bylaw)
 
+- **Pravilnik o naknadama za upise u Upisnik** (NN 2006/77/1856, čl. 11. st. 1. i 3.): The law says the Ministry of Justice decides who must repay procedure costs, but the rulebook lets FINA decide and makes its decision directly enforceable.
 - **Pravilnik o minimalnim tehničkim i drugim uvjetima koji se odnose na prodajne objekte, opremu i sredstva u prodajnim objektima i uvjetima za prodaju robe izvan prodavaonica** (NN 2009/66/1534, čl. 41): The rulebook makes shop operators bring court- and trade-register decisions that, by law, the office must look up itself.
 - **Pravilnik o dobivanju odobrenja (licencije) za rad u casinu** (NN 2010/78/2246, čl. 12. st. 3.-5.): A ministry rulebook lets the state take away a casino worker's licence for workplace misconduct and bars the worker from re-qualifying for three years, although the law only allows rules on how the licence is obtained.
 - **Pravilnik o kućnom redu u zatvorima za izvršavanje istražnog zatvora** (NN 2010/8/174, čl. 29 st. 2): The remand-prison rulebook says a prisoner cannot challenge a decision moving him to another prison, although the law lets remand prisoners complain and go to court against any decision that unlawfully restricts their rights.
@@ -63,7 +64,6 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
 - **Pravilnik o načinu izvršavanja sigurnosne mjere obveznog psihijatrijskog liječenja i obveznog liječenja od ovisnosti izrečene maloljetnicima** (NN 2013/150/3177, čl. 9): A health-ministry rulebook lets a treatment team decide how long a minor's court-ordered compulsory psychiatric or addiction treatment lasts, though the law gives that decision to the juvenile court.
 - **Pravilnik o bitnim zahtjevima, razvrstavanju, upisu proizvođača u očevidnik proizvođača, upisu medicinskih proizvoda u očevidnik medicinskih proizvoda te ocjenjivanju sukladnosti medicinskih proizvoda** (NN 2013/84/1875, čl. 12): To register as a medical-device maker, the rulebook demands proof of 'enough' qualified staff and of owned or rented production premises, conditions the law never set and did not let the minister add.
 - **Uredba o jediničnim naknadama ... posebne naknade za okoliš na vozila na motorni pogon** (NN 2014/114/2168, čl. 6. i čl. 8.): The car environmental fee is raised by up to 100% based on kilometres driven, a factor the law does not list as a basis for the fee.
-- **Pravilnik o ostvarivanju materijalnih uvjeta prihvata** (NN 2015/135/2541, čl. 4 st. 1): The reception bylaw still lets the asylum centre cut off all support, food and shelter included, in cases where the 2026 law allows only a cut to basic support, and the deadline to fix it has passed.
 
 ## Laws in force: what the detectors found and how precise they were
 
@@ -112,13 +112,13 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-10T19:07:53+00:00: **4,050,844,504 tokens** in 22,407 model requests: 3,921,170,229 read from the prompt cache, 103,602,776 new input, 26,071,499 output (of which 15,892,392 thinking). Main session 376,263,804; 299 sub-agents 3,674,580,700. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-12T01:11:04+00:00: **4,368,295,333 tokens** in 24,154 model requests: 4,227,809,200 read from the prompt cache, 112,218,306 new input, 28,267,827 output (of which 17,116,005 thinking). Main session 424,774,834; 328 sub-agents 3,943,520,499. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
-| Adjudicate law-group | 86 | 1,099,930,444 | 8,010,218 |
+| Adjudicate law-group | 96 | 1,216,726,133 | 8,860,704 |
 | Scale review | 36 | 660,745,308 | 3,988,123 |
-| Law-group review | 81 | 592,411,577 | 4,318,106 |
+| Law-group review | 91 | 647,029,971 | 4,774,626 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
 | Adjudicate pilot batch | 6 | 69,557,054 | 495,900 |
@@ -128,7 +128,7 @@ From 2026-12-04T13:36:25Z to 2026-12-10T19:07:53+00:00: **4,050,844,504 tokens**
 | Verify orphan bylaws pack H2-2 | 1 | 39,394,809 | 210,915 |
 | Verify orphan bylaws pack H2-0 | 1 | 29,920,704 | 135,308 |
 | Verify retroactive/basis pack HX-0 | 1 | 29,804,580 | 135,578 |
-| other verification (26 kinds) | 26 | 305,699,504 | 1,780,318 |
+| other verification (35 kinds) | 35 | 403,225,220 | 2,507,648 |
 
 ## Appendices
 

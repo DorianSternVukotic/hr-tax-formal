@@ -448,3 +448,39 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   built with G131.json set aside and it enters with round 15.
 - Not checked: EU texts (Dir. 2001/83, 89/105, 2010/75, 2014/32, 2014/31; Reg. 536/2014, 2016/2031, 66/2010,
   1221/2009, 2022/2472), ZEK 2008, Prekršajni zakon general items, Vlada programme decisions for State aid.
+
+## Round 17 (2026-12-12; dorian/claude-code, user: "do another 10 batches, measure usage change")
+- Law corpus rebuilt locally with the fix-consolidation changes before planning (sweep/check_consolidation.py: 0
+  failing). plan-r17: select_lawgroup.py new 49 6 -> G150-G159 (10 batches, 54 bylaws): plovidba i luke unutarnjih
+  voda, zaštita prirode (park pravilnici), lovstvo, ustanove (veleučilišta, Park prirode Učka), tržište rada,
+  zdravstvena zaštita, HNB 1999 pravilnici, Upisnik osiguranja tražbina, igre na sreću, zaštita na radu. All 10
+  reviewers (Sonnet) at once, each adjudicator (Opus) as its review landed. G146-G149 of round 16 left open.
+- Results: 124 rows adjudicated: 72 confirmed (43 high, 25 medium, 3 low, 1 lapse only), 50 rejected, 2 unsure
+  (G158-16 MUP consent to casino camera rules not visible; G159-14 unpublished Ministry "upute" for the poslovnik).
+  Not in force: all three G156 HNB pravilnici of 1999 (2 orphans of the repealed ZoB 1998 and ZoHNB 1995, 1 replaced
+  by later HNB decisions) and 2006/108/2410 (Veleučilište Slavonski Brod merged into the Sveučilište, NN 110/15).
+  Strongest: Uredba that reverses ZPLUV čl. 197 st. 1 ("tereta koji nije namijenjen daljnjoj prodaji", G150-10) and
+  port dues charged to agents and to people without a vessel (G150-02/03); park pravilnici making owners do habitat
+  works on their own land, done by the park "bez naknade" otherwise (G151-09/13/17/20), director's unpublished bans
+  on visits instead of a ministerial naredba (G151-08/12/16/19), a lifetime bar after two failed čuvar exams
+  (G151-00) and a fee for using the name "Park prirode Velebit" (G151-27); HLS setting the hunting-card price
+  (G152-11) and a citizenship condition for lovnik training (G152-01); seasonal farm work exempted from Zakon o radu
+  records and payslips (G154-10) and work-permit thresholds not aligned after the NN 55/2026 deadline (G154-00);
+  specialisation ended for "nema sklonosti" and a lifetime bar after four failed exams (G155-13/14); FINA's cost
+  decision made an ovršna isprava (G157-14) and a 190 kn prigovor fee (G157-13); a 3-day limit on certificates of
+  winnings (G158-13) and self-exclusion only for holders of an OIB (G158-04); exam fee left to an unpublished
+  odluka (G159-03) and an asbestos-removal approval regime (G159-21); Učka decree asking the Ministry's consent
+  where ZZP čl. 134 requires the Vlada's, a scheme also in ten other park decrees of NN 77/2025 and in 2026/26/293
+  (G153-16).
+- Report: law-group final 799 (447/317/35) over 794 bylaws in 149 batches; 441 of 702 new bylaws in force have a
+  confirmed defect (278 a high one). This build also brings in round 15 (G131-G139, matija/claude-code), adjudicated
+  but not integrated before. G140.json and G141.json (round 16, reviews landed, not adjudicated) were set aside
+  during the build and put back.
+- Cost: 4.95M subagent tokens recorded with task.py done (same basis as rounds 10-14). Weekly usage on this account
+  74% (01:32, start) -> 77% (02:10, last adjudication), 1% steps: 3 points, 2-4 with rounding, for 54 bylaws.
+- Coverage: 1,029 of the 2,780 bylaws in the review frame are reviewed or in planned batches (37.0%); 1,420 more
+  can be picked by select_lawgroup.py new (148 groups), 331 are pre-1995 or in groups under three.
+- Not cached: correction 2026/79/939 (G155-13/14/16 rely on 2026/71/858 čl. 10, 11, 32), the NN 155/23 amendment of
+  ZSDU, the HNB decisions 2003/95/1213, 2005/59/1140, 2009/1/29, Pravilnik o poslovima s posebnim uvjetima rada
+  NN 5/84. The G153 reviewer missed the ZVOZD amendment 2026/110/1308 (adjudicator checked it; čl. 26 st. 2 unchanged).
+- Not checked: EU texts (Dir. 2005/36, 2009/148, noise directive, GDPR, TFEU free movement for G152-01 and G158-21).
