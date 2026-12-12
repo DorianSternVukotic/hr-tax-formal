@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G157-00",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 39. st. 1. i 3.; čl. 22. st. 1. t. 7.",
+   "bylaw_quote": "Prijedlog koji nije ispravljen odnosno dopunjen ili predlagatelj to nije učinio u roku iz stavka 1. ovoga članka, Služba upisa će odbaciti zaključkom.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 9. i čl. 26. st. 2. (NN 2005/121/2249)",
+   "law_quote": "Ako odredbama ovoga Zakona nije drukčije određeno, na postupak upisa primjenjuju se na odgovarajući način opće odredbe o izvanparničnom postupku, a podredno opća pravila o parničnom postupku.",
+   "explanation": "Čl. 39. st. 1. obliges the Služba upisa to return an incomplete proposal and fix a three-day period (čl. 22. st. 1. t. 7. even says 24 hours for a supplement), and st. 3 makes the proposal be rejected (odbaciti) when the period lapses. The Zakon contains no deadline for supplementing a proposal and no rejection ground of this kind; its only gap-filler (čl. 9) sends to the general rules on non-contentious and civil procedure, where the period for curing a defective submission is set case by case by the decisionmaker, not fixed at three days (or 24 hours) in a ministerial rulebook. A preclusive time-limit that ends the party's application (and its priority, since čl. 39. st. 2 keeps the priority only if cured in time) is a limit on a right set by bylaw, contrary to Ustav čl. 16 and 90. I searched the whole Zakon (čl. 22-29) for 'rok', 'dopun', 'ispravak': nothing authorises it, and čl. 2. st. 6 delegates only 'oblik i sadržaj Upisnika' and 'unutarnje ustrojstvo i rad Službe upisa'. I did not check the text of Zakon o izvanparničnom postupku (NN 59/23) article by article.",
+   "defence": "Čl. 2. st. 6 lets the minister regulate the 'rad Službe upisa', and short periods fit the Zakon's own very short deadlines (8 days to decide, čl. 26. st. 10). The rule is a procedural detail that favours the party (priority kept if cured).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-01",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 36. st. 4.",
+   "bylaw_quote": "trebaju se predati neposredno na šalteru Službe upisa u roku od 24 sata, kada se smatra da je prijedlog potpun s trenutkom njegovog primitka elektroničkim putem i s istim danom zadržava prednosni red.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 13. st. 4. i čl. 17. st. 2. (NN 2005/121/2249)",
+   "law_quote": "Smatrat će se da je založno pravo stečeno u vrijeme (dan, sat i minutu) kada je prijedlog za upis zaprimljen u Službi upisa.",
+   "explanation": "Čl. 36. st. 4 requires a party who files electronically to hand in the paper originals within 24 hours; the text ties the priority (prednosni red) to completeness within that period. The Zakon fixes priority and the time of acquiring the lien by the moment the proposal is received (čl. 13. st. 4, čl. 17. st. 2) and sets no 24-hour period. A bylaw-made period that decides whether a creditor keeps its rank (and so its security) is a condition on a right that the Zakon neither sets nor delegates (čl. 2. st. 6 covers oblik i sadržaj and rad Službe upisa only). The consequence of missing the 24 hours is not stated in the bylaw, which adds to the uncertainty; čl. 39 would make it a rejection.",
+   "defence": "The rule favours the filer (rank from the electronic filing if originals follow promptly) and implements the Zakon's requirement of attaching originals (čl. 24. st. 1); the bylaw only organises how paper and electronic filing combine.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-02",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 42. st. 7.",
+   "bylaw_quote": "Služba upisa je dužna donijeti zaključak o glavnom upisu u roku od 8 dana od dana primitka potpunog prijedloga i propisanih isprava za taj upis",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 26. st. 10. (NN 2005/121/2249)",
+   "law_quote": "Služba upisa dužna je zaključak o zahtjevu za glavni upis donijeti u roku od osam dana od dana primitka prijedloga za glavni upis.",
+   "explanation": "The Zakon starts the eight-day decision period at receipt of the prijedlog; the bylaw starts it only at receipt of a 'potpun' proposal with all prescribed documents. Because čl. 42. st. 8 and the fiction of refusal (čl. 26. st. 10) hang on this period, the bylaw postpones the start of the deadline and so delays the decision (and the legal-remedy trigger) beyond what the Zakon allows. The Zakon provides no 'complete proposal' qualifier.",
+   "defence": "An incomplete proposal cannot be decided; čl. 39 handles completion and the Zakon's čl. 26. st. 2 presupposes a proposal that justifies the entry.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-03",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 36. st. 2. t. 2.",
+   "bylaw_quote": "kao preporučena poštanska pošiljka s dostavnicom/povratnicom na adresu upisničkog mjesta Službe upisa.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 13. st. 4. (NN 2005/121/2249)",
+   "law_quote": "Ako je prijedlog za upis upućen Službi upisa običnom ili preporučenom poštanskom pošiljkom, bit će mjerodavno vrijeme kad poštanska pošiljka bude primljena kod Službe upisa.",
+   "explanation": "The Zakon expressly contemplates proposals sent by ordinary or registered mail, but čl. 36. st. 2 lists only personal delivery at the counter and registered mail as ways to deliver the proposal and its attachments (st. 3 adds the web service). The bylaw thereby removes ordinary post, which the Zakon accepts and ties to the time-of-receipt rule. The bylaw is also internally inconsistent: čl. 5. st. 1 says proposals are delivered 'poštom' generally.",
+   "defence": "St. 2 concerns documents with delivery receipt for evidence; čl. 5. st. 1 'poštom' can be read as covering ordinary post for other submissions.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-04",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 35. t. 4.",
+   "bylaw_quote": "potvrda Središnje depozitarne agencije da dionica kod nje nije upisana na računu nematerijaliziranih vrijednosnih papira kada su predmet stjecanja dionice,",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 24. st. 1.-3. (NN 2005/121/2249)",
+   "law_quote": "Ako se upis traži na kojem drugom pravu a ne onome iz stavka 2. ovoga članka, prijedlogu treba priložiti, po mogućnosti, isprave kojima se dokazuje postojanje toga prava.",
+   "explanation": "Čl. 24 of the Zakon lists the attachments: the court decision or notarial deed, an extract from another public register where the item is entered there, and, where possible, evidence of the right. Čl. 35. t. 4 and t. 5 add mandatory attachments (a certificate of the Središnje depozitarno društvo and a certificate of another register 'u slučaju sumnje'), and čl. 42. st. 2 requires them to match the decision; absence leads to return and rejection under čl. 39. The Zakon makes evidence of the right only 'po mogućnosti' (st. 3). I searched čl. 6, 24, 26 of the Zakon for any basis for a mandatory SDA certificate and found none. Note the bylaw also names 'Središnja depozitarna agencija' (the body is today Središnje klirinško depozitarno društvo), which I did not research.",
+   "defence": "Čl. 6. st. 1 limits the Upisnik to rights not entered in another public book; proof that a share is not in the dematerialised register is the natural way to apply that limit, and čl. 2. st. 6 allows the pravilnik to regulate the content of the proposal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-05",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13. st. 1. t. 1. d) i t. 2. d)",
+   "bylaw_quote": "d) broj telefona, adresa elektroničke pošte.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 12. st. 2. (NN 2005/121/2249)",
+   "law_quote": "tvrtka, naziv, odnosno ime i prezime, adresa sjedišta ili prebivališta, M.B. pravne osobe; po potrebi i drugi podaci potrebni radi utvrđivanja istovjetnosti ovršenika",
+   "explanation": "The Zakon lists the data of the debtor entered in part A of the uložak (name, address, M.B.) and allows 'drugi podaci' only when needed to establish identity. The bylaw prescribes as standing content of part A, for every natural person debtor, phone number and e-mail address (and the ID card number with issuing police office, plus MBG), and čl. 23 carries them into the imenici. Phone and e-mail do not identify a debtor and are not needed for it; processing personal data beyond what the law sets conflicts with Ustav čl. 37. The bylaw is also internally inconsistent: čl. 37. st. 4 says a natural person gives a private phone number only 'prema vlastitoj odluci'.",
+   "defence": "'Drugi podaci' in čl. 12. st. 2 gives room, and contact data help the Služba upisa reach the party; čl. 27. st. 2 keeps phone and address non-public.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-06",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#7",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 27. st. 2.",
+   "bylaw_quote": "Podaci o JMBG, adresi i broju telefona fizičkih osoba nisu javni podaci i mogu se dati samo uz pisanu suglasnost tih osoba.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 3. st. 2. i 3. (NN 2005/121/2249)",
+   "law_quote": "Svatko je ovlašten tražiti da mu se omogući uvid u Upisnik.",
+   "explanation": "The Zakon makes the Upisnik a public book (čl. 3. st. 1) and gives everyone the right to inspect it and to obtain extracts from the glavna knjiga (čl. 3. st. 2-3), whose part A contains the debtor's address (čl. 12. st. 2). The bylaw withholds the address of natural persons from third parties unless the person consents in writing, which narrows a statutory right of access by bylaw (Ustav čl. 38 st. 4 on access to information; čl. 16). In the other direction it is protective of personal data (Ustav čl. 37), which is the strongest defence; the proper place for such a limit is the law.",
+   "defence": "Protection of personal data (Ustav čl. 37) and the Zakon's 'po potrebi i drugi podaci'; a debtor's address is not needed to find the entry, since čl. 3. st. 6 searches by person and object.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-10",
+  "bylaw": "2006/77/1855",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1855",
+   "title": "Pravilnik o obliku i sadržaju upisnika te unutarnjem ustrojstvu i radu Službe upisa",
+   "id": "2006/77/1855#11",
+   "category": "web_only",
+   "bylaw_provision": "čl. 38. st. 1. i 2.; čl. 36. st. 3.",
+   "bylaw_quote": "Ako je prijedlog u elektroničkom obliku, treba biti u formatu koji se nalazi na web-stranici Financijske agencije ili se može preuzeti u Službi upisa.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 23. st. 3. (NN 2005/121/2249)",
+   "law_quote": "Prijedlog za glavni upis podnosi se na obrascima čiji će sadržaj i oblik biti utvrđeni pravilnikom iz članka 2. stavka 6. ovoga Zakona.",
+   "explanation": "The Zakon says the form and content of the proposal are set by the pravilnik. The bylaw leaves the format of electronic proposals to a FINA web page and makes the conditions and documentation for the status of web-service user ('založna prava') available only on FINA pages (čl. 36. st. 3); it also obliges a paper filer with more than 20 objects to supply a list on CD or diskette (čl. 38. st. 1), a duty with no basis in the Zakon. Binding technical requirements for a filing that decides priority are thus set outside the published act (Ustav čl. 90. st. 1-2).",
+   "defence": "These are technical specifications that need frequent change; the bylaw itself prescribes the contents of the proposal (čl. 34) and the CD list is a convenience for large filings.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-13",
+  "bylaw": "2006/77/1856",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1856",
+   "title": "Pravilnik o naknadama za upise u Upisnik",
+   "id": "2006/77/1856#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 2.; čl. 6. Cjenik red. br. 4.",
+   "bylaw_quote": "Stranke ili sudionik u postupku upisa mogu, uz naknadu, podnijeti prigovor na zaključak kojim Služba upisa odlučuje o upisu, zaključak o upisu zabilježbe, zaključak o upisu brisanja i zaključak o plaćanju naknade.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 30. st. 1. i čl. 10. st. 1. (NN 2005/121/2249)",
+   "law_quote": "Protiv zaključka o upisu zaključka kojim se odbacuje ili odbija zahtjev za upis i zaključka o plaćanju naknade, stranka odnosno sudionik može podnijeti prigovor.",
+   "explanation": "The Zakon gives the party a prigovor against the zaključak (čl. 30) and says only that the costs of the procedure are advanced and borne by the predlagatelj (čl. 10. st. 1); čl. 37. st. 1. t. 2 authorises a pravilnik 'o naknadama za upise'. The rulebook charges a fee of 190 kn for lodging a prigovor, including a prigovor against a zaključak o plaćanju naknade itself (Cjenik red. br. 4). A fee for a remedy is not a fee 'za upis' and is not provided for by the Zakon; it also hits the sudionik and the counter-party, who are not the predlagatelj of čl. 10. st. 1. I searched the Zakon (čl. 10, 25, 30-31, 37) and the Ovršni zakon (NN 112/12) for a fee on prigovor and found none. A charge on access to a remedy engages Ustav čl. 18-19 and 16.",
+   "defence": "A prigovor is a step 'in the procedure of upis', and čl. 37. st. 1. t. 2 delegates 'naknade za upise'; čl. 10 allows costs of procedure to be charged; the 190 kn is small and cost-based.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-14",
+  "bylaw": "2006/77/1856",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1856",
+   "title": "Pravilnik o naknadama za upise u Upisnik",
+   "id": "2006/77/1856#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11. st. 1. i 3.",
+   "bylaw_quote": "Služba upisa će posebnim zaključkom o naknadi troškova postupka (obrazac broj 2) naložiti plaćanje troškova stranci ili sudioniku koji je dao povoda njihovom nastanku.",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 10. st. 3. (NN 2005/121/2249)",
+   "law_quote": "O naknadi troškova odlučuje Ministarstvo pravosuđa.",
+   "explanation": "The Zakon assigns the decision on reimbursement of procedure costs to the Ministry of Justice (čl. 10. st. 3). The rulebook makes the Služba upisa (FINA) decide by zaključak and, through čl. 11. st. 3 and čl. 10, makes the final zaključak an enforceable title (ovršna isprava), although the Zakon gives that quality only to the zaključak o plaćanju naknade for ex officio entries (čl. 25. st. 2). It also gives a prigovor against the cost zaključak, which čl. 30. st. 1 does not list. Competence and an enforceable duty are thus created by bylaw against the Zakon; čl. 37. st. 1. t. 2 authorises only 'naknade za upise', not costs of procedure.",
+   "defence": "The Zakon's wording may mean the Ministry only reviews, and FINA must in practice issue the first decision; the ovršna isprava rule is a copy of čl. 25. st. 2 extended by analogy; the prigovor expands protection.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-15",
+  "bylaw": "2006/77/1856",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1856",
+   "title": "Pravilnik o naknadama za upise u Upisnik",
+   "id": "2006/77/1856#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 5.",
+   "bylaw_quote": "Ako je postupak pokrenut po službenoj dužnosti u javnom interesu naknadu za upis je dužno platiti tijelo koje je dostavom odluke ili isprave pokrenulo postupak upisa po službenoj dužnosti",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 25. st. 2. (NN 2005/121/2249)",
+   "law_quote": "Služba upisa će posebnim zaključkom utvrditi naknadu koju je osoba u čiju je korist upis po službenoj dužnosti proveden dužna platiti toj službi za provedeni upis.",
+   "explanation": "The Zakon names the debtor of the fee for an ex officio entry: the person in whose favour the entry is made. The rulebook adds another debtor, the authority that triggered the procedure (a court or other body) 'u javnom interesu', a category the Zakon does not know. That imposes a payment duty on a body and discharges the beneficiary by bylaw. I searched the Zakon for another provision allocating the fee (čl. 10, 25, 30, 37) and found none.",
+   "defence": "Where an entry is made 'u javnom interesu' there may be no person in whose favour it is made, so the bylaw fills a gap within the delegated power to regulate 'način i rokove plaćanja' of fees.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-18",
+  "bylaw": "2006/77/1857",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1857",
+   "title": "Pravilnik o uvjetima korištenja i o naknadi za korištenje podataka preko elektroničkih medija sadržanih u upisnicima i drugim evidencijama Službe upisa",
+   "id": "2006/77/1857#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 3. st. 2.; čl. 8. st. 3.",
+   "bylaw_quote": "Informatički i drugi uvjeti za pristup izvacima iz glavne knjige Upisnika objavljuju se na internetskoj stranici",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 37. st. 1. t. 3. (NN 2005/121/2249)",
+   "law_quote": "pravilnik o uvjetima korištenja i o naknadi za korištenje preko elektroničkih medija podataka sadržanih u upisnicima i drugim evidencijama Službe upisa",
+   "explanation": "The Zakon delegates the 'uvjeti korištenja' of electronic access to the minister's pravilnik. The rulebook leaves the IT and other conditions of access to extracts, and the documentation required for access (čl. 8. st. 3), to a FINA web page. A right of access under čl. 3. st. 3 of the Zakon is thus conditioned on requirements that are not published in Narodne novine (Ustav čl. 90. st. 1-2) and may be changed by FINA without any act.",
+   "defence": "Technical conditions of a web service change often; čl. 8. st. 2 itself sets the core requirement (accession form and documentation for a qualified certificate).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G157-19",
+  "bylaw": "2006/77/1857",
+  "kind": "single",
+  "a": {
+   "bylaw": "2006/77/1857",
+   "title": "Pravilnik o uvjetima korištenja i o naknadi za korištenje podataka preko elektroničkih medija sadržanih u upisnicima i drugim evidencijama Službe upisa",
+   "id": "2006/77/1857#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6.",
+   "bylaw_quote": "Uz navođenje podataka o predmetu/pravu ili predmetu/pravu i vjerovniku ili dužniku omogućen je uvid u sljedeće podatke iz Upisnika:",
+   "law_provision": "Zakon o Upisniku sudskih i javnobilježničkih osiguranja tražbina vjerovnika na pokretnim stvarima i pravima, čl. 3. st. 2. (NN 2005/121/2249)",
+   "law_quote": "Svatko je ovlašten tražiti da mu se omogući uvid u Upisnik.",
+   "explanation": "The Zakon gives everyone the right to inspect the Upisnik (and, čl. 3. st. 4-5, free direct inspection at the registry places and inspection over the internet). The rulebook lists the only data open to inspection (type of entry, debtor name, object, entry number, date) and requires the searcher to state data on the object or on creditor/debtor first, so that creditor data, the right entered and the part C content are not open to uvid and must be bought as an extract. This narrows the statutory right of inspection by bylaw.",
+   "defence": "Čl. 3. st. 6 of the Zakon itself frames inspection as a search by person or object; the bylaw covers only internet and counter inspection, and full data remain available through paid extracts (čl. 3. st. 3); data minimisation (Ustav čl. 37).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
