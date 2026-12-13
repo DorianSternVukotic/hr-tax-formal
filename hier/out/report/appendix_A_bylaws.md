@@ -2963,6 +2963,14 @@ Bylaws grouped by their parent law. Only findings an adjudicator confirmed after
   Bylaw: »Stranke ili sudionik u postupku upisa mogu, uz naknadu, podnijeti prigovor na zaključak kojim Služba upisa odlučuje o upisu, zaključak o upisu zabilježbe, zaključak o upisu brisanja i zaključak o plaćanju naknade.«  
   Law: »pravilnik o naknadama za upise u Upisnik«
 
+### Pravilnik o uvjetima koje mora ispunjavati pravna osoba ovlaštena za pregled ispravnosti vozila za prijevoz ADR-om određenih opasnih tvari u cestovnom prometu (NN 2008/126/3600)
+
+- **high, argument, ultra_vires** (one reviewer (lighter model) + adjudicator). čl. 10 vs Zakon o prijevozu opasnih tvari, čl. 36 st. 5 (NN 79/07; 2007/79/2480).  
+  A regulation lets a minister set fees for mandatory vehicle safety inspections at the suggestion of a private company, although the law gives no authority to charge any fee at all.  
+  Čl. 36 st. 5 of ZPOT delegates only the procedure and places of vehicle inspection, issuance and appearance of the Potvrda, and conditions for authorised legal persons - it contains no fee or cost authority. ZPOT mentions 'naknada' solely in čl. 30 (fees for safety-adviser examinations expressly set by the minister), showing the legislator authorised monetary charges explicitly where intended. Čl. 10 of this Pravilnik creates fees payable by vehicle owners and empowers the minister to set their amounts at the proposal of a private legal person - a money duty without statutory basis that also inverts the normal rule-making order (Ustav čl. 5 and 19: regulations and individual acts must rest on law). Later dedicated fee decisions may exist but are not verifiable in the cache, and cost-recovery practice cannot substitute for a legal basis of public charges.  
+  Bylaw: »Visine naknade za pregled vozila, obradu dokumentacije i izdavanje Potvrde propisuje ministar nadležan za promet na prijedlog pravne osobe iz članka 2. stavak 1. ovog Pravilnika.«  
+  Law: »Postupak i mjesta pregleda vozila za prijevoz opasnih tvari, izdavanja i izgled Potvrde o udovoljavanju vozila za prijevoz određenih opasnih tvari, sukladno ugovorima iz članka 3. ovoga Zakona, kao i uvjete koje mora ispunjavati pravna osoba iz stavka 1. ovoga članka propisuje ministar.«
+
 ### Pravilnik o izgledu, sadržaju i pravu uporabe službene iskaznice i službene značke službenih osoba operativno-tehničkog centra za nadzor telekomunikacija (NN 2008/129/3712)
 
 - **high, argument, ultra_vires** (one reviewer (lighter model) + adjudicator). čl. 10 st. 3 vs Zakon o državnim službenicima čl. 129 st. 1 and čl. 130 (2023/155/2358), applied through ZSOS čl. 22 st. 3 and čl. 68 st. 1 (2006/79/1912).  
@@ -5335,6 +5343,14 @@ Bylaws grouped by their parent law. Only findings an adjudicator confirmed after
   Bylaw: »U slučaju kada upisani vlasnik, odnosno brodar ili korisnik nije više registriran za obavljanje gospodarske djelatnosti, nadležni inspektor sigurnosti plovidbe ili ovlašteni djelatnik donijet će rješenje o zabrani plovidbe do otklanjanja ovoga nedostatka.«  
   Law: »Ako se utvrđeni nedostaci ne otklone u određenom roku, ili ako su utvrđeni nedostaci takve naravi da ugrožavaju sigurnost broda, osoba i tereta na njemu te okoliša, ili ako su mu tankovi otpadnih voda puni, zabranit će se brodu daljnja plovidba«
 
+### Pravilnik o polaganju stručnog ispita za inspektora Državnog inspektorata (NN 2023/138/1884)
+
+- **high, argument, ultra_vires** (one reviewer (lighter model) + adjudicator). čl. 10. st. 3. vs Zakon o državnom inspektoratu, čl. 31. st. 10. (NN 115/18, 67/23).  
+  A regulation makes candidates pay travel costs for repeating professional exams although no law authorises imposing such pecuniary duties.  
+  ZDI čl. 31 st. 9-10 delegates only the procedure, manner of taking the stručni ispit, its content, forms and issuance of certificates - it says nothing about costs, while ZDS čl. 102 st. 3-4 shows that where the legislator wanted exam costs allocated it did so expressly in law (first attempt borne by the sending body, subsequent ones by the servant). Čl. 10 st. 3 of this Pravilnik imposes a pecuniary duty on candidates to bear travel costs for second and third attempts without any statutory basis; under the principle of legality, monetary duties on individuals require an anchor in statute that a pravilnik cannot supply on its own.  
+  Bylaw: »Troškove iz stavka 2. ovog članka za drugo i treće polaganje stručnog ispita snosi kandidat.«  
+  Law: »U Programu polaganja stručnog ispita iz stavka 9. ovoga članka uredit će se postupak, način polaganja stručnog ispita, sadržaj, obrazac i način izdavanja uvjerenja o položenom ispitu.«
+
 ### Pravilnik o najmu stambenih jedinica (NN 2023/143/1959)
 
 - **high, argument, contra_legem** (two reviewers (worded differently) + adjudicator). čl. 17. st. 4. i 5. vs Zakon o stambenom zbrinjavanju na potpomognutim područjima, čl. 22. st. 4. podst. 1. (2023/82/1289, čl. 12).  
@@ -6253,6 +6269,14 @@ Bylaws grouped by their parent law. Only findings an adjudicator confirmed after
   Bylaw: »prijava se neće smatrati prijavom nepravilnosti u smislu Zakona o zaštiti prijavitelja nepravilnosti«  
   Law: »Osobe koje su anonimno prijavile ili javno razotkrile informacije o nepravilnostima, a koje ispunjavaju uvjete iz stavka 1. ovoga članka i čiji je identitet naknadno utvrđen te trpe osvetu, imaju pravo na zaštitu neovisno o tome što su prijavu podnijele anonimno.«
 
+### Pravilnik o uvjetima i načinu prijevoza opasnih roba zrakom (NN 2025/50/652)
+
+- **high, argument, ultra_vires** (one reviewer (lighter model) + adjudicator). čl. 4 st. 1 i 2 vs Zakon o prijevozu opasnih tvari (NN 79/07; 2007/79/2480), čl. 50 st. 2 i čl. 55 st. 9.  
+  A regulation grants inspectors power to seize goods and open luggage even though no law authorises such coercive measures in air transport of dangerous goods.  
+  This Pravilnik is issued under čl. 50 st. 2, whose delegation is an enumerated list (classification, restrictions, packaging, labelling, obligations, information, training, reporting) that does not cover enforcement powers or measures against persons and property. ZPOT lists inspection powers elsewhere (čl. 38, čl. 55 st. 9 - prohibitions, deadlines, temporary bans) without authorising seizure of goods or opening of luggage and packages; where the legislator wanted to grant sampling powers it did so explicitly by statute (čl. 38 st. 4, road transport), confirming such coercive powers require a legal basis. Seizure of property and intrusion into packages limit constitutionally protected rights which Ustav čl. 16 st. 1 permits only by law, and čl. 19 requires administrative acts to rest on statute; no verified act empowers these undefined 'inspektori za opasne robe' with such powers in air transport.  
+  Bylaw: »Inspektor za opasne robe može pregledavati, uzimati uzorke i zaplijeniti robu za koju osnovano posumnja da je opasna roba s kojom nije rukovano sukladno odredbama ovoga Pravilnika«  
+  Law: »zabraniti prijevoz ili nastavak prijevoza opasnih tvari ako utvrdi da tijekom priprema za prijevoz ili tijekom prijevoza nisu primjenjivane mjere sigurnosti,«
+
 ### Pravilnik o pomorskom peljarenju (NN 2025/52/686)
 
 - **high, argument, ultra_vires** (one reviewer (lighter model) + adjudicator). čl. 49 st. 1-3 (with čl. 48) vs Pomorski zakonik čl. 70 st. 9 (st. 8 in 2004/181/3142, renumbered and amended by 2008/146/4018 čl. 11 and 2019/17/360 čl. 21) (eli 2004/181/3142); Ustav čl. 37 st. 1; cf. PZ čl. 195 as replaced by 2019/17/360 čl. 83.  
@@ -6730,6 +6754,14 @@ Bylaws grouped by their parent law. Only findings an adjudicator confirmed after
   Čl. 65 st. 2 ZFVG authorises the minister only to lay down the 'uvjetima i mjerilima' of co-financing; the Pravilnik itself decides on grants by rješenje, so ZUP governs the procedure and, under its čl. 3 st. 1, only a law may depart from it. The Pravilnik nonetheless creates a remedy ZUP does not provide here (a 15-day prigovor to a ministerial commission against the minister's own rješenje, with the decisions on it declared 'konačna') and lets Hrvatske vode 'odbaciti' incomplete applications, a decision-making power no law gives them: their irrigation tasks in the Zakon o vodama (2009/153/3744; 2019/66/1285) cover only works owned by regional units. The Pravilnik is still in force (nothing in the cache repeals it and čl. 65 is unchanged). The prigovor does not remove the administrative dispute, so the defect distorts the procedure rather than taking away a right: medium.  
   Bylaw: »Na rješenja iz stavka 3. i 4. ovoga članka podnositelj prijave može uložiti prigovor u roku od 15 dana od dana primitka rješenja, Povjerenstvu za rješavanje po prigovorima koje imenuje Ministar.«  
   Law: »Samo se pojedina pitanja upravnog postupka mogu zakonom urediti drukčije, ako je to nužno za postupanje u pojedinim upravnim područjima te ako to nije protivno temeljnim odredbama i svrsi ovoga Zakona.«
+
+### Pravilnik o uvjetima, načinu i postupku izdavanja i oduzimanja odobrenja za cisterne fiksno pričvršćene za vozilo u cestovnom prometu (NN 2011/133/2669)
+
+- **medium, argument, ultra_vires** (one reviewer (lighter model) + adjudicator). čl. 17 st. 1 vs Zakon o prijevozu opasnih tvari, čl. 7 st. 9 (NN 79/07; 2007/79/2480).  
+  A regulation makes applicants pay for inspection and approval services even though the underlying law never authorised any fee for these procedures.  
+  Čl. 7 st. 9 delegates conditions and procedure for issuing and revoking tank approvals but says nothing about fees or cost-bearing, while ZPOT spells out applicant-pays rules where it chose (čl. 24 st. 2) and authorises 'naknade' expressly only in čl. 30. Čl. 17 st. 1 imposes a money duty on applicants through a bylaw without explicit statutory support, which a court applying the principle of legality (Ustav čl. 5 and 19) could accept as a hierarchy defect. Severity is medium rather than high because the provision allocates costs and defers amounts to a 'poseban propis' (čl. 17 st. 2), and dedicated fee decisions for cistern approvals do exist in NN (2012/109/2372, amended by 2013/71/1417) whose legal basis could not be verified offline - a plausible defence that cost recovery falls within the delegated 'način postupka'.  
+  Bylaw: »Troškove naknade za obavljene poslove ispitivanja i pregleda cisterni te izdavanje odobrenja iz članka 3. stavka 1. ovoga Pravilnika snosi podnositelj zahtjeva.«  
+  Law: »Zavodi i nadležni ministri iz stavka 1., 2. 3. i 4. ovoga članka propisat će uvjete i način postupka izdavanja odobrenja za ambalažu, kao i uvjete za oduzimanje odobrenja za ambalažu.«
 
 ### Pravilnik o postupku objavljivanja natječaja i o odlučivanju o odabiru korisnika sredstava Fonda (NN 2011/153/3182)
 
