@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G163-00",
+  "bylaw": "2010/129/3366",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/129/3366",
+   "title": "Fining cap in the Uredba is 10% of turnover from 'registered activities', narrower than the amended law (worldwide turnover; CJEU notion of undertaking)",
+   "id": "2010/129/3366#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 (and čl. 1 st. 3, čl. 2 t. e)",
+   "bylaw_quote": "ne može niti u kojem slučaju premašiti iznos od 10% vrijednosti ukupnog prihoda koji je poduzetnik ostvario od svih djelatnosti za koje je registriran",
+   "law_provision": "Zakon o zaštiti tržišnog natjecanja, čl. 61 uvodna rečenica (NN 41/21, čl. 32) i čl. 3 st. 4 (NN 41/21, čl. 2)",
+   "law_quote": "Novčanom kaznom u iznosu do najviše 10 % vrijednosti ukupnoga prihoda koji je poduzetnik ostvario na svjetskoj razini u posljednjoj godini za koju postoje zaključena godišnja financijska izvješća",
+   "explanation": "Since NN 41/21 (implementing Directive (EU) 2019/1, see čl. 2b) the statutory ceiling is 10% of the undertaking's total turnover 'na svjetskoj razini', and čl. 3 st. 4 tells the Agency to use the CJEU notion of undertaking (parent company and successors) when imposing fines. The Uredba, never amended after 2015, still defines the ceiling by the turnover of the single poduzetnik 'od svih djelatnosti za koje je registriran' (čl. 2 t. e, čl. 11) and čl. 1 st. 3 makes this ceiling a second cap on the Agency. Read literally it excludes turnover from non-registered or foreign activities and group turnover, so it caps fines below what the law allows; the Agency must in practice apply the law, which leaves the Uredba's cap either dead letter or a source of conflict in every large case. I searched the whole law (čl. 61, 63a, 64) and the 2013 and 2021 amending acts for any limiting wording and found none.",
+   "defence": "The Uredba cap only repeats the pre-2021 wording of čl. 64 st. 1 (which has no 'svjetskoj razini'); lex superior and čl. 3 st. 4 can be read into 'ukupni prihod', so the clause is merely outdated and favours the undertaking.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G163-01",
+  "bylaw": "2010/129/3366",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/129/3366",
+   "title": "Association of undertakings: Uredba fixes revenue as the sum of all members and caps by the association's own turnover; law counts only members active on the market and has a different cap and member-liability scheme",
+   "id": "2010/129/3366#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 3 (with čl. 1 st. 3 and čl. 11)",
+   "bylaw_quote": "prihodom udruženja poduzetnika smatrat će se zbroj pojedinačnih prihoda njegovih članova",
+   "law_provision": "Zakon o zaštiti tržišnog natjecanja, čl. 64 st. 2 i 3 (NN 41/21, čl. 36)",
+   "law_quote": "najviši iznos novčane kazne koji se može izreći udruženju poduzetnika ne može ni u kojem slučaju biti veći od 10 % zbroja ukupnoga prihoda ostvarenog na svjetskoj razini svakog člana udruženja koji je djelovao na tržištu na kojem je nastupila povreda",
+   "explanation": "Čl. 64 st. 2 (new in 2021) sets the association cap as 10% of the worldwide turnover of members that were active on the relevant market, and st. 3 lets the Agency take into account members' turnover 'ili' the association's turnover. The Uredba, written before 2021, mandates the sum of all members' revenue (čl. 5 st. 3), counts no worldwide turnover, and its čl. 1 st. 3 / čl. 11 cap refers only to the association's own 'ukupni prihod' (čl. 2 t. e), which for an association is typically small. Nothing in the Uredba implements st. 4-9 (solvency, member liability). The Uredba therefore both widens (all members) and narrows (own turnover cap) the law's rule for associations.",
+   "defence": "Čl. 64 st. 17 only delegates 'detaljno razraditi' the criteria, and the Uredba can be read as applying only to the first-stage base amount; the law's own cap in st. 2 applies directly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G163-02",
+  "bylaw": "2010/129/3366",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/129/3366",
+   "title": "Mitigation by cessation of the infringement: Uredba allows it for cartels (when the undertaking stops on learning of a preliminary examination), the law excludes it for all cartels",
+   "id": "2010/129/3366#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 2 t. a) i st. 3",
+   "bylaw_quote": "dostavljeni dokaz poduzetnika Agenciji o prekidu protupravnog postupanja, žurno po saznanju poduzetnika o vođenju prethodnog ispitivanja stanja na tržištu",
+   "law_provision": "Zakon o zaštiti tržišnog natjecanja, čl. 64 st. 12 t. 1 (NN 79/09 čl. 64 st. 4 t. 1, renumbered by NN 41/21 čl. 36)",
+   "law_quote": "Iznimno, u slučaju kartela dostava dokaza o prekidu protupravnog postupanja neće se smatrati olakotnom okolnošću",
+   "explanation": "The law excludes cessation as a mitigating circumstance in the case of cartels altogether ('u slučaju kartela'); in other cases the circumstance applies only to prompt cessation after learning of the opening of proceedings ('pokretanju postupka'). The Uredba moves the trigger to the earlier 'prethodno ispitivanje' stage and in čl. 8 st. 3 withdraws the exclusion for cartels only for cessation 'po saznanju ... o pokretanju postupka'. Hence a cartel participant that stops after learning of a preliminary examination can claim mitigation under the Uredba though the law excludes it. The Uredba thus widens a reduction the law denies; an Agency bound by the law cannot apply it, so the provision is contra legem.",
+   "defence": "The list in čl. 64 st. 12 is 'osobito' (non-exhaustive) and the Uredba's wording could be read as a separate cooperation-type circumstance; EU guidelines on fines treat early cessation differently.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G163-03",
+  "bylaw": "2010/129/3366",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/129/3366",
+   "title": "Cartel 'additional amount' of up to 25% of revenue (and size-based increases) has no counterpart in the law's two-stage method",
+   "id": "2010/129/3366#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 1 i 3 (as amended by NN 23/15)",
+   "bylaw_quote": "Agencija može osnovni iznos upravno-kaznene mjere iz članka 4. i članka 6. ove Uredbe uvećati za dodatni iznos do najviše 25 posto prihoda poduzetnika",
+   "law_provision": "Zakon o zaštiti tržišnog natjecanja, čl. 64 st. 10 i 11 (NN 79/09 čl. 64 st. 2 i 3, renumbered by NN 41/21 čl. 36)",
+   "law_quote": "Osnovni iznos upravno-kaznene mjere obračunava se do najviše 30% prihoda koji je poduzetnik ostvario isključivo od obavljanja djelatnosti na utvrđenom mjerodavnom tržištu na kojem je povrijeđen ovaj Zakon",
+   "explanation": "The law builds the fine in two stages: a base amount of at most 30% of relevant-market turnover multiplied by years, then reduction or increase only 'ovisno o utvrđenim olakotnim i/ili otegotnim okolnostima' (čl. 64 st. 2 as enacted). The Uredba adds a third element: a fixed-range 'dodatni iznos' (originally mandatory 15-25%, since 2015 up to 25%) on top of the base amount, 'neovisno od vremena sudjelovanja', and in čl. 7 st. 3 extends it to non-cartel infringements. This is not one of the listed aggravating circumstances and can push base plus addition above 30% of turnover per year of a short infringement (the overall 10% cap still applies). The Ustav (čl. 16, and the legality of penalties) requires the components of a sanction to rest on the law; the only basis is the general delegation to 'detaljno razraditi kriterije'.",
+   "defence": "Čl. 64 st. 9/17 expressly points to 'kriterije koji proizlaze iz primjene pravila o tržišnom natjecanju u Europskoj uniji' (čl. 74), which include an entry fee for cartels, and the 10% ceiling is preserved; the law's list of aggravating circumstances is non-exhaustive ('osobito').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G163-05",
+  "bylaw": "2010/129/3366",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/129/3366",
+   "title": "Uredba not brought into line with NN 41/21 although the amending act ordered a new Uredba within three months; it still rests on and applies pre-2021 wording",
+   "id": "2010/129/3366#6",
+   "category": "missing_content",
+   "bylaw_provision": "cijela Uredba (čl. 1, 5, 11)",
+   "bylaw_quote": "Ovom Uredbom uređuju se kriteriji koje je Agencija za zaštitu tržišnog natjecanja (u daljnjem tekstu: Agencija) dužna uzimati u obzir u postupku utvrđivanja uvjeta za izricanje upravno-kaznenih mjera",
+   "law_provision": "Zakon o izmjenama i dopunama Zakona o zaštiti tržišnog natjecanja (NN 41/21), čl. 47 st. 2",
+   "law_quote": "Vlada Republike Hrvatske će na prijedlog Agencije donijeti uredbe iz članaka 36. i 37. ovoga Zakona najkasnije u roku od tri mjeseca od dana stupanja na snagu ovoga Zakona.",
+   "explanation": "NN 41/21 rewrote čl. 64 and 65 (association liability, worldwide turnover, 'novčana kazna' instead of 'upravno-kaznena mjera' throughout via čl. 46, daily penalty payments in čl. 63a) and obliged the Government to adopt the implementing Uredbe within three months (by about 24 July 2021). I found no Uredba of that kind in data/nn_index.jsonl up to NN 139/2026 (NN 140-142/2026 are not in the cache, so a very recent act could exist); only the 2015 amendment of this Uredba exists. The old Uredba therefore continues to apply, but it speaks of 'upravno-kaznena mjera', ignores periodic penalty payments and the association rules, and its cap and revenue definitions conflict with the amended law (see the other findings). Failure to adopt the mandated act is not itself a defect of the Uredba text, but it explains the conflicts.",
+   "defence": "The 2021 act has no repeal clause for the old Uredba and the old text stays in force; a missed deadline for the Government is not sanctioned, and the old criteria remain consistent with the law in most respects.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G163-08",
+  "bylaw": "2011/38/881",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/38/881",
+   "title": "Preclusive 30-day deadline and 6-month cap for extending the 12-month holding exception are not in the law",
+   "id": "2011/38/881#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 1 i st. 2 t. b)",
+   "bylaw_quote": "Zahtjev za produljenjem roka iz članka 15. stavka 5. točke 1. Zakona podnositelj očitovanja iz članka 11. ove Uredbe mora podnijeti Agenciji najkasnije 30 dana prije isteka roka",
+   "law_provision": "Zakon o zaštiti tržišnog natjecanja, čl. 15 st. 5 t. 1 (NN 79/09)",
+   "law_quote": "Na zahtjev, Agencija može produljiti rok od 12 mjeseci ako poduzetnik dokaže da se takva prodaja nije mogla provesti u zadanom roku",
+   "explanation": "The law lets the Agency extend the 12-month period on request when the undertaking proves that the sale could not be completed, with no deadline for the request and no maximum for the extension. The Uredba adds a deadline (at least 30 days before expiry) and, in čl. 12 st. 2 t. b), limits the extension to six months. These are conditions limiting a right (and the Agency's discretion) not found in the law. The authorisation in čl. 15 st. 4 covers 'način prijave i kriterije za ocjenu koncentracije', and the 12-month rule is an exclusion from the concept of concentration, not the notification procedure. I checked čl. 15 st. 5 as amended in 2013 and 2021 and the other provisions of the law for a deadline and found none.",
+   "defence": "'Način prijave' in čl. 15 st. 4 can be read to include the procedure for the extension request, and a request deadline is a procedural detail that lets the Agency decide before the holding becomes a concentration.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G163-09",
+  "bylaw": "2011/38/881",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/38/881",
+   "title": "Duty of financial institutions to file a written declaration on holding shares under the čl. 15 st. 5 t. 1 exception",
+   "id": "2011/38/881#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 1 i 2",
+   "bylaw_quote": "kreditne ili druge financijske institucije, investicijski fondovi ili društva za osiguranje dužni su se Agenciji pisano očitovati o stjecanju ili držanju dionica",
+   "law_provision": "Zakon o zaštiti tržišnog natjecanja, čl. 15 st. 5 t. 1 i st. 4 (NN 79/09)",
+   "law_quote": "Vlada Republike Hrvatske će na prijedlog Agencije utvrditi način prijave i kriterije za ocjenu koncentracije.",
+   "explanation": "Čl. 15 st. 5 t. 1 says that temporary holding by financial institutions is not a concentration; it creates no duty to notify or declare it. The Uredba creates a new duty (written and electronic declaration on a prescribed form, Privitak 3, with čl. 8-9 applied) for institutions that by law are outside the concept of concentration. The delegation covers 'način prijave' of concentrations, which these holdings are not, and no sanction clause in čl. 61-63 covers the duty. I searched čl. 15, 17-22, 32, 41 and 62-63 of the law for a basis.",
+   "defence": "The Agency needs information to supervise the 12-month limit and to judge an extension request; a declaration is a mild, procedural 'način' of invoking the exception, with no sanction attached.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G163-10",
+  "bylaw": "2011/38/881",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/38/881",
+   "title": "Notification duty for 'media-market' concentrations irrespective of revenue is wider than the special media law for electronic media",
+   "id": "2011/38/881#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 2",
+   "bylaw_quote": "obvezan je podnijeti Agenciji prijavu namjere provedbe koncentracije neovisno o visini prihoda sudionika te koncentracije",
+   "law_provision": "Zakon o elektroničkim medijima (NN 111/21), čl. 62 st. 1",
+   "law_quote": "koja ispunjava uvjete za nastanak obveze prijave namjere provedbe koncentracije u smislu propisa o zaštiti tržišnog natjecanja",
+   "explanation": "Čl. 17 st. 6 ZZTN accepts notification duties 'posebnim propisima'. The Zakon o medijima (NN 59/04) čl. 36 st. 2 does lift the threshold for (print) publishers: 'Obveza podnošenja prijave nastaje neovisno o tome jesu li u konkretnom slučaju ispunjeni uvjeti' (its cross reference is to the repealed ZZTN 2003). But for media service providers under the Zakon o elektroničkim medijima 2021 the duty exists only when the ZZTN notification conditions are met, and the ownership-change duty goes to the Vijeće (čl. 63), not to the Agency. The Uredba speaks of all 'tržište medija' concentrations 'uređene posebnim propisima' without distinguishing, so for electronic media providers it creates a revenue-free duty the special law does not.",
+   "defence": "The clause is conditional on a 'poseban propis' regulating the concentration, so it is not a self-standing duty; for print publishers the Zakon o medijima gives the basis and it is recognised by čl. 17 st. 6 ZZTN.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
