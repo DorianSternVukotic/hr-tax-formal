@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G189-00",
+  "bylaw": "2015/129/2445",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/129/2445",
+   "title": "Exam fee amount left to a separate ministerial decision, not set in the pravilnik",
+   "id": "2015/129/2445#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 37 st. 1 (also čl. 1, čl. 21 st. 2, čl. 37 st. 3-5)",
+   "bylaw_quote": "Visinu troškova polaganja stručnog ispita te način uplate tih troškova određuje ministar posebnom odlukom.",
+   "law_provision": "Zakon o poslovima i djelatnostima prostornog uređenja i gradnje, čl. 57 (NN 78/15)",
+   "law_quote": "Ministar pravilnikom propisuje program stručnog ispita, uvjete i način provedbe stručnog ispita iz članka 56. stavaka 1. i 2. ovoga Zakona, visinu naknade troškova stručnog ispita,",
+   "explanation": "Čl. 57 orders the minister to prescribe by pravilnik the 'visina naknade troškova stručnog ispita', and čl. 1 of the bylaw says the bylaw does so, but čl. 37 st. 1 passes both the amount and the way of payment to a separate 'posebna odluka' of the minister; the 30 percent retake fee (st. 5), the credit on postponement (st. 3-4) and the refund (čl. 27 st. 3) all hang on that unseen figure. I searched the titles of data/nn_index.jsonl (2015-2026) for a published act fixing the cost of this exam and found none (only similar decisions for other exams, e.g. 2022/126/1924). A fee that candidates must pay is thus fixed in an act that is not in the pravilnik and, as far as the cache shows, not in NN, contrary to the law's own instruction and to Ustav čl. 90 st. 1-2 (publication before entry into force) and čl. 16. Not checked: the ministry website (no web access), where the decision may be posted.",
+   "defence": "The minister is the same organ that issues the pravilnik, so the sub-delegation is internal; the decision may be published on the ministry's site (an 'accessible way' for acts of bodies with public powers, Ustav čl. 90 st. 2) or be treated as a cost list, not a regulation.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G189-01",
+  "bylaw": "2015/129/2445",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/129/2445",
+   "title": "Refusal to admit to the exam is an 'obavijest' with an 8-day 'prigovor', not a rješenje with the ZUP remedy",
+   "id": "2015/129/2445#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 24 st. 1-3",
+   "bylaw_quote": "nema pravo pristupiti polaganju ispita, o čemu ga se obavještava pisanim putem. ... Protiv obavijesti iz stavka 1. ovoga članka kandidat može u roku od 8 dana od njezina primitka izjaviti pisani prigovor ministru.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 96 st. 1-2, čl. 109 (NN 47/09; eli 2009/47/1065)",
+   "law_quote": "O upravnoj stvari odlučuje se rješenjem. ... Sukladno zakonu, akt kojim se odlučuje o upravnoj stvari može imati i drugi naziv. ... Žalba se izjavljuje u roku od 15 dana od dana dostave rješenja, ako nije propisan duži rok.",
+   "explanation": "Whether a candidate meets the conditions to sit a compulsory professional exam is decided in an administrative matter (ZUP čl. 2 st. 1: the body 'rješava o pravima, obvezama ili pravnim interesima'). The bylaw has the ministry's secretary decide by an informal 'obavijest' (čl. 22 st. 3) and gives only an 8-day 'prigovor' to the minister, applying ZUP 'odgovarajuće'. ZUP čl. 96 allows another name for the decision only 'sukladno zakonu', and čl. 56-57 of the Zakon give neither the name nor the deadline; the 8 days are shorter than ZUP's 15, and no instruction on the administrative dispute follows. The risk is that the candidate loses the ordinary route (rješenje, then upravni spor) by missing an 8-day period set by a minister's bylaw (Ustav čl. 18-19).",
+   "defence": "The 'prigovor' is an extra remedy: the minister then decides in ZUP form, so a rješenje exists and can be taken to the Upravni sud; a ministry is itself the first-instance body (no appeal under ZUP čl. 12 st. 2), and čl. 57 lets the bylaw regulate 'uvjete i način provedbe'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G189-02",
+  "bylaw": "2015/129/2445",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/129/2445",
+   "title": "Exam for upravni poslovi open only to architects and civil engineers, although the building law now requires a stručni ispit also of geodesy, mechanical and electrical engineers heading a technical inspection",
+   "id": "2015/129/2445#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 13 st. 4 (with čl. 11, čl. 13 st. 2, čl. 14)",
+   "bylaw_quote": "u okviru ispitnog programa za obavljanje upravnih poslova prostornog uređenja i gradnje, mogu pristupiti osobe arhitektonske i građevinske struke.",
+   "law_provision": "Zakon o gradnji, čl. 55 st. 1 t. 1 i st. 2 (NN 155/25, in force 1.1.2026; same rule as čl. 101.a of the earlier Zakon o gradnji, NN 145/24)",
+   "law_quote": "tehničke znanosti, polje arhitektura, građevinarstvo, strojarstvo, elektrotehnika ili geodezija ... Voditelj tehničkog pregleda mora zadovoljiti uvjete radnog mjesta iz stavka 1. točke 1. ovoga članka te imati položen stručni ispit za obavljanje poslova graditeljstva i prostornoga uređenja",
+   "explanation": "Čl. 55 st. 2 of the Zakon o gradnji obliges every voditelj tehničkog pregleda, who under st. 1 t. 1 may hold a degree in architecture, civil, mechanical or electrical engineering or geodesy, to hold the stručni ispit for graditeljstvo. The bylaw (written in 2015 and never amended) opens the exam to architecture, civil, electrical and mechanical persons for the 'sudionici u gradnji' programme (čl. 13 st. 2) and to architecture and civil persons for the 'upravni poslovi' programme (čl. 13 st. 4); the Zakon o poslovima čl. 3 st. 8 names the same four struke and excludes geodesy (čl. 1 st. 2). A geodesy graduate therefore has no route to the exam that another law requires of him or her (electrical and mechanical persons can use the sudionici programme and čl. 14). The bylaw thus narrows access in a way the later Zakon o gradnji no longer fits. NN 140-142/2026 are not in the cache.",
+   "defence": "Čl. 57 delegates 'uvjete' of the exam; the geodetic profession has its own exam (Pravilnik 2018/90/1760); the Zakon o gradnji duty to pass is only 'odnosno dužan ga je položiti', and the ministry may amend the pravilnik; the mismatch arises from a later law, not from ultra vires at adoption.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G189-03",
+  "bylaw": "2015/129/2445",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/129/2445",
+   "title": "Exam for vođenje građenja open to technicians of 'osnovna graditeljska struka' only, while the Zakon lets technicians of any 'odgovarajuća struka' lead less complex works after passing the exam",
+   "id": "2015/129/2445#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 15 st. 3 (with čl. 11 st. 2, čl. 13 st. 2)",
+   "bylaw_quote": "može pristupiti i osoba srednje stručne spreme po programu za tehničara osnovne graditeljske struke (razina 4.2 Hrvatskog kvalifikacijskog okvira)",
+   "law_provision": "Zakon o poslovima i djelatnostima prostornog uređenja i gradnje, čl. 25.a st. 1 (NN 110/19)",
+   "law_quote": "obavlja osoba koja je završila odgovarajuću srednju školu po programu za tehničara odgovarajuće struke te ima najmanje pet godina radnog iskustva u struci i položen stručni ispit.",
+   "explanation": "Since 2018/2019 čl. 25.a st. 1 lets technicians of the 'odgovarajuća struka' (čl. 3 st. 8: architecture, civil, mechanical, electrical) lead less complex works if they have passed the stručni ispit, and Pravilnik 2020/14 čl. 3 st. 1 t. 11-16 lists plumbing, heating, air-conditioning, gas and electrical installation works for exactly such technicians. The exam pravilnik, made in 2015, names for the technician's route to the 'vođenje građenja' exam only the technician of the 'osnovna graditeljska struka' (čl. 15 st. 3), which can be read as excluding electrical and mechanical technicians, who then cannot satisfy 'položen stručni ispit' in čl. 25.a. The bylaw was not brought into line with the 2018 amendment.",
+   "defence": "Čl. 11 st. 2 admits any technician (4.2 HKO) with two years' experience and čl. 13 st. 2 admits persons of electrical and mechanical struka to the vođenje građenja exam, so čl. 15 st. 3 can be read as an addition, not a limit.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G189-04",
+  "bylaw": "2015/129/2445",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/129/2445",
+   "title": "Documents the candidate must file include a certificate from the pension insurance register that the ministry can obtain ex officio",
+   "id": "2015/129/2445#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 23 st. 3 t. 2 (and st. 2)",
+   "bylaw_quote": "potvrdu o podacima evidentiranim u matičnoj evidenciji Hrvatskog zavoda za mirovinsko osiguranje, odnosno tijela nadležnog za mirovinsko osiguranje",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 47 st. 2 (NN 47/09; eli 2009/47/1065)",
+   "law_quote": "Službena osoba pribavit će po službenoj dužnosti podatke o činjenicama o kojima službenu evidenciju vodi javnopravno tijelo kod kojeg se vodi postupak, odnosno drugo javnopravno tijelo ili sud.",
+   "explanation": "The bylaw makes the candidate fetch and file a certificate on data held in the HZMO register (another public body), as a condition for the application to be complete (čl. 22 st. 3 has the secretary reject incomplete files, čl. 24). ZUP čl. 47 st. 2 puts the duty to obtain such data on the official, and čl. 3 st. 1 allows derogation only by law ('zakonom'); neither čl. 56 nor čl. 57 of the Zakon do so. The same applies to the 'ovjerena preslika' of the diploma where the issuer is a public body. Check: I did not find a law that exempts exam applications from ZUP.",
+   "defence": "The exam file is a special procedure and čl. 57 authorises 'uvjete i način provedbe'; the HZMO record also needs the candidate's consent, and the employer's certificate (the second document) is not in any register.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G189-11",
+  "bylaw": "2020/55/1100",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/55/1100",
+   "title": "Ministry register of training fulfilment for all obligors, fed by training providers and chambers, while the Zakon puts the training records with the Komora",
+   "id": "2020/55/1100#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 1 (with čl. 2 t. 5, čl. 8 st. 2, čl. 10 st. 1 t. 3, čl. 11)",
+   "bylaw_quote": "Ministarstvo vodi Registar o ispunjavanju obveze stručnog usavršavanja svih obveznika stručnog usavršavanja.",
+   "law_provision": "Zakon o poslovima i djelatnostima prostornog uređenja i gradnje, čl. 58 st. 3 (NN 118/18); Ustav čl. 37 st. 1",
+   "law_quote": "koje je osoba iz članka 56. stavaka 1. i 2. ovoga Zakona dužna dostaviti Komori u svrhu vođenja evidencije o stručnom usavršavanju.",
+   "explanation": "Čl. 58 st. 3 makes the person deliver the training certificate to the Komora, which keeps the record; the Zakon creates a ministry register only of exam certificates (čl. 56 st. 7-8), published with a closed list of data. The pravilnik adds a ministry register of training fulfilment for all obligors, obliges every provider to enter each participant within 8 days (čl. 10 st. 1 t. 3, with OIB on the certificate, čl. 11) and has the chambers feed it (čl. 8 st. 2). That is a new register of personal data with duties on third parties, set by bylaw (Ustav čl. 37 st. 1: personal data only under conditions set by law). Searched: čl. 56-58, 76-78 of the Zakon and the Zakon o komori čl. 23, 38-40 for a ministry register of training: none. Čl. 76 gives the ministry supervision.",
+   "defence": "Čl. 58 st. 4 authorises the minister to regulate 'uvjete i način provođenja te praćenja' of training; a register is a means of monitoring, and the ministry supervises (čl. 76).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G189-12",
+  "bylaw": "2020/55/1100",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/55/1100",
+   "title": "Chamber certifies reduced training hours without a rješenje, charges non-members, and issues certificates on facts it does not register",
+   "id": "2020/55/1100#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 2-4",
+   "bylaw_quote": "za svoje članove Komora utvrđuje bez naknade i bez donošenja rješenja, a za ostale obveznike odgovarajućeg strukovnog područja bez rješenja, uz naknadu koja ne prijelazi troškove postupka.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 160 st. 1 (NN 47/09; eli 2009/47/1065); Zakon o komori, čl. 12 st. 2",
+   "law_quote": "Javnopravna tijela izdaju potvrde o činjenicama o kojima ne vode službenu evidenciju ako je to zakonom propisano.",
+   "explanation": "The Komora is made to determine, for each obligor and for non-members of the Komora too, how many hours are cut for unemployment, sick leave, parental leave, work abroad or unpaid wages, and to issue a 'potvrda' in 15 days (st. 4). These are facts the Komora does not register itself, and ZUP čl. 160 st. 1 lets a public body issue such certificates only 'ako je to zakonom propisano'; the Zakon (čl. 58) contains no such task, no fee and no power over non-members. Refusal 'bez rješenja' also drops the rješenje that ZUP čl. 159 st. 5 / 160 requires when a certificate is refused and with it the žalba/upravni spor. The Zakon o komori čl. 12 st. 2 lets the Skupština fix 'naknade za usluge Komore', which supports a fee for members' services but not obviously for strangers on a ministerial bylaw's say-so; the cap 'troškovi postupka' is the bylaw's own.",
+   "defence": "Čl. 58 st. 3-4 give the Komora the training record and the minister the rule-making power for 'način ... praćenja'; ZUP applies to the extent a rješenje is needed, so the clause is not a derogation, and the fee is in line with the Komora's power over service fees.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G189-16",
+  "bylaw": "2020/14/250",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/14/250",
+   "title": "Craftsmen with 'right to register' a craft qualify to lead works, while the Zakon requires a passed majstorski ispit or recognised master status",
+   "id": "2020/14/250#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1 and čl. 3 st. 2",
+   "bylaw_quote": "osobe koje imaju pravo upisa ili su ostvarile upis u obrtni registar za obavljanje djelatnosti za koju se traži majstorski ispit iz područja graditeljstva ili osobe koje imaju položen majstorski ispit iz područja graditeljstva",
+   "law_provision": "Zakon o poslovima i djelatnostima prostornog uređenja i gradnje, čl. 25.a st. 2 (NN 110/19)",
+   "law_quote": "obavlja osoba koja ima položen majstorski ispit ili priznati majstorski status iz područja graditeljstva.",
+   "explanation": "Čl. 25.a st. 2 lets only a person who has passed the majstorski ispit or holds recognised master status lead less complex works in the master's craft. The bylaw lists a wider group: anyone with the 'pravo upisa' or registration in the obrtni registar for a craft that requires a master's exam, and it omits 'priznati majstorski status'. Under the Zakon o obrtu čl. 9 st. 1 a vezani obrt may be run on the basis of 'odgovarajućeg srednjeg strukovnog obrazovanja ili položenoga majstorskog ispita' and, under čl. 10 st. 1, by persons with higher education, so 'pravo upisa' does not imply a passed master's exam. The bylaw therefore widens the Zakon's group (and drops its recognised-status limb, which also matters for master craftsmen qualified in other EU states).",
+   "defence": "The bylaw says these persons act 'u okviru svojeg majstorskog zvanja', which assumes the master title, and 'pravo upisa' for a craft requiring a master's exam is read as holding that qualification; recognised status is covered by the Zakon directly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
