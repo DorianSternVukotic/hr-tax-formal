@@ -1,0 +1,382 @@
+[
+ {
+  "key": "G168-00",
+  "bylaw": "2023/138/1879",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/138/1879",
+   "title": "Natural persons obliged by the Act cannot be 'korisnik' of the information system",
+   "id": "2023/138/1879#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 3. and 5.",
+   "bylaw_quote": "Korisnik sustava iz stavka 1. ovoga članka je pravna osoba u sustavu sporta i jedinice lokalne i područne (regionalne) samouprave.",
+   "law_provision": "Zakon o sportu, čl. 66. st. 13. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Obveznici unosa i ažuriranja podataka u Evidenciju zdravstveno usmjerenog tjelesnog vježbanja su osobe upisane u Registar iz članka 65. točke 7. i evidencija iz članka 65. točaka 4. i 11. ovoga Zakona.",
+   "explanation": "Article 66(13) of the Act makes the persons entered in the Registar samostalne sportske djelatnosti (natural persons, see čl. 10. st. 6. of the Act) and the sole traders in the Evidencija obrta the data-entry obligors for the Evidencija zdravstveno usmjerenog tjelesnog vježbanja. Bylaw čl. 4. st. 3. defines the only 'korisnik' that can obtain an account (st. 4) as a legal person in sport or a local/regional unit, and st. 5 lets only a legal person's representative apply. A natural person obliged by the Act therefore has no route to an account, although the Act (čl. 66) and the misdemeanour clause for not entering data (čl. 116. st. 1) presuppose that they can enter data. The bylaw narrows the circle of obligors defined by the Act and leaves the statutory duty unexecutable.",
+   "defence": "The bylaw may be read together with čl. 4. st. 4 as only describing 'pravne osobe' as a typical user, and the data of natural persons could be entered by the county office or the ministry on their behalf; čl. 66 does not say how the duty is performed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-01",
+  "bylaw": "2023/138/1879",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/138/1879",
+   "title": "Thirty-day deadline and liability for data entry set by bylaw, not by the Act",
+   "id": "2023/138/1879#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 7. and 8.",
+   "bylaw_quote": "Korisnik i administrator sustava dužni su u roku od 30 dana unijeti sve promjene podataka u Nacionalni informacijski sustav u sportu iz svoje nadležnosti.",
+   "law_provision": "Zakon o sportu, čl. 64. st. 5. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Način unošenja i pristupa podacima Nacionalnog informacijskog sustava u sportu, kao i detaljniju razradu sadržaja te vrstu i oblik informacija koje se prikupljaju pravilnikom propisuje čelnik tijela državne uprave nadležnog za sport.",
+   "explanation": "Čl. 64. st. 5 delegates the 'način unošenja i pristupa', the elaboration of the content and the 'vrstu i oblik' of information; it does not delegate deadlines, whereas the same Act says 'rok/rokovi' expressly where it wants the bylaw to set them (čl. 69. st. 9., 70. st. 12., 72. st. 3., 73. st. 5.). Čl. 66 contains no deadline for entering or updating data. Failure to enter data 'u skladu s člankom 66.' is a misdemeanour of a legal person (čl. 116. st. 1: 'ne unosi podatke u Nacionalni informacijski sustav u sportu u skladu s člankom 66. ovoga Zakona'), so the bylaw's 30-day period (and the strict responsibility for timeliness in st. 8) in practice fixes the content of a sanctioned duty. Ustav čl. 16 requires duties of this kind to rest on a law.",
+   "defence": "A deadline for updating is part of the 'način unošenja' of data in a register and is a normal detail of such a regulation; čl. 66 itself speaks of 'ažuriranja', which presupposes timeliness.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-02",
+  "bylaw": "2023/138/1879",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/138/1879",
+   "title": "Registar stručnih kadrova omits kineziterapeuti",
+   "id": "2023/138/1879#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 1.",
+   "bylaw_quote": "Registar stručnih kadrova sastoji se od podataka o svim osobama koje obavljaju stručne poslove u sportu (instruktori i treneri)",
+   "law_provision": "Zakon o sportu, čl. 17. and 29. st. 3. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Sportsku djelatnost sportske pripreme, sportske poduke i zdravstveno usmjerenog tjelesnog vježbanja može obavljati samo fizička osoba upisana u Registar stručnih kadrova.",
+   "explanation": "Čl. 17 of the Act lists three groups of persons performing stručni poslovi: instruktor, trener and kineziterapeut (čl. 21), and čl. 29. st. 3 makes entry in the Registar stručnih kadrova a precondition for performing the activities of sports preparation, sports instruction and health-oriented exercise. The bylaw describes the register as covering persons performing stručni poslovi but limits it in brackets to 'instruktori i treneri', and the data fields (st. 2: 'datum izdavanja licence', trainer/instructor photo in st. 3) are built for those two groups only. Kineziterapeuti therefore have no place in the register the Act requires, which narrows the Act's definition of the register's subject-matter.",
+   "defence": "The brackets can be read as an example and 'stručni posao' in st. 2 as a free field that can hold 'kineziterapeut'; the Act's own definition of the Registar is only by reference to stručni poslovi.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-03",
+  "bylaw": "2023/138/1879",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/138/1879",
+   "title": "Open-ended 'other data' categories for personal data of athletes, coaches and others",
+   "id": "2023/138/1879#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 2.; čl. 8. st. 2.; čl. 9. st. 3.; čl. 10. st. 2.; čl. 11. st. 2.; čl. 21. st. 2.",
+   "bylaw_quote": "ostale podatke koji su potrebni za izradu strateških dokumenata iz područja sporta",
+   "law_provision": "Zakon o sportu, čl. 64. st. 3. and 5.; Ustav čl. 37.",
+   "law_quote": "Način unošenja i pristupa podacima Nacionalnog informacijskog sustava u sportu, kao i detaljniju razradu sadržaja te vrstu i oblik informacija koje se prikupljaju pravilnikom propisuje čelnik tijela državne uprave nadležnog za sport.",
+   "explanation": "Ustav čl. 37. st. 1 allows personal data to be collected and processed without consent 'samo uz uvjete određene zakonom'. The Act names the registers (čl. 65) and the purpose (čl. 64. st. 1 and 3) but no data categories; the bylaw fills this by closed lists, but then adds in each register (athletes, trainers, legal persons, facilities, competitions, health-oriented exercise) an open category of 'other data needed for strategic documents'. For the registers of athletes and trainers (čl. 6. st. 2. last indent, čl. 8. st. 2. last indent) this lets the ministry collect further personal data without any further rule. 'Detaljnija razrada sadržaja' in čl. 64. st. 5 authorises elaboration, not an unlimited clause.",
+   "defence": "The purpose is stated in the Act (podloga za izradu strateških dokumenata) and the clause is limited by it and by the data-minimisation principle that čl. 3. st. 3 and čl. 5. st. 3 of the bylaw refer to; the Act itself leaves the content to the bylaw.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-06",
+  "bylaw": "2023/91/1405",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/91/1405",
+   "title": "Incomplete award proposal is 'deemed not submitted' after a 5-working-day period, with no decision and no remedy",
+   "id": "2023/91/1405#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 15. st. 5. and 6.",
+   "bylaw_quote": "U slučaju prekoračenja rokova iz stavka 2. i 5. ovoga članka tijelo državne uprave nadležno za sport će smatrati da prijedlog nije podnesen te neće donijeti Odluku o dodjeli državne nagrade za predmetno natjecanje.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 73. st. 1. and 2. (NN 47/09, 2009/47/1065); Zakon o sportu, čl. 89. st. 8. and 9.",
+   "law_quote": "službena osoba zaključkom će upozoriti na to stranku i odredit će rok u kojem je stranka dužna otkloniti nedostatak, uz upozorenje na pravne posljedice ako to u određenom roku ne učini.",
+   "explanation": "Čl. 89. of the Act gives the award for objectively defined achievements (st. 2) on the proposal of the national federation (st. 8) and the ministry decides (st. 9); the sums are fixed (čl. 90. st. 2). Where a proposal is incomplete, ZUP čl. 73 requires a zaključak with a deadline and a warning of consequences and, if the defect is not cured, a rješenje that rejects the submission (st. 2), which is open to appeal and administrative dispute. The bylaw instead fixes a 5-working-day period by general rule and says that the proposal is 'deemed not submitted' and no decision is issued, so the proposer and the athletes receive no appealable act. ZUP čl. 3. st. 1 allows derogation from ZUP only by law, not by a bylaw. Čl. 15. st. 5 also refers to documentation 'stavkom 2. i 4.', although only st. 4 lists documents.",
+   "defence": "A decision on the state award is a 'odluka', not a 'rješenje', and it is doubtful that it is a upravna stvar: the award is a distinction and its funding is discretionary within the budget; if ZUP does not apply the bylaw only sets a procedural preclusion.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-12",
+  "bylaw": "2023/91/1407",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/91/1407",
+   "title": "Right to special schooling conditions arises without the ministry's consent and without the statutory criteria",
+   "id": "2023/91/1407#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 1. - 3.",
+   "bylaw_quote": "Učenik sportaš ostvaruje pravo na posebne uvjete pohađanja i završetka obrazovanja od dana dostave dokaza iz stavka 1. ovoga članka razredniku.",
+   "law_provision": "Zakon o sportu, čl. 82. st. 2. and 3. (NN 141/22, 2022/141/2135)",
+   "law_quote": "na temelju potvrde nadležnog nacionalnog sportskog saveza i uz prethodnu suglasnost tijela državne uprave nadležnog za sport, može pohađati osnovno obrazovanje",
+   "explanation": "For athletes under 12 who are not categorised the Act makes the special schooling conditional on two things: the national federation's potvrda and the 'prethodna suglasnost' of the ministry (čl. 82. st. 2), and the potvrda is issued only if at least two of three listed criteria are met (st. 3). The bylaw (čl. 3. st. 1. and 2) makes the potvrda the sole proof and the pupil's right begins on delivery of it to the class teacher; the form of the potvrda is to record only 'rezultate ostvarene u proteklih godinu dana' (st. 3), the ministry's consent is not mentioned anywhere, and the criterion of regular training (st. 3 third indent of the Act) is not provided for. A school applying only the bylaw would admit a pupil without the statutory consent.",
+   "defence": "Čl. 3. st. 1 refers to the potvrda 'iz članka 82. stavka 2. Zakona o sportu', which incorporates the whole statutory procedure, including the consent; the Act is directly applicable.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-15",
+  "bylaw": "2023/91/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/91/1408",
+   "title": "Binding safety standards by reference to a private federation's website",
+   "id": "2023/91/1408#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5.; čl. 14.; čl. 17. st. 1.",
+   "bylaw_quote": "Na skijalištima se primjenjuju sigurnosni standardi korištenja skijališta Međunarodne skijaške federacije – FIS, koje nacionalni sportski savez nadležan za skijanje (u daljnjem tekstu: skijaški savez) javno objavljuje na svojim mrežnim stranicama.",
+   "law_provision": "Zakon o sportu, čl. 57. st. 3. (NN 141/22, 2022/141/2135); Ustav čl. 90. st. 1. and 2.",
+   "law_quote": "Sigurnost na uređenim skijalištima pravilnikom propisuje čelnik tijela državne uprave nadležan za sport.",
+   "explanation": "Čl. 57. st. 3 requires the minister to prescribe ski-slope safety by a pravilnik. The bylaw does not do so for the central content: it makes foreign (FIS) standards, 'koje skijaški savez javno objavljuje na svojim mrežnim stranicama', binding on every ski-slope operator (čl. 5), takes the slope dimensions from 'pisane preporuke FIS' (čl. 14) and makes the annual inspection depend on FIS acts and 'aktima skijaškog saveza' (čl. 17. st. 1). The content of the duty is thus in documents of an international and a private national association which are not published in Narodne novine and can be changed by the association; Ustav čl. 90. st. 1 requires regulations of state bodies to be published in NN, and čl. 90. st. 2 requires regulations of bodies with public powers to be published in an accessible way as provided by law. The Act contains no provision empowering the minister to sub-delegate to a sports federation.",
+   "defence": "Technical standards of an international federation are commonly incorporated by reference; the national federation is a body of the sports system with public tasks, the standards are available on its site, and čl. 57. st. 3 is a thin delegation that the bylaw fills for the matters it regulates itself (čl. 6-44).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-16",
+  "bylaw": "2023/91/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/91/1408",
+   "title": "Duties on operators beyond 'safety': public parking, reception area, sanitary facilities, price board",
+   "id": "2023/91/1408#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15.; čl. 16.; čl. 23. st. 2.",
+   "bylaw_quote": "Uz svako skijalište mora se osigurati prostor za promet u mirovanju – javno parkiralište.",
+   "law_provision": "Zakon o sportu, čl. 57. st. 3. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Sigurnost na uređenim skijalištima pravilnikom propisuje čelnik tijela državne uprave nadležan za sport.",
+   "explanation": "The only authorisation is to regulate 'sigurnost' on ski slopes; Ustav čl. 49 and 16 allow limits of entrepreneurial freedom only by law. Čl. 15 (public car park at the entrance of every ski area), čl. 16 (reception space with a ticket office, sanitary facilities built to sanitary-inspection rules) and čl. 23. st. 2 (a board showing, among other things, the price of ski tickets) concern spatial, consumer-information and comfort matters, not safety, and bind every operator. The Act's misdemeanour clauses (čl. 116-117) name no ski-slope operator duty specifically (čl. 116. st. 1 refers to čl. 57 only for a 'pravna osoba u sportu'), so these duties rest on the bylaw alone. The bylaw states its scope more widely in čl. 1 ('druga pitanja u vezi s radom'), which the Act does not provide.",
+   "defence": "Safe operation is broad: a car park and sanitary facilities, like a ticket office, are normally part of a licensed ski area, and čl. 57. st. 3 is not limited by the word 'samo'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-17",
+  "bylaw": "2023/91/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/91/1408",
+   "title": "Opening of a ski area conditional on an inspection report made 'in cooperation with' the ski federation",
+   "id": "2023/91/1408#3",
+   "category": "procedure",
+   "bylaw_provision": "čl. 17. st. 1. and 3.",
+   "bylaw_quote": "Skijalište se može otvoriti tek po izrađenom zapisniku iz stavka 1. ovoga članka u kojem mora biti utvrđena ispravnost i sigurnost skijališta.",
+   "law_provision": "Zakon o sportu, čl. 57. st. 3. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Sigurnost na uređenim skijalištima pravilnikom propisuje čelnik tijela državne uprave nadležan za sport.",
+   "explanation": "The operator must every year, before the season, establish the condition of the slopes 'u suradnji sa službom za spašavanje i skijaškim savezom' under FIS acts and the federation's own acts, and cannot open the ski area without the resulting zapisnik. This gives a private sports association a role in a mandatory pre-opening procedure, with no statutory basis, no criteria, no time limit and no fee rule, and no remedy if the federation does not cooperate. Čl. 57. st. 3 does not authorise a licensing-like condition on the opening of a business. The inspection by the sports inspector (Zakon o sportskoj inspekciji, NN 72/25) is not mentioned.",
+   "defence": "The cooperation is a technical cooperation of the operator with the competent national federation, and the operator draws up the zapisnik itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-20",
+  "bylaw": "2026/27/316",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/27/316",
+   "title": "Second-instance commission at HZJZ, with a fee set by HZJZ, created by bylaw; its decision is 'final'",
+   "id": "2026/27/316#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 11. st. 5. - 13.",
+   "bylaw_quote": "Odluku o visini naknade za rad drugostupanjskog povjerenstva donosi Upravno vijeće Hrvatskog zavoda za javno zdravstvo uz prethodnu suglasnost ministra nadležnog za poslove zdravstva i ministra nadležnog za poslove sporta.",
+   "law_provision": "Zakon o sportu, čl. 15. st. 5. (NN 141/22, 2022/141/2135)",
+   "law_quote": "pravilnikom propisuje čelnik tijela državne uprave nadležnog za zdravstvo, uz prethodnu suglasnost čelnika tijela državne uprave nadležnog za sport.",
+   "explanation": "Čl. 15. st. 5 of the Act delegates the manner, the doctors' specialty, the time limit, type and scope of the examination and medical-aid organisation; it creates no appeal body, no fee and no task for HZJZ. The bylaw sets up a 'drugostupanjsko povjerenstvo' at HZJZ, with its own composition, 15-day appeal period, 30-day decision period and mandatory data delivery by doctors (st. 5-11), gives HZJZ's management board the power to fix a 'naknada za rad' of the commission (st. 13) and declares the commission's decision 'konačna' (st. 12). A charge for using a remedy, and the creation of duties for a public institution (I found no such task among those of HZJZ in the Zakon o zdravstvenoj zaštiti), need a statutory basis (Ustav čl. 16 and 18). Who pays the 'naknada' is not stated, which is itself a defect of legal certainty; if the athlete pays, the remedy becomes conditional on a fee not set by any law.",
+   "defence": "The extra appeal benefits athletes and is part of the 'način obavljanja' of the examination; 'naknada za rad' may be the remuneration of commission members paid by the HZJZ, not a fee from the athlete; the doctor's assessment is a medical opinion, not an administrative act, so 'konačna' does not exclude court review of a later act.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-21",
+  "bylaw": "2026/27/316",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/27/316",
+   "title": "Scope of examination and intervals tied to guidelines of a medical society and to federation acts",
+   "id": "2026/27/316#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 10. st. 1. (last indent); čl. 6. st. 3. and 6.",
+   "bylaw_quote": "prošireni opseg i sadržaj pregleda i funkcionalne dijagnostike prema sportu, razini opterećenja u treningu i natjecanju, sukladan važećim smjernicama koje donosi Hrvatsko društvo za sportsku medicinu Hrvatskog liječničkog zbora.",
+   "law_provision": "Zakon o sportu, čl. 15. st. 5. (NN 141/22, 2022/141/2135); Ustav čl. 90. st. 1. and 2.",
+   "law_quote": "Način obavljanja zdravstvenog pregleda, specijalnost liječnika koji obavljaju zdravstveni pregled, rok, vrstu i opseg pregleda sportaša za pojedini sport",
+   "explanation": "Čl. 15. st. 5 gives the minister the task of prescribing the 'rok, vrstu i opseg pregleda sportaša za pojedini sport'. The bylaw leaves the extended scope and content of the examination and the 12-month interval to 'važeće smjernice' of the Croatian Society for Sports Medicine (čl. 6. st. 3, čl. 10. st. 1), allows a shorter interval where 'je isto propisano od strane nadležnog nacionalnog sportskog saveza' (čl. 6. st. 6) and allows additional examinations required by 'pravilnik nacionalnog sportskog saveza' (čl. 10. st. 3). The binding content of the duty (and, for athletes, the cost of the tests) is thus set by non-state bodies whose acts are not published in NN; the Act authorises no such sub-delegation. Forms and tables are published (Prilozi I-V), which shows that the bylaw could regulate the matter itself.",
+   "defence": "Medical guidelines are professional standards that a state rulebook cannot freeze; the minimum scope is stated in the bylaw (čl. 10. st. 1. indents 1-9) and the guidelines only add detail for the doctor.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-22",
+  "bylaw": "2026/27/316",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/27/316",
+   "title": "Extraordinary examination at the request of a club or trainer, including suspected doping and verification of the athlete's sex",
+   "id": "2026/27/316#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. t. 3. (izvanredni pregled), podt. c)",
+   "bylaw_quote": "na zahtjev sportskog kluba, sportskog saveza, odnosno trenera, zbog neobjašnjivog gubitka prethodnih funkcionalnih sposobnosti, učestalih ozljeda, sumnje na uporabu nedozvoljenih sredstava i metoda, zbog provjere spola sportaša",
+   "law_provision": "Zakon o sportu, čl. 15. st. 1. and čl. 16. st. 1. (NN 141/22, 2022/141/2135)",
+   "law_quote": "U sportskom natjecanju i sportskoj pripremi može sudjelovati sportaš za kojega je utvrđena zdravstvena sposobnost za navedeni sport i dobnu skupinu.",
+   "explanation": "The Act's health examination serves to establish the athlete's 'zdravstvena sposobnost za navedeni sport' (čl. 15. st. 1); doping is for the national anti-doping body and its rules (čl. 16. st. 1: 'Sve osobe u sustavu sporta dužne su poštivati pravila nacionalnog tijela nadležnog za borbu protiv dopinga'). Čl. 8 lets a club, federation or coach trigger an extraordinary examination because it suspects banned substances or wishes 'provjera spola sportaša', with no requirement of the athlete's consent, no medical indication and no safeguard for the result's confidentiality. Verification of sex and a doping suspicion examination are intrusions into private life (Ustav čl. 35 and 37, čl. 16 proportionality) that need a statutory basis; čl. 15. st. 5 authorises 'vrstu i opseg pregleda', not new purposes of examination at the request of third parties. The clause also lets a club in effect exclude an athlete from training until the examination is done.",
+   "defence": "Čl. 8 only names reasons for a shorter interval, the doctor decides, and a doctor needs the athlete's consent to examine as under the general law on patients' rights; 'provjera spola' is a rule of the international federations that Croatian federations must apply.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-23",
+  "bylaw": "2026/27/316",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/27/316",
+   "title": "Duty of the athlete to hand over 'all medical documentation' and mandatory access to the family doctor's record",
+   "id": "2026/27/316#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 3.; čl. 10. st. 1. (first indent)",
+   "bylaw_quote": "Sportaš je na zdravstveni pregled obavezan dostaviti svu medicinsku dokumentaciju potrebnu za potpuni uvid u njegovo zdravstveno stanje.",
+   "law_provision": "Zakon o sportu, čl. 15. st. 5. (NN 141/22, 2022/141/2135); Ustav čl. 37.",
+   "law_quote": "Način obavljanja zdravstvenog pregleda, specijalnost liječnika koji obavljaju zdravstveni pregled, rok, vrstu i opseg pregleda sportaša za pojedini sport",
+   "explanation": "The bylaw imposes on every athlete, including children, a duty to deliver all medical documentation needed for a 'potpuni uvid' into the health condition and makes an extract of the family doctor's record (or CEZIH access, or a confirmation by the family doctor) the first mandatory element of the examination scope. The Act authorises the rules on type and scope of the examination, but not on compelling disclosure of the whole medical history, which is special-category personal data protected by Ustav čl. 37 and by the doctor's duty of confidentiality; the athlete is not told that the disclosure is limited to what is relevant for the sport. The bylaw sets no safeguard against disclosure of unrelated diagnoses (and the questionnaire in Prilog II asks, among others, for mental illnesses, alcoholism, sexually transmitted diseases and drug use).",
+   "defence": "Fitness assessment requires full information, a sports doctor is bound by confidentiality, and the athlete can refuse to be examined; the data are given to the doctor for the purpose of medical care.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-24",
+  "bylaw": "2026/27/316",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/27/316",
+   "title": "Price of the examination fixed by reference to price lists of professional chambers",
+   "id": "2026/27/316#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17. st. 5.",
+   "bylaw_quote": "Visina naknade za zdravstveni pregled sportaša utvrđuje se na temelju Cjenika zdravstvenih usluga Hrvatske liječničke komore i u okviru cijena za laboratorijske pretrage odobrenih od Hrvatske komore medicinskih biokemičara.",
+   "law_provision": "Zakon o sportu, čl. 15. st. 5. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Način obavljanja zdravstvenog pregleda, specijalnost liječnika koji obavljaju zdravstveni pregled, rok, vrstu i opseg pregleda sportaša za pojedini sport",
+   "explanation": "The Act authorises rules on how, by whom, when and in what scope the examination is done; it does not authorise a rule on the fee for the examination. The bylaw fixes the amount of the fee by reference to the price list of the Hrvatska liječnička komora and prices approved by the Hrvatska komora medicinskih biokemičara: documents of professional chambers, not published in NN, and I found no provision of the Zakon o liječništvu that authorises the chamber to fix binding prices. A mandatory exam for every athlete with a price effectively set by a chamber is a financial duty of the athlete or club with no statutory basis (Ustav čl. 16, čl. 90), and the clause may also give a binding effect to a price list of an association of professionals (competition law; EU rules not checked here).",
+   "defence": "The clause only says on what basis the fee 'utvrđuje' and does not itself set an amount; the doctors' price lists are customary and the chambers have statutory public tasks.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-29",
+  "bylaw": "2026/82/1011",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/82/1011",
+   "title": "Limits of the 5% exemption narrowed by a 20,000 euro cap and a ban on increasing material costs",
+   "id": "2026/82/1011#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 27. st. 3. and 4.",
+   "bylaw_quote": "umanjenje na toj stavci može biti maksimalno 5 % i ne veće od 20.000,00 eura, a materijalni rashodi ne mogu se povećavati bez suglasnosti.",
+   "law_provision": "Zakon o sportu, čl. 70. st. 11. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Za izmjene i dopune programa krovnih sportskih udruženja manje od 5 % godišnje po pojedinoj stavci nije potrebno prethodno odobrenje iz stavka 9. ovoga članka.",
+   "explanation": "The Act exempts from prior approval every change of an umbrella association's programme that is 'manje od 5 % godišnje po pojedinoj stavci'. The bylaw repeats the 5% limit in st. 3 (in the form 'do najviše 5 %', i.e. including exactly 5%, whereas the Act says 'manje od 5 %') and then in st. 4 adds that a reduction of an item may not exceed 20,000 euro and that material costs may not be increased without consent. A change below 5% that exceeds 20,000 euro, or one that raises material costs, therefore needs approval under the bylaw although the Act exempts it, which is a narrowing of the statutory exemption by a bylaw. The consent duty carries financial consequences for the association (čl. 69. st. 6, čl. 116. st. 1 of the Act: non-purposive spending).",
+   "defence": "Čl. 69. st. 9 delegates 'način izvršavanja' of the programme and the bylaw may make the exemption precise; the cap protects against large shifts and the ministry's budgetary control.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-30",
+  "bylaw": "2026/82/1011",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/82/1011",
+   "title": "Ministry's consent to criteria and job systematisation of umbrella associations",
+   "id": "2026/82/1011#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 1. (indents 7 and 8); čl. 8. st. 2. and 3.; čl. 37.",
+   "bylaw_quote": "Krovno sportsko udruženje dužno je kriterije i sistematizaciju radnih mjesta iz članka 6. stavka 1. podstavka 7. i 8. ovoga Pravilnika dostaviti na suglasnost tijelu državne uprave nadležnom za sport.",
+   "law_provision": "Zakon o sportu, čl. 70. st. 6. and 9. (NN 141/22, 2022/141/2135)",
+   "law_quote": "a način primjene kriterija svojim općim aktom definiraju Hrvatski olimpijski odbor, Hrvatski paraolimpijski odbor i Hrvatski sportski savez gluhih za saveze prema nomenklaturi iz članka 5. ovoga Zakona.",
+   "explanation": "The Act gives HOO, HPO and HSSG the competence to define by their own general act how the allocation criteria are applied (čl. 70. st. 6) and requires ministry approval only for changes of the programme and the financial plan (st. 9). The bylaw requires them to submit the criteria and also their staff structure (job systematisation, pay coefficients and base for staff of the association and its members, čl. 6. st. 1. indent 8) to the ministry for consent, and every later change needs prior consent (st. 3), with a 60-day deadline for the first submission (čl. 37). A ministerial veto over the criteria and the internal organisation and pay structure of these associations is not in the Act, which expressly leaves the criteria to the associations' own act, and intrudes on the autonomy of private associations (the law on associations was not checked here).",
+   "defence": "Public funds may be conditioned on approval of how they are spent; čl. 69. st. 9 delegates 'sadržaj programa' and 'način izvršavanja', and the staff costs financed from the programme (čl. 70. st. 2, last indent) are part of the financial plan.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-31",
+  "bylaw": "2026/82/1011",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/82/1011",
+   "title": "Extra documentary conditions for funding sports facilities",
+   "id": "2026/82/1011#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14. st. 3.",
+   "bylaw_quote": "dokaz o vlasništvu zemljišta/sportske građevine ili pravu korištenja, akt za građenje odnosno drugi odgovarajući akt na temelju kojega se može pristupiti građenju ili rekonstrukciji, glavni/izvedbeni projekt sukladno posebnim propisima kojima se uređuje gradnja",
+   "law_provision": "Zakon o sportu, čl. 73. st. 2. and 5. (NN 141/22, 2022/141/2135)",
+   "law_quote": "pravo na financiranje ili sufinanciranje ostvaruje se ako su kumulativno ispunjeni sljedeći uvjeti:",
+   "explanation": "Čl. 73. st. 2 states two cumulative conditions for the right to financing of a sports facility: a feasibility study (elaborat) and the facility's inclusion in the network of sports facilities (the second condition is not mentioned in the bylaw at all). St. 5 delegates 'rokove dostave zahtjeva, opravdanost troškova, način odabira te način izvještavanja', not further conditions. The bylaw requires in addition proof of ownership or right of use, a building act, a main/execution design and a certified designer's statement of compliance with the international federation's standards; an applicant without these cannot qualify. These are substantive conditions on a statutory 'pravo' beyond those fixed by the Act.",
+   "defence": "The documents prove the elaborat and the project's feasibility and fall under 'način odabira'; čl. 14. st. 3 also refers to 'ostalu dokumentaciju propisanu javnim pozivom', so the call may set them in any case.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-32",
+  "bylaw": "2026/82/1011",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/82/1011",
+   "title": "Allocation criteria for county sports communities differ from the Act's closed list",
+   "id": "2026/82/1011#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 19. st. 4.",
+   "bylaw_quote": "broj sportskih klubova, udruga sportske rekreacije i sportskih saveza u županiji, koji nisu članovi županijske sportske zajednice",
+   "law_provision": "Zakon o sportu, čl. 74. st. 5. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Kriteriji za raspodjelu sredstava iz stavka 2. podstavka 3. su:",
+   "explanation": "Čl. 74. st. 5 of the Act lists four criteria: the development index, the number of members of the county sports community, 'broj sportskih klubova, udruga sportske rekreacije i sportskih saveza u županiji' and the number of children and youth in the members. The bylaw changes the third criterion to count only clubs, associations and federations that are NOT members of the county community, and splits the fourth into two (children, and para-athletes and deaf athletes), so that it has five. The funds are distributed on the resulting points and ranks (st. 5-8), so the change directly alters the shares of the communities. The Act's list is exhaustive in form ('su:').",
+   "defence": "The third criterion in the Act is ambiguous; counting non-members is an elaboration that avoids double counting, and the fifth criterion is a part of the fourth (children and young people).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G168-33",
+  "bylaw": "2026/82/1011",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/82/1011",
+   "title": "Percentage conditions for funding of county sports communities",
+   "id": "2026/82/1011#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19. st. 1.",
+   "bylaw_quote": "županijska sportska zajednica je osigurala najmanje 15 % vlastitih sredstava za provedbu programa.",
+   "law_provision": "Zakon o sportu, čl. 74. st. 3. and 6. (NN 141/22, 2022/141/2135)",
+   "law_quote": "Način i rokovi podnošenja zahtjeva, postupak vrednovanja sportskih programa i postupak dodjele sredstava iz stavka 2. podstavka 3. ovoga članka, opravdani troškovi te način izvršavanja programa",
+   "explanation": "Čl. 74. st. 3 and 5 of the Act themselves state what these programmes may finance (professional work and material conditions for children and young people) and the criteria for distribution. Čl. 74. st. 6 delegates procedure, eligible costs and execution. The bylaw makes consent depend on a minimum 15% own contribution, a maximum 85% of the programme, at least 10% for professional work and 10% for equipment, and funding for only the 20% richest-index units at most. These thresholds are conditions of eligibility and of the amount of a statutory subsidy, not details of procedure, and none is in the Act. A county community that does not meet them is refused consent (st. 3).",
+   "defence": "The thresholds are part of the 'postupak dodjele' and of 'opravdani troškovi' for which the Act delegates; they implement the principle of co-financing and spread of funds in čl. 74. st. 5.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
