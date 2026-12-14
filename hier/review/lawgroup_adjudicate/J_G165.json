@@ -1,0 +1,402 @@
+[
+ {
+  "key": "G165-01",
+  "bylaw": "2016/54/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/54/1408",
+   "title": "Minister may waive minimum conditions for an OPG facility",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 3",
+   "bylaw_quote": "ministar nadležan za turizam (u daljnjem tekstu: Ministar) može odobriti odstupanja od propisanih uvjeta za vrstu i kategoriju",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 40 st. 2 t. 3 (NN 2015/85/1648)",
+   "law_quote": "da objekt u kojem će se pružati ugostiteljske usluge ispunjava minimalne uvjete i uvjete za kategoriju sukladno pravilniku iz članka 39. stavka 8. ovoga Zakona",
+   "explanation": "The law makes the rješenje of the county office depend on the facility meeting the minimum and category conditions (čl. 40 st. 2 t. 3) and says nothing of derogations in ordinary times; the only derogation power is the pandemic-type one in čl. 41a, which authorises a pravilnik only 'u uvjetima posebnih okolnosti'. The bylaw creates a separate individual decision of the Minister (on request, on the basis of heritage documents) that waives conditions the county office must otherwise find fulfilled, with no procedure, no remedy and no basis in čl. 39 st. 8. I searched the whole law (čl. 15, 24, 34, 39-41a) for 'odstupanj' and found only čl. 41a.",
+   "defence": "The derogation is narrow (heritage documents only, never module area or functionality) and favours the applicant; čl. 39 st. 8 delegates 'uvjete za kategorije' and the Ministry supervises the rulebook.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/54/1408#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-03",
+  "bylaw": "2016/54/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/54/1408",
+   "title": "No rules on special standard for OPG although the law now requires them",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 (whole bylaw)",
+   "bylaw_quote": "Ovim Pravilnikom propisuju se minimalni uvjeti za vrste objekata u kojima se pružaju ugostiteljske usluge na obiteljskom poljoprivrednom gospodarstvu, kategorije, uvjeti za kategorije, oznake za kategorije, oznake kvalitete",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 40.a st. 1 (NN 2018/99/1917, čl. 14)",
+   "law_quote": "Rješenje o ispunjavanju uvjeta za posebni standard izdat će se na zahtjev nositelja ili člana obiteljskog poljoprivrednog gospodarstva ako objekt ispunjava uvjete utvrđene pravilnikom iz članka 39. stavka 8. ovoga Zakona.",
+   "explanation": "Since the 2018 amendment čl. 39 st. 8 obliges the Minister to prescribe, in this bylaw, 'vrste objekata za koje će se utvrditi poseban standard, vrste posebnih standarda, uvjete i elemente' and čl. 40.a st. 1 issues the rješenje only if the facility meets conditions 'utvrđene pravilnikom iz članka 39. stavka 8.'. The bylaw was last amended in 2019 and contains no provision on special standards (I searched the consolidated text for 'poseban'/'standard': no hit). The county office therefore has no conditions to apply and čl. 50 st. 1 t. 7 (fine for not meeting the special-standard conditions) has no content. I found no separate pravilnik on this in data/nn_index.jsonl.",
+   "defence": "The law sets no deadline for the new content (čl. 59 covers only the original delegation), and the bylaw predates the amendment, so the gap is a legislative omission rather than a defect of the text.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/54/1408#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-04",
+  "bylaw": "2016/54/1408",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/54/1408",
+   "title": "'Skraćeni postupak' categorisation without site inspection on 'available knowledge'",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 35 st. 3",
+   "bylaw_quote": "Skraćeni postupak i način kategorizacije je prikupljanje i ocjena dokumentacije bez očevida na objektu, a temeljem raspoloživih saznanja.",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 39 st. 8 (NN 2015/85/1648)",
+   "law_quote": "te sastav povjerenstva koje provodi očevid u objektu",
+   "explanation": "The law has the categorisation based on a commission that carries out the očevid (čl. 39 st. 8, čl. 15 st. 2, čl. 16 st. 2, čl. 31 st. 3). The bylaw adds an alternative procedure with no očevid, decided on 'raspoloživa saznanja', and never says when it applies, who may choose it or what remedies exist. ZUP čl. 3 st. 1 lets only a law derogate from the ZUP, and ZUP čl. 8 requires that all facts and circumstances relevant to a lawful and correct decision be established. The same definition is copied into the camp (čl. 44 st. 4), hotel (čl. 51 st. 4) and household (čl. 27 st. 3) bylaws and is used nowhere else in them.",
+   "defence": "It is only a definition; the bylaw never operates it, so no concrete decision relies on it, and the preamble delegates the 'način' of categorisation.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/54/1408#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-07",
+  "bylaw": "2016/54/1409",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/54/1409",
+   "title": "Producers of category plates must obtain Ministry consent; hosts must buy from them",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 43 st. 1 and 4",
+   "bylaw_quote": "Propisanu ploču mogu proizvoditi fizičke i pravne osobe – proizvođači (obrtnici, tvrtke), koji za tu proizvodnju pribave suglasnost ministarstva nadležnog za turizam",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 16 st. 2 (NN 2015/85/1648)",
+   "law_quote": "oznake za vrste i kategorije, način označavanja vrsta i kategorija te sastav povjerenstva koje provodi očevid u ugostiteljskom objektu",
+   "explanation": "The law authorises the bylaw to prescribe the marks and 'način označavanja' of types and categories, i.e. what the plate shows. It does not create an authorisation scheme for manufacturers of plates, and a search of the whole law for 'ploč' and 'proizvođač' gives no hit. The bylaw makes manufacturing the plate a regulated activity subject to an individual consent of the Ministry (with documents listed in st. 2) and, in st. 4, obliges the host to order it from such a producer at its own cost. That limits entrepreneurship (Ustav čl. 49, čl. 16: only by law) and, for producers from other Member States, is an authorisation scheme which Directive 2006/123/EC (which the law itself says it transposes, čl. 2) allows only if justified, proportionate and non-discriminatory; the directive articles are cited from memory, not checked. The same scheme is in 1451 čl. 50, 241 čl. 15 and 240 čl. 22.",
+   "defence": "The plate carries the state's name (Prilog III prints 'REPUBLIKA HRVATSKA, MINISTARSTVO TURIZMA'), so controlling production is a modality of 'način označavanja', and the scheme only certifies conformity with the Annex.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/54/1409#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-08",
+  "bylaw": "2016/54/1409",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/54/1409",
+   "title": "Minister may waive minimum conditions for a camp",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 4",
+   "bylaw_quote": "ministar nadležan za turizam (u daljnjem tekstu: Ministar) može odobriti odstupanja od propisanih uvjeta za vrstu i kategoriju",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 15 st. 1 (NN 2015/85/1648)",
+   "law_quote": "moraju biti ispunjeni minimalni uvjeti za vrstu glede uređenja i opreme ugostiteljskih objekata, usluga, kao i drugi uvjeti propisani ovim Zakonom i propisima donesenim na temelju ovoga Zakona",
+   "explanation": "Čl. 15 st. 1 and čl. 24 st. 1 t. 3 make fulfilment of the minimum conditions for the type a precondition of the rješenje; the law knows a derogation only in 'posebne okolnosti' (čl. 41a). The bylaw gives the Minister a discretionary power to waive 'propisani uvjeti za vrstu i kategoriju' on heritage or nature-protection documents. As the Ministry itself decides camp rješenja (čl. 21 st. 1) the power is exercised inside the Ministry's own procedure, which weakens but does not remove the problem: the law leaves no room for waiving the minimum conditions. Same clause: 1451 čl. 3 st. 3, 1408 čl. 3 st. 3, 241 čl. 3 st. 3.",
+   "defence": "The waiver is narrow, applies only on documents on protection of heritage/nature, excludes module area and functionality, and 'uvjeti za kategorije' are within the delegation.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/54/1409#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-09",
+  "bylaw": "2016/54/1409",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/54/1409",
+   "title": "Geodetic survey by an authorised person required with the request",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 45 st. 3 t. 4",
+   "bylaw_quote": "geodetski snimak objekta, izrađen od ovlaštene osobe, u mjerilu koje omogućava prepoznavanje svih karakteristika kampa",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 24 st. 1 (NN 2015/85/1648)",
+   "law_quote": "da ima pravo korištenja poslovnim prostorom ili objektom",
+   "explanation": "Čl. 24 st. 1 lists the conditions for the rješenje (registration, right to use the premises, fulfilment of type/category conditions, building-law conditions); none is a geodetic survey. The delegation covers conditions and the composition of the commission, not a documentary burden on the applicant that costs money and that the law's list of conditions does not contain. The ZUP lets the body obtain facts itself; the bylaw shifts a cost to the host without a legal basis.",
+   "defence": "A survey is only the proof of the conditions on type and category (pitches, roads, units) and is evidence the body may legitimately require under the delegated 'uvjeti za kategorije'.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/54/1409#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-10",
+  "bylaw": "2016/54/1409",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/54/1409",
+   "title": "'Skraćeni postupak' categorisation without site inspection",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 44 st. 4",
+   "bylaw_quote": "Skraćeni postupak i način kategorizacije je prikupljanje i ocjena dokumentacije bez očevida na objektu, a temeljem raspoloživih saznanja.",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 16 st. 2 (NN 2015/85/1648)",
+   "law_quote": "sastav povjerenstva koje provodi očevid u ugostiteljskom objektu",
+   "explanation": "Same defect as in 1408 čl. 35 st. 3: the law's categorisation is by a commission that conducts the očevid; the bylaw adds an undefined 'skraćeni' procedure on 'raspoloživa saznanja' with no criteria for its use, which departs from the duty to establish all relevant facts under the ZUP and which only a law could vary (ZUP čl. 3 st. 1).",
+   "defence": "It is a definition never operated in the bylaw; no decision depends on it.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/54/1409#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-13",
+  "bylaw": "2016/56/1451",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/56/1451",
+   "title": "Producers of category plates must obtain Ministry consent; hosts must buy from them",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 50 st. 1 and 4",
+   "bylaw_quote": "Ploču mogu proizvoditi fizičke i pravne osobe – proizvođači (obrtnici, tvrtke), koji za tu proizvodnju pribave suglasnost ministarstva nadležnog za turizam",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 16 st. 2 (NN 2015/85/1648)",
+   "law_quote": "oznake za vrste i kategorije, način označavanja vrsta i kategorija te sastav povjerenstva koje provodi očevid u ugostiteljskom objektu",
+   "explanation": "Same authorisation scheme for plate manufacturers as in 1409 čl. 43; here čl. 50 st. 4 also obliges the host to order the plate from such a producer and to bear the cost. The law (a search of all articles for 'ploč' and 'proizvođač' found nothing) authorises the form and manner of marking, not licensing of third-party producers; Ustav čl. 49 and čl. 16 and Directive 2006/123/EC (cited from memory) are the standards. The plates for posebni standard (Prilog VIII) are covered too.",
+   "defence": "The Ministry guards the authenticity of a plate that carries state markings; the consent is a mere conformity check.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/56/1451#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-14",
+  "bylaw": "2016/56/1451",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/56/1451",
+   "title": "Minister may waive minimum conditions for a hotel",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 3",
+   "bylaw_quote": "ministar nadležan za turizam (u daljnjem tekstu: Ministar) može odobriti odstupanja od propisanih uvjeta za vrstu i kategoriju",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 15 st. 1 (NN 2015/85/1648)",
+   "law_quote": "moraju biti ispunjeni minimalni uvjeti za vrstu glede uređenja i opreme ugostiteljskih objekata, usluga, kao i drugi uvjeti propisani ovim Zakonom i propisima donesenim na temelju ovoga Zakona",
+   "explanation": "The bylaw lets the Minister waive prescribed conditions for the type and category on request, including 'zbog ograničenja u pogledu: konstruktivnih elemenata, horizontalnih i vertikalnih komunikacija, instalacija i sigurnosti'. The law has no ordinary-times derogation (čl. 41a covers only 'posebne okolnosti') and makes the minimum conditions a condition of the rješenje (čl. 15 st. 1, čl. 24 st. 1 t. 3). A waiver for 'sigurnost' limits is wider than the heritage waiver of the sister bylaws.",
+   "defence": "The Ministry decides hotel rješenja itself (čl. 21 st. 1), the waiver is exercised in that procedure, and category conditions are within the delegation.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/56/1451#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-15",
+  "bylaw": "2016/56/1451",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/56/1451",
+   "title": "'Skraćeni postupak' categorisation without site inspection",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 51 st. 4",
+   "bylaw_quote": "Skraćeni postupak i način kategorizacije je prikupljanje i ocjena dokumentacije bez očevida na objektu, a temeljem raspoloživih saznanja.",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 16 st. 2 (NN 2015/85/1648)",
+   "law_quote": "sastav povjerenstva koje provodi očevid u ugostiteljskom objektu",
+   "explanation": "Same defect as 1408 čl. 35 st. 3 and 1409 čl. 44 st. 4: an undefined categorisation on 'raspoloživa saznanja' without očevid, when the law builds the procedure on a commission that carries out the očevid and the re-categorisation of čl. 22 is the Ministry's duty every four years.",
+   "defence": "A definition never operated in the bylaw.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/56/1451#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-19",
+  "bylaw": "2016/9/240",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/240",
+   "title": "Decision on the quality mark may take up to one year",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16 st. 2",
+   "bylaw_quote": "Postupak dodjele oznake kvalitete može trajati do jedne godine od datuma primitka zahtjeva u Ministarstvu.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 101 st. 2 (NN 2009/47/1065)",
+   "law_quote": "Službena osoba dužna je u slučajevima vođenja ispitnog postupka na zahtjev stranke rješenje donijeti i dostaviti ga stranci najkasnije u roku od 60 dana od dana podnošenja urednog zahtjeva.",
+   "explanation": "The Ministry decides on the quality mark by rješenje on request (čl. 21 st. 2 of the law), an upravna stvar to which ZUP applies; ZUP čl. 3 st. 1 allows only a law to vary single procedural questions, and the law sets no longer time limit. A bylaw cannot extend the 60-day limit to one year; it also postpones the party's right to complain or sue for silence under ZUP čl. 101 st. 3 by ten months. Directive 2006/123/EC art. 13 (time limits for authorisation procedures) is cited from memory, not checked.",
+   "defence": "The procedure includes a season-long guest survey and secret-guest visits, so a longer time is objectively needed; the quality mark is voluntary.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/9/240#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-20",
+  "bylaw": "2016/9/240",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/240",
+   "title": "One-year bar on a new request after a refusal",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15 st. 4",
+   "bylaw_quote": "Ponovni zahtjev za oznaku kvalitete za isti hotel, ugostitelj može podnijeti protekom roka od godine dana od primitka rješenja kojim je odbijen prethodni zahtjev.",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 17 st. 2 (NN 2015/85/1648)",
+   "law_quote": "uvjete za dodjelu oznake kvalitete te izgled oznake kvalitete",
+   "explanation": "The law delegates 'uvjete za dodjelu oznake kvalitete' and the look of the mark. A one-year waiting period after a refusal is not a condition for the award; it bars the host from exercising the right to apply (ZUP čl. 41 st. 1: a party may submit a request to start proceedings) even where the shortcoming was fixed within weeks. Limiting a right needs a law (Ustav čl. 16).",
+   "defence": "A waiting period is a condition of eligibility ('uvjet') for a voluntary label, prevents repeated applications and spares the Ministry's resources.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/9/240#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-21",
+  "bylaw": "2016/9/240",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/240",
+   "title": "'Tajni gost': secret assessment, possibly by a private agency, decides the case",
+   "category": "procedure",
+   "bylaw_provision": "čl. 19 st. 1 t. 1 and st. 3; čl. 18 st. 9",
+   "bylaw_quote": "Ministar može, kao tajnog gosta, odrediti specijaliziranu agenciju koja se bavi ocjenom kvalitete u hotelima.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 68 st. 3 (NN 2009/47/1065)",
+   "law_quote": "Stranke imaju pravo nazočiti očevidu.",
+   "explanation": "The evidence on which the Ministry rejects the request outright (čl. 18 st. 9: grade below 3) is gathered by an unannounced stay of 24 hours by a person whose identity the host is not told and who may be a private agency; the party cannot attend, comment or contest it as it can with an očevid, and the 'tajni gost' is not a witness or expert appointed by zaključak under the ZUP. The law gives no basis for a private agency to take part in establishing facts for a rješenje; čl. 17 st. 2 authorises conditions for the award, not a covert evidence-gathering method. The defence below is serious: the host asked for the procedure and may be seen as consenting.",
+   "defence": "The host applies voluntarily and accepts the methodology; the final decision stays with the Ministry, which assesses the evidence freely (ZUP čl. 9), and the grade is checked by the commission.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/9/240#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-22",
+  "bylaw": "2016/9/240",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/240",
+   "title": "Host bears fees for commission members, secret guest and meals",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21 st. 1-2",
+   "bylaw_quote": "naknadu za rad pojedinog člana Povjerenstva, naknadu za rad tajnog gosta ili drugog tijela",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 21 st. 5 (NN 2015/85/1648)",
+   "law_quote": "Troškove postupaka iz stavaka 1., 2. i 3. ovoga članka snosi ugostitelj.",
+   "explanation": "The law says only that the host bears 'troškovi postupaka'. The bylaw lists as costs payable by the host fees for work of each commission member (members are Ministry officials, or experts appointed by the Minister), fees of the secret guest 'or another body' and meals. Under the ZUP the body bears the regular costs of the procedure (čl. 161 st. 1) and the party bears items like officials' travel costs, witnesses and experts (čl. 162 st. 5, 'kao što su'), decided by rješenje; pay for officials' own work is not such a cost. The list is open and has no ceiling or tariff, so the amount is left to the Ministry's own appointments.",
+   "defence": "Čl. 21 st. 5 makes the host bear the costs, and čl. 162 st. 5 ZUP is a non-exhaustive list ('i drugo'); the host chooses to apply.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/9/240#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-23",
+  "bylaw": "2016/9/240",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/240",
+   "title": "Producers of quality plates need Ministry consent; host must order from them",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22 st. 4-6",
+   "bylaw_quote": "Ploču iz stavka 3. ovog članka mogu proizvoditi sve fizičke i pravne osobe – proizvođači (obrtnici, tvrtke) koji za tu proizvodnju pribave suglasnost Ministarstva.",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 17 st. 2 (NN 2015/85/1648)",
+   "law_quote": "uvjete za dodjelu oznake kvalitete te izgled oznake kvalitete",
+   "explanation": "Same producer-authorisation scheme as in the camp, hotel and household bylaws. The delegation is 'izgled oznake kvalitete', not a licensing scheme for manufacturers; the law contains no provision on plates or producers. Ustav čl. 49 and čl. 16, and Directive 2006/123/EC (cited from memory) apply.",
+   "defence": "Conformity of the plate bearing a state-awarded mark is a legitimate part of 'izgled'.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/9/240#5"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-24",
+  "bylaw": "2016/9/241",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/241",
+   "title": "Half and full board allowed for renters although the law now allows breakfast only",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 1 and 4 (as amended by NN 2019/120/2377, čl. 1)",
+   "bylaw_quote": "a ako u krugu od 15 kilometara cestovne linije nema objekta registriranog za pripremanje i usluživanje jela, iznajmljivač može gostima osim doručka pružati i uslugu polupansiona i/ili punog pansiona",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 30 st. 3 t. 4 (NN 2018/99/1917, čl. 5); čl. 30 st. 6 deleted by NN 2021/126/2132, čl. 3",
+   "law_quote": "4. doručka gostima kojima iznajmljivač pruža usluge smještaja.",
+   "explanation": "The only food service a renter may provide under čl. 30 st. 3 t. 4 is breakfast for his accommodation guests. The exception for half and full board where no restaurant is within 15 km was čl. 30 st. 6 (added 2018) and was deleted by NN 126/2021, čl. 3 ('U članku 30. stavak 6. briše se.'); the 2019 bylaw amendment copied it and was never brought into line. Čl. 9 st. 4 ('usluge prehrane, pića i napitaka na catering način') is wider still. The household rješenje states the services (čl. 32 st. 1 t. 7), so a renter who relies on the bylaw serves beyond the law; the OPG (čl. 39 st. 2 t. 3) keeps half and full board, so the contrast is only for renters. I could not read the new law (NN 142/2026, from 1.1.2027), so whether the exception returns is unknown.",
+   "defence": "The rule was lawful when issued in 2019 (čl. 30 st. 6) and a bylaw is read together with the law; the stale text is harmless since the law prevails.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "id": "2016/9/241#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-25",
+  "bylaw": "2016/9/241",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/241",
+   "title": "Producers of household plates need Ministry consent; renter must order from them",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15 st. 1 (with čl. 14 st. 7)",
+   "bylaw_quote": "Propisanu ploču mogu proizvoditi fizičke i pravne osobe – proizvođači (obrtnici, tvrtke), koji za tu proizvodnju pribave suglasnost ministarstva nadležnog za turizam",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 31 st. 3 (NN 2018/99/1917, čl. 6)",
+   "law_quote": "oznake za kategorije, način označavanja kategorija, vrste objekata za koje će se utvrditi poseban standard",
+   "explanation": "Čl. 31 st. 3 delegates the marks for categories and the manner of marking, not an authorisation scheme for manufacturers; the law has no provision on plates or producers. Čl. 14 st. 7 obliges every private renter to buy the plate from such a producer and bear the cost. Ustav čl. 49 and čl. 16 and Directive 2006/123/EC (cited from memory) apply. Same scheme in 1409, 1451 and 240.",
+   "defence": "The plate shows the state's mark, so approval of makers is part of the method of marking.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/9/241#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-26",
+  "bylaw": "2016/9/241",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/241",
+   "title": "Minister may waive minimum conditions for a household facility",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 3",
+   "bylaw_quote": "može odobriti odstupanja od propisanih uvjeta za vrstu i kategoriju osim za površinu modula",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 34 st. 2 t. 2 (NN 2015/85/1648)",
+   "law_quote": "da objekt u kojem će se pružati usluge ispunjava minimalne uvjete i uvjete za kategoriju sukladno ovom Zakonu",
+   "explanation": "Here the county office issues the rješenje (čl. 34 st. 1) and the law makes fulfilment of minimum and category conditions its condition (čl. 34 st. 2 t. 2); the bylaw adds a decision of the Minister, outside that procedure, that waives conditions on heritage documents. No procedure, deadline or remedy is provided and the law knows a derogation only for 'posebne okolnosti' (čl. 41a). The competence of the county office is thereby cut by a bylaw.",
+   "defence": "The waiver is narrow and favours the renter; 'uvjeti za kategoriju' are delegated.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/9/241#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-27",
+  "bylaw": "2016/9/241",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/241",
+   "title": "No rules on special standard for household facilities although the law requires them",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 (whole bylaw)",
+   "bylaw_quote": "Ovim Pravilnikom propisuju se minimalni uvjeti za vrste objekata u kojima se pružaju ugostiteljske usluge u domaćinstvu, kategorije, uvjeti za kategorije, oznake za kategorije, način označavanja kategorija te sastav povjerenstva koje provodi očevid u objektu.",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 34.a st. 1 (NN 2018/99/1917, čl. 10)",
+   "law_quote": "Rješenje o ispunjavanju uvjeta za posebni standard izdat će se na zahtjev iznajmljivača ako objekt ispunjava uvjete utvrđene pravilnikom iz članka 31. stavka 3. ovoga Zakona.",
+   "explanation": "Since 2018 čl. 31 st. 3 obliges the Minister to prescribe the types of objects for special standard, the types of standards, conditions and elements, marks and manner of marking, and čl. 34.a gives renters a right to a rješenje if the facility meets conditions 'utvrđene pravilnikom'. The bylaw (last amended 2019) has none; čl. 1 still lists the pre-2018 content; no separate rulebook appears in the NN index. Renters have a statutory right with no conditions to apply, and čl. 48 st. 1 t. 9 (fine) has no content.",
+   "defence": "No deadline is set for the new content and the bylaw predates the amendment; the gap is a legislative omission.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/9/241#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G165-28",
+  "bylaw": "2016/9/241",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/9/241",
+   "title": "'Skraćeni postupak' categorisation without site inspection",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 27 st. 3",
+   "bylaw_quote": "Skraćeni postupak i način kategorizacije je prikupljanje i ocjena dokumentacije bez očevida na objektu, a temeljem raspoloživih saznanja.",
+   "law_provision": "Zakon o ugostiteljskoj djelatnosti, čl. 31 st. 3 (NN 2018/99/1917, čl. 6)",
+   "law_quote": "sastav povjerenstva koje provodi očevid u objektu",
+   "explanation": "Same defect as 1408 čl. 35 st. 3: an undefined alternative to the očevid-based categorisation, never operated and with no criteria, remedy or limit.",
+   "defence": "A definition never operated in the bylaw.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/9/241#5"
+  },
+  "b": null
+ }
+]
