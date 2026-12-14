@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G169-00",
+  "bylaw": "2018/71/1459",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/71/1459",
+   "title": "Pravilnik o načinu i postupku provedbe ovrhe na novčanim sredstvima",
+   "id": "2018/71/1459#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 34 st. 13 (with st. 11-12; čl. 32 st. 5 added by NN 155/2022)",
+   "bylaw_quote": "Ako ovršenik Agenciji ne dostavi Obavijest iz članka 31. stavka 1. ovoga Pravilnika i Potvrdu iz stavka 9. ovoga članka u roku od 8 dana od dana primitka poruke banke iz stavka 11. ovoga članka, Agencija će banci",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 4 st. 3 (NN 68/18, 2018/68/1389); Ovršni zakon, čl. 172, 173 i 212 st. 5 (NN 112/12, 2012/112/2421)",
+   "law_quote": "Ovrha se ne provodi na novčanim sredstvima, odnosno računima izuzetima od ovrhe na temelju zakona.",
+   "explanation": "Protected receipts (OZ čl. 172, 173) are exempt from enforcement by operation of law, and ZPONS čl. 4 st. 3 repeats that enforcement is not carried out on exempt funds; čl. 9 st. 9 ZPONS lets inflows be used for enforcement only unless it is established beforehand that the funds are not subject to enforcement. OZ čl. 212 st. 5 lets the account holder ask the Agency to move exempt funds to the special account with the payer's confirmation, and sets no time limit. Pravilnik čl. 34 st. 11-13 turns that request into a preclusive deadline: if the debtor does not file the Obavijest and the Potvrda within 8 days of the bank's message (15 days for payments from abroad, čl. 32 st. 5 added by NN 155/2022), the Agency tells the bank not to move the protected funds, and the bank then reports them as an inflow on the blocked account, where they are applied to the unexecuted claims (ZPONS čl. 9 st. 9). A deadline that makes statutorily exempt, existence-minimum income available to creditors is a limitation of the debtor's right (Ustav čl. 48, čl. 14) that neither ZPONS nor OZ provides for; the Ustavni sud already annulled a provision of the 2013 version of this pravilnik for exceeding what the law allows (NN 92/2017, 2017/92/2160). Checked: OZ čl. 212 as in the OZ text (no deadline), ZPONS čl. 4(9) (delegation only for 'postupanje s novčanim sredstvima odnosno računima potrošača izuzetim od ovrhe').",
+   "defence": "OZ čl. 212 st. 1 puts the duty to notify on the debtor and st. 5 requires the payer's confirmation, so the bank cannot know what is exempt; the 8 days is an operational timer, the debtor can still apply under čl. 34 st. 9 or go to court (prigovor / action to declare the enforcement inadmissible) and recover wrongly applied funds.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-01",
+  "bylaw": "2018/71/1459",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/71/1459",
+   "title": "Pravilnik o načinu i postupku provedbe ovrhe na novčanim sredstvima",
+   "id": "2018/71/1459#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 21 st. 4 and čl. 22 st. 3 (thresholds; euro values from NN 155/2022 effective on euro day)",
+   "bylaw_quote": "Banka je dužna Agenciji dostaviti podatak o svakom priljevu novčanih sredstava na račun ovršenika u iznosu većem od 10,00 kn.",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 9 st. 8 (NN 68/18, 2018/68/1389); čl. 28 st. 1 t. 5",
+   "law_quote": "banke su dužne Agenciji dostavljati obavijest o svakom priljevu novčanih sredstava na račun ovršenika",
+   "explanation": "The Law obliges banks to report every inflow on a blocked account (čl. 9 st. 8) and punishes failure to do so (čl. 28 st. 1 t. 5); čl. 9 st. 9 applies every inflow to the unexecuted claims. The Pravilnik čl. 21 st. 4 limits the duty to inflows above 10 kn (since 1 Jan 2023: 2,00 eura or more). Likewise čl. 22 st. 3 treats foreign-currency funds as 'available' only if their value is at least 500 kn (now 60 eura), while čl. 9 st. 2 ZPONS requires the bank to execute 'u visini raspoloživih novčanih sredstava'. The minister has power to regulate 'način i rokove razmjene naloga i podataka' (čl. 9 st. 14), not to create a de minimis exception to a statutory duty that affects how much of the creditor's claim is collected. Searched ZPONS and OZ for any de minimis rule: none found.",
+   "defence": "čl. 9 st. 14 delegates the manner of exchanging orders and data; a technical threshold avoids processing trivial inflows, and an inflow under 2 eura does not change the outcome in practice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-02",
+  "bylaw": "2018/71/1459",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/71/1459",
+   "title": "Pravilnik o načinu i postupku provedbe ovrhe na novčanim sredstvima",
+   "id": "2018/71/1459#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 30 st. 1 t. 5 (last sentence)",
+   "bylaw_quote": "U dane blokade uračunavaju se i dani kada ovršenik nije imao otvorenih računa s kojih se ovrha na novčanim sredstvima mogla provesti.",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 3 t. 12 and čl. 20 st. 5 (NN 68/18, 2018/68/1389)",
+   "law_quote": "blokada računa jest zabrana isplate i prijenosa novčanih sredstava s računa ovršenika, osim izvršenja naloga na temelju ovoga Zakona",
+   "explanation": "Čl. 20 st. 5 ZPONS lets a prospective creditor learn the 'dani blokade računa' and whether the account has been blocked for more than six months; 'blokada računa' is defined in čl. 3 t. 12 as a ban on payment from the debtor's account. The Pravilnik widens the figure by counting days on which the debtor had no account at all (when, by čl. 19 st. 4 ZPONS, the Agency does not even register new bases). The data given to third parties therefore states a longer blockade than the statutory definition yields, which can be used to prove insolvency or credit-worthiness. The delegation (čl. 20 st. 13: 'opseg podataka ... način i rokove') does not cover redefining a statutory term.",
+   "defence": "The Pravilnik only says what the Agency counts when it reports; a debtor with no usable account is, in practice, unable to pay, and čl. 20 st. 13 delegates the scope of the data to the minister.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-09",
+  "bylaw": "2018/71/1460",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/71/1460",
+   "title": "Pravilnik o vrstama naknada za obavljanje poslova propisanih Zakonom o provedbi ovrhe na novčanim sredstvima",
+   "id": "2018/71/1460#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 st. 1 and čl. 7 st. 1-2 (as amended: 2,65 eura)",
+   "bylaw_quote": "bankama po svakoj pojedinačnoj, u cijelosti naplaćenoj naknadi za jednu osnovu za plaćanje pripada 20,00 kn naknade od naplaćenog iznosa naknade za osnovu za plaćanje",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 22 st. 1 and 9 (NN 68/18, 2018/68/1389)",
+   "law_quote": "Ministar financija propisuje vrste i visine naknada za obavljanje poslova propisanih ovim Zakonom te način naplate naknade.",
+   "explanation": "Čl. 22 st. 1 makes the creditor (or, in the cases of st. 3-4, the debtor) liable to pay the Agency the prescribed fee. The delegation in st. 9 covers the kinds and amounts of fees and 'način naplate', not the division of the fee between the Agency and private banks. Nothing in ZPONS (searched čl. 9, 11, 22, 28) or the Zakon o Financijskoj agenciji (searched the consolidated text in our corpus for fee provisions: none) gives banks a claim on the fee, yet the Pravilnik (čl. 1 st. 1: 'način raspodjele naknade između Agencije i banaka') assigns a fixed sum per basis to the banks in which the debtor has accounts (čl. 7 st. 2). It also fixes the fee in the Agency's favour at an amount that includes the banks' share (čl. 3 st. 3). The payer thus bears a charge whose recipient and purpose the Law does not state.",
+   "defence": "Čl. 22 st. 9 refers to fees 'za obavljanje poslova propisanih ovim Zakonom', and the banks perform tasks prescribed by the Law (čl. 9, 11), so remuneration of those tasks is part of setting the fee; the split is an internal allocation that does not increase the fee.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-13",
+  "bylaw": "2018/89/1751",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/89/1751",
+   "title": "Pravilnik o tehničkim uvjetima za provedbu Zakona o provedbi ovrhe na novčanim sredstvima",
+   "id": "2018/89/1751#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 2 st. 2 and 3 (with čl. 3 st. 2-3, čl. 4)",
+   "bylaw_quote": "struktura, format i sadržaj poruka kojima se razmjenjuju nalozi i podaci između Agencije i banke propisuju se uputom o tehničkom postupku razmjene poruka sukladno Zakonu (dalje u tekstu: uputa), koju donosi Agencija.",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 9 st. 1 and 14 (NN 68/18, 2018/68/1389)",
+   "law_quote": "Ministar financija detaljnije pravilnicima propisuje način i postupak izvršenja osnove za plaćanje, način i rokove razmjene naloga i podataka između Agencije i banke",
+   "explanation": "Čl. 9 st. 1 requires the deadline for the bank to execute the Agency's order to be set by the pravilnik, and čl. 9 st. 14 reserves 'način i rokove razmjene naloga i podataka' and the technical conditions to the minister's pravilnici. This Pravilnik sets no execution or exchange deadline (nor does the other pravilnik: I searched both for 'rok'/'najkasnije'); instead čl. 2 st. 3 makes the 'Terminski plan' part of the Agency's uputa, and čl. 2 st. 2, čl. 3 st. 2-3 and 15 make the message structure, format, error codes (the only grounds on which a bank may refuse an order, čl. 3 st. 3) and deadlines depend on the uputa, issued by the Agency and published on its website. The banks are bound by it and fined under čl. 28 st. 1 t. 1 and 7 (failure to execute 'u roku', failure to provide technical conditions), yet the Law gives the Agency no power to issue binding rules and the minister cannot sub-delegate. Rules binding third parties must be published in NN (Ustav čl. 90 st. 1-2). Missing mandatory content: the deadline of čl. 9 st. 1.",
+   "defence": "Message formats are technical detail, a bylaw cannot list every field, and the uputa is notified to banks before entry into force (čl. 2 st. 2); the Agency is a body with public powers whose acts may be published 'na dostupan način' (Ustav čl. 90 st. 2).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-14",
+  "bylaw": "2018/89/1751",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/89/1751",
+   "title": "Pravilnik o tehničkim uvjetima za provedbu Zakona o provedbi ovrhe na novčanim sredstvima",
+   "id": "2018/89/1751#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 10 (message A51)",
+   "bylaw_quote": "preneseni iznos novčanih sredstava vraća na račun platitelja bez dodatne privole primatelja novčanih sredstava, ako novčana sredstva nisu isplaćena odnosno potrošena",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 11 st. 1 (NN 68/18, 2018/68/1389)",
+   "law_quote": "Nalog za prijenos novčanih sredstava smatrat će se izvršenim onda kada je banka teretila ovršenikov račun u skladu sa standardima korištenja bankovnih tehnologija.",
+   "explanation": "Under čl. 11 the order is executed when the debtor's account is debited; čl. 11 st. 3-4 require the creditor's account to be credited the same or next working day. The technical-conditions Pravilnik lets the Agency, by a message, make the bank re-debit the creditor's account and return the money to the debtor's account without the creditor's consent, 'neovisno o statusu blokade računa', after the credit has been made. Čl. 9 st. 14 delegates technical conditions for exchanging data, not the reversal of completed transfers or a debit of a third party's (the creditor's) account; no provision of ZPONS or OZ authorises such a reversal (searched ZPONS čl. 9, 11, 13, 22 and OZ čl. 204-213 for a rule on reversal or recall: none). It affects the creditor's property (Ustav čl. 48) and conflicts with the finality that čl. 11 attaches to executed orders.",
+   "defence": "Correction of an erroneous order issued by the Agency is a technical necessity and is limited to funds not yet paid out; the creditor has no right to funds transferred by mistake.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-17",
+  "bylaw": "2020/53/1064",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/53/1064",
+   "title": "Pravilnik o Jedinstvenom registru računa",
+   "id": "2020/53/1064#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 st. 2 (with čl. 16 st. 6-7)",
+   "bylaw_quote": "Pod nadležnim tijelom iz stavka 1. ovoga članka smatra se svaka pravna osoba koja sukladno posebnim propisima vodi evidencije koje sadrže dijelom i podatke koje sadrži Jedinstveni registar računa, a podaci",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 24 st. 4 and 5; čl. 20 st. 2 (NN 68/18, 2018/68/1389)",
+   "law_quote": "Podatke koji nisu javni Agencija daje na temelju pisanog zahtjeva sudu i drugom nadležnom tijelu",
+   "explanation": "Data about consumers, authorised persons, beneficial owners and safe-deposit users are non-public (čl. 24 st. 4; Pravilnik čl. 15) and the Law lets the Agency give them 'na temelju pisanog zahtjeva sudu i drugom nadležnom tijelu'. For the Očevidnik the Law defines the 'nadležno tijelo' as a public authority conducting court or administrative proceedings (čl. 20 st. 2). The Pravilnik defines it for the Register as 'svaka pravna osoba' that keeps records partly containing register data, which can include private legal entities, and čl. 16 st. 6-7 let 'nadležna tijela' download the complete initial database and daily change files without any individual written request. Ustav čl. 37 permits processing of personal data only on conditions set by law, and GDPR art. 6(3) requires the legal basis to be in law (background only, not checked against the text). Čl. 23 st. 10 delegates 'davanje, korištenje i uporabu podataka', which the minister may use to specify the 'nadležno tijelo', but not to extend the circle beyond bodies with statutory powers. I read čl. 24 st. 4 as amended in 2020 ('koje preuzimaju obveznici'), which supports downloads by the obveznici but not by other bodies.",
+   "defence": "The definition requires that the entity act under 'danih zakonskih ovlasti' and keep statutory records, and čl. 23 st. 10 delegates the use of the data; a download is subject to čl. 16 st. 9 (own use only).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-18",
+  "bylaw": "2020/53/1064",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/53/1064",
+   "title": "Pravilnik o Jedinstvenom registru računa",
+   "id": "2020/53/1064#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 11 st. 1 (and čl. 3 st. 1 t. 20, čl. 4 st. 2 t. 16, čl. 6 st. 1 t. 18, čl. 18 st. 3)",
+   "bylaw_quote": "Obveznici su dužni dostavljati podatke iz ovoga Pravilnika u obliku i na način određen ovim Pravilnikom i uputom koju donosi predsjednik Uprave Agencije i javno objavljuje na službenoj internetskoj stranici Agencije.",
+   "law_provision": "Zakon o provedbi ovrhe na novčanim sredstvima, čl. 23 st. 10 (NN 68/18, 2018/68/1389)",
+   "law_quote": "Ministar financija pravilnikom detaljnije propisuje sadržaj Jedinstvenog registra računa, obuhvat podataka, način i rokove dostave i usklađivanja podataka",
+   "explanation": "The Law reserves 'sadržaj ... obuhvat podataka, način i rokove dostave i usklađivanja podataka' to the minister's pravilnik, and failure to deliver data daily or to harmonise them is fined (čl. 28 st. 1 t. 18-19, čl. 29). The Pravilnik leaves the form and manner of delivery, the purpose codes (čl. 3 st. 1 t. 20 and equivalents) and the error codes on which the Agency refuses data (čl. 18 st. 3-4: the bank must correct by the next working day) to an uputa adopted by the president of the Agency's management and published on its website only. The Agency is not authorised by the Law to issue binding rules for banks and the minister cannot sub-delegate; publication on a website is not publication in NN (Ustav čl. 90).",
+   "defence": "The uputa contains technical specifications only; the content of the register and the deadlines (čl. 12) are in the Pravilnik itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G169-22",
+  "bylaw": "2023/31/560",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/31/560",
+   "title": "Pravilnik o načinu provedbe ovrhe na novčanim sredstvima banke",
+   "id": "2023/31/560#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 4",
+   "bylaw_quote": "Radni dan iz stavka 3. ovoga članka smatra se radnim danom u smislu odredbi zakona kojim se uređuje prisilna likvidacija kreditnih institucija u dijelu propisanih razloga za pokretanje postupka prisilne likvidacije",
+   "law_provision": "Zakon o prisilnoj likvidaciji kreditnih institucija, čl. 13 st. 2 t. f (NN 146/20, 2020/146/2826); Zakon o provedbi ovrhe na novčanim sredstvima, čl. 14 st. 4",
+   "law_quote": "blokiran duže od dva radna dana",
+   "explanation": "Čl. 14 st. 4 ZPONS authorises the minister to prescribe the special 'način, uvjete i rokove izvršavanja osnove za plaćanje' for enforcement on a bank's funds at the HNB. Čl. 13 st. 2 t. f of the Zakon o prisilnoj likvidaciji kreditnih institucija makes a blockade of a bank's account by the Agency of more than two working days a ground for forced liquidation. By defining, for that ground, which days are 'radni dan' (only days on which both the Agency and TARGET-HR work), the Pravilnik interprets and in effect narrows or fixes the statutory trigger of a different act, which neither čl. 14 st. 4 nor the other act empowers a ministerial pravilnik to do; the meaning of the term is for the Zakon o prisilnoj likvidaciji and for the HNB and court applying it. Searched ZPONS for any provision on the term: none.",
+   "defence": "Only days on which the Agency and TARGET-HR work can count for a blockade, so the clause merely states what a working day for the blockade is; it narrows nothing that the statute covers.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
