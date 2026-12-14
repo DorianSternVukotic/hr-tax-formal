@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G144-07",
+  "bylaw": "2020/107/2012",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/107/2012",
+   "title": "Uvjerenje o nekažnjavanju traži se od podnositelja zahtjeva, protivno zabrani u Zakonu o pravnim posljedicama osude",
+   "id": "2020/107/2012#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 2 t. 3 i t. 4; čl. 8 st. 2",
+   "bylaw_quote": "uvjerenje o nekažnjavanju za podnositelja zahtjeva i/ili mentora (ne starije od 6 mjeseci)",
+   "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji, čl. 14 st. 1 (NN 143/12, ELI 2012/143/3030)",
+   "law_quote": "Nitko nema pravo zahtijevati od građana da podnesu dokaze o svojoj osuđivanosti ili neosuđivanosti.",
+   "explanation": "Čl. 58 of the Zakon o obrtu bars an obrtnik/legal person with certain economic-crime convictions, and a mentor with certain child-related convictions, from taking apprentices, so HOK must verify convictions. But the bylaw makes the applicant prove it: the certificate (no older than 6 months) must be filed with the application, and the applicant must in addition sign 'suglasnost za traženje podataka o pravomoćnoj osuđivanosti' (t. 4), after which the područna komora itself asks the Ministry of Justice for the same data (čl. 8 st. 2 first indent). That is both redundant and contrary to čl. 14 st. 1 of the criminal-records act, which forbids requiring citizens to produce proof of (non-)conviction (the only exception, st. 2, is for an employer who hires someone for work with children, not for a licensing body), and to ZUP čl. 47 st. 2 (the official must obtain data held in official records ex officio). Where the legislature wants a public body to obtain such data, it gave it a direct route: čl. 13 st. 4 of the same act lets 'tijela javne vlasti' request a 'posebno uvjerenje' in proceedings entrusting work with children. The bylaw's own čl. 6 st. 3 and čl. 7 st. 3 show HOK is expected to obtain documents ex officio. The duty (and cost/time) falls on every applicant, hence high; no legal basis for it in the Zakon o obrtu (čl. 56 st. 5 authorises only 'postupak i način'), checked čl. 56-59, 78-79, 84 and ZSO čl. 26.a, 27.a: they set the bar but not the manner of proof.",
+   "defence": "Čl. 56 st. 5 lets the bylaw regulate the procedure and evidence; čl. 58 makes convictions a statutory bar so proof is inherent; čl. 14 st. 2 of the criminal-records act allows a certificate with the person's consent for work with children, and mentors work with minors; HOK is not on the list in čl. 11 of the act, so the applicant-supplied certificate may be the only route for the economic-crime bar of čl. 58 st. 1.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G144-08",
+  "bylaw": "2020/107/2012",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/107/2012",
+   "title": "Naknada za izdavanje dozvole: iznos određuje Upravni odbor HOK, bez zakonske osnove za iznos i nositelja",
+   "id": "2020/107/2012#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 3; čl. 4 st. 7-9",
+   "bylaw_quote": "Odluku o visini naknade za izdavanje dozvole donosi Upravni odbor Hrvatske obrtničke komore na prijedlog Odbora za strukovnu izobrazbu.",
+   "law_provision": "Zakon o obrtu, čl. 56 st. 5 (2019/127/2560 čl. 15)",
+   "law_quote": "Postupak i način izdavanja dozvole (licencije) za izvođenje naukovanja pravilnikom propisuje ministar nadležan za obrt.",
+   "explanation": "A fee payable by every applicant for a licence is created and its amount is left to a body of HOK, with no cap, no criteria and no publication rule. Čl. 56 of the law (the licence, issued by HOK as a javna ovlast under čl. 78 st. 1) says nothing about a fee and authorises the minister only to regulate 'postupak i način izdavanja'. Where the legislature wanted a fee set outside the law it said so and named the body: čl. 57.a st. 8 (bylaw sets 'visinu naknade troškova' of the teaching exam) and čl. 69 st. 3 (minister sets exam fees by odluka after HOK's opinion). Čl. 89 lists 'prihodi od izvršavanja javnih ovlasti' and 'naknada za usluge' among HOK's revenue, which is the general basis for the fee but does not fix who sets the amount; čl. 82 st. 1 leaves the competences of HOK organs to the Statut and čl. 84 gives the Upravni odbor a closed list of tasks that does not include fees, so a ministerial bylaw cannot allocate that competence. Čl. 4 st. 7-9 likewise orders member remuneration to be paid from licence fees. Ustav čl. 16 (limits on rights only by law) and the principle that public charges rest on law apply. Search: čl. 56, 69, 78, 81-84, 89 of the law; the current HOK Statut is not in the cache, so the competence there cannot be checked.",
+   "defence": "Čl. 89 names revenue from public powers and service fees as lawful HOK income, čl. 78 st. 1 makes the licence a public power, and the HOK Statut (čl. 82) may well give the Upravni odbor this task; the bylaw would then only repeat it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G144-09",
+  "bylaw": "2020/107/2012",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/107/2012",
+   "title": "Materijalno-kadrovski uvjeti i dužnosti imatelja dozvole određeni pravilnikom, izvan 'postupka i načina'",
+   "id": "2020/107/2012#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 2-5; čl. 10",
+   "bylaw_quote": "mentora koji može biti obrtnik odnosno zaposlenik obrtnika ili pravne osobe u punom radnom vremenu, a koji ispunjava uvjete iz članka 56.a stavka 2. i 3. Zakona o obrtu",
+   "law_provision": "Zakon o obrtu, čl. 56.a st. 1 i čl. 56 st. 5 (2019/127/2560 čl. 15-16)",
+   "law_quote": "izvode naukovanje putem mentora koji može biti vlasnik obrta, odnosno zaposlenik obrta ili pravne osobe",
+   "explanation": "Čl. 56 st. 3 conditions the licence on 'odgovarajuće kadrovske, prostorne i materijalne uvjete' and st. 5 authorises the minister to prescribe only the 'postupak i način izdavanja'. Čl. 3 of the bylaw nevertheless sets substantive licence conditions: equipment covering at least 70% of the planned learning outcomes (st. 2), a 50% threshold with a mandatory joint-delivery contract (st. 3), caps of 3, 6 or 16 pupils per person (st. 4-5), and that an employed mentor must work full time, a requirement absent from čl. 56.a st. 1 (which says only that the mentor may be the owner or an employee). Čl. 10 adds a duty on every licence holder to notify any change within 15 days and to file a request to amend the licence. These conditions and duties restrict who may take apprentices (Ustav čl. 16, 49, 54). Searched the law for numeric limits (čl. 56-59) and the Zakon o strukovnom obrazovanju čl. 26 (NN 69/22): čl. 26 st. 4 sends 'ostali uvjeti' to the pedagoški standard and kurikul and st. 6 gives the education minister the 'postupak utvrđivanja uvjeta', so the numeric rules have no clear source in the crafts minister's licensing bylaw. The 2019 amendment (čl. 38 st. 1) expected this bylaw, but only 'u skladu s' čl. 56 st. 5.",
+   "defence": "Čl. 56 st. 3 and čl. 58 st. 1 speak of 'odgovarajući' conditions that necessarily need concretising, čl. 38 st. 1 of the 2019 act ordered the minister to issue the bylaw within six months, ZSO čl. 26 itself mentions mentor employment ('u radnom odnosu'), and the duty in čl. 10 is part of the procedure for changing a licence.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G144-10",
+  "bylaw": "2020/107/2012",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/107/2012",
+   "title": "Sud časti može 'oduzeti dozvolu'; pokretanje postupka uređeno ministarskim pravilnikom",
+   "id": "2020/107/2012#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 1; čl. 12",
+   "bylaw_quote": "Obrtniku odnosno pravnoj osobi Sud časti Hrvatske obrtničke komore može oduzeti dozvolu, privremeno ili trajno sukladno odredbama Pravilnika Suda časti Hrvatske obrtničke komore.",
+   "law_provision": "Zakon o obrtu, čl. 59 st. 1-2 (2019/127/2560 čl. 20)",
+   "law_quote": "Sud časti Hrvatske obrtničke komore može izreći mjeru pisane opomene, oduzeti privremeno najdulje do tri godine ili trajno pravo primanja učenika na naukovanje",
+   "explanation": "The law gives the Sud časti one sanction: withdrawal of the right to take apprentices (temporary, up to three years, or permanent), on four listed grounds; withdrawal of the licence itself is given to HOK (čl. 56 st. 6, after stručni nadzor finds the premises, equipment or mentor lacking). Čl. 12 of the bylaw lets the Sud časti 'oduzeti dozvolu' (a different, wider sanction: it ends the licence and also the 7-year term of čl. 56 st. 2), 'privremeno ili trajno' with no three-year cap, and refers the rest to HOK's own Pravilnik. Čl. 11 additionally decides who may start the proceedings (HOK's Odbor must, on request of parents, schools, HGK, ...), although čl. 59 st. 2 leaves the manner of withdrawal to HOK under its statute and čl. 81 st. 2 to the Skupština's Pravilnik o Sudu časti. A sanction affecting a business activity and the position of pupils (annex of 2020/107/2013 čl. 9 refers to 'oduzimanja dozvole') thus rests on the bylaw. Search: čl. 56, 58, 59, 81, 88 of the law.",
+   "defence": "In practice the licence and the right to take apprentices coincide (čl. 58 st. 1 t. 3 and čl. 56 st. 1), the bylaw defers to the Sud časti's own rules, which may contain the three-year cap, and čl. 11 only lists who can trigger the Odbor's proposal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G144-14",
+  "bylaw": "2021/48/974",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/48/974",
+   "title": "Preambula ne spominje prethodnu suglasnost ministra nadležnog za obrazovanje",
+   "id": "2021/48/974#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula (Na temelju članka 63. stavka 4.)",
+   "bylaw_quote": "Na temelju članka 63. stavka 4. Zakona o obrtu (»Narodne novine«, br. 143/2013, 127/2019 i 41/2020) ministar nadležan za obrt, donosi",
+   "law_provision": "Zakon o obrtu, čl. 63 st. 4 (2019/127/2560 čl. 24)",
+   "law_quote": "propisuje pravilnikom ministar nadležan za obrt nakon prethodno pribavljene suglasnosti ministra nadležnog za obrazovanje",
+   "explanation": "Čl. 63 st. 4 conditions the bylaw on the prior consent ('suglasnost') of the education minister. The sister bylaws of 2020 name their required opinions in the preamble (2020/107/2011: HOK and HGK; 2020/107/2013: the education minister), but this one names no consent, and the published text carries no Klasa/consent reference. If the consent was not obtained the bylaw was issued by the wrong procedure; the NN text alone cannot show it was. The bylaw's content also reaches into education matters (čl. 5 st. 2 requires 'prethodnu suglasnost ministarstva nadležnog za obrazovanje' for an extraordinary term; čl. 3 st. 5-8 regulate the school director's appointment powers), where the consent matters.",
+   "defence": "The consent may well have been given without being recited in the preamble, and a missing recital is a formal flaw only.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G144-15",
+  "bylaw": "2021/48/974",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/48/974",
+   "title": "Sastav povjerenstva: ne traži se majstorsko zvanje, većina iz obrta nije osigurana, imenuje ravnatelj",
+   "id": "2021/48/974#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 3-6",
+   "bylaw_quote": "Članove Povjerenstva iz stavka 1. ovoga članka čine predsjednik i najmanje dva člana iz redova obrtnika i pravnih osoba koji su mentori",
+   "law_provision": "Zakon o obrtu, čl. 63 st. 1-2 (2013/143/3065)",
+   "law_quote": "U Povjerenstvu moraju biti zastupljene osobe koje imaju odgovarajuće majstorsko zvanje i nastavnici srednje strukovne škole za odgovarajuće zanimanje, s time da osobe iz obrta čine većinu.",
+   "explanation": "Čl. 63 st. 2 requires that persons with the 'odgovarajuće majstorsko zvanje' sit on the board and that persons from crafts form a majority. The bylaw instead requires 'mentors' under čl. 56.a st. 2-3, a group which includes persons without any master's title (čl. 56.a st. 3: secondary vocational education and seven years of experience), and st. 4 even lets any person with a secondary vocational education and five years of experience sit if there are not enough mentors. It fixes the chair as a teacher (st. 6), sets only a minimum of two craft members, and lets the school appoint teacher members and alternates without a cap (st. 8), so a majority from crafts is not secured, and since the school director appoints all members (st. 5) while the law says the school and HOK jointly 'osnivaju' the board (čl. 63 st. 1), HOK only proposes (st. 7). The board decides whether a candidate passes the naučnički ispit that gives the Dodatak under čl. 63 st. 3, so its composition is not a detail. Searched čl. 56.a, 62-63 and the Zakon o strukovnom obrazovanju for a rule that fills the gap: none.",
+   "defence": "'Odgovarajuće majstorsko zvanje' must be present only somewhere on the board, mentors with 56.a st. 2 t. 1 do hold it, 'najmanje dva' craft members plus one teacher already gives a craft majority at the minimum size, and st. 4 is a limited fallback when there are no master craftsmen.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G144-16",
+  "bylaw": "2021/48/974",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/48/974",
+   "title": "Prijava traži svjedodžbu iz strukovnog programa 'u istom obrazovnom sektoru'",
+   "id": "2021/48/974#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 6",
+   "bylaw_quote": "Prilikom prijave kandidat je dužan priložiti svjedodžbu o završenom srednjem strukovnom obrazovanju u strukovnom programu obrazovanja za vezane obrte u istom obrazovnom sektoru.",
+   "law_provision": "Zakon o obrtu, čl. 62 st. 3-4 (2019/127/2560 čl. 23)",
+   "law_quote": "Naučničkom ispitu mogu pristupiti i osobe koje su do tekuće školske godine uspješno završile srednje strukovno obrazovanje za stjecanje kvalifikacija za vezane obrte.",
+   "explanation": "Čl. 62 st. 3 admits every person who completed secondary vocational education for qualifications in vezani obrti; the 'same education sector' limit appears in the law only in st. 4 (for those whose qualification is not a vezani-obrt qualification). Čl. 9 st. 6 of the bylaw reads a sector condition into st. 3 as well, so someone who completed a vezani-obrt programme in another sector is refused the exam. The bylaw is the source of that limit on access to a qualification (Ustav čl. 16, 54). The defence is that the exam tests the competences of the particular qualification, so 'istom' naturally refers to the qualification the candidate wants to sit the exam for. Checked also čl. 62 st. 2, čl. 63 and the law's 2026 amendment (2026/114/1370 čl. 22, from 2027-01-01, which changes st. 3 to 'školske godine 2020./2021.').",
+   "defence": "Čl. 62 st. 2 ties the exam to a standard of a specific qualification, so the bylaw only spells out which prior schooling fits; and the bylaw's st. 7 mirrors st. 4 correctly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G144-00",
+  "bylaw": "2015/37/766",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2015/37/766",
+   "title": "Pravilnik o postupku i načinu izdavanja dozvola (licencija) za izvođenje praktične nastave i vježbi naukovanja",
+   "id": "2015/37/766#1",
+   "category": "none",
+   "bylaw_provision": "cijeli Pravilnik",
+   "bylaw_quote": "",
+   "law_provision": "Pravilnik o postupku i načinu izdavanja dozvola (licencija) za izvođenje naukovanja, čl. 14 (NN 107/2020, ELI 2020/107/2012)",
+   "law_quote": "Danom stupanja na snagu ovoga Pravilnika prestaju važiti odredbe Pravilnika o postupku i načinu izdavanja dozvola (licencija) za izvođenje praktične nastave i vježbi naukovanja (»Narodne novine«, broj 37/15).",
+   "explanation": "Repealed by 2020/107/2012 (čl. 14, in force 8 days after NN 107/2020, i.e. from 10 October 2020). The Zakon o izmjenama i dopunama Zakona o obrtu (2019/127/2560, čl. 38 st. 6) had kept NN 37/15 alive only until the new bylaw under čl. 56 st. 5 was adopted. Its own legal basis (čl. 56 st. 7 of the 2013 Zakon) no longer authorises a bylaw: since 2020-01-01 čl. 56 st. 7 is only about stručni nadzor, and the authorisation is čl. 56 st. 5. Not reviewed further. (The 2020 successor is reviewed under 2020/107/2012.)",
+   "defence": "None: the repeal is express.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
