@@ -1,0 +1,582 @@
+[
+ {
+  "key": "G187-00",
+  "bylaw": "2021/118/2026",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2026",
+   "title": "First-instance board findings that deny the status go back to the authority without the revision that čl. 77. st. 2. now requires",
+   "id": "2021/118/2026#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 3. (and čl. 2. st. 1.)",
+   "bylaw_quote": "Nakon danog nalaza i mišljenja prvostupanjskog liječničkog vijeća kojim nisu utvrđene činjenice za stjecanje prava prema Zakonu, kao i nakon nalaza i mišljenja revizijskog liječničkog vijeća iz stavka 2. ovoga članka, cjelokupni spis predmeta se dostavlja nadležnom tijelu",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 77. st. 2. as replaced by NN 13/2026 čl. 22 (ELI 2026/13/115)",
+   "law_quote": "Nalaz i mišljenje prvostupanjskog vijeća, kojim su utvrđene činjenice za stjecanje prava prema ovom Zakonu ili kojim je utvrđeno oštećenje organizma u vezi s okolnostima iz Domovinskog rata manje od 20 %, prije donošenja prvostupanjskog rješenja, podliježe reviziji liječničkog vijeća",
+   "explanation": "Since 14 Feb 2026 the five-member revision board must review not only first-instance findings that establish the facts for a right but also findings of damage below 20 %, before the first-instance rješenje. Under the pravilnik (čl. 2. st. 1. limits revision to findings 'kojim su utvrđene činjenice', čl. 3. st. 3. sends a negative first-instance finding straight to the deciding body) a negative finding, including one of damage under 20 %, becomes the basis of a denial without the review the law now requires. This pravilnik is not among those the amending act ordered to be aligned (čl. 26. st. 3. of NN 13/2026 names only the pravilnici under čl. 39, 42, 44 and 57), and the cache (NN to 139/2026) shows no replacement; NN 140-142/2026 are not cached.",
+   "defence": "The statute applies directly and prevails; čl. 28. st. 2. of the amending act already sends such cases to the revision board, so practice may follow the law and the pravilnik is only outdated, not applied.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-01",
+  "bylaw": "2021/118/2026",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2026",
+   "title": "Closed list of diseases that are 'not taken into account' narrows čl. 9. st. 2. and čl. 74. and contradicts the pravilnik's own Lista I",
+   "id": "2021/118/2026#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 33. st. 1., 2. and 3.",
+   "bylaw_quote": "Pri utvrđivanju postotka oštećenja organizma ne uzimaju se u obzir bolesti nepoznate, odnosno nedovoljno poznate etiologije ... Bolesti iz stavka 1. ovoga članka su: shizofrenija, bipolarni afektivni poremećaj ... neuroze, psihopatije",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 9. st. 2. and čl. 74. st. 2. (ELI 2021/84/1555, amended 2026/13/115 čl. 2.)",
+   "law_quote": "a bolest je, pogoršanje bolesti odnosno pojava bolesti neposredna posljedica zatočenja u logoru ... činjenica da je bolest psihe nastala, pogoršala se odnosno pojavila pod okolnostima iz članka 9. stavka 2. ovoga Zakona može se utvrditi na osnovi prve medicinske dokumentacije",
+   "explanation": "The law gives civil invalid status for a disease (from 2026: damage of at least 20 %) whose onset or aggravation is a direct consequence of detention, and čl. 74. st. 2. expressly lets psychic illness be proven by the first medical record up to two years after release. The pravilnik instead declares a closed list (schizophrenia, bipolar disorder, neuroses, psychopathies, diabetes, malignancies, 'sve druge bolesti endogene i nepoznate etiologije') not to be considered at all, and čl. 33. st. 2. re-admits them only if complications or a need for surgery have arisen, a condition found nowhere in the law. The rule also contradicts Lista I of the same pravilnik, whose točke 236. and 237. rate psychoses and neuroses that first appeared under the circumstances of the Zakon; so detainees with such disorders can be rated or refused depending on which provision the board applies. Whether this is 'metodologija' (čl. 77. st. 8.) or a limit on the circle of beneficiaries is the point for adjudication.",
+   "defence": "čl. 77. st. 8. and čl. 72. delegate the 'metodologija' of expert assessment; the rule only states the medical-causation presumption inherited from the earlier invalid-protection regime, and čl. 33. st. 2. keeps a route for cases with real causal link.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-02",
+  "bylaw": "2021/118/2026",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2026",
+   "title": "Increases for psychosomatic damage may reach 100 % II. skupina although čl. 12. st. 4. caps damage from disease at 80 %",
+   "id": "2021/118/2026#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 32. st. 1. and 3. (and Lista I točke 243-244)",
+   "bylaw_quote": "Postotak oštećenja organizma povećan na temelju stavaka 1. i 2. ovoga članka može iznositi najviše 100% – II. skupina.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 12. st. 4. (ELI 2021/84/1555)",
+   "law_quote": "po toj osnovi utvrđeni postotak oštećenja organizma ne može iznositi više od 80%",
+   "explanation": "čl. 12. st. 4. says that where the damage is a consequence of aggravation or onset of a disease the percentage 'ne može iznositi više od 80%'. Čl. 32. st. 1. raises the Lista I percentage by 10-30 % for psychosomatic damage of a person exposed to hard conditions as a minor or detainee, which is a disease-type damage, and st. 3. lets the result reach 100 % II. skupina. The pravilnik nowhere repeats the 80 % cap, and Lista I itself gives disease items (e.g. točka 244., progressive tuberculosis, '80 do 100% – I. skupina') percentages above 80 %. The rule favours the beneficiary but exceeds what the law allows the board to determine, and group placement drives the amounts of invalidnina (čl. 12-13.).",
+   "defence": "Čl. 32. st. 2. concerns damage that follows a wound (not disease), and st. 1 may be read as covering wound-related psychosomatic damage, to which čl. 12. st. 4. does not apply; the cap could be applied by the board directly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-03",
+  "bylaw": "2021/118/2026",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2026",
+   "title": "Žalbeno vijeće is made a first-instance expert body for a special finding the law does not provide",
+   "id": "2021/118/2026#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1. st. 2. and čl. 2. st. 3.",
+   "bylaw_quote": "Nalaz i mišljenje u slučaju iz članka 1. stavka 2. ovoga Pravilnika daje žalbeno liječničko vijeće na zahtjev prvostupanjskog tijela",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 77. st. 3. and čl. 76. (ELI 2021/84/1555)",
+   "law_quote": "Nalaz i mišljenje u drugostupanjskom postupku, povodom izjavljene žalbe na prvostupanjsko rješenje koja se odnosi na nalaz i mišljenje u prvostupanjskom postupku, daje drugostupanjsko liječničko vijeće sastavljeno od pet liječnika specijalista",
+   "explanation": "Čl. 76. lists the facts the boards determine, and čl. 77. gives the five-member žalbeno vijeće only the second-instance role 'povodom izjavljene žalbe'. Čl. 1. st. 2. of the pravilnik adds a further finding (percentage of lower-extremity damage or loss of sight 'za potrebe ostvarivanja prava ... po posebnim propisima') and čl. 2. st. 3. assigns it to the žalbeno vijeće at the request of the first-instance body, i.e. outside any appeal. That reverses the structure of čl. 77. (first-instance, revision, appeal), and gives a finding for rights under other laws that čl. 76./77. do not mention.",
+   "defence": "The finding is ancillary and benefits the invalid; čl. 77. st. 8. authorises 'metodologiju rada' of the boards, and using the higher board for a special finding is a work-organisation choice, not an appeal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-04",
+  "bylaw": "2021/118/2026",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2026",
+   "title": "Only damage rated at 20 % or more counts when percentages are combined, whereas čl. 12. st. 2. says all damage is taken into account",
+   "id": "2021/118/2026#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 27. st. 1. (last sentence)",
+   "bylaw_quote": "Za povećanje postotka uzimaju se u obzir samo ona oštećenja za koje je u Listi I predviđeno najmanje 20%.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 12. st. 2. (ELI 2021/84/1555)",
+   "law_quote": "uzimaju se u obzir sva takva oštećenja organizma",
+   "explanation": "Čl. 12. st. 2.-3. require that, for a person with several damages under different circumstances (including military-service and military-invalid damage), 'sva takva oštećenja' be taken into account in the total percentage. Čl. 27. st. 1. of the pravilnik lets the board raise the highest percentage only by damages rated at 20 % or more in Lista I, so lesser damages are excluded from the aggregation. This can lower the total percentage and thus the group and the amount of invalidnina.",
+   "defence": "Čl. 27. concerns the board's method of combining percentages (metodologija, čl. 77. st. 8.) where Lista I rates parts, and čl. 12. st. 2. speaks of the circumstances under which damages arose, not of how small items are weighted.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-09",
+  "bylaw": "2021/118/2027",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2027",
+   "title": "Cap of 20,000.00 kn on the reimbursement of car adaptation (and exclusion of automatic gearbox) has no basis in čl. 19.",
+   "id": "2021/118/2027#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15. st. 1.-3.",
+   "bylaw_quote": "Najviši iznos do kojeg se može ostvariti naknada troška prilagodbe osobnog automobila u vlasništvu civilnog invalida iz Domovinskog rata I. do IV. skupine iznosi 20.000,00 kn.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 19. st. 1. and 3. (ELI 2021/84/1555)",
+   "law_quote": "imaju pravo na naknadu troška prilagodbe osobnog automobila u njihovu vlasništvu, po priloženom originalnom računu o obavljenoj prilagodbi",
+   "explanation": "Čl. 19. gives group I-IV invalids a right to reimbursement of the cost of adaptation shown by the original invoice, limited only in time (not before the fifth year after the previous adaptation) and by the board's finding that the adaptation matches the damage (st. 3.). The pravilnik fixes a maximum amount, orders the invalid to pay the excess (čl. 15. st. 3.) and says the automatic gearbox is not a 'posebna prilagodba' (st. 2.), even where the board finds it necessary for the damage. A monetary ceiling and a narrowing of the covered adaptations limit the right itself, not 'način ostvarivanja' (čl. 72. covers the rights of čl. 11.). The amount is also still stated in kuna, while the 2026 amending act states sums in euro.",
+   "defence": "Čl. 72. authorises the 'način ostvarivanja prava iz članka 11.', and a budget-financed benefit without any ceiling could be argued to need one; the cap was in the earlier regime.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-10",
+  "bylaw": "2021/118/2027",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2027",
+   "title": "Request for car adaptation must precede the adaptation and the award is capped by a quotation, whereas the law reimburses against the invoice for the adaptation done",
+   "id": "2021/118/2027#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 14. st. 2., čl. 16. st. 3.-4.",
+   "bylaw_quote": "Zahtjev iz stavka 1. ovoga članka potrebno je podnijeti prije obavljene prilagodbe.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 19. st. 1.-2. (ELI 2021/84/1555)",
+   "law_quote": "po priloženom originalnom računu o obavljenoj prilagodbi",
+   "explanation": "Čl. 19. pays 'po priloženom originalnom računu o obavljenoj prilagodbi' and (st. 2.) pays the invoice issuer. The pravilnik makes the right depend on a prior request, a prior board finding, a quotation and an executive rješenje before the invalid may have the work done (čl. 16. st. 2.-4.), and awards the amount named in the quotation. An invalid who adapted the car before applying, or whose invoice differs from the quotation, loses part or all of a statutory right by a rule not found in the law.",
+   "defence": "Prior approval protects the budget and ensures the adaptation meets the board's finding (čl. 19. st. 3.); čl. 72. delegates the 'način ostvarivanja' and the invoice can still be the basis of payment (čl. 17.).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-11",
+  "bylaw": "2021/118/2027",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2027",
+   "title": "Ministry (through an undefined Povjerenstvo) decides the impediment under čl. 5. before the county body decides the status",
+   "id": "2021/118/2027#3",
+   "category": "procedure",
+   "bylaw_provision": "čl. 5., čl. 6. st. 1.-2., čl. 21.-22.",
+   "bylaw_quote": "prvostupanjsko tijelo će cjelokupan spis predmeta dostaviti Ministarstvu radi utvrđivanja zapreke iz članka 5. stavka 1. točke 1. Zakona",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 71. st. 1. and 3. (ELI 2021/84/1555)",
+   "law_quote": "prvostupanjsko tijelo koje po zahtjevu stranke postupa u upravnim stvarima i rješava o pravima iz ovoga Zakona ... Drugostupanjsko tijelo nadležno za postupanje po žalbama na rješenja javnopravnih tijela iz stavaka 1. i 2. ovoga članka je Ministarstvo",
+   "explanation": "Čl. 71. makes the county (Grad Zagreb) body decide status and rights at first instance and the Ministry the appeal body. Under the pravilnik the first-instance body must send the whole file to the Ministry, where a Povjerenstvo appointed by the minister (čl. 5.; composition, procedure and rights of the party are not regulated) establishes whether the person was a member or helper of enemy formations, and the first-instance body is bound to continue on that result (čl. 6. st. 2.). A finding that bars the status is thus made by the organ that will decide the appeal, outside the first-instance procedure, with no rule on hearing the party. The law gives the Ministry no such role (I searched čl. 5., 62., 71. and 72.).",
+   "defence": "Čl. 72. expressly delegates the 'metodologija utvrđivanja statusa', and obtaining data on enemy collaboration necessarily involves security-sector evidence held by the Ministry, for which the first-instance body has no access; the first-instance body still issues the rješenje.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-12",
+  "bylaw": "2021/118/2027",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/118/2027",
+   "title": "Court certificate that no criminal proceeding is pending, although čl. 5. bars only persons convicted by final judgment as shown in the criminal record",
+   "id": "2021/118/2027#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. t. b) (and čl. 20. t. b))",
+   "bylaw_quote": "Zatražiti uvjerenje da se protiv podnositelja zahtjeva ne vodi kazneni postupak za kaznena djela iz članka 5. stavka 1. točaka 2. i 3. Zakona od nadležnog općinskog suda prema mjestu prebivališta (ne starije od šest mjeseci)",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 5. st. 1. t. 2. (ELI 2021/84/1555); Ustav čl. 37. (ELI 2010/85/2422)",
+   "law_quote": "osobe koje su prema kaznenoj evidenciji koju vodi tijelo državne uprave nadležno za pravosuđe osuđene pravomoćnom sudskom presudom ... Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The bar in čl. 5. is a final conviction 'prema kaznenoj evidenciji'; a pending prosecution is no impediment. The pravilnik nevertheless obliges the official to obtain from the municipal court a certificate that no proceeding is pending, for the applicant and (čl. 20.) also for the deceased or missing person, as part of the way of establishing the 'zapreka iz članka 5.'. That is collection of personal data on a fact the law does not make relevant, and the Obrazac consent ('privola') cannot cure it where processing is required of an applicant for a statutory benefit. The same rule appears in 2022/56/793 and 2022/56/795.",
+   "defence": "The certificate is only evidence-gathering by the official under ZUP čl. 47. st. 1.-2., costs the party nothing, and pending proceedings may end in a conviction before the decision.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-16",
+  "bylaw": "2022/41/512",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/41/512",
+   "title": "Covered costs omit the grave plot ('grobno mjesto') that čl. 57. st. 1. now includes",
+   "id": "2022/41/512#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. t. c)",
+   "bylaw_quote": "troškove ukopa i/ili kremiranja na području Republike Hrvatske: usluge iskopa grobne jame, odvoza zemlje, skidanje i vraćanje pokrovne ploče, manipulacije posmrtnim ostacima, korištenje kolica, fugiranje grobnog otvora i sl.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 57. st. 1. as replaced by NN 13/2026 čl. 17 (ELI 2026/13/115)",
+   "law_quote": "Ministarstvo snosi troškove prijevoza i ukopa, uključujući i grobno mjesto, posmrtnih ostataka ekshumiranih i identificiranih civilnih osoba nestalih u Domovinskom ratu.",
+   "explanation": "Since 14 Feb 2026 the Ministry bears the costs of transport and burial 'uključujući i grobno mjesto' (the base text had no mention of the plot). Čl. 4. lists the covered costs (equipment, transport, grave-digging and similar services) without the cost of the grave plot, and gives no way to claim it; outside the Vukovar memorial cemetery (čl. 8.) a family must still buy the plot. Čl. 26. st. 3. of the amending act ordered the minister to align the pravilnik under čl. 57. within six months (by 14 Aug 2026); the cache to NN 139/2026 shows no new act.",
+   "defence": "Čl. 4. t. c) ends with 'i sl.', and the law directly entitles the claimants; the pravilnik is only outdated and the Ministry may pay the plot directly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-17",
+  "bylaw": "2022/41/512",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/41/512",
+   "title": "Pravilnik regulates only čl. 57. st. 1.; čl. 57. now delegates the whole article and the preamble cites a provision that now concerns another matter",
+   "id": "2022/41/512#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1. and preamble",
+   "bylaw_quote": "Ovim se Pravilnikom uređuje način ostvarivanja prava na troškove ukopa posmrtnih ostataka ekshumiranih i identificiranih civilnih osoba nestalih u Domovinskom ratu",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 57. st. 2. and 8. as inserted by NN 13/2026 čl. 17 (ELI 2026/13/115)",
+   "law_quote": "Pravo iz ovoga članka ostvaruje se sukladno pravilniku koji donosi ministar. ... Ministar nadležan za hrvatske branitelje uskladit će pravilnike iz članaka 39., 42., 44. i 57.",
+   "explanation": "The pravilnik was issued on čl. 57. st. 2. of the 2021 text (then the delegation for the missing persons' burial). The article now has eight paragraphs: st. 2. gives the Ministry the cost of transport and burial of deceased civil invalids (and part of the plot), st. 4.-7. concern grave sites, burial by the first-instance body and recovery of costs, and st. 8. delegates 'pravo iz ovoga članka' to the pravilnik. No pravilnik regulates the rights for deceased civil invalids (čl. 3. st. 1. t. c) 15.), and the preamble now points to a paragraph on a different subject. Whether a replacement was published in NN 140-142/2026 cannot be seen from the cache.",
+   "defence": "A pravilnik valid when made does not become defective by the later amendment, and the law's six-month alignment period shows the legislature expects a revision.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-18",
+  "bylaw": "2022/41/512",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/41/512",
+   "title": "The right is realised by a purchase order, with no request decision (rješenje) or appeal, although čl. 81. treats it as a right decided by rješenje",
+   "id": "2022/41/512#3",
+   "category": "remedies",
+   "bylaw_provision": "čl. 6. and čl. 10.",
+   "bylaw_quote": "Ostvarenje prava na troškove ukopa iz članka 4. točke c) ovoga Pravilnika osigurava prvostupanjsko tijelo nadležno prema mjestu ukopa izdavanjem narudžbenice za troškove ukopa, za račun Ministarstva.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 71. st. 1. and čl. 81. st. 1. (ELI 2021/84/1555)",
+   "law_quote": "rješava o pravima iz ovoga Zakona ... pravo na troškove ukopa i pravo na naknadu troškova prijevoza izvršava nadležno prvostupanjsko tijelo",
+   "explanation": "Čl. 71. gives the county body the power to decide on the rights under the Zakon, and čl. 81. st. 1. speaks of 'izvršna rješenja' recognising the right to burial costs and transport. The pravilnik provides a request form (Obrazac 1) and then supply by purchase order (čl. 10.), but no decision on the request, no rejection, no instruction on appeal to the Ministry (čl. 71. st. 3.). A refused request (e.g. by a non-family applicant under čl. 6. st. 2.) has no procedural form.",
+   "defence": "ZUP applies to every request for a right and obliges a rješenje, so the silence is not an exclusion; an order is only the manner of performance.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-19",
+  "bylaw": "2022/41/512",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/41/512",
+   "title": "Unauthorised works on the memorial cemetery are removed ex officio at the cost of the client or contractor, with no statutory basis",
+   "id": "2022/41/512#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 2.",
+   "bylaw_quote": "Svako odstupanje od projektom predviđena načina uređenja grobnih mjesta smatrat će se neovlaštenim izvođenjem radova i uklonit će se po službenoj dužnosti uz naknadu troškova od nalogodavca ili izvoditelja neovlaštenih radova.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 57. (ELI 2021/84/1555); Zakon o grobljima, čl. 5. st. 2.-3. (NN 78/2025, ELI 2025/78/1014)",
+   "law_quote": "Groblje iz stavka 1. ovoga članka ne smatra se komunalnim objektom te se na takvo groblje ne primjenjuju poglavlja II. VIII. ovoga Zakona.",
+   "explanation": "The delegation in čl. 57. concerns the manner of exercising the right to burial costs. Čl. 9. st. 2. creates a duty of third parties (the family's contractor, the client) to bear removal costs and an ex officio removal power, without naming the organ, procedure, or appeal. The Zakon o grobljima (NN 78/2025, later than the pravilnik) leaves the memorial cemetery outside its chapters (including its removal procedure by rješenje) and says the Ministry manages it on behalf of the Republic; that may support house rules but not a cost liability of a private contractor. A rule imposing a cost without legal basis is severity high.",
+   "defence": "The Ministry manages the memorial cemetery as owner and can lay down conditions on works; cost recovery from the unlawful contractor follows the general law of obligations, and the rule only restates it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-22",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "Filing deadlines of 30 days (and 'during the situation') extinguish a right the law does not time-limit",
+   "id": "2022/56/793#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 3. and 4.",
+   "bylaw_quote": "može se ostvariti ukoliko se zahtjev podnese u roku od 30 dana od nastanka situacije",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 40. st. 2. and 3., čl. 42. (ELI 2021/84/1555)",
+   "law_quote": "Pravo na jednokratnu novčanu pomoć mogu ostvariti osobe iz stavka 1. ovoga članka ako se nalaze u jednoj od sljedećih situacija: ... Odredbe o načinu ostvarivanja prava na jednokratnu novčanu pomoć razradit će se pravilnikom koji donosi ministar.",
+   "explanation": "Čl. 40. sets the circle, the five situations, the once-a-year limit and the ceiling, but no time limit for the request. Čl. 4. st. 4. of the pravilnik makes the right for severe injury, disaster and death of a family member available only if the request is filed within 30 days of the situation arising, and st. 3. for illness only while the illness lasts. A person who files on day 31 loses the aid altogether. A preclusive deadline limits the right itself; čl. 42. authorises only the 'način ostvarivanja'. For the monthly benefits čl. 63. ties the start of payment to the date of a proper request without forfeiting the right if the request is late.",
+   "defence": "The aid exists to meet an acute need, so a short deadline is part of the 'način ostvarivanja'; and for illness the law's own wording ('ako se nalaze u situaciji') already requires the situation to exist.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-23",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "Only one beneficiary per household may receive the aid on the same ground, although the law gives each beneficiary the right once a year",
+   "id": "2022/56/793#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 18. st. 1.-3.",
+   "bylaw_quote": "pravo na jednokratnu novčanu pomoć može ostvariti samo jedan korisnik, a u slučaju više istovremenih zahtjeva, iznos jednokratne novčane pomoći im pripada u jednakim dijelovima",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 40. st. 1. and 3. (ELI 2021/84/1555)",
+   "law_quote": "Pravo na jednokratnu novčanu pomoć korisnici mogu ostvariti jedanput u jednoj kalendarskoj godini.",
+   "explanation": "Čl. 40. gives every civil invalid and every family member of a killed or missing person the right, limited per user to once a year and per user to one proračunska osnovica (st. 5.). The pravilnik lets only one user per household receive the aid on the same ground (illness, injury, disaster, death, income), and makes the sick person only the beneficiary where several users share a household (st. 1.-2.), splitting one amount among simultaneous claimants. Two invalids (e.g. spouses, or an invalid and a parent who is a family member of another victim) living together therefore do not get two entitlements.",
+   "defence": "The aid is for the household's inability to meet basic needs, and the household unit is already the basis of the income test (čl. 40. st. 2. t. 5., čl. 41.); the law does not say that two beneficiaries receive two amounts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-24",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "Closed list of 75 'severe' diagnoses and a five-day hospital rule narrow the law's 'teške akutne, teške kronične, maligne bolesti i teške ozljede'",
+   "id": "2022/56/793#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. t. f) and g), Lista broj 1",
+   "bylaw_quote": "teška ozljeda – tjelesna ozljeda temeljem koje je osoba zadržana na bolničkom liječenju u najmanjem trajanju od pet dana neprekidno.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 40. st. 2. t. 1. and 2. (ELI 2021/84/1555)",
+   "law_quote": "teške akutne, teške kronične, maligne bolesti korisnika ili teške ozljede korisnika nastale zbog nesretnog slučaja",
+   "explanation": "The law names the situations by general terms and delegates only the manner of exercising the right. The pravilnik defines 'teška bolest' as a diagnosis on Lista broj 1 (75 ICD items, which, e.g., has schizophrenia but no post-traumatic stress disorder, and no chronic kidney or lung disease) and 'teška ozljeda' as one needing at least five days' continuous hospital stay. A person with a severe condition not on the list, or hospitalised four days, cannot use situation 1 or 2 at all. Whether that is a permissible concretisation of an open concept is the question for adjudication; the same list is used in 2022/56/795.",
+   "defence": "An administrative body applying an indeterminate concept needs objective criteria; the list is medical, lets the staff decide quickly and the income situation (t. 5.) remains open to all.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-25",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "Amounts of the aid are fixed by a table in kuna in the pravilnik, with no amounts or criteria in the law and no link to the proračunska osnovica",
+   "id": "2022/56/793#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1., čl. 16. st. 2., Tablica broj 1",
+   "bylaw_quote": "Visina iznosa jednokratne novčane pomoći iz stavka 1. ovog članka određuju se prema tablici koja je sastavni dio ovoga Pravilnika (Tablica broj 1).",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 40. st. 5., čl. 42. (ELI 2021/84/1555)",
+   "law_quote": "Odredbe o načinu ostvarivanja prava na jednokratnu novčanu pomoć razradit će se pravilnikom koji donosi ministar. ... ne može biti veći od iznosa jedne proračunske osnovice",
+   "explanation": "The law states no amount of the aid, only that the total per year cannot exceed one proračunska osnovica and that eligibility thresholds are percentages of it (25 %). Čl. 1. of the pravilnik says it 'razrađuju uvjeti ... visina jednokratne novčane pomoći', and čl. 16. and Tablica broj 1 fix the amounts by household size, income band and situation as absolute sums in kuna (bands '<498,9 kn' and '498,9 – 831,5 kn'), which do not follow the annual proračunska osnovica and have not been converted since the euro (the 2026 amending act states sums in euro). The substance of the benefit is set by the minister without statutory criteria; čl. 42. delegates only the manner.",
+   "defence": "The law leaves the amount to implementation, the table follows the thresholds of čl. 40. and 41. and is a standard form of social-benefit regulation; the ceiling in čl. 40. st. 5. is respected.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-26",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "Age-based presumption that cars younger than seven years never serve basic needs replaces the law's functional test",
+   "id": "2022/56/793#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 14. st. 1. t. a) and st. 2.; čl. 12. st. 1.",
+   "bylaw_quote": "registrirani ili neregistrirani i odjavljeni osobni automobili mlađi od sedam godina",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 41. t. 2. and 3. (ELI 2021/84/1555)",
+   "law_quote": "one ili članovi njihova zajedničkog kućanstva vlasnici ili korisnici motornog vozila koje im ne služi za podmirenje osnovnih životnih potreba",
+   "explanation": "Čl. 41. excludes from the aid only owners of a motor vehicle that does not serve basic needs. The pravilnik declares every passenger car younger than seven years, and trucks, vans, motorcycles over 650 cm3, tractors etc. younger than 15 years, to be such a vehicle, rebuttable only for a car where the user or a household member is a 100 % invalid or has a Lista 1 disease (st. 2.). A household whose car is needed for work or a rural home is refused. Similarly čl. 12. makes real estate 'not serving basic needs' when additional residential space exceeds 70 m2, which the law does not say.",
+   "defence": "The law leaves the content of 'služi za podmirenje osnovnih životnih potreba' to implementation, and objective thresholds ensure equal treatment; the same rules apply in 2022/56/795 and in the veterans' regulations.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-27",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "Death of a family member in the situation of čl. 40. st. 2. t. 4. is limited to 'uže obitelji', though the law now says 'uže i šire'",
+   "id": "2022/56/793#6",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 4.",
+   "bylaw_quote": "zbog smrti člana uže obitelji korisnika koji je s njime živio u zajedničkom kućanstvu",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 40. st. 2. t. 4. as amended by NN 13/2026 čl. 10 (ELI 2026/13/115)",
+   "law_quote": "U članku 40. stavku 2. točki 4. iza riječi: »uže« dodaju se riječi: »i šire«.",
+   "explanation": "Since 14 Feb 2026 the situation covers the death of a member of the 'uže i šire' family who lived in the common household, i.e. also parents (čl. 6. st. 1.). The pravilnik (čl. 4. st. 4.; čl. 5. st. 1. t. n) and o) refer to the same ground) still limits the death situation to 'uže obitelji', so the death of a parent living with the user does not entitle him. The six-month alignment period of čl. 26. st. 3. of the amending act ended on 14 Aug 2026; no replacement appears in the cache.",
+   "defence": "The law applies directly and the staff can apply the wider wording; the bylaw is only outdated.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-28",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "No rules on the new aid after exhumation or declaration of death (čl. 41.a) although čl. 42. now delegates it to this pravilnik",
+   "id": "2022/56/793#7",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1.",
+   "bylaw_quote": "Ovim Pravilnikom uređuje se način ostvarivanja prava na jednokratnu novčanu pomoć zbog nemogućnosti podmirenja osnovnih životnih potreba",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 41.a st. 1., čl. 42., čl. 26. st. 3. of NN 13/2026 (ELI 2026/13/115)",
+   "law_quote": "Članovi uže i šire obitelji civilnih osoba nestalih ili poginulih u Domovinskom ratu imaju pravo na jednokratnu novčanu pomoć u iznosu od 17,85 proračunskih osnovica ... Ministar nadležan za hrvatske branitelje uskladit će pravilnike iz članaka 39., 42., 44. i 57.",
+   "explanation": "From 14 Feb 2026 čl. 41.a-41.c give family members a lump sum of 17.85 proračunskih osnovica after exhumation and identification or after the declaration of death of a missing civil person, with an order of precedence and division rules, and čl. 42. now delegates the manner of exercising both čl. 40. and 41.a to this pravilnik. The pravilnik covers only čl. 40. (čl. 1.), so there is no form, evidence list, competent body or procedure for the new right; the alignment period ended on 14 Aug 2026. NN 140-142/2026 are not in the cache.",
+   "defence": "The law is complete enough to apply directly (amount, order, shares) and ZUP supplies the procedure; the pravilnik cannot regulate a right that did not exist when it was made.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-29",
+  "bylaw": "2022/56/793",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/793",
+   "title": "Certificate that no criminal proceeding is pending is obtained although only final convictions bar the right",
+   "id": "2022/56/793#8",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 2. t. d)",
+   "bylaw_quote": "uvjerenje da se protiv korisnika ne vodi kazneni postupak za kaznena djela iz članka 5. Zakona od nadležnog općinskog suda prema mjestu prebivališta (ne starije od šest mjeseci)",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 5. st. 1. t. 2. (ELI 2021/84/1555); Ustav čl. 37. (ELI 2010/85/2422)",
+   "law_quote": "osobe koje su prema kaznenoj evidenciji koju vodi tijelo državne uprave nadležno za pravosuđe osuđene pravomoćnom sudskom presudom ... Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "Čl. 5. of the Zakon excludes persons convicted by final judgment of listed offences, as shown by the criminal record; nothing makes a pending prosecution relevant. Čl. 6. st. 2. t. c) (criminal record) is within the law, t. d) collects additional criminal-law data that the law does not require, from the court, for a one-off hardship payment. See the same finding in 2021/118/2027 čl. 4.",
+   "defence": "Evidence-gathering by the official under ZUP čl. 47. is allowed and harmless, and proceedings pending may become a conviction.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-33",
+  "bylaw": "2022/56/795",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/795",
+   "title": "Amount of the novčana naknada is 33 % of the proračunska osnovica, while čl. 37. now sets 30 % of the Government's osnovica",
+   "id": "2022/56/795#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 15. st. 1.-2.",
+   "bylaw_quote": "novčana naknada određuje se u iznosu od 33 % od utvrđene proračunske osnovice",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 37. as replaced by NN 13/2026 čl. 9 (ELI 2026/13/115)",
+   "law_quote": "Novčana naknada iznosi 30 % od osnovice koju odlukom određuje Vlada Republike Hrvatske.",
+   "explanation": "The 2021 text of čl. 37. fixed the base at 33 % of the proračunska osnovica and made the benefit the difference between that base and income, which is what the pravilnik copies (čl. 15. st. 1.-2.). Since 14 Feb 2026 the benefit is 30 % of an osnovica set yearly by Government decision (čl. 60. st. 2.; Odluka NN 23/2026 and NN 70/2026 for 2027, not in the cache), reduced by income 'sukladno pravilniku iz članka 39.'. The pravilnik still computes on a different base and percentage, and its income thresholds (čl. 15. st. 2., čl. 16. t. f)) refer to 30 % of the proračunska osnovica, whereas čl. 36. st. 2. t. 6. now uses 'iznos potreban za podmirenje osnovnih životnih potreba'. The amount of every monthly payment is affected; the alignment period (čl. 26. st. 3.) ended on 14 Aug 2026 and the cache to NN 139/2026 shows no new pravilnik.",
+   "defence": "Čl. 37. st. 2. leaves the way income reduces the benefit to the pravilnik and the Government may fix its osnovica equal to the proračunska osnovica; the law applies directly in the meantime.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-34",
+  "bylaw": "2022/56/795",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/795",
+   "title": "Certificate that no criminal proceeding is pending is obtained although only final convictions bar the right",
+   "id": "2022/56/795#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 2. t. d)",
+   "bylaw_quote": "uvjerenje da se protiv korisnika ne vodi kazneni postupak za kaznena djela iz članka 5. Zakona od nadležnog općinskog suda prema mjestu prebivališta (ne starije od šest mjeseci)",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 5. st. 1. t. 2. (ELI 2021/84/1555); Ustav čl. 37. (ELI 2010/85/2422)",
+   "law_quote": "osobe koje su prema kaznenoj evidenciji koju vodi tijelo državne uprave nadležno za pravosuđe osuđene pravomoćnom sudskom presudom ... Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "Same finding as 2022/56/793 čl. 6. st. 2. t. d) and 2021/118/2027 čl. 4.: čl. 5. of the Zakon bars only final convictions shown in the criminal record, and the bylaw adds a pending-proceeding certificate that the law does not make relevant. It is repeated annually in the control under čl. 17. st. 2. (the official 'dužno pribaviti dokaze iz članka 6.').",
+   "defence": "Evidence-gathering by the official under ZUP čl. 47. is harmless and proceedings pending may end in a conviction.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-35",
+  "bylaw": "2022/56/795",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/795",
+   "title": "Age-based presumption that cars under seven years never serve basic needs replaces the law's functional test",
+   "id": "2022/56/795#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 13. st. 1. t. a) and st. 3.; čl. 11. st. 1.",
+   "bylaw_quote": "registrirani ili neregistrirani i odjavljeni osobni automobili mlađi od sedam godina",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 36. st. 2. t. 4. (ELI 2021/84/1555)",
+   "law_quote": "one i članovi njihova kućanstva nisu vlasnici ili korisnici motornog vozila koje ne služi podmirenju osnovnih životnih potreba",
+   "explanation": "Same rule and reasoning as 2022/56/793 čl. 14.: the law bars only a vehicle that does not serve basic needs, the pravilnik declares by age that most vehicles do not, with exceptions only for a 100 % invalid or Lista 1 disease (st. 3.). Čl. 13. st. 2. (garbled: 'Smatra se da podmirenju osnovnih životnih potreba služi vlasništvo ili korištenje više motornih vozila iz stavka 1. ovoga članka iznad starosti...') adds an unclear rule on several vehicles. Čl. 11. st. 1. likewise defines additional housing above 70 m2 as real estate that does not serve basic needs, for the bar in t. 5.",
+   "defence": "Indeterminate concepts need objective thresholds for uniform treatment, and the same thresholds exist in the veterans' regulations.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-36",
+  "bylaw": "2022/56/795",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/56/795",
+   "title": "Termination of the right when the user 'postane korisnik novčanog primanja ... zbog nezaposlenosti' is wider than čl. 36. st. 2. t. 3. as amended",
+   "id": "2022/56/795#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16. t. c); čl. 6. st. 2. t. h)",
+   "bylaw_quote": "kada korisnik postane korisnik novčanog primanja u svezi profesionalnom rehabilitacijom odnosno zbog nezaposlenosti",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 36. st. 2. t. 3. as amended by NN 13/2026 čl. 8 (ELI 2026/13/115)",
+   "law_quote": "U članku 36. stavku 2. točki 3. riječi: »odnosno zbog nezaposlenosti« zamjenjuju se riječima: »ili novčane naknade na temelju osiguranja za slučaj nezaposlenosti«.",
+   "explanation": "From 14 Feb 2026 the condition excludes only those who receive money related to professional rehabilitation or unemployment-insurance compensation; the earlier wording ('odnosno zbog nezaposlenosti') covered any payment due to unemployment. The pravilnik (čl. 16. t. c) and the evidence in čl. 6. st. 2. t. h)) ends the right for any 'novčano primanje ... zbog nezaposlenosti' and so takes the right away in cases the law no longer excludes.",
+   "defence": "The wording 'zbog nezaposlenosti' can be read as meaning payment under unemployment insurance; and the law applies directly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-39",
+  "bylaw": "2022/78/1137",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/78/1137",
+   "title": "Students (studiranje) are excluded: the pravilnik covers only secondary-school pupils, whereas čl. 44. st. 1. now also covers studying in regular or extraordinary status",
+   "id": "2022/78/1137#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6., čl. 1.",
+   "bylaw_quote": "Pravo na besplatne udžbenike za potrebe redovitoga školovanja u srednjim školama mogu ostvariti:",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 44. st. 1. as amended by NN 13/2026 čl. 15 (ELI 2026/13/115)",
+   "law_quote": "U članku 44. stavku 1. iza riječi: »školama« dodaju se riječi: »te za potrebe studiranja u redovitom ili izvanrednom statusu«.",
+   "explanation": "From 14 Feb 2026 children of killed, deceased or missing civil persons, children of civil invalids and civil invalids themselves have the right to free textbooks also for studying at higher-education institutions in regular or extraordinary status. The pravilnik, issued on čl. 44. st. 3. in 2022, regulates only 'redovito školovanje u srednjim školama' (čl. 6., čl. 3., 12.-13. refer to the Odluka o odabiru udžbenika of the secondary school), so students have no pathway; čl. 1. says it applies to 'osobe iz članka 44.'. The amending act (čl. 26. st. 3.) ordered alignment of the pravilnik under čl. 44. by 14 Aug 2026; the cache to NN 139/2026 shows none.",
+   "defence": "The pravilnik was lawful when made and the law's amendment calls for a new pravilnik; until then the narrower text only reflects its subject, and students can rely on čl. 44. directly.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-40",
+  "bylaw": "2022/78/1137",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/78/1137",
+   "title": "Requests may be filed only between 1 July and 31 October, a deadline that the law does not provide",
+   "id": "2022/78/1137#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 3.",
+   "bylaw_quote": "Zahtjev iz stavka 1. ovoga članka podnosi se u razdoblju od 1. srpnja do zaključno 31. listopada tekuće kalendarske godine u kojoj započinje školska godina.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 44. st. 1.-3. (ELI 2021/84/1555)",
+   "law_quote": "Odredbe o načinu ostvarivanja prava na besplatne udžbenike razradit će se pravilnikom koji donosi ministar, uz prethodnu suglasnost ministra nadležnog za obrazovanje.",
+   "explanation": "Čl. 44. sets the circle (children of civil victims and invalids, invalids), the conditions (no entitlement under other rules, income below the threshold) and delegates only the manner of exercise. The pravilnik confines filing to a four-month window each year; a pupil who applies in November, or after a change of school, has no way to claim the right for that school year, and the pravilnik has no provision on late requests. A time bar that forfeits a statutory right is not a mere 'način ostvarivanja'.",
+   "defence": "The cash payment is made per school year and an administrative window is common for orderly budgeting; a late request could be treated as a request for the next year's books.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-41",
+  "bylaw": "2022/78/1137",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/78/1137",
+   "title": "Without an original invoice only 70 % of a maximum set price is paid, and the maximum is set by the Ministry of education in an unpublished act",
+   "id": "2022/78/1137#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12. st. 4., čl. 13., čl. 14. st. 1.",
+   "bylaw_quote": "pravo na novčanu naknadu ostvaruje u iznosu od 70 % maksimalne cijene kompleta udžbenika",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 44. st. 1. and 3. (ELI 2021/84/1555); Ustav čl. 90. st. 2. (ELI 2010/85/2422)",
+   "law_quote": "Pravo na besplatne udžbenike za potrebe redovitoga školovanja u srednjim školama mogu ostvariti djeca civilnih osoba poginulih, umrlih ili nestalih u Domovinskom ratu ... Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "The law gives a right to 'besplatne udžbenike'. The pravilnik turns it into a money payment (čl. 11., which the law's čl. 81. and 82. t. 12. permit) but pays at most the 'maksimalna cijena kompleta' (čl. 12. st. 4.) and only 70 % of it if the pupil cannot produce the original invoice (čl. 13.). The maximum prices are 'utvrđuje ministarstvo nadležno za znanost i obrazovanje' (čl. 14. st. 1.) and are only passed on to the first-instance bodies in June (st. 2.), so the figure that fixes the amount of the right is not published in the pravilnik or NN. Čl. 44. leaves the amount of the 'free' benefit to no one; the only statutory gauge is that the textbooks be free.",
+   "defence": "A cash equivalent needs a cap to be administrable and the 70 % is a flat-rate for a pupil who has not shown the purchase; maximum prices follow the Ministry's catalogue of textbooks (čl. 3.) that is published on its website.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G187-42",
+  "bylaw": "2022/78/1137",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/78/1137",
+   "title": "A pupil may use the right for the same class only once, so a pupil repeating a year loses it",
+   "id": "2022/78/1137#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "Osoba iz članka 6. ovoga Pravilnika, učenik srednje škole pravo na besplatne udžbenike može koristiti za isti razred samo jedanput.",
+   "law_provision": "Zakon o civilnim stradalnicima iz Domovinskog rata, čl. 44. st. 1.-2. (ELI 2021/84/1555)",
+   "law_quote": "mogu ostvariti pravo na besplatne udžbenike ako to pravo ne mogu ostvariti po drugim propisima i ako im mjesečni prihodi po članu kućanstva ne prelaze",
+   "explanation": "The law makes the right depend on two conditions only (no entitlement under other rules, income threshold). The pravilnik adds a third, 'only once for the same class', which excludes a pupil who repeats a year; in that case new textbooks are often required if the curriculum changes. Čl. 66. Ustav (education accessible on equal terms) is not directly in issue, but the rule limits a benefit the law grants to a defined circle.",
+   "defence": "The benefit is to cover the costs of the school year, the textbooks of the same class remain usable, and the rule avoids double payment.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
