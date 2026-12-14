@@ -1,0 +1,242 @@
+[
+ {
+  "key": "G188-00",
+  "bylaw": "2025/71/929",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/71/929",
+   "title": "Pravilnik o uvjetovanosti i socijalnoj uvjetovanosti",
+   "category": "retroactive",
+   "bylaw_provision": "čl. 11.",
+   "bylaw_quote": "Obveze uvjetovanosti i socijalne uvjetovanosti iz članka 3. ovoga Pravilnika kod obveznika iz članka 7. ovoga Pravilnika provode se od 1. siječnja 2025. godine.",
+   "law_provision": "Ustav Republike Hrvatske, čl. 90. st. 4. (ustav_excerpt.txt)",
+   "law_quote": "Zakoni i drugi propisi državnih tijela i tijela koja imaju javne ovlasti ne mogu imati povratno djelovanje.",
+   "explanation": "The Pravilnik was published on 2025-04-18 and enters into force on the day after publication (čl. 13), yet čl. 11 makes the obligations of conditionality and social conditionality, in the form the Pravilnik fixes them (Prilozi I, II, V and the penalty matrices in Prilozi III, VI, VII), apply from 1 January 2025. The earlier Pravilnik o uvjetovanosti (NN 26/23, 137/24) contained no social conditionality at all and stayed in force until the day of entry into force (čl. 12), so for January to April 2025 two regimes overlap and the new content, including the administrative penalties of čl. 9, is applied to conduct that pre-dates the act. Ustav čl. 90 st. 4 forbids retroactive effect of any propis of a state body; the exception in st. 5 is for individual provisions of laws only. Penalties are an obligation to a farmer's detriment, hence high.",
+   "defence": "The duty itself is not created by the Pravilnik: Zakon o poljoprivredi čl. 13.a st. 1 (social conditionality added by NN 152/24, applicable from 2025-01-01 per our consolidation log) and Uredba (EU) 2021/2115 bind farmers directly, and the old Pravilnik covered the conditionality part until April 2025; čl. 11 then only fixes the claim year for which the (partly favourable, e.g. 10 ha exemption) rules are applied. A court may read it as non-retroactive application to a still-open claim year 2025.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2025/71/929#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-01",
+  "bylaw": "2025/71/929",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/71/929",
+   "title": "Pravilnik o uvjetovanosti i socijalnoj uvjetovanosti",
+   "category": "procedure",
+   "bylaw_provision": "Uvodni dio (temelj, suglasnost) i čl. 8. st. 8. (kontrola i izvještaj Državnog inspektorata); isto čl. 8. st. 3. i 4.",
+   "bylaw_quote": "uz prethodnu suglasnost ministra vanjskih i europskih poslova donosi ... Državni inspektorat Republike Hrvatske provodi inspekcijske nadzore provedbe zahtjeva socijalne uvjetovanosti u skladu s Prilogom V. ovoga Pravilnika",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38. (NN 66/19, eli 2019/66/1290) st. 2.",
+   "law_quote": "Provedbeni propis kojim se uređuje dio upravnog područja u djelokrugu drugog tijela državne uprave donosi se uz prethodnu suglasnost čelnika toga tijela.",
+   "explanation": "The Pravilnik, issued by the minister of agriculture, imposes duties on other state bodies: the Državni inspektorat must carry out inspections of social conditionality under Prilog V and send a report to the Agencija za plaćanja within 15 days (čl. 8 st. 8), must send reports on SMR 1-11 and GAEC 1-9 within 15 days (st. 4), and ministries for waters and veterinary matters are named as data-exchange partners (st. 3). ZSDU čl. 38 st. 2 requires the prior consent of the head of the other body when a provedbeni propis regulates part of that body's area; the preamble recites only the consent of the minister of foreign and European affairs required by st. 3. Neither the preamble nor the text shows consent of the head of Državni inspektorat or of the ministry for waters. Zakon o poljoprivredi čl. 13.a st. 2 authorises the minister to set the content and implementation of the requirements, not to assign inspection tasks to another body.",
+   "defence": "Zakon o poljoprivredi čl. 163 st. 5 and 7 already oblige agricultural inspectors of the Državni inspektorat to send inspection records on conditionality to the Agencija within 15 days, so the 15-day duty for SMR/GAEC only restates the law; consent may have been given and simply not recited; labour inspection of Prilog V rests on the inspection laws, which we did not read.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2025/71/929#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-02",
+  "bylaw": "2025/71/929",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/71/929",
+   "title": "Pravilnik o uvjetovanosti i socijalnoj uvjetovanosti",
+   "category": "procedure",
+   "bylaw_provision": "Pravilnik o izmjenama i dopunama Pravilnika o uvjetovanosti i socijalnoj uvjetovanosti (NN 75/2026, eli 2026/75/897), uvodni dio",
+   "bylaw_quote": "te članka 38. stavka 3. Zakona o sustavu državne uprave (»Narodne novine« br. 66/19 i 155/23), ministar poljoprivrede, šumarstva i ribarstva donosi",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38. (NN 66/19, eli 2019/66/1290) st. 3.",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "The amending act of 2026-07-13 names ZSDU čl. 38 st. 3 as its basis, which requires the prior consent of the minister responsible for European affairs, and its own Article 1 adds Uredba (EU) 2025/2649 and delegated/implementing acts to the list of EU acts the Pravilnik gives effect to. Unlike the original Pravilnik (NN 71/25) and the earlier amendment NN 137/24, which both recite the consent of the minister of foreign and European affairs, this preamble recites no consent. A provedbeni propis adopted without the consent required by ZSDU is formally defective. The point depends on whether consent was in fact obtained (not visible in NN).",
+   "defence": "The consent may have been obtained and only left out of the recital; a missing recital does not prove a missing consent, and the ministry's practice for the earlier 2023 Pravilnik (NN 26/23) also omitted any recital.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2025/71/929#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-07",
+  "bylaw": "2022/55/736",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/55/736",
+   "title": "Pravilnik o provedbi Programa potpore za uređenje sabirališta mlijeka",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 5.",
+   "bylaw_quote": "Korisnici potpore dužni su namjenski koristiti kontejnere i/ili laktofrize nabavljene sredstvima iz Programa te im se stavlja zabrana njihovog otuđenja za čitavo razdoblje funkcioniranja sabirališta, odnosno sve dok postoje primarni proizvođači koji isporučuju mlijeko preko tih sabirališta",
+   "law_provision": "Zakon o poljoprivredi, čl. 39. st. 5. (NN 118/18, eli 2018/118/2343)",
+   "law_quote": "Provedbu mjera iz Programa državnih potpora ministar propisuje pravilnikom.",
+   "explanation": "The application phase of this one-off scheme is spent (activities until 2022-10-31, registration by 2022-12-31, documents by 2023-01-15; no other Pravilnik or amendment replaces it), but čl. 10 st. 5 still operates: it bans the disposal of the containers and lactofreezers bought with aid for the whole life of the collection point, without a time limit, and the Pravilnik's čl. 14 (return of unjustified payments) makes breach reachable by a repayment decision. A restriction of ownership may be imposed only by law (Ustav čl. 50 st. 1; čl. 16), and Zakon o poljoprivredi čl. 39 st. 5 authorises the minister only to regulate the 'provedbu mjera' of a Programme; I searched the whole law for a duty to keep or not alienate aided assets (key words otuđ-, namjensk-, razdoblje nakon konačne isplate) and found it only for Strateški plan interventions (čl. 8.a st. 28, five-year period), not for national programmes. A permanent ban is also out of line with the five-year period the law uses.",
+   "defence": "Receiving aid is voluntary and the condition is part of the aid scheme approved by the Vlada in the Programme (ZoP čl. 39 st. 3 lets the Programme contain 'uvjete'); a duty to keep subsidised equipment in use is a normal state-aid condition, and the Pravilnik allows write-off after depreciation.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2022/55/736#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-09",
+  "bylaw": "2025/101/1397",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/101/1397",
+   "title": "Pravilnik o provedbi Programa potpore za obnovu narušenog proizvodnog potencijala u sektoru mliječnog govedarstva, ovčarstva i kozarstva za razdoblje od 2025. do 2027. godine",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 4.",
+   "bylaw_quote": "svi podneseni Zahtjevi povezanih subjekata podnositelja bit će odbijeni, a podnositelji isključeni iz ostvarivanja prava na potporu iz Programa",
+   "law_provision": "Zakon o poljoprivredi, čl. 39. st. 5. (NN 118/18, eli 2018/118/2343)",
+   "law_quote": "Provedbu mjera iz Programa državnih potpora ministar propisuje pravilnikom.",
+   "explanation": "If the Izjava on linked business entities is found 'neistinita ili netočna' (untrue or inaccurate, with no requirement of intent or materiality), all requests of the linked entities are rejected and the applicants are excluded from the Programme. This is a sanction (exclusion from a right to aid, and a collective one hitting entities that may have made no statement). The law gives the minister only the power to regulate the implementation of Programme measures; where it wants an exclusion it says so, and by a final conviction and for a limited period (čl. 8.c st. 9, applicable to EPFRR and EFJP funds); čl. 144 st. 2 gives repayment, not exclusion, for incorrect data. I searched the law for 'povezan' and 'isključ' and found no basis for exclusion from a national Programme. Ustav čl. 16 requires limits on rights to be set by law and be proportionate.",
+   "defence": "The Programme adopted by the Vlada (čl. 39 st. 3: 'uvjete, korisnike') may itself contain the exclusion, which I could not read; the statement on linked entities is needed to check the SME status and aid ceilings, and the sanction is limited to this Programme; applying for aid is voluntary.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2025/101/1397#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-11",
+  "bylaw": "2025/101/1397",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/101/1397",
+   "title": "Pravilnik o provedbi Programa potpore za obnovu narušenog proizvodnog potencijala u sektoru mliječnog govedarstva, ovčarstva i kozarstva za razdoblje od 2025. do 2027. godine",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 4. i 8., čl. 8. st. 1.",
+   "bylaw_quote": "Datum slanja Zahtjeva i Izjave iz stavka 4. ovoga članka smatra se datumom podnošenja Zahtjeva u smislu ovoga Pravilnika. ... Prihvatljivim se smatraju isključivo Zahtjevi podneseni na način propisan u članku 6. ovoga Pravilnika.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 41. st. 1. (NN 47/09, eli 2009/47/1065)",
+   "law_quote": "Zahtjev za pokretanje postupka stranka može neposredno podnijeti javnopravnom tijelu u pisanom obliku ili usmeno na zapisnik, a može takav zahtjev poslati poštom ili dostaviti elektroničkim putem.",
+   "explanation": "A request is valid only if it is completed in AGRONET and also printed, signed and sent in a sealed envelope by registered post (or handed in) together with a signed Izjava; the request counts as filed on the date of posting the paper, and anything else is not eligible. ZUP čl. 41 st. 1 lets a party choose among written, oral, postal and electronic filing; Zakon o poljoprivredi čl. 8.a st. 9 offers three alternative routes (paper only, AGRONET plus signed Potvrda, or AGRONET with NIAS credential) but only for Strateški plan interventions, not for national Programmes. Making both channels mandatory, with loss of the claim for failing the paper step, goes beyond 'provedbu mjera' in čl. 39 st. 5 and narrows the right in ZUP; the same pattern is in the other support Pravilnici of this batch.",
+   "defence": "Čl. 12 and 15 st. 2 of the Zakon give the Agencija the AGRONET channel and let the programme Pravilnik set the manner of delivery; ZUP čl. 3 allows special procedure rules where needed in the sector, and signed confirmation is a normal anti-fraud step in a mass aid scheme; the deadline effect is clear and foreseeable.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2025/101/1397#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-14",
+  "bylaw": "2026/98/1186",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/98/1186",
+   "title": "Pravilnik o uvjetima i načinu provedbe mjera Nacionalnog programa poticanja razvoja toplokrvnih pasmina konja u Republici Hrvatskoj 2026. – 2030. u 2026., 2027., 2028., 2029. i 2030. godini",
+   "category": "web_only",
+   "bylaw_provision": "čl. 1., čl. 6. st. 2. i st. 3., čl. 14. st. 1., čl. 24. (uvjeti iz Programa)",
+   "bylaw_quote": "donesenog Odlukom Vlade Republike Hrvatske, klasa: 022-03/26-04/247, urbroj: 50301-27/15-26-3, od 2. srpnja 2026. godine ... koja udovoljavaju uvjetima iz Programa u godini za koju se Zahtjev podnosi",
+   "law_provision": "Zakon o poljoprivredi, čl. 39. st. 3. (NN 118/18, eli 2018/118/2343); Ustav čl. 90. st. 1.",
+   "law_quote": "Programi državnih potpora sadrže mjere, ciljeve, uvjete, korisnike i financijske omotnice za provedbu mjera.",
+   "explanation": "By ZoP čl. 39 st. 2 and 3 the conditions, beneficiaries and financial envelopes of the aid are set in the Programme, an odluka of the Vlada, and the Pravilnik leaves essential eligibility conditions and unit amounts to it (e.g. čl. 6 st. 2 and čl. 14 st. 1 refer to the conditions 'iz Programa' or 'propisane Programom', and čl. 14 st. 2 and čl. 18 st. 2 give the unit amount 'sukladno uvjetima Programa'). I searched data/nn_index.jsonl for the titles of the Programme and of the Vlada decisions named in this batch (toplokrvn-, konja, sabirališta, kuge malih preživača, obnova narušenog) and found no Odluka published in NN; the five Programmes are cited only by Klasa/Urbroj. If the Programme is not published, binding eligibility conditions exist in an act the addressees cannot read in Narodne novine (Ustav čl. 90 st. 1 requires propisi of state bodies to be published in NN before they take effect).",
+   "defence": "A Programme is a policy decision of the Vlada with the money envelope, not a general norm; the Pravilnik itself restates the conditions that bind (čl. 6, 13, 15, 17), the Programme may be public on the Ministry's pages, and I could not exclude publication outside NN (e.g. on the Vlada site). The Programme text was not in my inputs, so I cannot say which conditions exist only there.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2026/98/1186#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-15",
+  "bylaw": "2026/98/1186",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/98/1186",
+   "title": "Pravilnik o uvjetima i načinu provedbe mjera Nacionalnog programa poticanja razvoja toplokrvnih pasmina konja u Republici Hrvatskoj 2026. – 2030. u 2026., 2027., 2028., 2029. i 2030. godini",
+   "category": "procedure",
+   "bylaw_provision": "Uvodni dio i čl. 2.",
+   "bylaw_quote": "Ovim se Pravilnikom osigurava provedba sljedećih akata Europske unije:",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38. (NN 66/19, eli 2019/66/1290) st. 3.",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Čl. 2 states in the words of ZSDU čl. 38 st. 3 that the Pravilnik 'osigurava provedbu' of binding EU acts (the de minimis regulations 2023/2831 and 1408/2013). The preamble cites only ZoP čl. 39 st. 5, does not cite ZSDU čl. 38 and recites no consent of the minister responsible for European affairs; the conditionality Pravilnik of the same ministry (NN 71/25) does recite it. If čl. 2 is taken at its word, the prior consent was required.",
+   "defence": "The de minimis regulations are directly applicable and need no implementation; čl. 2 is only an information on the legal frame, so the Pravilnik is not a provedbeni propis within ZSDU čl. 38 st. 3; consent may exist without recital.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2026/98/1186#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-16",
+  "bylaw": "2026/98/1186",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/98/1186",
+   "title": "Pravilnik o uvjetima i načinu provedbe mjera Nacionalnog programa poticanja razvoja toplokrvnih pasmina konja u Republici Hrvatskoj 2026. – 2030. u 2026., 2027., 2028., 2029. i 2030. godini",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 7., 9. i 10., čl. 19. st. 7., čl. 23. st. 3. i 4.",
+   "bylaw_quote": "Datum slanja Potvrde iz stavka 7. ovoga članka smatra se datumom podnošenja Zahtjeva u smislu ovoga Pravilnika. ... Zahtjevi podneseni izvan roka propisanog ovim Pravilnikom, neće se razmatrati.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 41. st. 1. (NN 47/09, eli 2009/47/1065)",
+   "law_quote": "Zahtjev za pokretanje postupka stranka može neposredno podnijeti javnopravnom tijelu u pisanom obliku ili usmeno na zapisnik, a može takav zahtjev poslati poštom ili dostaviti elektroničkim putem.",
+   "explanation": "As in the other support Pravilnici of this batch, the request is not filed unless it is completed in AGRONET and also printed, signed (and stamped) and posted to the Agency; čl. 8 st. 10 forces applicants without access to register in AGRONET, and čl. 23 st. 3 and 4 treat any other way of filing and any request after the January window as not to be considered. ZUP čl. 41 st. 1 gives the party the choice between written, postal and electronic filing, and ZoP čl. 8.a st. 9, which does list routes, is limited to Strateški plan interventions. The two-step filing and the exclusion by the posting date have no stated basis in the Zakon for national Programmes.",
+   "defence": "ZoP čl. 12 and 15 st. 2 make AGRONET the channel of the Agency and let the Pravilnik set the manner of delivery; čl. 39 st. 5 covers implementation, which includes procedure; the January window is a normal preclusive deadline for an annual aid.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2026/98/1186#5"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-19",
+  "bylaw": "2026/122/1460",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/122/1460",
+   "title": "Pravilnik o provedbi Programa potpore za očuvanje proizvodnje mlijeka na području zona ograničenja zbog izbijanja kuge malih preživača",
+   "category": "retroactive",
+   "bylaw_provision": "čl. 5. st. 2. i 3., čl. 6. st. 2., čl. 13.",
+   "bylaw_quote": "razdoblje prihvatljivosti za potporu započinje danom 10. lipnja 2026. ... Ovaj Pravilnik stupa na snagu prvoga dana od dana objave u »Narodnim novinama«.",
+   "law_provision": "Ustav Republike Hrvatske, čl. 90. st. 4. (ustav_excerpt.txt)",
+   "law_quote": "Zakoni i drugi propisi državnih tijela i tijela koja imaju javne ovlasti ne mogu imati povratno djelovanje.",
+   "explanation": "The Pravilnik was published on 2026-10-26 and enters into force the next day, but it attaches new legal consequences to past facts: the eligibility period for the compensation runs from 10 June or 18 June 2026 (čl. 6) and entitlement turns on a delivery recorded in June 2026 and on May 2026 quantities (čl. 5 st. 2-3, čl. 7), i.e. on facts that pre-date the act by four months. Under the Ustav a propis of a state body may not have retroactive effect, and the exception for individual provisions is reserved to laws. The effect is in favour of the farmer, but the delimiting of who is eligible by past facts (June delivery) also excludes farmers who could not have known the condition.",
+   "defence": "The measure is a compensation for losses already caused by the veterinary restrictions and is paid after the Vlada adopted the Programme on 2026-10-14; a favourable regulation of a closed past situation does not harm anyone, and the dates are only parameters of a calculation.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2026/122/1460#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-20",
+  "bylaw": "2026/122/1460",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/122/1460",
+   "title": "Pravilnik o provedbi Programa potpore za očuvanje proizvodnje mlijeka na području zona ograničenja zbog izbijanja kuge malih preživača",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 1. i 6.-7.",
+   "bylaw_quote": "podnosi sukladno članku 8.a stavku 9. podstavku 2. Zakona o poljoprivredi",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.a st. 4. (NN 152/22, eli 2022/152/2374)",
+   "law_quote": "Potpora iz Strateškog plana može se dodijeliti na temelju:",
+   "explanation": "The filing route (AGRONET plus a signed printed Potvrda sent by registered post or handed in, with the date of delivery of the paper counting as the date of filing) is anchored in čl. 8.a st. 9 of the Zakon. That paragraph belongs to the rules on aid from the Strateški plan; the Programme here is a national de minimis programme under čl. 39. The wrong anchor means the two-step filing rule has no basis in the law for this scheme, and it narrows the free choice of filing in ZUP čl. 41 st. 1 (see the same point at 2025/101/1397 and 2026/98/1186). The 15-day deadline from entry into force (čl. 8 st. 8) is combined with the duty to update AGRONET data first and to post the paper in time.",
+   "defence": "The cross-reference may be read as borrowing the model, not as claiming that čl. 8.a applies; čl. 39 st. 5 covers procedure; AGRONET is the Agencija's own channel (ZoP čl. 12).",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2026/122/1460#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G188-23",
+  "bylaw": "2021/90/1650",
+  "kind": "lapse_claim",
+  "a": {
+   "id": "2021/90/1650#none",
+   "bylaw": "2021/90/1650",
+   "title": "Pravilnik o uvjetima i načinu provedbe mjera Nacionalnog programa poticanja provedbe uzgojnih programa za toplokrvne pasmine konja u Republici Hrvatskoj 2021. - 2025 u 2021., 2022., 2023., 2024. i 2025. godini",
+   "category": "none",
+   "bylaw_provision": "cijeli Pravilnik (NN 90/21, izmijenjen NN 45/24, eli 2024/45/781)",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: the Pravilnik is limited by its own title and čl. 1 to the Programme 2021-2025 and to the years 2021 to 2025; its claims are filed by 31 January of the following year, so the last window (claim year 2025) closed on 2026-01-31. It is replaced for 2026-2030 by Pravilnik NN 98/26 (eli 2026/98/1186), which has no repeal or transitional clause (the 2025 claims, controls and repayments still run under the 2021 text, see čl. 26 of the 2026 Pravilnik for returns). Not reviewed further; what I read: čl. 1-30, to establish term and replacement (title search in data/nn_index.jsonl, no other Pravilnik with this subject after 2024/45/781 except 2026/98/1186).",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
