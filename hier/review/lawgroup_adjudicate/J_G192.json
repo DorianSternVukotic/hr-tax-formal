@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G192-04",
+  "bylaw": "2019/28/596",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/596",
+   "id": "2019/28/596#1",
+   "title": "Authorisation as official or reference laboratory requires a seat in Croatia",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 1 t. b",
+   "bylaw_quote": "ima sjedište na području Republike Hrvatske",
+   "law_provision": "Zakon o predmetima opće uporabe, čl. 19 st. 3 and čl. 1 st. 3 (2013/39/719); Zakon o uslugama, čl. 15 st. 2 t. 1 (2011/80/1702)",
+   "law_quote": "(2) Pružatelju usluge iz stavka 1. ovoga članka ne smije se ograničiti sloboda pružanja usluga na teritoriju Republike Hrvatske propisivanjem: ... obveze ostvarivanja sjedišta na teritoriju Republike Hrvatske,",
+   "explanation": "Art. 19(3) of the ZPOU lets the pravilnik set conditions only 'glede prostora, radnika i opreme' besides accreditation, and art. 19(2) opens laboratory testing to 'zdravstvene ustanove i druge pravne osobe' without a seat rule. The pravilnik adds a seat in Croatia as a condition for the authorisation. Art. 1(3) ZPOU applies the services-market rules to these procedures, and the Zakon o uslugama art. 15(2)(1) forbids requiring a seat in Croatia from a provider established in another EEA state. The law itself treats laboratories elsewhere in the EU as official laboratories (art. 20(3)) and the 2021 monitoring pravilnik art. 8(2) sends samples to them, so a blanket seat rule is not required by the law. I searched the ZPOU for any seat or residence rule and found none.",
+   "defence": "Designation as an official laboratory exercises public authority and needs permanent supervision by the ministry (art. 11 of the pravilnik); the services rules may not apply to official-control laboratories, and EU control rules (Reg. 2017/625, cited in ZPOU art. 27(2); text not in cache, not checked) may let a state designate only laboratories it can supervise.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-05",
+  "bylaw": "2019/28/596",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/596",
+   "id": "2019/28/596#2",
+   "title": "Applicant must supply a Porezna uprava certificate of no tax debt, a condition the law does not provide",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 2 t. c (and Prilozi 1-2)",
+   "bylaw_quote": "potvrdu Porezne uprave o nepostojanju duga prema državi, ne stariju od 30 dana od dana podnošenja zahtjeva",
+   "law_provision": "Zakon o predmetima opće uporabe, čl. 19 st. 3 (2013/39/719); ZUP čl. 47 st. 2 (2009/47/1065)",
+   "law_quote": "Laboratoriji iz stavka 1. točaka 2. i 3. ovoga članka moraju biti akreditirani i ispunjavati pravilnikom propisane uvjete glede prostora, radnika i opreme.",
+   "explanation": "The law makes the authorisation depend on accreditation and on conditions as to premises, staff and equipment. A clean tax record is none of these, and nothing else in the ZPOU (searched: art. 19, art. 2a, art. 45) makes it a condition or a ground to refuse; the pravilnik requires it as a document the applicant must file. Art. 47(2) ZUP also obliges the official to obtain data held in official records of another public body ex officio, and the debt position is kept by Porezna uprava. Requiring the applicant to buy and submit a certificate that is at most 30 days old adds a burden and a hidden eligibility condition. Art. 5(3) (proof of administrative fee) only restates the fee law and is not reported.",
+   "defence": "Public bodies commonly check tax compliance before conferring a public-law status, and 'posebni propisi' may allow a certificate; the pravilnik regulates the 'postupak i način' of authorisation (art. 1), and ZUP art. 47(2) is general and gives way to a specific rule.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-06",
+  "bylaw": "2019/28/596",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/596",
+   "id": "2019/28/596#3",
+   "title": "Reference laboratories must be registered as an 'ustanova' or 'javna ustanova'",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 t. a",
+   "bylaw_quote": "biti registriran kao »ustanova« ili »javna ustanova«",
+   "law_provision": "Zakon o predmetima opće uporabe, čl. 19 st. 2 (2013/39/719)",
+   "law_quote": "Laboratorijska ispitivanja iz stavka 1. ovoga članka mogu obavljati zdravstvene ustanove i druge pravne osobe.",
+   "explanation": "Art. 19(1)(3) counts 'referentni laboratoriji' among those who may test, and art. 19(2) says that testing under para 1 may be done by health institutions and other legal persons. The pravilnik limits reference status to bodies registered as an institution (ustanova), which excludes companies, associations and other legal persons that meet the accreditation, premises, staff and equipment conditions of art. 19(3). The legal form is not among the conditions the pravilnik may set. Art. 2 of the pravilnik even defines a reference laboratory as 'pravna osoba ili posebna organizacijska cjelina', which the legal-form rule then narrows.",
+   "defence": "Reference tasks are public-interest functions; the state may entrust them to public institutions, and the minister may weigh who is fit for a 'reference' role as distinct from an official laboratory (art. 19(1) lists them separately).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-07",
+  "bylaw": "2019/28/596",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/596",
+   "id": "2019/28/596#4",
+   "title": "Grounds for withdrawing authorisation: any contravention of the law or the pravilnik",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 1",
+   "bylaw_quote": "Ovlaštenje iz članaka 5. i 6. ovoga Pravilnika može se službenom ili referentnom laboratoriju ukinuti rješenjem ako se utvrdi da je laboratorij postupio protivno odredbama Zakona o predmetima opće uporabe",
+   "law_provision": "Zakon o predmetima opće uporabe, čl. 2a st. 2 (2022/53/683 čl. 3)",
+   "law_quote": "ovlašćuje i ukida ovlaštenja službenim i referentnim laboratorijima za ispitivanje predmeta opće uporabe",
+   "explanation": "The law gives the ministry the power to authorise and withdraw (art. 2a(2)) and sets a criminal-law style sanction for specific laboratory failures (art. 46) but names no ground for withdrawal. The pravilnik supplies one: any act contrary to the ZPOU or the pravilnik, without regard to gravity, to fault or to a prior warning; the withdrawal can cover the whole authorisation (art. 12(2)). Loss of an authorisation that the laboratory needs to earn from official testing is a grave limitation of a right (Ustav art. 16 requires proportionality). The grounds are therefore set by a bylaw although the law delegates only the conditions in art. 19(3). The 'ukinuti' power itself is in the law, so only the ground is questioned.",
+   "defence": "The power to withdraw exists in art. 2a(2); a ground tied to non-compliance with the law and the pravilnik is the natural reading; ZUP general rules on proportionality and the right to be heard still apply; the withdrawal rješenje is subject to administrative dispute.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-08",
+  "bylaw": "2019/28/596",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/596",
+   "id": "2019/28/596#5",
+   "title": "Accreditation must come from Hrvatska akreditacijska agencija; law only requires accreditation",
+   "category": "eu",
+   "bylaw_provision": "čl. 3 st. 1 t. c (Prilozi 1-2 item 7 A)",
+   "bylaw_quote": "posjeduje potvrdu Hrvatske akreditacijske agencije o akreditaciji sukladno normi HRN EN ISO/IEC 17025",
+   "law_provision": "Zakon o predmetima opće uporabe, čl. 19 st. 3 (2013/39/719)",
+   "law_quote": "Laboratoriji iz stavka 1. točaka 2. i 3. ovoga članka moraju biti akreditirani i ispunjavati pravilnikom propisane uvjete glede prostora, radnika i opreme.",
+   "explanation": "The law requires the laboratory to be 'akreditirani'; it does not say by whom. The pravilnik admits only a certificate of the Croatian accreditation agency, so a laboratory accredited by the national accreditation body of another Member State is excluded, although the law (art. 3 point 11, art. 1(3)) points to Reg. 765/2008 and the services rules and art. 20(3) accepts EU laboratories. Whether Reg. 765/2008 art. 7 and 11 (mutual recognition of accreditation bodies that passed peer evaluation) apply is from memory and not checked, because the regulation text is not in the cache; what would settle it is that text and a check of whether HAA accreditation is the only route in the Zakon o tehničkim zahtjevima art. 19(3).",
+   "defence": "HAA is the national accreditation body and the ZTZPOS art. 19(3) treats its certificate as proof of competence; a foreign certificate could still be accepted as 'dokaz' under art. 3(1)(c) read together with EU mutual recognition, and the evidence list is not exhaustive.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-11",
+  "bylaw": "2021/29/635",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/29/635",
+   "id": "2021/29/635#1",
+   "title": "Importers are charged for monitoring samples, although the law puts the cost of compliant monitoring samples on the Državni inspektorat",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 3",
+   "bylaw_quote": "pri čemu se troškovi naplaćuju u skladu s člankom 32. Zakona o predmetima opće uporabe",
+   "law_provision": "Zakon o predmetima opće uporabe, čl. 24 st. 3 (2013/39/719, payer changed to Državni inspektorat by 2018/114/2201 čl. 6)",
+   "law_quote": "Troškove sustavnog praćenja zdravstvene ispravnosti, odnosno sukladnosti predmeta opće uporabe iz članka 20. ovoga Zakona i ispitivanja zdravstvene ispravnosti, odnosno sukladnosti predmeta opće uporabe iz članka 21. ovoga Zakona ako su uzorci predmeta opće uporabe ispravni snosi",
+   "explanation": "Art. 24(3) of the law (payer: Državni inspektorat since 2018/114/2201 art. 6) puts on the inspectorate the cost of monitoring under art. 20 where the samples are compliant. The pravilnik says that monitoring done by border sanitary inspectors is charged under art. 32, which makes the importer pay the cost of inspection and of establishing conformity of imports from third countries. For a compliant monitoring sample taken at the border the two rules give different payers, and the pravilnik, by choosing art. 32, imposes the cost on the importer. Art. 32 was supplemented in 2022 (paras 2-3, fee set by the chief state inspector), which I checked in 2022/53/683 art. 28; the text of art. 32 itself is in the SHAKY list, so the base wording was used and the new paras do not change the payer.",
+   "defence": "Art. 24(2) puts all testing costs at import on the importer 'iznimno', and art. 32(1) is the specific rule for imports; the pravilnik only applies the law's own specific rule and the real fee is fixed by a separate pravilnik of the chief state inspector.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-13",
+  "bylaw": "2014/83/1618",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/83/1618",
+   "id": "2014/83/1618#1",
+   "title": "Toy pravilnik still makes the Ministry's sanitary inspection the market-surveillance body and recipient of notifications",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 t. 14, čl. 4 st. 8, čl. 6 st. 7, čl. 7 st. 4, čl. 20 st. 3-4",
+   "bylaw_quote": "»nadzor nad tržištem« jesu aktivnosti i mjere koje poduzima sanitarna inspekcija Ministarstva zdravlja (u daljnjem tekstu: Ministarstvo) ... Kada igračka predstavlja rizik, proizvođač je obvezan odmah o tome obavijestiti Ministarstvo",
+   "law_provision": "Zakon o predmetima opće uporabe, čl. 2a st. 3 and čl. 10 st. 1 (2022/53/683); čl. 14 st. 2 (2018/114/2201)",
+   "law_quote": "organizira i provodi inspekcijske nadzore i druge službene kontrole predmeta opće uporabe te predstavlja tijelo za nadzor tržišta iz članka 10. stavka 2. Uredbe (EU) 2019/1020",
+   "explanation": "Since 1 April 2019 art. 14(2) ZPOU gives inspection to the sanitary inspectors of the Državni inspektorat, and art. 2a(3) makes the Državni inspektorat the market-surveillance authority; art. 10(1) obliges the business to report to it within 72 hours. The toy pravilnik, never aligned (the later amendments only changed the directive references and the annexes), defines market surveillance as the activity of the Ministry's sanitary inspection, tells manufacturers, importers and distributors to notify 'Ministarstvo' of risky toys (arts 4(8), 6(7), 7(4)) and lets the Ministry demand documents (art. 20(3)) and make the manufacturer pay for a conformity test (art. 20(4)). The duties therefore point at a body that no longer has these functions and run beside a reporting duty to a different authority with a 72-hour limit; the cost-shifting in art. 20(4) is not among the measures listed in art. 35 ZPOU.",
+   "defence": "'Ministarstvo' can be read as the ministry as policy owner and the pravilnik was written for the toy directive's 'competent authority'; the rules in art. 10(1) ZPOU apply directly, the lapse is a drafting gap, and art. 20(4) transposes the directive's rule on testing at the manufacturer's expense.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-14",
+  "bylaw": "2014/83/1618",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/83/1618",
+   "id": "2014/83/1618#2",
+   "title": "Toy pravilnik, a technical-requirements pravilnik, shows no prior consent of the minister for the economy",
+   "category": "procedure",
+   "bylaw_provision": "Preamble",
+   "bylaw_quote": "Na temelju članka 8. stavka 3. Zakona o predmetima opće uporabe (»Narodne novine«, broj 39/13. i 47/14.) ministar zdravlja donosi",
+   "law_provision": "Zakon o tehničkim zahtjevima za proizvode i ocjenjivanju sukladnosti, čl. 6 st. 1 (2021/126/2131)",
+   "law_quote": "Pravilnici iz članka 4. ovoga Zakona donose se uz prethodnu suglasnost ministra nadležnog za gospodarstvo.",
+   "explanation": "Art. 4 ZTZPOS says that heads of state administration bodies issue pravilnici setting technical requirements for products and conformity-assessment procedures, and art. 6(1) requires the prior consent of the economy minister. The toy pravilnik is such a pravilnik (CE marking, EU-type examination, modules, technical documentation). Its preamble and those of the amendments of 2015-2019 name only art. 8(3) ZPOU; the 2021, 2022 and 2026 amendments name the consent of the foreign-affairs minister (Zakon o sustavu državne uprave art. 38(3)) but not of the economy minister. ZTZPOS art. 35 does not list this pravilnik among those it saves and does not exempt sector laws.",
+   "defence": "The pravilnik rests on art. 8(3) ZPOU, a special sector authorisation that does not require the consent, and the ZTZPOS may apply only to pravilnici adopted under its own art. 4; the ministry of the economy may have consented without the preamble saying so.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G192-15",
+  "bylaw": "2014/83/1618",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/83/1618",
+   "id": "2014/83/1618#3",
+   "title": "Notification procedure and requirements for notifying and notified bodies are set by the health minister, though the law gives them to the economy minister",
+   "category": "procedure",
+   "bylaw_provision": "čl. 22-35 (esp. čl. 22 st. 1, čl. 25 st. 12-14)",
+   "bylaw_quote": "Ministarstvo kao nadležno tijelo koje provodi prijavljivanje obvezno je uspostaviti provedbu postupaka ocjenjivanja sukladnosti i prijavljivanje tijela za ocjenu sukladnosti",
+   "law_provision": "Zakon o tehničkim zahtjevima za proizvode i ocjenjivanju sukladnosti, čl. 19 st. 9 (2021/126/2131)",
+   "law_quote": "Postupak prijavljivanja iz stavka 8. ovoga članka, kao i zahtjeve koji se odnose na tijela koja provode prijavljivanje te zahtjeve koji se odnose na prijavljena tijela pravilnikom propisuje čelnik tijela državne uprave nadležan za gospodarstvo.",
+   "explanation": "Arts 22-35 of the toy pravilnik regulate who is the notifying authority, its independence, the requirements for notified bodies (arts 25-28), the notification procedure and its withdrawal (arts 29-31) and give the health minister the power to grant and withdraw authorisation by rješenje (art. 25(12)-(13)). ZTZPOS art. 19(9) assigns exactly this subject (notification procedure, requirements for notifying authorities and for notified bodies) to a pravilnik of the head of the body competent for the economy, and a general Pravilnik o prijavljivanju tijela (NN 34/11) is saved by art. 35 ZTZPOS. Art. 17(1) lets sector pravilnici under art. 4 set requirements for conformity-assessment bodies, which is the defence, but the notification procedure itself is reserved. I did not find a ZPOU provision on notified bodies (art. 8(3) names only a pravilnik on toy safety).",
+   "defence": "Art. 17(1) and art. 19(1) ZTZPOS let the sector minister set requirements for conformity-assessment bodies and authorise them; the toy rules simply transpose the toy directive's chapter on notification, and art. 19(9) may refer to the generic notification pravilnik only.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
