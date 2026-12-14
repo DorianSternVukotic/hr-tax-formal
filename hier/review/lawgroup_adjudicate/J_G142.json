@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G142-00",
+  "bylaw": "2026/56/702",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/56/702",
+   "title": "Pravilnik o Komisiji za procjenu potrebe korisnika za uslugom osobne asistencije, obliku i sadržaju liste procjene potreba korisnika te mjerilima i broju sati usluge osobne asistencije: a provider's employee may sit on the Komisija in place of the CSO representative",
+   "id": "2026/56/702#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 2.",
+   "bylaw_quote": "u Komisiju se imenuje predstavnik organizacije civilnog društva s područja druge jedinice područne (regionalne) samouprave ili stručni radnik zaposlen kod pružatelja socijalne usluge",
+   "law_provision": "Zakon o osobnoj asistenciji, čl. 51. st. 3. (NN 71/2023, eli 2023/71/1175; not changed by NN 157/2025)",
+   "law_quote": "Komisiju iz stavka 1. ovoga članka čine socijalni radnik i psiholog kao stručni radnici Zavoda i predstavnik organizacije civilnog društva korisničke skupine kojoj pripada osoba za koju se traži usluga.",
+   "explanation": "Čl. 51. st. 3. ZOA fixes the Komisija's composition: a social worker and a psychologist of the Zavod and a representative of a civil-society organisation of the applicant's user group. Čl. 5. st. 2. of the Pravilnik lets the third seat be filled by a professional employed by a social-service provider in the network where no CSO operates in the county or none is interested. That person is not a CSO representative, and the law has no fallback for a missing CSO. The Komisija determines the number of service hours that the provider is then paid for (čl. 11. st. 1. Pravilnika), and the recusal rule in čl. 10. covers only kin and close personal ties, not a financial interest of the member's employer. The provider's employee also gets access to health data of the applicant that the law gives only to the three named members (Ustav čl. 37). The Pravilnik therefore changes the statutory composition instead of regulating it.",
+   "defence": "čl. 51. st. 7. ZOA expressly lets the Pravilnik regulate 'sastav i kriteriji za imenovanje članova'; the fallback is only for the case where no CSO exists or wants to take part, and the member still has to be proposed and appointed in a regulated way; a Komisija that cannot be formed would otherwise block the urgent procedure (čl. 52. ZOA).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G142-01",
+  "bylaw": "2026/56/702",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/56/702",
+   "title": "Pravilnik o Komisiji za procjenu potrebe korisnika za uslugom osobne asistencije, obliku i sadržaju liste procjene potreba korisnika te mjerilima i broju sati usluge osobne asistencije: one fixed CSO seat for all disability groups instead of the user group's representative",
+   "id": "2026/56/702#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 1. al. 3.",
+   "bylaw_quote": "jedan predstavnik te njegov zamjenik iz organizacija civilnog društva osoba s invaliditetom koje na području županijske službe koja osniva Komisiju djeluju u općem javnom interesu radi zaštite osoba s tjelesnim oštećenjima",
+   "law_provision": "Zakon o osobnoj asistenciji, čl. 51. st. 3. (NN 71/2023, eli 2023/71/1175; not changed by NN 157/2025)",
+   "law_quote": "Komisiju iz stavka 1. ovoga članka čine socijalni radnik i psiholog kao stručni radnici Zavoda i predstavnik organizacije civilnog društva korisničke skupine kojoj pripada osoba za koju se traži usluga.",
+   "explanation": "The law requires the CSO representative to come from the user group to which the person under assessment belongs. The Pravilnik creates a single permanent seat (with one deputy) for CSOs of all four impairment types, for appointment for four years (čl. 4. st. 2.), and has no rule that the member or deputy must represent the applicant's group or that a group-specific representative takes the seat for that case. Čl. 7. only gives preference to experienced CSOs and čl. 9. st. 5. allows non-voting guests. A person with, for example, an intellectual disability can therefore be assessed with a CSO member from a physical-disability CSO, which the statutory formula excludes.",
+   "defence": "The wording 'ili pojedinih skupina tih osoba' lets the county service pick CSOs of the group in question; with only one seat and one deputy a practical reading is that the appointed member represents whichever group is predominant, and čl. 9. st. 5. lets group-specific experts take part.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G142-03",
+  "bylaw": "2026/56/702",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/56/702",
+   "title": "Pravilnik o Komisiji za procjenu potrebe korisnika za uslugom osobne asistencije, obliku i sadržaju liste procjene potreba korisnika te mjerilima i broju sati usluge osobne asistencije: every Lista procjene is sent to the Hrvatski zavod za javno zdravstvo",
+   "id": "2026/56/702#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16. st. 9.",
+   "bylaw_quote": "a korisniku odnosno podnositelju zahtjeva i Hrvatskom zavodu za javno zdravstvo u roku od 5 dana po izvršnosti rješenja o priznavanju prava na uslugu osobne asistencije",
+   "law_provision": "Zakon o Registru osoba s invaliditetom, čl. 7. st. 2. (NN 63/2022, eli 2022/63/907); Zakon o osobnoj asistenciji čl. 51. st. 7. gives no basis for a transfer",
+   "law_quote": "Javnopravna tijela te pravne osobe kojima je osnivač Republika Hrvatska, a koji nisu zakonski izvori podataka iz stavka 1. ovoga članka, dužni su na zahtjev Zavoda osigurati vezu i razmjenu podataka prema Registru bez naknade, radi izrade zbirnih statističkih pokazatelja.",
+   "explanation": "The Lista procjene potreba contains health, functional-limitation, household, income-related and social-anamnesis data of the person (Prilog 1 and 2), that is special-category data. Čl. 16. st. 9. orders a copy of each Lista, with the person's name and OIB, to be sent to HZJZ, which runs the Registar osoba s invaliditetom. Čl. 51. st. 7. ZOA lets the Pravilnik regulate the form and content of the Lista and the assessment procedure, not the disclosure of the completed Lista to a third body. The Registry law lists HZJZ's data sources and the data fields (čl. 5., 7., 8.) and says data are processed as aggregate statistics (čl. 13.); HZSR is not a listed source, the Lista data are not Registry fields, and the only general duty is to exchange data on HZJZ's request for aggregate statistics. Ustav čl. 37 allows processing of personal data without consent only under conditions set by law; GDPR Art. 6(1)(c)/(e) with Art. 6(3) and Art. 9(2) require a legal basis in law for special-category transfers.",
+   "defence": "HZSR is a holder of OIB-linked records under čl. 7. st. 1. t. 10. of the Registry law, and the Registry law gives HZJZ a standing data-exchange mandate; the transfer is statistical and serves the Registry's purpose, so a ministerial rule on how and when the data flow is within 'druga pitanja vezana uz procjenu'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G142-04",
+  "bylaw": "2026/56/702",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/56/702",
+   "title": "Pravilnik o Komisiji za procjenu potrebe korisnika za uslugom osobne asistencije, obliku i sadržaju liste procjene potreba korisnika te mjerilima i broju sati usluge osobne asistencije: number of hours deducted for family carers left to unpublished Ministry instructions and the carer's consent",
+   "id": "2026/56/702#5",
+   "category": "missing_content",
+   "bylaw_provision": "Prilog 1., Lista A3.2 (uvodni tekst; isti tekst uz liste B3.2, C3.2 i D3.2), uz čl. 14. st. 3.",
+   "bylaw_quote": "nadležno tijelo dužno je postupati prema posebnim uputama Ministarstva koje sadržavaju operativne smjernice za razgovor s nositeljima prava te utvrđivanje svih osobitih okolnosti konkretnog slučaja.",
+   "law_provision": "Zakon o osobnoj asistenciji, čl. 34. st. 7. (as rewritten by Uredba NN 157/2025, eli 2025/157/2362, čl. 5)",
+   "law_quote": "Razradu mjerila iz stavaka 4. do 6. ovoga članka, kao i tablicu orijentacijske satnice usluge osobne asistencije koju pruža osobni asistent po skupinama korisnika (u daljnjem tekstu: tablica orijentacijske satnice), propisuje ministar pravilnikom iz članka 51. stavka 7. ovoga Zakona.",
+   "explanation": "Čl. 34. st. 5. ZOA makes the time a user spends with a parent-carer or carer a ground for fewer hours, and čl. 34. st. 7. orders the minister to elaborate that criterion in the Pravilnik. In Lista A3.2 part II the Pravilnik fixes no hours or method: the hours the family carer spends with the user are determined by the competent body in each case on the carer's proposal or with the carer's consent, and the body must follow special instructions of the Ministry. Those instructions are not part of the Pravilnik and nothing says they are published in Narodne novine or at all. The criterion that reduces a right to up to 744 hours a month is therefore set by an unpublished act and by a third party's declaration, contrary to Ustav čl. 90. st. 2 (regulations of bodies with public powers must be accessible before they apply) and to the delegation in čl. 34. st. 7.",
+   "defence": "The Pravilnik does regulate the criterion by listing the carer-related grounds and requiring an individualised assessment; the instructions only give interview guidance, and the reduction is limited by the Zavod's reasoning duty and by appeal to the Ministry.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G142-08",
+  "bylaw": "2023/96/1435",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1435",
+   "title": "Pravilnik o mjerilima za pružanje usluge osobne asistencije, utvrđivanju cijene, sadržaju obrasca za podnošenje prijave na javni poziv te načinu i uvjetima sklapanja ugovora: price of every provider in the network is said to be set by the minister's decision",
+   "id": "2023/96/1435#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 1.",
+   "bylaw_quote": "Pružatelj usluge osobne asistencije uslugu pruža u mreži usluge osobne asistencije po cijeni koja se utvrđuje odlukom o utvrđivanju cijene usluge osobne asistencije koju donosi ministar",
+   "law_provision": "Zakon o osobnoj asistenciji, čl. 39. st. 2. (NN 71/2023, eli 2023/71/1175)",
+   "law_quote": "Za pružatelja usluge osobne asistencije čiji osnivač nije Republika Hrvatska, a koji uslugu osobne asistencije pruža u mreži usluge osobne asistencije, cijena usluge utvrđuje se ugovorom o pružanju usluge s Ministarstvom sklopljenim sukladno članku 65. ovoga Zakona.",
+   "explanation": "Čl. 39. ZOA distinguishes: providers founded by the State get the price set by the minister's decision (st. 1), while providers with another founder, in the network, get the price through the contract with the Ministry (st. 2). Čl. 8. st. 1. of the Pravilnik applies the decision model to every provider in the network without that distinction and does not mention the contract price, although čl. 16. of the same Pravilnik lists 'cijena ugovorene usluge' among the contract terms. Čl. 39. st. 4. authorises only the 'način utvrđivanja cijene', not a change of who sets the price for which group.",
+   "defence": "Read with čl. 16 the contract price can be the price from the decision, so the contract in st. 2 only applies the decision; čl. 39. st. 4. lets the Pravilnik choose the method.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G142-09",
+  "bylaw": "2023/96/1435",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1435",
+   "title": "Pravilnik o mjerilima za pružanje usluge osobne asistencije, utvrđivanju cijene, sadržaju obrasca za podnošenje prijave na javni poziv te načinu i uvjetima sklapanja ugovora: the user must provide the home and the equipment for the assistant",
+   "id": "2023/96/1435#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. (i čl. 3. st. 1. i st. 4.)",
+   "bylaw_quote": "Opremu u prostoru u kojem se pruža usluga osobne asistencije osigurava korisnik.",
+   "law_provision": "Zakon o osobnoj asistenciji, čl. 25. st. 1. (NN 71/2023, eli 2023/71/1175)",
+   "law_quote": "Za pružanje usluge osobne asistencije pravne osobe iz članka 24. stavka 1. ovoga Zakona moraju ispunjavati mjerila prostora, opreme, potrebnih stručnih i drugih radnika, sadržaj, opseg i način pružanja usluge.",
+   "explanation": "Čl. 25. ZOA authorises the minister to prescribe the criteria that legal-person providers must meet for premises, equipment, staff and manner of service. Čl. 3. st. 1. and čl. 5. of the Pravilnik instead impose duties on the user, a natural person: to provide the dwelling and the equipment in it, and (čl. 3. st. 4.) to let the employees use the user's sanitary facility. These are not criteria for the provider, and no provision of ZOA obliges the user to equip his home. The only related text is čl. 10. st. 2. ZOA, which puts on the user the costs of direct service not covered by the price; but the price (čl. 8. st. 2. Pravilnika) already contains material costs, energy and depreciation of equipment, so the two rules do not clearly match.",
+   "defence": "Čl. 10. st. 2. ZOA says that costs of direct provision of the service that are not covered by the price are borne by the user, which covers household items needed for tasks done in the user's home; the Pravilnik only specifies this.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G142-10",
+  "bylaw": "2023/96/1435",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1435",
+   "title": "Pravilnik o mjerilima za pružanje usluge osobne asistencije, utvrđivanju cijene, sadržaju obrasca za podnošenje prijave na javni poziv te načinu i uvjetima sklapanja ugovora: selection criteria and negotiation left to each public call",
+   "id": "2023/96/1435#3",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 10. st. 3. i čl. 13. st. 7.-8. i čl. 14.",
+   "bylaw_quote": "Javnim pozivom propisat će se kriteriji za odabir pružatelja usluga osobne asistencije.",
+   "law_provision": "Zakon o osobnoj asistenciji, čl. 64. st. 6. (NN 71/2023, eli 2023/71/1175)",
+   "law_quote": "Obrasce za podnošenje prijave na javni poziv, način i uvjete sklapanja ugovora o pružanju usluge osobne asistencije u mreži usluge osobne asistencije pravilnikom propisuje ministar.",
+   "explanation": "Čl. 64. st. 6. ZOA orders the minister to set by Pravilnik the way and the conditions of concluding the network contracts; čl. 64. st. 3.-4. add that the documentation and the offer conditions come from the Pravilnik. The Pravilnik sets only the procedural frame (administrative check, 'postupak pregovaranja', čl. 13.-14.), and leaves the selection criteria to the public call that the Ministry publishes on its website, and it names no criteria, weights, order of ranking, or what is negotiated beyond the quantity of service. The conditions on which a provider enters the publicly funded network, and so can serve users who do not pay in full, are therefore not set by the delegated regulation. If the arrangement is a public-service award, Directive 2014/24/EU (arts 74-76 on social services) also expects the award rules to be fixed and transparent in advance.",
+   "defence": "The law itself says in st. 1 that calls are issued 'sukladno iskazanim potrebama' and the criteria depend on the needs of each call; the Pravilnik gives the frame and the call is published in advance on the Ministry website, so providers know the criteria before applying.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G142-15",
+  "bylaw": "2023/96/1436",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/96/1436",
+   "title": "Pravilnik o sadržaju i načinu vođenja registra pravnih osoba koje pružaju uslugu osobne asistencije: permanent retention of all register data, including personal data of founders",
+   "id": "2023/96/1436#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 4. (uz čl. 6. t. 16.)",
+   "bylaw_quote": "Ministarstvo trajno čuva podatke upisane u Registar.",
+   "law_provision": "Zakon o osobnoj asistenciji, čl. 66. st. 2. (NN 71/2023, eli 2023/71/1175)",
+   "law_quote": "Sadržaj i način vođenja registra pružatelja usluge osobne asistencije pravilnikom propisuje ministar.",
+   "explanation": "Čl. 6. t. 16. of the Pravilnik makes the register contain name, seat or residence and OIB of the provider's founder, who can be a natural person (čl. 79. st. 5. ZOA speaks of a 'fizička osoba osnivač'), and čl. 3. st. 4. orders all entered data to be kept permanently. The law delegates only 'sadržaj i način vođenja' and sets no retention period. Ustav čl. 37. allows processing of personal data only under conditions set by law, and GDPR Art. 5(1)(e) requires a storage period no longer than necessary. When the legislature wanted permanent storage in the sister register it said so in the law itself (Zakon o Registru osoba s invaliditetom, čl. 20. st. 1.). Deregistered providers, and founders who have long left, stay in the register forever.",
+   "defence": "Retention is part of 'način vođenja registra', a register of legal persons is a public record that needs its history, and the public view (čl. 7.) leaves out OIB and founder data.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
