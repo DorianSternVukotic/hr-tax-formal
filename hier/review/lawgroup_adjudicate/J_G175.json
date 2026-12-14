@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G175-05",
+  "bylaw": "2025/105/1482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/105/1482",
+   "title": "Mandatory printed, signed paper original by registered post on top of the AGRONET filing",
+   "id": "2025/105/1482#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 2., 5. i 6.; čl. 7. st. 4., 11.",
+   "bylaw_quote": "podnositelj Zahtjeva dužan je ispisati obrazac s AGRONET-a na kojem je označena potpora, isti ovjeriti potpisom za fizičke ili potpisom i pečatom za pravne osobe",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 71. st. 3. (NN 47/09, izmijenjen NN 110/21 čl. 8; od 1. 1. 2022.)",
+   "law_quote": "Podnesci se javnopravnom tijelu mogu predati u pisanom obliku neposredno, poslati poštom, dostaviti elektroničkim putem ili usmeno izjaviti na zapisnik.",
+   "explanation": "After filing on AGRONET, the applicant must also print the form, sign (and stamp) it and post it by registered mail or hand it in; a request not filed in this way is 'not eligible' (čl. 7. st. 4) and is dismissed by rješenje under ZUP čl. 41 (čl. 7. st. 11). ZUP, as amended from 1 Jan 2022, lets a party choose to file electronically (čl. 71. st. 3, and čl. 41. st. 1), and čl. 3. st. 1 ZUP allows departures from it only 'zakonom' and only where necessary. The ZoP itself accepts a purely electronic request through AGRONET with NIAS credentials (čl. 8.a. st. 9, NN 152/24 čl. 6), although that rule is written for Strateški plan interventions. A pravilnik cannot add a mandatory paper step that removes the statutory choice and makes a ground for dismissal; ZoP čl. 39. st. 5 gives the minister only the implementation of the Programme, and čl. 15. st. 2 only the delivery of decisions.",
+   "defence": "Čl. 39. st. 5 ('provedbu mjera') and čl. 140 cover the way requests are made; the signed paper is a security measure for a de minimis declaration, applied equally to all applicants; ZUP čl. 71. st. 3 is permissive ('mogu') and does not forbid a Programme from setting a specific form.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-06",
+  "bylaw": "2025/105/1482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/105/1482",
+   "title": "Contradictory declaration on linked enterprises makes the request invalid without any call to correct it",
+   "id": "2025/105/1482#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 6.",
+   "bylaw_quote": "neće se smatrati valjanima te neće biti uzeti u obzir pri administrativnoj kontroli i odobravanju potpore",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 73. st. 1. (NN 47/09)",
+   "law_quote": "službena osoba zaključkom će upozoriti na to stranku i odredit će rok u kojem je stranka dužna otkloniti nedostatak",
+   "explanation": "A request on which the applicant ticked both 'there are' and 'there are no' linked business entities, or more than one statement, is treated as void and ignored, with no call to correct the defect. ZUP čl. 73. st. 1 requires the official to warn the party by zaključak and set a time limit for removing a defect that prevents action on a submission (including an unclear one), and čl. 73. st. 2 provides a rješenje of dismissal if the defect is not removed; čl. 3. st. 1 ZUP allows departures only by law. The pravilnik's own čl. 8 provides a completion request for incomplete or unclear requests, so čl. 7. st. 6 also sits oddly inside the pravilnik. The result is loss of the aid by an applicant who made a clerical mistake and was never told of it.",
+   "defence": "A false or self-contradictory declaration on linked enterprises is a substantive eligibility fact, not a formal defect of the submission: without it the de minimis ceiling cannot be checked, so the Agency cannot act on the request. Čl. 8 allows the Agency to ask for 'dodatna obrazloženja', which can be used here.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-07",
+  "bylaw": "2025/105/1482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/105/1482",
+   "title": "Exclusion from the Programme and rejection of all linked entities' requests as a sanction for inaccurate information",
+   "id": "2025/105/1482#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 8.",
+   "bylaw_quote": "svi podneseni Zahtjevi povezanih subjekata podnositelja bit će odbijeni, a podnositelji isključeni iz ostvarivanja prava na potporu iz Programa",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 9. (NN 152/24 čl. 6) - the only exclusion rule in the Zakon",
+   "law_quote": "isključuju se iz mogućnosti dodjele potpore iz EPFRR-a i EFJP-a",
+   "explanation": "If the information on linked entities proves untrue or inaccurate, all requests of the linked entities are rejected and the applicants 'excluded from the right to aid under the Programme'. This is a penalty, and it also hits linked entities that made no false statement. I searched the whole ZoP for exclusion from aid: čl. 8.c st. 9 excludes only persons finally convicted of the named offences and only from EPFRR/EFJP support; čl. 141. st. 7 provides refusal of a request when a field control is obstructed; čl. 144 provides recovery. None gives the minister power to set exclusion as a sanction for inaccurate data in a state-aid programme; čl. 39. st. 3 says the Programme (a Vlada decision, not available in the cache) contains the 'uvjeti', so the rule may come from there. A sanction needs a basis in a law (Ustav čl. 16).",
+   "defence": "The Vlada Programme (ZoP čl. 39. st. 3 'uvjeti') may itself contain the exclusion, the pravilnik only implements it; and rejecting a request that is based on false information is the normal consequence of ineligibility under čl. 144. st. 2 ('netočnih podataka').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-10",
+  "bylaw": "2025/120/1711",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/120/1711",
+   "title": "Mandatory printed, signed paper original by registered post on top of the AGRONET filing",
+   "id": "2025/120/1711#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 2. i 4.; čl. 9. st. 1. i 8.",
+   "bylaw_quote": "podnositelj Zahtjeva dužan je ispisati Zahtjev s AGRONET-a, ovjeriti ga potpisom za fizičke ili potpisom i pečatom za pravne osobe te zajedno s Izjavom iz stavka 2. ovoga članka dostaviti u zatvorenoj omotnici",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 71. st. 3. (NN 47/09, izmijenjen NN 110/21 čl. 8; od 1. 1. 2022.)",
+   "law_quote": "Podnesci se javnopravnom tijelu mogu predati u pisanom obliku neposredno, poslati poštom, dostaviti elektroničkim putem ili usmeno izjaviti na zapisnik.",
+   "explanation": "The request is filled in on AGRONET, but it only counts if the applicant also prints it, signs (and stamps) it and sends it with the Izjava by registered mail or hands it in (čl. 7. st. 4); otherwise it is 'not eligible' (čl. 9. st. 1) and dismissed by rješenje under ZUP čl. 41 (čl. 9. st. 8). ZUP lets a party choose electronic filing (čl. 71. st. 3 as amended from 2022; čl. 41. st. 1), and čl. 3. st. 1 ZUP permits departures only by law. ZoP čl. 8.a. st. 9 (NN 152/24) shows that the legislator itself accepts a purely electronic request with NIAS credentials, in the context of the Strateški plan. ZoP čl. 39. st. 5 authorises only the 'provedba' of the Programme measures.",
+   "defence": "Čl. 39. st. 5 and čl. 15. st. 2 leave procedure to the pravilnik; the signed Izjava is a de minimis/ABER declaration that must bear a signature, and the ZUP rule is permissive.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-11",
+  "bylaw": "2025/120/1711",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/120/1711",
+   "title": "Contradictory declaration on linked enterprises makes the request invalid without any call to correct it",
+   "id": "2025/120/1711#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 5.",
+   "bylaw_quote": "neće se smatrati valjanima te neće biti uzeti u obzir pri administrativnoj kontroli i odobravanju potpore",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 73. st. 1. (NN 47/09)",
+   "law_quote": "službena osoba zaključkom će upozoriti na to stranku i odredit će rok u kojem je stranka dužna otkloniti nedostatak",
+   "explanation": "Same defect as in 2025/105/1482 čl. 7. st. 6. An Izjava in which the applicant ticks both 'ima' and 'nema' linked entities, or more than one option, makes the whole request void and ignored, whereas ZUP čl. 73. st. 1-2 requires a call to remove the defect with a time limit and a warning of the consequence, and a rješenje of dismissal if it is not removed. This pravilnik does have the completion rule in čl. 8 (eight days), so the Agency can invite correction, but čl. 9. st. 5 says the request is not valid at all and shall not be considered.",
+   "defence": "The declaration is a substantive eligibility fact needed for the ABER/de minimis checks; čl. 8 lets the Agency ask for explanations, so čl. 9. st. 5 can be read as applying only after the Agency has asked.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-12",
+  "bylaw": "2025/120/1711",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/120/1711",
+   "title": "Exclusion from the Programme and rejection of all linked entities' requests as a sanction for inaccurate information",
+   "id": "2025/120/1711#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 4.",
+   "bylaw_quote": "svi podneseni Zahtjevi povezanih subjekata podnositelja bit će odbijeni, a podnositelji isključeni iz ostvarivanja prava na potporu iz Programa",
+   "law_provision": "Zakon o poljoprivredi, čl. 8.c st. 9. (NN 152/24 čl. 6) - the only exclusion rule in the Zakon",
+   "law_quote": "isključuju se iz mogućnosti dodjele potpore iz EPFRR-a i EFJP-a",
+   "explanation": "Same rule as 2025/105/1482 čl. 7. st. 8. A false or inaccurate statement about linked entities leads to rejection of every linked entity's request and exclusion from the Programme, a penalty that reaches entities that made no statement. The ZoP's only exclusion (čl. 8.c st. 9) concerns final criminal convictions and EPFRR/EFJP aid; čl. 144. st. 2 gives recovery, and čl. 141. st. 7 refusal for obstructed controls. The Vlada Programme (čl. 39. st. 3) is not in the cache, and may contain the rule.",
+   "defence": "The Programme decision may contain the exclusion; and linked entities are one 'undertaking' for aid-ceiling purposes, so rejecting all their requests follows from the aid rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-14",
+  "bylaw": "2026/89/1124",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/89/1124",
+   "title": "Request for payment only on paper, by registered mail or in person, no electronic filing",
+   "id": "2026/89/1124#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12. st. 3.; čl. 14. st. 2. i 3.",
+   "bylaw_quote": "Zahtjev iz stavka 1. ovoga članka podnosi se u papirnatom obliku zajedno s propisanom pratećom dokumentacijom",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 71. st. 3. (NN 47/09, izmijenjen NN 110/21 čl. 8; od 1. 1. 2022.)",
+   "law_quote": "Podnesci se javnopravnom tijelu mogu predati u pisanom obliku neposredno, poslati poštom, dostaviti elektroničkim putem ili usmeno izjaviti na zapisnik.",
+   "explanation": "The request for payment (the step that decides the money) can only be lodged on paper, by registered post or personally at the Agency in Zagreb; a table is e-mailed in addition (čl. 12. st. 4). Requests not submitted in that way are 'not eligible' and late ones 'neće se razmatrati' (čl. 14. st. 2-3). ZUP, as amended from 1 Jan 2022, lets the party choose to file electronically (čl. 71. st. 3; čl. 41. st. 1), and čl. 3. st. 1 ZUP lets only a law depart from it. The legal basis cited, ZoP čl. 46.a st. 5, authorises the pravilnik to set only 'sadržaj, ciljeve, mjere, korisnike, razdoblje provedbe i potrebna financijska sredstva'. The beneficiaries (founders of schools, many of them local governments and budget users) use AGRONET, since the Agency's decisions are delivered there (ZoP čl. 15. st. 2).",
+   "defence": "ZoP čl. 15. st. 2 and 140-141 presuppose pravilnici regulating procedure; the documents (originals or copies of delivery notes, invoices, proofs of payment, a signed statement by the school head) are naturally paper, and ZUP čl. 71. st. 3 is permissive.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-00",
+  "bylaw": "2020/133/2542",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2020/133/2542",
+   "title": "Pomor pčela Međimurje 2020: one-off programme, spent",
+   "id": "2020/133/2542#1",
+   "category": "none",
+   "bylaw_provision": "cijeli pravilnik (čl. 1-9)",
+   "bylaw_quote": "Za potporu su prihvatljivi pčelari koji su upisani i ažurirani u Evidenciju za 2020. godinu",
+   "law_provision": "Zakon o poljoprivredi, čl. 39. st. 5.",
+   "law_quote": "Provedbu mjera iz Programa državnih potpora ministar propisuje pravilnikom.",
+   "explanation": "Lapsed: a one-off scheme for the 2020 bee-colony losses in Međimurje county. Eligibility is tied to a single inspection record (Zapisnik klasa 332-07/20-01/2168) and to the Evidencija for 2020 (čl. 5), the amount to a per-colony cap in kuna (čl. 4), and the Vlada programme is of 14 Oct 2020 (čl. 1); the Ministry's list and the Agency's payment decisions (čl. 6) were due in 2020/21. The text has no application window or end date, so the exact payment date cannot be proved from the text; the finding of lapse rests on the closed factual base and on later years having their own pravilnici (2022/92/1409, 2023/93/1416, 2025/137/2054, 2026/139/1730), none of which repeals it. I read all 9 articles. Nothing operative remains: no recovery, control or record-keeping clause (recovery would run under ZoP čl. 144-146 independently). Had it been live, čl. 7 (prigovor under 'čl. 15. st. 3' ZoP, 8 days) would be stale, because 2021/52/1054 čl. 6 replaced ZoP čl. 15 with the žalba regime; čl. 6(1) 'Odluka' of the Ministry would also have been worth a rješenje/ZUP check. Checked: basis čl. 39. st. 5 exists and covers programme implementation; preamble cites the Zakon as at NN 118/18, 42/20, correct for 2020.",
+   "defence": "The pravilnik has no express end date, so a late decision or recovery under it is conceivable.",
+   "confidence": "pitanje",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "G175-04",
+  "bylaw": "2021/10/200",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2021/10/200",
+   "title": "COVID-19 programme for primary producers 2021: application window and aid period ended",
+   "id": "2021/10/200#1",
+   "category": "none",
+   "bylaw_provision": "čl. 2. st. 3., čl. 8. st. 1., čl. 12.",
+   "bylaw_quote": "podnosi se od 10. veljače do 5. ožujka 2021. godine",
+   "law_provision": "Zakon o poljoprivredi, čl. 39. st. 5.",
+   "law_quote": "Provedbu mjera iz Programa državnih potpora ministar propisuje pravilnikom.",
+   "explanation": "Lapsed: the application window was 10 Feb - 5 Mar 2021 (čl. 8. st. 1) and aid could be granted at the latest until 30 June 2021 (čl. 2. st. 3, citing the COVID-19 Temporary Framework); the reference years are 2020 throughout (čl. 5, 6, 7). Amended once by 2021/19/434 (the annual-report year in čl. 8. st. 4 and the Izjava). I read all 14 articles. One provision stays operative in principle: čl. 12 (recovery of unjustified payments under ZoP čl. 144-146), which is a pure cross-reference and matches today's čl. 144-146; čl. 8. st. 3 (consent to controls) likewise survives for post-payment checks. Not reviewed further as the scheme is spent; the 'prigovor' regime in čl. 11 (ZoP čl. 15. st. 3 and 5 as of 2021) was replaced by žalba from 2021-05-15 (2021/52/1054 čl. 6), which matters only for decisions still pending.",
+   "defence": "Recovery under čl. 12 can still be ordered years after the payment, so the pravilnik is not wholly without effect.",
+   "confidence": "pitanje",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
