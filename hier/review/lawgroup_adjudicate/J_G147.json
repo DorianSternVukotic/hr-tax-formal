@@ -1,0 +1,382 @@
+[
+ {
+  "key": "G147-00",
+  "bylaw": "2020/138/2673",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/138/2673",
+   "title": "Labelling duty relaxed: packaging OR accompanying documents, law requires both",
+   "id": "2020/138/2673#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 1.",
+   "bylaw_quote": "obvezan je označiti vidnom oznakom na ambalaži ili na popratnoj dokumentaciji da je proizvod genetski modificiran",
+   "law_provision": "Zakon o GMO, čl. 59. st. 1. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "obvezan je označiti vidnom oznakom na ambalaži i na popratnoj dokumentaciji da je taj proizvod odobreni GMO",
+   "explanation": "The law makes the visible mark on the packaging AND on the accompanying documentation cumulative. The bylaw, issued under čl. 49. st. 6. (which authorises only 'uvjete' of monitoring, labelling and packaging), makes the two alternatives, so it lowers the statutory labelling duty and lets a user choose only documents. A pravilnik cannot relax a duty set by the law. The same alternative wording is repeated for food/feed in st. 2, where the regulations apply anyway.",
+   "defence": "Čl. 9. st. 2. and Reg. 1830/2003 govern food/feed and are directly applicable; 'ili' may be read as a drafting slip meaning 'and' read together with the law, so the law prevails in application.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-01",
+  "bylaw": "2020/138/2673",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/138/2673",
+   "title": "Packaging conditions authorised by law are not regulated at all",
+   "id": "2020/138/2673#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1.",
+   "bylaw_quote": "propisuju se uvjeti monitoringa, cilj koji se treba postići te opća načela koja treba pratiti u svrhu izrade plana monitoringa, označavanja i pakiranja",
+   "law_provision": "Zakon o GMO, čl. 49. st. 6. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Uvjete monitoringa, označavanja i pakiranja proizvoda pravilnikom propisuje čelnik tijela državne uprave nadležnog za poslove zdravstva",
+   "explanation": "Čl. 49. st. 6. obliges the health minister to prescribe conditions for monitoring, labelling AND packaging. I read the whole bylaw (11 articles): it contains monitoring rules (čl. 3-8) and one labelling article (čl. 9) but no condition on packaging (pakiranje) apart from the word 'ambalaža' in the labelling mark. The sister bylaw NN 44/2020 (906) čl. 13. repealed the former pravilnik NN 29/2013 which covered 'uvjeti označavanja i pakiranja', and čl. 11. of 906 only points to Reg. 1830/2003, so the packaging mandate is not carried out anywhere in the 2020 set. Effect: the delegated subject is left unregulated.",
+   "defence": "Packaging of GMOs is covered by Directive 2001/18 Art. 21 as transposed in the law itself (čl. 59, 64) and by the approval (čl. 54. st. 1: 'uvjete stavljanja na tržište, uključujući ... pakiranje'), so a gap-filling bylaw may not be needed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-05",
+  "bylaw": "2020/44/905",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/44/905",
+   "title": "Bylaw transposing Directive 2001/18 issued without recited consent of the minister for European affairs",
+   "id": "2020/44/905#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula, čl. 2.",
+   "bylaw_quote": "ministar zdravstva uz prethodnu suglasnost ministrice poljoprivrede, ministra zaštite okoliša i energetike i ministrice znanosti i obrazovanja donosi",
+   "law_provision": "ZSDU čl. 38. st. 3. (NN 66/2019, 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Čl. 2. states 'Ovim se Pravilnikom u zakonodavstvo Republike Hrvatske preuzima: Direktiva 2001/18/EZ'. ZSDU čl. 38. st. 3. then requires the prior consent of the minister for European affairs, whereas the preamble recites only the three consents of čl. 46. st. 6. of the GMO law and cites no ZSDU provision. The sibling bylaw NN 138/2020 (2673) shows the practice when the consent was obtained: it recites the minister for European affairs and ZSDU čl. 38. st. 3. I found no later act of ZSDU or of the GMO law changing čl. 38. st. 3. or dispensing with it.",
+   "defence": "The consent may have been given without being recited; a missing recital is not proof of a missing consent, and the formal defect is cured by the minister's publication.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-06",
+  "bylaw": "2020/44/905",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/44/905",
+   "title": "Authorisation of risk-assessment bodies without the three ministerial consents required by the law",
+   "id": "2020/44/905#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 17. st. 3.",
+   "bylaw_quote": "Ministarstvo zdravstva donosi rješenje o ovlaštenju iz članka 16. stavka 2. po pribavljenom mišljenju Stručnog povjerenstva",
+   "law_provision": "Zakon o GMO, čl. 46. st. 7. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Procjenu rizika izrađuju pravne osobe koje ovlasti čelnik tijela državne uprave nadležnog za poslove zdravstva uz prethodnu suglasnost čelnika tijela državne uprave nadležnih za poslove poljoprivrede, šumarstva, ribarstva i veterinarstva, zaštite okoliša i prirode te znanosti.",
+   "explanation": "The law makes each authorisation of a risk-assessment body conditional on the prior consent of the agriculture, environment and science ministers. The bylaw's authorisation procedure (čl. 16-17) provides only for an opinion of a three-member expert commission (one agriculture representative) and a decision of the health ministry; the consents are neither mentioned nor built into the procedure, and the 60-day decision period in st. 3 leaves no room for them. A pravilnik may not drop a statutory co-decision step.",
+   "defence": "The consent requirement flows directly from the law and applies without being repeated; the ministry may obtain the consents in practice before issuing the rješenje.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-07",
+  "bylaw": "2020/44/905",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/44/905",
+   "title": "Extra ground for revoking the authorisation: negative opinion of the Odbor on quality",
+   "id": "2020/44/905#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19. st. 2. al. 3.",
+   "bylaw_quote": "Odbor za procjenu učinaka uvođenja GMO-a u okoliš očituje se negativno o kvaliteti izrađenih procjena rizika te pravne osobe",
+   "law_provision": "Zakon o GMO, čl. 46. st. 6. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "metodologiju za izradu procjene i uvjete koje mora ispunjavati pravna osoba za izradu procjene rizika pravilnikom propisuje čelnik",
+   "explanation": "The law authorises the bylaw to prescribe content, methodology and the conditions a legal person must meet; it sets no grounds of revocation of an authorisation (contrast čl. 13. st. 4. for official laboratories, where the law lists them). The first two grounds of st. 2 (conditions no longer met, deficiencies not remedied) follow from the conditions. The third ground, a negative opinion of an advisory body on the quality of past assessments, is not a condition and ends the right to carry on the activity; the bylaw creates it without legal basis (Ustav čl. 16, 49). I searched the whole law ('ukin', 'oduzet') and found revocation grounds only in čl. 13. st. 4. (laboratories); ZUP čl. 130. st. 1. permits revoking a lawful decision that gave a right only where 'dopušteno zakonom' (or by reservation in the decision), not where a bylaw says so.",
+   "defence": "'Uvjeti koje mora ispunjavati' can be read as including continuing quality, and ZUP permits revocation where the law so provides; the authorisation also remains reviewable in an administrative dispute.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-08",
+  "bylaw": "2020/44/905",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/44/905",
+   "title": "Fee-like amount for 'pregled' to be fixed by a ministerial decision, costs and advance payment imposed by bylaw",
+   "id": "2020/44/905#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17. st. 7.",
+   "bylaw_quote": "Visinu troškova pregleda iz stavka 2. ovoga Pravilnika utvrdit će odlukom ministar zdravstva.",
+   "law_provision": "Zakon o GMO, čl. 12. st. 12. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Visinu troškova pregleda iz stavka 8. ovoga članka utvrdit će odlukom čelnik tijela državne uprave nadležnog za poslove zdravstva.",
+   "explanation": "The law gives the health minister power to fix the amount of inspection costs by decision only for the inspection of official and reference laboratories (čl. 12. st. 8 and 12); for risk-assessment bodies (čl. 46) no such power exists, yet čl. 17. st. 7. (with čl. 18, travel costs, per diems and payment slips) lets the minister fix by decision a charge for the premises inspection. A charge fixed by a ministerial decision is a public-law burden that the Ustav (čl. 16, 49) reserves to a law.",
+   "defence": "ZUP čl. 161. st. 2-3. puts the costs of a proceeding begun on request on the applicant and allows an advance deposit, so čl. 18 only restates ZUP; čl. 17. st. 7. may just fix the real cost of a commission visit.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-10",
+  "bylaw": "2020/44/906",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/44/906",
+   "title": "Bylaw transposing Directive 2001/18 issued without recited consent of the minister for European affairs",
+   "id": "2020/44/906#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula, čl. 2.",
+   "bylaw_quote": "ministar zdravstva uz prethodnu suglasnost ministra zaštite okoliša i energetike, donosi",
+   "law_provision": "ZSDU čl. 38. st. 3. (NN 66/2019, 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Čl. 2. says the bylaw transposes ('preuzimaju se') Directive 2001/18; the preamble recites only the consent required by čl. 49. st. 5. of the GMO law, not that of ZSDU čl. 38. st. 3. See NN 138/2020 (2673), which does recite it. The amendment NN 37/2022 (449) did not remedy it.",
+   "defence": "The consent may have been obtained without being recited.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-11",
+  "bylaw": "2020/44/906",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/44/906",
+   "title": "Amended čl. 8 replaces the law's confidentiality regime with an exhaustive list and a disclosure power",
+   "id": "2020/44/906#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 3. i 8. (u tekstu NN 37/2022, 449, čl. 3.)",
+   "bylaw_quote": "Nadležno tijelo na temelju povjerljivog obrazloženja može odobriti povjerljivo postupanje samo za slijedeće informacije",
+   "law_provision": "Zakon o GMO, čl. 48. st. 1.-2. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Podnositelj može u prijavi označiti podatke koji su poslovna tajna ili koji su zaštićeni na temelju posebnog propisa.",
+   "explanation": "Čl. 48. st. 1. lets the applicant mark any trade secret or data protected by a special regulation, and only st. 3 lists what may never be secret. The amended bylaw reverses the logic: confidentiality may be granted 'samo' for three categories (Reg. 178/2002 čl. 39. st. 2. a-c, DNA sequences other than detection sequences, breeding patterns), and st. 8 lets the authority publish confidential information in urgent or crisis situations, a power the law does not contain (čl. 48. st. 4, čl. 54. st. 2). The bylaw thus narrows a right the law gives and creates a disclosure power. The amendment tracks Reg. (EU) 2019/1381 (amending Directive 2001/18 Art. 25), but the law itself was never amended to match.",
+   "defence": "Directive 2001/18 as amended by Reg. 2019/1381 requires the narrower regime and the law's 'posebni propis' wording lets the bylaw bring in Reg. 178/2002; EU law then requires the rule. (I did not check the text of Art. 25 as amended: EU law not relied on.)",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-14",
+  "bylaw": "2020/50/1024",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1024",
+   "title": "Applicant must be a legal person; the law admits natural persons",
+   "id": "2020/50/1024#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 9.",
+   "bylaw_quote": "Prijava iz stavka 1. ovoga članka podnosi se Ministarstvu, a podnositelj prijave mora biti pravna osoba.",
+   "law_provision": "Zakon o GMO, čl. 3. st. 1. t. 24. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "podnositelj prijave za uporabu, uvođenje u okoliš i stavljanje na tržište GMO-a je fizička ili pravna osoba koja",
+   "explanation": "The law defines the applicant for deliberate release as a natural or legal person (čl. 3. st. 1. t. 24, čl. 31. st. 1. and čl. 34 speak of 'podnositelj prijave' without limit). The bylaw, authorised by čl. 34. st. 5. only to prescribe the detailed content and the manner of submission, excludes natural persons (sole traders, farmers, researchers) from applying. This is a substantive condition that removes a statutory right and conflicts directly with the definition; the sister bylaw NN 44/2020 (906) čl. 4. st. 1. says 'pravna ili fizička osoba'. I searched the whole law for any text restricting applicants for deliberate release to legal persons and found none.",
+   "defence": "Čl. 33. st. 1. requires a risk assessment by an authorised legal person, which a ministry may regard as natural for an organised applicant; the content/manner delegation includes 'who files'.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-15",
+  "bylaw": "2020/50/1024",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1024",
+   "title": "Bylaw transposing Directive 2001/18 issued without recited consent of the minister for European affairs",
+   "id": "2020/50/1024#2",
+   "category": "procedure",
+   "bylaw_provision": "preambula, čl. 2.",
+   "bylaw_quote": "ministar zaštite okoliša i energetike uz suglasnost ministrice nadležne za poljoprivredu, šumarstvo, veterinarstvo i ribarstvo te ministra nadležnog za zdravstvo, donosi",
+   "law_provision": "ZSDU čl. 38. st. 3. (NN 66/2019, 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Čl. 2. says the bylaw transposes ('prenose se') Directive 2001/18; the preamble recites the consents of čl. 34. st. 5. of the GMO law only and no ZSDU provision. ZSDU čl. 38. st. 3. adds the consent of the minister for European affairs (NN 138/2020, 2673, recites it).",
+   "defence": "The consent may have been obtained but not recited.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-18",
+  "bylaw": "2020/50/1025",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1025",
+   "title": "Bylaw transposing Directive 2001/18 issued without recited consent of the minister for European affairs",
+   "id": "2020/50/1025#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula, čl. 2.",
+   "bylaw_quote": "ministar zaštite okoliša i energetike uz suglasnost ministrice nadležne za poljoprivredu, šumarstvo, veterinarstvo i ribarstvo, ministra nadležnog za zdravstvo te ministrice nadležne za znanost i obrazovanje, donosi",
+   "law_provision": "ZSDU čl. 38. st. 3. (NN 66/2019, 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Čl. 2. says the bylaw transposes ('prenose se') Directive 2001/18; the preamble recites only the three consents of čl. 33. st. 4. of the GMO law. ZSDU čl. 38. st. 3. adds the minister for European affairs (compare NN 138/2020, 2673).",
+   "defence": "The consent may have been obtained without being recited.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-19",
+  "bylaw": "2020/50/1025",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1025",
+   "title": "Authorisation withdrawn on a negative opinion of the Odbor, a ground the law does not provide",
+   "id": "2020/50/1025#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. al. 2.",
+   "bylaw_quote": "Odbor za procjenu učinaka uvođenja GMO-a u okoliš očituje negativno o kvaliteti izrađenih Procjena rizika dotične pravne osobe",
+   "law_provision": "Zakon o GMO, čl. 33. st. 5. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Procjenu rizika izrađuju pravne osobe koje ovlasti čelnik tijela državne uprave nadležnog za poslove zaštite okoliša i prirode.",
+   "explanation": "Čl. 33. st. 4. authorises the bylaw to set content, methodology and 'uvjete koje mora ispunjavati pravna osoba'; čl. 33. st. 5. only says who authorises. Withdrawal for a negative opinion on the quality of past assessments is not a condition and ends the right to operate; no article of the law (searched in full: 'ukin', 'oduzet') provides it, and ZUP čl. 130. st. 1. permits revoking a lawful decision that gave a right only where the law allows it. The first ground (conditions no longer met after inspection) is within the delegation. Same defect as NN 44/2020 (905) čl. 19. st. 2. al. 3.",
+   "defence": "Continuing quality can be read as a condition ('uvjeti') and ZUP allows revocation where required by public interest; the decision is reviewable in an administrative dispute.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-20",
+  "bylaw": "2020/50/1025",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1025",
+   "title": "Public tender for selecting authorised legal persons, contradicting the application model and the law",
+   "id": "2020/50/1025#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13.",
+   "bylaw_quote": "Ministarstvo će raspisati javni natječaj za odabir pravnih osoba iz članka 6. stavka 1. ovoga Pravilnika",
+   "law_provision": "Zakon o GMO, čl. 33. st. 5. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Procjenu rizika izrađuju pravne osobe koje ovlasti čelnik tijela državne uprave nadležnog za poslove zaštite okoliša i prirode.",
+   "explanation": "Čl. 7-8 give every legal person that meets the conditions a right to apply for an authorisation by 'zahtjev' decided by rješenje, which fits the law (authorisation of persons who meet conditions). Čl. 13 then provides that the ministry will select ('odabir') the legal persons by public tender within six months. A selection tender implies a numerus clausus or ranking not provided by the law and conflicts with čl. 7-8 and 6. st. 2. (conditions alone). It limits free entry to the activity (Ustav čl. 49).",
+   "defence": "'Odabir' may only mean a one-off call to applicants to start the register after entry into force, with every qualified applicant being authorised.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-22",
+  "bylaw": "2020/81/1520",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/81/1520",
+   "title": "Seat in Croatia required of every applicant laboratory; the law lets laboratories in other Member States and EEA states be designated",
+   "id": "2020/81/1520#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. t. 1. i čl. 14. t. 1.",
+   "bylaw_quote": "ima sjedište na području Republike Hrvatske",
+   "law_provision": "Zakon o GMO, čl. 11. st. 5. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "može kao službeni laboratorij odrediti laboratorij koji se nalazi u drugoj državi članici ili trećoj zemlji koja je ugovorna stranka Sporazuma o Europskom gospodarskom prostoru",
+   "explanation": "The law (čl. 11. st. 5. and čl. 13. st. 2: results from other Member States' laboratories are equally valid) opens official-laboratory status to laboratories located in another Member State or EEA state if the conditions of čl. 11. st. 3-4 are met. The bylaw, which only has the task of setting 'detaljnije uvjete' (čl. 11. st. 7), adds the condition of a seat in Croatia both for official laboratories (čl. 9) and national reference laboratories (čl. 14), and čl. 8-9 provide no route for a foreign laboratory. This excludes providers established elsewhere in the EU/EEA, contrary to the law and to the freedom to provide services (Art. 56 TFEU; I did not check Reg. 2017/625 on designation).",
+   "defence": "Čl. 11. st. 5. is a separate ex officio designation power and does not create a right to apply; čl. 12. st. 1. speaks of a laboratory that files a request with the health ministry, and a Croatian seat is practical for 'official controls'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-23",
+  "bylaw": "2020/81/1520",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/81/1520",
+   "title": "Proof of financial standing required, with exemption for state-budget users",
+   "id": "2020/81/1520#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. t. 7.",
+   "bylaw_quote": "mora imati dokaz o financijskom bonitetu, osim za korisnike državnog proračuna",
+   "law_provision": "Zakon o GMO, čl. 11. st. 3. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Službeni laboratoriji za GMO i nacionalni referentni laboratoriji za GMO iz stavaka 1. i 2. ovoga članka moraju zadovoljiti i sljedeće uvjete",
+   "explanation": "Čl. 11. st. 3-4 list the conditions (accreditation to ISO 17025, premises, staff, equipment, administrative infrastructure, data capacity, communication) and čl. 12. st. 2. lists the evidence for the application (identity data and proof of the conditions of čl. 11. st. 3-4). Čl. 11. st. 7. authorises 'detaljnije uvjete', i.e. detailing, not new conditions. A financial-standing condition appears nowhere in the law (I searched the whole law for 'bonitet', 'financijsk' and 'solventn': no hits), limits the right to apply for official laboratory status and treats private laboratories worse than state-budget users (Ustav čl. 14, 49).",
+   "defence": "Financial standing can be seen as part of 'odgovarajuća upravna infrastruktura' and the exemption of budget users is reasonable since they cannot become insolvent.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-24",
+  "bylaw": "2020/81/1520",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/81/1520",
+   "title": "Four years' prior authorisation as official laboratory required for national reference laboratories",
+   "id": "2020/81/1520#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14. t. 2.",
+   "bylaw_quote": "mora biti ovlašten službenim laboratorijem za GMO u trajanju od najmanje četiri godine i ispunjavati uvjete iz članka 9. ovog Pravilnika",
+   "law_provision": "Zakon o GMO, čl. 14. st. 1. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Nacionalne referentne laboratorije za GMO ovlašćuje tijelo državne uprave nadležno za poslove zdravstva ako ispunjavaju sljedeće uvjete",
+   "explanation": "Čl. 14. st. 1. gives the conditions for national reference laboratories (impartiality and the points a-e) and does not require previous service as an official laboratory. Čl. 14. t. 2. of the bylaw makes four years of previous official-laboratory authorisation a condition (the length of one full authorisation under čl. 12. st. 11). Since the 2020 bylaw only created the new authorisations (and čl. 17 ended the old ones), no laboratory can qualify before 2024: a condition that closes access to the activity for years without a basis in the law. The bylaw also adds a seat condition, a confidentiality statement and a closed-system decision (t. 7), none in čl. 14.",
+   "defence": "Experience as an official laboratory is a reasonable guarantee of competence within 'detaljnije uvjete'; the old authorisation under NN 2/15 counted before.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-25",
+  "bylaw": "2020/81/1520",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/81/1520",
+   "title": "Bylaw implementing Regulation (EU) 2017/625 and Reg. 1981/2006 issued without any ministerial consent",
+   "id": "2020/81/1520#4",
+   "category": "procedure",
+   "bylaw_provision": "preambula, čl. 2., čl. 1.",
+   "bylaw_quote": "Ovim Pravilnikom osigurava se provedba sljedećih akata Europske unije:",
+   "law_provision": "ZSDU čl. 38. st. 3. (NN 66/2019, 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Čl. 2. states that the bylaw ensures the implementation of Reg. (EU) 2017/625 and Reg. (EZ) 1981/2006, both binding EU acts; the preamble recites no consent at all. ZSDU čl. 38. st. 3. requires the consent of the minister for European affairs; moreover čl. 1. covers reproductive material of agricultural plants and forestry seed and planting material, i.e. parts of the administrative area of the agriculture ministry (čl. 38. st. 2.), whose consent is also not recited.",
+   "defence": "The law itself (čl. 11. st. 7.) names only the health minister as issuer and no consent; the consents might have been obtained informally.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-26",
+  "bylaw": "2020/81/1520",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/81/1520",
+   "title": "Automatic revocation upon loss of accreditation without the law's corrective-measures step",
+   "id": "2020/81/1520#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12. st. 3.",
+   "bylaw_quote": "Ako ovlašteni službeni laboratorij za GMO izgubi status akreditiranog laboratorija temeljem odluke Hrvatske agencije za akreditaciju, nadležno Ministarstvo će rješenjem ukinuti ovlaštenje",
+   "law_provision": "Zakon o GMO, čl. 13. st. 4. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "ukinut će rješenje o ovlaštenju iz članka 12. stavka 9. ovoga Zakona ako službeni laboratorij za GMO ne poduzme odgovarajuće i pravodobne korektivne mjere nakon što se iz rezultata revizije",
+   "explanation": "The law allows revocation only after an audit showed non-compliance and the laboratory failed to take timely corrective measures. The bylaw obliges the ministry to revoke straight on the loss of accreditation, without audit or corrective period, so it removes a procedural protection and creates a ground of revocation different from the law's.",
+   "defence": "Accreditation is itself a statutory condition (čl. 11. st. 3), and a laboratory without it no longer meets the conditions; the accreditation body's suspension procedure already includes corrective measures.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G147-27",
+  "bylaw": "2020/81/1520",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/81/1520",
+   "title": "Old authorisations cut to 30 days after entry into force of the bylaw",
+   "id": "2020/81/1520#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17.",
+   "bylaw_quote": "vrijede do 30 dana od dana stupanja na snagu ovoga Pravilnika",
+   "law_provision": "Zakon o GMO, čl. 12. st. 11. (NN 126/2019, 2019/126/2524)",
+   "law_quote": "Ovlaštenje iz stavka 9. ovoga članka daje se na rok od četiri godine.",
+   "explanation": "Authorisations issued by rješenje under the earlier pravilnik NN 2/15 are shortened by the bylaw to 30 days from its entry into force, whereas the law neither provides for such termination (its transitional rules, čl. 86-88, say nothing on laboratory authorisations) nor lets a pravilnik end individual administrative acts. A new authorisation may take 60 days (čl. 12. st. 9.) after an on-site inspection, so laboratories can be without authorisation. This ends rights granted by decision without legal basis (ZUP čl. 130. st. 1. allows revocation of such a decision only where the law permits).",
+   "defence": "The old basis (NN 2/15, issued under the repealed 2005 law) lapsed with the repeal of the old law, so the bylaw only fixes a grace period.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
