@@ -1,0 +1,322 @@
+[
+ {
+  "key": "G177-00",
+  "bylaw": "2018/17/360",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/17/360",
+   "title": "Pravilnik o malom obalnom ribolovu",
+   "id": "2018/17/360#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 3-5 (and čl. 1 al. 3)",
+   "bylaw_quote": "Upražnjena mjesta raspoređuju se po županijama u omjeru koji odgovara zastupljenosti broja podnositelja iz pojedine županije",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 23 st. 8 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Način vođenja i sadržaj Registra povlastica za mali obalni ribolov, kao i dinamiku njegova ažuriranja propisuje ministar pravilnikom.",
+   "explanation": "The preamble rests on čl. 22 st. 7 (purpose, type, quantity and marking of gear) and čl. 23 st. 8 (register content and update frequency). Čl. 8 st. 3-5 of the Pravilnik nevertheless sets a standing allocation rule for who obtains a povlastica when a place falls vacant: proportional allocation to counties, precedence by points, then residence on islands of group I, II or the coast, then age (older person first). I searched the whole Zakon for 'rang', 'županij', 'prebivalište' and 'otok': the Zakon fixes only the ceiling of 3500 (čl. 23 st. 3), the categories of holders (čl. 23 st. 1) and the definition of the rang-lista (čl. 3 t. 17); it delegates no 'postupak revizije' or ranking criteria. These criteria decide access to a trade-like right (Ustav čl. 16: limits of rights only by law; čl. 49 equal legal position of entrepreneurs), so they should come from the Zakon or an express delegation.",
+   "defence": "Čl. 23 st. 1 t. 1 ties new povlastice to 'ranijih propisa i rang liste' and čl. 23 st. 6 has the Ministry publish the rang-lista, so the Ministry must have some rule for refilling vacancies; the county/island/age rules simply continue the earlier pravilnik regime and čl. 7 st. 2 Pravilnika refers to criteria that applied before. The Zakon is silent, so a gap-filling implementing rule is arguably within the general power to implement.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-01",
+  "bylaw": "2018/17/360",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/17/360",
+   "title": "Pravilnik o malom obalnom ribolovu",
+   "id": "2018/17/360#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 st. 1, 3, 4 (vessel replacement; entry of a new engine or GT)",
+   "bylaw_quote": "Zamjena plovila na koje je izdana povlastica dozvoljena je isključivo ako je novo plovilo istog vlasnika iste ili manje bruto tonaže u GT i iste ili manje snage porivnog stroja u kW.",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 24 st. 3 al. 1 (NN 62/17, 2017/62/1429)",
+   "law_quote": "ako se na plovilu upisanom u povlastici poveća snaga pogonskog stroja ili veličina plovila izražena u GT",
+   "explanation": "Čl. 22 st. 7 and čl. 23 st. 8 give no power to set conditions for replacing the vessel or engine of a povlastica; čl. 23 st. 2 only says the povlastica is non-transferable. The Zakon itself regulates an increase of engine power or GT: the povlastica is then stored (pohranjena) for up to two years and can be taken back if the power or GT returns to or below the original (čl. 24 st. 3-5). The Pravilnik instead flatly prohibits entry of a larger vessel or stronger engine ('isključivo ako') and forces cancellation and re-issue of the povlastica (čl. 12 st. 2). That is a limit on the holder's right that the Zakon neither sets nor delegates, and it is a different regime from the Zakon's pohrana mechanism.",
+   "defence": "The restriction keeps capacity at or below the registered level, which is consistent with the Zakon's capacity logic (čl. 24 st. 3 shows the legislature does not want growth) and with fleet-capacity ceilings of the CFP. Replacement is voluntary and the Pravilnik may be read as a condition of the 'način izdavanja' of a new povlastica.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-02",
+  "bylaw": "2018/17/360",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/17/360",
+   "title": "Pravilnik o malom obalnom ribolovu",
+   "id": "2018/17/360#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 1 t. 5 and st. 2 (trapula for 'veliki crv'; gastropods)",
+   "bylaw_quote": "Naprava (trapula) za lov velikog crva ukupno do dva (2) komada.",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 22 st. 6 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Mali obalni ribolov može se obavljati: jednostrukim mrežama stajaćicama, vršama za lov ribe, ostima sa i bez upotrebe osvjetljenja, stajaćim parangalima i drugim udičarskim alatima te sakupljanjem školjkaša, bez uporabe ronilačkih aparata.",
+   "explanation": "Čl. 22 st. 6 lists the gear and activities allowed in small-scale coastal fishing, and čl. 25 st. 1 allows only gear 'propisani ovim Zakonom'. Using a gear outside čl. 22 st. 6 is a misdemeanour (čl. 85, point on 'obavlja mali obalni ribolov protivno članku 22. stavku 6.'). The Pravilnik adds a 'naprava (trapula) za lov velikog crva', which is neither a net, trap, fish-spear, longline nor a hook gear, and in čl. 4 st. 2 extends hand collection from shellfish (školjkaši) to snails ('puževa (gastropoda)'). Čl. 22 st. 7 lets the minister fix 'namjenu, vrstu i količinu' of gear, but only within the categories of st. 6; it cannot add a category and so widen an exemption from the general ban.",
+   "defence": "A trapula may be a baited lure device that counts as 'drugi udičarski alat', and gastropods are shellfish in everyday and in food-law usage ('školjkaši' loosely); st. 7 expressly gives the minister the power to define the type of gear.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-05",
+  "bylaw": "2018/30/613",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/30/613",
+   "title": "Pravilnik o obavljanju gospodarskog ribolova na moru obalnim mrežama potegačama",
+   "id": "2018/30/613#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 1-2, 10, čl. 12.b (as added by NN 100/21)",
+   "bylaw_quote": "novo Odobrenje koje vrijedi za razdoblje od dana izdavanja do 26. listopada 2023. godine",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 26 st. 2 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Odobrenje na zahtjev izdaje ministarstvo.",
+   "explanation": "Fishing with coastal beach seines needs a valid Odobrenje (čl. 9 st. 1; also čl. 15 st. 2 of the Zakon). All Odobrenja issued under the Pravilnik expired on 26 October 2023 (čl. 12.b), and the Pravilnik offers no route to a new one: applications were due 'najkasnije do 15. travnja 2018.' (čl. 9 st. 2), by 15 June 2019 for oližnica (čl. 9 st. 10), and renewal under čl. 12.a/12.b was open only to former holders from 1 October 2021. I searched data/nn_index.jsonl for any later amendment or replacement (last amending act 2022/55/738; 2023/110/1580 repeals only the 2015 static-gear pravilnik) and found none in the cache (NN 140-142/2026 not available). Since čl. 26 st. 2 of the Zakon says the Odobrenje is issued 'na zahtjev' and čl. 26 st. 11 only lets the minister set criteria, conditions and duration, a closed application window with no re-opening means a lawful activity is in practice unavailable to new or returning applicants without a legal basis for the exclusion.",
+   "defence": "Odobrenja are by law time-limited (čl. 26 st. 7), the number of vessels is capped by a management plan (čl. 12 st. 1 Pravilnika), and the Ministry may be waiting for a new plan or have a policy moratorium (the 2021 plan decision and the 2021-2023 ban on big-eye nets point that way); the lapse may be an intended closed-fishery measure, not a defect.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-07",
+  "bylaw": "2019/113/2276",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/113/2276",
+   "title": "Pravilnik o sadržaju i obliku prodajnog lista i sadržaju registra prvih kupaca",
+   "id": "2019/113/2276#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 st. 3 (caps on sale from the vessel; 800 EUR since 1.1.2024 by NN 148/23)",
+   "bylaw_quote": "Ukupna količina prodanih proizvoda ribarstva s ribarskog plovila iz stavka 1. ovog članka može iznositi do najviše 5,00 kilograma po krajnjem potrošaču",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 43 st. 11 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Prodaja s plovila krajnjim potrošačima ne smatra se prvom prodajom.",
+   "explanation": "Čl. 43 st. 11 of the Zakon states without any limit that sale from the vessel to final consumers is not a first sale. Čl. 43 st. 12 authorises the minister to prescribe only 'uvjete, način i rokove dostave podataka o izvršenoj prodaji ... krajnjim potrošačima s plovila', i.e. how the data are reported, not how much may be sold. The Pravilnik instead caps such sale at 5 kg per consumer and (now) 800 EUR per day per povlastica and makes it conditional on prior electronic catch reporting (st. 4); beyond the caps the sale is implicitly a first sale needing a registered first buyer. Where the legislature wanted a 5 kg cap it wrote it (čl. 22 st. 3 for small-scale fishing). A quantitative limit on selling one's own catch restricts economic freedom (Ustav čl. 16, 49) without a basis in the Zakon, and it narrows the Zakon's own definition of what is not a first sale.",
+   "defence": "Čl. 43 st. 12 gives the minister power over the 'postupak prve prodaje'; defining the boundary between direct sales and first sales is part of that procedure, and the caps may implement an EU derogation in Reg. 1224/2009 for small direct sales (not verified here; no EU text in the cache).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-08",
+  "bylaw": "2019/113/2276",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/113/2276",
+   "title": "Pravilnik o sadržaju i obliku prodajnog lista i sadržaju registra prvih kupaca",
+   "id": "2019/113/2276#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 2 (as replaced by NN 120/25, in force since 2025)",
+   "bylaw_quote": "U slučaju prve prodaje plavoperajne tune i igluna registrirani prvi kupci mogu biti subjekti u poslovanju s hranom koji su korisnici odobrenih objekta odobreni za djelatnosti iz odjeljka VIII. u Upisniku odobrenih objekata ministarstava, subjekti u poslovanju s hranom – ribarnice",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 43 st. 4 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Ovlaštenici povlastice za obavljanje gospodarskog ribolova mogu se registrirati kao prvi kupci samo za prvu prodaju vlastitog ulova",
+   "explanation": "Čl. 43 st. 2 and 4 of the Zakon let holders of a povlastica register as first buyers for their own catch destined for final consumers, with no exception for species. The Pravilnik now lists the permitted first buyers of bluefin tuna and swordfish as approved establishments, fish shops (ribarnice) and caterers only, leaving out povlastica holders (and the earlier text, čl. 8 st. 2 original, allowed only approved establishments). Čl. 43 st. 12 delegates the 'postupak prve prodaje', not a species-specific restriction of who may register. A holder who lands tuna and swordfish cannot now sell his own catch as a registered first buyer.",
+   "defence": "Tuna and swordfish are under special EU/ICCAT traceability regimes (čl. 8 st. 1 refers to them) and the 'postupak prve prodaje' can legitimately route them through approved establishments; the holder can still sell through such a buyer. The EU rules were not verified.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-09",
+  "bylaw": "2019/113/2276",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/113/2276",
+   "title": "Pravilnik o sadržaju i obliku prodajnog lista i sadržaju registra prvih kupaca",
+   "id": "2019/113/2276#3",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 st. 1 al. 2 and čl. 6 st. 3 (no deadline for submitting the prodajni list and potvrda o preuzimanju)",
+   "bylaw_quote": "Nakon zabilježenog vremena vaganja elektronički se evidentira da je započeo teći rok za dostavu prodajnog lista ili potvrde o preuzimanju.",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 43 st. 12 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Postupak prve prodaje, sadržaj, oblik, način i rokove dostave prodajnog lista i potvrde o preuzimanju",
+   "explanation": "Čl. 43 st. 12 obliges the minister to prescribe the deadlines for delivering the prodajni list and the potvrda o preuzimanju, and čl. 85 of the Zakon fines failure to deliver the potvrda 'u propisanom roku' (protivno čl. 43 st. 5). The Pravilnik announces 'rokovi dostave' in čl. 1 and refers to a running 'rok' in čl. 6 st. 3 but never states it: I read all articles of the base text and of the five amending acts and found a time limit only for change notifications (čl. 5 st. 1, 30 days) and, for vessel sales, a reference to another pravilnik (čl. 12 st. 5 as amended in 2023). A misdemeanour for missing a 'propisani rok' cannot be applied when no rule fixes it.",
+   "defence": "Deadlines may be set directly by Reg. 1224/2009 (sales notes) and in the instructions on the PGR; the Pravilnik can leave them to those sources. Not verified against the EU text.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-10",
+  "bylaw": "2019/113/2276",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/113/2276",
+   "title": "Pravilnik o sadržaju i obliku prodajnog lista i sadržaju registra prvih kupaca",
+   "id": "2019/113/2276#4",
+   "category": "web_only",
+   "bylaw_provision": "čl. 3 st. 12, čl. 9 st. 6, čl. 10 st. 6, čl. 11 st. 11 and čl. 11 st. 10 (as replaced by NN 85/25)",
+   "bylaw_quote": "Postupak ispunjavanja i opis podataka potrebnih za ispunjavanje i dostavu prodajnog lista nalaze se u uputama na PGR-u.",
+   "law_provision": "Ustav Republike Hrvatske, čl. 90 st. 2 (NN 85/10, 2010/85/2422)",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "The procedure for filling in and delivering the prodajni list, the potvrda o preuzimanju, the registration request and the potvrde o ulovu is left to 'upute na PGR-u', i.e. instructions on the Ministry's portal, which are not published in Narodne novine. Since NN 85/25 the forms of the potvrde o ulovu (čl. 11 st. 10) and the annexes with the forms of prodajni list and potvrda o preuzimanju were deleted and moved to the Ministry's website. Čl. 43 st. 12 of the Zakon requires the minister to prescribe 'postupak', 'sadržaj, oblik, način' by pravilnik; binding duties (duty to file, content of data) that depend on unpublished web instructions are not published in the official gazette before taking effect.",
+   "defence": "The data fields are listed in the Pravilnik itself (čl. 9 st. 2, čl. 10 st. 4); the instructions are only technical user guidance for a software portal, and the catch-certificate forms are fixed by EU Reg. 1010/2009.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-12",
+  "bylaw": "2022/115/1767",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/115/1767",
+   "title": "Pravilnik o priznavanju ribarskih zadruga",
+   "id": "2022/115/1767#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 1 t. 1-4 (conditions of recognition); čl. 1 st. 1",
+   "bylaw_quote": "da ima najmanje 7 članova koji su ovlaštenici povlastice za obavljanje gospodarskog ribolova na moru ili povlastice za obavljanje gospodarskog ribolova na slatkim vodama ili najmanje 3 člana koji su nositelji dozvole za akvakulturu",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 56a st. 4 (NN 14/19, 2019/14/282)",
+   "law_quote": "Oblik i sadržaj obrazaca za priznavanje i djelovanje ribarskih zadruga pravilnikom propisuje ministar.",
+   "explanation": "Čl. 56a st. 4 delegates only the form and content of the forms for recognition and operation. Čl. 1 st. 1 of the Pravilnik states that this is exactly what it regulates, yet čl. 3-9 set substantive conditions for recognition and for keeping it: a minimum of 7 holders of a povlastica (or 3 aquaculture-permit holders), exclusive membership of one fishing cooperative, registration as a first buyer, plus duties to notify changes within 30 days (čl. 4 st. 3), documents to attach and a power of cancellation. Čl. 56a st. 2 refers to 'uvjetima propisanima za priznavanje', but the Zakon sets no such conditions: I read čl. 10 st. 1, čl. 56 and čl. 56a of the Zakon and čl. 59 of the Zakon o zadrugama (a definition only). Conditions for acquiring a status that gives access to the fisheries-organisation framework and ministerial recognition limit the freedom to organise economically (Ustav čl. 16, 49) and need a law or an express delegation.",
+   "defence": "Čl. 56a st. 2 presupposes recognition conditions 'propisana' somewhere below the Zakon, and the recognised status is a voluntary Ministry-granted label, not a licence needed to operate; the minister's power over the 'priznavanje' implies the power to define the content of the criteria, as in the earlier Pravilnik NN 48/10.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-13",
+  "bylaw": "2022/115/1767",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/115/1767",
+   "title": "Pravilnik o priznavanju ribarskih zadruga",
+   "id": "2022/115/1767#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 2-3 (re-application duty; cancellation of existing recognition)",
+   "bylaw_quote": "Ako već priznata ribarska zadruga ne dostavi Zahtjev za priznavanje ili se utvrdi da ne udovoljava uvjetima priznavanja sukladno ovom Pravilniku, Ministarstvo će ukinuti postojeće rješenje o priznavanju.",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 56a st. 2 (NN 14/19, 2019/14/282)",
+   "law_quote": "Ministarstvo donosi rješenje kojim ukida rješenje iz stavka 1. ovoga članka ako ribarska zadruga više ne udovoljava uvjetima propisanima za priznavanje.",
+   "explanation": "Čl. 56a st. 2 allows cancellation of a recognition only if the cooperative 'više ne udovoljava uvjetima propisanima za priznavanje'. Čl. 9 st. 2-3 of the Pravilnik obliges every cooperative recognised under the 2010 pravilnik to apply again within 6 months and orders the Ministry to cancel the existing recognition if it does not apply, or if it fails the new conditions of the Pravilnik. Failure to file within a period is a ground for loss of an acquired status that the Zakon does not provide, and the new conditions (čl. 3) are applied to cooperatives already recognised, removing a right by a bylaw (Ustav čl. 16).",
+   "defence": "The Pravilnik replaces the 2010 pravilnik, a transitional re-filing duty is a normal tool to update a register, and 'ne dostavi' can be read as a case where the Ministry can no longer verify the conditions.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-14",
+  "bylaw": "2022/115/1767",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/115/1767",
+   "title": "Pravilnik o priznavanju ribarskih zadruga",
+   "id": "2022/115/1767#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 al. 2-3 (grounds for withdrawal)",
+   "bylaw_quote": "dostavlja netočne podatke u svezi svoga rada i djelovanja,",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 56a st. 2 (NN 14/19, 2019/14/282)",
+   "law_quote": "ako ribarska zadruga više ne udovoljava uvjetima propisanima za priznavanje",
+   "explanation": "The Pravilnik adds two grounds for ending a recognition: submitting incorrect data about the cooperative's work, and recognition obtained by fraud. The Zakon provides a single ground (the cooperative no longer meets the conditions). Annulment of an unlawful decision is a matter for the general administrative procedure rules, but a ground based on 'netočni podaci' about operation, however minor, is a sanction on the status that no law provides.",
+   "defence": "Fraudulent recognition is an unlawful decision that general administrative law lets the authority annul; and inaccurate data show that the conditions are not met.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-15",
+  "bylaw": "2022/115/1767",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/115/1767",
+   "title": "Pravilnik o priznavanju ribarskih zadruga",
+   "id": "2022/115/1767#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 1 t. 2-3",
+   "bylaw_quote": "da su članovi ribarske zadruge članovi isključivo jedne ribarske zadruge,",
+   "law_provision": "Zakon o zadrugama, čl. 2 st. 2 al. 1 (NN 34/11, 2011/34/764)",
+   "law_quote": "članstvo u zadruzi je dragovoljno i otvoreno prema svim osobama koje koriste njezine proizvode, usluge i koje su spremne prihvatiti odgovornosti članstva",
+   "explanation": "Čl. 59 of the Zakon o zadrugama defines the ribarska zadruga as a cooperative whose main activity is fisheries and whose members' activity is 'ulov, uzgoj, prerada proizvoda ribarstva, uključujući i njihov plasman na tržište'. The Pravilnik narrows this: only cooperatives with at least 7 holders of a povlastica for sea or freshwater fishing or 3 aquaculture-permit holders qualify (processors and marketers are not counted), and members must belong to only one fishing cooperative. The open and voluntary membership principle (čl. 2 st. 2) and the free membership in any person who uses the cooperative's services are cut by a bylaw issued under the fisheries law; the Ustav also protects freedom of association (not in our excerpt, not checked).",
+   "defence": "Recognition is a label for the fisheries support framework and the Ministry may reasonably require a real fishing base and one-cooperative membership to avoid double counting; a cooperative remains free to exist without recognition.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-18",
+  "bylaw": "2023/64/1052",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/64/1052",
+   "title": "Pravilnik o zaštiti riba i drugih morskih organizama i kriterijima za utvrđivanje visine naknade za počinjene štete",
+   "id": "2023/64/1052#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1-2 and čl. 9 (as replaced by NN 134/24)",
+   "bylaw_quote": "organizmi čije su veličine jednake ili iznad minimalnih referentnih veličina odnosno organizmi za koje se ne može utvrditi minimalna veličina (npr. filetirana riba, repovi rakova i sl.) – koeficijent 8",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 57 st. 1 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Pravna i fizička osoba koja postupajući protivno odredbama ovoga Zakona prouzroči štetu biološkim bogatstvima mora te s tim u svezi i okolišu dužna je tu štetu nadoknaditi.",
+   "explanation": "Čl. 57 st. 1 creates a liability to compensate damage ('štetu nadoknaditi'); čl. 57 st. 4 lets the minister set 'kriterije za utvrđivanje visine naknade štete'. In civil law damage is a diminution of property, a prevented gain or a violation of personality ('Šteta je umanjenje nečije imovine (obična šteta), sprječavanje njezina povećanja (izmakla korist) i povreda prava osobnosti (neimovinska šteta)', ZOO čl. 1046), and the Zakon itself measures 'vrijednost ulova koja odgovara visini nastale štete' by the average price of fish of the preceding month (čl. 76 st. 3). The Pravilnik multiplies a unit amount per kg by 8, 15, 30 or 60 (and sets 70 or 350 EUR/kg for unlisted species), with a deemed whole-catch base (čl. 7 st. 3). These multiples have no relation to the value of the fish or any proven loss; they are a fixed punitive charge in the guise of damages, payable to the state budget (čl. 57 st. 3), imposed in addition to the fines of čl. 77-78 for the same conduct. A fine or fee may only be set by law; the delegation in čl. 57 st. 4 covers criteria for the amount of compensation, not a penalty multiple. The civil character of the claim is also lost, because the amount is fixed by an inspector's record (see finding 3).",
+   "defence": "The ministerial power to set 'kriterije za utvrđivanje visine naknade štete' necessarily includes flat-rate and multiplier criteria, as in the earlier pravilnik NN 101/02; damage to a public resource is hard to prove and a standardised, deterrent tariff (a 'multiplier' for stock recovery) is a legitimate way to value ecological harm, beyond market price.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-19",
+  "bylaw": "2023/64/1052",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/64/1052",
+   "title": "Pravilnik o zaštiti riba i drugih morskih organizama i kriterijima za utvrđivanje visine naknade za počinjene štete",
+   "id": "2023/64/1052#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 1 t. m, n, o, p, r, s and st. 3 (deemed damage on the entire catch)",
+   "bylaw_quote": "smatrat će se da je šteta nastala na cjelokupnoj količini riba i drugih morskih organizama zatečenim u inspekcijskom nadzoru kojim se utvrdila nepravilnost",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 57 st. 1 (NN 62/17, 2017/62/1429)",
+   "law_quote": "prouzroči štetu biološkim bogatstvima mora te s tim u svezi i okolišu",
+   "explanation": "Čl. 57 requires that a person acting contrary to the Zakon causes damage to the marine biological resources. The Pravilnik defines 'šteta' as any of 19 listed infringements, including purely documentary or technical ones (no functioning VMS (p), missing recording of catch data (o), transhipment contrary to conditions (r), increased engine power (s), sale of fish of non-commercial origin (m)), and for these (čl. 7 st. 3) it deems damage to the whole quantity of fish found. A missing VMS or logbook does not harm the fish stock; fish lawfully caught are not damaged by the failure. Čl. 7 st. 1 t. m also covers fish 'koje ne potječu iz gospodarskog ribolova na moru', which includes farmed fish, although čl. 1 st. 2 says the Pravilnik does not apply to farmed fish. The definition thus turns a compensation criterion into a catalogue of offences without proof of damage, outside the delegation in čl. 57 st. 4 ('kriterije za utvrđivanje visine naknade').",
+   "defence": "Čl. 57 st. 1 speaks of acting 'protivno odredbama ovoga Zakona', so each listed infringement is a violation of the Zakon, and the Pravilnik's presumption that the unreported or illegally held catch is the affected resource is a reasonable evidentiary rule for the amount.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-20",
+  "bylaw": "2023/64/1052",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/64/1052",
+   "title": "Pravilnik o zaštiti riba i drugih morskih organizama i kriterijima za utvrđivanje visine naknade za počinjene štete",
+   "id": "2023/64/1052#3",
+   "category": "procedure",
+   "bylaw_provision": "čl. 10",
+   "bylaw_quote": "zapisnikom utvrđuju visinu naknade štete nanesenu ribama i drugim morskim organizmima",
+   "law_provision": "Zakon o morskom ribarstvu, čl. 69 st. 1 (NN 62/17, 2017/62/1429)",
+   "law_quote": "Ako nađe da je povrijeđen ovaj Zakon ili drugi propis donesen na temelju njega, inspektori",
+   "explanation": "Čl. 10 gives inspectors the power to fix the amount of compensation in a record (zapisnik). Čl. 69 st. 1 lists the inspectors' powers (orders, bans, prekršajni nalog, on-the-spot fine, confiscation of the povlastica) and none of them is to determine or charge compensation for damage; čl. 57 does not name any body or procedure for claiming it. A Pravilnik cannot create a power of the inspection to determine a monetary claim, nor does it provide any remedy against the amount fixed (a zapisnik is not a rješenje, so no appeal or administrative dispute would lie), which raises Ustav čl. 18-19 and 29 (right to have rights and obligations decided by a court).",
+   "defence": "The zapisnik is only evidence of the quantity and size on which the state later sues for damages in civil proceedings, so the debtor has full judicial protection; čl. 69 and čl. 70 give inspectors the power to establish facts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G177-23",
+  "bylaw": "2025/30/309",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2025/30/309",
+   "title": "Pravilnik o ribolovnim mogućnostima i raspodjeli državne kvote u 2025. godini za ribolov plavoperajne tune (Thunnus thynnus)",
+   "id": "2025/30/309#1",
+   "category": "none",
+   "bylaw_provision": "whole act",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Repealed by 2026/16/177 (NN 16/2026): its čl. 9 says 'Danom stupanja na snagu ovog Pravilnika prestaje važiti Pravilnik o ribolovnim mogućnostima i raspodjeli državne kvote u 2025. godini za ribolov plavoperajne tune (Thunnus thynnus) (»Narodne novine«, broj 30/25.).' The 2025 act was also a one-year measure (quota for 2025, čl. 1 and 8 seasonal dates within 2025). Nothing stays operative: allocation tables (Prilozi 1 and 2), seasons, by-catch limits and the conversion factor apply only to 2025, and the 2026 pravilnik carries its own rules. Not reviewed further. Checked: title search in data/nn_index.jsonl for later quota pravilnici (2026/16/177 is the 2026 one), full text of 2025/30/309 and of 2026/16/177 for its repeal clause. NN 140-142/2026 are not in the cache.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
