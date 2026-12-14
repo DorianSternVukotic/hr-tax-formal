@@ -4,7 +4,7 @@ Private working report. Not for publication or for sending to any authority with
 
 ## What was checked
 
-The order Ustav > international treaties and EU law > zakoni > podzakonski propisi, over the whole Narodne novine corpus in our cache (98,366 acts indexed). Five questions:
+The order Ustav > international treaties and EU law > zakoni > podzakonski propisi, over the whole Narodne novine corpus in our cache (98,409 acts indexed). Five questions:
 
 1. Do bylaws stay within their laws, the Ustav and EU law? (semantic review by reviewers who read both texts)
 2. Are the bylaws a law requires actually adopted, on time? Do bylaws outlive the law they rest on? (mechanical checks H1–H6, verified by sample)
@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 845 bylaws in 159 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 815 were new. Of the new ones, 62 turned out repealed or lapsed; of the 753 in force, 445 have a confirmed defect (281 a high one): 442 high and 313 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
+- **Law-grouped review, 794 bylaws in 149 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 764 were new. Of the new ones, 62 turned out repealed or lapsed; of the 702 in force, 441 have a confirmed defect (278 a high one): 439 high and 312 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -112,7 +112,7 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-12T01:13:36+00:00: **4,371,082,375 tokens** in 24,162 model requests: 4,230,575,750 read from the prompt cache, 112,230,549 new input, 28,276,076 output (of which 17,119,345 thinking). Main session 427,561,876; 328 sub-agents 3,943,520,499. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-12T01:11:04+00:00: **4,368,295,333 tokens** in 24,154 model requests: 4,227,809,200 read from the prompt cache, 112,218,306 new input, 28,267,827 output (of which 17,116,005 thinking). Main session 424,774,834; 328 sub-agents 3,943,520,499. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
@@ -121,14 +121,14 @@ From 2026-12-04T13:36:25Z to 2026-12-12T01:13:36+00:00: **4,371,082,375 tokens**
 | Law-group review | 91 | 647,029,971 | 4,774,626 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
-| Maintainer's private work (not in this repository) | 15 | 123,027,448 | 1,030,196 |
 | Adjudicate pilot batch | 6 | 69,557,054 | 495,900 |
 | Verify re-enactment of annulled laws | 1 | 48,652,936 | 146,373 |
 | Verify orphan bylaws pack H2-1 | 1 | 43,581,266 | 203,364 |
 | Verify re-enactment of annulled bylaws | 1 | 39,449,999 | 118,125 |
 | Verify orphan bylaws pack H2-2 | 1 | 39,394,809 | 210,915 |
 | Verify orphan bylaws pack H2-0 | 1 | 29,920,704 | 135,308 |
-| other verification (21 kinds) | 21 | 310,002,352 | 1,613,030 |
+| Verify retroactive/basis pack HX-0 | 1 | 29,804,580 | 135,578 |
+| other verification (35 kinds) | 35 | 403,225,220 | 2,507,648 |
 
 ## Appendices
 

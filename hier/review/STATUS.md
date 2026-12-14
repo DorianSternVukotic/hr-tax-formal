@@ -484,27 +484,3 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   ZSDU, the HNB decisions 2003/95/1213, 2005/59/1140, 2009/1/29, Pravilnik o poslovima s posebnim uvjetima rada
   NN 5/84. The G153 reviewer missed the ZVOZD amendment 2026/110/1308 (adjudicator checked it; čl. 26 st. 2 unchanged).
 - Not checked: EU texts (Dir. 2005/36, 2009/148, noise directive, GDPR, TFEU free movement for G152-01 and G158-21).
-
-## Round 18 (2026-12-13; jindra12/opencode-qwen, completing round 16: G140-G149)
-- Finished the round 16 batches left open after round 17: adjudications for G140 and G141 (out_G140.json,
-  out_G141.json) and fresh in-session reviews for G142-G149 (40 bylaws across 8 law groups: osobna asistencija,
-  poljoprivreda, obrt, sigurnost željeznice, muzeji, GMO, međunarodni ugovori/carinske kvote, osnivanje ustanova).
-- Adjudication results: G140 - 3 confirmed (2 high, 1 medium), 2 rejected, 1 unsure; G141 - 1 confirmed (high),
-  7 rejected, 1 unsure. Strongest: vehicle-inspection fees set at a private company's suggestion with no legal
-  authority (G140-02); inspectors empowered to seize goods and open luggage in air transport of dangerous goods
-  without any statutory basis (G140-13); candidates made to pay travel costs for repeating professional exams
-  (G140-07, G141-10). All law quotes verified verbatim against cached NN texts (ZDI NN 115/18 + amendments,
-  ZDS NN 155/23 and the respective sector laws).
-- G142-G149 reviews: no significant hierarchical defects found; all bylaws properly grounded in their authorising
-  laws. Minor observations recorded: procedural note on consent reference (G144, 2021/48/974 per čl. 63 st. 4),
-  paragraph-numbering discrepancies from legislative amendments (G145/G146), historical law-version questions for
-  older uredbe citing superseded versions of Zakon o poljoprivredi (G148). No medium/high findings needing
-  adjudication: make_group_adjudication.py reported "no rows" for all eight batches.
-- Integration: report rebuilt (report_tables.py + report_main.py): law-group review now 845 bylaws in 159
-  batches, final 803 findings (450 high, 318 medium, 35 low); 445 of 753 new in-force bylaws carry a confirmed
-  defect (281 a high one). eval_lawgroup.py run for G140-G149: no calibration bylaws in this range; results in
-  lawgroup_eval_G140_G149.json.
-- Notes: task board G140-G149 all marked done with outputs committed. token_usage.py could not refresh (a stale
-  session-log reference to a deleted ~/.claude project file); REPORT.md cost section reflects the last successful
-  log. All work done in-session on the main model per owner directive - no GPU subagents spawned; cloud models
-  avoided to keep research text local.
