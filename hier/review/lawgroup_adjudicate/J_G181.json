@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G181-00",
+  "bylaw": "2022/67/996",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/67/996",
+   "title": "Pravilnik o postupku dugoročnog zaduživanja te davanja jamstava i suglasnosti jedinica lokalne i područne (regionalne) samouprave",
+   "id": "2022/67/996#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 2. t. 9. (isto čl. 6. st. 2. t. 9., čl. 7. st. 2. t. 8., čl. 8. st. 3. t. 7., čl. 8. st. 5. t. 4., čl. 10. st. 3. t. 7.)",
+   "bylaw_quote": "od pomoći iz inozemstva i od subjekata unutar općeg proračuna te donacija koja ne uključuju sredstva fiskalnog izravnanja i",
+   "law_provision": "Zakon o proračunu, NN 144/21 (2021/144/2457), čl. 121. st. 4.",
+   "law_quote": "Pod ostvarenim proračunskim prihodima podrazumijevaju se ukupni ostvareni prihodi pojedine jedinice lokalne i područne (regionalne) samouprave umanjeni za prihode:",
+   "explanation": "Article 121(4) ZoP defines the revenue base of the 20 percent debt-service limit as total revenue minus (i) aid from abroad and from entities within the general budget and donations, and (ii) the additional income-tax shares for decentralised functions. It makes no exception. The Pravilnik, in every provision that computes the base (zaduživanje, jamstvo, suglasnost), narrows the deduction by adding that the deducted aid and donations 'do not include funds of fiscal equalisation'. Fiscal equalisation funds are paid to units as aid from the state budget (the 2026 execution law, NN 152/25, art. 33, and the Računski plan, 2023/158/2515, treat transfers within the general budget as aid), so they fall within the law's deduction. By keeping them in the base the bylaw enlarges the base and so the permitted annual obligation, which moves the statutory limit set by the law (a substantive rule changed by a bylaw). The practical effect is that units may borrow more than the Act allows.",
+   "defence": "The law text is open to a reading in which only genuine 'pomoći' are deducted and equalisation is a separate share of general revenue; the Ministry has applied this reading consistently and it favours units; art. 120(7) authorises the 'obvezni sadržaj zahtjeva' and the calculation attachment, so the Ministry may say it only specifies how the figure is computed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G181-01",
+  "bylaw": "2022/67/996",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/67/996",
+   "title": "Pravilnik o postupku dugoročnog zaduživanja te davanja jamstava i suglasnosti jedinica lokalne i područne (regionalne) samouprave",
+   "id": "2022/67/996#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 4. st. 3. i čl. 5. st. 2. t. 10. (nema odredbe o načinu izvještavanja)",
+   "bylaw_quote": "zadnje izvješće o otplati prethodnih zaduženja, danih jamstava i suglasnosti na Obrascu IZJS",
+   "law_provision": "Zakon o proračunu, NN 144/21 (2021/144/2457), čl. 120. st. 7.",
+   "law_quote": "Ministar financija pravilnikom propisuje postupak zaduživanja jedinica lokalne i područne (regionalne) samouprave te postupak davanja suglasnosti i jamstava, obvezan sadržaj zahtjeva, obvezne priloge i dokumentaciju, način izvještavanja o zaduživanju, danim suglasnostima i jamstvima.",
+   "explanation": "Article 120(7) ZoP obliges the minister to prescribe, among other things, the manner of reporting on borrowing, consents and guarantees. The Pravilnik (12 articles) contains no operative provision on who reports, when and how after a borrowing, consent or guarantee has been given. It only names the form IZJS and requires the 'last repayment report' on IZJS as an attachment to a new request. The deadlines (8 days, quarterly by the 10th) sit in the Act itself (arts. 123, 128, 130), but the manner of reporting the Act delegated is left to the form alone, so the delegated regulation is incomplete.",
+   "defence": "The IZJS form annex and the Act's own reporting deadlines may be considered a sufficient regulation of the manner of reporting; the annexes were not available as text to check.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G181-05",
+  "bylaw": "2024/150/2461",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/150/2461",
+   "title": "Pravilnik o načinu vođenja Registra proračunskih i izvanproračunskih korisnika",
+   "id": "2024/150/2461#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 1. t. 13., st. 2. t. 13., st. 3. t. 12.",
+   "bylaw_quote": "podaci o osobi ovlaštenoj za zastupanje: ime i prezime, naziv dužnosti/funkcije, osobni identifikacijski broj (OIB), datum stupanja na dužnost/funkciju",
+   "law_provision": "Zakon o proračunu, NN 144/21 (2021/144/2457), čl. 5. st. 6.; Ustav RH, pročišćeni tekst NN 85/10 (2010/85/2422), čl. 37.",
+   "law_quote": "Ministar financija pravilnikom utvrđuje način vođenja registra proračunskih i izvanproračunskih korisnika.",
+   "explanation": "Article 5(6) ZoP authorises the minister only to lay down the 'način vođenja' (the manner of keeping) of the Register. The Pravilnik uses this to require the Register to hold the name, office, personal identification number (OIB) and date of taking office of each person authorised to represent every user, i.e. personal data of natural persons. Ustav art. 37 allows personal data to be collected and processed without consent only under conditions set by law. The Act does not say what personal data the Register holds, so the data set rests only on a bylaw. The OIB is the key identifier of the person, which makes the lack of a statutory basis more serious than for the other, institutional data.",
+   "defence": "The data of the legal representative of a public body is a public-task data set and can be regarded as part of the 'način vođenja'; the publication list in art. 16 of the Pravilnik does not publish these items; data protection law may supply a general basis (not checked here).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G181-06",
+  "bylaw": "2024/150/2461",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/150/2461",
+   "title": "Pravilnik o načinu vođenja Registra proračunskih i izvanproračunskih korisnika",
+   "id": "2024/150/2461#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7.",
+   "bylaw_quote": "kojima je isključivi osnivač ili vlasnik Republika Hrvatska i/ili jedinica, u kojima Republika Hrvatska odnosno jedinica ima odlučujući utjecaj na upravljanje, ostvaruju prihode temeljem javnih ovlasti, zakona i drugih propisa",
+   "law_provision": "Zakon o proračunu, NN 144/21 (2021/144/2457), čl. 4. t. 17.",
+   "law_quote": "da u njima Republika Hrvatska odnosno jedinica lokalne i područne (regionalne) samouprave ima odlučujući utjecaj na upravljanje i da se u opći proračun uključuju s obzirom na način financiranja",
+   "explanation": "Under art. 4 point 17 ZoP an extrabudgetary user of group I must be wholly owned by the State or a unit, controlled by it, and 'included in the general budget by the way it is financed'; the ESA 2010 general-government classification is a second cumulative condition. Article 7 of the Pravilnik replaces the financing condition with a different test, 'ostvaruju prihode temeljem javnih ovlasti, zakona i drugih propisa', which is not in the Act, and art. 8(1) makes the three criteria cumulative. The definition therefore changes who falls into group I, which the Act reserves to its own criteria (art. 5(6): the Register includes only group I). The bylaw's own art. 2 point 2 follows the Act, so the Pravilnik is internally inconsistent.",
+   "defence": "The Ministry could argue that the revenue test is the operational way to apply 'način financiranja' and that the Register also needs the item 3 ('navedeni u Registru').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G181-09",
+  "bylaw": "2023/157/2413",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/157/2413",
+   "title": "Pravilnik o načinu i uvjetima izvršavanja državnog proračuna i financijskog plana proračunskog korisnika koji posluje preko jedinstvenog računa državnog proračuna",
+   "id": "2023/157/2413#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 8. st. 4., čl. 9. st. 3., čl. 10. st. 2.",
+   "bylaw_quote": "Iznimno od stavka 3. ovoga članka, sredstva se mogu rezervirati iznad visine utvrđene državnim proračunom odnosno financijskim planom za tekuću godinu",
+   "law_provision": "Ustav RH, pročišćeni tekst NN 85/10 (2010/85/2422), čl. 90. st. 2.",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "Articles 8(4), 9(3) and 10(2) make the content of binding exceptions (reservation above the appropriation, spending without prior reservation, payment next day) depend on an Uputa of the minister ('uputa o izvršavanju državnog proračuna', art. 8(7)). The Pravilnik refers to this Uputa for the exceptions themselves, not only for technical details. No such Uputa appears in the Narodne novine index, so the exception rules are not published in the official gazette, and Ustav art. 90 requires that regulations of bodies with public authority be published accessibly. ZoP art. 134(3) allows instructions only for the operative implementation of the accounting pravilnici, and art. 6(2) does not delegate execution rules to instructions.",
+   "defence": "The Uputa is an internal instruction to state budget users and is published on the Ministry's website; art. 90(2) Ustav requires only 'dostupan način', so website publication may suffice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G181-11",
+  "bylaw": "2024/1/3",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/1/3",
+   "title": "Pravilnik o planiranju u sustavu proračuna",
+   "id": "2024/1/3#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 40. st. 4.",
+   "bylaw_quote": "Rebalansom financijskog plana izvanproračunskog korisnika prihodi i primici te rashodi i izdaci moraju se planirati minimalno na razini ostvarenog odnosno izvršenog.",
+   "law_provision": "Zakon o proračunu, NN 144/21 (2021/144/2457), čl. 46. st. 4.",
+   "law_quote": "Izmjenama i dopunama financijskog plana prihodi i primici ostvareni te rashodi i izdaci izvršeni sukladno člancima 53. i 55. ovoga Zakona iznad iznosa utvrđenih u financijskom planu moraju se planirati minimalno na razini ostvarenog odnosno izvršenog.",
+   "explanation": "Article 46(4) ZoP limits the 'at least at the realised level' rule to revenue and expenditure realised under arts. 53 and 55 (own and earmarked revenue above plan), and art. 46(3) sets a separate floor only for obligations under arts. 47 and 48. Article 46(5) authorises the Pravilnik only to set the form and content of the amended plan. Article 40(4) of the Pravilnik extends the floor to all revenue, receipts, expenditure and outlays of every extrabudgetary user in a rebalance, which removes the ability to reduce planned items below realisation and so goes beyond the Act.",
+   "defence": "The Act's art. 46(3)-(4) rule is meant as a floor, and prudent planning of realised items can be regarded as part of the 'sadržaj' of the amended plan; it applies only to group I extrabudgetary users.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G181-17",
+  "bylaw": "2023/158/2515",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/158/2515",
+   "title": "Pravilnik o proračunskom računovodstvu i Računskom planu",
+   "id": "2023/158/2515#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2. st. 3. (u tekstu izmjena NN 154/24)",
+   "bylaw_quote": "ako im Ministarstvo financija dostavi obavijest o obvezi vođenja proračunskog računovodstva",
+   "law_provision": "Zakon o proračunu, NN 144/21 (2021/144/2457), čl. 133. st. 2.",
+   "law_quote": "Ministar financija pravilnikom iz članka 134. stavka 1. ovoga Zakona propisuje kriterije za utvrđivanje obveze primjene proračunskog računovodstva za izvanproračunske korisnike iz članka 5. stavka 2. ovoga Zakona.",
+   "explanation": "Article 133(2) ZoP requires the Pravilnik itself to lay down criteria that determine whether an extrabudgetary user must apply budget accounting. After the NN 154/24 amendment, art. 2(3) makes the duty of institutions and other legal persons (not companies) depend on a notice of the Ministry ('ako im Ministarstvo financija dostavi obavijest'). The bylaw states no criteria for sending the notice, and it provides no way of challenging it. The original art. 2 only referred to 'kriterija' without stating them, so the criteria the Act delegated were left unstated and replaced by a discretionary act of the Ministry.",
+   "defence": "The notice may only be the means of informing users that fall into group I and are not companies; the group I criteria in art. 4 point 17 ZoP and the Pravilnik on the Register are the criteria, and the bylaw refers to them.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G181-18",
+  "bylaw": "2023/158/2515",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/158/2515",
+   "title": "Pravilnik o proračunskom računovodstvu i Računskom planu",
+   "id": "2023/158/2515#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 58. st. 9. i čl. 81. st. 10. (prijenosi između proračunskih korisnika istoga proračuna)",
+   "bylaw_quote": "a uz prethodnu suglasnost Ministarstva financija, odnosno upravnog tijela za financije jedinica",
+   "law_provision": "Zakon o proračunu, NN 144/21 (2021/144/2457), čl. 131.",
+   "law_quote": "Proračunskim računovodstvom uređuju se poslovne knjige, knjigovodstvene isprave i obrada podataka, sadržaj računa računskog plana",
+   "explanation": "In the description of the accounts for transfers between budget users of the same budget, the Pravilnik states that such transfers are made 'iznimno', on the basis of a regulation or tender and 'uz prethodnu suglasnost' of the Ministry of Finance or of the unit's finance body (not for EU funds). The Pravilnik thus attaches a consent requirement to the transfer itself. Art. 131 ZoP limits the accounting pravilnik to books, documents, content of accounts, recognition, valuation and reporting; art. 134(1) gives no power over the conditions of transfers. I found no consent rule for transfers between users of one budget in the ZoP, nor in the 2026 execution law (2025/152/2277), which names its consents (for example advance payments, multi-year obligations, new classification items) one by one. For units, the consent of the unit's own finance body is imposed by a ministerial bylaw on a matter of the unit's own budget execution (Ustav art. 135-137).",
+   "defence": "The sentence may be only a classification note (which transfers are booked here) and the consent may come from the annual execution law or a unit's own act; the unit's body is named only as the competent consenting organ.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
