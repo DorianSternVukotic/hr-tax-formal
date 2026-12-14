@@ -1,0 +1,302 @@
+[
+ {
+  "key": "G172-00",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Uredba applies to all companies without prevailing influence, without the conditions of Zakon art. 50",
+   "id": "2026/84/1041#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. st. 2.",
+   "bylaw_quote": "Ova Uredba se primjenjuje na pravne osobe u vlasništvu Republike Hrvatske u kojima Republika Hrvatska nema prevladavajući utjecaj u skladu sa zakonom koji uređuje pravne osobe u vlasništvu Republike Hrvatske.",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 50. st. 1. (NN 2025/102/1403)",
+   "law_quote": "primjenjuju se na pravne osobe u vlasništvu Republike Hrvatske u kojima Republika Hrvatska nema prevladavajući utjecaj, ali u kojima Republika Hrvatska na temelju propisa, osnivačkog ili drugog akta, ugovora ili na drugom temelju ima pravo predlaganja, izbora odnosno imenovanja",
+   "explanation": "Zakon art. 2(2) extends the Zakon to persons without prevailing influence only where the Zakon so provides, and art. 50(1) does so for the election/appointment rules only where the Republic has a right to propose, elect or appoint at least one organ member; art. 50(2) also switches those rules off where they would collide with EU, infringement-procedure or treaty obligations. Uredba art. 2(2) has no such condition: read literally it binds every legal person in which the Republic holds any share (art. 4 pt 10 of the Zakon: 'pravne osobe u vlasništvu RH' are all companies in which the Republic is a shareholder), including a minority holding with no appointment right, and then imposes duties on those companies and their organs (arts 12, 24, 35, 36, 39, 42). Art. 51 authorises the Uredba only to specify the conditions and procedure of the Zakon, not to widen its personal scope. (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "The phrase 'u skladu sa zakonom koji uređuje pravne osobe u vlasništvu RH' can be read as importing art. 50 (and the Zakon's own limits), so the Uredba merely repeats the Zakon's scope; art. 2(4) and the 'osim ako' clauses also leave room for special laws.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-01",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Art. 42(2) obliges parent companies to set up internal selection commissions that Zakon art. 66(2) excludes for subsidiaries",
+   "id": "2026/84/1041#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 42. st. 2.",
+   "bylaw_quote": "Pravne osobe iz stavka 1. ovoga članka trebaju svojim aktom predvidjeti osnivanja internih povjerenstava radi odlučivanja o izboru kandidata za članove nadzornih odnosno upravnih odbora njihovih ovisnih društava.",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 66. st. 2. (NN 2025/102/1403)",
+   "law_quote": "primjenjuju se na odgovarajući način odredbe ovoga Zakona o izboru i imenovanju članova organa i uredbe iz članka 51. ovoga Zakona, osim odredbi koje se odnose na povjerenstvo",
+   "explanation": "For large and medium subsidiaries the Zakon applies the election/appointment rules 'osim odredbi koje se odnose na povjerenstvo'. The legislature therefore chose to leave the commission out of the subsidiary regime; art. 42(1) of the Uredba repeats that exclusion, but art. 42(2) then makes a commission mandatory in substance: the parent must by its own act provide internal commissions to decide on the selection of board candidates of its subsidiaries, and at least one third of the members must be independent experts meeting art. 10. That is a new organisational duty on state-owned parents, with no basis in art. 51 or art. 66 of the Zakon, and it contradicts the carve-out in art. 66(2).",
+   "defence": "Art. 51 lets the Uredba regulate 'postupak izbora' and 'način rada povjerenstva'; art. 66(1) lets the parent exercise ownership rights over subsidiaries, and the parent's own commission is not 'the' commission of the Zakon, so the Zakon's exclusion concerns only the Government's commission.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-02",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Art. 33(6) turns the Zakon's 'consultations with the Government' into a condition that gives the Government a veto over the supervisory board's appointment of management",
+   "id": "2026/84/1041#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 33. st. 6. (uz čl. 32. st. 5., čl. 33. st. 4.)",
+   "bylaw_quote": "Ako nisu uspješno provedene konzultacije s Vladom Republike Hrvatske sukladno odredbama ovoga članka i članka 48. stavka 3. Zakona, nisu ispunjeni uvjeti za imenovanje člana uprave odnosno izvršnog direktora pravne osobe u vlasništvu Republike Hrvatske.",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 48. st. 3. (uz st. 2.) (NN 2025/102/1403)",
+   "law_quote": "Prije donošenja odluke iz stavka 2. ovoga članka nadzorni odnosno upravni odbor pravne osobe u vlasništvu Republike Hrvatske obavit će konzultacije s Vladom Republike Hrvatske.",
+   "explanation": "Zakon art. 48(2) gives the decision on appointing management to the supervisory/administrative board, and art. 48(3) requires only that the board 'obavit će konzultacije' with the Government before deciding; ZTD art. 244(1) likewise vests the appointment in the supervisory board. The Uredba defines no criterion for 'uspješno', and art. 33(4) makes the Government's 'očitovanje' the content of the consultation, so art. 33(6) in effect makes the Government's non-objection a legal condition of appointment ('nisu ispunjeni uvjeti za imenovanje'). A consultation duty becomes a consent requirement, which is a different, stronger rule than the one the Zakon enacted, and the board's own statutory competence is cut without a legal basis; an appointment made without the Government's 'success' would be exposed to challenge. Art. 51 authorises 'postupak izbora', not a change in who decides. (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "Art. 51 expressly delegates the procedure for appointing management; 'uspješno provedene' can be read as 'duly carried out' (the consultation took place and the Government was given the chance to comment), so no veto is created.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-03",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Art. 37(1) pt 2 creates a new exception from the public tender for management that Zakon art. 48(4) does not allow",
+   "id": "2026/84/1041#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 37. st. 1. t. 2.",
+   "bylaw_quote": "postojanja sporazuma dioničara odnosno članova društva kojim je predviđeno pravo Republike Hrvatske da izravno nominira odnosno predloži kandidata za člana uprave odnosno izvršnog direktora.",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 48. st. 4. (NN 2025/102/1403)",
+   "law_quote": "Iznimno od stavka 1. ovoga članka, u slučajevima nepostojanja minimalnog broja članova uprave odnosno izvršnih direktora, zbog čega pravnoj osobi u vlasništvu Republike Hrvatske može nastati šteta",
+   "explanation": "Zakon art. 48(1) makes the public tender mandatory for every management candidate, and art. 48(4) allows a board to appoint without tender only where the minimum number of management members is missing and damage or disruption may follow. Uredba art. 37(1) pt 2 adds a second, unrelated ground: a shareholders' agreement giving the Republic a right to nominate a candidate, with no time limit, no damage test and (art. 37(2)-(3)) no duty to follow up with a tender, because those safeguards are tied only to pt 1. The Zakon deals with directly appointed seats only for supervisory/administrative boards (art. 45(9), by law or founding act), not for management. Art. 51 allows the Uredba to regulate 'izbor kandidata bez provedbe javnog natječaja', but 'pobliže uređuju' (to specify) does not extend to creating exemptions beyond the cases the Zakon itself lists. (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "Art. 51 names 'izbor kandidata bez provedbe javnog natječaja' as a subject of the Uredba, which shows the legislature expected the Uredba to define the cases; art. 37(6) still requires the nominee to meet the Uredba's conditions and art. 33-34 consultation applies (art. 37(5)).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-04",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Public tender and candidate conditions apply to all board seats, with no carve-out for the employees' representative (Zakon o radu art. 164) or for seats filled by private shareholders (ZTD art. 256)",
+   "id": "2026/84/1041#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11. st. 1. (uz čl. 4., 5., 15.)",
+   "bylaw_quote": "Članovi nadzornog odnosno upravnog odbora pravne osobe u vlasništvu Republike Hrvatske biraju se javnim natječajem kojeg provodi Vlada Republike Hrvatske.",
+   "law_provision": "Zakon o radu, čl. 164. st. 1.-2. (NN 2014/93/1872); ZTD čl. 256. st. 2.-3.",
+   "law_quote": "Predstavnika radnika u organ iz stavka 1. ovoga članka imenuje i opoziva radničko vijeće.",
+   "explanation": "Zakon o radu art. 164(1) requires that one member of the supervisory/administrative body of a company 'mora biti predstavnik radnika', and art. 164(2)-(3) say he is appointed and recalled by the works council or elected by the employees from among the employees (Ustav art. 56(4) refers participation of employees to the law). ZTD art. 256(2)-(3) lets the statute give named shareholders the right to appoint up to a third of the board. The Zakon on state-owned entities carves out only the Republic's own direct appointment rights (art. 45(9)). The Uredba says that 'članovi' of the board are chosen by Government public tender (art. 11(1)) and subjects every candidate to the general conditions of art. 4 (master's degree, ten years' work, five years in management, knowledge of finance, knowledge of the Smjernice) and the documents of art. 15, and has no word on employee representatives or other seats filled under special rules (the Uredba never mentions 'predstavnik radnika'). As written, the Uredba would require a tender for, and a university degree and ten years' experience from, the workers' representative, which contradicts Zakon o radu art. 164 and ZTD art. 256. (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "The Zakon itself (art. 45(3)) says 'kandidati za članove ... biraju se putem javnog natječaja', and the Uredba only repeats it; art. 4 pt 6, art. 5 and art. 2(4) give way to special laws, and the Zakon o radu rule prevails as a special law without needing to be repeated.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-05",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Independence criteria are measured against local government and its companies and every public servant, which the Zakon's delegation (art. 36(4)) does not cover",
+   "id": "2026/84/1041#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 1. t. 2., st. 2. t. 1., 4. i 5.",
+   "bylaw_quote": "jedinice lokalne i područne (regionalne) samouprave i pravne osobe u kojima jedinice lokalne i područne (regionalne) samouprave imaju prevladavajući utjecaj",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 36. st. 4. (NN 2025/102/1403)",
+   "law_quote": "Kriterije neovisnosti članova nadzornog odbora pravne osobe u vlasništvu Republike Hrvatske u odnosu na tu pravnu osobu i u odnosu na Republiku Hrvatsku i druge imatelje dionica odnosno poslovnih udjela ili nositelje osnivačkih prava propisuje Vlada Republike Hrvatske uredbom",
+   "explanation": "Zakon art. 36(1) and (4) (and art. 40(7)) define independence, and delegate the criteria, in relation to the legal person, the Republic and other holders of shares/business interests/founding rights. Uredba art. 6(1) pt 2 and art. 6(2) pts 1 and 4 also make a member non-independent if in the last year he was 'poslovno povezan' with any local or regional self-government unit or company controlled by one, or was an official or member of a representative body of such a unit, whether or not the unit holds any stake in the company, and art. 6(2) pt 5 excludes every former 'javni službenik' (except academic staff). Since at least 33% of the supervisory board must be independent (Zakon art. 37) these extra criteria reduce the group of persons who may fill the independent seats and rest on a relation (to local government that is not a shareholder) the Zakon did not delegate. Limits on access to a position must rest on a law (Ustav arts 16, 55(2)). (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "Art. 51 lets the Uredba lay down 'kriteriji neovisnosti' without limiting them to the relations in art. 36(1); art. 6(2) pt 6 and ZTD independence criteria (applied by Zakon art. 36(2)) already cover 'okolnosti koje dovode u sumnju neovisnost'; local units are public-sector actors in the same sense as the Republic.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-07",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Art. 38 defines the unmanageable conflict of interest as any opposed private interest, erasing the Zakon's qualifier 'kojim se ne može upravljati'",
+   "id": "2026/84/1041#8",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 38.",
+   "bylaw_quote": "Sukob interesa kojim se ne može upravljati na način koji osigurava neovisnost mišljenja, u smislu ove Uredbe, postoji kada je privatni interes člana organa pravne osobe ili s njim povezane osobe suprotstavljen interesima pravne osobe",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 47. st. 1. t. 3. (NN 2025/102/1403)",
+   "law_quote": "kod koje ne postoji sukob interesa kojim se ne može upravljati na način koji osigurava neovisnost mišljenja",
+   "explanation": "Zakon art. 47(1) pt 3 (and art. 49(1) pt 3) disqualifies a candidate only for a conflict of interest that cannot be managed so as to secure independence of judgment; conflicts that can be managed (disclosure, recusal) do not disqualify. Uredba art. 38 says that an 'unmanageable' conflict exists whenever a private interest of the member or a related person is opposed to the interests of the entity, or 'može utjecati' on impartial conduct. Under art. 4 pt 6 and art. 27 pt 5 this definition is the test of eligibility, so any potential conflict (even one that art. 39(1)-(3) itself says is handled by notifying the board and abstaining) would bar the candidate. The definition therefore removes the distinction the Zakon draws and extends the ground of exclusion beyond the Zakon. (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "Art. 47(1) pt 7 lets the Uredba add conditions, and art. 38 only gives content to the Zakon's open phrase; the reference to 'može utjecati na ... neovisno postupanje' keeps the test about conflicts that damage independence.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-08",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Art. 39 imposes conflict-of-interest registers and policies on entities and boards, a subject outside the list in Zakon art. 51",
+   "id": "2026/84/1041#9",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 39. st. 3.-4.",
+   "bylaw_quote": "Pravna osoba u vlasništvu Republike Hrvatske dužna je, na prijedlog nadzornog odbora, donijeti politiku za upravljanje sukobom interesa koja mora biti dostupna bez naknade na mrežnim stranicama pravne osobe",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 51. (NN 2025/102/1403)",
+   "law_quote": "Vlada Republike Hrvatske donosi uredbu kojom se pobliže uređuju uvjeti za kandidate za članove nadzornih odnosno upravnih odbora, članove uprave odnosno izvršne direktore odnosno članove drugih odgovarajućih organa u pravnim osobama u vlasništvu Republike Hrvatske",
+   "explanation": "Art. 51 lists what the Uredba may regulate: candidate conditions, election/appointment procedure, appointment without tender, commission qualifications and work, independence criteria and grounds for recall. Uredba art. 39 adds standing duties for sitting board members and companies: recusal and reporting duties (st. 1-2), a register of conflicts kept by the supervisory board (st. 3) and a mandatory conflict-of-interest policy to be published (st. 4), failure of which becomes a recall ground through art. 40 and Zakon art. 45(11). None of this concerns eligibility or the selection procedure, and the Zakon contains no delegation on managing conflicts of sitting members (the whole Zakon was searched for 'sukob': it appears only in art. 47(1) pt 3, art. 47(3) and art. 49(1) pt 3, as an eligibility condition). ZTD art. 263.b(2) contains a recusal rule only for related-party transactions of listed companies. (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "Zakon art. 45(11) itself recognises 'obveze predviđene ... drugim podzakonskim aktima donesenim na temelju ovoga Zakona' as recall grounds, and art. 47(1) pt 3 presupposes that conflicts are 'managed', so art. 39 supplies the machinery for the condition the Zakon sets.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-10",
+  "bylaw": "2026/84/1041",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/84/1041",
+   "title": "Art. 31(4) requires a Croatian-language proof (B1) only from candidates who are neither citizens nor residents",
+   "id": "2026/84/1041#11",
+   "category": "eu",
+   "bylaw_provision": "čl. 31. st. 4.",
+   "bylaw_quote": "Kandidat koji nije državljanin niti rezident Republike Hrvatske u smislu zakona koji uređuje porez na dohodak, a bude izabran za člana uprave odnosno izvršnog direktora, dužan je u roku od jedne godine od izbora",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 49. st. 1. (NN 2025/102/1403)",
+   "law_quote": "Član uprave odnosno izvršni direktor pravne osobe u vlasništvu Republike Hrvatske može biti osoba",
+   "explanation": "The conditions for management members are listed in Zakon art. 49(1) (reputation, competence, no unmanageable conflict, time, ZTD eligibility, no tax debt, conditions of the Uredba, special laws and founding acts). The Uredba adds a language condition (B1 Croatian within a year of election) that applies by its terms only to candidates who are neither Croatian citizens nor Croatian tax residents; a non-resident Croatian citizen, or a resident foreigner, is exempt. The same post thus has a different condition depending on nationality/residence (Ustav art. 14(1), art. 55(2): 'pod jednakim uvjetima dostupno svako radno mjesto i dužnost'), and for nationals of other EU Member States a language requirement imposed by nationality rather than by the needs of the post is a point of free-movement law (TFEU provisions on workers and establishment: not verified from the cache, no EUR-Lex check made). The consequence of failure is also unstated (art. 41 pt 3 'prestanak uvjeta' is the only route), so the rule is vague as well as unequal. (The Uredba is published but enters into force only on 31 Dec 2026, art. 45; reviewed as an enacted act.)",
+   "defence": "Art. 49(1) pt 7 lets the Uredba add conditions; knowledge of the official language is a legitimate, proportionate requirement for a manager, and residents and citizens are presumed to have it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-17",
+  "bylaw": "2026/87/1098",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/87/1098",
+   "title": "Ministerial rulebook makes supervisory-board consent a legal condition of decisions on the compliance function and of hiring/dismissing its head",
+   "id": "2026/87/1098#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 2.; čl. 10. st. 4.; čl. 17. st. 2.; čl. 21. st. 3.",
+   "bylaw_quote": "Za donošenje odluka u vezi s uspostavom, organizacijom i radom funkcije usklađenosti potrebna je suglasnost nadzornog odbora.",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 38. st. 5. (NN 2025/102/1403)",
+   "law_quote": "Skupštine odnosno glavne skupštine pravnih osoba u vlasništvu Republike Hrvatske osnivačkim aktima tih pravnih osoba određuju vrstu i vrijednost pravnih poslova za koje je potrebna suglasnost nadzornog odbora.",
+   "explanation": "Under the Zakon (art. 38(4)-(5)) consent of the supervisory board is needed for other legal transactions of a set value, and the kinds of transactions requiring consent are fixed by the general meeting in the founding act; ZTD art. 263(5) says that the management of the company cannot be transferred to the supervisory board and that the statute or a decision of the board may make certain kinds of transactions subject to its prior consent. Pravilnik art. 6(2) subjects all decisions on setting up, organising and operating the compliance function to the board's consent, art. 10(4) the employment, transfer and dismissal of its head (an employment-law decision of the management as employer), and arts 17(2), 21(3) the board's approval of changes and the work plan. Art. 52(4) of the Zakon authorises the Minister to prescribe the tasks, the manner of performing and reporting on the function and 'druga pitanja koja se odnose na funkciju', not to allocate competence between organs of companies, which the ZTD and the Zakon (arts 3(1), 38) regulate by law and founding act. The ministerial rulebook therefore adds a consent right to the supervisory board's competences and restricts the management board's ZTD competence for an area that the Zakon did not reserve.",
+   "defence": "Art. 52(4) ('druga pitanja') together with art. 52(2)-(3) is wide enough to let the Minister regulate who decides on the function; the consent is a form of the board's supervision (Zakon art. 38(1)) and promotes the function's independence (art. 20 of the Pravilnik).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-18",
+  "bylaw": "2026/87/1098",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/87/1098",
+   "title": "Head of compliance must have no pending criminal proceedings; qualification conditions for an employee set by a ministerial rulebook",
+   "id": "2026/87/1098#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 2. t. 5. (uz st. 3. i čl. 8. st. 2. t. 6.)",
+   "bylaw_quote": "da se protiv kandidata ne vodi kazneni postupak",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 52. st. 4. (NN 2025/102/1403)",
+   "law_quote": "Ministar nadležan za poslove financija pravilnikom propisuje poslove funkcije praćenja usklađenosti, način obavljanja funkcije praćenja usklađenosti, izvješćivanje o provedbi funkcije praćenja usklađenosti te druga pitanja koja se odnose na funkciju praćenja usklađenosti.",
+   "explanation": "Art. 52(4) delegates to the Minister the tasks, the manner of performing and the reporting on the function, and 'druga pitanja' relating to it; art. 52(3) mentions 'druge poslove određene pravilnikom'. Art. 10(2) goes further and fixes personal conditions for an employee: HQF level 7, five years' experience and, in pt 5, that no criminal proceedings are pending against the candidate (art. 10(3): documentary proof), failing which the employer may not hire or keep him in the post. That restricts access to a job (Ustav art. 55(2): every post is available 'pod jednakim uvjetima'; art. 16: rights may be limited only by law) because of a mere pending proceeding, which is not a conviction (presumption of innocence in the Ustav, not in the project's excerpt, and not checked here), and requires collecting data on criminal proceedings. The Zakon contains no condition of this kind for any post and no statutory basis for imposing it on employees. The same Pravilnik gives the proof of conditions 'osobni i profesionalni integritet' in pt 6 as 'dobar ugled', which would be enough to cover the legitimate aim.",
+   "defence": "Qualifying conditions for the head of the function are an aspect of 'ustroj' and 'druga pitanja koja se odnose na funkciju'; companies may in any event ask for such proof in employment, and 'dobar ugled' in the Zakon (arts 47, 49) is of the same kind.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-21",
+  "bylaw": "2026/87/1099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/87/1099",
+   "title": "Art. 6(2) introduces a power to defer statutory publication that Zakon art. 56(4) does not give",
+   "id": "2026/87/1099#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 2.",
+   "bylaw_quote": "Pravna osoba u vlasništvu Republike Hrvatske može odgoditi javnu objavu pojedinih informacija ili dokumenata koje je dužna objaviti u skladu s ovim Pravilnikom, ako bi trenutačno objavljivanje vjerojatno narušilo legitimne interese",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 56. st. 4. (NN 2025/102/1403)",
+   "law_quote": "nisu dužne objaviti informacije koje predstavljaju poslovnu ili profesionalnu tajnu u smislu posebnih propisa koji uređuju zaštitu tajnosti podataka i neobjavljenih informacija s tržišnom vrijednosti",
+   "explanation": "Zakon art. 56(4) (second limb: information whose publication, in the view of a reasonable businessperson, could cause damage that is not insignificant) is the only exception from the duty to publish: trade or professional secrets, and information whose publication would cause not-insignificant damage. It gives no power to postpone publication, and art. 57(2) expressly applies the disclosure rules of listed companies to large and medium entities 'osim propisa koji se odnose na zlouporabu tržišta', so the delay mechanism of the market-abuse rules (which art. 6(2) resembles) is excluded by the Zakon. Pravilnik art. 6(2) lets every entity postpone publication of any information or document (plans, reports, ownership data, related-party transactions) whenever immediate publication 'vjerojatno narušilo legitimne interese', with no authority to decide, no notice and no outer limit, and the duty to publish within the deadlines is sanctioned (Zakon art. 67(1) pts 1, 3, 4: fines of EUR 5,000-10,000). Art. 56(5) authorises the Minister to prescribe which information and documents are published and for how long, not to create new exemptions or suspension of the legal duty. The rulebook thus lowers the level of transparency the Zakon requires (art. 10(1), art. 56(1)).",
+   "defence": "Art. 59(5) lets the Minister fix deadlines and 'način' of publication, a deferral for 'legitimate interests' is a modality of timing; the reasonable-businessperson test in art. 56(4) shows the legislature accepts a harm-based limit, and the deferral ends once the reasons cease.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-22",
+  "bylaw": "2026/87/1099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/87/1099",
+   "title": "Art. 6(1) extends the publication exemption to the content of reports delivered to the owner",
+   "id": "2026/87/1099#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 1.",
+   "bylaw_quote": "nisu dužne objaviti informacije i dokumente odnosno iste uključiti u svoje izvještaje, ako predstavljaju tajnu u smislu propisa o zaštiti tajnosti podataka",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 56. st. 4. (NN 2025/102/1403)",
+   "law_quote": "Prilikom objave informacija u skladu s ovim Zakonom pravne osobe u vlasništvu Republike Hrvatske nisu dužne objaviti informacije koje predstavljaju poslovnu ili profesionalnu tajnu",
+   "explanation": "Zakon art. 56(4) (extended to the publication of plans by art. 59(2)) exempts entities only 'prilikom objave informacija', i.e. from public disclosure. The reports and plans that entities deliver to the owner, the Ministry, the sector ministry and Centar (art. 59(3)-(4), art. 60(5), sanctioned by art. 68) have no such exemption, and the owner needs the information for its ownership function. Pravilnik art. 6(1) lets entities also leave such information out of 'svoje izvještaje', which, read with arts 7-8 (delivery through the information system) and Prilog 2, exempts the content of the reports to the state as owner, and also of financial reports whose content is fixed by accounting law (Zakon art. 60(1) 'sadržaj ... propisom koji uređuje računovodstvo'). The rulebook therefore widens the exemption of art. 56(4) from publication to reporting.",
+   "defence": "'Izvještaji' in art. 6(1) can be read as the published reports (Prilog 1 covers publication), so the exemption stays within publication.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-23",
+  "bylaw": "2026/87/1099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/87/1099",
+   "title": "Publication deadlines and machine-readable format for governance information are set under art. 56(5), which delegates only the content and retention period",
+   "id": "2026/87/1099#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 2.-3.; Prilog 1., t. 1.1.-1.4., 1.7.",
+   "bylaw_quote": "Informacije i dokumenti iz stavka 1. ovog članka objavljuju se u rokovima i sa sadržajem kako je navedeno u Prilogu 1. ovog Pravilnika.",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 56. st. 5. (NN 2025/102/1403)",
+   "law_quote": "Ministar nadležan za poslove financija pravilnikom propisuje informacije i dokumente iz stavka 1. točke 1. ovoga članka i razdoblje tijekom kojeg oni moraju biti dostupni na mrežnim stranicama pravne osobe u vlasništvu Republike Hrvatske.",
+   "explanation": "For plans and reports art. 59(5) delegates 'sadržaj, način i rokove'. For the other information (ownership, governance, objectives, risks, public services, state aid) art. 56(5) delegates only 'informacije i dokumente' and the 'razdoblje' of availability; the manner and time of publication are set in art. 56(3) (publication on the website; at least five years). The Pravilnik nevertheless sets deadlines in Prilog 1 (e.g. 15 and 7 days after entry into force, 'tri dana od sklapanja transakcije', 'do 20. prosinca', 'pet dana od dana kada je izvještaj sastavljen') and, in art. 4(3), a machine-readable format 'na lako pretraživ način', and non-publication in these deadlines is a fineable offence (Zakon art. 67(1) pt 1: 5,000-10,000 EUR; responsible person 500-1,500 EUR). Since art. 67(1) pt 1 and art. 57(3) speak of publication 'u rokovima propisanima ... pravilnikom iz članka 56. stavka 5.', the legislature seems to have assumed that the pravilnik sets deadlines, which is the defence; but the delegation clause itself does not say so and a duty and sanction in a ministerial act must be anchored in the delegation.",
+   "defence": "Zakon art. 67(1) pts 1-2 and art. 57(3) treat the pravilnik under art. 56(5) as the instrument that sets the 'način, sadržaj i rokove', so the delegation is read together with the penal provision; machine readability is a detail of 'jednostavan pristup' (art. 56(1)).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G172-24",
+  "bylaw": "2026/87/1099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/87/1099",
+   "title": "Prilog 2: 'ad hoc' reports in any form and content on request, without the requester or the content being defined",
+   "id": "2026/87/1099#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "Prilog 2., t. 1., redak 7. (Ad-hoc izvještaji)",
+   "bylaw_quote": "Pravne osobe dužne su, na zahtjev, dostaviti ad-hoc izvještaj u traženoj formi i sadržaju",
+   "law_provision": "Zakon o pravnim osobama u vlasništvu Republike Hrvatske, čl. 59. st. 5. (NN 2025/102/1403)",
+   "law_quote": "Ministar nadležan za poslove financija pravilnikom propisuje sadržaj, način i rokove objave i dostavljanja planova poslovanja i izvještaja pravnih osoba u vlasništvu Republike Hrvatske.",
+   "explanation": "Art. 59(5) makes the Minister fix the content, manner and deadlines of delivery of plans and reports. The Pravilnik instead creates an open duty to deliver reports of whatever form and content 'on request', without naming who may request (the Ministry, a sector ministry, Centar, the Government?), on what ground or by when; the content is left to the requester, which is not 'propisuje sadržaj'. The Zakon has only specific information duties (art. 58(6) information for the governance index; art. 60(6) reporting on anti-corruption plans), and the sanction provisions (arts 67-68) reach none of this. A duty of unlimited scope created through an annex, with its content set case by case by unnamed bodies, cannot be derived from the delegation.",
+   "defence": "Ministry supervision (Zakon art. 17 pts 7, 10, 11 and art. 64) needs information, and art. 17 pt 8 tasks it with analysing plans; ad hoc requests are the usual means and the duty is not sanctioned.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
