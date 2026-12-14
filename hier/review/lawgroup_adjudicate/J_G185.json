@@ -1,0 +1,222 @@
+[
+ {
+  "key": "G185-00",
+  "bylaw": "2025/132/1944",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/132/1944",
+   "title": "Pravilnik o naknadi za uporabu objekata sigurnosti plovidbe",
+   "id": "2025/132/1944#1",
+   "category": "contra_legem",
+   "bylaw_provision": "cl. 3(2) (fiction of sailing and staying)",
+   "bylaw_quote": "Smatra se da domaći plovni objekt plovi i boravi u unutarnjim morskim vodama ili teritorijalnom moru Republike Hrvatske od dana upisa u hrvatski upisnik brodova do dana brisanja iz hrvatskog upisnika brodova.",
+   "law_provision": "Pomorski zakonik cl. 52(6)",
+   "law_quote": "plovni objekti kada plove ili borave u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske plaćaju naknadu za uporabu objekata sigurnosti plovidbe.",
+   "explanation": "The Zakonik makes a plovni objekt liable only \"kada plove ili borave\" in internal waters or the territorial sea. Cl. 3(2) of the pravilnik replaces that factual test with a legal fiction: every Croatian-flag vessel is deemed to sail and stay in Croatian waters from entry in the register until deregistration. The exception in cl. 3(3) is limited to vessels registered for unlimited navigation, so a Croatian vessel with limited international navigation, or one laid up or operating abroad, still pays for time it never spent in Croatian waters. This enlarges the taxable event that the law defines, and the Zakonik gives the minister power only over the amount, the bases of calculation and the extraordinary circumstances (cl. 52(10)). A fee for a period of no use of the safety-of-navigation facilities also departs from the law's own stated purpose (maintenance of facilities used by vessels).",
+   "defence": "Cl. 52(10) lets the minister set the \"osnovice za obračun\"; a presumption of presence for domestic vessels can be defended as a rule on the base and on proof, and cl. 3(3) already exempts ocean-going vessels.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-01",
+  "bylaw": "2025/132/1944",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/132/1944",
+   "title": "Pravilnik o naknadi za uporabu objekata sigurnosti plovidbe",
+   "id": "2025/132/1944#2",
+   "category": "contra_legem",
+   "bylaw_provision": "cl. 6(4)-(5) (payment duty of agent or representative)",
+   "bylaw_quote": "vlasnik, brodar, agent ili druga osoba koja zastupa vlasnika odnosno brodara dužan je platiti u roku od 15 dana od dana ispostavljanja računa.",
+   "law_provision": "Pomorski zakonik cl. 52(6)",
+   "law_quote": "plovni objekti kada plove ili borave u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske plaćaju naknadu za uporabu objekata sigurnosti plovidbe.",
+   "explanation": "The law says that the plovni objekti pay the fee and gives the minister power over the amount, bases and extraordinary circumstances only. The pravilnik's own cl. 3(1) names owners and brodari as obligors, but cl. 6(4)-(5) adds \"agent ili druga osoba koja zastupa\" the owner, and makes that person liable for payment within 15 or 30 days of the invoice. An agent is not an obligor in the Zakonik, and a duty to pay another's public-law charge is a new obligation of a third party created by a ministerial regulation. It is also internally inconsistent with cl. 3(1).",
+   "defence": "Cl. 6(4)-(5) may be read as only designating who must settle an invoice for the owner or brodar (a payment modality), not as creating an independent liability.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-02",
+  "bylaw": "2025/132/1944",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/132/1944",
+   "title": "Pravilnik o naknadi za uporabu objekata sigurnosti plovidbe",
+   "id": "2025/132/1944#3",
+   "category": "contra_legem",
+   "bylaw_provision": "cl. 6(6) (no reduction or refund)",
+   "bylaw_quote": "Naknada se ne umanjuje, a plaćena naknada ne vraća osobama iz stavka 4. i 5. ovoga članka ako je plovni objekt brisan iz upisnika brodova, ukraden, uništen, odnosno privremeno ili stalno izvan uporabe ili je promijenio vlasnika prije isteka razdoblja za koje je plaćena naknada.",
+   "law_provision": "Pomorski zakonik cl. 52(6)",
+   "law_quote": "plovni objekti kada plove ili borave u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske plaćaju naknadu za uporabu objekata sigurnosti plovidbe.",
+   "explanation": "The fee is by law tied to the vessel sailing or staying in Croatian waters. Cl. 6(2)-(3) make the monthly or annual fee payable for an indivisible period, and cl. 6(6) excludes any reduction or refund even where the vessel is deregistered, stolen, destroyed or out of use, so the charge is kept for a period in which the law's taxable event cannot occur. The Zakonik delegates the amount, the bases and the extraordinary circumstances (cl. 52(10)); it does not delegate the power to exclude repayment of fees collected without any use. The point is a refund (remedy) rule that goes beyond the law.",
+   "defence": "Cl. 52(10) allows the minister to set the \"osnovice\" and the circumstances, and an indivisible period is a normal administrative simplification for a prepaid flat fee.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-03",
+  "bylaw": "2025/132/1944",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/132/1944",
+   "title": "Pravilnik o naknadi za uporabu objekata sigurnosti plovidbe",
+   "id": "2025/132/1944#4",
+   "category": "missing_content",
+   "bylaw_provision": "cl. 3(1) with the Tarifa (jahte and brodice)",
+   "bylaw_quote": "Obveznici plaćanja naknade su vlasnici ili brodari plovnih objekata od dana kada plovni objekti uplove u luku ili doplove na sidrište",
+   "law_provision": "Pomorski zakonik cl. 52(7)",
+   "law_quote": "kao i javni brodovi, ratni brodovi, brodice i jahte te drugi plovni objekti u izvanrednim okolnostima odnosno okolnostima koje nisu redovita plovidba.",
+   "explanation": "Under cl. 5 point 27 of the Zakonik, \"plovni objekt\" covers brod, ratni brod, podmornica, jahta and brodica, and cl. 3(1) makes owners or brodari of every \"plovni objekt\" liable. The Tarifa and the definition of \"ostali neimenovani brodovi\" (cl. 2 point 5) cover only \"brodovi\". Cl. 8(1) copies the law's exemption but drops the words \"brodice i jahte\". The result is that yachts and boats are formally obligors, but no amount is set for them, while the Zakonik can be read (cl. 52(7)) as exempting yachts and boats altogether. Either they owe nothing, contrary to the pravilnik, or there is a missing rate; the text does not say which.",
+   "defence": "Cl. 52(7) can be read as exempting jahte and brodice only in extraordinary circumstances, and the Tarifa may be applied to them by size as \"ostali neimenovani brodovi\".",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-05",
+  "bylaw": "2024/21/344",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/21/344",
+   "title": "Pravilnik o pomorskim i brodarskim knjižicama te postupcima i načinu prijave i odjave na obvezno mirovinsko i zdravstveno osiguranje",
+   "id": "2024/21/344#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "cl. 1(1), cl. 9(3) and Prilog I (fees for knjizice)",
+   "bylaw_quote": "Iznosi naknada za isprave iz stavka 1. ovoga članka utvrđeni su u Prilogu I ovoga Pravilnika, uključujući i naknadu za izdavanje u žurnom postupku.",
+   "law_provision": "Pomorski zakonik cl. 137(7); Zakon o lučkim kapetanijama cl. 71(3)",
+   "law_quote": "Detaljnije uvjete, način izdavanja, sadržaj, obrasce za izdavanje pomorskih knjižica i identifikacijskih isprava pomoraca pravilnikom propisuje ministar.",
+   "explanation": "The pravilnik sets fixed money amounts (including a surcharge for urgent issue) that must be paid before a pomorska knjižica, brodarska knjižica or identification document is issued. Its preamble cites only cl. 137(7) of the Zakonik and cl. 78(5) of the ZPLUV, which authorise conditions, manner of issue, content and forms and say nothing of fees. Zakon o lučkim kapetanijama (NN 118/18) cl. 71(2)-(3) treats such fees as state-budget revenue and authorises the minister to regulate only the \"način obračuna\"; cl. 84 of the same law keeps the Naredba o visini naknade za isprave i knjige (NN 5/17) in force for these fees. A pravilnik that fixes the amount is therefore either unauthorised or an unnoticed replacement of a narrower instrument. The amounts (13 and 38 EUR) are a payment duty on citizens and fall under Ustav cl. 51 and 90.",
+   "defence": "The fees may rest on cl. 71 of Zakon o lučkim kapetanijama (fees as revenue of the state budget) read with the general power of the minister, and cl. 97 of this pravilnik repeals the Naredba, so the minister may argue that he replaces his own earlier act.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-06",
+  "bylaw": "2024/21/344",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/21/344",
+   "title": "Pravilnik o pomorskim i brodarskim knjižicama te postupcima i načinu prijave i odjave na obvezno mirovinsko i zdravstveno osiguranje",
+   "id": "2024/21/344#2",
+   "category": "web_only",
+   "bylaw_provision": "cl. 83 (binding user instructions and specifications of the CIMIS system)",
+   "bylaw_quote": "sustav CIMIS se koristi sukladno korisničkim uputama, tehničkoj dokumentaciji i specifikacijama koje donosi ministarstvo i koje imaju obvezujuću snagu.",
+   "law_provision": "Ustav cl. 90 st. 2",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "Cl. 83(1) gives binding force to user instructions, technical documentation and specifications issued by the ministry, and cl. 83(2) says they are published within CIMIS itself. The binding content (formats, steps, deadlines or data requirements of the electronic filing system that crew members and shipowners must use) is thus created by an act outside Narodne novine and not authorised by the Zakonik or the ZPLUV, whose delegations in cl. 137(7) and cl. 78(5) cover the pravilnik only. Publication inside a log-in system does not meet the requirement of Ustav cl. 90 that regulations be published in an accessible way in accordance with law.",
+   "defence": "The instructions may be seen as technical operating instructions, not regulations, and they are publicly available in CIMIS.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-07",
+  "bylaw": "2024/21/344",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/21/344",
+   "title": "Pravilnik o pomorskim i brodarskim knjižicama te postupcima i načinu prijave i odjave na obvezno mirovinsko i zdravstveno osiguranje",
+   "id": "2024/21/344#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "cl. 55 (days outside navigation for income tax) and cl. 54",
+   "bylaw_quote": "Za potrebe godišnjeg obračuna poreza na dohodak broju dana plovidbene službe člana posade pribrajaju se i dani izvan plovidbe:",
+   "law_provision": "Pomorski zakonik cl. 128(11)",
+   "law_quote": "način dokazivanja broja dana u plovidbi, propisuje ministar nadležan za poslove financija, uz prethodno mišljenje ministra.",
+   "explanation": "Cl. 55-65 and cl. 76-78 regulate which days count towards the 183 days for the pomorski dodatak, how they are proven, the 15 January deadline for filing them and the transmission of the data to the tax administration. Under cl. 128(11) of the Zakonik the way of proving the number of days at sea is for the Minister of Finance, with the opinion of the sea minister. The preamble of this pravilnik cites only the sea minister's powers (cl. 137(7) Zakonik, cl. 78(5) ZPLUV), not cl. 128(11) or cl. 129(8). Cl. 54 also makes only certified service count as evidence, and cl. 63(1) sets a hard 15 January deadline, so a tax benefit depends on rules made by an authority that the law did not designate.",
+   "defence": "Cl. 129(8) gives the sea minister the power over the procedure of prijava, and the days outside navigation may be treated as data for that registration; the Minister of Finance's own pravilnik may also refer to these data.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-10",
+  "bylaw": "2007/93/2812",
+  "kind": "single",
+  "a": {
+   "bylaw": "2007/93/2812",
+   "title": "Pravilnik o utvrđivanju uvjeta zdravstvene sposobnosti članova posade pomorskih brodova, brodica i jahti",
+   "id": "2007/93/2812#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "cl. 36 (monthly transfer of examination data to HZMR)",
+   "bylaw_quote": "Ovlaštena zdravstvena ustanova ili ordinacija za pregled članova posade dužna je jednom mjesečno dostaviti Hrvatskom zavodu za medicinu rada podatke o obavljenim zdravstvenim pregledima članova posade",
+   "law_provision": "Pomorski zakonik cl. 131(9)",
+   "law_quote": "Način, uvjeti, opseg i sadržaj utvrđivanja zdravstvene sposobnosti članova posade brodova utvrđuje ministar nadležan za poslove zdravstva uz suglasnost ministra.",
+   "explanation": "Cl. 131(9) of the Zakonik authorises the health minister to regulate the manner, conditions, extent and content of establishing the health fitness of seafarers. Cl. 36 of the pravilnik obliges every authorised clinic to send health-examination data of identifiable crew members to a state institute every month, which is a collection and transfer of health data (special category personal data) with no basis in the Zakonik. The cl. 131 authorisation covers determining fitness, not building a central health database; Ustav cl. 37 requires a legal basis for the use of personal data.",
+   "defence": "The transfer may be an element of the \"način\" of the fitness assessment and of the supervision of the authorised institutions, and the institute is the second-instance body under cl. 37-39.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-15",
+  "bylaw": "2005/51/979",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/51/979",
+   "title": "Pravilnik o rukovanju opasnim tvarima, uvjetima i načinu obavljanja prijevoza u pomorskom prometu, ukrcavanja i iskrcavanja opasnih tvari, rasutog i ostalog tereta u lukama, te načinu sprječavanja širenja isteklih ulja u lukama",
+   "id": "2005/51/979#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "cl. 12(4) (costs of the expert borne by the declarant)",
+   "bylaw_quote": "Troškove za rad stručnjaka snosi podnositelj deklaracije.",
+   "law_provision": "Pomorski zakonik cl. 56c(1)",
+   "law_quote": "Rukovanje opasnim i štetnim tvarima u lukama i pomorskom prometu, kao i uvjeti i način pod kojima se obavlja ukrcavanje i iskrcavanje opasnih i štetnih tvari, rasutog i ostalih tereta u lukama, te način sprječavanja onečišćenja, propisat će ministar.",
+   "explanation": "When the harbour master inspects dangerous goods before entry, the cl. 12(4) obliges the declarant to bear the costs of the expert whose presence the harbour master requests. The Zakonik authorises the minister to regulate handling, conditions and the manner of loading, unloading and preventing pollution, not to impose costs of an official inspection on private parties. The cost shifting is a financial duty created without a statutory basis.",
+   "defence": "The costs of an expert requested for a specific consignment can be seen as part of the \"uvjeti i način\" of handling dangerous goods.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-18",
+  "bylaw": "2025/52/685",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/52/685",
+   "title": "Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom",
+   "id": "2025/52/685#1",
+   "category": "remedies",
+   "bylaw_provision": "cl. 135(3) (no appeal against the declaration of invalidity of a lost certificate)",
+   "bylaw_quote": "Protiv rješenja iz stavka 2. ovog članka žalba nije moguća.",
+   "law_provision": "Zakon o općem upravnom postupku cl. 105(1)",
+   "law_quote": "Protiv prvostupanjskog rješenja stranka ima pravo izjaviti žalbu drugostupanjskom tijelu, ako zakonom žalba nije isključena.",
+   "explanation": "Cl. 135(2) has the ministry declare a lost Svjedodžba or Ovjera invalid by rješenje, and cl. 135(3) states that no appeal is possible. ZUP cl. 105(1) gives the party the right of appeal against a first-instance rješenje unless an appeal is excluded by a law (zakon). A ministerial pravilnik is not a law, so the exclusion has no legal basis, and the Zakonik provisions on the VTS service (cl. 75.a-75.ć) contain no such exclusion. The same pravilnik also leaves cl. 137 (annulment and removal of certificates by rješenje for forged papers, health incapacity or a serious breach of duty) without any remedy provision, and cl. 135(4) requires publication in Narodne novine at the party's cost.",
+   "defence": "The exclusion may be seen as lawful because a rješenje on a lost certificate only records a fact and the party can still go to the administrative court; in the department the minister is the head of the body, so no second-instance body may exist.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G185-28",
+  "bylaw": "2024/21/344",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/21/344",
+   "title": "Pravilnik o pomorskim i brodarskim knjižicama te postupcima i načinu prijave i odjave na obvezno mirovinsko i zdravstveno osiguranje",
+   "id": "2024/21/344#6",
+   "category": "contra_legem",
+   "bylaw_provision": "cl. 97 point 7 (partial repeal of the Naredba NN 5/17)",
+   "bylaw_quote": "odredbe članka 1. stavka 1. točke 2., 3. i 4. Naredbe o visini naknade za isprave i knjige koje izdaju lučke kapetanije",
+   "law_provision": "Zakon o lučkim kapetanijama cl. 84",
+   "law_quote": "Do stupanja na snagu posebnog propisa kojim se uređuje nacionalni plan traganja i spašavanja ljudskih života na moru, naknade za utvrđivanje sposobnosti brodica za plovidbu i baždarenje brodica te naknade za isprave i knjige koje izdaju lučke kapetanije ostaju na snazi:",
+   "explanation": "Zakon o lučkim kapetanijama cl. 84 keeps the Naredba on fees for documents and books issued by harbour offices in force until a special regulation on the national search-and-rescue plan enters into force. Cl. 97 point 7 of the pravilnik repeals items 2-4 of cl. 1(1) of that Naredba (the fees for pomorska knjižica and identification papers) and replaces them with the amounts in Prilog I. A ministerial regulation thus ends the effect of an instrument which a statute keeps in force until a stated event, which has not been shown to have occurred. This supports the finding on the fees (finding 1) and also leaves the question whether the repealed Naredba had an independent basis.",
+   "defence": "The Naredba was itself a ministerial instrument, and cl. 84 only preserves it \"do stupanja na snagu posebnog propisa\"; the minister may replace it by a later regulation of the same rank.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
