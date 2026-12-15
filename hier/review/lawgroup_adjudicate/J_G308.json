@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G308-02",
+  "bylaw": "2020/5/61",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/5/61",
+   "title": "Pravilnik o proizvodnji brašna i pekarskih proizvoda",
+   "id": "2020/5/61#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "preambula i čl. 1.-12. (cijeli Pravilnik)",
+   "bylaw_quote": "Na temelju članka 128. stavka 4. Zakona o poljoprivredi (»Narodne novine«, broj 118/18)",
+   "law_provision": "Zakon o poljoprivredi, čl. 128. (brisan) - Zakon o izmjenama i dopunama Zakona o poljoprivredi, čl. 51. (NN 52/21, 2021/52/1054)",
+   "law_quote": "Naslov iznad članka i članak 128. brišu se.",
+   "explanation": "The only authorisation cited (čl. 128. st. 4 ZoP, 118/18) was deleted by NN 52/21 with effect from 2021-05-15, and the same act removed 'uvjeti za proizvodnju i stavljanje brašna na tržište' from čl. 1 ZoP. The Pravilnik was not repealed and the 2021 act has no transitional rule keeping it alive (ZoP čl. 189 only saves the older NN 142/13 pending new rules). It still imposes duties on millers and bakers: EPB annual report by 31 January (čl. 4), KEUB book kept in every bakery, certified yearly by an inspector (čl. 7-12), 2-year retention (čl. 11), electronic-keeping conditions (čl. 12). Ustav čl. 16 and čl. 90 require such duties to rest on a law. I searched the whole current ZoP (brašn, KEUB, evidencij) and the acts of 2021/52, 2022/152, 2024/152: no replacement basis; I did not find another sector law (Zakon o hrani, official controls) giving the Minister this power, but could only check titles of other laws.",
+   "defence": "The Ministry may argue the duties follow from general traceability rules (Zakon o hrani, Reg. 178/2002) and from other ZoP provisions, and that an unrepealed bylaw remains valid until annulled; the max-flour-per-product table also serves inspections.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G308-04",
+  "bylaw": "2024/103/1788",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/103/1788",
+   "title": "Pravilnik o Upisniku maslinika",
+   "id": "2024/103/1788#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1. t. c) i d), čl. 5. st. 2. i 4., čl. 6. st. 1., 3. i 4.",
+   "bylaw_quote": "Obvezu evidentiranja u Upisnik maslinika imaju:",
+   "law_provision": "Zakon o poljoprivredi, čl. 121.a st. 3. i 4. (NN 52/21, 2021/52/1054)",
+   "law_quote": "Poljoprivrednici iz stavka 1. ovog članka obvezni su u Upisnik voćnjaka i Upisnik maslinika prijaviti Agenciji za plaćanja tražene podatke",
+   "explanation": "ZoP čl. 121.a st. 3 puts the duty to report to the Upisnik only on farmers whose olive groves are in ARKOD, and st. 4 lets the Minister regulate only 'način vođenja upisnika, vrste podataka i provjere te rokove dostave podataka iz stavka 2.'. The Pravilnik creates new duties for two groups the law does not name: uljare (čl. 5 st. 2: collect and forward forms; čl. 6 st. 1: annual production data by 15 February) and trgovci (čl. 6 st. 3-4: stock data by 10 October), with a size test borrowed from the Zakon o računovodstvu and a shop-class Pravilnik, and čl. 8 st. 1 makes non-delivery a matter for inspekcijski nadzor. The 2024 amendment (NN 152/24, čl. 34) added a misdemeanour for not delivering 'podatke iz članka 121.a', so the extra duties are sanction-backed. I searched all of ZoP for maslin/uljar: no provision obliges oil mills or traders to report; the other hits concern panels and market standards.",
+   "defence": "Čl. 121.a st. 2 says production and stock data 'dodatno se vode' for EU reporting and st. 4 lets the Minister set data types and deadlines, which implies someone must deliver them; mills and traders are the only holders of that data, and EU olive-oil reporting rules require it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G308-05",
+  "bylaw": "2024/103/1788",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/103/1788",
+   "title": "Pravilnik o Upisniku maslinika",
+   "id": "2024/103/1788#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1. t. a) i b)",
+   "bylaw_quote": "pravne i fizičke osobe koje se bave uzgojem maslina te u vlasništvu, najmu ili na neki drugi način, provode poljoprivrednu djelatnost",
+   "law_provision": "Zakon o poljoprivredi, čl. 121.a st. 1. (NN 52/21)",
+   "law_quote": "kao i o poljoprivrednicima koji posjeduju voćnjake i maslinike upisane u ARKOD sustav.",
+   "explanation": "The law's Upisnik maslinika covers farmers whose olive groves are registered in ARKOD. The Pravilnik extends the registration duty to growers with more than 20 trees whose land is not in ARKOD (t. a) and even to persons not in the Upisnik poljoprivrednika at all ('neevidentirani proizvođači maslina', t. b), enforced through the mills (čl. 5 st. 1) and inspection (čl. 8). That widens the circle of obliged persons beyond čl. 121.a st. 1 and 3, and the 20-tree threshold is the Ministry's own. Authorisation in st. 4 concerns data type, verification and deadlines, not who must register.",
+   "defence": "Čl. 121.a st. 1 says the Upisnik holds 'ažurirane podatke o karakteristikama maslinika', which arguably covers all olive groves, and the Agency needs complete data for EU olive-oil reporting.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]

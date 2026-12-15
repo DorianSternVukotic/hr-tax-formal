@@ -1,0 +1,44 @@
+[
+ {
+  "key": "G308-02",
+  "bylaw": "2020/5/61",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 st. 3 (also čl. 3 st. 3, čl. 7-12; preamble cites only ZoP čl. 128 st. 4)",
+  "bylaw_quote": "Proizvođači brašna dužni su popunjeni izvještaj o sveukupnoj proizvodnji i prometu brašna (Obrazac EPB) za razdoblje od 1. siječnja do 31. prosinca prethodne godine, dostaviti Ministarstvu zaključno 31. siječnja svake godine.",
+  "law_provision": "Zakon o izmjenama i dopunama Zakona o poljoprivredi čl. 51 (2021/52/1054), deleting ZoP čl. 128 (2018/118/2343); same act čl. 1 (flour struck from the law's subject) and čl. 77 (flour misdemeanour čl. 179 deleted); ZSDU čl. 38 st. 1 (2019/66/1290)",
+  "law_quote": "Naslov iznad članka i članak 128. brišu se.",
+  "reason": "The only cited basis, ZoP čl. 128 st. 4, was deleted by 2021/52/1054 čl. 51 (in force 15 May 2021). The same act struck 'uvjeti za proizvodnju i stavljanje brašna na tržište' from the law's subject (čl. 1) and deleted the flour misdemeanour (čl. 77); its final provisions (čl. 80-85) keep nothing alive, unlike ZoP 2018 čl. 189, which had expressly saved the 2013 predecessor, and no act in the cache repeals the 2020 Pravilnik. The Pravilnik still imposes duties: an annual EPB report to the Ministry by 31 January (čl. 4 st. 3), a KEUB ledger in every bakery stamped by an inspector each January (čl. 7-9, 12) and 2-year retention (čl. 11). No other law gives the express authorisation that ZSDU čl. 38 st. 1 requires: ZoP čl. 78 st. 2 covers only quality requirements, the Zakon o hrani 2023 says nothing on flour, and the 2004 flour law was repealed by 2015/30/612. The remit 'nadzor uvjeta za proizvodnju i stavljanje brašna na tržište' in the Zakon o Državnom inspektoratu (2023/67/1102 čl. 6) only says who inspects and gives no power to prescribe duties, so the Pravilnik is an orphan that still imposes duties without a legal basis.",
+  "one_line": "The flour and bakery rulebook still requires mills to report to the Ministry every year and bakeries to keep inspector-stamped flour ledgers, although the law article it was based on was deleted in 2021 and nothing replaced it."
+ },
+ {
+  "key": "G308-04",
+  "bylaw": "2024/103/1788",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 st. 1 t. c) i d), čl. 5 st. 2 i 4, čl. 6 st. 1-4",
+  "bylaw_quote": "Podatke o količini maslina predanih na preradu i podatke o proizvodnji maslinovog ulja iz članka 3. točke 2. podtočaka 2.1. i 2.2. ovoga Pravilnika dostavljaju uljare do 15. veljače tekuće godine",
+  "law_provision": "Zakon o poljoprivredi čl. 42 st. 1, 2 i 9 with čl. 51 st. 1 (2018/118/2343, unchanged); čl. 121.a st. 2 i 4 (added by 2021/52/1054 čl. 49)",
+  "law_quote": "Vrstu, opseg, način, rokove i učestalost dostavljanja podataka iz stavka 2. ovoga članka kojih se mora pridržavati korisnik iz stavka 1. ovoga članka u skladu s odredbama uredbi iz članka 2. ovoga Zakona ministar propisuje pravilnicima.",
+  "reason": "Mills and olive-oil traders must meet the marketing standards under ZoP čl. 51 st. 1 (Glava III), which makes them 'obveznici pravila' under čl. 42 st. 1. Čl. 42 st. 2 obliges them by law to deliver requested data to the competent and implementing bodies, and st. 9 lets the minister set the type, scope, method, deadlines and frequency; the article has been unchanged since 2018/118/2343. Čl. 121.a st. 2 and 4 also presuppose delivery of olive-oil production and stock data for EU reporting, data that only mills and stockholders hold, and NN 152/24 (čl. 172.b st. 1 t. 47) sanctions non-delivery of čl. 121.a data as the bylaw specifies. The duties of uljare and trgovci therefore have a statutory basis, and citing only čl. 121.a st. 4 in the preamble is at most a formal flaw. The mills' intermediary role in registering non-ARKOD growers (čl. 5 st. 1-2) stands or falls with G308-05.",
+  "one_line": "Olive mills and large olive-oil traders can lawfully be required to report production and stocks: a general article of the agriculture law already obliges market operators to supply requested data and lets the minister set the details."
+ },
+ {
+  "key": "G308-05",
+  "bylaw": "2024/103/1788",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 st. 1 t. b) (with čl. 5 st. 1, čl. 6 st. 3, čl. 7 st. 2, čl. 8 st. 1)",
+  "bylaw_quote": "a nisu upisani u Upisnik poljoprivrednika i nemaju površine pod nasadom/nasadima maslina registrirane u ARKOD sustavu, a na nasadu/nasadima ukupno broje više od 20 stabala maslina (u daljnjem tekstu: neevidentirani proizvođači maslina)",
+  "law_provision": "Zakon o poljoprivredi čl. 121.a st. 1, 3 i 4 (added by 2021/52/1054 čl. 49); čl. 172.b st. 1 t. 47 i st. 4 (2022/152/2374, t. 47 as amended by 2024/152/2517 čl. 34)",
+  "law_quote": "Poljoprivrednici iz stavka 1. ovog članka obvezni su u Upisnik voćnjaka i Upisnik maslinika prijaviti Agenciji za plaćanja tražene podatke i sve promjene karakteristika voćnjaka i maslinika u roku od 15 dana od nastanka promjena.",
+  "reason": "ZoP čl. 121.a st. 3 puts the reporting duty only on the st. 1 farmers, whose olive groves are entered in ARKOD. Čl. 121.a st. 4 lets the minister regulate the register, data types, checks and deadlines but not add obliged persons; čl. 138 st. 2, by contrast, expressly lets the minister designate who must report. Yet čl. 4 st. 1 t. b) of the Pravilnik obliges growers with more than 20 trees who are in neither the Upisnik poljoprivrednika nor ARKOD to register through the mill form (čl. 5 st. 1), to report olive-oil stocks every year by 10 October (čl. 6 st. 3) and to report changes (čl. 7 st. 2). Non-compliance leads to inspection (čl. 8) and, since NN 152/24, to a misdemeanour fine that also reaches natural persons (čl. 172.b st. 1 t. 47 and st. 4); such growers need not be registered farmers (čl. 118 st. 3), are not CMO rule addressees under čl. 42, and a penalty clause pointing to 'podatke iz članka 121.a' cannot widen the circle that čl. 121.a st. 3 sets. Point a) (registered farmers with groves outside ARKOD) is defensible, because čl. 121 st. 2 already obliges them to enter all the land they use in ARKOD.",
+  "one_line": "The olive-grove rulebook makes growers with more than 20 trees who are not registered farmers sign up and report their olive-oil stocks every year, on pain of a fine, although the law puts that duty only on farmers whose groves are in the ARKOD land register."
+ }
+]
