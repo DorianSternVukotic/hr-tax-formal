@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G246-00",
+  "bylaw": "2016/116/2570",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/116/2570",
+   "title": "Fee for foreign-flag yachts and brodice is set by flag, not by the statutory criteria",
+   "id": "2016/116/2570#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1. točka a) i st. 4.-5. s Prilozima 1. i 2. (u vezi s čl. 7.)",
+   "bylaw_quote": "a) plovni objekti strane državne pripadnosti,",
+   "law_provision": "Pomorski zakonik, čl. 51. st. 7. (NN 17/19, 2019/17/360)",
+   "law_quote": "Naknada se utvrđuje u odnosu na kategoriju, vrstu, veličinu i namjenu, kao i vrstu i snagu pogonskog stroja plovnog objekta.",
+   "explanation": "The Zakonik fixes the criteria for the safety-of-navigation fee: category, type, size, purpose and type and power of the engine (čl. 51. st. 7), and čl. 51. st. 6 makes 'vlasnici ili korisnici jahti i brodica' liable without any distinction by flag. The 2004 text had a separate fee for foreign yachts and brodice (čl. 12. st. 3, still recalled in čl. 1021. st. 3), and 2015/26/540 deleted the fee reference from čl. 12. The Pravilnik nevertheless splits the vessels by nationality: Croatian-flag yachts and brodice pay only length x 10 or 25 kn (čl. 7., no engine power), while 'ostali plovni objekti' (foreign, stateless, unknown flag) pay the Prilog formulas, e.g. 2*Puk + 45*L for a yacht under 40 m with an engine under 3000 kW, which is several times higher for the same size. Flag is not a statutory criterion, and a higher charge on vessels of other Member States' flags/owners also raises Art. 18 and 56 TFEU (not checked against EU texts here).",
+   "defence": "Flag may be a proxy for 'namjena' or 'kategorija' (foreign yachts are in transit/charter use), and the engine-power formula could be said to implement the 'snaga pogonskog stroja' criterion. Against that, the Croatian-flag group has no engine-power element at all, and the line is drawn by nationality, not by use.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-01",
+  "bylaw": "2016/116/2570",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/116/2570",
+   "title": "Duties to self-report (boravak, non-receipt of invoice) and payment procedure go beyond the delegation",
+   "id": "2016/116/2570#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1. st. 1., čl. 3. st. 3. i 6., čl. 9. st. 1.-3.",
+   "bylaw_quote": "dužan je to prijaviti najkasnije do kraja siječnja iduće godine.",
+   "law_provision": "Pomorski zakonik, čl. 51. st. 10. (NN 17/19, 2019/17/360)",
+   "law_quote": "Visinu naknade za sigurnost plovidbe iz stavka 6. ovoga članka, osnovice za njezin obračun i pojedine izvanredne okolnosti, odnosno okolnosti koje nisu redovita plovidba iz stavka 8. ovoga članka pravilnikom propisuje ministar uz prethodnu suglasnost ministra nadležnog za poslove financija.",
+   "explanation": "The delegation (čl. 51. st. 10, earlier st. 7) covers three things: the amount, the calculation base and the exceptional circumstances in which no fee is due. Čl. 1. st. 1 of the Pravilnik claims much more ('nastanak obveze plaćanja ... vrijeme i način njezina plaćanja'), and the text creates new duties for owners and users: to report a stay or voyage in advance to the nearest harbour master (čl. 3. st. 3, for čamci and foreign yachts), to prove the exceptional circumstances with documents attached to a request for exemption (čl. 3. st. 6) and, on pain of consequences the Pravilnik does not name, to report by the end of January that no invoice was ever received (čl. 9., with a chain of persons who must report if the last owner cannot). Neither čl. 51 nor čl. 192. st. 3 (deregistration after two years of non-payment) contains such duties. A duty imposed on citizens needs a law (Ustav čl. 16, 5).",
+   "defence": "'Vrijeme i način plaćanja' are technical implementation details of a fee whose amount the minister sets, and the reporting duties merely make the fee collectable; čl. 51. st. 8 itself speaks of 'izvanredne okolnosti', which someone has to document.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-02",
+  "bylaw": "2016/116/2570",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/116/2570",
+   "title": "Annual indivisible fee and presumption of sailing for every registered vessel",
+   "id": "2016/116/2570#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 2., čl. 4. st. 2. i 4., čl. 5. st. 1.",
+   "bylaw_quote": "Smatra se da plovni objekt hrvatske državne pripadnosti plovi i boravi u unutarnjim morskim vodama ili teritorijalnom moru Republike Hrvatske dokle god je upisan u hrvatski upisnik, osim ako se ne dokaže suprotno.",
+   "law_provision": "Pomorski zakonik, čl. 51. st. 6. (NN 17/19, 2019/17/360)",
+   "law_quote": "vlasnici ili korisnici jahti i brodica te plovila unutarnje plovidbe plaćaju naknadu za sigurnost plovidbe i zaštitu mora od onečišćenja kada plove ili borave u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske.",
+   "explanation": "The statutory trigger is that the owner or user sails or stays in Croatian waters. The Pravilnik replaces the fact by a presumption that every registered Croatian vessel sails or stays there as long as it is registered, reverses the burden of proof to the owner, makes the fee for any stay (even one day) a full-year fee that cannot be reduced (čl. 4. st. 2 and 4), and charges the whole year to whoever is registered as owner when the invoice is issued, not to the person who owned or used it (čl. 5. st. 1). A vessel laid up on land, or sold during the year, is still charged. This widens the liability the law ties to actual sailing or staying, and a financial burden may be set only by law.",
+   "defence": "The law gives the minister the 'osnovica' and the calculation of the fee, and an annual fee with a registry-based presumption is a reasonable simplification; the owner can rebut the presumption ('osim ako se ne dokaže suprotno') and čl. 5. st. 2 allows collecting from the user.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-04",
+  "bylaw": "2024/77/1319",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/77/1319",
+   "title": "Fees for pregled of plutajući objekti and for supervision of self-building are set by the minister without a basis",
+   "id": "2024/77/1319#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1.-2. i čl. 10. st. 1.",
+   "bylaw_quote": "2. za plutajući objekt unutarnje plovidbe za osobne potrebe: 53 eura.",
+   "law_provision": "Zakon o plovidbi i lukama unutarnjih voda, čl. 65. st. 4., čl. 62. st. 1. i čl. 44. st. 3. (NN 144/21)",
+   "law_quote": "Za tehnički pregled čamca plaća se naknada čiju visinu pravilnikom propisuje ministar.",
+   "explanation": "The preamble rests on čl. 93.a st. 2 Pomorskog zakonika (brodica) and čl. 65. st. 4 and čl. 66. st. 5 ZPLUV, which authorise the minister to set fees for the technical inspection and calibration of a čamac only. The Pravilnik also fixes fees for the inspection of a plutajući objekt unutarnje plovidbe (53/106 eura, čl. 4.) and charges 33 eura for 'tehnički nadzor gradnje' of a čamac, plutajući objekt or pristan built for personal use (čl. 10.). For plutajući objekti, čl. 62. st. 1 ZPLUV applies the rules on a ship, and for a ship čl. 44. st. 3 says the fee 'određuju ovlaštena tijela', not the minister; čl. 64. (supervision of building of a čamac) has no fee provision at all. A fee is a financial duty and needs a legal basis (Ustav čl. 16, 5).",
+   "defence": "The harbour master carries out the work (čl. 60. st. 5 ZPLUV) and the minister, as the superior of the harbour master, may set a tariff for the body's own services; the pristan is expressly subject to the čl. 65. st. 1 inspection (čl. 69. st. 2), so a fee in the same pravilnik follows naturally.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-05",
+  "bylaw": "2024/77/1319",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/77/1319",
+   "title": "Surcharge of 400 percent and duty to bear the official's travel costs abroad",
+   "id": "2024/77/1319#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. i čl. 7. st. 1.-3.",
+   "bylaw_quote": "naknada iz članka 2. ovoga Pravilnika se uvećava za 400 %.",
+   "law_provision": "Pomorski zakonik, čl. 93.a st. 1.-2. (NN 17/19, 2019/17/360)",
+   "law_quote": "Ministar će pravilnikom propisati visinu naknade iz stavka 1. ovoga članka za troškove tehničkog nadzora, odnosno baždarenja brodice.",
+   "explanation": "Čl. 93.a. st. 1 sets a fee for the costs of the technical supervision actually carried out, and st. 2 lets the minister prescribe 'visinu' of it. Čl. 6 multiplies the fee fivefold when the owner chooses another place in Croatia, and čl. 7 makes the owner organise and bear all travel, accommodation (hotel of three stars or more with breakfast) and per diem of the civil servant for inspections abroad, 'osim naknada koje su propisane ovim Pravilnikom'. Neither the Zakonik nor čl. 65. st. 4 ZPLUV mentions travel costs or a surcharge; the 400 percent is not tied to the costs the fee is meant to cover. Such financial duties go beyond setting the amount.",
+   "defence": "The surcharge and the cost rule are part of the 'visina naknade': they make the owner pay the real extra cost of a service he asks for outside the normal place, and the fee is expressly a cost-based fee.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-06",
+  "bylaw": "2012/128/2733",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/128/2733",
+   "title": "Inspection sampling and testing costs are put on the shipowner without a legal basis",
+   "id": "2012/128/2733#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 23. st. 6.",
+   "bylaw_quote": "Troškove uzimanja uzoraka i ispitivanja snosi brodar.",
+   "law_provision": "Pomorski zakonik, čl. 49.b st. 5.",
+   "law_quote": "Ministar će u suglasnosti s ministrom nadležnim za zaštitu okoliša donijeti propis o upravljanju i nadzoru balastnih voda.",
+   "explanation": "Čl. 49.b st. 5 authorises a propis 'o upravljanju i nadzoru balastnih voda'. Čl. 23. st. 6 of the Pravilnik shifts the cost of sampling and laboratory analysis ordered by an inspector to the 'brodar', whatever the result of the analysis (the sentence is not limited to cases where a violation is found, unlike st. 5). I searched the whole Zakonik for provisions on inspection costs ('snosi troškove', 'troškove uzimanja', 'troškove ispitivanja') and for čl. 165.-174. on inspekcijski nadzor and found no rule that makes the inspected person pay for inspection analyses. A cost burden on a private person needs a statutory basis (Ustav čl. 16).",
+   "defence": "'Nadzor' in the delegation is broad enough to cover who bears the costs of sampling, and the Convention (not checked) allows port-state sampling; the shipowner is the one who benefits from the discharge.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-09",
+  "bylaw": "2007/82/2601",
+  "kind": "single",
+  "a": {
+   "bylaw": "2007/82/2601",
+   "title": "Inspector may ban the agent's activity for up to a year by decision; no such power in the law",
+   "id": "2007/82/2601#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21. st. 1. i 2.",
+   "bylaw_quote": "Osoba ovlaštena za obavljanje inspekcijskog nadzora rješenjem će pomorskom agentu privremeno zabraniti obavljanje pomorsko-agencijskih poslova",
+   "law_provision": "Pomorski zakonik, čl. 683. i čl. 166. (NN 181/04, 2004/181/3142)",
+   "law_quote": "Uvjete za obavljanje djelatnosti pomorskog agenta, te prava i obveze pomorskog agenta, osim onih propisanih ovim Zakonikom, propisuje ministar.",
+   "explanation": "Čl. 683 authorises the minister to set 'uvjete za obavljanje djelatnosti' and 'prava i obveze' of the agent. Čl. 21 goes further and creates an administrative measure: the inspector issues a decision temporarily banning the agency business for up to a year (for lack of financial security, missing cards, or whenever the agent 'ne obavlja svoje dužnosti sukladno ovom Pravilniku'). The Zakonik lists the objects of inspection in čl. 165.-166. (ships, harbours, navigation, pollution, crews) and does not include the agency business, and its offence provision for agents (čl. 1014: fines for acting against the propisi from čl. 683) provides a fine, not a ban. I searched the Zakonik for 'agent' and inspection powers and found no power to prohibit the business. Banning a business limits the freedom of enterprise (Ustav čl. 49) and rights may be limited only by law (čl. 16).",
+   "defence": "A ban until defects are removed is a condition-enforcement mechanism that follows from the power to set conditions, and inspectors of safety of navigation are expressly named in čl. 165. as supervising 'propisa ... donesenih na temelju ovoga Zakonika'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-11",
+  "bylaw": "2020/39/830",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/39/830",
+   "title": "General duty of every vessel and every person to report defects of aids to navigation",
+   "id": "2020/39/830#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 50. st. 1.",
+   "bylaw_quote": "Svaki plovni objekt, odnosno svaka osoba koja utvrdi neispravnost objekta sigurnosti plovidbe",
+   "law_provision": "Pomorski zakonik, čl. 53. st. 4. i 7.; čl. 52. st. 11. (NN 26/15, 2015/26/540)",
+   "law_quote": "Fizičke ili pravne osobe koje postavljaju i/ili održavaju objekte sigurnosti plovidbe dužne su dostavljati podatke o objektima sigurnosti plovidbe u registar iz stavka 1. ovoga članka.",
+   "explanation": "The delegations in čl. 52. st. 11 and čl. 53. st. 7 allow the minister to set 'podrobnije obveze' of persons who place and maintain aids to navigation and to regulate the Registar. Čl. 50. st. 1 of the Pravilnik instead obliges every vessel and every person who notices a defect or a mismatch between the Registar, the charts or the 'Oglas za pomorce' and the real state to file a report through the Registar's module ('dužna je izvršiti prijavu'). That is a new duty for an unlimited group of persons, not an obligation of those who place and maintain the objects. I searched the Zakonik for 'neispravnost' and 'objekt sigurnosti plovidbe': čl. 53. st. 4-5 binds only the persons who place or maintain objects, and no provision obliges ordinary vessels or persons to report defects of aids to navigation.",
+   "defence": "The duty is a safety-of-navigation measure that follows from the minister's power to prescribe the system of 'balisaža' and the registry (čl. 54. st. 6, čl. 53. st. 7), and it has no sanction attached.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G246-14",
+  "bylaw": "2021/106/1862",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/106/1862",
+   "title": "Harbour master's approval and power to prohibit sea trials are not in the law",
+   "id": "2021/106/1862#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. st. 1. i čl. 13.",
+   "bylaw_quote": "podnijeti zahtjev za izdavanje odobrenja za obavljanje pokusne plovidbe.",
+   "law_provision": "Pomorski zakonik, čl. 83. st. 1. i 4. (NN 181/04, 2004/181/3142)",
+   "law_quote": "Uvjete i način obavljanja pokusne plovidbe osim uvjeta propisanih Tehničkim pravilima propisuje ministar.",
+   "explanation": "Čl. 83 requires a pregled before a trial and lets the minister prescribe the 'uvjeti i način' of trials. Čl. 11 of the Pravilnik adds a permit: the shipyard or owner must apply to the harbour master at least 8 days before, with the place, time, list of works and area, and čl. 13 empowers the harbour master to prohibit a trial. The Zakonik does not provide any permit or prohibition by the harbour master for trials at sea. By contrast, the sister law for inland waters (ZPLUV čl. 45. st. 6) expressly says that the harbour master determines place, time and period of the trial by decision, and its offence clause covers a trial 'bez rješenja lučke kapetanije', showing that the legislator regulates such a permit by law where it wants one. I searched the Zakonik for 'pokusn' and found only čl. 83-84 (and čl. 1021, 1025).",
+   "defence": "A permit with a short notice period is a 'način obavljanja' within čl. 83. st. 4, and a ban on a trial that endangers navigation may be seen as a safety measure in the same field.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
