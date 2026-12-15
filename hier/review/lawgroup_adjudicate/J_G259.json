@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G259-00",
+  "bylaw": "2021/86/1586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/86/1586",
+   "title": "Uredba o graničnim vrijednostima sadržaja hlapivih organskih spojeva u određenim bojama i lakovima koji se koriste u graditeljstvu i proizvodima za završnu obradu vozila",
+   "id": "2021/86/1586#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 1-4",
+   "bylaw_quote": "pravna i fizička osoba koja je vlasnik ili nositelj prava nad takvom građevinom i vlasnik takvog vozila, odnosno njihov opunomoćenik, može kupiti i koristiti proizvode iz članaka 4. i 5. ove Uredbe koji odstupaju od graničnih vrijednosti",
+   "law_provision": "Zakon o zaštiti zraka, čl. 48.b st. 1 (added by NN 57/2022, 2022/57/808, in force 2022-05-28), with čl. 101 (misdemeanour for not obtaining the consent)",
+   "law_quote": "Ministarstvo izdaje suglasnost za kupovinu i korištenje strogo ograničenih količina proizvoda koji odstupaju od graničnih vrijednosti sadržaja hlapivih organskih spojeva",
+   "explanation": "In force today (no repeal or amendment of the Uredba found in nn_index; it replaced NN 69/13). Čl. 8 lets owners of protected cultural-heritage buildings and oldtimers buy and use over-limit paints freely and only notify the Ministry of the point of sale and quantity within 30 days AFTER the purchase (st. 2-3), and then buy only wholesale (st. 4). Since NN 57/22 the law itself regulates the same exemption (čl. 48.b): a prior written consent (suglasnost) by the Ministry on a request with proof of ownership, proof of protected status and a test report, decided by rješenje within 30 days, valid 2 years, and čl. 101 now fines whoever does not obtain it. The bylaw was never aligned: it replaces a prior-consent regime by an after-the-fact notice, so a reader following the Uredba commits the misdemeanour the law defines. I checked the amending act 2022/57/808 and the whole law (search: hlapiv, premaz, oldtimer, suglasnost) - no provision keeps the Uredba's notification model.",
+   "defence": "The law (lex superior, lex posterior) simply prevails over the Uredba, so čl. 8 is dead letter and a reader resolves the conflict; the Ministry may treat the notification as the 'zahtjev'. The Uredba predates 48.b and was lawful when adopted.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-01",
+  "bylaw": "2021/86/1586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/86/1586",
+   "title": "Uredba o graničnim vrijednostima sadržaja hlapivih organskih spojeva u određenim bojama i lakovima koji se koriste u graditeljstvu i proizvodima za završnu obradu vozila",
+   "id": "2021/86/1586#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 1",
+   "bylaw_quote": "Proizvodi koji se koriste za aktivnosti iz članka 6. stavka 4. ove Uredbe mogu se kupovati isključivo u trgovinama na veliko uz izdavanje R-1 računa na kojem mora biti upisana tvrtka operatera.",
+   "law_provision": "Zakon o zaštiti zraka, čl. 48. st. 1 (NN 127/19)",
+   "law_quote": "način dokazivanja sukladnosti, naziv i označivanje proizvoda, način i rok dostave izvješća o kvaliteti i količinama proizvoda Ministarstvu",
+   "explanation": "The bylaw restricts who may buy and through which sales channel (wholesale only, with an R-1 invoice naming the operator), and čl. 8 st. 4 repeats this for the heritage exemption. Čl. 48 st. 1 delegates limit values, quality determination and monitoring, laboratories, proof of conformity, naming/labelling, reporting. It does not delegate restrictions on retail sale or on the purchase channel of professional users, a limit on freedom of enterprise (Ustav čl. 49) and on retail trade that needs a legal basis (čl. 16). I searched the whole law for trgovin-, veleprodaj-, R-1, profesionaln- and found only the definitions of distributer/trgovac and the 48.b consent; no sale-channel rule. The Directive 2004/42/EC regulates placing on the market of products, not channel restrictions for exempt professional products.",
+   "defence": "The restriction is a means to prove 'sukladnost' / to keep non-compliant professional-only products from consumers, and so arguably part of 'način dokazivanja sukladnosti' and of the EU-required control of placing on the market; wholesale-only is a mild selling arrangement.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-02",
+  "bylaw": "2021/86/1586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/86/1586",
+   "title": "Uredba o graničnim vrijednostima sadržaja hlapivih organskih spojeva u određenim bojama i lakovima koji se koriste u graditeljstvu i proizvodima za završnu obradu vozila",
+   "id": "2021/86/1586#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 5 and čl. 6 (heading)",
+   "bylaw_quote": "Proizvodi za završnu obradu vozila razvrstavaju se u sljedeće potkategorije:",
+   "law_provision": "Zakon o zaštiti zraka, čl. 98 st. 1 (penalty for products that do not meet the limit values set by the Uredba); Uredba čl. 6 st. 2",
+   "law_quote": "ne zadovoljavaju granične vrijednosti propisane uredbom iz članka 48. stavka 1. ovoga Zakona",
+   "explanation": "The published text of čl. 5 lists subcategories numbered 1, 3 and 4 only; the text of subcategory 5 ('specijalni završni proizvodi ...') sits inside the heading brackets of čl. 6 and subcategory 2 is missing altogether (Directive 2004/42/EC Annex I lists five subcategories of vehicle refinishing products - checked from memory only). Čl. 6 st. 2 applies the Prilog 1 limits to 'proizvodi za završnu obradu vozila iz članka 5.', and čl. 98 of the law fines placing on the market above those limits, so which products the limits cover depends on a defective list. It may be a publication or rendering defect of the NN text rather than of the enacted act; the Prilozi were not in the cached text.",
+   "defence": "A reader can reconstruct the categories from Prilog 1 and the Directive; the gap is a typographical defect that does not change the scope.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-06",
+  "bylaw": "2020/72/1410",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/72/1410",
+   "title": "Pravilnik o praćenju kvalitete zraka",
+   "id": "2020/72/1410#1",
+   "category": "procedure",
+   "bylaw_provision": "preamble and čl. 2",
+   "bylaw_quote": "Na temelju članka 23. Zakona o zaštiti zraka (»Narodne novine«, br. 127/19), ministar zaštite okoliša i energetike donio je",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38. st. 3 (NN 66/19, 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "In force today (replaced NN 79/17; not amended or replaced since). Čl. 2 states that the Pravilnik transposes Directives 2015/1480, 2008/50/EC and 2004/107/EC, so it is a 'provedbeni propis kojim se preuzima ... akte Europske unije'. Under čl. 38 st. 3 ZSDU such a rulebook requires the prior consent of the minister responsible for European affairs. The preamble recites no such consent, while the sister rulebook 2021/47/962 (same law, same type of transposition) recites 'uz prethodnu suglasnost ministra vanjskih i europskih poslova'. Čl. 23 of the Zakon sets no exemption from ZSDU čl. 38.",
+   "defence": "Consent may have been given without being recited in the preamble (the preamble is not required to mention it), so the defect would be only evidential; ZSDU applies from its entry into force and the Pravilnik is post-2019.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-08",
+  "bylaw": "2021/47/962",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/47/962",
+   "title": "Pravilnik o praćenju emisija onečišćujućih tvari u zrak iz nepokretnih izvora",
+   "id": "2021/47/962#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 18 st. 3",
+   "bylaw_quote": "Ako je najveća vrijednost rezultata mjerenja onečišćujuće tvari veća od propisane GVE, ali unutar područja mjerne nesigurnosti",
+   "law_provision": "Uredba o GVE (NN 42/2021, 2021/42/827), čl. 16. st. 3 (and čl. 162. st. 3); delegation in Zakon čl. 50 ('vrednovanja rezultata mjerenja') and Uredba čl. 15. st. 2",
+   "law_quote": "Smatra se da nepokretni izvor udovoljava propisanim uvjetima ako srednja vrijednost temeljena na odgovarajućem broju mjerenja u uobičajenim uvjetima ne prelazi GVE",
+   "explanation": "In force today (replaced NN 129/12 and 97/13; no later amendment found). Čl. 18 st. 3 treats a source as compliant even when the highest measured value exceeds the GVE, as long as the value minus the measurement uncertainty does not. The government Uredba, which sets the GVE, says a source complies if the mean of the measurements 'ne prelazi GVE' (čl. 16 st. 3) and, for crematoria, if no measured value exceeds the GVE (čl. 162 st. 3); it contains no uncertainty allowance. A ministerial pravilnik under čl. 50 may regulate 'vrednovanje rezultata mjerenja', but not relax a compliance test set by the higher act. In practice an exceedance of the GVE by up to the uncertainty is declared compliant, which the Uredba does not allow.",
+   "defence": "Uredba čl. 15 st. 2 itself sends the evaluation of periodic measurements to 'poseban propis kojim se uređuje praćenje emisija', i.e. to this Pravilnik, so the uncertainty rule is the delegated evaluation method and the Uredba's 'ne prelazi' is read through it; EU practice (e.g. IED, EN 14181 confidence intervals) also deducts uncertainty.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-09",
+  "bylaw": "2021/47/962",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/47/962",
+   "title": "Pravilnik o praćenju emisija onečišćujućih tvari u zrak iz nepokretnih izvora",
+   "id": "2021/47/962#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 3",
+   "bylaw_quote": "U slučaju prekida rada AMS uređaja zbog kvara koje nije moguće popraviti u roku od 48 sati operater je dužan prijaviti prekid rada izvršnom tijelu jedinice lokalne samouprave koje o tome obavještava nadležno upravno tijelo i Ministarstvo.",
+   "law_provision": "Zakon o zaštiti zraka, čl. 50 (NN 127/19)",
+   "law_quote": "način provjere ispravnosti mjernog sustava za kontinuirano mjerenje emisija onečišćujućih tvari u zrak iz nepokretnih izvora",
+   "explanation": "Čl. 13 st. 3 imposes a duty on an organ of a local self-government unit (to pass the report on to the administrative body and the Ministry). A ministerial pravilnik issued under čl. 50 (way of monitoring, scope, reference methods, verification of the continuous measuring system, data submission) has no authority to assign tasks to local self-government bodies; the law assigns JLS executive bodies their tasks itself (čl. 36, 46, 54). I searched the law for 'izvršno tijelo', '48 sati', 'prekid' and 'kvar' and found no rule on reporting breakdowns of AMS to JLS. The operator's duty to report to the Ministry could stand on čl. 50, the duty of the JLS body cannot.",
+   "defence": "The sentence mainly informs the operator whom to notify; the JLS-forwarding rule mirrors the Uredba GVE (čl. 18, 32 etc.) which Vlada may lawfully issue under čl. 47 ('način smanjivanja emisija').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-11",
+  "bylaw": "2021/42/827",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/42/827",
+   "title": "Uredba o graničnim vrijednostima emisija onečišćujućih tvari u zrak iz nepokretnih izvora",
+   "id": "2021/42/827#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18 st. 1 podst. 3 (same clause in čl. 32, 71 and the other glave)",
+   "bylaw_quote": "poduzeti sve odgovarajuće dopunske mjere koje izvršno tijelo JLS smatra potrebnima kako bi se uskladilo s GVE onečišćujućih tvari u zrak.",
+   "law_provision": "Zakon o zaštiti zraka, čl. 47. st. 1 (as amended by NN 57/22) and čl. 36, 46 (powers of JLS bodies)",
+   "law_quote": "način smanjivanja emisija onečišćujućih tvari u zrak, način i rok dostave izvješća o emisijama Ministarstvu",
+   "explanation": "In force today (replaced NN 87/17; no amendment found). In case of an exceedance the operator must (1) notify the executive body of the local self-government unit, which in turn informs the administrative body and the Ministry, and (2) carry out all supplementary measures which that body 'smatra potrebnima'. The law gives JLS executive bodies defined tasks (čl. 36 measurement decisions, čl. 46 special measures when alert thresholds are exceeded, čl. 54-55 action plans) and gives supervision over emission limit values to the environmental inspector (čl. 85 ff.: orders, bans, misdemeanours). Čl. 47 delegates to the Vlada 'način smanjivanja emisija', not the creation of an open-ended power for a municipal organ to impose unspecified measures on an operator. I searched the law for izvršno tijelo, GVE and prekoračenj-: no such power. The clause imposes an undefined duty on operators (ultimately sanctioned through the inspector) and a reporting duty on JLS bodies, with no criteria, deadline or remedy.",
+   "defence": "Čl. 47 'način smanjivanja emisija' is broad; JLS bodies already deal with air quality (čl. 36, 46), so the clause is a coordination rule; the 'mjere' are only those needed to comply with GVE which the operator owes anyway under čl. 10 st. 4 of the law.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-12",
+  "bylaw": "2021/42/827",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/42/827",
+   "title": "Uredba o graničnim vrijednostima emisija onečišćujućih tvari u zrak iz nepokretnih izvora",
+   "id": "2021/42/827#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 110 st. 5 (and čl. 86 st. 5), čl. 110 st. 3-4",
+   "bylaw_quote": "a za uređaje za loženje koji proizvode samo toplinu odluku o izuzeću donosi izvršno tijelo JLS koje o tome obavještava Ministarstvo.",
+   "law_provision": "Zakon o zaštiti zraka, čl. 47. st. 2 (NN 127/19, 2019/127/2553)",
+   "law_quote": "Uredbom iz stavka 1. ovoga članka Vlada može odrediti za postojeće izvore razinu dopuštenog prekoračenja propisanih graničnih vrijednosti emisija za određeno razdoblje.",
+   "explanation": "Čl. 110 lets Ministry (power/CHP plants) or the local executive body (heat-only plants) grant individual exemptions from the SO2 limits for up to six months or ten days, and čl. 110 st. 3-4 and čl. 86 st. 4-5 allow the periods to be extended without any maximum or criteria ('može se produžiti'). Čl. 47 st. 2 of the law lets the Vlada set, in the Uredba itself, a permitted exceedance for existing sources for a period; it does not authorise individual derogation decisions, still less by municipal bodies, and the Uredba states no procedure, form of the decision or remedy (a ZUP rješenje with an appeal would otherwise apply). I searched the law for izuzeć- and odstupan- (none besides čl. 48.b for products).",
+   "defence": "Directive 2015/2193 and the IED allow derogations for fuel supply interruptions and the Uredba merely names the competent authority; the decision is a ZUP act with the usual remedies.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-13",
+  "bylaw": "2021/42/827",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/42/827",
+   "title": "Uredba o graničnim vrijednostima emisija onečišćujućih tvari u zrak iz nepokretnih izvora",
+   "id": "2021/42/827#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 93 st. 2",
+   "bylaw_quote": "definiraju se u Akcijskim planovima za poboljšanje kvalitete zraka sukladno zakonu kojim se uređuje zaštita zraka, uz suglasnost Ministarstva.",
+   "law_provision": "Zakon o zaštiti zraka, čl. 54. st. 7 and 10 (since the base law; st. 7 reworded by NN 57/22)",
+   "law_quote": "dostavlja na mišljenje o prihvatljivosti akcijskog plana Ministarstvu prije njegova donošenja",
+   "explanation": "Stricter GVE for medium combustion plants are set in air-quality action plans (čl. 54 st. 5 of the law), adopted by the representative body of the local unit. The law requires only that the plan is sent to the Ministry for an opinion on acceptability, which becomes part of the plan (čl. 54 st. 7 and 10); it has been an 'opinion' since the base law (čl. 54 st. 7 in 2019/127/2553 reads 'dostavlja na mišljenje'). The Uredba makes the plan's GVE subject to the Ministry's 'suglasnost', a binding approval over a local self-government act that the law does not provide for.",
+   "defence": "A favourable opinion of acceptability is in practice the same as consent, and the Uredba only describes how the stricter GVE become valid.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G259-14",
+  "bylaw": "2021/131/2197",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/131/2197",
+   "title": "Uredba o kvaliteti tekućih naftnih goriva",
+   "id": "2021/131/2197#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 26 st. 4",
+   "bylaw_quote": "Programom praćenja TNG Ministarstvo može urediti obvezu praćenja i drugih sastavnica i značajki kvalitete tekućih naftnih goriva osim propisanih u Prilozima I. i III. ove Uredbe.",
+   "law_provision": "Zakon o zaštiti zraka, čl. 49. st. 3-4 (NN 127/19)",
+   "law_quote": "Sadržaj i način izrade Programa praćenja kvalitete goriva propisuje se uredbom iz članka 48. stavka 1. ovoga Zakona.",
+   "explanation": "In force today as amended by 2025/83/1094 (čl. 26 unchanged; I checked all 12 articles of the amending Uredba). The law lets the minister adopt the annual Program, published on the Ministry's website, but fixes its content and manner of preparation by the Uredba (čl. 49 st. 3). Čl. 26 st. 2 lists the content, and st. 4 then lets the Ministry, in the Program, add monitoring duties for components and quality characteristics that are not limited anywhere in the Uredba (Prilozi I and III), and which suppliers and distributors must carry out and pay for (čl. 25-27). The duty is thereby extended by a web-published ministerial act beyond the substantive content the law reserves for the Vlada's Uredba (Ustav čl. 90 st. 1-2, čl. 16).",
+   "defence": "Čl. 48 st. 1 covers 'način utvrđivanja i praćenja kvalitete proizvoda', so the monitoring programme is within the delegation, and the Program is itself provided for by law (čl. 49 st. 4); extra components only extend what is measured, not the limits.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
