@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G282-00",
+  "bylaw": "2013/38/702",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/38/702",
+   "title": "Pravilnik o reguliranju operacija civilnih podzvučnih mlaznih aviona",
+   "id": "2013/38/702#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula; čl. 3. st. 2.",
+   "bylaw_quote": "Na aerodrome u Republici Hrvatskoj smiju slijetati i uzlijetati oni avioni kojima utvrđena razina buke navedena u svjedodžbi o buci ili odgovarajućoj potvrdi udovoljava najmanje standardima",
+   "law_provision": "Zakon o zračnom prometu, čl. 143. (NN 69/09, wording of consent clause as in base act; kept in NN 84/11) u vezi s čl. 123.",
+   "law_quote": "Ministar, uz suglasnost ministra nadležnog za poslove zdravstva, donosi propis o: najvećim razinama buke kod uzlijetanja i slijetanja zrakoplova (članak 123.)",
+   "explanation": "The bylaw is based only on čl. 149 and carries no consent. Its core rule (čl. 3) fixes the minimum noise performance an aircraft needs to land or take off at Croatian aerodromes, i.e. a rule on maximum noise levels at take-off and landing. Čl. 123 of the Zakon leaves \"maksimalne razine buke\" to a bylaw, and čl. 143 requires the health minister's consent for a propis on \"najvećim razinama buke kod uzlijetanja i slijetanja zrakoplova (članak 123.)\". The preamble does not recite any consent. Searched the whole law for other noise authorisations: čl. 124-125 (noise measurement, zones) and čl. 144a (exhaust emissions, environment minister) do not cover this either.",
+   "defence": "Čl. 149. st. 2. makes the minister \"obvezan i ovlašten\" to transpose EU directives (Dir. 89/629 and 2006/93 are named in čl. 1), and that paragraph has no consent requirement; consent may well have been obtained and merely not recited (NN preambles do not always recite it).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G282-02",
+  "bylaw": "2013/57/1177",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/57/1177",
+   "title": "Pravilnik o radnom vremenu članova posade zrakoplova",
+   "id": "2013/57/1177#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. (cijeli Pravilnik)",
+   "bylaw_quote": "Ovim Pravilnikom propisuje se radno vrijeme i vrijeme leta, trajanje dežurstva i prijevoza, dužina dnevnog, tjednog i godišnjeg odmora, broj uzlijetanja i slijetanja",
+   "law_provision": "Zakon o zračnom prometu, čl. 142. uvodna rečenica (NN 69/09)",
+   "law_quote": "Ministar donosi propise kojima se uređuju područja koja nisu uređena EU propisima:",
+   "explanation": "Čl. 142 lets the minister regulate crew duty and rest time only in areas \"koja nisu uređena EU propisima\"; čl. 91. st. 3. likewise says \"propisom ... ili EU propisima\". Flight and duty time limitations and rest requirements for commercial air transport crews are now set at EU level in the air-operations rules (Reg. 965/2012 as amended; the FTL subpart). I could not quote that EU text from the local cache (it was not checked, see rule 5). The Croatian system itself treats the area as EU-regulated: NN 2016/76/1770, čl. 2., deleted the reference \", OR.OPS.010.FTL\" from the national operations bylaw (NN 10/14), and the 2013 bylaw (čl. 2.) still regulates the same commercial-air-transport subject matter. No repeal of NN 57/13 was found (searched the cache for \"prestaje važiti\"/\"stavlja izvan snage\" naming 57/13), so the bylaw remains formally in force beside directly applicable EU rules.",
+   "defence": "The bylaw states it implements Council Dir. 2000/79 (a social-partner agreement), which is not the same as the EU aviation-safety FTL rules; for operators outside EASA scope (e.g. non-commercial) national rules may still apply. EU text unchecked.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G282-05",
+  "bylaw": "2015/65/1252",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/65/1252",
+   "title": "Pravilnik o padobranstvu",
+   "id": "2015/65/1252#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 64. i čl. 65. st. 1. t. c)",
+   "bylaw_quote": "Agencija određuje broj ispitivača temeljem:",
+   "law_provision": "Zakon o zračnom prometu, čl. 81. st. 3. (NN 69/09)",
+   "law_quote": "kao i uvjeti kojima moraju udovoljavati osobe koje utvrđuju stručnu sposobnost u postupcima stjecanja, izdavanja, obnavljanja, priznavanja i produžavanja valjanosti dozvole",
+   "explanation": "Čl. 64 gives the Agency power to fix the number of examiners (a numerus clausus), and čl. 65. st. 1. t. c) requires every candidate examiner to be \"prihvatljiv Agenciji\" with no criteria; čl. 65. st. 4. allows the approval to be revoked if checks are not done \"na način prihvatljiv Agenciji\". Čl. 81. st. 3. delegates only \"uvjeti kojima moraju udovoljavati osobe\" who determine competence; a cap on their number and an unstructured acceptability test are not conditions on the person, and limit the freedom to pursue the activity (Ustav čl. 16, 49, 54-55). Searched čl. 5 (Agency competences), čl. 13.a, 82-85 and 142 for a power to limit the number of examiners: none found.",
+   "defence": "Čl. 81. st. 3. and čl. 142. t. 1. are broad (\"uvjeti ... osobe koje utvrđuju stručnu sposobnost\"); numbers of examiners are tied to the number of licence holders, an objective criterion, and the Agency approves examiners as its own delegates (čl. 63: \"u njezino ime\").",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G282-09",
+  "bylaw": "2021/109/1923",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/109/1923",
+   "title": "Pravilnik o helidromima",
+   "id": "2021/109/1923#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula i čl. 1. st. 1. t. a)",
+   "bylaw_quote": "tijekom projektiranja, izgradnje, rekonstrukcije i označavanja helidroma, gradnje i postavljanja prepreka na području helidroma",
+   "law_provision": "Zakon o zračnom prometu, čl. 144. (NN 69/09)",
+   "law_quote": "Ministar, uz suglasnost ministra nadležnog za poslove graditeljstva i prostornog uređenja, donosi propise o: uvjetima za projektiranje, gradnju, rekonstrukciju i označavanje aerodroma (članak 76. stavak 3.), gradnji i postavljanju prepreka na području aerodroma (članak 78. stavak 1.).",
+   "explanation": "The bylaw rests only on čl. 142. t. 8. (preamble) but prescribes the technical requirements for designing, building, reconstructing and marking helidromes and for obstacles at them (čl. 1. st. 1. t. a); chapters on surfaces, obstacle limitation, markings and lighting). Čl. 144 gives these two subjects to the minister \"uz suglasnost\" of the construction minister, and čl. 142. t. 8. does not list them. The helidrome is an aerodrome in the sense of the law (aerodrome = defined area on land, water or structure for take-off and landing; čl. 2. t. 1.). The preamble recites no consent, unlike NN 100/19 item 2007 (Pravilnik o gradnji i postavljanju zrakoplovnih prepreka), which is based on čl. 144 \"uz suglasnost ministra graditeljstva i prostornog uređenja\".",
+   "defence": "Consent may have been given and simply not recited; čl. 142. t. 8. \"o aerodromima (čl. 32. st. 1. i čl. 36.)\" is broad enough to cover technical classes of aerodromes; the sister Pravilnik o aerodromima (NN 47/22) is based on the same single basis.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
