@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G311-00",
+  "bylaw": "2016/112/2454",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 st. 4 (extended by st. 6; čl. 17 st. 1)",
+  "bylaw_quote": "Kada utvrdi da je nastupio slučaj iz stavka 2. ovoga članka, Zavod može do daljnjega zabraniti stavljanje na tržište i u uporabu takvih mjerila.",
+  "law_provision": "Zakon o mjeriteljstvu čl. 59 st. 1 t. 2 and st. 4 (2014/74/1391; not touched by 2018/111/2150 or 2022/114/1738); ZTZPOS čl. 23 st. 2, čl. 25 st. 3 and st. 6 (2021/126/2131), at the bylaw's date ZTZPOS čl. 16 st. 2 and čl. 19 (2013/80/1657)",
+  "law_quote": "U obavljanju inspekcijskih poslova iz članka 58. ovoga Zakona mjeriteljski inspektor može rješenjem izreći upravne mjere:",
+  "reason": "The bylaw is still in force: ZTZPOS 2021 (2021/126/2131) čl. 35 st. 1 t. d keeps it, no later act repeals it, and the metrology law in force today is still the Zakon o mjeriteljstvu 74/14 as amended by 111/18 and 114/22 (no newer metrology law in the cache). Both laws that apply today give the power to ban the use or the placing on the market of instruments only to the mjeriteljski inspektor, by rješenje in an inspection (Zakon čl. 59 st. 1 t. 2 with the procedure of st. 4; ZTZPOS čl. 23 st. 2 and čl. 25 st. 3, with a prior hearing under čl. 25 st. 6), while the Zavod's own powers on type approval are to approve, refuse or revoke it (Zakon čl. 24 st. 1-3). The bylaw instead lets the Zavod ban 'do daljnjega' the placing on the market and the use of every instrument of the type; its stated bases (ZTZPOS 2013 čl. 4, now ZTZPOS čl. 4-5; Zakon čl. 20 st. 4 and čl. 21 st. 2) cover technical requirements, conformity procedures, documents and marking, not market bans, and Zakon čl. 2 st. 2 or the directive being transposed does not confer powers on an authority. Reading 'Zavod' as its inspectors would only cover individual inspector measures under čl. 59, not a type-wide ban decided in the type-approval procedure, and a restriction of entrepreneurial freedom needs a law (Ustav čl. 50 st. 2).",
+  "one_line": "A rulebook lets the metrology office itself ban, until further notice, the sale and use of all measuring instruments of an approved type, although the laws give the power to ban instruments only to metrology inspectors in an inspection procedure."
+ },
+ {
+  "key": "G311-03",
+  "bylaw": "2017/24/549",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "remedies",
+  "bylaw_provision": "čl. 13 st. 2",
+  "bylaw_quote": "U slučaju oštećenja ili uništenja uzorka mjerila tijekom provođenja postupka ispitivanja tipa mjerila, Zavod i provoditelj ispitivanja tipa mjerila ne snose odgovornost za nastalu štetu uzrokovanu postupkom ispitivanja.",
+  "law_provision": "Zakon o sustavu državne uprave čl. 14 (2019/66/1290; at the bylaw's date čl. 14 of 2011/150/3086); ZOO čl. 1045 st. 1 (2005/35/707); the only delegation: Zakon o mjeriteljstvu čl. 24 st. 5 (2014/74/1391, unamended)",
+  "law_quote": "Štetu koja fizičkoj ili pravnoj osobi nastane nezakonitim ili nepravilnim obavljanjem poslova državne uprave nadoknađuje Republika Hrvatska.",
+  "reason": "The bylaw is in force (no amendment or repeal found in the cache) and rests only on Zakon o mjeriteljstvu čl. 24 st. 5, which delegates the testing procedure, documentation, number of samples, report content, marking and storage, and says nothing on liability. Liability is set by statute: the State answers for damage caused by unlawful or improper performance of state administration (ZSDU 2019 čl. 14; ZSDU 2011 čl. 14 at the bylaw's date also covered legal persons with public authority), and whoever causes damage answers unless he proves he was not at fault (ZOO čl. 1045 st. 1). The bylaw frees both the Zavod and the testing laboratory from liability for damage to or destruction of the sample 'uzrokovanu postupkom ispitivanja', without separating a properly run (e.g. destructive) test from a negligent one. The narrow reading offered in defence would make the clause redundant, because ZOO čl. 1054 st. 1 already bars claims for damage from an act the owner allowed; in its literal reach the clause removes a statutory compensation claim by bylaw. Not checked: case law applying the clause.",
+  "one_line": "A rulebook says neither the metrology office nor its testing lab is liable if they damage or destroy a sample instrument during type testing, although liability for such damage is set by statute and no law lets a rulebook waive it."
+ },
+ {
+  "key": "G311-04",
+  "bylaw": "2017/24/549",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3 st. 1 (and st. 7-8)",
+  "bylaw_quote": "Zahtjev za ispitivanje tipa mjerila može podnijeti proizvođač ili njegov ovlašteni zastupnik koji je osnovan u Europskoj uniji (u daljnjem tekstu: podnositelj zahtjeva)",
+  "law_provision": "Zakon o mjeriteljstvu čl. 24 st. 5 (2014/74/1391, unamended; the sentence ends 'propisat će pravilnikom ravnatelj Zavoda'); compare ZTZPOS čl. 10 st. 1 and čl. 20 st. 1 (2021/126/2131), čl. 6 st. 1 (2013/80/1657)",
+  "law_quote": "Postupak ispitivanja tipa mjerila, tehničku dokumentaciju koju je potrebno priložiti, broj mjerila istog tipa koji treba podnijeti na ispitivanje, sadržaj ispitnog izvještaja, način označivanja odobrenog tipa mjerila te način pohranjivanja ispitnog izvještaja, tehničke dokumentacije i mjerila",
+  "reason": "Zakon čl. 24 st. 5 delegates the 'Postupak ispitivanja tipa mjerila' and the technical documentation to be attached; saying who files the request (the manufacturer, or a representative holding its authorisation and documentation, st. 7-8) is part of that procedure, and it follows the statutory model of ZTZPOS, where conformity assessment is done at the request of the manufacturer or its authorised representative (2021/126/2131 čl. 20 st. 1) and only the representative must be established 's poslovnim nastanom u Europskoj uniji' (čl. 10 st. 1; 2013/80/1657 čl. 6 st. 1). Read with that model, 'koji je osnovan u Europskoj uniji' qualifies the representative, so a manufacturer established in an EEA state, in Turkey or elsewhere can apply directly, and the claimed EEA/Turkey exclusion does not follow from the text. Zakon čl. 33 concerns recognition of foreign certificates and type tests, which the bylaw handles separately in čl. 12, and the Zakon gives importers or others no right to apply that this rule takes away. The EU/EEA-law argument was not checked against EU texts and does not by itself make the rule ultra vires. The bylaw is in force; this is a procedural choice within the delegation.",
+  "one_line": "The rule that a type-test request is filed by the manufacturer or its EU-based representative is a procedural detail the law lets the rulebook set, and it does not shut out manufacturers from outside the EU."
+ },
+ {
+  "key": "G311-07",
+  "bylaw": "2014/121/2323",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 9 st. 2-3 (rates 10 % and 5 % since 2020/133/2546 čl. 2)",
+  "bylaw_quote": "Ovlašteno tijelo za ovjeravanje zakonitih mjerila koje provodi prvu, redovnu i izvanrednu ovjeru zakonitih mjerila Zavodu plaća mjesečnu naknadu za održavanje sustava ovlaštenih tijela u visini od 15 % obračunatih troškova ovjeravanja mjerila određenih ovim Pravilnikom",
+  "law_provision": "Zakon o mjeriteljstvu čl. 8 st. 4 and čl. 47 st. 4 (2014/74/1391; čl. 8 not amended, čl. 47 st. 4 not touched by 2018/111/2150 or 2022/114/1738)",
+  "law_quote": "Troškove postupka izdavanja odobrenja kao i godišnje troškove održavanja mjeriteljske infrastrukture propisat će pravilnikom ravnatelj Zavoda.",
+  "reason": "The bylaw is in force (amended by 2018/66/1352, 2020/133/2546 and 2022/150/2304; no repeal found). Zakon čl. 8 st. 4, in the article on authorising ovlaštena tijela, expressly orders the director to prescribe by pravilnik the 'godišnje troškove održavanja mjeriteljske infrastrukture', and čl. 47 st. 4 covers 'Visinu i način plaćanja' of charges for work of the Zavod or an authorised body; the bylaw defines those costs (čl. 9 st. 1) as the upkeep of the system of authorised bodies plus the Zavod's support infrastructure and fixes the amount as a share of the verification charges set by its own Tarifa, collected monthly. A percentage of tariff amounts and monthly collection are choices of amount and method of payment within that delegation; the Zakon sets no cost formula they depart from. The Government's Uredba under čl. 8 st. 3 (2023/6/98 čl. 19 st. 1 t. 7) likewise obliges authorised bodies to pay the 'troškove održavanja mjeriteljske infrastrukture' fixed by this pravilnik, and the preamble's failure to cite čl. 8 st. 4 is a citation gap, not a missing legal basis.",
+  "one_line": "The monthly levy that authorised verification bodies pay the metrology office is the infrastructure-cost charge the law itself tells the office's director to set by rulebook, so it is not a levy without legal basis."
+ }
+]
