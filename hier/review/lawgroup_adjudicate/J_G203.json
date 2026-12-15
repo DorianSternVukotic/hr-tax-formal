@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G203-00",
+  "bylaw": "2019/108/2172",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/108/2172",
+   "title": "Pravilnik o elektroničkom poslovanju korisnika i ovlaštenih korisnika sustava zemljišnih knjiga",
+   "id": "2019/108/2172#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 2 (izmijenjen čl. 2 Pravilnika NN 84/2026, 2026/84/1055: 2,65 eura)",
+   "bylaw_quote": "Ovlašteni korisnik za izdavanje jednog zemljišnoknjižnog izvatka ima prava na naknadu u iznosu od 20,00 kuna.",
+   "law_provision": "Zakon o zemljišnim knjigama, čl. 27 st. 2 (NN 2019/63/1234)",
+   "law_quote": "Zemljišnoknjižni izvadak na zahtjev stranke mogu izdavati javni bilježnik ili odvjetnik, kao ovlašteni korisnik informacijskog sustava u primjeni u poslovanju suda na način propisan posebnim pravilnikom.",
+   "explanation": "The bylaw creates a money entitlement (naknada, now 2,65 EUR per extract after 2026/84/1055 art. 2) for notaries and lawyers, and čl. 1 widens the subject to 'troškovi'. The delegations it cites (ZZK čl. 27 st. 2: 'na način' of issuing; čl. 105 st. 9: 'način podnošenja prijedloga') cover only the manner of issuing/filing, not a charge or remuneration. I searched the whole ZZK (all 'naknad'/'pristojb' hits: only čl. 184, 186d-186i, 199 st. 7, 233a, which concern court staff and notaries as povjerenici), the Uredba o Tarifi sudskih pristojbi (2026/50/624, 2023/37/621), the Zakon o sudskim pristojbama and the Pravilnik o privremenoj javnobilježničkoj tarifi (amendments 2019/64/1262, 2023/17/296, 2024/139/2291, which give notaries a nagrada for filing but none for extracts): none provides a naknada for issuing an extract, and the bylaw does not say who pays it. A charge or remuneration without a legal basis offends Ustav čl. 16/90.",
+   "defence": "Defence: the Pravilnik may be read as only fixing the technical/commercial terms of the system ('troškovi elektroničkog poslovanja'), the naknada being a handling fee the Ministry sets under its general power to organise the system; ZZK čl. 27 st. 2 'na način propisan' is broad. Also the unspecified payer may be the Ministry itself (an internal budget rule). The explicit statutory silence on who pays keeps this an argument, not certain.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G203-05",
+  "bylaw": "2022/125/1905",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/125/1905",
+   "title": "Pravilnik o mjerilima za rad službenika u zemljišnoknjižnim odjelima",
+   "id": "2022/125/1905#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20 st. 3",
+   "bylaw_quote": "može za zemljišnoknjižni odjel, kada postoji opravdani razlog, rješenjem umanjiti ili uvećati mjerila određena ovim Pravilnikom",
+   "law_provision": "Zakon o zemljišnim knjigama, čl. 124 st. 2 (NN 2024/127/2097)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa uredit će pravilnikom mjerila za rad zemljišnoknjižnih odjela.",
+   "explanation": "ZZK čl. 124 st. 2 charges the minister with regulating the mjerila by pravilnik. Čl. 20 st. 3 lets a court president (or judge he designates), on the head of department's proposal and with the minister's prior consent, raise or lower the binding norms for a whole department by an individual rješenje, with only 'opravdani razlog' as criterion and no cap, so the number of cases an official must dispose of daily (which feeds the performance rating under čl. 21 st. 1) can be altered outside the bylaw. I searched ZZK čl. 123-126 and found no authority for the court president to vary the mjerila. Čl. 20 st. 1 (temporary individual norms for particularly complex cases) is closer to a case-management decision and I do not flag it.",
+   "defence": "Defence: the minister's prior consent keeps the decision within the ministry's control and the rješenje is an individual act inside a framework of the 'mjerila', adjusting them to local circumstances; ZZK čl. 124 st. 2 does not forbid flexibility.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G203-08",
+  "bylaw": "2023/150/2164",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/150/2164",
+   "title": "Pravilnik o visini nagrade i naknade troškova javnog bilježnika kao povjerenika suda u postupku osnivanja i obnove zemljišne knjige",
+   "id": "2023/150/2164#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 i čl. 5 st. 1, Raspored područja za dodjelu",
+   "bylaw_quote": "Sud će javnim bilježnicima sa sjedištem na području njegove nadležnosti povjeravati u rad postupak iz članka 3. ovoga Pravilnika prema područjima za dodjelu određenim ovim Pravilnikom.",
+   "law_provision": "Zakon o zemljišnim knjigama, čl. 186 st. 2 (NN 2022/128/1938)",
+   "law_quote": "Kada na području suda više javnih bilježnika ima svoja sjedišta, predmeti će im se dodjeljivati u rad ravnomjerno po abecednom redu prezimena javnog bilježnika.",
+   "explanation": "ZZK čl. 186 st. 2 fixes the rule for assigning matters among several notaries in one court's area: evenly by alphabetical order of surname. The bylaw replaces it with a territorial scheme (each notary seat is allotted a list of municipalities in the annex 'Raspored područja za dodjelu predmeta'). The delegation in čl. 186i st. 2 is only 'visinu i način isplate nagrade i naknade', so rules on who gets a matter are outside it. I searched the whole ZZK (čl. 185-186g) for another basis for territorial allocation and found none; čl. 186 st. 1 gives the choice of notary to the court president, čl. 186 st. 3-4 only allow out-of-area appointments with a prior ministerial decision.",
+   "defence": "Defence: where each notary has an own area the alphabetical rotation is never triggered, so the annex only implements 'ravnomjerno'; the Ministry may argue the allocation rules are necessary to make the payment scheme work. The preamble cites only čl. 186i though, which does not reach allocation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G203-09",
+  "bylaw": "2023/150/2164",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/150/2164",
+   "title": "Pravilnik o visini nagrade i naknade troškova javnog bilježnika kao povjerenika suda u postupku osnivanja i obnove zemljišne knjige",
+   "id": "2023/150/2164#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 2",
+   "bylaw_quote": "sud će postupke iz članka 3. ovoga Pravilnika dodijeliti u rad javnom bilježniku na drugom području",
+   "law_provision": "Zakon o zemljišnim knjigama, čl. 186 st. 3 (NN 2022/128/1938)",
+   "law_quote": "Iznimno od odredaba stavaka 1. i 2. ovoga članka, zbog opravdanih razloga, a po prethodnoj odluci ministarstva nadležnog za poslove pravosuđa, sud može povjeriti provođenje postupka osnivanja ili obnove zemljišne knjige izvan službenog područja za koji je javni bilježnik imenovan.",
+   "explanation": "Čl. 5 st. 2 lets the court assign the matter to a notary of another area, when there is no notary or he is prevented, taking into account distance. ZZK čl. 186 st. 3-4 allow assignment outside the notary's official area only for justified reasons (including 'nedostatak javnog bilježnika') and only after a prior decision of the Ministry. The bylaw does not mention the ministerial decision. If 'drugo područje' means an area belonging to a different notary's official area (the wording about 'blizina' to the court suggests it may), the bylaw drops a statutory condition.",
+   "defence": "Defence: 'područje za dodjelu' is the bylaw's own unit and may lie inside one court's/official area, so čl. 186 st. 3 is not engaged; the bylaw does not exclude the ministerial decision where the law requires it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G203-10",
+  "bylaw": "2023/150/2164",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/150/2164",
+   "title": "Pravilnik o visini nagrade i naknade troškova javnog bilježnika kao povjerenika suda u postupku osnivanja i obnove zemljišne knjige",
+   "id": "2023/150/2164#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10",
+   "bylaw_quote": "Javnom bilježniku, u provođenju postupka iz članka 3. ovoga Pravilnika, pripada pravo na naknadu stvarnog troška.",
+   "law_provision": "Zakon o zemljišnim knjigama, čl. 186h st. 1 (NN 2022/128/1938)",
+   "law_quote": "Nagrada i naknada javnog bilježnika kao povjerenika suda u provođenju postupka osnivanja i obnove zemljišne knjige određuje se u jedinstvenom iznosu",
+   "explanation": "ZZK čl. 186h st. 1 requires nagrada and naknada to be set as one unified amount covering all actions, and čl. 186i st. 1 lets the notary charge only what the pravilnik prescribes; čl. 186i st. 2 asks the pravilnik to set the 'visinu' of nagrada and naknada. Čl. 8 st. 2 sets only a 'jedinstvena nagrada' of 20,00 EUR per parcel, and čl. 10 adds a separate, open-ended right to reimbursement of actual costs, with no definition, cap, documentation or procedure. That is a second, unquantified payment item outside the unified amount, and the bylaw fails to set the statutory 'visinu' of the naknada.",
+   "defence": "Defence: 'naknada troškova' in the title and the law's own phrase 'nagrada i naknada' show both items are contemplated; the unified amount can be read as the nagrada, with naknada separately for real costs; the minister of finance consented.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G203-11",
+  "bylaw": "2023/150/2164",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/150/2164",
+   "title": "Pravilnik o visini nagrade i naknade troškova javnog bilježnika kao povjerenika suda u postupku osnivanja i obnove zemljišne knjige",
+   "id": "2023/150/2164#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 st. 1-3, čl. 12 st. 4",
+   "bylaw_quote": "Ministarstvo nadležno za poslove pravosuđa će po zaprimljenoj obavijesti iz stavka 3. ovoga članka, a temeljem obavijesti iz članka 11. ovoga Pravilnika izraditi rješenje o isplati.",
+   "law_provision": "Zakon o zemljišnim knjigama, čl. 186d st. 2 (NN 2024/127/2097)",
+   "law_quote": "Javni bilježnik dužan je najkasnije do petog u mjesecu dostaviti nadležnom sudu i ministarstvu nadležnom za poslove pravosuđa izvještaj o ukupnom broju katastarskih čestica za koje su sastavljeni nacrti zemljišnoknjižnih uložaka.",
+   "explanation": "Under ZZK čl. 186d st. 2 and čl. 233a st. 1 the notary sends the court and the Ministry a report (by the 5th of the month) and the Ministry computes the amount and issues a rješenje with a payment order within five working days. The bylaw instead has the notary notify only the court once all drafts for the whole cadastral municipality are finished (čl. 11 st. 1), the court forwards it together with the decision opening the register to the Ministry (čl. 11 st. 3), and the Ministry's rješenje follows the court's forwarding, with no deadline. So payment depends on a court step and on completion of the whole procedure, contrary to the periodic report in the law, and the 5-day limit is not carried over. The bylaw's delegation covers 'način isplate', which is the defence.",
+   "defence": "Defence: 'način isplate' in čl. 186i st. 2 gives the minister room to regulate the payment procedure, including routing through the court; čl. 186d st. 1 itself speaks of notifying the court of completion per cadastral municipality, and the law's deadlines bind the Ministry directly without being repeated.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
