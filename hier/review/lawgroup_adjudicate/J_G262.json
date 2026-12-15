@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G262-00",
+  "bylaw": "2019/25/501",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/25/501",
+   "title": "Pravilnik o dodatnim organizacijskim zahtjevima društava za upravljanje alternativnim investicijskim fondovima",
+   "id": "2019/25/501#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 8. t. 2.",
+   "bylaw_quote": "smjernicama Hanfe o primjeni načela razmjernosti u odnosu na politiku primitaka društava za upravljanje investicijskim fondovima i izuzeću za male primitke donesenim na temelju članka 15. točke 4. Zakona o Hrvatskoj agenciji za nadzor financijskih usluga",
+   "law_provision": "Zakon o alternativnim investicijskim fondovima, čl. 3. st. 2. (NN 126/19) i čl. 247.",
+   "law_quote": "Smjernice koje europska nadzorna tijela donose u skladu sa svojim ovlastima obvezujuće su za Agenciju i osobe čije su obveze definirane odredbama ovoga Zakona i relevantnih propisa",
+   "explanation": "Čl. 7. st. 8. makes it a duty of every UAIF ('UAIF je dužan poduzeti sve potrebne aktivnosti radi usklađenja') to comply with Hanfa's own guidelines on proportionality in remuneration policy. The Zakon makes only the guidelines of the European supervisory authorities binding, and only through the declaration-and-website procedure of čl. 3. st. 2.-4.; Hanfa's own 'upute, smjernice i sl.' under čl. 247. are explanatory notices about how rules apply, not a source of duties. The cited basis, čl. 15. t. 4. of the Zakon o Hanfi (as amended by NN 12/12), concerns promoting the functioning of financial markets, not binding guidelines, and the guidelines themselves are not published in Narodne novine (Ustav čl. 90. st. 2.). The bylaw therefore turns a non-binding act into a binding duty of UAIFs (and a ground for supervisory measures) without a legal basis. Čl. 68. t. 3. authorises detailed requirements on politike primitaka, but only by pravilnik.",
+   "defence": "Čl. 68. t. 3. ZAIF authorises Hanfa to regulate remuneration requirements in detail, and referring to its own proportionality guidelines is a way of fixing the detail; čl. 7. st. 8. may be read as only repeating the duty to follow the ESMA guidelines in point 1, with point 2 a soft reference. Whether the guidelines were ever published is not checked here.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G262-04",
+  "bylaw": "2019/25/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/25/503",
+   "title": "Pravilnik o obavljanju poslova depozitara AIF-a",
+   "id": "2019/25/503#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 1. (NN 60/26, 2026/60/747, čl. 3.)",
+   "bylaw_quote": "Radi zaštite ulagatelja, u slučaju iz članka 207. i članka 207.a Zakona, UAIF će obustaviti izdavanje i otkup udjela AIF-a bez pravne osobnosti do:",
+   "law_provision": "Zakon o alternativnim investicijskim fondovima, čl. 162. st. 1. i 3. (NN 13/26)",
+   "law_quote": "UAIF-u je dopušteno koristiti obustavu izdavanja, otkupa i isplate udjela otvorenog AIF-a ili račune za odvajanje nelikvidne imovine samo u iznimnim slučajevima, kada to okolnosti zahtijevaju i kada je to opravdano s obzirom na interese ulagatelja AIF-a.",
+   "explanation": "Since NN 60/26 čl. 9. st. 1. no longer says that the UAIF 'može' suspend issue and redemption (with the earlier derogation from čl. 162.); it says the UAIF 'će obustaviti' in every case of čl. 207. or 207.a ZAIF, i.e. whenever the depositary's approval lapses or is revoked, until a new depositary contract is concluded or the Agency decides. Čl. 162. ZAIF makes suspension a discretionary liquidity tool of the UAIF, allowed only in exceptional cases when circumstances require it and when justified by investors' interests, and the investor's redemption right is a core right of the unit holder. Čl. 207. st. 4. and 207.a st. 7. delegate only the 'način postupanja' of UAIF and depositary; turning an exceptional measure into an automatic ban on redemptions removes a right of investors without a basis in the Zakon. The bylaw is also internally inconsistent: čl. 7. st. 6. still says the UAIF must only 'razmotriti' whether suspension is necessary, 'pri čemu se primjenjuje članak 9. stavak 1.'.",
+   "defence": "Without a depositary the assets of an open-ended fund are unprotected, so a mandatory suspension is a modality of the 'način postupanja' that čl. 207. st. 4. and 207.a st. 7. entrust to the Agency, it is temporary, and čl. 162. st. 3. itself recognises suspension in exceptional circumstances; the amendment may be read as 'will suspend, as far as necessary'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G262-05",
+  "bylaw": "2019/25/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/25/503",
+   "title": "Pravilnik o obavljanju poslova depozitara AIF-a",
+   "id": "2019/25/503#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 15. st. 1. (also čl. 2. st. 6. i čl. 6. st. 6.)",
+   "bylaw_quote": "na način i u skladu s Tehničkom uputom za korištenje servisa unosa WEB obrazaca i dostavu dokumentacije u elektroničkom obliku i Uputom za popunjavanje WEB obrazaca za depozitara",
+   "law_provision": "Ustav čl. 90. st. 2.; Zakon o alternativnim investicijskim fondovima, čl. 200. st. 5. (NN 21/18)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje način i rokove obavještavanja o utvrđenim nepravilnostima iz stavaka 2. i 3. ovoga članka.",
+   "explanation": "Čl. 15. st. 1. makes it a duty ('dužan je') of the depositary to deliver documents to Hanfa in the way set out in a 'Tehnička uputa' and a 'Uputa za popunjavanje WEB obrazaca' that are not published in Narodne novine. The Zakon (čl. 188. st. 6., 200. st. 5.) tells the Agency to regulate the manner and deadlines of notifications by pravilnik, and Ustav čl. 90. st. 2. requires that regulations of public bodies be published in an accessible way as the law provides. The manner of delivery is thus left to unpublished, changeable website documents, and the 'zabilježena na poslužitelju' rule in čl. 15. st. 2. makes timeliness depend on them. Čl. 15. st. 3. gives a paper fallback, which softens but does not remove the point.",
+   "defence": "Technical instructions for an electronic form are an operational detail, the bylaw itself fixes the substance, deadlines and the paper fallback, and the instructions are published on Hanfa's website, which the Zakon o Hanfi (as amended by NN 12/12) treats as the Agency's publication channel.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G262-09",
+  "bylaw": "2022/150/2318",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/150/2318",
+   "title": "Pravilnik o strukturi i sadržaju godišnjih i polugodišnjih financijskih izvještaja i drugih izvještaja društva za upravljanje alternativnim investicijskim fondovima",
+   "id": "2022/150/2318#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 8. st. 1. i 2.",
+   "bylaw_quote": "dostaviti na način i u skladu s Tehničkom uputom Hanfe",
+   "law_provision": "Ustav čl. 90. st. 2.; Zakon o alternativnim investicijskim fondovima, čl. 69. st. 5. (NN 21/18)",
+   "law_quote": "Strukturu i sadržaj financijskih izvještaja UAIF-a te objavljivanje, način i rokove njihove dostave Agencija detaljnije propisuje pravilnikom.",
+   "explanation": "Čl. 69. st. 5. and 6. ZAIF tell the Agency to prescribe the manner and deadlines of delivery 'pravilnikom'. Čl. 8. st. 2. makes the delivery of the audited annual statements, the audit report and the annual report a duty to be performed 'na način i u skladu s Tehničkom uputom Hanfe', an unpublished instruction that Hanfa can change; the same is said in st. 1. for the report on the structure of financial assets and liabilities (after NN 66/26). The mandatory technical content of the delivery is thus set outside the pravilnik, contrary to Ustav čl. 90. st. 2. and the delegation 'pravilnikom'.",
+   "defence": "A technical instruction on the file format and portal is an operational detail within the 'način dostave' that the pravilnik itself frames (electronic form, deadlines, content in Prilozi); the instruction is published on Hanfa's site.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G262-12",
+  "bylaw": "2025/155/2336",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/155/2336",
+   "title": "Pravilnik o uvjetima osnivanja, poslovanja i izvještavanja podružnice UAIF-a iz treće države u Republici Hrvatskoj",
+   "id": "2025/155/2336#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 3. t. 4.",
+   "bylaw_quote": "izjavu UAIF-a iz treće države da će njegova podružnica u Republici Hrvatskoj voditi svu dokumentaciju nastalu za vrijeme poslovanja u Republici Hrvatskoj na hrvatskom jeziku i pohranjivati je u sjedištu podružnice, i da će se poslovanje podružnice voditi na hrvatskom jeziku",
+   "law_provision": "Zakon o alternativnim investicijskim fondovima, čl. 136.a st. 6. i st. 3. t. 11. (NN 152/24)",
+   "law_quote": "Agencija ne smije nametati dodatne zahtjeve vezano za organizaciju i poslovanje podružnice",
+   "explanation": "Čl. 136.a st. 3. t. 11. ZAIF requires only a declaration that the branch will keep and store the documentation relating to its business at its seat, and čl. 7.a requires documents delivered to the Agency to be in Croatian. The bylaw adds a declaration (and thus a duty) that all documentation arising from the business and the conduct of the branch's business itself will be in Croatian. Čl. 136.a st. 6. forbids the Agency to impose additional requirements on the organisation and business of the branch. A language-of-business duty reaches internal records and dealings with professional investors and is not found in the Zakon; it limits freedom of enterprise (Ustav čl. 49.).",
+   "defence": "Čl. 7.a ZAIF (documents to Hanfa in Croatian), čl. 42. st. 6. (Croatian-speaking board member) and the need for effective supervision show the legislator's intent that the branch operate in Croatian; the declaration is only an evidential detail under čl. 136.a st. 9. ('drugu dokumentaciju i informacije').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

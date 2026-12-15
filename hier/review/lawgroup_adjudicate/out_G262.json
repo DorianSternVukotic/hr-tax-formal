@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G262-00",
+  "bylaw": "2019/25/501",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 7. st. 8. t. 2. (unchanged by NN 27/26)",
+  "bylaw_quote": "smjernicama Hanfe o primjeni načela razmjernosti u odnosu na politiku primitaka društava za upravljanje investicijskim fondovima i izuzeću za male primitke donesenim na temelju članka 15. točke 4. Zakona o Hrvatskoj agenciji za nadzor financijskih usluga",
+  "law_provision": "ZAIF čl. 3. st. 2. as replaced by NN 126/19 (2019/126/2527 čl. 2); also ZAIF čl. 247. (2018/21/419); ZoHanfi čl. 15. t. 4. (2012/12/333 čl. 3) and čl. 8. st. 3. (2005/140/2639)",
+  "law_quote": "Smjernice koje europska nadzorna tijela donose u skladu sa svojim ovlastima obvezujuće su za Agenciju i osobe čije su obveze definirane odredbama ovoga Zakona i relevantnih propisa",
+  "reason": "Čl. 7. st. 8. t. 2. makes it a duty ('UAIF je dužan poduzeti sve potrebne aktivnosti radi usklađenja sa') to comply with Hanfa's own guidelines on proportionality in pay policy. These guidelines are not published in NN. ZAIF gives binding force only to guidelines of the European supervisory authorities: čl. 3 already did so in the 2018 text, as its heading shows, and has said so expressly since NN 126/19. ZAIF čl. 247 lets Hanfa issue '(uputama, smjernicama i sl.)' only to explain how rules apply. The basis the bylaw cites, ZoHanfi čl. 15 t. 4 ('poticati, organizirati i nadgledati mjere za učinkovito funkcioniranje financijskih tržišta'), is not a power to make rules, and ZoHanfi čl. 8 st. 3 requires Hanfa's general acts to appear in NN ('Opći akti Agencije prije stupanja na snagu objavljuju se u »Narodnim novinama«'). ZAIF čl. 68 t. 3 would let Hanfa set these details in the pravilnik itself, but not make an unpublished guideline binding by reference. Rated medium, not high: the guidelines deal with proportionality and an exemption for small pay, so they probably ease the čl. 62 duties, and their content could not be checked.",
+  "one_line": "The rulebook obliges fund managers to follow Hanfa's own unpublished pay guidelines, although the law makes only EU supervisors' guidelines binding."
+ },
+ {
+  "key": "G262-04",
+  "bylaw": "2019/25/503",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 9. st. 1. (as replaced by NN 100/22, 2022/100/1481 čl. 5; opening sentence amended by NN 60/26, 2026/60/747 čl. 3)",
+  "bylaw_quote": "Radi zaštite ulagatelja, u slučaju iz članka 207. i članka 207.a Zakona, UAIF će obustaviti izdavanje i otkup udjela AIF-a bez pravne osobnosti do:",
+  "law_provision": "ZAIF čl. 162. st. 1. i 3. as replaced by NN 13/26 (2026/13/120 čl. 69, in force 16.4.2026); čl. 159. st. 3. (2018/21/419); čl. 207. st. 4. and čl. 207.a st. 7. (2021/110/1928 čl. 70-71)",
+  "law_quote": "UAIF-u je dopušteno koristiti obustavu izdavanja, otkupa i isplate udjela otvorenog AIF-a ili račune za odvajanje nelikvidne imovine samo u iznimnim slučajevima, kada to okolnosti zahtijevaju i kada je to opravdano s obzirom na interese ulagatelja AIF-a.",
+  "reason": "NN 60/26 replaced 'UAIF može i bez suglasnosti depozitara obustaviti' (NN 100/22) with 'UAIF će obustaviti'. Issue and redemption must now be suspended in every case under ZAIF čl. 207 or 207.a, until a new depositary is contracted or approved. Since 16.4.2026 ZAIF čl. 162 st. 1 makes suspension a choice of the UAIF ('može u interesu ulagatelja AIF-a privremeno obustaviti'), st. 3 allows it only in exceptional cases, and čl. 159 st. 3 gives investors the right to demand redemption ('Ulagatelj ima pravo zahtijevati otkup udjela u otvorenom AIF-u'). Even Hanfa's own power to order a suspension needs exceptional circumstances and consultation ('u iznimnim okolnostima i nakon konzultiranja s UAIF-om', čl. 255 st. 2 t. 4 c) as amended by NN 13/26). The delegations in čl. 207 st. 4 and 207.a st. 7 cover only the 'način postupanja UAIF-a i depozitara', not an automatic suspension of a statutory right. Under the pravilnik's own čl. 7 st. 3-4 the old depositary must in principle keep serving, and čl. 7 st. 6 still says only 'UAIF je dužan razmotriti je li radi zaštite ulagatelja nužno obustaviti izdavanje i otkup udjela AIF-a'.",
+  "one_line": "The depositary rulebook now forces fund managers to freeze all redemptions whenever the depositary must be replaced, although the law allows suspension only as an exceptional, case-by-case measure."
+ },
+ {
+  "key": "G262-05",
+  "bylaw": "2019/25/503",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "web_only",
+  "bylaw_provision": "čl. 15. st. 1. (also čl. 2. st. 6. and čl. 6. st. 6.)",
+  "bylaw_quote": "Depozitar je dužan Hanfi dostavljati dokumentaciju iz odredbi članka 4. stavka 2. i članka 14. ovog Pravilnika na način i u skladu s Tehničkom uputom za korištenje servisa unosa WEB obrazaca i dostavu dokumentacije u elektroničkom obliku",
+  "law_provision": "ZAIF čl. 200. st. 5. (2018/21/419)",
+  "law_quote": "Agencija pravilnikom detaljnije propisuje način i rokove obavještavanja o utvrđenim nepravilnostima iz stavaka 2. i 3. ovoga članka.",
+  "reason": "The cited delegation, čl. 200 st. 5, concerns notices of irregularities. For those notices the pravilnik itself sets the content, the deadline and the channel ('pisanim ili elektroničkim putem', čl. 6 st. 5), and the web instruction is optional ('depozitar može dostaviti', čl. 6 st. 6; likewise čl. 2 st. 6 and čl. 5.b st. 3). The mandatory wording of čl. 15 st. 1 now covers only the notice of a change of depositary manager (čl. 4, renumbered st. 3 by NN 100/22): čl. 14 was deleted by NN 60/26 after NN 13/26 deleted ZAIF čl. 201. For that notice the pravilnik fixes the content, the 7-day deadline and a paper fallback (čl. 15 st. 3). No ZAIF provision reserves its format to a pravilnik or attaches a sanction to the format. An instruction on how to use Hanfa's upload service is an operational detail; it does not limit rights or impose duties, so no hierarchy defect is shown. A separate low point: čl. 15 st. 1-2 still refer to 'članka 4. stavka 2.' and to the deleted čl. 14.",
+  "one_line": "Requiring depositaries to follow Hanfa's online upload instructions for a routine notice is a technical detail, not an unlawful rule."
+ },
+ {
+  "key": "G262-09",
+  "bylaw": "2022/150/2318",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "web_only",
+  "bylaw_provision": "čl. 8. st. 2. (and st. 1. as replaced by NN 66/26, 2026/66/811 čl. 7)",
+  "bylaw_quote": "zajedno s revizorskim izvješćem o obavljenoj reviziji (konsolidiranih) godišnjih financijskih izvještaja i godišnjim izvješćem UAIF-a, dostaviti na način i u skladu s Tehničkom uputom Hanfe.",
+  "law_provision": "ZAIF čl. 69. st. 5. and čl. 284. st. 1. t. 13. (2018/21/419; fines in EUR by 2023/83/1300 čl. 41); ZoHanfi čl. 8. st. 3. (2005/140/2639)",
+  "law_quote": "Strukturu i sadržaj financijskih izvještaja UAIF-a te objavljivanje, način i rokove njihove dostave Agencija detaljnije propisuje pravilnikom.",
+  "reason": "ZAIF čl. 69 st. 5 reserves the 'način i rokove njihove dostave' to a pravilnik (st. 6 does the same for other reports). Čl. 284 st. 1 t. 13 fines a UAIF that does not deliver reports 'u rokovima ili na način propisan pravilnikom iz članka 69. stavka 5.'. For the audited annual statements, the audit report and the annual report, čl. 8 st. 2 sets no manner of delivery except 'na način i u skladu s Tehničkom uputom Hanfe'. Since NN 66/26, st. 1 does the same for the structure report, apart from 'u elektroničkom obliku'. The instruction is not published in NN, although ZoHanfi čl. 8 st. 3 requires Hanfa's general acts to be. An element the law reserves to the pravilnik is thus handed to an unpublished act that Hanfa can change, and it becomes unclear what counts as delivery 'na način propisan pravilnikom' for the fine. Medium: the duty to deliver and the deadlines rest on the law and the pravilnik; the defect is how the manner of delivery is fixed.",
+  "one_line": "The rule on filing fund managers' annual accounts leaves the filing method to an unpublished Hanfa instruction, although the law says the method must be set in the published rulebook and breaches are fined."
+ },
+ {
+  "key": "G262-12",
+  "bylaw": "2025/155/2336",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 8. st. 3. t. 4.",
+  "bylaw_quote": "izjavu UAIF-a iz treće države da će njegova podružnica u Republici Hrvatskoj voditi svu dokumentaciju nastalu za vrijeme poslovanja u Republici Hrvatskoj na hrvatskom jeziku i pohranjivati je u sjedištu podružnice, i da će se poslovanje podružnice voditi na hrvatskom jeziku",
+  "law_provision": "ZAIF čl. 136.a st. 6. and st. 3. t. 11. (added by NN 152/24, 2024/152/2511 čl. 22; not amended by NN 13/26)",
+  "law_quote": "Agencija ne smije nametati dodatne zahtjeve vezano za organizaciju i poslovanje podružnice i ne smije stavljati UAIF-a iz treće države u povoljniji položaj u odnosu na UAIF-ove iz Republike Hrvatske i Europske unije.",
+  "reason": "Čl. 8 st. 3 says it lists the data 'iz članka 136.a stavka 3. Zakona'. But t. 4 widens the statutory declaration ('izjavu o tome da će podružnica, u sjedištu podružnice, voditi i čuvati svu dokumentaciju koja se odnosi na poslovanje podružnice') into a promise to keep all documentation in Croatian and to run the branch's business in Croatian. An application without that declaration is incomplete, so this is a condition of authorisation on the organisation and business of the branch, which čl. 136.a st. 6 expressly forbids. Other law covers only parts of it: business books and financial information must be in Croatian (Zakon o računovodstvu 2024/85/1474 čl. 38, branches being poduzetnici under čl. 4 st. 2 t. 2), and documents sent to Hanfa must be in Croatian (ZAIF čl. 7.a, NN 13/26). The Zakon o hrvatskom jeziku (2024/14/252 čl. 6 st. 2) does not govern private communication, and no provision requires domestic UAIFs to keep all records or conduct business in Croatian. Čl. 136.a st. 9 lets Hanfa specify documents to attach to the application, not add substantive conditions; high because it imposes a duty and conditions an authorisation without legal basis.",
+  "one_line": "Hanfa requires foreign fund managers opening a Croatian branch to promise to run all business and records in Croatian, a condition the law does not contain and expressly forbids Hanfa to add."
+ }
+]
