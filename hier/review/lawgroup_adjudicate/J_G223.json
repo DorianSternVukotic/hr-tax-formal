@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G223-03",
+  "bylaw": "2014/60/1122",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/60/1122",
+   "title": "Pravilnik o postupanju Središnjeg registra osiguranika i mirovinskih društava prema članovima obveznih mirovinskih fondova",
+   "id": "2014/60/1122#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18. st. 2. i 5.",
+   "bylaw_quote": "Ako mirovinsko društvo ne izvrši doznaku u roku iz stavka 2. ovoga članka, iznosu doznake pridodaju se kamate koje je mirovinsko društvo dužno isplatiti prema stopi utvrđenoj posebnim zakonom.",
+   "law_provision": "Zakon o obveznim mirovinskim fondovima, čl. 192. st. 3. (NN 19/2014; preambula Pravilnika)",
+   "law_quote": "Agencija će pravilnikom propisati način plaćanja doprinosa, uspostavljanje privremenog računa, način postupanja sa sredstvima na prolaznom i privremenom računu te način prosljeđivanja sredstava.",
+   "explanation": "Art. 18 sets a 5-working-day deadline for the pension company to move funds on closure of a personal account and adds a monetary consequence (interest payable by the company on the transfer). The preamble cites art. 192(3) of the Law, which authorises only the way of paying contributions and handling/forwarding funds on the transit and temporary accounts. I searched the Law for 'zatvaranj', 'kamat', 'osobni račun', 'isplat' and found the closure/transfer duties in čl. 104-105 (30 days for the transfer to the state budget, REGOS secures the transfer) but no provision making the company liable for interest; the Law's offence provisions refer to art. 104(3) only. A liability to pay interest is a financial burden created by the bylaw. ",
+   "defence": "Interest on late payment follows from the general law of obligations (ZOO, 'posebni zakon'), so the bylaw only refers to it; the deadline is part of 'način prosljeđivanja sredstava' and does not conflict with the 30-day limit of art. 104(3).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G223-07",
+  "bylaw": "2024/152/2524",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2524",
+   "title": "Pravilnik o organizacijskim zahtjevima za mirovinsko društvo za upravljanje obveznim mirovinskim fondovima",
+   "id": "2024/152/2524#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13. st. 7.",
+   "bylaw_quote": "Osobe uključene u investicijski proces ne smiju biti članovi uprave, nadzornog odbora ili prokuristi:",
+   "law_provision": "Zakon o obveznim mirovinskim fondovima, čl. 52. st. 4. i čl. 58.; Ustav RH, čl. 16. i 55.",
+   "law_quote": "Agencija će pravilnikom detaljnije propisati potrebne postupke, uvjete, dokumentaciju, sudionike i ostale zahtjeve vezane za investicijski proces",
+   "explanation": "The bylaw bars individuals who take part in the investment process from sitting on the board, supervisory board or as prokurist of any other pension company, depositary, fund manager, bank, investment firm, insurer and any other entity licensed by Hanfa. This is an incompatibility rule that restricts a natural person's right to hold other offices (Ustav čl. 55: free choice of occupation and position; čl. 16: limits only by law). I searched the Law for 'nespojiv', 'ne smije biti član', 'istodobno': there is no statutory incompatibility for employees in the investment process (čl. 49.a and 52 deal with conflict-of-interest analysis and procedures; čl. 134 limits investments, not persons). The delegation in čl. 52(4) allows 'sudionike i ostale zahtjeve', and čl. 58 'organizacijske uvjete', which are addressed to the company.",
+   "defence": "Čl. 52(4) expressly lets the Agency regulate the 'sudionici' of the investment process, the rule is a classic conflict-of-interest safeguard imposed on the company (it must organise itself so that such persons are not involved), and it applies only to persons choosing to work in a regulated role.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G223-10",
+  "bylaw": "2024/152/2528",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2528",
+   "title": "Pravilnik o dozvoljenim ulaganjima i dodatnim ograničenjima ulaganja obveznog mirovinskog fonda",
+   "id": "2024/152/2528#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1. st. 1. (predmet uređenja) u vezi s čl. 2.-30.",
+   "bylaw_quote": "uvjeti koje moraju zadovoljavati računi iz članka 125. stavka 1. točaka 16. i 17. Zakona",
+   "law_provision": "Zakon o obveznim mirovinskim fondovima, čl. 125. st. 6. i čl. 133. (NN 156/2023)",
+   "law_quote": "uvjete koje moraju zadovoljavati računi iz stavka 1. točke 16. i 17. ovoga članka",
+   "explanation": "Čl. 125(6) says the Agency 'će pravilnikom' set the conditions for the accounts of čl. 125(1) t. 16-17 and for counterparties, and čl. 133 says it will set the limits against a central counterparty (čl. 132(4)) and the criteria for equivalent segregation (čl. 132(5)). Art. 1 of the bylaw lists these as its subject matter, but arts. 2-30 contain no provision on the accounts, no CCP limits and no segregation criteria (word searches for 'račun', 'središnj... druga ugovorna', 'segregacij', 'poravnanj' return only art. 1 and an unrelated cross-reference in art. 14(6)). No other Hanfa pravilnik in the index (2024-2026) covers them. The bylaw also contains nothing on the 'prikladni zaštitni mehanizmi' required by čl. 125(6) for t. 9.",
+   "defence": "The Law already sets some conditions in čl. 125(1) t. 13 and 16-17 and in čl. 132, and the Agency may treat them as sufficient; the repealed 2020 bylaw may have been thought to cover them.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G223-11",
+  "bylaw": "2024/152/2528",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2528",
+   "title": "Pravilnik o dozvoljenim ulaganjima i dodatnim ograničenjima ulaganja obveznog mirovinskog fonda",
+   "id": "2024/152/2528#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 29. st. 1.",
+   "bylaw_quote": "na način i u skladu s Tehničkom uputom za korištenje sustava za dostavu podataka u elektroničkom obliku Hrvatske agencije za nadzor financijskih usluga reports.hanfa.hr i Uputom za popunjavanje web-obrazaca za mirovinska društva",
+   "law_provision": "Ustav RH, čl. 90. st. 2.; Zakon o obveznim mirovinskim fondovima, čl. 125.a st. 8.",
+   "law_quote": "Agencija će pravilnikom propisati minimalni sadržaj i način dostave obavijesti iz stavaka 3., 4., 6. i 7. ovoga članka.",
+   "explanation": "Čl. 125.a(8) gives the Agency, by pravilnik, the 'minimalni sadržaj i način dostave' of the investment notices (3 working days after the investment, with possible prohibition of investing under čl. 125.a(2)/128.b(6) if not complied with). Art. 29 makes the manner of delivery depend on documents that are not NN texts. The sub-delegation is of a rule the Law reserves to the pravilnik, and non-compliance can trigger Agency measures.",
+   "defence": "Technical specifications of an e-reporting portal cannot practically be fixed in the pravilnik; art. 29(2)-(3) states the moment of delivery and a paper fallback, so the legal effect is determined in NN text.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G223-14",
+  "bylaw": "2025/93/1267",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/93/1267",
+   "title": "Uredba o kriterijima za klasifikaciju izdavatelja kao namjenskog izdavatelja za financiranje ili sekuritizaciju infrastrukturnih projekata na području Republike Hrvatske",
+   "id": "2025/93/1267#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12. st. 1.-6. i čl. 13. st. 1.-4.",
+   "bylaw_quote": "Izdavatelj je dužan pridržavati se uvjeta pod kojima je klasificiran kao namjenski te se ti uvjeti ne mogu značajno izmijeniti bez dostavljanja nove prijave",
+   "law_provision": "Zakon o obveznim mirovinskim fondovima, čl. 125. st. 7. (NN 156/2023)",
+   "law_quote": "postupak i sadržaj prijave odnosno zahtjeva za izdavanje klasifikacije te postupak za procjenu i izdavanje klasifikacije",
+   "explanation": "Čl. 125(7) authorises the Government to set (i) the classification criteria, (ii) the procedure and content of the application and (iii) the procedure for assessing and issuing the classification. The Uredba goes further and regulates the issuer's conduct after classification: a duty to notify planned significant changes within 3 working days (čl. 12(2)), a ban on changing the use of proceeds (čl. 12(5)), a duty to allow technical and financial control, an annual report by 30 June with the SPV's annual accounts (čl. 13(1)-(4)), and a supervisory role of the Povjerenstvo over use of funds (čl. 7(2)). I searched čl. 125, 126-128.b and 125.a of the Law for any post-classification duty on issuers: the Law places duties only on the pension company (čl. 125.a(3), 128.b(3)-(5)). New duties on issuers (who may be private SPVs) are not within the three heads of čl. 125(7).",
+   "defence": "Classification is voluntary and confers a benefit (art. 2(2)); the conditions of the status, including keeping to them (čl. 12(1)) and reporting for control, are 'kriteriji za klasifikaciju' in the broad sense, and the issuer 'se obvezuje' (čl. 13(1)).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

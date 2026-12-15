@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G223-03",
+  "bylaw": "2014/60/1122",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 18. st. 5. (st. 2. as amended by 2015/135/2549)",
+  "bylaw_quote": "Ako mirovinsko društvo ne izvrši doznaku u roku iz stavka 2. ovoga članka, iznosu doznake pridodaju se kamate koje je mirovinsko društvo dužno isplatiti prema stopi utvrđenoj posebnim zakonom.",
+  "law_provision": "Zakon o obveznim mirovinskim fondovima čl. 61. st. 1.-2. i čl. 192. st. 3. (2014/19/361, unamended); Zakon o obveznim odnosima čl. 29. st. 1. (2005/35/707)",
+  "law_quote": "Mirovinsko društvo odgovorno je članovima mirovinskih fondova za uredno i savjesno obavljanje poslova propisanih ovim Zakonom, propisima donesenima na temelju ovoga Zakona i statutom mirovinskog fonda.",
+  "reason": "The bylaw is in force (last amended by 2026/46/561, which left čl. 18 alone). The 5-working-day deadline in čl. 18 st. 2 is part of the 'način postupanja sa sredstvima na prolaznom i privremenom računu te način prosljeđivanja sredstava' that ZOMF čl. 192 st. 3 lets Hanfa regulate, and since 2015/135/2549 it yields to special rules ('ako posebnim propisom nije drukčije uređeno'), so the 30-day period of ZOMF čl. 104 st. 3 prevails where it applies. The interest sentence adds no new burden: ZOO čl. 29 st. 1 already provides that 'Dužnik koji zakasni s ispunjenjem novčane obveze duguje, pored glavnice, i zatezne kamate', and ZOMF čl. 61 st. 1-2 makes the company answerable to members for duties under the Law and its bylaws and for damage caused by its omissions. The bylaw only points to the statutory rate ('stopi utvrđenoj posebnim zakonom'). The reviewer's searches missed ZOMF čl. 61 and the ZOO.",
+  "one_line": "The rule that a pension company pays default interest when it transfers a closed account's money late only restates what the Civil Obligations Act and the pension law's liability clause already provide."
+ },
+ {
+  "key": "G223-07",
+  "bylaw": "2024/152/2524",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 13. st. 7. (incl. t. 10.)",
+  "bylaw_quote": "Osobe uključene u investicijski proces ne smiju biti članovi uprave, nadzornog odbora ili prokuristi:",
+  "law_provision": "Zakon o obveznim mirovinskim fondovima čl. 32. st. 2. i čl. 52. st. 4. (2014/19/361; čl. 32. never amended); Ustav čl. 16. i 55.",
+  "law_quote": "Član uprave ili prokurist mirovinskog društva ne može biti član uprave, nadzornog odbora ili prokurist:",
+  "reason": "The Law sets this very incompatibility itself in čl. 32 st. 2, but only for the uprava members and prokurists of the pension company, and with an express exception in t. 10 ('drugih pravnih osoba koje posluju na temelju odobrenja ili dozvole Agencije, osim burze'); čl. 32 was never amended. The bylaw copies the list, extends it to every person in the investment process (analysts, traders, risk staff) and drops the stock-exchange exception ('10. drugih pravnih osoba koje posluju na temelju odobrenja ili dozvole Hanfe.'), so it also bars uprava members, who adopt the investment strategy (bylaw čl. 14 st. 1), from a burza board that the Law leaves open to them. Čl. 52 st. 4 ('detaljnije propisati potrebne postupke, uvjete, dokumentaciju, sudionike i ostale zahtjeve vezane za investicijski proces') and čl. 58 (organisational requirements, conflict of interest) let Hanfa elaborate the company's process. They do not let it create a personal bar on holding offices in other companies, a restriction of the freedom of work that Ustav čl. 16 and 55 reserve to statute. Reading 'uvjete ... sudionike' as covering such conditions is the counter-argument, hence 'argument'. The rule is not new: it was already in the 2014 bylaw (2014/103/2008).",
+  "one_line": "A Hanfa rule bars every employee involved in a pension fund's investments from sitting on the board of any bank, insurer or other licensed firm. The law imposes that ban only on board members and proxies, and even for them it exempts the stock exchange."
+ },
+ {
+  "key": "G223-10",
+  "bylaw": "2024/152/2528",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "missing_content",
+  "bylaw_provision": "čl. 1. st. 1. (subject list) and čl. 14. st. 6. t. 2.; content in sister bylaw 2024/152/2524 čl. 35.",
+  "bylaw_quote": "položiti na novčane račune kod kreditnih institucija iz članka 125. stavka 1. točaka 16. i 17. Zakona, koji ispunjavaju uvjete iz članka 172.a stavka 1. Zakona",
+  "law_provision": "Zakon o obveznim mirovinskim fondovima čl. 133. (2023/156/2392 čl. 53), čl. 125. st. 6. (2023/156/2392 čl. 43), čl. 172.a st. 1. (2018/64/1308)",
+  "law_quote": "limite iz članka 132. stavka 4. ovoga Zakona koje mirovinsko društvo može primijeniti prema središnjoj drugoj ugovornoj strani te kriterije prema kojima se može smatrati da se za mirovinski fond postiže jednakovrijedna razina zaštite kao kod individualne segregacije",
+  "reason": "The CCP limits and segregation criteria that ZOMF čl. 133 requires were adopted on the same day in the sister bylaw 2024/152/2524, čl. 35 st. 1-4 and 7 (e.g. 'ne smije primjenjivati limit izloženosti viši od 20% u slučaju korištenja individualne segregacije'). Counterparty conditions are in 2528 čl. 11 st. 18 and čl. 16 and in 2524 čl. 35 st. 5-6. The conditions for the cash accounts of čl. 125 st. 1 t. 16-17 are in the Law itself, in čl. 172.a st. 1, added by 2018/64/1308 (e.g. 'otvoreni su u ime mirovinskog društva ili depozitara, a za račun mirovinskog fonda'), and 2528 čl. 14 st. 6 t. 2 refers to them. So the reviewer's premise that no Hanfa pravilnik covers these matters is wrong. That čl. 1 of 2528 lists topics regulated in 2524 is a drafting point, and an incomplete use of a delegation does not conflict with the Law or leave a gap here.",
+  "one_line": "The rules said to be missing from the investment bylaw exist: the exposure limits and segregation criteria are in Hanfa's organisational bylaw adopted the same day, and the account conditions are in the law itself."
+ },
+ {
+  "key": "G223-11",
+  "bylaw": "2024/152/2528",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "web_only",
+  "bylaw_provision": "čl. 29. st. 1.-3.",
+  "bylaw_quote": "Smatra se da je mirovinsko društvo dostavilo Hanfi dokumentaciju iz stavka 1. ovoga članka u trenutku kada je dokumentacija zabilježena na poslužitelju za slanje takve dokumentacije.",
+  "law_provision": "Zakon o obveznim mirovinskim fondovima čl. 125.a st. 8. (2023/156/2392 čl. 44)",
+  "law_quote": "Agencija će pravilnikom propisati minimalni sadržaj i način dostave obavijesti iz stavaka 3., 4., 6. i 7. ovoga članka.",
+  "reason": "ZOMF čl. 125.a st. 8 asks the pravilnik for the minimum content and the manner of delivery of the notices. The content is set in full in NN text (bylaw čl. 23-26), and so is the manner of delivery: electronic submission through Hanfa's reporting system, delivery deemed made when recorded on the server (čl. 29 st. 2), and paper delivery when the system fails ('dužno je dokumentaciju dostaviti u pisanom obliku, neposredno ili poštom', čl. 29 st. 3). The technical instruction and the web-form guide only explain how to operate that system. No duty, deadline or legal consequence depends on them, and the 3-working-day deadlines are in the Law itself (čl. 125.a st. 3, 4, 6, 7). The Agency measure the reviewer cites (čl. 125.a st. 2) concerns the documentation duty of st. 1, not the delivery channel.",
+  "one_line": "The investment bylaw itself, in the Official Gazette, fixes how notices reach Hanfa (electronically, with a paper fallback); the Hanfa portal manuals it mentions only explain how to use that system."
+ },
+ {
+  "key": "G223-14",
+  "bylaw": "2025/93/1267",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 12. st. 1.-6., čl. 13. st. 1.-4., čl. 7. st. 2.",
+  "bylaw_quote": "Izdavatelj kao namjenski izdavatelj se obvezuje ministarstvu nadležnom za mirovinski sustav omogućiti provedbu tehničke i financijske kontrole te Povjerenstvu provedbu općeg nadzora i namjenskog korištenja sredstava prikupljenih predmetnim izdanjem.",
+  "law_provision": "Zakon o obveznim mirovinskim fondovima čl. 125. st. 1. t. 10. i st. 7. (2023/156/2392 čl. 43); čl. 230. st. 1. t. 88. (2023/156/2392 čl. 63)",
+  "law_quote": "postupak i sadržaj prijave odnosno zahtjeva za izdavanje klasifikacije te postupak za procjenu i izdavanje klasifikacije",
+  "reason": "Classification is a voluntary, beneficial status ('Klasifikacija iz stavka 1. ovoga članka ne predstavlja obvezu', Uredba čl. 2). The Law makes it a continuing condition of the special investment limits: holding securities 'a koji ne ispunjavaju uvjete iz članka 125. stavka 1. točke 10. podtočaka a) i b) ovoga Zakona' is an offence of the pension company (čl. 230 st. 1 t. 88). The duties in čl. 12 (keep to the conditions, re-apply before a significant change, no change in the use of proceeds) restate the criteria, which already require that the proceeds be used 'isključivo u svrhu financiranja ili sekuritizacije predmetnog infrastrukturnog projekta' (čl. 4 t. 5), and the application procedure the Law delegates. The reporting and control in čl. 13 and čl. 7 st. 2 are framed as the issuer's undertaking, carry no sanction beyond a review of the status, and serve the assessment of the classification. That makes them a policy choice within čl. 125 st. 7 rather than freestanding duties. The annual-report duty is the weakest point, hence 'argument'.",
+  "one_line": "The decree's reporting and control duties for issuers of infrastructure securities are conditions of a status the issuer applies for voluntarily, and the law lets the government set its criteria and assessment."
+ }
+]
