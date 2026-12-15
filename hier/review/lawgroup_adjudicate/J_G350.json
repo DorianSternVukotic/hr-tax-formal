@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G350-00",
+  "bylaw": "2009/96/2385",
+  "kind": "single",
+  "a": {
+   "bylaw": "2009/96/2385",
+   "title": "Pravilnik o stručnom osposobljavanju vozača za prijevoz opasnih tvari u cestovnom prometu: Croatian-language (B1) proof for non-citizens",
+   "id": "2009/96/2385#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 3-5 (as replaced by čl. 2 of NN 4/2026)",
+   "bylaw_quote": "Ukoliko osposobljavanju pristupa vozač koji nije državljanin Republike Hrvatske dužan je dokazati znanje hrvatskoga jezika najmanje razine B1",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 37 st. 3 (NN 79/07)",
+   "law_quote": "Program, provedbu i način stručnog osposobljavanja i način provjere stručne osposobljenosti vozača, te uvjete za ovlašćivanje ustanova koje provode postupak osposobljavanja vozača, sukladno ugovorima iz članka 3. stavka 1. ovoga Zakona, propisuje ministar",
+   "explanation": "Since NN 4/2026 a driver who is not a Croatian citizen must prove B1 Croatian before training, by a certificate from a Croatian higher-education, secondary or adult-education institution; citizens, persons educated in Croatia and native speakers of South Slavic languages are exempt (st. 5). Art. 37 st. 3 of the Law delegates programme, conduct and manner of training and examination 'sukladno ugovorima iz članka 3. stavka 1.' (the ADR); neither Art. 37 nor Art. 34 (conditions for a driver) nor any other article I searched (language, jezik, državljan) sets a language or nationality condition for access to training or for the ADR certificate. A new entry condition that limits access to work (Ustav čl. 54-55, čl. 16) and distinguishes by nationality (Ustav čl. 14) is not 'način provedbe'; for EU nationals it also raises free movement of workers/services (language requirements must be proportionate; not checked against EU text here). The exemption turns on citizenship, not on actual language ability, and proof is restricted to Croatian institutions.",
+   "defence": "The training is given in Croatian (st. 2), so understanding Croatian is arguably part of 'provedba'/'način' of training and a safety matter; the B1 level is moderate and exemptions exist; st. 3 itself allows a different level where another regulation requires it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G350-01",
+  "bylaw": "2009/96/2385",
+  "kind": "single",
+  "a": {
+   "bylaw": "2009/96/2385",
+   "title": "Pravilnik o stručnom osposobljavanju vozača za prijevoz opasnih tvari u cestovnom prometu: personal data in announcements and records beyond the Law's evidence list",
+   "id": "2009/96/2385#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 7-8 (NN 4/2026 čl. 2); čl. 7 and čl. 14 st. 2 (NN 4/2026 čl. 4, 7)",
+   "bylaw_quote": "popis vozača koji će prisustvovati tečaju odnosno ispitu koji sadrži najmanje: ime i prezime, datum rođenja, osobni identifikacijski broj, državljanstvo i tečaj(eve) po kojem(ima) će biti osposobljavani",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 57 st. 2 and čl. 58 st. 1 (NN 79/07)",
+   "law_quote": "ime i prezime te datum rođenja vozača kojem je uvjerenje izdano",
+   "explanation": "Institutions must now announce every course and exam 8 days ahead through an IT system with lists of drivers (name, date of birth, OIB, citizenship) and of lecturers (name, OIB), and exam records and applications must also hold OIB and citizenship. The Law's own records article (čl. 57 st. 2) lists name and date of birth and čl. 58 st. 1 only requires data on conduct of training and exams within 15 days after the exam; citizenship and a pre-announced roster of identified people are not in the Law, and čl. 58 st. 5 sends data processing to data-protection law. Ustav čl. 37 requires personal-data processing to be regulated by law. Searched the whole Law for 'državljan', 'OIB', 'osobni identifikacijski', 'podataka': only čl. 57-58.",
+   "defence": "Use of OIB by state bodies is allowed by the Zakon o osobnom identifikacijskom broju (čl. 5, 7); processing for a ministry's licensing/supervision task can rest on GDPR art. 6(1)(e) with the Law's general supervision powers (čl. 54-55); announcement is arguably 'provedba' under čl. 37 st. 3.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G350-06",
+  "bylaw": "2009/110/2814",
+  "kind": "single",
+  "a": {
+   "bylaw": "2009/110/2814",
+   "title": "Pravilnik o uvjetima za ovlašćivanje ustanova koje provode stručno osposobljavanje vozača: consent of the Interior Ministry replaced by one seat on a commission",
+   "id": "2009/110/2814#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 2 and čl. 10 st. 2",
+   "bylaw_quote": "O zahtjevu za izdavanje ovlaštenja za obavljanje poslova stručnog osposobljavanja vozača rješenjem odlučuje ministar nadležan za promet, na prijedlog povjerenstva iz članka 9. stavka 1. ovog Pravilnika.",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 37 st. 2 (NN 79/07)",
+   "law_quote": "Stručno osposobljavanje i provjeru stručne osposobljenosti vozača mogu obavljati ustanove koje ovlasti Ministarstvo uz suglasnost ministarstva unutarnjih poslova",
+   "explanation": "The Law makes each authorisation of an institution dependent on the consent of the Interior Ministry. The bylaw instead lets the transport minister decide on the proposal of a three-member commission with one member from each of three ministries (čl. 9 st. 2), with no rule on voting and no requirement that the Interior Ministry agree; the Interior Ministry's consent to the bylaw (preamble) is a different consent. A proposal can be adopted over the interior member's dissent and the decision issued without any suglasnost. The bylaw replaces a statutory consent with a procedure that does not guarantee it.",
+   "defence": "The Interior Ministry member sits on the commission and the commission proposes; participation can be seen as consent in substance, and the preamble records consent to the bylaw.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G350-09",
+  "bylaw": "2008/135/3829",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/135/3829",
+   "title": "Pravilnik o načinu, programu, provedbi stručnog osposobljavanja i provjere znanja sigurnosnog savjetnika: minimum age 21 for a safety adviser",
+   "id": "2008/135/3829#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3",
+   "bylaw_quote": "Savjetnik mora imati najmanje 21 godinu starosti.",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 28 st. 3 and čl. 30 st. 1 (NN 79/07)",
+   "law_quote": "Savjetnik mora posjedovati važeće Uvjerenje o stručnoj osposobljenosti za prijevoz opasnih tvari.",
+   "explanation": "The Law's only condition for being a savjetnik is a valid certificate (čl. 28 st. 3); čl. 30 st. 1 delegates programme, conduct and manner of training and examination. A minimum age is a condition for access to a profession (Ustav čl. 54-55; limits on rights only by law, čl. 16). The Law sets age 21 only for drivers (čl. 34), which shows the legislature knew how to impose an age condition and did not do so for savjetnici. Searched the Law for 'godin' and 'starosti'.",
+   "defence": "A minimum age is part of who may attend the training ('način' of training); it is modest, and the Law gave the minister broad discretion.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G350-10",
+  "bylaw": "2008/135/3829",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/135/3829",
+   "title": "Pravilnik o načinu, programu, provedbi stručnog osposobljavanja i provjere znanja sigurnosnog savjetnika: 'special rulebook' on institutions for adviser training does not exist",
+   "id": "2008/135/3829#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 2",
+   "bylaw_quote": "prema grani prometa i načinu i programu provedbe stručnog osposobljavanja koji je rješenjem odobren ustanovi za provedbu stručnog osposobljavanja prema posebnom pravilniku",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 30 st. 2 and st. 5 (NN 79/07)",
+   "law_quote": "uvjete za ustanove koje provode postupak osposobljavanja savjetnika",
+   "explanation": "Čl. 30 st. 2 obliges the minister to prescribe the conditions for institutions that train safety advisers, and st. 5 says institutions get an authorisation if they meet 'uvjete utvrđene propisom iz stavka 2'. The two 2008 rulebooks on advisers (this one and 2008/135/3827) contain no such conditions and čl. 2 defers to 'posebni pravilnik'. I searched the NN index for titles about sigurnosni savjetnik, ustanove and ovlašćivanje: only these two rulebooks and the fee Odluke (2009/97/2457, 2010/13/314) exist; the driver-institution rulebook (2009/110) concerns drivers only. The 2008 rulebooks also repealed the 2005 Pravilnik (čl. 9 / čl. 17), which was the only rule kept alive by čl. 63 st. 7 of the Law. Result: no statutory conditions for adviser-training institutions or their authorisation. Title search only; I did not read all 2008-2026 rulebooks.",
+   "defence": "Conditions might sit in a rulebook with a title that does not mention savjetnik (e.g. a general rulebook on training institutions) or in the authorisation decisions.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G350-15",
+  "bylaw": "2015/89/1741",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/89/1741",
+   "title": "Pravilnik o uvjetima koje mora ispunjavati pravna osoba ovlaštena za izdavanje odobrenja za ambalažu: no conditions or procedure for issuing or withdrawing packaging approvals",
+   "id": "2015/89/1741#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 st. 1 and čl. 2 st. 2",
+   "bylaw_quote": "Ovim Pravilnikom propisuju se uvjeti i postupak izdavanja odobrenja za ambalažu za prijevoz opasnih tvari",
+   "law_provision": "Zakon o prijevozu opasnih tvari, čl. 7 st. 9 (NN 79/07)",
+   "law_quote": "propisat će uvjete i način postupka izdavanja odobrenja za ambalažu, kao i uvjete za oduzimanje odobrenja za ambalažu",
+   "explanation": "Čl. 7 st. 9 and čl. 63 st. 6 oblige the ministers to prescribe the conditions and manner of the procedure for issuing packaging approvals and the conditions for withdrawing them. Čl. 1 st. 1 says the bylaw does that, but its articles only regulate who may be authorised to test and approve (čl. 2-5); the procedure (application, documents, deadlines, content of the approval, withdrawal) is left to a bare reference to the Law and ADR chapter 6 in čl. 2 st. 2. For radioactive and nuclear packaging the same delegation was executed by a full rulebook (2013/42/806). Law čl. 9 covers only withdrawal after inspection.",
+   "defence": "ADR chapter 6 supplies the approval procedure and Law čl. 9 supplies withdrawal; the sister Law article may be treated as exhausted.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
