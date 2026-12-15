@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G340-00",
+  "bylaw": "2022/44/552",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/44/552",
+   "title": "Pravilnik o standardnim operativnim postupcima",
+   "id": "2022/44/552#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 14 st. 2-3 i čl. 15",
+   "bylaw_quote": "Glavni vatrogasni zapovjednik odlukom proglašava SOP obveznim za primjenu u vatrogasnim postrojbama te ga potpisuje.",
+   "law_provision": "Zakon o vatrogastvu, čl. 5 st. 5 al. 14 (2019/125/2486); Ustav čl. 90 st. 2",
+   "law_quote": "pravilnikom propisuje standarde operativnih postupaka te ih implementira u sustav vatrogastva",
+   "explanation": "Čl. 5 st. 5 Zakona says the chief fire commander sets the standard operating procedures by pravilnik. This pravilnik instead contains no standards: each SOP is later declared binding by an unnumbered 'odluka' and, per čl. 14 st. 3, only 'objavljuje se na internetskim stranicama Hrvatske vatrogasne zajednice'; čl. 15 then makes every unit 'obvezne' to implement it. The binding content is therefore a set of acts of a different form (odluka, not pravilnik) that are not published in Narodne novine (no HVZ SOP appears in the NN index). Ustav čl. 90 st. 2 requires regulations of bodies with public powers to be published 'na dostupan način u skladu sa zakonom', and the Zakon provides no website publication rule.",
+   "defence": "HVZ is a body with public powers and a website is arguably an accessible way of publishing under čl. 90 st. 2; SOPs are technical protocols with no effect on citizens, only on fire units; čl. 5 st. 5 also says the chief 'implementira' SOPs in the system, which can be read as allowing decisions.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-02",
+  "bylaw": "2023/7/110",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/7/110",
+   "title": "Pravilnik o kriterijima za priznavanje prava na dodatno osiguranje dobrovoljnih vatrogasaca",
+   "id": "2023/7/110#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 1",
+   "bylaw_quote": "Odgovorna osoba dobrovoljnog vatrogasnog društva je obveznik prijave dobrovoljnog vatrogasca",
+   "law_provision": "Zakon o vatrogastvu, čl. 62 st. 6 (2019/125/2486)",
+   "law_quote": "zapovjednik dobrovoljnog vatrogasnog društva kada naredi angažiranje dobrovoljnih vatrogasaca",
+   "explanation": "Čl. 62 st. 6 Zakona names the person who must register and account for contributions: 'zapovjednik dobrovoljnog vatrogasnog društva kada naredi angažiranje'. The pravilnik shifts the registration duty (and, in čl. 9, the filing duty) to the 'odgovorna osoba' of the society, which under the law on associations is the representative (typically the president), a different office from the commander. It thus changes the competent duty-bearer set by the law (čl. 62 st. 7 authorises only criteria for additional insurance and the manner of implementation).",
+   "defence": "'Odgovorna osoba' can be read to include the commander who orders the engagement; čl. 3 also ties the duty to the moment 'kada naredi angažiranje'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-08",
+  "bylaw": "2023/100/1467",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/100/1467",
+   "title": "Pravilnik o psihosocijalnoj zaštiti, mjerilima i načinu postupanja u pružanju pomoći vatrogascima",
+   "id": "2023/100/1467#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17 st. 2-6 i čl. 18 st. 2-3",
+   "bylaw_quote": "financira Hrvatska vatrogasna zajednica ili jedinica lokalne i područne (regionalne) samouprave ovisno tko je zapovjedio ili naložio izlazak na vatrogasnu intervenciju",
+   "law_provision": "Zakon o vatrogastvu, čl. 63 st. 4 (2019/125/2486)",
+   "law_quote": "Psihosocijalna zaštita, mjerila i način postupanja u pružanju pomoći vatrogascima utvrđuju se pravilnikom koji donosi glavni vatrogasni zapovjednik.",
+   "explanation": "Čl. 63 st. 4 delegates only psychosocial protection, criteria and manner of proceeding. Čl. 1 and čl. 17-18 of the pravilnik nevertheless allocate the cost of psychological and social help among HVZ, local and regional self-government units, county fire communities, public fire units and, in čl. 17 st. 4 and 6, the founders of professional and volunteer units in business (private legal persons), and čl. 18 st. 2-3 sets a 12-month deadline for them to provide the service. The law's financing scheme is in čl. 110-111 (local budgets, state budget, founder for business units for 'redovita djelatnost') and says nothing on this cost. Searched: the whole Zakon for 'psiholo' (only čl. 63) and for the financing provisions; no basis found for imposing this duty and cost on others by a pravilnik of HVZ.",
+   "defence": "Čl. 63 st. 1 says help 'pružit će se', which presupposes someone provides and pays; čl. 110 st. 3-4 and 7 use the same 'who ordered the intervention / founder pays' logic; the pravilnik only fills the gap.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-09",
+  "bylaw": "2023/100/1467",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/100/1467",
+   "title": "Pravilnik o psihosocijalnoj zaštiti, mjerilima i načinu postupanja u pružanju pomoći vatrogascima",
+   "id": "2023/100/1467#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16 st. 1",
+   "bylaw_quote": "Po započetom postupku i tijekom provođenja postupaka psihosocijalne zaštite sudjelovanje vatrogasaca u sustavu vatrogastva je obavezno.",
+   "law_provision": "Zakon o vatrogastvu, čl. 63 st. 3 (2019/125/2486)",
+   "law_quote": "Vatrogasac koji odbije psihološku pomoć može se uputiti na izvanredni kontrolni zdravstveni pregled.",
+   "explanation": "The law treats psychological help as something that is provided and may be refused, the only consequence of refusal being a possible extraordinary health examination (čl. 63 st. 3). Čl. 16 st. 1 of the pravilnik declares participation compulsory once a procedure has started, and čl. 16 st. 2 lets the provider propose an examination for anyone who 'neopravdano izostaje' or refuses, without the condition of observed health changes that čl. 16 st. 3 itself requires. This turns an offered measure into a duty with a sanction path that the law does not provide. The wording ('u sustavu vatrogastva') is also unclear.",
+   "defence": "Čl. 16 st. 2 and 3 only repeat the single consequence of refusal in the law; 'obavezno' can be read as a duty of the units to carry out the procedure rather than of the individual.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-10",
+  "bylaw": "2023/100/1467",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/100/1467",
+   "title": "Pravilnik o psihosocijalnoj zaštiti, mjerilima i načinu postupanja u pružanju pomoći vatrogascima",
+   "id": "2023/100/1467#3",
+   "category": "internal",
+   "bylaw_provision": "čl. 13 st. 2 (uz čl. 10)",
+   "bylaw_quote": "broju i imenima sudionika postupka",
+   "law_provision": "Ustav čl. 37 st. 1",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "Čl. 13 st. 2 says the report to the commander and the chief commander contains the 'broju i imenima sudionika', and in the same paragraph that all data on participants are confidential and 'se ne navode u izvješću'. The two halves contradict each other. The data concern mental-health support of named persons, and the Zakon (čl. 63) provides no basis for passing names to commanders or HVZ; the pravilnik sets the data flow itself (čl. 10, 13). Ustav čl. 37 requires conditions for processing to be set by law unless the person consents, and the pravilnik does not make the report depend on consent.",
+   "defence": "The paragraph can be read as listing the content of a report and then excluding the confidential details; commanders need to know that a procedure was run.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-12",
+  "bylaw": "2024/86/1516",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/86/1516",
+   "title": "Pravilnik o mjerilima za ustroj i razvrstavanje vatrogasnih postrojbi ...",
+   "id": "2024/86/1516#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21 st. 5",
+   "bylaw_quote": "javne vatrogasne postrojbe sa područja te županije ne moraju organizirati vlastiti vatrogasni operativni centar ali moraju snositi troškove vatrogasnog operativnog centra županije srazmjerno broju stanovnika lokalne samouprave",
+   "law_provision": "Zakon o vatrogastvu, čl. 50 st. 4 al. 5 (2019/125/2486)",
+   "law_quote": "sjedište, način djelovanja i financiranje vatrogasnog operativnog centra vatrogasne zajednice županije te vatrogasnog operativnog centra Grada Zagreba",
+   "explanation": "The Zakon assigns the financing of the county fire operations centre to the county fire plan (čl. 50 st. 4) and the funding of county fire communities to county budgets (čl. 110 st. 2). Čl. 21 st. 5 of the pravilnik imposes a cost-sharing duty on public fire units, proportional to population of the local unit, as a condition of being exempted from running their own centre. That is a financial burden on budget users of municipalities with a fixed key that the law neither sets nor delegates to a pravilnik issued under čl. 120 st. 5 (criteria for establishing and classifying units). Searched the whole Zakon for 'operativni centar' and for financing provisions: only čl. 50 st. 4 al. 5 and čl. 110-111, none authorises this key.",
+   "defence": "The cost duty only arises if the unit chooses to rely on the county centre, and the pravilnik concerns 'operativno djelovanje' of units, which čl. 120 st. 5 covers; the county plan may itself fix the financing.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-13",
+  "bylaw": "2024/86/1516",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/86/1516",
+   "title": "Pravilnik o mjerilima za ustroj i razvrstavanje vatrogasnih postrojbi ...",
+   "id": "2024/86/1516#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19 st. 3 i 6",
+   "bylaw_quote": "suglasnost prvo daje osnivač javne vatrogasne postrojbe a nakon toga i županijski vatrogasni zapovjednik",
+   "law_provision": "Zakon o vatrogastvu, čl. 50 st. 4 al. 4 (2019/125/2486)",
+   "law_quote": "interveniranje vatrogasnih postrojbi izvan područja odgovornosti, a ovisno o blizini izvanrednog događaja",
+   "explanation": "Čl. 19 st. 2-6 lets a public fire unit cover another local unit only after a new fire-risk assessment, a contract between the unit and the local unit, and consent first of the founder and then of the county fire commander. The Zakon lists the consents of the county commander in specific places (čl. 34 st. 2, čl. 49 st. 3) and places interventions outside the area of responsibility in the county plan (čl. 50 st. 4); it creates no consent step for such contracts. A new mandatory consent of a state-level body over agreements of local units is a procedural condition not found in the delegation of čl. 120 st. 5.",
+   "defence": "The consent is part of the 'kriteriji ... operativno djelovanje' and ties the arrangement to the county plan, which the commander prepares (čl. 49 st. 3).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-14",
+  "bylaw": "2024/86/1516",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/86/1516",
+   "title": "Pravilnik o mjerilima za ustroj i razvrstavanje vatrogasnih postrojbi ...",
+   "id": "2024/86/1516#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 26 st. 1 i 3",
+   "bylaw_quote": "Jedinice lokalne samouprave dužne su uskladiti svoje vatrogasne planove s mjerilima utvrđenim ovim Pravilnikom u roku od godinu dana od stupanja na snagu ovoga Pravilnika.",
+   "law_provision": "Zakon o vatrogastvu, čl. 120 st. 5 (2019/125/2486)",
+   "law_quote": "Mjerila za ustroj i razvrstavanje vatrogasnih postrojbi, kriteriji za određivanje broja i vrste vatrogasnih postrojbi na području jedinice lokalne samouprave te njihovo operativno djelovanje na području za koje su osnovane",
+   "explanation": "Čl. 120 st. 5 obliges the chief commander to prescribe the criteria; it does not authorise him to impose duties with deadlines on local self-government units (autonomous bodies) and public fire units. Čl. 26 st. 1 and 3 order the units to align plans and operational readiness within a year, and čl. 26 st. 6 forces agreements between several units to be revised within a year. The Zakon sets deadlines for plans itself (čl. 121 st. 3) and penalties for local heads in čl. 118; a new duty with a deadline for self-government units in a pravilnik has no statutory basis.",
+   "defence": "A set of criteria is meaningless without a transition period; the units' plans are subject to the county commander's consent (čl. 49 st. 3), so alignment follows from the law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G340-15",
+  "bylaw": "2024/86/1516",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/86/1516",
+   "title": "Pravilnik o mjerilima za ustroj i razvrstavanje vatrogasnih postrojbi ...",
+   "id": "2024/86/1516#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 18 st. 5-6",
+   "bylaw_quote": "te na temelju tog broja vatrogasaca određuje se kategorija ugroženosti od požara sukladno posebnom propisu",
+   "law_provision": "Zakon o zaštiti od požara, čl. 20 st. 1 (2010/92/2588)",
+   "law_quote": "razvrstavaju se rješenjem ministra u jednu od četiri propisane kategorije ugroženosti od požara, prema kriterijima, uvjetima i osnovama utvrđenim pravilnikom koji, uz prethodno mišljenje čelnika središnjeg tijela državne uprave za vatrogastvo i Hrvatske vatrogasne zajednice, donosi ministar",
+   "explanation": "Under the Zakon o zaštiti od požara the category of fire hazard of a building or space is fixed by the minister's rješenje according to the minister's pravilnik (with only an opinion of HVZ). Čl. 18 of the vatrogasni pravilnik first says the type of a business fire unit follows from the category (st. 1) and then says the category itself is determined from the number of firefighters, taking the lower category when the number lies between two (st. 5-6). That reverses the legal order, is circular, and states criteria for the category that only the minister's pravilnik may set.",
+   "defence": "'Sukladno posebnom propisu' defers to the Zakon o zaštiti od požara, so the sentence only describes how the unit's strength is mapped to the category set elsewhere.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
