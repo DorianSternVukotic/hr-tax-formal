@@ -1,0 +1,14 @@
+id: integrate-r35
+title: integrate round 35
+status: open
+owner: 
+claimed: 
+heartbeat: 
+expires: 
+depends: 
+tokens: 
+---
+G16-G309: token_usage, eval, report tables/main, all findings; STATUS section
+
+## Log
+- 2026-12-15T23:03Z dorian/claude-code: created
