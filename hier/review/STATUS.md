@@ -680,3 +680,29 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   renders the laws-in-force tables as bullets.
 - Not cached: Odluka 2025/121/1725, Državni pedagoški standard 2008/63/2129-2130, Ispravak 2025/80/1069, Ispravak NN
   22/2010. Not checked: EU texts (Reg. 2021/1060, Reg. 765/2008, Dir. 2000/79, Reg. 2016/1191).
+
+## Round 35 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G298-G309 (12 batches): dobrovoljni mirovinski fondovi, mirovinska osiguravajuća društva, tržište
+  kapitala, Fond za zaštitu okoliša, zaštita osoba s duševnim smetnjama, lovstvo, sjeme i sadni materijal, Pomorski
+  zakonik, UCITS fondovi, Vlada, poljoprivreda, alternativni investicijski fondovi. Round 36 (G310-G320) is in
+  adjudication, round 37 (G321-G332) in review.
+- Results: 106 rows adjudicated: 52 confirmed (29 high, 17 medium, 3 low, 3 lapse claims), 54 rejected, 0 unsure.
+  Lapse claims confirmed: Odluka 2016/44/1139 (one-off aid, legal basis repealed in 2018) and Naputak 2007/126/3596
+  (one-off instalment scheme) lapsed; Pravilnik 2019/39/815 repealed by 2022/150/2319 from 1 January 2023.
+- Report: law-group final 1522 (791 high / 672 medium / 59 low); 883 of 1557 new bylaws in force have a confirmed
+  defect (540 a high one). As before, the report counts every adjudication on disk, including round-36 batches
+  already adjudicated.
+- Strongest: a public register of vehicle-fee payers with name, MBG and home address of natural persons
+  (G301-00); coercion of psychiatric patients on a "sigurnost" ground the law left out, and chemical sedation
+  counted as restraint (G302-05/07); a government decree binding courts and the DORH to hand case files to the
+  ECtHR agent on his deadlines (G307-02); banks made to file Hanfa's full periodic supervisory reports and
+  governance questionnaires asking every board member's age and nationality (G300-16/09); research seed imports
+  tied to supplier and producer registration, and packaging makers made to print serial numbers and report to the
+  Agency (G304-00/01/02/03/04); a ministry technical certificate for every foreign ship before cabotage, island-line
+  crews limited to Croatian or EEA nationals and Croatian required of every crew member on Croatian ships (G305).
+- Cost: 5.95M subagent tokens (G298-G309).
+- Notes: the flour pravilnik 2020/5/61 has had no legal basis since NN 52/21; one NN text has a soft hyphen inside a
+  word (quote checks must normalise it); the 2001 Ustav text is not cached (G301 quoted Ustav čl. 37 from
+  2010/85/2422).
+- Not checked: EU texts (Reg. 3577/92, Dir. 2002/59, SOLAS, EMIR čl. 35, Reg. 2016/1191 and the EU hygiene and
+  pension directives); EUR-Lex holds titles only for most of them.
