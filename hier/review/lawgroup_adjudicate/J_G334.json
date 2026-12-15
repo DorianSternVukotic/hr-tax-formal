@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G334-01",
+  "bylaw": "2013/96/2153",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/96/2153",
+   "title": "Pravilnik o minimalnim sigurnosnim zahtjevima za tunele",
+   "id": "2013/96/2153#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6",
+   "bylaw_quote": "Najveća dopuštena brzina vožnje u tunelu je",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 194 st. 1 and čl. 54 st. 1 (NN eli 2017/108/2491)",
+   "law_quote": "može na određenoj cesti ili dijelu ceste, u određene dane ili u određenom vremenskom razmaku pravilnikom propisati zabranu ili ograničenje prometa svih ili pojedinih vrsta vozila, ograničiti brzinu kretanja vozila",
+   "explanation": "Cl. 6 fixes a general speed limit for every TEM tunnel over 500 m (100 km/h one-way, 80 km/h two-way) and forbids a lower limit outside the tunnel. Road-user speed limits are set by ZSPNC: cl. 54 st. 1 gives the maxima by road type and cl. 194 st. 1 lets the transport minister, with MUP consent, restrict speed only 'na određenoj cesti ili dijelu ceste'. The preamble relies only on ZC cl. 63 st. 4 (tunnel safety requirements and procedures), which lists planning, design, construction and operation requirements, risk analysis, documentation, entrusting management, works, exercises and new technology, not conduct limits for drivers. A ZSPNC speed limit carries misdemeanour fines (cl. 54 st. 2-4), so the bylaw creates a sanctionable duty with no law that authorises it in this form. Searched ZC cl. 63-67 and all of ZC for 'brzin' and ZSPNC for tunnel rules (cl. 146, 147 only: stopping and lights).",
+   "defence": "The bylaw carries MUP consent, so it satisfies the form of ZSPNC cl. 194 st. 1, and the limits implement Directive 2004/54/EC / safe-tunnel design speed; 'minimalni sigurnosni zahtjevi ... za korištenje' in ZC cl. 63 st. 4 can be read to include operating limits; cl. 194 st. 1 may be read to cover a defined class of road parts (tunnels). I did not check the Directive text.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G334-02",
+  "bylaw": "2013/96/2153",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/96/2153",
+   "title": "Pravilnik o minimalnim sigurnosnim zahtjevima za tunele",
+   "id": "2013/96/2153#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 29",
+   "bylaw_quote": "Teškim teretnim vozilima zabranjeno je pretjecanje u tunelima s više od jednog prometnog traka u svakom smjeru.",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 70 st. 1 (NN eli 2008/67/2224)",
+   "law_quote": "Vozač ne smije vozilom početi pretjecati ili obilaziti",
+   "explanation": "Cl. 29 creates a conduct prohibition for a class of drivers (heavy goods vehicles) that the traffic-safety law does not contain: ZSPNC cl. 70 st. 1 lists the cases in which overtaking is forbidden and has no tunnel or HGV rule, and ZSPNC cl. 146 st. 1 (tunnels) only forbids stopping, parking, U-turns and reversing. ZC cl. 63 st. 4 delegates tunnel safety requirements and procedures, not driver prohibitions. Whether a breach is a misdemeanour is unclear because cl. 70 st. 3 sanctions only overtaking contrary to st. 1, so the rule is either unenforceable or enforced through another route without basis. Medium rather than high because no sanction attaches in its own text.",
+   "defence": "Overtaking bans for heavy goods vehicles in tunnels are a typical element of the tunnel directive and ZC cl. 63 st. 4 speaks of 'postupcima ... za korištenje'; the ban can be enforced through a prometni znak under ZSPNC. I could not verify the Directive text.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G334-03",
+  "bylaw": "2013/96/2153",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/96/2153",
+   "title": "Pravilnik o minimalnim sigurnosnim zahtjevima za tunele",
+   "id": "2013/96/2153#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 30 st. 1",
+   "bylaw_quote": "za osobna vozila najmanje jednak udaljenosti koju vozilo prijeđe u dvije, a za teška teretna vozila u četiri sekunde",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 142 st. 4 (NN eli 2019/70/1450)",
+   "law_quote": "mora voziti na udaljenosti koja nije manja od udaljenosti koju bi prešao brzinom kojom vozi u dvije sekunde (sigurnosni razmak)",
+   "explanation": "ZSPNC cl. 142 st. 4 sets the statutory safety distance on motorways at two seconds for every vehicle, and cl. 109 only requires a 'potreban razmak' elsewhere, with a fine of 260 EUR (cl. 142 st. 7) or 60 EUR (cl. 109 st. 2). Cl. 30 st. 1 of the pravilnik doubles the distance for heavy goods vehicles to four seconds and states it as an obligation of road users ('korisnici moraju'). That is a different, stricter duty than the one the law sets, and nothing in ZC cl. 63 st. 4 authorises driver conduct rules. Since the bylaw's tunnels are mostly on motorways, a driver who keeps 3 seconds complies with the law and breaches the bylaw.",
+   "defence": "The rule may be read as a technical design assumption for tunnel operation or as a guideline concretising 'potreban razmak', and the penalty provisions of ZSPNC apply only to the statutory distance, so the HGV rule has no sanction and the defect is limited.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G334-04",
+  "bylaw": "2013/96/2153",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/96/2153",
+   "title": "Pravilnik o minimalnim sigurnosnim zahtjevima za tunele",
+   "id": "2013/96/2153#4",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 4 st. 3 i 4",
+   "bylaw_quote": "Do donošenja propisa iz stavka 3. ovoga članka primjenjuje se metodologija za analizu rizika koju primjenjuju pojedine članice Europske unije.",
+   "law_provision": "Zakon o cestama, čl. 63 st. 4 (NN eli 2013/54/1083)",
+   "law_quote": "o uvjetima kada se mora izraditi analiza rizika, o metodologiji po kojoj se ista provodi",
+   "explanation": "ZC cl. 63 st. 4 orders the minister to regulate in this pravilnik the conditions for a risk analysis and 'metodologiju po kojoj se ista provodi'. Cl. 4 st. 3 postpones content, methodology and the conditions for authorising analysts to a future 'poseban propis', and st. 4 meanwhile applies an unspecified methodology 'koju primjenjuju pojedine članice Europske unije', a foreign, unpublished, unnamed standard. I searched nn_index for any later pravilnik on tunnel risk analysis and found none (only unrelated critical-infrastructure and AML rules), so the postponed act apparently was never issued and the mandatory content is still missing 13 years later. The binding reference to unidentified foreign methodology is also contrary to Ustav cl. 90 st. 1 (publication in an accessible manner) because the applicable rule cannot be identified from NN. The requirement that the analysis be done by an 'ovlaštena' person (st. 2) has no authorisation scheme behind it.",
+   "defence": "Cl. 63 st. 4 can be satisfied by the pravilnik's own cl. 4 and 5 (when an analysis is required) and by reference to EU practice; the Directive itself leaves methodology to Member States; the tunnel manager may commission the analysis under ZC cl. 64 st. 5 ('neovisnom tijelu') without a specific scheme.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G334-09",
+  "bylaw": "2019/92/1824",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/92/1824",
+   "title": "Pravilnik o privremenoj regulaciji prometa i označavanju te osiguranju radova na cestama",
+   "id": "2019/92/1824#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 3",
+   "bylaw_quote": "određuju se način, uvjeti i troškovi uspostave privremene regulacije prometa",
+   "law_provision": "Zakon o cestama, čl. 57 st. 2 (NN eli 2011/84/1790)",
+   "law_quote": "U suglasnosti iz stavka 1. ovoga članka određuje se način i uvjeti izvođenja radova te nadzor nad obavljanjem radova.",
+   "explanation": "The consent of the road manager under ZC cl. 57 st. 1 determines 'način i uvjete izvođenja radova te nadzor'; the law's only cost rule is cl. 57 st. 6 (damage). The bylaw, based only on ZC cl. 17 st. 4 (method of marking and securing works), adds that the consent also fixes the 'troškove' of the temporary regulation, so the manager (Hrvatske ceste, Hrvatske autoceste, a concessionaire) may charge the applicant an amount not set by any law or published tariff. A charge or cost duty imposed by a bylaw without statutory basis is a fee in substance (Ustav cl. 16, 51). Searched ZC for 'troškov': where the law wants the applicant to bear costs it says so expressly (cl. 47 extraordinary transport, cl. 51 st. 4 connections including signage, cl. 57 st. 6 damage), but not for works consent.",
+   "defence": "The costs are the costs of the applicant's own temporary signs, which the applicant must bear anyway as part of the 'način' of securing the works; the consent merely records the allocation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G334-10",
+  "bylaw": "2019/92/1824",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/92/1824",
+   "title": "Pravilnik o privremenoj regulaciji prometa i označavanju te osiguranju radova na cestama",
+   "id": "2019/92/1824#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2",
+   "bylaw_quote": "Detaljan sadržaj zahtjeva odredit će upravitelj ceste.",
+   "law_provision": "Zakon o cestama, čl. 17 st. 4 (NN eli 2011/84/1790)",
+   "law_quote": "Ministar, sukladno zakonu kojim se uređuje sigurnost prometa na cestama, donosi propise o",
+   "explanation": "Cl. 6 st. 2 hands the content of the application for consent (which every person doing works or events on a road must file) to the road manager, a company, with no standard, publication duty or review. ZC authorises the minister to prescribe the way of marking and securing works; it does not allow him to sub-delegate rule-making to the manager, and a request content set by the manager is a binding rule of a body with public authority that need not be published in NN (Ustav cl. 90 st. 1, 'objavljeni na dostupan način'). The same consequence arises from cl. 18 st. 2 (Opći tehnički uvjeti društva Hrvatske ceste or of the manager). Recorded as argument because the effect is limited to procedural details.",
+   "defence": "The manager only fills in technical details of its own consent procedure, which it must publish on its website; the bylaw itself lists the minimum attachments in cl. 7.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G334-13",
+  "bylaw": "2021/51/1039",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/51/1039",
+   "title": "Pravilnik o određivanju javnih cesta po kojima se mora odvijati tranzitni promet teretnih vozila kroz Republiku Hrvatsku",
+   "id": "2021/51/1039#1",
+   "category": "eu",
+   "bylaw_provision": "čl. 2 st. 2 (u tekstu NN 19/2022)",
+   "bylaw_quote": "za teretna vozila koja imaju mjesto utovara / istovara ili kada je sjedište prijevoznika na području Slavonije i Baranje u Republici Hrvatskoj ili Vojvodine u Republici Srbiji",
+   "law_provision": "Zakon o cestama, čl. 17 st. 5 (NN eli 2011/84/1790)",
+   "law_quote": "propis kojim se određuju javne ceste i ostali elementi bitni za obavljanje tranzitnog prometa teretnih vozila iz stavka 2. ovoga članka",
+   "explanation": "As amended by Pravilnik NN 19/2022 (2022/19/207), cl. 2 st. 2 lets transit on five border roads (DC 213, DC 2, DC 216, DC 33, DC 223) only for vehicles with a loading or unloading place or whose carrier has its seat in named Croatian counties or in named districts of Serbia or Bosnia and Herzegovina (for DC 213 originally 'Slavonije i Branje'). The criterion is the seat of the carrier, not a property of the road, the vehicle or the journey. ZC cl. 17 st. 2 and st. 5 and ZSPNC cl. 194 st. 3 authorise the choice of the roads for transit and 'elements essential for' transit, not a carrier-by-carrier admission by place of establishment. The rule disadvantages carriers established in other Croatian counties and in other EU Member States against local carriers (freedom to provide transport services, Art. 56 TFEU, and the non-discrimination clause of Reg. (EC) 1072/2009 are the likely benchmarks; I did not verify the EU texts), and restricts the right to carry on a business (Ustav cl. 49 st. 2, equality cl. 14). The word 'sjedište' also lets a limit on rights be set below the law.",
+   "defence": "Local border traffic arrangements are common and protect small roads from heavy through-traffic; the exception widens, not narrows, access and concerns roads closed to transit anyway; loading or unloading in Croatia is open to everyone, and ZC cl. 17 st. 5 'ostali elementi bitni za obavljanje tranzitnog prometa' plausibly covers the conditions of the exceptions.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
