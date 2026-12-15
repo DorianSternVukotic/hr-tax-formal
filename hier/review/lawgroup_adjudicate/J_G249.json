@@ -1,0 +1,282 @@
+[
+ {
+  "key": "G249-02",
+  "bylaw": "2021/130/2189",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/130/2189",
+   "title": "Pravilnik o obveznoj dostavi podataka u sektoru mlijeka i mliječnih proizvoda",
+   "id": "2021/130/2189#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 1-3 i čl. 7 st. 3",
+   "bylaw_quote": "Proizvođač mlijeka koji proizvodi i prodaje mlijeko i/ili mliječne proizvode i upisan je u Upisnik registriranih objekata u poslovanju s hranom životinjskog podrijetla",
+   "law_provision": "Zakon o poljoprivredi, čl. 62. st. 1.-4. (NN 118/18; 2021/52/1054, 2018/118/2343)",
+   "law_quote": "ostala posebna pravila vezana uz obveznu dostavu podataka o količinama sirovog kravljeg mlijeka u sektoru mlijeka i mliječnih proizvoda",
+   "explanation": "Art. 62 of the Zakon creates exactly two reporting duties: the first buyer (st. 1) and a producer who delivers to a first buyer seated outside Croatia (st. 2); st. 4 lets the minister regulate only the manner, deadlines, records and forms for those. Art. 6 of the bylaw creates a third duty, for producers who sell directly or process milk into products, with a monthly deadline (15th), a form (Prilog IV) and, via art. 7(3), a 5-year record-keeping duty. I searched the whole Zakon (mlijek, izravn, kravlj, ovčj, kozj) and found no other basis; art. 62 is not in the misdemeanour list either, so the duty is a new burden on a new class of persons without a statutory root (Ustav čl. 16, 49). Even if EU reporting (Reg. 2017/1185 Annex) requires the data, the person on whom the duty falls must be designated by law.",
+   "defence": "The bylaw implements the EU direct-sales notification (Reg. 1097/2014 and Annex III of Reg. 2017/1185 as amended by 2019/1746); 'ostala posebna pravila' in st. 4 can be read broadly; the data are needed for the state to meet its EU duty.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-04",
+  "bylaw": "2021/130/2189",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/130/2189",
+   "title": "Pravilnik o obveznoj dostavi podataka u sektoru mlijeka i mliječnih proizvoda",
+   "id": "2021/130/2189#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 4 st. 5",
+   "bylaw_quote": "putem web-aplikacije ili na drugi način koji odredi Agencija za plaćanja i objavi na svojim mrežnim stranicama",
+   "law_provision": "Zakon o poljoprivredi, čl. 62. st. 4. (NN 118/18, 2018/118/2343)",
+   "law_quote": "Način i rokove dostave izvješća, vođenje evidencije i čuvanje dokumentacije, sadržaj obrazaca Izvješća",
+   "explanation": "The Zakon assigns the 'način dostave izvješća' to the minister's pravilnik. Art. 4(5) lets the Agencija za plaćanja choose any other binding way of filing and publish it only on its website. That sub-delegates a rule that binds obligated persons to an agency notice outside Narodne novine (Ustav čl. 90 st. 1-2: regulations of bodies with public powers must be published in an accessible way as the law provides). Defence below is real, since filing by web application is itself stated in the bylaw and only the alternative is open.",
+   "defence": "The bylaw itself fixes the default channel (web application); the Agencija only offers technical alternatives, which is an administrative convenience, and art. 11 publishes forms on websites in the usual way.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-07",
+  "bylaw": "2023/99/1459",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/99/1459",
+   "title": "Pravilnik o izvještavanju o stanju zaliha žitarica, uljarica, proizvoda od uljarica i certificiranog sjemena",
+   "id": "2023/99/1459#1",
+   "category": "procedure",
+   "bylaw_provision": "uvodna formula (preambula)",
+   "bylaw_quote": "Na temelju članka 121.c stavka 8. Zakona o poljoprivredi (»Narodne novine«, broj 118/18., 42/20., 127/20. – Odluka Ustavnog suda Republike Hrvatske, 52/21. i 152/22.) ministrica poljoprivrede donosi",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38. st. 3. (NN 66/19, 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Art. 121c(1) of the Zakon states that the Upisnik posjednika zaliha is established 'za provedbu članka 12. točke (b) Provedbene uredbe Komisije (EU) br. 2017/1185', and st. 8 (the basis) authorises 'druge tehničke zahtjeve koje nalaže provedba' of that article. The bylaw therefore ensures implementation of a binding EU act, yet its preamble cites neither ZSDU čl. 38 st. 3 nor the prior consent of the minister for European affairs, unlike the three sister bylaws of the same ministry in this batch (2021/130/2189, 2022/36/436, 2025/156/2354), which all recite it. Not mentioned in the amending 2025/117/1685 either.",
+   "defence": "The bylaw never says it implements an EU act; Reg. 2017/1185 is directly applicable and addressed to Member States' reporting, so the bylaw is purely national organisation of a register; the consent may have been obtained without being recited.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-08",
+  "bylaw": "2023/99/1459",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/99/1459",
+   "title": "Pravilnik o izvještavanju o stanju zaliha žitarica, uljarica, proizvoda od uljarica i certificiranog sjemena",
+   "id": "2023/99/1459#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 1 (izmijenjen 2025/117/1685)",
+   "bylaw_quote": "sve pravne i fizičke osobe obvezne su Hrvatskoj agenciji za poljoprivredu i hranu (u daljnjem tekstu: HAPIH) dostaviti podatke o:",
+   "law_provision": "Zakon o poljoprivredi, čl. 121.c st. 6. (NN 152/22, 2022/152/2374)",
+   "law_quote": "Pravne i fizičke osobe koje proizvode, dorađuju i trguju certificiranim sjemenom iz stavka 5. ovoga članka u obvezi su dostavljati podatke Hrvatskoj agenciji za poljoprivredu i hranu.",
+   "explanation": "The bylaw cites čl. 121c st. 6 but widens the circle of obligated persons from those who produce, process and trade in certified seed to 'sve pravne i fizičke osobe', and the first indent (areas accepted for certification) is not data on certified seed held by traders at all. The duty carries a misdemeanour (art. 172 pt 55/56 refers to čl. 121c st. 2 and 6). Read with the cross-reference, a court would most likely read it down to the st. 6 class, which is why this is not 'sigurno'. Checked: SHAKY file lists no problem for čl. 121c; 2022/152/2374 čl. 47 rewrote st. 8 but not st. 6.",
+   "defence": "The reference 'U skladu s člankom 121.c stavkom 6. Zakona' limits the sentence to the persons named in that stavak; 'sve' is loose drafting, not a widening.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-11",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 2, 4 i 5",
+   "bylaw_quote": "vlastiti proizvodi koje poljoprivrednik prodaje izravno potrošačima unutar proizvodnog područja iz članka 3. stavka 2. točke 13. ovoga Pravilnika, ne moraju udovoljavati zahtjevima tržišnih standarda",
+   "law_provision": "Zakon o poljoprivredi, čl. 52. st. 2. (NN 52/21, 2021/52/1054)",
+   "law_quote": "posebni tržišni standardi ne primjenjuju se za proizvode koje proizvođač prodaje krajnjem potrošaču za osobnu potrošnju na tržnicama u Republici Hrvatskoj",
+   "explanation": "Čl. 52 st. 2 of the Zakon exempts from the special standards the products that the producer sells to the final consumer for personal use 'na tržnicama u Republici Hrvatskoj', with no territorial limit. Art. 6(2),(4),(5) of the bylaw makes the exemption (from all standards) depend on the sale being inside the producer's 'proizvodno područje' (one county, with Zagreb and Zagrebačka together) and on the seller being in the Upisnik; outside that area (čl. 6 st. 5) the products must meet every requirement, including the special standards the Zakon waives. So a farmer from Osijek-Baranja selling on a Zagreb market loses an exemption the Zakon grants, and a Zakon-level exemption is narrowed by a ministerial bylaw (Ustav čl. 16, 49). The exemption in čl. 6 and the 1 July 2026 effective date for čl. 6(2) are in force today.",
+   "defence": "The Zakon's exemption mirrors the repealed Reg. 543/2011 art. 4(4); the bylaw implements the option in Reg. 2023/2429 art. 5, which is tied to the production area, and the EU rule prevails; the Zakon cannot be read as granting more than EU law allows.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-12",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 7 i 8 t. c), čl. 7, čl. 8",
+   "bylaw_quote": "trgovac je dužan voditi evidenciju o proizvodima iz članka 5. stavka 1. točke a) ovoga Pravilnika na koje je primijenjeno ovo odstupanje",
+   "law_provision": "Zakon o poljoprivredi, čl. 52. st. 6. (2021/52/1054) i čl. 159. st. 4. (2018/118/2343, izmijenjen 2021/52/1054 čl. 63)",
+   "law_quote": "Detaljne odredbe o utvrđivanju usklađenosti voća i povrća s tržišnim standardima ministar propisuje pravilnikom",
+   "explanation": "Before 2021 čl. 159 st. 4 let the minister prescribe 'iznimke od primjene tržišnih standarda'; 2021/52/1054 čl. 63 deleted those words ('riječi: »iznimke od primjene tržišnih standarda i« brišu se') and čl. 52 st. 6 now only covers 'detaljne odredbe o utvrđivanju usklađenosti'. The preamble relies on exactly these two provisions. Yet art. 6(7),(8)(c) (donation rule, Ministry decision on conditions for force majeure), art. 7 (application, MIBPG, committee) and art. 8 (trader must keep a record of each use of an exemption for three years and produce it to inspector and Ministry) create national exemptions procedures and duties with a misdemeanour exposure (čl. 172 refers to the standards). I searched the Zakon for 'iznimk', 'odstupanj', 'evidencij' in the market-standards articles and found no other basis.",
+   "defence": "Most exemptions merely repeat directly applicable Reg. 2023/2429 art. 5 and the record duty is a modality of 'utvrđivanje usklađenosti'; EU law, not the Zakon, supplies the power.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-13",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 28 st. 4",
+   "bylaw_quote": "Iznos troška rada inspektora, način izračuna troškova prijevoza inspektora do mjesta provedbe kontrole te način i uvjeti plaćanja troškova iz stavka 1. ovoga članka objavljuju se na mrežnim stranicama Ministarstva i Državnog inspektorata.",
+   "law_provision": "Zakon o poljoprivredi, čl. 159. st. 4. (NN 118/18, 2018/118/2343)",
+   "law_quote": "naknade za kontrolu usklađenosti voća i povrća s tržišnim standardima i troškove ministar propisuje pravilnikom",
+   "explanation": "Čl. 159 st. 4 (and čl. 52 st. 6) require the minister to prescribe the fees and costs of conformity checks by pravilnik. Art. 28 fixes only the categories (inspector's labour and travel) and leaves the amount, the calculation of travel and the manner and conditions of payment to notices on the Ministry's and the Inspectorate's websites. The trader must pay these sums (st. 2) and they are state revenue (st. 3); a money duty whose amount is not fixed in the Narodne novine text, nor in any act published there, is not 'objavljen na dostupan način u skladu sa zakonom' (Ustav čl. 90 st. 1-2) and removes the legal certainty Ustav čl. 16 demands for burdens.",
+   "defence": "The Zakon (čl. 52 st. 5) already puts the cost on the trader; amounts of hourly cost of civil servants are derived from public pay scales and may be published as a price list.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-14",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 20 st. 1 i čl. 25 st. 4 t. c), čl. 26 st. 2",
+   "bylaw_quote": "obvezno, prije uvoza iz trećih zemalja na područje Europske unije ili izvoza u treće zemlje iz carinskog područja Europske unije",
+   "law_provision": "Zakon o poljoprivredi, čl. 159. st. 1. (NN 118/18, 2018/118/2343)",
+   "law_quote": "na zahtjev stranke provjerava usklađenost i izdaje certifikat određen propisom o zajedničkoj organizaciji tržišta poljoprivrednih i prehrambenih proizvoda",
+   "explanation": "Čl. 159 st. 1 has the agricultural inspector check conformity at export 'na zahtjev stranke', i.e. on the party's request. Art. 20(1) makes a request for the check compulsory before exports to third countries, and art. 26(2) allows customs to accept an export declaration only with the certificate attached; with the fee of art. 28 the trader is obliged to buy a check the Zakon makes voluntary. The import half is covered by čl. 159 st. 2 and the EU regulation; the export half has no statutory root other than a possible EU duty that I could not verify (EU text not cached).",
+   "defence": "Reg. 2023/2430 (directly applicable) may itself require exporters to obtain a conformity certificate or check; then the bylaw only restates it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-15",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 32 st. 2 t. e), g), h)",
+   "bylaw_quote": "g) da je za proizvod za koji se traži ovlaštenje ostvaren značajan promet u prethodnoj tržišnoj godini",
+   "law_provision": "Zakon o poljoprivredi, čl. 131. st. 8. podst. 5. (NN 52/21, 2021/52/1054)",
+   "law_quote": "ako udovoljavaju uvjetima propisanim člankom 12. Provedbene uredbe Komisije (EU) br. 543/2011",
+   "explanation": "Čl. 131 st. 8 ties the Ministry's authorisation of traders to the conditions of the EU act (cited as art. 12 of Reg. 543/2011) and st. 12 lets the minister regulate 'davanje ovlasti' only in detail. Art. 32(2) adds national conditions: a minimum turnover of 250,000/150,000 kg in the previous year (g), a minimum number of prior inspections of 15/10 covering 250,000/150,000 kg (e), and the status of producer or first buyer (h), which excludes e.g. wholesalers and retailers. These are substantive eligibility limits on an economic activity (Ustav čl. 49) found neither in the Zakon nor, as far as the Zakon cites it, in the EU conditions. I could not check the current EU text (Reg. 543/2011 was repealed, see art. 2 of the bylaw).",
+   "defence": "St. 12 delegates 'davanje ovlasti trgovcima' to the minister and the thresholds are part of the 'detaljne odredbe'; the EU Reg. 2023/2430 may allow Member States to set them.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-16",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 38 st. 2 i 3",
+   "bylaw_quote": "Trgovci upisani u Upisnik trgovaca koji ne dostave podatke iz stavka 2. ovoga članka u utvrđenom roku, brisat će se iz Upisnika trgovaca.",
+   "law_provision": "Zakon o poljoprivredi, čl. 131. st. 8. podst. 2. (NN 52/21, 2021/52/1054)",
+   "law_quote": "brisanju iz Upisnika iz stavka 1. ovoga članka ako pravna ili fizička osoba ne udovoljava zahtjevima propisanim odredbama propisa iz stavka 1. ovoga članka",
+   "explanation": "The Zakon lets the Ministry delete a trader (by rješenje) when he fails the requirements of the EU rules on standards. The transitional rule of art. 38(2)-(3) obliges every registered trader to enter business and sales data within two years and deletes him if he does not. Non-delivery of data is not failing a requirement of the EU rules, and čl. 131 st. 6 (duty to deliver data) has its own sanction, the misdemeanour regime. Deletion matters: registration is mandatory for trading in these products (čl. 131 st. 2), so the sanction is a ban on trading, imposed by bylaw and without a rješenje.",
+   "defence": "St. 12 lets the minister regulate 'sadržaj, oblik i način vođenja Upisnika', which includes cleaning out inactive entries; the data are needed to keep the register up to date (st. 6).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-17",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#7",
+   "category": "remedies",
+   "bylaw_provision": "čl. 38 st. 10",
+   "bylaw_quote": "Danom stupanja na snagu ovoga Pravilnika, briše se iz Upisnika trgovaca voćem i povrćem, trgovac koji je u skladu s Pravilnikom o upisu u Upisnik trgovaca voćem i povrćem",
+   "law_provision": "Zakon o poljoprivredi, čl. 131. st. 8. i 9. (NN 52/21, 2021/52/1054)",
+   "law_quote": "Protiv rješenja iz stavka 8. ovoga članka žalba nije dopuštena, već se može pokrenuti upravni spor.",
+   "explanation": "Under čl. 131 st. 8 deletion from the Upisnik is by Ministry rješenje, and st. 9 gives an administrative dispute against it. Art. 38(10) deletes by operation of the bylaw, on its entry into force, everyone registered as a member of an OPG, with no rješenje, no hearing and so no remedy. That takes away registrations (and the right to trade lawfully in the register's terms) without the decision the Zakon requires; the ground (art. 11(3), one entity per natural person) is itself a bylaw rule.",
+   "defence": "The deletion is a technical clean-up of duplicate entries, mandated by the new art. 11(3), and the person can re-register through the new Upisnik.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-18",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#8",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 3",
+   "bylaw_quote": "Fizička osoba može se upisati u Upisnik trgovaca samo s jednim subjektom, organizacijskog oblika OPG/SOPG ili obrt.",
+   "law_provision": "Zakon o poljoprivredi, čl. 131. st. 2. (NN 52/21, 2021/52/1054)",
+   "law_quote": "U Upisnik iz stavka 1. ovoga članka upisuju se pravne i fizičke osobe koje obavljaju trgovinu voćem i povrćem za koje su utvrđeni tržišni standardi",
+   "explanation": "Čl. 131 st. 2 requires entry of every person who trades in fruit and vegetables subject to standards, and exempts only the cases in st. 3. Art. 11(3) lets a natural person be registered with one form only (OPG/SOPG or obrt). A person who trades both as an OPG and through a craft business can register one only, so the other trading cannot lawfully be done under the Zakon's registration duty, a restriction on enterprise (Ustav čl. 49) not in the Zakon.",
+   "defence": "The rule is a technical way of linking a natural person to one MIBPG/OIB entry in the database ('način vođenja Upisnika', čl. 131 st. 12); the person may register for the other activity through another entity.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-19",
+  "bylaw": "2025/156/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/156/2354",
+   "title": "Pravilnik o tržišnim standardima i utvrđivanju pravila o kontrolama usklađenosti s tržišnim standardima za sektor voća i povrća, određene prerađene proizvode od voća i povrća te sektor banana",
+   "id": "2025/156/2354#9",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 2, 4 i 5",
+   "bylaw_quote": "veličina slova u nazivu zemlje podrijetla mora biti najmanje jednaka veličini brojeva i drugih znakova kojima se iskazuje i opisuje cijena proizvoda",
+   "law_provision": "Zakon o poljoprivredi, čl. 52. st. 1. (NN 52/21, 2021/52/1054)",
+   "law_quote": "stavljaju se na tržište u skladu s člankom 76. Uredbe (EU) br. 1308/2013",
+   "explanation": "Čl. 52 st. 1 refers marketing to art. 76 of Reg. 1308/2013 and the EU standards; the delegations in the preamble cover detail on determining conformity (st. 6), the register (131) and inspections (159). Art. 9(2)-(5) lays on retailers a national display rule for loose produce: origin legible in the main field of vision, letters at least as large as the price figures, the same colour as the price, and the retailer's responsibility. No provision of the Zakon authorises such presentation rules, and they are technical rules on product presentation that sit on top of directly applicable Reg. 2023/2429 art. 6-8 and Reg. 1169/2011.",
+   "defence": "Origin marking is a market standard under the EU delegated regulation and čl. 52 st. 1 incorporates standards; the bylaw only specifies visibility.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G249-06",
+  "bylaw": "2022/36/436",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2022/36/436",
+   "title": "Pravilnik o provedbi Sustava poljoprivrednih knjigovodstvenih podataka",
+   "id": "2022/36/436#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: superseded by 2026/19/214 (Pravilnik o mreži podataka o održivosti poljoprivrednih gospodarstava, NN 19/2026), in force since 1 July 2026. The new bylaw is issued on the same authorisation (Zakon o poljoprivredi čl. 124 st. 13, now the Farm Sustainability Data Network, in force since 2025-01-01 via 2024/152/2517) and covers the same subject (FSDN/FADN survey, Nacionalni odbor, access to anonymised results). It contains no express repeal clause (its čl. 14 only provides for publication and entry into force; I searched the text for 'prestaje', 'izvan snage', '36/22'), so the old bylaw is repealed only by implication (lex posterior), and it still cites the repealed-in-substance FADN regulations (Reg. 2015/220 ends 2024-12-31 per the cached EUR-Lex data) and the old numbering 'čl. 124 st. 11'. The missing express repeal is a legal-certainty point about 2026/19/214, not about this bylaw; not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
