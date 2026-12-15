@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G321-00",
+  "bylaw": "2024/35/554",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/35/554",
+   "title": "Registar ishoda liječenja",
+   "id": "2024/35/554#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 5.",
+   "bylaw_quote": "Podaci iz stavka 4. ovoga članka odnose se na početak, nastavak i završetak liječenja lijekovima čiji je godišnji trošak liječenja veći od jednog godišnjeg iznosa bruto domaćeg proizvoda",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 21. st. 5. i 7. (2023/33/583)",
+   "law_quote": "svaka tri mjeseca dostavljati izvješće o potrošnji lijekova i rezultatima mjerenja ishoda liječenja lijekovima koji su odobreni u skladu sa stavcima 2., 3. i 4. ovoga članka",
+   "explanation": "Čl. 21. st. 5. Zakona obliges hospitals to report outcome-measurement results for every drug approved under st. 2, 3 and 4 (non-list drugs and list drugs outside the indications). The Pravilnik, whose delegation (st. 7) covers only 'sadržaj i način vođenja registra', limits the outcome data of st. 4 to drugs whose annual cost per patient exceeds one GDP per capita (plus PSL drugs outside indications). The threshold is a new criterion not found in the law and it narrows the statutory scope of the register and of the reporting duty. Searched the whole law (all articles) for: osobni podaci, trajno/čuvanje, registar, bolničke zdravstvene ustanove, teret sredstava, ugovorne kazne; read amending acts 2013/137/2944, 2019/98/1971, 2023/33/583, 2025/105/1474 (none changes čl. 20.a, 21, 46, 80, 96, 127).",
+   "defence": "The delegation to set the 'sadržaj' of the register lets the minister decide what data is collected; a cost threshold is a proportionality choice and cheaper drugs are still covered by the consumption report (st. 1-3).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G321-01",
+  "bylaw": "2024/35/554",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/35/554",
+   "title": "Registar ishoda liječenja",
+   "id": "2024/35/554#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 4. st. 2.",
+   "bylaw_quote": "Način vođenja registra i sistematizacije skupova podataka kojima se prati učinkovitost pojedinog lijeka u odnosu na kriterije praćenja primjene lijeka utvrđuje općim aktom HZJZ.",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 21. st. 5. i 7. (2023/33/583)",
+   "law_quote": "Sadržaj i način vođenja registra iz stavka 6. ovoga članka pravilnikom propisuje ministar nadležan za zdravstvo.",
+   "explanation": "The law gives the minister, by pravilnik, both the content and the way of keeping the register. Čl. 4. st. 2. passes the way of keeping the register and the systematisation of data sets to a general act of HZJZ (a body the law does not authorise to regulate), so the part the law reserved for a ministerial pravilnik is left to an act without ministerial approval or publication requirement set by the law. Čl. 3. st. 6. likewise leaves the criteria for monitoring to the committee of the first hospital that approves a drug.",
+   "defence": "Technical detail of IT systematisation can be left to the body that runs the register; the Pravilnik still fixes content and reporting rhythm.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G321-02",
+  "bylaw": "2024/35/554",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/35/554",
+   "title": "Registar ishoda liječenja",
+   "id": "2024/35/554#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 8.",
+   "bylaw_quote": "Zaprimljeni podaci iz stavka 4. ovoga članka čuvaju se trajno.",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 98.a st. 2. (2023/33/583)",
+   "law_quote": "Osobni podaci osiguranih osoba prikupljaju se samo u opsegu koji je nužan radi ostvarivanja prava i utvrđivanja obveza iz ovoga Zakona",
+   "explanation": "The Pravilnik orders permanent retention of identified health data (name, birth date, MBO, OIB, address, citizenship, diagnosis, outcomes) of insured persons. Neither čl. 21. nor any other provision of the law sets a retention period or authorises the minister to do so; the law limits collection to what is necessary (čl. 98.a st. 2, for Zavod) and the delegation covers only content and keeping of the register. Ustav čl. 37 requires the conditions of personal-data processing to be set by law; indefinite storage of health data is an interference that rests only on a ministerial pravilnik (cf. GDPR art. 5(1)(e)). Searched the whole law (all articles) for: osobni podaci, trajno/čuvanje, registar, bolničke zdravstvene ustanove, teret sredstava, ugovorne kazne; read amending acts 2013/137/2944, 2019/98/1971, 2023/33/583, 2025/105/1474 (none changes čl. 20.a, 21, 46, 80, 96, 127).",
+   "defence": "Permanent register of treatment outcomes serves public-health and pharmacovigilance purposes (GDPR art. 9(2)(i), 89); 'način vođenja' includes retention; para. 9 refers to data-protection rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G321-04",
+  "bylaw": "2024/35/561",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/35/561",
+   "title": "Praćenje ishoda PSL",
+   "id": "2024/35/561#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 3.",
+   "bylaw_quote": "Ako Zavod utvrdi da nisu zadovoljeni kriteriji za početak odnosno nastavak liječenja lijekom s Popisa PSL, trošak primijenjenog lijeka tereti financijska sredstva bolničke zdravstvene ustanove čije je Povjerenstvo odobrilo primjenu lijeka.",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 20.a st. 6. (2023/33/583)",
+   "law_quote": "Način prikupljanja dokumentacije iz stavaka 4. i 5. ovoga članka i praćenje ishoda liječenja utvrđuje općim aktom Zavod, uz prethodnu suglasnost ministra nadležnog za zdravstvo.",
+   "explanation": "The delegation in čl. 20.a st. 6 covers only the way documentation is collected and outcome monitoring. Čl. 6. of the Pravilnik goes further: Zavod, on the basis of the submitted documentation, decides whether a PSL drug is charged to its special financial position or to the hospital's own funds, a financial consequence for the hospital that no provision of čl. 20.a or 21 attaches to a finding of non-compliance with the criteria and for which the Pravilnik provides no hearing or remedy. The law says only that PSL drugs 'ne terete sredstva bolničke zdravstvene ustanove' and that the insured person has the right if the criteria are met. Searched the whole law (all articles) for: osobni podaci, trajno/čuvanje, registar, bolničke zdravstvene ustanove, teret sredstava, ugovorne kazne; read amending acts 2013/137/2944, 2019/98/1971, 2023/33/583, 2025/105/1474 (none changes čl. 20.a, 21, 46, 80, 96, 127).",
+   "defence": "Čl. 20.a st. 1-2 already implies that a drug outside the criteria is not a PSL drug financed by Zavod, and čl. 21. st. 2-3 puts such drugs on the hospital; čl. 6 st. 1 says it is 'sukladno zakonu'. The Pravilnik only operationalises this.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G321-05",
+  "bylaw": "2024/35/561",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/35/561",
+   "title": "Praćenje ishoda PSL",
+   "id": "2024/35/561#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 4.",
+   "bylaw_quote": "Dokumentacija zaprimljena na način utvrđen stavcima 1. i 2. ovoga članka čuva se trajno.",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 98.a st. 2. (2023/33/583)",
+   "law_quote": "Osobni podaci osiguranih osoba prikupljaju se samo u opsegu koji je nužan radi ostvarivanja prava i utvrđivanja obveza iz ovoga Zakona",
+   "explanation": "Permanent retention of the identifying and health data listed in čl. 5. st. 3 (including OIB, MBO, address, diagnosis, outcome) is set by the Zavod's general act with no retention period fixed or authorised in čl. 20.a. The law delegates only the way documentation is collected and outcomes monitored; Ustav čl. 37 reserves the conditions of personal-data processing to law. Searched the whole law (all articles) for: osobni podaci, trajno/čuvanje, registar, bolničke zdravstvene ustanove, teret sredstava, ugovorne kazne; read amending acts 2013/137/2944, 2019/98/1971, 2023/33/583, 2025/105/1474 (none changes čl. 20.a, 21, 46, 80, 96, 127).",
+   "defence": "Medical documentation is generally retained long term and čl. 5. st. 5 refers to data-protection law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G321-06",
+  "bylaw": "2024/35/561",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/35/561",
+   "title": "Praćenje ishoda PSL",
+   "id": "2024/35/561#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 5.",
+   "bylaw_quote": "Podaci iz evidencije o praćenjima ishoda liječenja mogu se koristiti za potrebe postupaka koje provodi Zavod u skladu s propisima kojima se uređuje obvezno zdravstveno osiguranje i stavljanje lijekova na liste lijekova Zavoda.",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 20.a st. 4. (2023/33/583)",
+   "law_quote": "radi procjene kriterija u svrhu praćenja ishoda liječenja",
+   "explanation": "Čl. 20.a st. 4-5 states the purpose for which the documentation is delivered: assessing criteria for the purpose of monitoring treatment outcomes. The Pravilnik opens the identifiable outcome records to use in other Zavod procedures, including placing drugs on the lists. This is a new purpose for health data not set by law (Ustav čl. 37; GDPR art. 5(1)(b)), set by a general act.",
+   "defence": "Zavod's procedures under the ZOZO include listing drugs, so the use is within the same statutory task and outcome data are relevant to it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G321-09",
+  "bylaw": "2024/93/1729",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/93/1729",
+   "title": "Nadzor i kontrola HZZO",
+   "id": "2024/93/1729#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 21. st. 6.",
+   "bylaw_quote": "Oblik i sadržaj tiskanice »STRUČNO-MEDICINSKA OCJENA privremene nesposobnosti za rad osiguranika« kojom doktor kontrolor Zavoda odnosno posebno povjerenstvo iz članka 22. ovoga Pravilnika daje stručno-medicinsku ocjenu iz stavka 4. ovoga članka, utvrđen je ovim Pravilnikom",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 127. st. 3. (2013/80/1666)",
+   "law_quote": "Ovlasti i način rada liječničkih povjerenstava, područje njihove nadležnosti te izgled i sadržaj tiskanice nalaza, mišljenja i ocjene utvrđuje općim aktom Zavod uz suglasnost ministra",
+   "explanation": "Čl. 127. st. 3 requires the form and content of the 'nalaz, mišljenje i ocjena' form of the Zavod's medical committees to be set by a general act with the minister's consent. The Pravilnik sets the form and content of the stručno-medicinska ocjena (and čl. 22 gives the same decision form to the special committee) but its preamble (čl. 46. st. 10, 80. st. 4, 96) and enacting formula mention no ministerial consent, while čl. 21. st. 5 itself says the content is fixed by the other act on medical committees. Searched the whole law (all articles) for: osobni podaci, trajno/čuvanje, registar, bolničke zdravstvene ustanove, teret sredstava, ugovorne kazne; read amending acts 2013/137/2944, 2019/98/1971, 2023/33/583, 2025/105/1474 (none changes čl. 20.a, 21, 46, 80, 96, 127).",
+   "defence": "The form is issued by doktor kontrolor under čl. 46. st. 10 (way of control), not by a liječničko povjerenstvo under čl. 127; and consent may have been obtained without being recited.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
