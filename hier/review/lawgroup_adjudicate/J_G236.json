@@ -1,0 +1,302 @@
+[
+ {
+  "key": "G236-00",
+  "bylaw": "2018/83/1659",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/83/1659",
+   "title": "Pravilnik o kvalifikacijama i kadrovskim uvjetima za pružanje investicijskih usluga",
+   "id": "2018/83/1659#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10. st. 6.",
+   "bylaw_quote": "Osobe koje su u pružanje investicijskih usluga uključene na način da postupaju u skladu s ovim člankom, neće se smatrati relevantnim osobama u smislu Zakona.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 3. t. 93. (NN 65/18) in conjunction with Delegirana uredba (EU) 2017/565 čl. 2. st. 1. t. 1.",
+   "law_quote": "relevantna osoba je relevantna osoba kako je definirana u članku 2. stavku 1. točki 1. Delegirane uredbe (EU) br. 2017/565",
+   "explanation": "The Zakon does not define 'relevantna osoba' itself: it adopts the definition of Delegated Regulation 2017/565 art. 2(1)(1), which is directly applicable and covers, as I recall it (not checked against EUR-Lex), employees and other natural persons involved in providing the firm's services. Čl. 10. st. 6. of the Pravilnik declares that persons who work from a pre-approved template/script are NOT relevant persons 'u smislu Zakona'. A Hanfa rulebook issued under čl. 99. st. 6. (which only covers categories of persons and jobs, qualifications, register, training, supervision and recognition) cannot narrow a legal definition that comes from the Zakon and an EU regulation. The effect is to take template-script staff out of every Zakon duty addressed to relevant persons (personal transactions, conflicts of interest, record keeping, familiarity with procedures). Čl. 97. st. 2. lets such persons work WITHOUT a qualification; it does not remove them from the relevant-person regime.",
+   "defence": "Čl. 10. st. 6. can be read narrowly as meaning only 'not relevant persons for the qualification regime of čl. 96.-99. Zakona' (the Pravilnik's own context), and čl. 97. st. 2. expressly allows persons without qualification when the čl. 98. st. 4. conditions are met; the sentence then merely tidies the scope of the qualification rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-01",
+  "bylaw": "2018/83/1659",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/83/1659",
+   "title": "Pravilnik o kvalifikacijama i kadrovskim uvjetima za pružanje investicijskih usluga",
+   "id": "2018/83/1659#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 1. i čl. 9. st. 1.",
+   "bylaw_quote": "Društvo koje proizvodi ili distribuira financijske proizvode dužno je osigurati da je barem jedna osoba uključena u postupak donošenja odluka ispunjava uvjete za obavljanje primjerene relevantne funkcije u smislu Priloga I ovoga Pravilnika.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 96. st. 2. i čl. 99. st. 6. t. 1. (NN 65/18)",
+   "law_quote": "Znanja i kvalifikacije iz stavka 1. ovoga članka moraju imati zaposlenici investicijskog društva i druge fizičke osobe koje u ime ili za račun investicijskog društva, neovisno o organizacijskoj strukturi društva i radnom mjestu",
+   "explanation": "Čl. 96. st. 2. lists exhaustively the jobs that require qualified persons (informing/advising clients, executing or transmitting orders or trading for the firm's account, giving investment advice or taking portfolio decisions); čl. 99. st. 6. t. 1. lets Hanfa specify only 'kategorije osoba i poslova iz članka 96. stavka 2.'. Čl. 8. (persons involved in product decision-making, i.e. product governance) and čl. 9. (at least one person with investment-adviser qualification in automated advice/portfolio services) add new duties for new categories of persons who need not be in client contact, and they bind the wider 'društvo' (includes kreditna institucija and društvo za upravljanje, čl. 2. t. 8.) while čl. 96.-98. address the 'investicijsko društvo'. I searched čl. 96.-99. and the product-governance provisions I could find; I did not find a statutory duty of this kind. Duties imposed by a rulebook beyond its delegation. I searched only this Zakon (not MiFID II ESMA guideline text), so a basis in directly applicable EU law is not excluded.",
+   "defence": "Product governance and automated advice are 'poslovi' that fall within čl. 96. st. 2. t. 3. (investicijski savjet / portfolio decisions) when done by or through algorithms, and čl. 99. st. 1. lets Hanfa set qualifications for 'svaki posao'; the rule implements ESMA guidelines 2015/1886 and MiFID II product governance.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-02",
+  "bylaw": "2018/83/1659",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/83/1659",
+   "title": "Pravilnik o kvalifikacijama i kadrovskim uvjetima za pružanje investicijskih usluga",
+   "id": "2018/83/1659#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 1.-2. i čl. 6. st. 6.",
+   "bylaw_quote": "Društvo će korisniku na njegov zahtjev predočiti odnosno izdati potvrdu ispisanu na memorandumu društva",
+   "law_provision": "Zakon o tržištu kapitala, čl. 99. st. 6. t. 3. (NN 65/18)",
+   "law_quote": "obveze investicijskog društva iz članka 98. ovoga Zakona u odnosu na način vođenja i sadržaj registra, sadržaj i način obavljanja obrazovanja i način obavljanja nadzora nad primjenom odredbi iz ovoga odjeljka",
+   "explanation": "Čl. 99. st. 6. t. 3. authorises Hanfa to specify the firm's duties under čl. 98. (register, training, supervision). Čl. 7. creates a new duty owed to clients: on request issue a certificate on company letterhead that the person is an authorised person for the relevant function, and čl. 7. st. 2. forces the firm to announce this right in its general client information; čl. 6. st. 6. adds a duty to issue certificates to persons who are or were on the register. None of these is a register-keeping, training or supervision duty under čl. 98., and neither čl. 96.-99. nor the general client-information rules of the Zakon mention such a certificate. Duty imposed on firms (and indirectly a duty to disclose staff status to third parties) without statutory basis.",
+   "defence": "A certificate on request is a modality of the register under čl. 98. st. 2. ('način vođenja i sadržaj registra') and of client-information duties; it is light-touch and aimed at investor protection (čl. 96. st. 1. 'u najboljem interesu klijenata').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-04",
+  "bylaw": "2018/96/1866",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/96/1866",
+   "title": "Pravilnik o godišnjem obavještavanju Hanfe o korištenju izuzeća od obveze ishođenja odobrenja za rad i primjene uvjeta za obavljanje investicijskih usluga i aktivnosti",
+   "id": "2018/96/1866#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "preambula (čl. 4. st. 6. Zakona) i čl. 7. st. 2.",
+   "bylaw_quote": "dužne su podatke iz članka 5. ovog Pravilnika Hanfi dostavljati na godišnjoj razini, i to najkasnije do 30. travnja u godini za koju te osobe namjeravaju koristiti izuzeće.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 4. st. 1. t. 10. podt. d) and čl. 4. st. 6. as amended/deleted by NN 83/21 (2021/83/1515 čl. 4.)",
+   "law_quote": "d) te osobe na zahtjev izvještavaju Agenciju o osnovi na temelju koje su procijenile da je njihova aktivnost pomoćna aktivnost uz njihovu redovnu djelatnost",
+   "explanation": "The Pravilnik was issued on čl. 4. st. 6. Zakona (2018), which told Hanfa to prescribe 'način, format i rokove za izvještavanje' about use of the exemptions in st. 1. t. 4. and 10., and the 2018 text of t. 10. made annual reporting a condition of the exemption. NN 83/21 (2021/83/1515 čl. 4.) rewrote t. 10. so that persons report only 'na zahtjev', and ended the article with the instruction 'Stavak 6. briše se.'; NN 17/20 (2020/17/402 čl. 3.) had already deleted the annual-report limb of t. 4., and NN 126/25 (2025/126/1812 čl. 3.) changed st. 4 to 'Agenciji na zahtjev'. Since 2021-07-29 the delegation has gone and the statute asks for information only on Hanfa's request, but čl. 7. st. 2. still obliges every exempt person to file the Obrazac, a written summary, certificates and group data every year by 30 April, signed under a declaration of responsibility (čl. 5., 8.). No Pravilnik amendment or repeal exists in NN (index searched by title; 2021/83/1515 and 2026/123/1465 do not mention it). A standing annual filing duty without any statutory delegation, contradicting the statute's 'na zahtjev', is a duty without legal basis. (Čl. 7. st. 1. is a one-off 2018 deadline, now spent, and cites 'članak 749. st. 4.' which no longer exists in the Zakon; not separately reported.)",
+   "defence": "The rulebook has not been repealed and is formally in force; 'na zahtjev' in t. 10. d) can be read as allowing Hanfa to ask in general, in advance, through the Pravilnik; the information sought is the same that čl. 4. st. 5. lets Hanfa demand.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-05",
+  "bylaw": "2018/96/1866",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/96/1866",
+   "title": "Pravilnik o godišnjem obavještavanju Hanfe o korištenju izuzeća od obveze ishođenja odobrenja za rad i primjene uvjeta za obavljanje investicijskih usluga i aktivnosti",
+   "id": "2018/96/1866#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 1.",
+   "bylaw_quote": "Osobe iz članka 1. stavka 1. ovoga Pravilnika dužne su uz obrazac iz članka 4. ovoga Pravilnika Agenciji dostaviti i potvrdu uređenog tržišta ili MTP-a",
+   "law_provision": "Zakon o tržištu kapitala, čl. 4. st. 4. as amended by NN 126/25 (2025/126/1812 čl. 3.)",
+   "law_quote": "U stavku 4. riječi: »u sklopu godišnje obavijesti Agenciji« zamjenjuju se riječima: »Agenciji na zahtjev«.",
+   "explanation": "Čl. 4. st. 4. Zakona originally required persons exempt under t. 10 to deliver the venue/firm certificate that they do not use high-frequency algorithmic trading together with the annual notice, which is what čl. 3. st. 1. of the Pravilnik copies. Since NN 126/25 (in force 2025-10-11) the Zakon requires the certificate only 'na zahtjev' of Hanfa. The Pravilnik still requires it with every filing (and contact details, čl. 3. st. 2.). This is a direct, later conflict between a statute and the bylaw on when the duty arises, and it imposes a duty that the law dropped.",
+   "defence": "The conflict is the same as in the first finding and may be treated as one defect (lack of basis after 2021); the Pravilnik could be read as Hanfa's standing 'request'.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-07",
+  "bylaw": "2019/77/1625",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/77/1625",
+   "title": "Pravilnik o strukturi, i sadržaju, načinu i rokovima dostave godišnjih financijskih izvještaja i revizorskog izvješća te primjeni kontnog plana za središnje druge ugovorne strane",
+   "id": "2019/77/1625#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7.-12. i čl. 13. st. 5. (revizija i revizorsko izvješće za potrebe Hanfe)",
+   "bylaw_quote": "Sukladno odredbama članka 547. stavka 10. Zakona, za potrebe Hanfe revizorsko društvo daje ocjenu o:",
+   "law_provision": "Zakon o tržištu kapitala, čl. 547. as amended by NN 123/26 (2026/123/1465 čl. 74.): st. 9.-14. deleted",
+   "law_quote": "Stavci 9. do 14. brišu se.",
+   "explanation": "Čl. 7.-12. of the Pravilnik prescribe a separate 'revizija za potrebe Hanfe' with a mandatory assessment (risk management, control functions, IT system, correctness of supervisory reports), a mandatory content of the auditor's report (čl. 12.) and a duty to deliver it (čl. 13. st. 5.), and čl. 7. expressly rests on 'članka 547. stavka 10. Zakona'. In the 2018 Zakon, čl. 547. st. 9.-14. contained exactly that regime (audit for Hanfa's purposes, descriptive assessment, Hanfa's power to reject it). NN 123/26 (in force 2026-11-05) deleted st. 9.-14.; čl. 547. now covers the audit of the annual financial statements only (st. 7.-8.) and the delegation (new st. 10.) reaches 'izvještaja iz stavaka 1., 8. i 9.'. 'Stavak 10.' no longer means the assessment but the delegation itself, so čl. 7. now cites a provision that has no such content. The parts of the Pravilnik that regulate the separate audit assessment have lost their statutory basis. I searched the Zakon: the definition in čl. 3. t. 95. ('revizija za potrebe Agencije') and the offence provisions čl. 717./718. still mention such an audit, and čl. 547. st. 4.-6. remain, but nothing now authorises Hanfa to prescribe its content for CCPs. Čl. 78. st. 1. t. 11. ZoR (NN 85/24) keeps the Pravilnik in force pending new acts, but cannot supply a delegation for a regime the Zakon removed. EU Delegated Reg. 153/2013 (cited in čl. 3. st. 4.) requires independent audits of some areas, but not this Hanfa-defined report.",
+   "defence": "Delegated Regulation 153/2013 arts. 8, 9, 11 and Reg. 648/2012 require independent reviews of risk, IT and control functions, and Hanfa can ask for them as supervisory information under čl. 548. and 3. t. 95. definition; the offence provisions still presuppose a 'revizorsko izvješće ... za potrebe Agencije', so the legislature may simply not have tidied; the 2026 act left it to Hanfa to harmonise bylaws.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-08",
+  "bylaw": "2019/77/1625",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/77/1625",
+   "title": "Pravilnik o strukturi, i sadržaju, načinu i rokovima dostave godišnjih financijskih izvještaja i revizorskog izvješća te primjeni kontnog plana za središnje druge ugovorne strane",
+   "id": "2019/77/1625#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15. st. 1.-2.",
+   "bylaw_quote": "Središnja druga ugovorna strana dužna je objaviti revidirane godišnje financijske izvještaje na svojim internetskim stranicama",
+   "law_provision": "Zakon o tržištu kapitala, čl. 547. st. 15. (now st. 10.) (NN 65/18)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje strukturu, sadržaj i način i rokove dostave izvještaja iz stavaka 1. i 8. ovoga članka.",
+   "explanation": "The delegation (čl. 547. st. 15. in 2018, now st. 10.) covers the structure, content, manner and deadlines of DELIVERY of reports to Hanfa. Čl. 15. adds a duty of public disclosure: publish the audited annual statements on the CCP's own website and keep the last 5 years online. I searched čl. 547. and the Zakon o računovodstvu (NN 85/24): the ZoR makes the Registar godišnjih financijskih izvještaja (čl. 51.) the central public source and I found no website-publication duty for a CCP in either law, and no 5-year website retention rule. The only hook is the preamble's ZoR (2015) čl. 19. st. 6., which is not in force in that form (ZoR 2015 replaced by NN 85/24; čl. 18. st. 14. now empowers Hanfa for structure and content of annual statements only). A new public-disclosure duty on a supervised entity without statutory basis.",
+   "defence": "Čl. 1. of the Pravilnik says the statements are for Hanfa 'i druge vanjske korisnike' and ZoR/Reg. 648/2012 transparency aims justify public availability; publication is a 'način dostave' to external users; a CCP already publishes under its own rules.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-10",
+  "bylaw": "2019/82/1716",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/82/1716",
+   "title": "Pravilnik o nadzornim izvještajima središnje druge ugovorne strane",
+   "id": "2019/82/1716#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 1., čl. 5. st. 3. i 4.",
+   "bylaw_quote": "Nadzorne izvještaje na obrascima iz članka 3. stavka 1. ovoga Pravilnika, središnja druga ugovorna strana dužna je dostavljati Hanfi tromjesečno",
+   "law_provision": "Zakon o tržištu kapitala, čl. 548. st. 8.-9. as inserted by NN 123/26 (2026/123/1465 čl. 75.)",
+   "law_quote": "Agencija može zahtijevati dostavu dodatnih podataka samo u dijelu u kojem oni nisu obuhvaćeni izvještavanjem iz stavka 8. ovoga članka.",
+   "explanation": "NN 123/26 (in force 2026-11-05) added to čl. 548. a rule that a CCP is deemed to have fulfilled the quarterly reporting duties of st. 1.-2. insofar as the data match what it has delivered to ESMA under art. 7e of Reg. 648/2012 (if Hanfa has access), and that Hanfa may demand additional data only for what is not covered. The Pravilnik, which specifies those very reports (forms AK-SDUS, UK-SDUS, TEST-SDUS, LI-SDUS and the college report), still imposes every form in full, quarterly, with no carve-out for data already reported to ESMA. Čl. 121. of 2026/123/1465 lists the bylaws Hanfa must harmonise within six months and this Pravilnik is not among them. To the extent of overlap, the bylaw imposes a duty that the Zakon says is deemed fulfilled. Lower-ranking rule contradicting a later statutory rule, though the overlap may be partial and Hanfa's access to ESMA data is a condition.",
+   "defence": "The deeming rule is conditional (Hanfa must have access, and only for substantively identical data), the bylaw's forms mostly concern national supervisory data, and the legislature gave six months to harmonise other bylaws, so the contradiction is at most partial and transitional.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-11",
+  "bylaw": "2019/82/1716",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/82/1716",
+   "title": "Pravilnik o nadzornim izvještajima središnje druge ugovorne strane",
+   "id": "2019/82/1716#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 6. st. 1.",
+   "bylaw_quote": "dužna u elektroničkom obliku Hrvatskoj narodnoj banci dostaviti nadzorni izvještaj iz članka 3. stavka 1. točke e ovoga Pravilnika, na način kako to svojom Odlukom propiše Hrvatska narodna banka.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 548. st. 5. (NN 65/18)",
+   "law_quote": "na način kako je propisano pravilnikom iz stavka 8. ovoga članka",
+   "explanation": "Čl. 548. st. 5. Zakona says the CCP delivers the liquidity report also to the Croatian National Bank 'na način kako je propisano pravilnikom' of Hanfa (the pravilnik under the delegation, today st. 10.). Čl. 6. st. 1. of the Pravilnik does not prescribe the manner but hands it to a decision of another authority (HNB), which the Zakon does not authorise. The delegation to Hanfa is not transferable by the bylaw. I did not find or search for an HNB decision in NN on this subject, so the practical effect is unknown. (Note the Zakon's own cross-reference 'stavka 8.' now points to the ESMA deeming rule after renumbering.)",
+   "defence": "'Način' of electronic delivery to the HNB is a technical matter that sits better with the HNB's own reporting systems; Hanfa's rule fixes the duty and the report, and only the channel is left to the HNB.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-13",
+  "bylaw": "2021/7/156",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/7/156",
+   "title": "Pravilnik o organizacijskim zahtjevima za operatera sustava poravnanja, te minimalnim standardima koji se primjenjuju na sustav upravljanja rizicima i informacijski sustav tog operatera",
+   "id": "2021/7/156#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 1.",
+   "bylaw_quote": "primjenjuju se na odgovarajući način odredbe Zakona o provedbi Uredbe (EU) br. 909/2014 i Zakona koje se odnose na središnji depozitorij.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 536. st. 6.-7. (NN 83/21, 2021/83/1515 čl. 140.)",
+   "law_quote": "(6) Na postupak izdavanja odobrenja za vođenje ili upravljanje sustavom poravnanja, proširenje i ukidanje tog odobrenja i nadzor nad operaterom sustava poravnanja iz stavka 1. točke 2. ovoga članka primjenjuju se na odgovarajući način odredbe ovoga Zakona koje se primjenjuju na burzu.",
+   "explanation": "The Pravilnik (Jan. 2021) says that the authorisation procedure, extension/withdrawal of the authorisation and supervision of a clearing-system operator follow, mutatis mutandis, the CSD rules. NN 83/21 (in force 2021-07-29) then regulated the same question by statute the other way round: the general rule is the rules for the exchange (burza), and the CSD rules apply only 'iznimno' when the operator is itself a central depository (st. 7.). Čl. 4. st. 1. of the Pravilnik states the opposite general rule, which now contradicts the Zakon and routes operators to the wrong procedural regime (different deadlines, bodies and remedies). The bylaw was never amended after the Zakon was changed (index searched). The same stale approach appears in čl. 5. st. 1. t. 13. ('članka 536. stavkom 6.' for operating rules, which are now in st. 9.) and čl. 3. st. 2.",
+   "defence": "'Na odgovarajući način' leaves room to apply the CSD provisions to a CSD-operator, and the bylaw's čl. 4. st. 2.-3. mirror st. 8.; later amendment of the Zakon prevails automatically (lex posterior), so no practical harm.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-14",
+  "bylaw": "2021/7/156",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/7/156",
+   "title": "Pravilnik o organizacijskim zahtjevima za operatera sustava poravnanja, te minimalnim standardima koji se primjenjuju na sustav upravljanja rizicima i informacijski sustav tog operatera",
+   "id": "2021/7/156#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. st. 1. i čl. 15. st. 3.",
+   "bylaw_quote": "ne ulaze u imovinu niti u stečajnu ili likvidacijsku masu operatera sustava poravnanja i ne mogu biti predmetom ovrhe protiv operatera sustava poravnanja.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 539. st. 1. (NN 65/18)",
+   "law_quote": "nad kojima je zasnovano financijsko osiguranje u korist operatera sustava poravnanja u smislu zakona kojim se uređuje financijsko osiguranje, ne ulaze u imovinu niti u stečajnu ili likvidacijsku masu operatera sustava poravnanja niti mogu biti predmetom ovrhe protiv operatera sustava poravnanja.",
+   "explanation": "Čl. 11. st. 1. of the Pravilnik declares that ALL securities and money of members and of members' clients are outside the operator's estate, its bankruptcy/liquidation estate and immune from enforcement against the operator; čl. 15. st. 3. does the same for the guarantee fund (not enforceable against members or the operator). The statute (čl. 539. st. 1.) gives this protection only to assets over which financial collateral has been created in favour of the operator, and čl. 539. st. 2. adds a special pledge on the HNB account. The Zakon provides similar blanket rules for the CSD (čl. 592.) and the SKDD but not for an operator under čl. 536. st. 1. t. 2. Exclusion from the estate and from enforcement is a matter for statute (Ovršni zakon, Stečajni zakon, Ustav čl. 16. and 48.): a rulebook under čl. 536. st. 10. (organisational conditions, risk standards, IT standards) cannot remove creditors' remedies. The provision widens the statutory protection and takes away creditors' enforcement rights. I searched čl. 536.-540. and the Zakon for 'predmetom ovrhe'; I did not search the financial collateral act.",
+   "defence": "Čl. 11. st. 1. may only restate the effect of the property law (client assets held on trust are not the operator's property), and čl. 539. already gives the protection for the assets that matter; the protection of client assets is also required by EU principles (Reg. 909/2014 art. 38 by analogy).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-15",
+  "bylaw": "2021/7/156",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/7/156",
+   "title": "Pravilnik o organizacijskim zahtjevima za operatera sustava poravnanja, te minimalnim standardima koji se primjenjuju na sustav upravljanja rizicima i informacijski sustav tog operatera",
+   "id": "2021/7/156#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12. st. 5.",
+   "bylaw_quote": "Isti revizor može obaviti najviše sedam uzastopnih revizija godišnjih financijskih izvještaja operatera sustava poravnanja.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 581. st. 4. as amended by NN 123/26 (2026/123/1465 čl. 84.), applied by čl. 12. st. 6. of the Pravilnik",
+   "law_quote": "U članku 581. stavku 4. riječ: »sedam« zamjenjuje se riječju: »deset«.",
+   "explanation": "Čl. 12. st. 6. of the Pravilnik applies čl. 581. Zakona (CSD financial reporting) to the operator, including the scope of the audit. When the Pravilnik was issued čl. 581. st. 4. allowed seven consecutive audits; since 2026-11-05 the Zakon allows ten (the same ten as for exchanges, investment firms and CCPs: čl. 547. st. 4. also moved from seven to ten) with a four-year cooling-off. Čl. 12. st. 5. still forces rotation after seven, which is stricter than the Zakon and than the rule the Pravilnik itself incorporates in st. 6. (internal inconsistency and a duty stricter than the law). Čl. 12. also has no st. 2., while st. 4. refers to 'stavka 2.'.",
+   "defence": "The Zakon fixes a maximum; a stricter rotation by a rulebook is arguably a permissible detail, and Reg. 537/2014 art. 17 only sets an outer limit.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-16",
+  "bylaw": "2021/7/156",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/7/156",
+   "title": "Pravilnik o organizacijskim zahtjevima za operatera sustava poravnanja, te minimalnim standardima koji se primjenjuju na sustav upravljanja rizicima i informacijski sustav tog operatera",
+   "id": "2021/7/156#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 3.-5.",
+   "bylaw_quote": "Prijedlog cjenika operatera sustava poravnanja, kao i njihovih izmjena i dopuna, operater sustava poravnanja će dostaviti Hanfi najkasnije 30 dana prije njegova usvajanja",
+   "law_provision": "Zakon o tržištu kapitala, čl. 567. st. 4. as amended by NN 123/26 (2026/123/1465 čl. 82.) and čl. 536. st. 10. (organisational conditions, risk and IT standards)",
+   "law_quote": "U članku 567. stavku 4. broj: »30« zamjenjuje se brojem: »15«.",
+   "explanation": "Čl. 536. st. 10. (formerly st. 7.) authorises only organisational conditions, minimum risk-management standards and IT standards for the operator. Čl. 9. builds a tariff regime: duty to file every draft tariff 30 days before adoption, make it available to members, consider and answer their comments, and give Hanfa further data on demand. The Zakon imposes such a regime only on the exchange (čl. 306.) and the CSD (čl. 567. st. 4.), and in 2026 reduced the CSD period from 30 to 15 days (the exchange period is 15 days as well). The operator's period remains 30 days. The Zakon's cross-application to operators is limited to authorisation and supervision (čl. 536. st. 6.-7.), so no statute extends the tariff duty to the operator, and the bylaw's duty is longer than the comparable one. I searched čl. 536.-540., 306. and 567.",
+   "defence": "Čl. 536. st. 6. applies 'nadzor' rules for the exchange to operators, and fee governance is part of organisational standards; the 30-day period was identical to the statutory CSD period when issued.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-19",
+  "bylaw": "2026/49/620",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/49/620",
+   "title": "Pravilnik o provođenju tajnog nadzora nad subjektima nadzora prema Zakonu o tržištu kapitala",
+   "id": "2026/49/620#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 2.",
+   "bylaw_quote": "Odredbe ovoga Pravilnika na odgovarajući način se mogu primijeniti na nadzor postupanja pravne ili fizičke osobe za koju postoji osnovana sumnja da pruža investicijske usluge koje prema odredbama Zakona nije ovlaštena pružati.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 686. st. 3.-4. (NN 126/25, 2025/126/1812 čl. 35.)",
+   "law_quote": "Osoba iz stavaka 1. i 2. ovoga članka, koju je Agencija ovlastila kao tajnog kupca u postupku tajnog nadzora nad subjektima nadzora iz članka 683. stavka 1. točke 1. podtočaka a) do k) i podtočke n) ovoga Zakona, može postupati kao stranka",
+   "explanation": "The statutory basis for mystery shopping (čl. 685. st. 5., 686. st. 3.-4., 687. st. 7.) is limited to 'subjekti nadzora' listed in čl. 683. st. 1. t. 1. a)-k) and n); the special rules (the secret buyer acting as a party and the contract with no legal effect but evidential value) are given only for them, and čl. 686. st. 4. delegates only 'način provođenja tajnog nadzora iz stavka 3.'. Čl. 5. st. 2. of the Pravilnik extends the whole regime (including the secret contract of čl. 2. t. 5. and čl. 8.) to persons merely suspected of providing investment services without authorisation, who are not 'subjekti nadzora' in čl. 683. I searched čl. 683.-690. and 'bez odobrenja' in the Zakon; no provision gives Hanfa covert-purchase powers over unlicensed persons. This extends a state investigative technique that touches contracts with private persons beyond the delegation.",
+   "defence": "The wording is permissive ('mogu se primijeniti na odgovarajući način'), čl. 685. st. 5. applies the supervision chapter to mystery shopping generally, and Hanfa has a general duty to detect unauthorised services (the suspect is a potential subject of supervision).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G236-20",
+  "bylaw": "2026/49/620",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/49/620",
+   "title": "Pravilnik o provođenju tajnog nadzora nad subjektima nadzora prema Zakonu o tržištu kapitala",
+   "id": "2026/49/620#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 4.",
+   "bylaw_quote": "Hanfa će subjektu nadzora dostaviti obavijest o provedenom nadzoru iz članka 685. stavka 5. Zakona u roku od 30 dana od dana provedene posljednje radnje u sklopu tajnog nadzora.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 687. st. 7. (NN 126/25, 2025/126/1812 čl. 36.)",
+   "law_quote": "a najkasnije u roku od 30 dana od dana sklapanja ugovora iz članka 686. stavka 3. ovoga Zakona, kada je takav ugovor sklopljen.",
+   "explanation": "Čl. 687. st. 7. Zakona sets an outer limit for notifying the supervised entity of a mystery-shopping inspection: no later than 30 days from the conclusion of the contract of čl. 686. st. 3. Čl. 8. st. 1. repeats it, but čl. 8. st. 4. 'iznimno' counts the 30 days from the last act of the covert procedure when the contract is a continuing one, which can postpone the notice well beyond 30 days from the contract. The bylaw thus lengthens a statutory maximum period that protects the entity's right to be informed. Čl. 8. st. 4. also cites 'članka 685. stavka 5.' as the source of the notice (the notice is čl. 687. st. 7.).",
+   "defence": "Čl. 687. st. 7. addresses the case of a one-off purchase; for a continuing contract the purpose of the covert check would be defeated by earlier notice, and the bylaw's reading of 'sklapanje' as the last performance step is a detail of 'način provođenja' (čl. 686. st. 4.).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
