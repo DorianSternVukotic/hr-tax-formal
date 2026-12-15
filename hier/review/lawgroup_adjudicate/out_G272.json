@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G272-00",
+  "bylaw": "2025/127/1838",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 9. st. 4.",
+  "bylaw_quote": "Naknada za troškove prehrane i smještaja za vrijeme putovanja i boravka u drugom mjestu utvrđena na način propisan ovim člankom ne može mjesečno iznositi više od 80 % iznosa proračunske osnovice utvrđene Zakonom o izvršavanju državnog proračuna.",
+  "law_provision": "Zakon o mirovinskom osiguranju čl. 54. st. 2. i 3. (2025/96/1305)",
+  "law_quote": "Naknada putnih troškova i naknada za troškove prehrane i smještaja za vrijeme putovanja i boravka u drugom mjestu iz stavka 1. ovoga članka određuju se i usklađuju prema odlukama Vlade Republike Hrvatske za korisnike državnog proračuna.",
+  "reason": "Art. 54(2) of the law says how much these allowances are: they are set and adjusted according to Government decisions for state-budget users. Art. 54(3) lets the Zavod regulate the allowances only within that rule. Art. 9(4) of the Pravilnik instead caps food and lodging together at 80% of the budget base. That base is set by the Sabor for benefits under special regulations: 441.44 EUR in 2025/152/2277 čl. 39 st. 2, so the cap is about 353 EUR a month for a month away from home. The base is not a Government decision for budget users, and the Pravilnik cites no such decision. The predecessor rule (2014/43/810 čl. 4 st. 3) used 50% under the same statutory wording (2013/157/3290 čl. 78 st. 2), which shows the figure is the Zavod's own policy. The cap cuts a statutory allowance (law čl. 53 st. 1, čl. 54) by a yardstick the law does not allow. The Government travel decisions (e.g. 2012/117/2524, 2016/37/998, 2024/75/1244) are not in the cache, so I could not rule out that one of them sets such a cap.",
+  "one_line": "The pension fund's rulebook caps the monthly food-and-lodging allowance for disabled workers retraining away from home at 80% of the budget base (about 353 euro). The law says the allowance must follow the Government's rules for state-budget users."
+ },
+ {
+  "key": "G272-02",
+  "bylaw": "2025/137/2051",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 5. st. 3.",
+  "bylaw_quote": "Za izračun dijelova mirovine prema ovome članku pod stažem osiguranja iz članka 29. Zakona smatra se efektivno razdoblje provedeno po osnovi rada u obveznom mirovinskom osiguranju",
+  "law_provision": "Zakon o mirovinskom osiguranju čl. 151. st. 1. i 3. (2025/96/1305)",
+  "law_quote": "Ministar nadležan za mirovinski sustav, uz prethodnu suglasnost ministra nadležnog za financije, pravilnikom uređuje način utvrđivanja visine sredstava iz stavaka 1. i 2. ovoga članka.",
+  "reason": "The narrower reading of 'staž osiguranja' applies, in the Pravilnik's own words, only to computing the parts of a pension in this article. That computation is the split between the contribution-financed part and the part the state budget covers for pensions 'pod povoljnijim uvjetima' (law čl. 151 st. 1 t. 1). The law does not say how that part is computed and leaves the method to the minister, with the finance minister's consent (čl. 151 st. 3). The clause changes no one's staž, pension or right under čl. 29. It only moves money between the state budget and the Zavod, both public bodies. Counting the increased-duration periods as contribution-financed is a method choice, not a redefinition of the statute. This is a policy choice within the delegation, not a hierarchy defect.",
+  "one_line": "The rule only decides how the cost of each pension is split between the state budget and the pension fund. It changes nobody's pension or insurance record, and the law lets the minister set that method."
+ },
+ {
+  "key": "G272-04",
+  "bylaw": "2025/137/2053",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 9. st. 2.",
+  "bylaw_quote": "O predmetima koji se razmatraju na zajedničkoj sjednici vodi se posebna evidencija te se stavlja zabilješka da su riješeni nakon razmatranja na zajedničkoj sjednici svih vještaka-revizora i smatra se tajnim podatkom.",
+  "law_provision": "Zakon o tajnosti podataka čl. 5. (2007/79/2483); Zakon o mirovinskom osiguranju čl. 123. st. 9. (2025/96/1305); Ustav čl. 38. st. 4. (2010/85/2422)",
+  "law_quote": "mogu se klasificirati podaci iz djelokruga državnih tijela u području obrane, sigurnosno-obavještajnog sustava, vanjskih poslova, javne sigurnosti, kaznenog postupka te znanosti, tehnologije, javnih financija i gospodarstva ukoliko su podaci od sigurnosnog interesa za Republiku Hrvatsku",
+  "reason": "Art. 123(9) of the law only empowers the minister to adopt a pravilnik on revision and supervision. The law's one secrecy rule (čl. 104 st. 2) concerns the Zavod's matična evidencija. Under the Zakon o tajnosti podataka, data are classified only when the owner marks them in the prescribed procedure with a degree (čl. 2), and only in the areas listed in čl. 5. Pension medical review is not among those areas, and the Pravilnik gives no degree. The older regime, under which a general act could declare a 'službena tajna' (1996/108/2091 čl. 12), was repealed by ZTP čl. 34. Ustav čl. 38 st. 4 requires limits on access to information to be set by law, and ZPPI čl. 15 st. 2 lists only grounds based on law. I tried to refute this: ZUP čl. 84 st. 1 already shields deliberation records of collegial bodies from file inspection, and the medical data are protected personal data. That makes the practical effect narrower (the registry and the note), but the deeming clause still creates a secrecy status without legal basis. The clause is carried over from 2015/40/832 čl. 8 st. 2.",
+  "one_line": "A ministry rulebook declares its records of cases decided by all medical reviewers together to be 'secret', although only a law can restrict access to information. The secrecy law does not allow classifying this kind of data at all."
+ },
+ {
+  "key": "G272-06",
+  "bylaw": "2025/137/2053",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3. st. 1., čl. 6. st. 1., čl. 14. st. 6.",
+  "bylaw_quote": "potpunom gubitku radne sposobnosti člana obitelji osiguranika, na temelju kojega se stječe pravo iz mirovinskog osiguranja prema Zakonu ili posebnom propisu",
+  "law_provision": "Zakon o mirovinskom osiguranju čl. 120. st. 2., 3. i 5., čl. 123. st. 5. i 9. (2025/96/1305)",
+  "law_quote": "Na temelju nalaza i mišljenja Zavoda za vještačenje u prvom stupnju, nakon provedene propisane revizije, Zavod donosi rješenje kojim odlučuje o pravu na temelju činjenice o postojanju ili nepostojanju smanjenja radne sposobnosti",
+  "reason": "The law itself covers family members. Čl. 120 st. 2 lists a family member's total loss of work ability among the facts the expert body determines, and st. 3 makes the decision on those facts follow 'propisane revizije'. St. 5 makes revision of the appeal finding on any st. 2 fact mandatory, and čl. 123 st. 9 authorises a general pravilnik on revision and supervision. Mandatory pre-decision revision in Pravilnik čl. 6 st. 1 is limited to findings 'na temelju kojega se stječe pravo prema Zakonu', so it imposes nothing for rights under special regulations. Čl. 3 st. 1 only describes the scope of the procedure. The Uredba o metodologijama vještačenja (2023/96/1430 čl. 18 st. 1) itself sends findings for rights under 'propisima o mirovinskom osiguranju' to mandatory revision in the ministry. Čl. 14 st. 6 tracks law čl. 123 st. 5-6 for findings in the control procedure: it is an internal check inside the ministry, within the law's deadline (čl. 123 st. 8), and limits no right.",
+  "one_line": "The law already foresees review of findings on a family member's incapacity, and the rulebook makes review compulsory only for rights under the pension law itself. Nothing is extended beyond the law."
+ },
+ {
+  "key": "G272-07",
+  "bylaw": "2025/137/2053",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "web_only",
+  "bylaw_provision": "čl. 16. i čl. 17.",
+  "bylaw_quote": "Do stupanja na snagu odluke kojom ministar nadležan za mirovinski sustav utvrđuje obrasce za primjenu ovoga Pravilnika, medicinsko vještačenje obavljat će se na obrascima utvrđenim Odlukom o obrascima u postupku revizije i nadzora medicinskog vještačenja u mirovinskom osiguranju od 9. kolovoza 2018.",
+  "law_provision": "Ustav čl. 90. st. 1. (2010/85/2422)",
+  "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+  "reason": "The forms (MROSP-R1 to R3 and MROSP-N-*) are templates for opinions and findings that the ministry's own vještaci-revizori issue. No citizen fills them in or bears a duty under them. The content they must hold is set out in full in the published Pravilnik (čl. 11 st. 2, čl. 15 st. 4-8). A minister's decision on the layout of the ministry's own documents is an internal act, not a 'propis' that Ustav čl. 90 requires to be published in NN. The 7-day deadline in čl. 16 is an instructional deadline. The same transitional technique appeared in 2015/40/832 čl. 18 and 2018/70/1423 čl. 6. No act is in NN up to 142/2026, but its absence leaves no legal gap that affects anyone's rights.",
+  "one_line": "The unpublished forms are only the ministry's own templates for its doctors' opinions. Their content is already spelled out in the published rulebook, so not publishing them harms no one's rights."
+ }
+]
