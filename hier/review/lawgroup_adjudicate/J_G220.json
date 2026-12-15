@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G220-00",
+  "bylaw": "2015/105/2060",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/105/2060",
+   "title": "Pravilnik o metodama procjene vrijednosti nekretnina",
+   "id": "2015/105/2060#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 33 st. 2",
+   "bylaw_quote": "Visoke korekcije za prilagodbu tržištu u smislu najviših razlika u vrijednosti korištenih dodataka ili odbitaka iz članka 19. ovog Pravilnika govore protiv prikladnosti korištene metode i takvi procjembeni elaborati neće se uzeti u obzir.",
+   "law_provision": "Zakon o procjeni vrijednosti nekretnina, čl. 23 st. 5 (NN 78/15)",
+   "law_quote": "Posebna značajna obilježja procjenjivane nekretnine, ako odgovaraju uobičajenom poslovnom prometu, uzimaju se u obzir tržišnim dodatcima, odbitcima ili na drugi prikladan način.",
+   "explanation": "The Zakon (čl. 23 st. 5) lets special features be taken into account by market additions/deductions and sets no cap; čl. 25 authorises the pravilnik only to elaborate methods, quality, data and the 'elemente, oblik i sadržaj' of the elaborat. Čl. 33 st. 2 with čl. 19 (40% of the starting value) creates a legal consequence the Zakon does not provide: an elaborat with high adjustments 'neće se uzeti u obzir'. That is a sanction on the work product of a court-appointed expert, and it is not even said by whom it is disregarded. The Zakon's own sanctions are in čl. 66 (prekršaj for elaborat not made 'u skladu s važećim propisima') and čl. 60-65 (supervision); none makes an elaborat unusable.",
+   "defence": "The cap is a quality criterion within 'razrada metoda' (čl. 25) and 'neće se uzeti u obzir' can be read as guidance for the client, not a procedural invalidity; Zakon čl. 23 st. 3 requires a main method supported by others, so excessive adjustment reasonably indicates the wrong method.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G220-01",
+  "bylaw": "2015/105/2060",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/105/2060",
+   "title": "Pravilnik o metodama procjene vrijednosti nekretnina",
+   "id": "2015/105/2060#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 29 st. 2",
+   "bylaw_quote": "u protivnom se takvi procjembeni elaborati neće uzeti u obzir.",
+   "law_provision": "Zakon o procjeni vrijednosti nekretnina, čl. 25 (NN 78/15)",
+   "law_quote": "Pobližu razradu metoda procjene vrijednosti nekretnina, razradu kakvoća nekretnine i interkvalitativno izjednačenje, izvođenje nužnih podataka, odabir metode za procjenu vrijednosti nekretnina, elemente, oblik i sadržaj procjembenog elaborata propisuje ministar pravilnikom.",
+   "explanation": "Same mechanism as čl. 33 st. 2: if the future use assumed in an elaborat rests on 'rizična (špekulativna) očekivanja', the elaborat 'neće se uzeti u obzir'. Čl. 25 authorises elaboration of method choice and content of the elaborat, not a rule that an elaborat is to be disregarded (a limit on the effect of an expert opinion, which is for the court or the client under their own procedural laws). The Zakon provides no such consequence; čl. 22 st. 1 only requires the valuation to be made with the care of a good expert, and čl. 66 sanctions only the cases in čl. 9.",
+   "defence": "The sentence is a substantive instruction on how the future use must be justified; 'neće se uzeti u obzir' addresses the contracting authority and is a consequence of a method error, within the elaboration of method choice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G220-03",
+  "bylaw": "2020/68/1364",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/68/1364",
+   "title": "Pravilnik o informacijskom sustavu tržišta nekretnina",
+   "id": "2020/68/1364#4",
+   "category": "remedies",
+   "bylaw_provision": "čl. 19 st. 3",
+   "bylaw_quote": "mogu uskratiti izdavanje podataka ako se zahtjev ne smatra razmjernim svrsi, o čemu se izdaje obavijest iz zbirke i vodi evidencija iz stavka 2. ovoga članka.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 159 st. 5 (NN 47/09)",
+   "law_quote": "Ako javnopravno tijelo odbije zahtjev za izdavanje potvrde, dužno je o tome donijeti rješenje.",
+   "explanation": "Čl. 19 st. 1 has the county/city authority issue an 'izvadak ili obavijest iz zbirke' (an official record established by the Zakon, čl. 7) and st. 3 lets it refuse issuing, the refusal taking the form of an 'obavijest', not a rješenje. ZUP čl. 159 st. 1 treats izvadci from an official record as potvrde, and st. 5 requires a rješenje on refusal, with appeal if none is issued within 15 days. The Pravilnik thereby replaces an appealable act with an informal notice and cuts off the žalba and the later upravni spor (Ustav čl. 18-19); the Zakon (čl. 58) gives procjenitelji the right to obtain data and nowhere authorises this deviation. Searched: Zakon čl. 6-8, 57-58, 65 (čl. 65 concerns only the Ministry's rješenja).",
+   "defence": "The zbirka extract is an analytical selection of comparables, not a potvrda of a fact in an official record, so ZUP čl. 159 may not apply; and refusal by 'obavijest' can still be challenged as a de facto decision in an upravni spor.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G220-04",
+  "bylaw": "2020/68/1364",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/68/1364",
+   "title": "Pravilnik o informacijskom sustavu tržišta nekretnina",
+   "id": "2024/12/215#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15 st. 5 i 6 (kako ga je zamijenio NN 12/2024)",
+   "bylaw_quote": "dodijeliti najviše za pet zaposlenika pravne osobe ili fizičke osobe obrtnika, u trajanju do jedne godine.",
+   "law_provision": "Zakon o procjeni vrijednosti nekretnina, čl. 58 st. 1 (NN 78/15)",
+   "law_quote": "Pravo pribavljanja podataka iz članka 57. stavaka 1. i 2. ovoga Zakona imaju pravosudna i upravna tijela te procjenitelji u svrhu izrade procjembenih elaborata.",
+   "explanation": "The Zakon gives procjenitelji (appointed court experts) the right to obtain the data for elaborats and sets no numeric limit. The Pravilnik caps access for a legal person or craft firm at five employees and one year, and requires a fresh written application each year; a firm with more valuers than five cannot all obtain access to eNekretnine, the source named in čl. 57 st. 4. A limit on a statutory right (Ustav čl. 16, 49) not set in the Zakon; čl. 6 st. 3 authorises only 'sadržaj i način vođenja' and 'način korištenja podataka'. Searched the whole Zakon for any ceiling on users or duration: none.",
+   "defence": "Čl. 6 st. 3 authorises regulating 'način korištenja podataka'; access accounts for a system with security and licence capacity can be rationed administratively, and each valuer may still request extracts via čl. 13 st. 3 or the paper route.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G220-06",
+  "bylaw": "2019/28/573",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/28/573",
+   "title": "Uredba o masovnoj procjeni vrijednosti nekretnina",
+   "id": "2019/28/573#7",
+   "category": "web_only",
+   "bylaw_provision": "čl. 10 st. 2",
+   "bylaw_quote": "Ministarstvo će objaviti modele za masovnu procjenu nekretnina na svojim mrežnim stranicama.",
+   "law_provision": "Zakon o procjeni vrijednosti nekretnina, čl. 56 st. 3 (NN 78/15)",
+   "law_quote": "Vlada Republike Hrvatske će za potrebe provedbe ovoga Zakona i drugih posebnih zakona donijeti uredbu kojom će propisati metodu masovne procjene vrijednosti nekretnina, razraditi modele za masovnu procjenu vrijednosti nekretnina, te propisati nužne podatke, postupke korištenja i evaluacije podataka za masovnu procjenu vrijednosti nekretnina.",
+   "explanation": "Čl. 56 st. 3 orders the Vlada to elaborate the models for mass valuation in the uredba. The Uredba (čl. 5-6) names only the method (multiple regression) and the three approaches, and čl. 8 sends 'postupci korištenja i evaluacije' back to the Zakon and the pravilnici; the models themselves are to be published by the Ministry on its website after calibration (čl. 10). The mass-valuation models, which the Zakon says shall be elaborated in the uredba, are therefore delegated to an unpublished-in-NN act of the Ministry, contrary to Ustav čl. 90 (publication of regulations) and the delegation in čl. 56 st. 3. Čl. 56 st. 2 gives the results the status of 'prilagođene tržišne vrijednosti', so the models matter legally.",
+   "defence": "The Uredba does elaborate the models at the level of approaches (čl. 6) and necessary data (čl. 7); calibrated coefficients are technical, change with data and cannot sensibly be frozen in a uredba.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
