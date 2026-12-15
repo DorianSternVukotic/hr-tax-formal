@@ -1,0 +1,60 @@
+[
+ {
+  "key": "G211-02",
+  "bylaw": "2025/19/170",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu",
+  "bylaw_provision": "čl. 5 (read with čl. 3 st. 2)",
+  "bylaw_quote": "APN može nekretnine iz članka 3. ove Uredbe prodavati državljanima Republike Hrvatske jednokratno ili uz obročnu otplatu, odnosno temeljem zajmova banaka ili drugih financijskih ustanova.",
+  "law_provision": "Zakon o vlasništvu i drugim stvarnim pravima čl. 358.a st. 1 (added by 2008/146/4021 čl. 3); ZV čl. 354 st. 1 (2015/81/1548); Zakon o suzbijanju diskriminacije čl. 9 st. 2 t. 9 (2012/112/2430 čl. 5); EU: čl. 18 and 63 UFEU (not checked against EUR-Lex)",
+  "law_quote": "Te osobe stječu pravo vlasništva nekretnina pod pretpostavkama koje vrijede za stjecanje prava vlasništva za državljane Republike Hrvatske i pravne osobe sa sjedištem u Republici Hrvatskoj.",
+  "reason": "Čl. 5 is permissive and sits beside the unrestricted sale power of čl. 3 st. 2 ('APN je ovlašten prodati, darovati, dati u najam ili zakup, sukladno posebnim propisima'; the 2025 text dropped the 1999 limit to 'domaćim fizičkim ili pravnim osobama'), so it may only reserve instalment and loan-financed sales to citizens rather than bar other buyers. The reviewer's law quote (ZV čl. 354 st. 1) does not prove the point: it applies the ZV to foreigners, which the Uredba does not touch. ZV čl. 358.a st. 1 lets EU nationals acquire real estate 'pod pretpostavkama koje vrijede' for citizens, but it governs capacity to acquire, not whether the State must offer its own property to everyone, and the anti-discrimination act exempts treatment 'na temelju državljanstva prema posebnim propisima'. Whether a nationality condition in a State sale programme is allowed therefore turns on EU law (TFEU art. 18 and 63 and their justification grounds), which this batch could not check against EUR-Lex; on domestic texts alone there is no clear hierarchy defect.",
+  "one_line": "The rule that the state property agency sells (at least on instalments) to Croatian citizens may breach EU non-discrimination law, but that could not be checked here and Croatian law alone does not clearly forbid it."
+ },
+ {
+  "key": "G211-04",
+  "bylaw": "1998/44/536",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 5 st. 2 podst. 9 (as replaced by 2025/77/1001 čl. 2; same band for movables in podst. 10)",
+  "bylaw_quote": "odluke o raspolaganju nekretninama u vlasništvu Ustanove i stjecanju nekretnina u vlasništvo Ustanove pojedinačne vrijednosti od 500.000,01 euro do 1.000.000,00 eura, u koje iznose nije uračunat porez na dodanu vrijednost, uz prethodnu suglasnost Ministarstva",
+  "law_provision": "Zakon o zaštiti prirode čl. 134 st. 1 podst. 9 (2013/80/1658; not amended by 2018/15/316, 2019/14/276 or 2019/127/2559)",
+  "law_quote": "donosi odluke o stjecanju, opterećenju i otuđenju nekretnina u vlasništvu javne ustanove ili druge imovine do iznosa utvrđenog aktom o osnivanju i statutom, samostalno, a iznad toga uz suglasnost Vlade",
+  "reason": "ZZP čl. 134 st. 1 podst. 9 sets a two-tier rule for park institutions: below the amount fixed in the founding act the upravno vijeće decides 'samostalno', above it only with the consent of the Vlada; the founding act may fix the amount, not the consenting body. The 2025 amendment (2025/77/1001 čl. 2) inserts a third tier of 500,000.01 to 1,000,000 EUR, for real estate and for movables, that needs the prior consent of the Ministry, with Government consent only above 1,000,000 EUR. Whichever figure is taken as the statutory amount, the band conflicts with the law: at 500,000 EUR the Ministry replaces the Government the law names, at 1,000,000 EUR the vijeće is no longer 'samostalno' below it. The general rule of ZoU čl. 58 (consent of the founder or a body it designates) yields to the later special rule of ZZP čl. 134, which no amending act changed; the 2014 text, requiring Government consent for all real estate, complied. The defect decides which body must approve a 0.5 to 1 million EUR transaction and so bears on the validity of such deals (medium).",
+  "one_line": "Since 2025 the Biokovo nature park's founding regulation lets the ministry, not the Government, approve property deals of 0.5 to 1 million euro, although the Nature Protection Act requires Government consent above the founding-act limit and no consent below it."
+ },
+ {
+  "key": "G211-00",
+  "bylaw": "2002/18/420",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "none",
+  "status": "lapsed",
+  "bylaw_provision": "čl. 1 (cijela Uredba)",
+  "bylaw_quote": "Ovom Uredbom osniva se zdravstvena ustanova pod nazivom Hrvatski zavod za prevenciju ovisnosti (u daljnjem tekstu: Zavod).",
+  "law_provision": "Zakon o zdravstvenoj zaštiti (2003/121/1706) čl. 209; Zakon o izmjenama i dopunama Zakona o suzbijanju zlouporabe opojnih droga (2003/163/2349) čl. 4 and 13",
+  "law_quote": "Pripajanje Hrvatskog zavoda za prevenciju ovisnosti Hrvatskome zavodu za javno zdravstvo izvršit će se u roku od 60 dana od dana stupanja na snagu ovoga Zakona.",
+  "reason": "The Uredba's special basis, čl. 35 of the drug law (Government founds the Zavod), was deleted by 2003/163/2349 čl. 4 ('Članak 35. briše se.'), and čl. 13 of that act made the Hrvatski zavod za javno zdravstvo take over the Zavod's 'poslove, prostor, opremu, zaposlenike, te prava i obveze'; ZZZ 2003/121/1706 čl. 209 ordered the merger, and under ZoU čl. 71 an institution ceases by merger into another. Government appointments to the Zavod's board in NN 73/2004 (titles only, acts not cached) show the merger came late, but no NN act after 2004 names the Zavod, and HZJZ's 2023 statute lists 'mentalnog zdravlja i prevencije ovisnosti' among its own activities. With its only subject gone, the founding Uredba is spent; nothing repealed it expressly, but it imposes no duties and limits no rights. Its general basis, ZoU čl. 12, still exists, so the status is 'lapsed', not 'orphan'; the exact date of deletion from the court register is not in the NN texts.",
+  "one_line": "The 2002 regulation founding the Croatian addiction-prevention institute is dead letter: a 2003 law merged the institute into the national public-health institute."
+ },
+ {
+  "key": "G211-01",
+  "bylaw": "2002/60/1074",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "none",
+  "status": "lapsed",
+  "bylaw_provision": "čl. 1 (cijela Uredba)",
+  "bylaw_quote": "Ovom Uredbom Republika Hrvatska osniva javnu ustanovu za prostore ugrožene eksplozivnom atmosferom.",
+  "law_provision": "Zakon o izmjenama i dopunama Zakona o ustrojstvu i djelokrugu ministarstava i drugih središnjih tijela državne uprave (2018/116/2290) čl. 28, čl. 3 and čl. 34",
+  "law_quote": "Danom stupanja na snagu ovoga Zakona Ministarstvo unutarnjih poslova preuzima poslove, opremu, pismohranu i drugu dokumentaciju, sredstva za rad, financijska sredstva, prava i obveze Agencije za prostore ugrožene eksplozivnom atmosferom",
+  "reason": "2018/116/2290 čl. 28 made the Ministarstvo unutarnjih poslova take over the Ex-Agencija's tasks, assets, rights, obligations and staff on the Act's entry into force ('stupa na snagu 1. siječnja 2019.', čl. 34), ordered the director to file for the Agency's deletion from the court register within 15 days, and ended the mandates of the director and the Upravno vijeće on deletion; čl. 3 of the same act moved the Agency's former tasks into MUP's own scope. The institution was thus wound up by statute, and the founding Uredba with its amendments (2006/98/2257, 2011/91/1934, 2012/51/1250, 2014/55/1033) is spent although no act repealed it expressly. The last NN index entry naming the Agency is a 2017 board appointment (2017/78/1933, title only, not cached). It imposes no duties and limits no rights today, so the status is 'lapsed'.",
+  "one_line": "The regulation founding the explosive-atmosphere agency is dead letter: a 2018 law handed the agency's work and staff to the Interior Ministry and had the agency struck off from 2019."
+ }
+]

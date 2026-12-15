@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G211-02",
+  "bylaw": "2025/19/170",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/19/170",
+   "title": "Uredba o Agenciji za pravni promet i posredovanje nekretninama",
+   "category": "eu",
+   "bylaw_provision": "čl. 5 (and čl. 3 st. 3)",
+   "bylaw_quote": "APN može nekretnine iz članka 3. ove Uredbe prodavati državljanima Republike Hrvatske jednokratno ili uz obročnu otplatu",
+   "law_provision": "Zakon o vlasništvu i drugim stvarnim pravima (pročišćeni tekst, 2015/81/1548), čl. 354 st. 1; Ustav čl. 14 st. 2; EU: čl. 18 and 63 UFEU (not checked against EUR-Lex)",
+   "law_quote": "Odredbe ovoga Zakona primjenjuju se i na strane fizičke i pravne osobe, osim ako je što drugo zakonom ili međunarodnim ugovorom određeno.",
+   "explanation": "Čl. 5 lets APN sell the real estate it acquired for the State only to Croatian citizens, and čl. 3 st. 3 limits gifts to citizens and local units. Nationality is the only criterion; no law cited in the preamble (ZoU čl. 12) or found in the laws that assign tasks to APN (energy efficiency, social housing, Statileo, earthquake reconstruction) imposes it. ZV čl. 354 st. 1 applies the property regime to foreign persons unless a law or treaty says otherwise, and a bylaw is neither. For nationals and companies of other Member States the rule is direct discrimination in access to State-held real estate (free movement of capital, čl. 63 UFEU, and the general ban in čl. 18 UFEU). I searched ZUDI (2018/52/1023) and the 2013 law on state property management for a citizen-only rule and found none.",
+   "defence": "The sale programme is a social/housing policy of the State as owner, which may choose its buyers; no one has a right to buy State property; and the rule may continue a legal limit in the housing-sale laws that I did not find in the preamble laws.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2025/19/170#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G211-04",
+  "bylaw": "1998/44/536",
+  "kind": "single",
+  "a": {
+   "bylaw": "1998/44/536",
+   "title": "Uredba o osnivanju Javne ustanove \"Park prirode Biokovo\"",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 2 podst. 9 (as replaced by 2025/77/1001 čl. 2)",
+   "bylaw_quote": "od 500.000,01 euro do 1.000.000,00 eura, u koje iznose nije uračunat porez na dodanu vrijednost, uz prethodnu suglasnost Ministarstva",
+   "law_provision": "Zakon o zaštiti prirode (2013/80/1658), čl. 134 st. 1 podst. 9 (not changed by 2018/15/316 or 2019/14/276)",
+   "law_quote": "donosi odluke o stjecanju, opterećenju i otuđenju nekretnina u vlasništvu javne ustanove ili druge imovine do iznosa utvrđenog aktom o osnivanju i statutom, samostalno, a iznad toga uz suglasnost Vlade",
+   "explanation": "The law gives the Upravno vijeće of a park-prirode institution a single threshold set by the founding act: below it the vijeće decides alone, above it only with the Government's consent. The 2025 amendment inserts a middle band (500,000.01 to 1,000,000 EUR, for real and movable property) in which the consent of the Ministry, not the Government, is required, and the Government's consent starts only above 1,000,000 EUR. So for deals between the autonomous limit and the Government limit the competent consenting body is different from the one the law names, and the vijeće is not 'samostalno' even below the Government threshold.",
+   "defence": "ZoU čl. 58 lets the founder (here exercised by the Ministry, čl. 2 st. 2 of the Uredba) require consent for transactions above a value set in the founding act, so the Ministry's consent is an additional founder control and the 'iznos utvrđen aktom o osnivanju' can be read as 1,000,000 EUR with ministry consent inside it.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2025/77/1001#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G211-00",
+  "bylaw": "2002/18/420",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2002/18/420",
+   "title": "Uredba o osnivanju Hrvatskog zavoda za prevenciju ovisnosti",
+   "category": "none",
+   "bylaw_provision": "cijela Uredba",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: the institution no longer exists. Zakon o suzbijanju zlouporabe opojnih droga (2001/107/1756) čl. 35, the article that made the Government founder of the Zavod and on which the Uredba rests, was deleted by 2003/163/2349 (čl. 35 and 36 'briše se'), and the Hrvatski zavod za javno zdravstvo took over the Zavod's tasks, staff and rights (same act; Zakon o zdravstvenoj zaštiti 2003/121/1706 čl. 209: 'Pripajanje Hrvatskog zavoda za prevenciju ovisnosti Hrvatskome zavodu za javno zdravstvo izvršit će se u roku od 60 dana od dana stupanja na snagu ovoga Zakona.'). I found no formal repeal of the Uredba itself, so it is spent rather than expressly repealed. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low",
+   "id": "2002/18/420#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G211-01",
+  "bylaw": "2002/60/1074",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2002/60/1074",
+   "title": "Uredba o osnivanju Agencije za prostore ugrožene eksplozivnom atmosferom",
+   "category": "none",
+   "bylaw_provision": "cijela Uredba",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: Ex-Agencija was wound up. Zakon o izmjenama i dopunama Zakona o ustrojstvu i djelokrugu ministarstava i drugih središnjih tijela državne uprave (2018/116/2290) čl. 28 provides that the Ministarstvo unutarnjih poslova takes over the tasks, assets, rights and staff of the Agencija za prostore ugrožene eksplozivnom atmosferom, that the director files for its deletion from the court register within 15 days, and that the mandates of the director and the Upravno vijeće end on deletion; the tasks are now listed in the ministry's own scope (same act, čl. 3). Not reviewed further (amendments 2006/98/2257, 2011/91/1934, 2012/51/1250, 2014/55/1033 fall with it).",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low",
+   "id": "2002/60/1074#1"
+  },
+  "b": null
+ }
+]
