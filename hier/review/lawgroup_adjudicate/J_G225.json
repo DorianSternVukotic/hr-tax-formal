@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G225-00",
+  "bylaw": "2026/88/1104",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/88/1104",
+   "title": "Pravilnik o klasificiranju podataka i kriterijima za određivanje stupnjeva tajnosti za podatke iz područja kritične infrastrukture",
+   "id": "2026/88/1104#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 1",
+   "bylaw_quote": "Sve osobe, koje imaju pristup klasificiranim podacima, dužne su najmanje jednom godišnje, pristupati sigurnosnom informiranju o propisanim mjerama i standardima informacijske sigurnosti, te potpisati Izjavu o postupanju s klasificiranim podacima.",
+   "law_provision": "Zakon o kritičnoj infrastrukturi, čl. 44. st. 6. (NN 89/25); Zakon o tajnosti podataka, čl. 20. st. 2. i čl. 21. (NN 79/07)",
+   "law_quote": "Ministar pravilnikom propisuje klasificiranje podataka i kriterije za određivanje stupnjeva tajnosti za podatke iz područja kritičnih infrastruktura",
+   "explanation": "Art. 44 st. 6 ZKI authorises the minister to regulate classification and the criteria for degrees of secrecy only. Art. 6 st. 1 of the bylaw instead creates a new duty, binding every person with access to classified data (including employees of private critical subjects), to attend a briefing every year and sign a statement. In ZTP the statement is a duty only of the officials exempt from certification (čl. 20 st. 2), is signed to UVNS, and its content is set by a Vlada uredba (čl. 21); briefing on standards is done by UVNS when a certificate is issued or the statement signed (čl. 28), and ZTP čl. 24 sends protection to the law on information security. I searched ZKI (all articles, incl. čl. 44 st. 4), ZTP and Zakon o informacijskoj sigurnosti (NN 79/07) for an annual briefing or such a statement and found none; the base for the duty is not in the preamble (ZKI 44/6, ZTP 10). A new duty on private persons without a legal basis (Ustav čl. 16, 90).",
+   "defence": "ZKI čl. 44 st. 4 applies information-security measures and standards to classified and NEKLASIFICIRANO data, and the sub-statutory information security standards (Zakon o informacijskoj sigurnosti and its uredbe) may require awareness training; the clause may merely restate those. I did not find such a requirement in the laws in cache; the uredbe were not checked.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G225-01",
+  "bylaw": "2026/88/1104",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/88/1104",
+   "title": "Pravilnik o klasificiranju podataka i kriterijima za određivanje stupnjeva tajnosti za podatke iz područja kritične infrastrukture",
+   "id": "2026/88/1104#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7",
+   "bylaw_quote": "podatak označen tom oznakom koristi samo u službene svrhe i može biti dostupan isključivo onim fizičkim osobama, tijelima i pravnim osobama koje imaju potrebu korištenja takvog podatka",
+   "law_provision": "Zakon o tajnosti podataka, čl. 23. st. 2. (NN 79/07)",
+   "law_quote": "Pristup neklasificiranim podacima imaju i zainteresirani ovlaštenici prava na informaciju na temelju podnesenog zahtjeva za ostvarivanje prava na pristup informacijama sukladno zakonu.",
+   "explanation": "Art. 7 lets legal persons replace the NEKLASIFICIRANO marking with any other marking set by their internal rules, and says such data is available EXCLUSIVELY to those with a need to use it. For non-classified data, ZTP čl. 23 st. 2 gives holders of the right to information access on request, and ZKI čl. 44 st. 2 says access may be limited only after the proportionality and public interest test under the information-access law. A bylaw cannot let an internal rule create a closed category of data that is outside this test; the ZKI authorisation (čl. 44 st. 6) covers classification and degrees of secrecy, not a new unclassified-but-restricted category (Ustav čl. 38 st. 4, čl. 16). I searched ZKI and ZTP for any such 'other marking' and found none.",
+   "defence": "The clause is permissive and says the data is used for official purposes, which mirrors ZTP definition of neklasificirani podatak ('koristi u službene svrhe'); the right to information access is still governed by the law and the bylaw does not mention it, so a reader can apply 'isključivo' subject to ZPPI.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G225-03",
+  "bylaw": "2026/88/1105",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/88/1105",
+   "title": "Pravilnik o programu i načinu provedbe osposobljavanja za obavljanje poslova sigurnosnog koordinatora za kritičnu infrastrukturu",
+   "id": "2026/88/1105#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 1 i čl. 10 st. 1",
+   "bylaw_quote": "Nakon završetka osposobljavanja, polaznik osposobljavanja polaže stručni ispit za obavljanje poslova sigurnosnog koordinatora",
+   "law_provision": "Zakon o kritičnoj infrastrukturi, čl. 40. st. 3. i 5. (NN 89/25)",
+   "law_quote": "Sigurnosnom koordinatoru, nakon završetka osposobljavanja, Koordinativno tijelo izdaje potvrdu koja vrijedi za razdoblje od četiri godine.",
+   "explanation": "ZKI čl. 40 st. 3 makes the potvrda follow completion of training; the minister is authorised to set only 'program i način provedbe osposobljavanja' (st. 5). The bylaw adds a written professional exam before a commission (čl. 8), a 75% pass mark (čl. 9 st. 2) and says the Potvrda is issued only to those who pass (čl. 10 st. 1: 'Polazniku osposobljavanja koji položi stručni ispit'). A coordinator who fails cannot get or renew the potvrda that čl. 40 st. 4 obliges them to hold, so the exam is a new condition for performing the role. Čl. 11 also ends the right to retake if no request is filed within 3 months, and no exam is required for renewal (čl. 12 st. 4), which shows that the law does not need it. I searched the whole of ZKI for 'ispit', and the law has no exam.",
+   "defence": "'Način provedbe osposobljavanja' can include verifying that the training was completed and understood; an exam is a normal part of training.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G225-06",
+  "bylaw": "2026/88/1106",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/88/1106",
+   "title": "Pravilnik o metodologiji za izradu analize i procjene rizika kritične infrastrukture",
+   "id": "2026/88/1106#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 1",
+   "bylaw_quote": "nadležna tijela dužna su primjenjivati međusektorska mjerila koja donosi Koordinativno tijelo",
+   "law_provision": "Zakon o kritičnoj infrastrukturi, čl. 15. st. 1.-2. (NN 89/25)",
+   "law_quote": "Ministar odlukom utvrđuje međusektorska mjerila za analizu rizika subjekata u svim sektorima koja uključuju:",
+   "explanation": "Under ZKI čl. 15 the Koordinativno tijelo only prepares indicators (st. 1) while the minister sets the cross-sector criteria by odluka (st. 2; čl. 52 st. 1 sets the deadline for that odluka). The bylaw names the wrong body as the one that adopts them. The result is that the bylaw can be read as authorising a body other than the minister to adopt binding mjerila.",
+   "defence": "'Donosi' can be read loosely as 'prepares and submits', and the bylaw does not itself regulate the procedure for adopting the mjerila.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G225-07",
+  "bylaw": "2026/88/1106",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/88/1106",
+   "title": "Pravilnik o metodologiji za izradu analize i procjene rizika kritične infrastrukture",
+   "id": "2026/88/1106#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 23 st. 2",
+   "bylaw_quote": "Nadležna tijela i regulatorne agencije obvezne su kritičnim subjektima iz svoga sektora dostavljati podatke od značaja za izradu analize rizika kritičnih infrastruktura kojima upravljaju, te izdavati smjernice i preporuke",
+   "law_provision": "Zakon o kritičnoj infrastrukturi, čl. 14. st. 2. i čl. 16. st. 1. (NN 89/25)",
+   "law_quote": "Ministar pravilnikom propisuje metodologiju za izradu analize i procjene rizika.",
+   "explanation": "A ministerial pravilnik on methodology imposes duties to supply data and issue guidelines on 'regulatorne agencije', which are separate bodies (e.g. HAKOM, HANFA, HNB) not subordinate to the minister; ZKI gives regulators only a cooperation role (čl. 16 st. 1: sector criteria set by competent bodies 'u suradnji s regulatornim tijelima'; čl. 22 st. 2). The only data duty in ZKI runs from subjects to the competent body (čl. 17 st. 3). I searched ZKI for a duty of regulators to supply data to critical subjects and found none.",
+   "defence": "Where the regulator is itself the 'nadležno tijelo' (ZKI čl. 13) the duty is a lawful elaboration of its tasks, and the clause is part of the methodology of cooperation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

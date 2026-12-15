@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G225-00",
+  "bylaw": "2026/88/1104",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6 st. 1",
+  "bylaw_quote": "Sve osobe, koje imaju pristup klasificiranim podacima, dužne su najmanje jednom godišnje, pristupati sigurnosnom informiranju o propisanim mjerama i standardima informacijske sigurnosti, te potpisati Izjavu o postupanju s klasificiranim podacima.",
+  "law_provision": "Uredba o mjerama informacijske sigurnosti čl. 12 (2008/46/1547), adopted under Zakon o informacijskoj sigurnosti čl. 7 (2007/79/2484); also ZTP čl. 28 (2007/79/2483) and ZKI čl. 44 st. 4 (2025/89/1232)",
+  "law_quote": "Sve osobe, koje imaju pristup klasificiranim podacima, dužne su najmanje jednom godišnje, pristupati sigurnosnom informiranju o propisanim mjerama i standardima informacijske sigurnosti, te potpisati Izjavu o postupanju s klasificiranim podacima.",
+  "reason": "The bylaw clause copies word for word čl. 12 of the Government's Uredba o mjerama informacijske sigurnosti (NN 46/08, adopted under Zakon o informacijskoj sigurnosti čl. 7). That article already obliges every person with access to classified data to attend a security briefing at least once a year and sign the Izjava. Under čl. 1 the Uredba also applies to legal and natural persons who access classified data, and čl. 13 assigns the briefing for »Ograničeno« to information-security advisers or security coordinators. ZKI čl. 44 st. 4 itself sends the handling of classified and NEKLASIFICIRANO data to the information-security regulations, and ZTP čl. 28 st. 2 already requires yearly briefing of certificate holders, so the bylaw creates no new duty. The Uredba is still in force: the Zakon o kibernetičkoj sigurnosti (NN 14/24) čl. 115 repealed only ZIS čl. 17 st. 2 podst. 4 and čl. 21. The reviewer did not check the uredba.",
+  "one_line": "The yearly security briefing and signed statement this rule requires already exist in a 2008 government regulation, which the rule copies word for word, so it adds no new duty."
+ },
+ {
+  "key": "G225-01",
+  "bylaw": "2026/88/1104",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 7",
+  "bylaw_quote": "podatak označen tom oznakom koristi samo u službene svrhe i može biti dostupan isključivo onim fizičkim osobama, tijelima i pravnim osobama koje imaju potrebu korištenja takvog podatka u službene svrhe i radi obavljanja poslova iz njihovog djelokruga",
+  "law_provision": "Uredba o mjerama informacijske sigurnosti čl. 7 st. 3 (2008/46/1547); ZTP čl. 2 and čl. 23 (2007/79/2483); ZKI čl. 44 st. 2 (2025/89/1232)",
+  "law_quote": "Podatak koji je označen oznakom »Neklasificirano« koristi se samo u službene svrhe i može biti dostupan isključivo onim fizičkim osobama, tijelima i pravnim osobama koje imaju potrebu korištenja takvog podatka u službene svrhe i radi obavljanja poslova iz njihova djelokruga.",
+  "reason": "The 'official use only, need to know' restriction in čl. 7, including the word 'isključivo', is copied from čl. 7 of the Uredba o mjerama informacijske sigurnosti (NN 46/08). That article attaches the same restriction to all data marked »Neklasificirano«, in line with ZTP čl. 2 (unclassified data 'koji se koristi u službene svrhe') and čl. 23 st. 1. An alternative internal label therefore carries no stricter regime than the NEKLASIFICIRANO marking and creates no new closed category of data. The right to information is unaffected: ZTP čl. 23 st. 2 and ZKI čl. 44 st. 2 (proportionality and public-interest test under the access-to-information law) apply to the data whatever its label, and bylaw čl. 5 st. 2 subjects access to the data-secrecy regulations.",
+  "one_line": "The rule lets companies use their own label for unclassified data, but only with the same 'official use, need to know' limits that a government regulation already attaches to such data, so people's right to request the information is unchanged."
+ },
+ {
+  "key": "G225-03",
+  "bylaw": "2026/88/1105",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 10 st. 1 (with čl. 8 st. 1, čl. 9 st. 2)",
+  "bylaw_quote": "Polazniku osposobljavanja koji položi stručni ispit, Koordinativno tijelo izdaje Potvrdu o osposobljenosti za obavljanje poslova sigurnosnog koordinatora za kritičnu infrastrukturu",
+  "law_provision": "Zakon o kritičnoj infrastrukturi čl. 40 st. 3-5 (2025/89/1232)",
+  "law_quote": "Sigurnosnom koordinatoru, nakon završetka osposobljavanja, Koordinativno tijelo izdaje potvrdu koja vrijedi za razdoblje od četiri godine.",
+  "reason": "ZKI čl. 40 st. 3 tells the Koordinativno tijelo to issue the potvrda once the training is completed. Under st. 5 the minister may set only 'program i način provedbe osposobljavanja'. The bylaw puts a separate exam after the training ('Nakon završetka osposobljavanja, polaznik osposobljavanja polaže stručni ispit', čl. 8 st. 1), sets a 75 % pass mark (čl. 9 st. 2) and issues the Potvrda only to those who pass (čl. 10 st. 1). A coordinator who has completed the training but fails the exam therefore cannot get the potvrda that čl. 40 st. 4 obliges him to hold and renew. ZKI mentions no exam, and the bylaw's own renewal route (čl. 12 st. 4) issues the Potvrda after training alone. The defence that assessment is part of a training programme (Prilog 1 lists the exam as the method of assessment) is arguable, but a formal stručni ispit before a commission, required for a certificate that the law grants on completion of training, is a new substantive condition and not a detail of how the training is run.",
+  "one_line": "The law says security coordinators get their certificate once they finish the training, but the rule adds a pass/fail exam and refuses the certificate to anyone who fails, a condition the law does not contain."
+ },
+ {
+  "key": "G225-06",
+  "bylaw": "2026/88/1106",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 6 st. 1",
+  "bylaw_quote": "U postupku utvrđivanja kritičnih subjekata, nadležna tijela dužna su primjenjivati međusektorska mjerila koja donosi Koordinativno tijelo",
+  "law_provision": "Zakon o kritičnoj infrastrukturi čl. 15 st. 2 (2025/89/1232); also čl. 9 st. 2, čl. 15 st. 1, čl. 46, čl. 52 st. 1",
+  "law_quote": "Ministar odlukom utvrđuje međusektorska mjerila za analizu rizika subjekata u svim sektorima koja uključuju:",
+  "reason": "ZKI čl. 15 st. 2 gives the minister the power to adopt the cross-sector criteria by odluka, with a deadline in čl. 52 st. 1. The Koordinativno tijelo only drafts them with the competent bodies (čl. 9 st. 2: 'u suradnji s nadležnim tijelima izrađuje međusektorska mjerila'; čl. 15 st. 1) and determines how they are applied (čl. 46). Bylaw čl. 6 st. 1 calls them criteria that the Koordinativno tijelo adopts, which misstates the competence. The clause is descriptive and confers no power, the Koordinativno tijelo is the ministry headed by the same minister, and a reader finds the adopting act through ZKI čl. 15 st. 2. It is a wrong reference that a reader resolves (low), not a medium conflict.",
+  "one_line": "The rule says the cross-sector risk criteria are adopted by the coordinating body, while the law says the minister adopts them by decision; it is a misdescription that a reader can correct from the law."
+ },
+ {
+  "key": "G225-07",
+  "bylaw": "2026/88/1106",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 23 st. 2",
+  "bylaw_quote": "Nadležna tijela i regulatorne agencije obvezne su kritičnim subjektima iz svoga sektora dostavljati podatke od značaja za izradu analize rizika kritičnih infrastruktura kojima upravljaju, te izdavati smjernice i preporuke u definiranju i primjeni međusektorskih i sektorskih mjerila",
+  "law_provision": "Zakon o kritičnoj infrastrukturi čl. 22 st. 2 (2025/89/1232); also čl. 14 st. 2, čl. 16 st. 1, čl. 38 st. 2, čl. 46",
+  "law_quote": "U izradi procjene rizika kritični subjekt surađuje s nadležnim tijelom, regulatornim tijelom i Koordinativnim tijelom.",
+  "reason": "ZKI builds regulators into the risk-analysis process. The critical entity prepares its risk assessment in cooperation with the competent body, the regulatory body and the Koordinativno tijelo (čl. 22 st. 2; čl. 38 st. 2: 'u suradnji s nadležnim tijelima i regulatornim tijelima izrađuje procjenu rizika'). Competent bodies set the sector criteria together with regulators (čl. 16 st. 1), and under čl. 46 'primjenu sektorskih mjerila kritičnih subjekata u analizi rizika utvrđuju nadležna tijela i regulatorna tijela'. Bylaw čl. 23 st. 2 spells out what that cooperation involves (passing on relevant data, non-binding guidance and recommendations on applying the criteria) as part of the methodology the minister must prescribe under čl. 14 st. 2. It binds only public bodies in roles the law already gives them and limits no right of private persons, so there is no hierarchy defect a court would likely accept.",
+  "one_line": "The rule tells authorities and regulators to share risk data with critical operators and advise them; the law already requires operators to prepare their risk assessments together with those same bodies, so the rule only spells out that cooperation."
+ }
+]
