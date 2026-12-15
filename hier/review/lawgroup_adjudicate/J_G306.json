@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G306-01",
+  "bylaw": "2016/108/2347",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/108/2347",
+   "title": "Pravilnik o delegiranju poslova (i usluga) društva za upravljanje UCITS fondom",
+   "id": "2016/108/2347#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 11.a st. 1. (kako ga je izmijenio čl. 14. Pravilnika 2026/80/963)",
+   "bylaw_quote": "u skladu s Tehničkom uputom za korištenje sustava za dostavu podataka u elektroničkom obliku Hrvatske agencije za nadzor financijskih usluga reports.hanfa.hr i Uputom za popunjavanje web-obrazaca za društva za upravljanje",
+   "law_provision": "Ustav čl. 90. st. 2.; Zakon čl. 69. st. 6.",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "Čl. 11.a st. 1 makes it mandatory ('dužno dostaviti') to deliver the notification and the other documents in the way set by two instruction documents of the Agency (a technical guide for reports.hanfa.hr and a form-filling guide) that are not part of the Pravilnik published in NN. Čl. 69 st. 6 Zakona authorises the Agency to prescribe 'postupak delegiranja' and the contract content in the pravilnik, not to leave binding form requirements to unpublished instructions. The binding content of the delivery duty (format, channel) thus sits in documents outside NN. Searched the law for another authorisation of Agency instructions: none for delegation notices (čl. 69 only).",
+   "defence": "These are technical delivery instructions, čl. 11.a st. 3 allows paper delivery on technical failure, and Ustav čl. 90 st. 2 only requires publication 'na dostupan način' (the Agency publishes them on its site).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G306-02",
+  "bylaw": "2016/108/2347",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/108/2347",
+   "title": "Pravilnik o delegiranju poslova (i usluga) društva za upravljanje UCITS fondom",
+   "id": "2016/108/2347#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1.-2. i čl. 10. st. 2.",
+   "bylaw_quote": "Društvo je dužno internim aktima propisati postupke u vezi s delegiranjem poslova.",
+   "law_provision": "Zakon čl. 69. st. 6. i čl. 70. st. 1. t. e)",
+   "law_quote": "Agencija će pravilnikom detaljnije propisati postupak delegiranja poslova i usluga na treće osobe od strane društva za upravljanje te sadržaj ugovora o delegiranju poslova.",
+   "explanation": "Čl. 69 st. 6 delegates only the procedure of delegation (notification) and the contract content. Čl. 5 (internal acts with nine mandatory topics), čl. 6 (risk system, exit strategy) and čl. 10 st. 2 (annual oversight report on third parties, to be given to the Agency on request) create standing organisational duties that čl. 69 st. 6 does not cover. The law has only the general duties in čl. 70 st. 1 t. e) ('kontinuirano nadzirati') and čl. 73 st. 2 (internal policies); the annual report and its content are new. Searched čl. 69-73, 48-66 organisational requirements for an annual delegation-oversight report: none found.",
+   "defence": "Čl. 73 st. 2 requires internal policies and procedures for careful delegation, and the UCITS implementing Directive 2010/43/EU requires such procedures, so the Pravilnik only elaborates; the annual frequency is a detail of 'continuous' oversight.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G306-03",
+  "bylaw": "2017/3/129",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/3/129",
+   "title": "Pravilnik o izdavanju odobrenja za osnivanje i upravljanje UCITS fondom te promjene prospekta i pravila UCITS fonda",
+   "id": "2017/3/129#1",
+   "category": "eu",
+   "bylaw_provision": "čl. 2. st. 3.",
+   "bylaw_quote": "te isprave iz stavka 2. točke a) i b) ovoga članka moraju biti i ovjerene u skladu sa zakonom i međunarodnim propisima (Apostille",
+   "law_provision": "Uredba (EU) 2016/1191 o promicanju slobodnog kretanja građana pojednostavnjenjem zahtjeva za predočavanje određenih javnih isprava (čl. 4. st. 1.) - citirano po sjećanju, tekst nije provjeren skriptom",
+   "law_quote": "",
+   "explanation": "Čl. 2 st. 3 requires an apostille for foreign documents: the register extract and the authorisation of the home competent authority of an EU management company (st. 2 a, b) and the authorisations/register extracts of depositary branches of credit institutions from other Member States (st. 1 d, e). Regulation (EU) 2016/1191, applicable since 16 Feb 2019, exempts public documents of Member States (including those on the legal status and representation of a company) from legalisation and apostille. The Pravilnik was never aligned, so for Member-State register extracts the apostille duty (cost, delay) conflicts with a directly applicable regulation; the exemption of regulator authorisations is less clear because the Regulation's list of document types is closed. The EU text could not be quoted from the local cache (EUR-Lex SPARQL cache holds metadata only); what would settle it is the wording of čl. 2 st. 1 and čl. 4 st. 1 of the Regulation.",
+   "defence": "The Regulation covers only the listed document types and the register extract may be argued to fall under 'pravni status'; the Agency can accept documents without apostille in practice, and translation requirements remain permitted.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G306-06",
+  "bylaw": "2017/47/1117",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/47/1117",
+   "title": "Pravilnik o statusnim promjenama društva za upravljanje UCITS fondovima",
+   "id": "2017/47/1117#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "Nakon provođenja statusne promjene, društvo preuzimatelj, odnosno novo društvo ili društvo za upravljanje, dužno je Agenciji dostaviti rješenje o upisu statusne promjene u sudski registar.",
+   "law_provision": "Zakon čl. 33. st. 6.",
+   "law_quote": "Sadržaj zahtjeva za izdavanje odobrenja Agencije za statusne promjene društva za upravljanje, potrebnu dokumentaciju koja se prilaže zahtjevima, kao i sadržaj te dokumentacije Agencija propisuje pravilnikom.",
+   "explanation": "Čl. 33 st. 6 authorises the Pravilnik to prescribe the content of the request for approval and the documents attached to it. Čl. 8 creates a duty that arises after the status change has been carried out and has nothing to do with a request or its attachments. The law has no duty to deliver the court registration decision (searched the law for 'sudski registar'/'upis': čl. 32 only requires approval before the entry, and čl. 23 st. 8 concerns the licence). The duty is therefore not covered by the delegation.",
+   "defence": "The Agency needs the entry to supervise the successor company, and the duty is trivial (one document); it could be read as completion of the approval procedure ('postupak'), and general supervisory powers cover information requests.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G306-08",
+  "bylaw": "2022/132/1993",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/132/1993",
+   "title": "Pravilnik o regulatornom kapitalu društva za upravljanje UCITS fondovima",
+   "id": "2022/132/1993#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13. st. 3.",
+   "bylaw_quote": "Revidirani izvještaj o izračunu regulatornog kapitala društvo za upravljanje dužno je objaviti na svojim mrežnim stranicama u roku iz stavka 1. ovoga članka.",
+   "law_provision": "Zakon čl. 22. st. 2. i čl. 68. st. 4.",
+   "law_quote": "Agencija će pravilnikom propisati vrste i sadržaj izvještaja o izračunu regulatornog kapitala te način i rokove njihove dostave.",
+   "explanation": "The Pravilnik rests on čl. 19 st. 2, 20 st. 4, 22 st. 2 and 68 st. 4. Čl. 22 st. 2 covers the kinds and content of the capital reports and the manner and deadlines of 'dostave' (delivery to the Agency); čl. 68 st. 4 covers the scope and content of the audit. None authorises a duty to publish the audited capital report on the company's website. The law mentions publication duties for other documents (prospectus, rules, notices), but not this report; searched the law for 'objav' in connection with regulatorni kapital and the Pravilnik's other bases: nothing found. A new public-disclosure duty without a legal basis (disclosure of financial data limits entrepreneurial confidentiality, Ustav čl. 49).",
+   "defence": "Publication serves investor transparency and could be seen as part of 'način' of dostave of the report; the audited annual accounts are public anyway.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G306-09",
+  "bylaw": "2022/132/1993",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/132/1993",
+   "title": "Pravilnik o regulatornom kapitalu društva za upravljanje UCITS fondovima",
+   "id": "2022/132/1993#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. st. 2.-4.",
+   "bylaw_quote": "Društvo za upravljanje dužno je obavijestiti Hanfi o svim dodatnim uplatama dioničara u regulatorni kapital društva za upravljanje.",
+   "law_provision": "Zakon čl. 22. st. 2.",
+   "law_quote": "Agencija će pravilnikom propisati vrste i sadržaj izvještaja o izračunu regulatornog kapitala te način i rokove njihove dostave.",
+   "explanation": "Čl. 11 st. 2-4 impose event-driven notification duties (every additional shareholder payment, every inclusion of a financial instrument in capital, with evidence) within 8 days. Čl. 22 st. 2 delegates 'izvještaji o izračunu regulatornog kapitala' and their delivery, i.e. periodic reports; ad hoc notifications with a separate 8-day deadline are not such reports. The failure to meet 'rokovi' of reports is a misdemeanour in the law (listed point on 'rokovi dostave'), which makes the extension of deadlines by the Pravilnik more serious. Searched čl. 19-22 and the supervisory chapter for a basis for such notifications: none.",
+   "defence": "The notifications are necessary for the Agency to verify the quality of capital items (čl. 19 st. 2 'obilježja stavki') and can be read as part of the report procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G306-10",
+  "bylaw": "2022/132/1993",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/132/1993",
+   "title": "Pravilnik o regulatornom kapitalu društva za upravljanje UCITS fondovima",
+   "id": "2022/132/1993#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 14. st. 1.-2.",
+   "bylaw_quote": "dostaviti na način i u skladu s tehničkom uputom Hanfe",
+   "law_provision": "Ustav čl. 90. st. 2.; Zakon čl. 22. st. 2.",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "The mandatory manner of delivering the capital report, the audited report and the notifications is left to a 'tehnička uputa Hanfe', an Agency document outside the NN text. Čl. 22 st. 2 authorises the pravilnik itself to prescribe 'način i rokove' of delivery. The two Prilozi are published as part of the Pravilnik, but the Uputa is not.",
+   "defence": "A technical guide on formats is a normal implementation instrument and is publicly available on the Agency's website; čl. 14 st. 1 itself fixes electronic form.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
