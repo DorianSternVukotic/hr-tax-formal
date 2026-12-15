@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G324-00",
+  "bylaw": "2020/22/550",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 3 st. 2",
+  "bylaw_quote": "Osoba nestala u Domovinskom ratu upisuje se u Evidenciju nestalih temeljem prijave člana obitelji, druge osobe ili po službenoj dužnosti, ako su ispunjeni uvjeti propisani Zakonom.",
+  "law_provision": "Zakon o osobama nestalim u Domovinskom ratu čl. 11, with čl. 8 st. 1-2 (2019/70/1444; not changed by 2026/128/1517)",
+  "law_quote": "Ako su ispunjeni uvjeti za pokretanje postupka traženja osobe nestale u Domovinskom ratu sukladno ovom Zakonu, Ministarstvo će osobu nestalu u Domovinskom ratu upisati u Evidenciju osoba nestalih u Domovinskom ratu sukladno ovom Zakonu.",
+  "reason": "The bylaw makes entry expressly subject to 'ako su ispunjeni uvjeti propisani Zakonom', and law čl. 11 itself ties entry to the conditions for opening a search under the Law, which include čl. 8 st. 1 (a third person may report only where the missing person has no living family). Čl. 3 st. 2 is a short summary that points back to the law, not a separate route of entry; read with its own proviso it lets no one trigger entry contrary to čl. 8. Besides, čl. 8 st. 2 lets the Ministry open a search ex officio on reliable data, so information from a third person can lawfully lead to entry anyway. No conflict.",
+  "one_line": "The rulebook's short list of who can report a missing person points back to the law's conditions, so it does not let outsiders report in place of the family."
+ },
+ {
+  "key": "G324-01",
+  "bylaw": "2020/22/550",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "internal",
+  "bylaw_provision": "čl. 8 st. 1 i čl. 9",
+  "bylaw_quote": "Podaci iz članka 4. i članka 5. točke i) ovoga Pravilnika nisu javno dostupni.",
+  "law_provision": "Zakon o osobama nestalim u Domovinskom ratu čl. 35 st. 1 with čl. 37 (2019/70/1444; not changed by 2026/128/1517)",
+  "law_quote": "Podaci iz Evidencije osoba nestalih u Domovinskom ratu nisu javno dostupni, osim dijela podataka određenih Pravilnikom iz članka 37. ovoga Zakona, a sukladno propisima o zaštiti osobnih podataka.",
+  "reason": "Law čl. 35 st. 1 expressly leaves to the čl. 37 Pravilnik which part of the Evidencija is public; keeping the dosje and veteran status closed while the core search data (čl. 5 a-h, j) are public is a choice within that delegation, and the law's proviso on data protection rules still applies to it. Čl. 9 is not a contradiction: it governs the active transfer of the core data to international organisations under cooperation instruments (as in law čl. 49 and čl. 51 st. 1, cooperation in collecting data for the Evidencija), a different act from public access. At most čl. 9 is partly redundant, which a reader resolves and which would be low severity; no hierarchy defect.",
+  "one_line": "The law lets the rulebook decide which missing-person data are public, and the rulebook's separate rule on sharing data with international organisations does not contradict that."
+ },
+ {
+  "key": "G324-03",
+  "bylaw": "2020/22/551",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 3 st. 2 (with čl. 5 t. a-b)",
+  "bylaw_quote": "Posmrtni ostaci upisuju se u Evidenciju nakon pronalaska posmrtnih ostataka, a temeljem zapisnika nadležnih pravosudnih tijela o ekshumaciji.",
+  "law_provision": "Zakon o osobama nestalim u Domovinskom ratu čl. 18 st. 3, with čl. 38 st. 1 and čl. 23 st. 3 (2019/70/1444; not changed by 2026/128/1517)",
+  "law_quote": "kad ne postoji sumnja da je smrt prouzročena kaznenim djelom ili je očito da smrt nije prouzročena kaznenim djelom ili u vezi s počinjenjem kaznenog djela ili je kazneni postupak okončan pravomoćnom sudskom presudom, provode se na temelju zahtjeva Ministarstva sukladno ovom Zakonu.",
+  "reason": "Law čl. 38 st. 1 requires one official Evidencija of all exhumed, identified and unidentified remains from individual, mass and sanitation graves, and čl. 18 st. 3 (also čl. 20 st. 2, 25 st. 5) has exhumations without suspicion of a crime carried out on the Ministry's request, with no judicial body; čl. 23 st. 3 confirms judicial bodies take part only in the criminal route (čl. 18 st. 2, čl. 20 st. 1). The bylaw makes a 'zapisnik nadležnih pravosudnih tijela o ekshumaciji' the basis of entry and has no other, so remains exhumed by the Ministry outside criminal proceedings cannot be entered while unidentified; only after identification does 2020/22/550 čl. 7 st. 2 give a route. The reviewer's point on remains taken over from abroad (čl. 22) fails, since čl. 4 t. 7-9 define the graves as places in Croatia. Medium: it changes what the register required by law contains and so what uvjerenja can be issued from it (law čl. 40 st. 1 a, bylaw čl. 8).",
+  "one_line": "The rulebook lets remains into the official register only on a court's exhumation record, but the law also allows exhumations by the Ministry with no court involved, so those remains cannot be registered while they are unidentified."
+ },
+ {
+  "key": "G324-05",
+  "bylaw": "2020/53/1068",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 t. b)",
+  "bylaw_quote": "Državni službenici i dužnosnici u Republici Hrvatskoj te zaposlenici u pravnim osobama s javnim ovlastima u Republici Hrvatskoj, za vrijeme i nakon prestanka službe, koji dostave informacije i dokumentaciju do koje su došli u vezi obavljanja svojih zadaća.",
+  "law_provision": "Zakon o osobama nestalim u Domovinskom ratu čl. 15 st. 2, with st. 1 and čl. 53 st. 3 (2019/70/1444; not changed by 2026/128/1517)",
+  "law_quote": "Za dostavljanje informacija i dokumentacije iz stavka 1. ovoga članka koje dovedu do rješavanja slučajeva osoba iz članka 4. točaka 1. i 2. ovoga Zakona, fizička osoba nagrađuje se prema pravilniku koji donosi ministar hrvatskih branitelja.",
+  "reason": "Čl. 15 st. 2 says in mandatory terms that a natural person whose information leads to solving a case 'nagrađuje se' and refers to the pravilnik only for how; it sets no exclusions, and it rewards information whose supply is itself a sanctioned duty (st. 1, čl. 53 st. 3), so being under a duty is not the law's test. T. a) and the in-service part of t. b) can be defended (exchange between bodies is the bodies' duty under čl. 14 st. 2, not a natural person's delivery; dužnosnici may not take extra pay for their duties, ZSSI 2021/143/2435 čl. 7 d), but nothing in this law, in ZDS 2023/155/2358 (čl. 24 bans only gifts for a favourable decision) or in ZSSI bars former civil servants, officials or employees of public-authority bodies from a statutory reward after their service ends. The bylaw itself calls it 'Pravo na nagradu' and removes it for that whole class without time limit: a right limited without legal basis, high.",
+  "one_line": "The law promises a reward to any person whose tip leads to finding a missing person, but the rulebook permanently bars former civil servants and public employees from it if they learned the information at work."
+ },
+ {
+  "key": "G324-06",
+  "bylaw": "2020/53/1068",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 10, čl. 11 st. 1 i čl. 12",
+  "bylaw_quote": "Odluku o dodjeli nagrade donosi ministar hrvatskih branitelja (u daljnjem tekstu: ministar) uz prethodno mišljenje Povjerenstva za nagrađivanje za dostavljene informacije i dokumentaciju o osobama nestalim u Domovinskom ratu",
+  "law_provision": "Zakon o osobama nestalim u Domovinskom ratu čl. 15 st. 2 and čl. 14 st. 1-2 (2019/70/1444); Zakon o sustavu državne uprave čl. 8 st. 1 (2019/66/1290)",
+  "law_quote": "Sva tijela, organizacije, ustanove i druge pravne osobe iz stavka 1. ovoga članka obvezni su pružiti sve raspoložive informacije i dokumentaciju te svu potrebnu pomoć za rješavanje slučajeva osoba nestalih u Domovinskom ratu",
+  "reason": "Čl. 15 st. 2 leaves the whole rewarding procedure to the minister's pravilnik; a body that gives a prior opinion before the minister decides (čl. 10 'uz prethodno mišljenje': required but not binding) is a procedural arrangement inside that delegation and creates no right or duty for anyone outside the administration. Its members come from exactly the bodies listed in law čl. 14 st. 1 (unutarnji poslovi, pravosuđe, SOA, VOA), which čl. 14 st. 2 obliges to give 'svu potrebnu pomoć' for solving cases, and ZSDU čl. 8 st. 1 obliges state administration bodies to cooperate. ZSDU 2019/66/1290 has no express general power for ministers to set up expert bodies (checked), but an advisory body inside a delegated procedure does not need one; the Government's Povjerenstvo in law čl. 41-45 is a different body.",
+  "one_line": "Using an advisory panel of officials from the police, justice ministry and intelligence agencies to assess tips before the minister decides on a reward is a procedural choice the law allows."
+ }
+]
