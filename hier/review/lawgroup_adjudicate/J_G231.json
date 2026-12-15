@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G231-02",
+  "bylaw": "2017/39/847",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/39/847",
+   "id": "2017/39/847#1",
+   "title": "Pravilnik o postupanju s privremeno oduzetim predmetima: free allocation, destruction and open-ended sale of seized goods",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2-5 i čl. 13 st. 3",
+   "bylaw_quote": "mogu se besplatno dodijeliti prije provedbe postupka prodaje neposrednom pogodbom tijelima državne vlasti, jedinicama lokalne i područne (regionalne) samouprave, te javnim ustanovama.",
+   "law_provision": "Zakon o kaznenom postupku, čl. 189 st. 1 (NN 152/08), applied in misdemeanour proceedings by Prekršajni zakon (Pretraga, privremeno oduzimanje predmeta - upućuje na ZKP); Zakon o Poreznoj upravi, čl. 13 st. 9 (NN 115/16)",
+   "law_quote": "Ako je predmet podložan kvaru ili je njegovo čuvanje vezano sa znatnim troškovima, može se i ranije prodati, a ranijem vlasniku predat će se novac dobiven prodajom.",
+   "explanation": "ZPU cl. 13 st. 9 only authorises the minister to regulate 'postupanje' with temporarily seized items; it does not mention sale, gift or destruction. The only legal basis for early disposal (ZKP cl. 189 st. 1, which the Prekršajni zakon cl. 174 makes applicable) allows an early sale of an item that is perishable or costly to keep, and obliges the authority to hand the proceeds to the owner. Cl. 6 of the Pravilnik widens the trigger ('znatnog gubitka vrijednosti', 'drugi osobito opravdani razlozi' in st. 3), lets the goods be given free to state bodies, local units and public institutions before any sale (st. 4), and orders destruction at the PU's cost if a sale or gift fails (st. 5); a committee appointed by the head of the unit decides (st. 7). Cl. 13 st. 3 returns money to the owner only where the goods were sold under cl. 6 st. 2, so after a gift or destruction the owner, whose goods may never be forfeited, gets nothing. This disposes of private property before any final decision by a bylaw, without a legal basis (Ustav cl. 48, cl. 16). I searched the whole ZPU, the Prekršajni zakon and the ZKP for sale/gift/destruction of temporarily seized goods and found only ZKP cl. 189.",
+   "defence": "ZPU cl. 13 st. 9 'postupanje' is wide, cl. 6 st. 2 is close to ZKP cl. 189 st. 1 (perishable goods), and gifts/destruction of perishable goods are a practical way of avoiding loss; cl. 6 st. 1 forbids disposal before a final decision as a rule.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G231-04",
+  "bylaw": "2025/102/1415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/102/1415",
+   "id": "2025/102/1415#1",
+   "title": "Pravilnik o službenoj iskaznici i znački: no card or badge while a disciplinary or criminal proceeding is pending",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 1; čl. 10 st. 7; čl. 12 st. 3",
+   "bylaw_quote": "pod uvjetom da se protiv njega ne vodi postupak zbog povrede službene dužnosti ili kazneni postupak",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 4 st. 1 i čl. 11 st. 1 (NN 30/23); Zakon o Poreznoj upravi, čl. 13 st. 7-8 (NN 115/16)",
+   "law_quote": "Službena iskaznica izdaje se zaposlenicima državnih tijela.",
+   "explanation": "ZSI cl. 4 st. 1 gives every employee of a state body an official card, cl. 7 st. 1 starts the issuing procedure on taking up work, and cl. 11 st. 1 lists the grounds for invalidation exhaustively (loss, abuse, end of service, damage, change of powers or data). The Pravilnik makes the right to a card/badge conditional on no pending disciplinary or criminal proceeding (cl. 7 st. 1), and lets the card be taken away during an 'istražni postupak' or 'zbog drugih opravdanih razloga' (cl. 10 st. 7, cl. 12 st. 3 for the badge). These are new conditions and a new ground of withdrawal that neither ZSI nor ZPU cl. 13 st. 8 ('sadržaj i oblik') authorises. Because the card or badge is what proves an officer's authority (ZPU cl. 13 st. 7), the rule in effect bars an officer from official duties on the strength of a mere pending proceeding, which also clashes with the presumption of innocence (Ustav cl. 28) and with the statutory regime of udaljenje iz službe (ZPU cl. 19 st. 8 for data misuse; Zakon o državnim službenicima). I searched ZPU and ZSI for any condition of this kind and found none.",
+   "defence": "Withdrawal is temporary and tied to proceedings that can already justify udaljenje iz službe; ZSI cl. 5 st. 4 and cl. 7 st. 3 of the Pravilnik say the card may be used only within given powers, and cl. 1 of the Pravilnik is framed as 'uvjeti za dobivanje'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G231-05",
+  "bylaw": "2025/102/1415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/102/1415",
+   "id": "2025/102/1415#2",
+   "title": "Pravilnik o službenoj iskaznici i znački: records and 10-year retention contradict the statutory deletion rule",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 8; čl. 9 st. 3, 5-6",
+   "bylaw_quote": "dužna je dokumentaciju o poništenju iskaznice te evidenciju istog čuvati deset godina nakon njezina isteka.",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 11 st. 5 i čl. 7 st. 3 (NN 30/23)",
+   "law_quote": "Registracijski ured dužan je poništenu službenu iskaznicu brisati iz evidencije izdanih službenih iskaznica.",
+   "explanation": "ZSI cl. 11 st. 5 orders the registration office to delete an invalidated card from the register, and cl. 7 st. 3 assigns the content and running of the register to a Naputak of the digital-society authority (issued as NN 23/2024), not to the finance minister. The Pravilnik instead prescribes the content of the card and badge registers (OIB, photo, signature, workplace; cl. 9 st. 5-6) and requires ten-year retention of the invalidation file and of the register after expiry (cl. 9 st. 3, cl. 10 st. 8). This keeps personal data (OIB, photo) that the statute says is to be removed, on no legal basis other than ZPU cl. 13 st. 8 (content and form of the card), which does not reach registers or retention periods (Ustav cl. 37).",
+   "defence": "The retention may be read as keeping the invalidation file (not the register entry) for audit purposes, and ZSI cl. 7 st. 2 requires the office to keep a register.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G231-06",
+  "bylaw": "2025/102/1415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/102/1415",
+   "id": "2025/102/1415#3",
+   "title": "Pravilnik o službenoj iskaznici i znački: abuse invalidates the card only after a final decision",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 1 t. 2",
+   "bylaw_quote": "ako korisnik službene iskaznice zlouporabi službenu iskaznicu, što se utvrđuje po okončanju postupka zbog teške povrede službene dužnosti i/ili sudskog postupka pravomoćnom odlukom ili presudom",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 11 st. 1 t. 2 (NN 30/23)",
+   "law_quote": "ako korisnik službene iskaznice zlouporabi službenu iskaznicu",
+   "explanation": "ZSI cl. 11 st. 1 t. 2 obliges the registration office to invalidate the card 'bez odgode' when the holder abuses it (abuse defined in cl. 9 ZSI: private use presented as official, or acting in a capacity one is not authorised for). The Pravilnik adds a condition that abuse is established only at the end of disciplinary or court proceedings by a final decision, so an abused card stays valid for years. That is a different condition from the statute's and is not within 'sadržaj i oblik' in ZPU cl. 13 st. 8. Cl. 10 st. 7 (withdrawal in 'istražni postupak') partly mitigates but is itself outside the ZSI grounds (see the other finding).",
+   "defence": "The Pravilnik may be read as protecting the holder against arbitrary findings of abuse, and cl. 10 st. 7 allows temporary withdrawal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G231-07",
+  "bylaw": "2025/102/1415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/102/1415",
+   "id": "2025/102/1415#4",
+   "title": "Pravilnik o službenoj iskaznici i znački: duties and conditions beyond 'sadržaj i oblik' (NN publication, 8-day surrender)",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 2; čl. 12 st. 1",
+   "bylaw_quote": "Nova značka izdat će se nakon što se izgubljenu ili na drugi način nestalu značku oglasi nevažećom u »Narodnim novinama«.",
+   "law_provision": "Zakon o Poreznoj upravi, čl. 13 st. 8 (NN 115/16, 152/24); čl. 24",
+   "law_quote": "Ministar financija pravilnikom propisuje sadržaj i oblik službene iskaznice i značke.",
+   "explanation": "ZPU cl. 13 st. 8 authorises only the 'sadržaj i oblik' of the card and badge. The Pravilnik makes a replacement badge depend on a declaration of invalidity in Narodne novine (cl. 11 st. 2), and imposes on an officer a duty to hand in the badge 'odmah, a najkasnije u roku osam dana' on termination or reassignment (cl. 12 st. 1). ZPU cl. 24 deals only with an officer removed from service ('oduzima se'); ZSI has no such conditions. These are duties and conditions with consequences for officers (a badge is needed to work in the field; non-handing in is a breach of duty) set without a statutory basis. Low impact individually; recorded because they impose duties/deadlines rather than describe content or form.",
+   "defence": "Internal employment duties of civil servants may be set by the employer under the general state-service rules, and the NN publication protects against misuse of a lost badge.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G231-03",
+  "bylaw": "2017/78/1924",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2017/78/1924",
+   "id": "2017/78/1924#0",
+   "title": "Uredba o nazivima radnih mjesta i koeficijentima složenosti poslova ... za službenike Porezne uprave",
+   "category": "none",
+   "bylaw_provision": "cijela uredba",
+   "bylaw_quote": "Na temelju članka 19. stavka 6. Zakona o Poreznoj upravi",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, NN 155/23 (ELI 2023/155/2359), čl. 52 st. 1 t. 4",
+   "law_quote": "članak 19. stavak 6. Zakona o Poreznoj upravi (»Narodne novine«, br. 115/16. i 98/19.) i propis donesen na temelju toga Zakona",
+   "explanation": "Repealed by 2023/155/2359 (Zakon o plaćama u državnoj službi i javnim službama), čl. 52 st. 1 t. 4: from 1 March 2024 the Uredba (NN 78/17) and its basis, ZPU cl. 19 st. 6, cease to apply. It was replaced by the Uredba o nazivima radnih mjesta, uvjetima za raspored i koeficijentima za obračun plaće u državnoj službi (2024/22/353). Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
