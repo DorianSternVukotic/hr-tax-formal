@@ -628,3 +628,25 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Not cached: HAPU wind-up decision text (2000/54/1204), Ispravak 2023/88/1384, Government guarantee and travel
   decisions. Not checked: EU texts (Dir. 2020/2184, 2014/87, 2013/59, 2011/85, 2022/362, Reg. 1143/2014), IGDF/ADI
   standards.
+
+## Round 33 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G274-G285 (12 batches): služba u Oružanim snagama, carinska služba, obrana, tržište nafte,
+  vode, šumski reprodukcijski materijal, zaštita sorti, zaštita okoliša, zračni promet, životno partnerstvo,
+  udomiteljstvo, rad. Round 34 (G286-G297) is in adjudication, round 35 (G298-G309) in review.
+- Results: 105 rows adjudicated: 60 confirmed (38 high, 18 medium, 1 low; plus 2 repealed and 1 lapsed act),
+  42 rejected, 3 unsure (G285-04 diagnosis code on the sick note depends on Ispravak 2015/39/817, not cached;
+  G281 and G278 each depend on a consent or plan not visible in NN). G283 (životno partnerstvo): all 5 rejected.
+- Report: law-group final 1449 (751 high / 642 medium / 56 low); 833 of 1433 new bylaws in force have a confirmed
+  defect (508 a high one).
+- Strongest: military police may detain a soldier up to 24 h for any breach of order, obtain operators' traffic
+  and location data on an internal request, use firearms against an attack on property with no threat to life,
+  and keep personal data at least 30 years (G276-12/13/15/09); specialists in training paid 85% and medals revoked
+  without a statutory basis (G274); deletion from the forest seed register refused for 12 months and certificate
+  fees set by the institute's own price list (G279-06/13); every occupational-medicine specialist, private doctors
+  included, must sit on the HZJZ commission and the e-record of employment requested only online (G285-09/06);
+  two aviation bylaws adopted without the consent of the construction or health minister (G282-09/00).
+- Cost: 5.4M subagent tokens (G274-G285).
+- Notes: our consolidated Zakon o radu misses USUD 2023/64/1077 (čl. 192 st. 4-6) and 2022/151/2343 čl. 52;
+  the customs-laboratory tariff under EU customs law (ZPCZEU čl. 22) is left for a separate review (G275).
+- Not cached: Ispravak 2015/39/817, Plan 2023/84/1335. Not checked: EU texts (Dir. 1999/105, Reg. 996/2010, EU
+  flight-time rules).
