@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G197-00",
+  "bylaw": "2019/116/2318",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/116/2318",
+   "title": "Concession-fee uredba sets minimum rates of the fee (1 kn/m2, 0.5 kn/m2, 5% and 2.5% of ticket revenue) although the law delegates only the method and conditions of calculation",
+   "id": "2019/116/2318#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2, čl. 6 st. 1 i 4",
+   "bylaw_quote": "u iznosu od najmanje 1 kn/m² ... Varijabilni dio naknade određuje se u minimalnom iznosu od 5% ostvarenog godišnjeg prihoda od prodaje karata za vožnju žičarom.",
+   "law_provision": "Zakon o žičarama, čl. 20 st. 17 (NN 96/18, 2018/96/1852); Zakon o koncesijama, čl. 35 st. 4 (NN 69/17, 2017/69/1603)",
+   "law_quote": "Način i uvjeti obračuna naknade za koncesiju određuju se uredbom koju donosi Vlada Republike Hrvatske. ... Ako je posebnim zakonom određena najniža naknada za koncesiju koju je koncesionar dužan plaćati",
+   "explanation": "The Zakon o žičarama (čl. 20 st. 17) authorises the Government to regulate only 'način i uvjeti obračuna' of the concession fee; the Zakon o žičarama itself sets no rate, floor or base for the fee (searched all articles of the law for naknada/stalni/varijabilni/postotak: only čl. 20 st. 6, 8, 10, 12 on who receives the fee). The Uredba nevertheless fixes the substance of the levy: a fixed part of at least 1 kn/m2 (0.5 kn/m2 beyond 1,500 m) and a variable part of at least 5% of ticket revenue (2.5% in the reduced case). The Zakon o koncesijama (čl. 57 st. 1) calls the fee a 'javno davanje' and, where a minimum fee is prescribed, speaks of a minimum 'određena posebnim zakonom' (čl. 35 st. 4, čl. 39 st. 4), i.e. a law, not a Government decree; the rates of a public levy are an essential element that Ustav čl. 51 and the Ustav's allocation of norm-making (uredbe only 'za izvršenje zakona', čl. 113) leave to the law. Rates and floors that bind both the State and local-unit grantors (čl. 20 st. 7, 9 of the Zakon) and raise the concessionaire's burden were thus set without a statutory basis. (Ustav čl. 51 not quoted: it is not in ustav_excerpt.txt and could not be checked by script.)",
+   "defence": "'Način i uvjeti obračuna naknade' can be read to include the parameters of the calculation, and Zakon o koncesijama čl. 57 st. 3 lets the amount be set per concession from the study; the Uredba only sets floors and leaves the actual amount to the odluka o davanju koncesije. The Zakon o žičarama is itself the 'poseban zakon' and its delegation is the statutory basis for minimum rates.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G197-01",
+  "bylaw": "2019/116/2318",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/116/2318",
+   "title": "Uredba imposes a duty on the concessionaire to notify status changes and insolvency proceedings within 15 days, outside the delegated subject (calculation of the fee)",
+   "id": "2019/116/2318#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 i čl. 9",
+   "bylaw_quote": "Koncesionar je obvezan o svim statusnim promjenama, pokretanju postupaka (stečaj, likvidacija i slično) ili bilo kojim drugim okolnostima koje bi mogle dovesti do prestanka koncesionara obavijestiti davatelja koncesije u roku od 15 dana od dana nastanka tih okolnosti.",
+   "law_provision": "Zakon o žičarama, čl. 20 st. 17 (NN 96/18, 2018/96/1852)",
+   "law_quote": "Način i uvjeti obračuna naknade za koncesiju određuju se uredbom koju donosi Vlada Republike Hrvatske.",
+   "explanation": "The only authorisation is the calculation of the concession fee. Čl. 9 of the Uredba creates a free-standing duty (with a deadline) to report corporate changes, insolvency and any circumstance that could end the concessionaire; it has nothing to do with calculating the fee, although čl. 1 of the Uredba claims to regulate 'obveze davatelja koncesije i koncesionara'. I searched the Zakon o žičarama and the Zakon o koncesijama (2017/69/1603 and 2020/107/2006) for 'statusn', 'stečaj', 'obavijest' and found no such duty of the concessionaire (the Zakon o koncesijama mentions insolvency only as an exclusion ground for tenderers, čl. 25). A duty imposed on a private party without a statutory basis is high under the brief's scale.",
+   "defence": "Čl. 20 st. 15 of the Zakon o žičarama applies the concession law for everything not regulated, and the grantor can monitor the concessionaire under Zakon o koncesijama čl. 82; the reporting duty is an ancillary term that could equally be written into the concession contract, and an Uredba for the execution of the law may fill such gaps. It carries no sanction of its own.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G197-03",
+  "bylaw": "2019/46/913",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/46/913",
+   "title": "Pravilnik gives the inspector a power to revise the intervals of the 'special controls', a power the law does not give",
+   "id": "2019/46/913#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 t. b), c), d)",
+   "bylaw_quote": "iako inspektor može revidirati ovo razdoblje, ovisno o strukturnom stanju građevinskih radova u cjelini ili pojedinih komponenti",
+   "law_provision": "Zakon o žičarama, čl. 19 st. 7 i čl. 27 st. 1 t. 8 (NN 96/18, 2018/96/1852)",
+   "law_quote": "Način obavljanja stručno-tehničkog pregleda iz stavka 1. ovoga članka te izgled i sadržaj zapisnika iz stavka 3. ovoga članka propisuju se pravilnikom koji donosi ministar. ... narediti uklanjanje nepravilnosti i nedostataka koji ometaju siguran rad žičare i odrediti privremene mjere koje treba poduzeti",
+   "explanation": "Čl. 19 st. 7 authorises the minister to regulate how the STP is carried out and the form and content of the record. Čl. 10 of the Pravilnik sets fixed intervals (5, 10 years) for the special controls and then lets 'inspektor' revise them, with no criteria, form of decision or procedure. The inspector's powers are closed in čl. 27 st. 1 of the law (prohibit, limit, order removal of irregularities, interim measures) and none is a power to alter statutory-technical inspection intervals; a longer or shorter interval imposes a cost or lifts a duty for the upravitelj by an act the law does not know. Čl. 3 st. 4 of the Pravilnik similarly makes partial STP depend on 'zahtjev ... inspektora', which fits čl. 27 st. 1 t. 8 better.",
+   "defence": "The inspector can achieve the same through a rješenje under čl. 27 st. 1 t. 7-8 and čl. 29 st. 5 (ordering measures against danger), so the clause only restates an existing power; the word 'revidirati' may be read as 'order by rješenje'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G197-04",
+  "bylaw": "2019/46/913",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/46/913",
+   "title": "Pravilnik requires the upravitelj to hold a geodetic survey repeated every five years or after an earthquake, and building documents, as conditions of the STP",
+   "id": "2019/46/913#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 t. b) i d), čl. 16",
+   "bylaw_quote": "geodetski snimak nultog stanja, nakon svakih pet godina odnosno nakon potresa",
+   "law_provision": "Zakon o žičarama, čl. 19 st. 4 i 7 (NN 96/18, 2018/96/1852)",
+   "law_quote": "Stručno-tehnički pregled organizira i vodi upravitelj koji snosi i njegove troškove. ... Način obavljanja stručno-tehničkog pregleda iz stavka 1. ovoga članka te izgled i sadržaj zapisnika iz stavka 3. ovoga članka propisuju se pravilnikom koji donosi ministar.",
+   "explanation": "The delegation covers the manner of conducting the STP and the form and content of the record. Čl. 12 turns the list of documents to be shown at the STP into new substantive obligations for the upravitelj at his own cost (čl. 19 st. 4): a geodetic survey of the 'zero state' repeated every five years and after any earthquake, and (with čl. 16) location and building permits and a land-register extract for existing cableways, with a two-year deadline from entry into force. The law requires an uporabna dozvola only for new cableways (čl. 17 t. 1) and says nothing on geodetic surveys. The two-year deadline in čl. 16 (to 2021) has expired, but the duty to present these documents at each annual STP remains.",
+   "defence": "Čl. 19 st. 2 makes the STP check the conditions in the safety report and the technical safety conditions, and an inspector can only do that on documents; listing them is part of the 'način obavljanja'. The geodetic survey is arguably a technical condition for assessing the stability of supports, and the clause says 'dati na uvid', not 'izraditi'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G197-07",
+  "bylaw": "2019/76/1607",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/76/1607",
+   "title": "National design and documentation rules are extended to subsystems and safety components placed on the market for new cableways, beyond the authorisation (cableways in operation, maintenance)",
+   "id": "2019/76/1607#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 2 (s poglavljem II., osobito čl. 10)",
+   "bylaw_quote": "Odredbe poglavlja I. II., IV., V. i prilog I ovoga Pravilnika se primjenjuju na podsustave i sigurnosne komponente stavljene na tržište i ugrađene u nove žičare i u žičare u radu nakon stupanja na snagu ovoga Pravilnika.",
+   "law_provision": "Zakon o žičarama, čl. 12 st. 2 i čl. 11 st. 4 (NN 96/18, 2018/96/1852)",
+   "law_quote": "Tehnički uvjeti za siguran rad žičara u radu iz stavka 1. ovoga članka propisuju se pravilnikom koji donosi ministar. ... Podsustavi i sigurnosne komponente ugrađuju se u žičare samo uz uvjet da omogućuju izgradnju žičara koje su u skladu s Uredbom (EU) 2016/424",
+   "explanation": "The preamble rests the Pravilnik on čl. 12 st. 2 (technical conditions for cableways in operation) and čl. 14 st. 6 (maintenance of subsystems and safety components). Čl. 3 st. 2 applies chapter II (design principles such as čl. 10 'Žičara se mora projektirati i konstruirati ...') and chapter V and Prilog 1 also to subsystems and safety components newly placed on the market and installed in NEW cableways. For new cableways and for components the law refers conformity to Uredba (EU) 2016/424 (čl. 11 st. 1-4, čl. 2), a directly applicable regulation; the law gives no authority for further national technical requirements on them, and the Uredba (EU) 2016/424 (in force, CELEX 32016R0424) harmonises this area, so national design rules for components risk conflicting with it and, as technical regulations, with the notification procedure of Directive 2015/1535 (no notification could be checked in the cache). Only chapter IV (maintenance) is covered by čl. 14 st. 6.",
+   "defence": "Čl. 14 st. 6 authorises rules on maintenance of subsystems and safety components of any cableway, and chapter II is mostly a statement of generic safety principles that Prilog II. of the Regulation requires anyway; the Pravilnik can be read as imposing nothing beyond the Regulation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G197-08",
+  "bylaw": "2019/76/1607",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/76/1607",
+   "title": "Replacement safety components must meet a named national standard (HRN EN 12929), whereas the law treats harmonised standards only as a presumption of conformity",
+   "id": "2019/76/1607#2",
+   "category": "eu",
+   "bylaw_provision": "čl. 261",
+   "bylaw_quote": "Zamjenske sigurnosne komponente uspinjače moraju zadovoljavati uvjete iz HRN EN 12929",
+   "law_provision": "Zakon o žičarama, čl. 11 st. 2 (NN 96/18, 2018/96/1852)",
+   "law_quote": "Za žičare koje su u skladu s usklađenim normama ili njihovim dijelovima, na koje su upućivanja objavljena u Službenom listu Europske unije, smatra se da su u skladu s bitnim zahtjevima",
+   "explanation": "Under the law (and the Regulation it implements) compliance with harmonised standards gives only a presumption of conformity with the essential requirements; the manufacturer may prove conformity otherwise and the component is CE-marked after a conformity assessment. Čl. 261 makes one named HRN EN standard mandatory ('moraju zadovoljavati') for replacement safety components of funiculars, which are safety components in the harmonised field, and the Pravilnik does not say whether HRN EN 12929 is a harmonised standard whose reference is published in the OJ. A mandatory national standard for a safety component is a technical requirement beyond čl. 12 st. 2 / čl. 14 st. 6 and potentially an obstacle to making available compliant components.",
+   "defence": "The article may be read as applying to the maintenance duty of the upravitelj (what to buy as spare parts), not to market access, and the standard may be the harmonised one so that compliance is the same thing as presumed conformity.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
