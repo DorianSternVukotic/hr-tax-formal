@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G250-00",
+  "bylaw": "2015/119/2255",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/119/2255",
+   "title": "Pravilnik o sustavu financijskog upravljanja i kontrola te izradi i izvršavanju financijskih planova neprofitnih organizacija",
+   "id": "2015/119/2255#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 1.",
+   "bylaw_quote": "obvezna je na zahtjev nadležnog tijela državne uprave, jedinice lokalne i područne (regionalne) samouprave, odnosno drugog nadležnog tijela javne vlasti, dostaviti tom tijelu dokaz o provedenoj samoprocjeni funkcioniranja sustava financijskog upravljanja i kontrola",
+   "law_provision": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija, čl. 4. st. 9. (NN 121/2014)",
+   "law_quote": "utvrđuje način provođenja samoprocjene funkcioniranja sustava financijskog upravljanja i kontrola neprofitnih organizacija uzimajući u obzir visinu prihoda, vrijednost imovine i pravni oblik neprofitne organizacije",
+   "explanation": "Art. 4(9) authorises the minister to set only the 'način provođenja samoprocjene', taking into account income, assets and legal form. Art. 9(1) of the Pravilnik creates a new duty towards third parties (every public funder, including 'drugo nadležno tijelo javne vlasti') to hand over proof of the self-assessment on request. The Zakon gives funders only (a) the izvještaj o potrošnji (čl. 6. st. 1.) and (b) on-site controls of spending (čl. 6. st. 2.), and the duty is enforced indirectly through the misdemeanour provisions of čl. 45. Searched the whole Zakon (čl. 4, 6, 38-44) for any duty to prove the self-assessment to funders: none. The duty also applies to organisations of any size, although čl. 4(9) points to differentiation by income.",
+   "defence": "Proof of the self-assessment is an ancillary part of the 'način provođenja' (the Upitnik stays with the organisation, so some way of verifying it is needed) and čl. 6. st. 2. Zakona already lets funders control the use of funds.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G250-01",
+  "bylaw": "2015/119/2255",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/119/2255",
+   "title": "Pravilnik o sustavu financijskog upravljanja i kontrola te izradi i izvršavanju financijskih planova neprofitnih organizacija",
+   "id": "2015/119/2255#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. st. 3.",
+   "bylaw_quote": "ne primjenjuju se na neprofitne organizacije kojima je osnivač Republika Hrvatska i jedna ili više jedinica lokalne i područne (regionalne) samouprave",
+   "law_provision": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija, čl. 4. st. 1. (NN 121/2014)",
+   "law_quote": "Neprofitna organizacija koja je obveznik vođenja dvojnog knjigovodstva provodi samoprocjenu učinkovitog i djelotvornog funkcioniranja sustava financijskog upravljanja i kontrola.",
+   "explanation": "Čl. 4(1) of the Zakon obliges every double-entry NPO to carry out the self-assessment; čl. 2(4) exempts only entrepreneurs under the Zakon o računovodstvu and budget users, and no provision lets the minister exempt a further class. Čl. 2(3) of the Pravilnik removes NPOs founded by the Republic and local units from the self-assessment duty and substitutes the Izjava o fiskalnoj odgovornosti. The delegation (čl. 4. st. 9.) covers only the 'način provođenja' of the self-assessment, not its disapplication; the same organisations remain within the sanction of čl. 45. st. 1. t. 1. I searched the Zakon for a basis for exempting NPOs covered by the fiscal-responsibility declaration and found none (the Zakon o fiskalnoj odgovornosti was not checked beyond what the Pravilnik cites).",
+   "defence": "The Izjava o fiskalnoj odgovornosti under the Zakon o fiskalnoj odgovornosti is itself a self-assessment of the internal controls, so the rule only avoids duplication and is a 'način provođenja'; the exemption favours the organisations.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G250-03",
+  "bylaw": "2015/1/14",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/1/14",
+   "title": "Pravilnik o neprofitnom računovodstvu i računskom planu",
+   "id": "2015/1/14#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 41. st. 4. (danas st. 5.)",
+   "bylaw_quote": "mogu u trenutku nabave nefinancijske imovine iskazati na skupini računa 43 rashode za nabavu nefinancijske imovine u visini ukupnog troška nabave",
+   "law_provision": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija, čl. 26. st. 2. (NN 121/2014)",
+   "law_quote": "troškovi nabave dugotrajne imovine kapitaliziraju, a u rashode priznaju tijekom korisnog vijeka upotrebe",
+   "explanation": "The Zakon requires accrual-basis NPOs to capitalise the cost of long-lived assets and recognise it as expense over the useful life (čl. 26. st. 2. last indent; čl. 24. st. 1. linear amortisation). The only statutory exception is the one-off write-off of assets below 464,53 eura (čl. 23. st. 3.). Čl. 41 of the Pravilnik lets 'izvanproračunski korisnici' that are NPOs book the whole acquisition cost as expense at acquisition, whatever its size. That is a different recognition rule from the Zakon's, not a 'raspored, sadržaj i primjena računa' (čl. 12. st. 8.) or a rate (čl. 24. st. 4.). Searched the Zakon for another basis: čl. 2. st. 4. excludes only budget users keeping books under the Zakon o proračunu, and the bylaw rule expressly covers those that are subject to the Pravilnik.",
+   "defence": "The rule is a classification instruction for account group 43 for a narrow class, probably mirroring the budgetary accounting of izvanproračunski korisnici, and the Zakon (čl. 12. st. 8.) delegates the 'primjena računa'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G250-04",
+  "bylaw": "2015/1/14",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/1/14",
+   "title": "Pravilnik o neprofitnom računovodstvu i računskom planu",
+   "id": "2015/1/14#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1. (dodani čl. 41. st. 4. Pravilnika, NN 25/2017); preambula",
+   "bylaw_quote": "Propisane stope amortizacije dugotrajne imovine iz stavka 3. ovoga članka mogu se uvećati do maksimalno dvostrukih propisanih stopa za dugotrajnu imovinu koja se:",
+   "law_provision": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija, čl. 24. st. 1. i 4. (NN 121/2014)",
+   "law_quote": "propisuje stope amortizacije prema skupinama dugotrajne imovine i procijenjenom korisnom vijeku upotrebe dugotrajne imovine",
+   "explanation": "Čl. 24(1) requires linear amortisation over the useful life, and čl. 24(4) authorises the minister to prescribe rates 'prema skupinama' and the estimated useful life. The 2017 amendment lets organisations double the prescribed rates for assets used in business activity of profit-tax payers or acquired from donations, i.e. an organisation-level option outside the group-based rates, which shortens the write-off period below the useful life. The amending act cites only čl. 9. st. 6. of the Zakon (the simple bookkeeping delegation), not čl. 24. st. 4., so the stated legal basis does not authorise the amended provision (čl. 41 amortisation).",
+   "defence": "A maximum of twice the rate is still a prescribed 'stopa'; the donor-funded and commercial cases justify faster write-off and the minister may regulate amortisation rates under čl. 24. st. 4.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G250-06",
+  "bylaw": "2015/31/626",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/31/626",
+   "title": "Pravilnik o izvještavanju u neprofitnom računovodstvu i Registru neprofitnih organizacija",
+   "id": "2015/31/626#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16.",
+   "bylaw_quote": "obvezna je, na zahtjev davatelja sredstava, dostaviti i kopiju vjerodostojne dokumentacije na temelju koje je rashod/izdatak, iskazan u Obrascu: PROR-POT",
+   "law_provision": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija, čl. 6. st. 3. (NN 121/2014)",
+   "law_quote": "utvrđuje minimalni sadržaj i rokove dostave izvještaja o potrošnji proračunskih sredstava",
+   "explanation": "Čl. 6(3) authorises only the 'minimalni sadržaj i rokovi dostave' of the izvještaj o potrošnji. Čl. 16 of the Pravilnik adds a separate duty to hand over copies of supporting documentation to any funder on request, with no content or limit. The Zakon gives funders a right of on-site control (čl. 6. st. 2.), not a right to demand document copies, and failure is reachable through čl. 45. st. 1. t. 3. as failing to report. Searched the Zakon (čl. 6, 38-44 on financial supervision, which is reserved to Ministarstvo financija) and found no duty to deliver supporting documents to funders.",
+   "defence": "Supporting documents are part of verifying the report, and čl. 6. st. 2. already gives funders control rights; the request is made by a public body with its own legal powers (e.g. the contract or the Zakon o proračunu).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G250-07",
+  "bylaw": "2015/31/626",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/31/626",
+   "title": "Pravilnik o izvještavanju u neprofitnom računovodstvu i Registru neprofitnih organizacija",
+   "id": "2015/31/626#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 20. st. 2.",
+   "bylaw_quote": "u roku predviđenom za podnošenje godišnjih financijskih izvještaja za prethodnu poslovnu godinu",
+   "law_provision": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija, čl. 35. st. 2.-3. (NN 121/2014)",
+   "law_quote": "ako se promjena ne upisuje u matični registar, u roku od 30 radnih dana od nastanka promjene",
+   "explanation": "Čl. 35(2) of the Zakon sets the deadline for reporting any change of Register data (30 working days from the change when it is not entered in the matični registar), and čl. 35(3) delegates to the minister only the 'izgled i sadržaj' of the application. Čl. 20(2) of the Pravilnik sets a different deadline (the annual-report deadline) for reporting the decision on simple bookkeeping on Obrazac RNO-P, and the sister Pravilnik (2015/1/14, čl. 52. st. 4.) says this reporting is done 'na način propisan člankom 35. Zakona'. A decision taken on the last day (čl. 9. st. 3. Zakona) must be reported the same day, which is shorter than the Zakon's 30 working days; for earlier decisions the bylaw deadline is longer than the Zakon's. Either way the bylaw displaces the statutory deadline.",
+   "defence": "The decision on simple bookkeeping is not a 'promjena podataka iz Registra' within čl. 35, so čl. 35. st. 2. does not apply, and the deadline is set by the minister under čl. 30. st. 3. (rokovi podnošenja).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G250-08",
+  "bylaw": "2015/31/626",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/31/626",
+   "title": "Pravilnik o izvještavanju u neprofitnom računovodstvu i Registru neprofitnih organizacija",
+   "id": "2015/31/626#3",
+   "category": "procedure",
+   "bylaw_provision": "preambula (NN 67/2017) i čl. 1.-10.",
+   "bylaw_quote": "Na temelju članka 6. stavka 3. Zakona o financijskom poslovanju i računovodstvu neprofitnih organizacija",
+   "law_provision": "Zakon o financijskom poslovanju i računovodstvu neprofitnih organizacija, čl. 30. st. 3., čl. 36. st. 3. (NN 121/2014)",
+   "law_quote": "propisuje oblik i sadržaj financijskih izvještaja i izjave o neaktivnosti, razdoblja za koja se izvještaji sastavljaju, te obvezu i rokove podnošenja",
+   "explanation": "Čl. 6(3) of the Zakon concerns only the izvještaj o potrošnji proračunskih sredstava. The 2017 amending Pravilnik changes the periods and deadlines of financial statements (čl. 5, 10), forms (čl. 6-8, 11), the statement for simple bookkeepers (čl. 12) and adds new duties on deletion from the matični registar (čl. 21. st. 2.-6.), which rest on čl. 30. st. 3. and čl. 36. st. 3. The same defect is in NN 21/2021 (čl. 16.a, extension of the report deadlines) and NN 115/2018 (new PR-RAS-NPF form), both citing only čl. 6. st. 3. The substantive power exists in other articles, so the defect is the stated basis, but the new čl. 21. st. 3. duty (statements within 30 days of the pravomoćno rješenje) is not tied to any cited delegation.",
+   "defence": "The act is within the minister's powers under čl. 30. and 36., and an omission in the preamble does not make the content unlawful.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
