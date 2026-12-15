@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G229-00",
+  "bylaw": "2023/20/347",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/20/347",
+   "title": "Pravilnik o izvještavanju o značajnim promjenama i izvještavanju na zahtjev Hrvatske agencije za nadzor financijskih usluga",
+   "id": "2023/20/347#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 2 t. 1",
+   "bylaw_quote": "sve pripadajuće uvjete osiguranja, informacije ugovaratelju osiguranja prije sklapanja ugovora o osiguranju u skladu s člankom 380. Zakona o osiguranju, odnosno dokument s informacijama o proizvodu osiguranja",
+   "law_provision": "Zakon o osiguranju (NN 30/15, 112/18, 63/20, 133/20, 151/22, 152/24), čl. 201. st. 2. i st. 5. (NN 30/15)",
+   "law_quote": "Društvo za osiguranje dužno je na zahtjev Agencije osim izvješća i informacija iz stavka 4. ovoga članka dostaviti uvjete osiguranja i druge dokumente isključivo u svrhu provjere usklađenosti",
+   "explanation": "Čl. 201. st. 2. Zakona obliges a life insurer to notify the Agency only of the 'tehnička podloga' used for calculating premium lists, solely to check actuarial principles; policy conditions and other documents are to be supplied only on the Agency's request (čl. 201. st. 5., 'isključivo u svrhu provjere usklađenosti'). Čl. 2 st. 2 of the Pravilnik turns this into a systematic ex-ante filing before every new or amended price list of the full policy conditions, the pre-contractual information under čl. 380, the product-information document (IPID, čl. 433. st. 13), the 'tablica maksimalnog pokrića', the IFRS 17 contractual service margin and the distribution of profit. These items go beyond the technical basis and convert an on-request duty into a standing duty to file, with a statutory 'prior notification' (ZOO čl. 201. st. 7 only delegates content, way and deadlines of the reports in st. 1, 2 and 6). I searched the whole Zakon (conditions, cjenik, tehnička podloga, čl. 345 on health insurance) and found the 'prior to start of the product' duty only for the technical basis. The EU side (Solvency II rules on non-systematic notification of policy conditions) is flagged but not verified here.",
+   "defence": "Čl. 201. st. 7 lets the Agency prescribe the content of the st. 2 report, and the actuary's opinion cannot be assessed without the product conditions, mortality tables and examples; the list may be read as the 'technical basis' in a wide sense.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G229-01",
+  "bylaw": "2023/20/347",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/20/347",
+   "title": "Pravilnik o izvještavanju o značajnim promjenama i izvještavanju na zahtjev Hrvatske agencije za nadzor financijskih usluga",
+   "id": "2023/20/347#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 1 t. 13",
+   "bylaw_quote": "dokumentu s ključnim informacijama (KID) Društva za taj PRIIP s potvrdom nositelja praćenja usklađenosti i imenovanog ovlaštenog aktuara Društva o usklađenosti KID-a s propisanim zahtjevima",
+   "law_provision": "Zakon o provedbi Uredbe (EU) br. 1286/2014 ..., čl. 12. st. 2. (NN 112/18)",
+   "law_quote": "Agencija pravilnikom propisuje rokove i način dostave dokumenta s ključnim informacijama.",
+   "explanation": "The preamble relies on čl. 12. st. 2. of the PRIIP implementation act, which authorises only deadlines and manner of delivery of the KID. The Pravilnik adds a substantive duty: a written confirmation by two named post-holders (the compliance function holder and the appointed actuary) that the KID complies with the requirements. Čl. 12. st. 1 of the act only obliges the issuer or seller to deliver the KID; no certification by named officers exists in that act or in čl. 93. ZOO. The same item is extended to EU branches by čl. 6 st. 1 of the Pravilnik. The search covered ZPUIP in full (it has only čl. 12 on delivery) and the ZOO key-function articles.",
+   "defence": "ZOO čl. 201. st. 1 lists reportable events non-exhaustively ('najmanje') and st. 7 delegates content of reports; the certification can be seen as content of the report on a new PRIIP.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G229-02",
+  "bylaw": "2023/20/347",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/20/347",
+   "title": "Pravilnik o izvještavanju o značajnim promjenama i izvještavanju na zahtjev Hrvatske agencije za nadzor financijskih usluga",
+   "id": "2023/20/347#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 1 t. 2",
+   "bylaw_quote": "dostavljanjem prethodne obavijesti o namjeri donošenja odluke o sazivanju Glavne skupštine najkasnije 3 dana prije donošenja odluke o sazivanju Glavne skupštine",
+   "law_provision": "Zakon o osiguranju (NN 30/15, 112/18, 63/20, 133/20, 151/22, 152/24), čl. 201. st. 1. t. 2.",
+   "law_quote": "o nastupanju svih događaja koji bi mogli dovesti ili su već doveli do značajnih promjena u poslovanju i rezultatu",
+   "explanation": "Čl. 201. st. 1 covers reporting on the occurrence of events and, in t. 2, 'o sazivu glavne skupštine i svim odlukama prihvaćenim na glavnoj skupštini', that is after the convening and the decisions. The Pravilnik requires a notice of the mere intention to adopt a decision to convene the general meeting, at least 3 days before the management decides. That is a duty to pre-announce an internal corporate decision, which the law does not provide and which also intrudes into the company-law procedure of convening.",
+   "defence": "ZOO čl. 201. st. 7 allows the Agency to prescribe 'rokove' for reporting, and the opening words 'bi mogli dovesti' can be read as covering events that are only intended.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G229-09",
+  "bylaw": "2021/68/1319",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/68/1319",
+   "title": "Pravilnik o minimalnom sadržaju plana oporavka društva za osiguranje i društva za reosiguranje",
+   "id": "2021/68/1319#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 2-4; čl. 9",
+   "bylaw_quote": "Društvo je dužno donijeti i provoditi interni akt kojom će pobliže propisati postupak izrade, provedbe i ažuriranja plana oporavka.",
+   "law_provision": "Zakon o osiguranju (NN 30/15, 112/18, 63/20, 133/20, 151/22, 152/24), čl. 167. st. 3.",
+   "law_quote": "Agencija donosi pravilnik kojim se detaljnije propisuje minimalni sadržaj plana oporavka iz stavka 1. ovoga članka.",
+   "explanation": "The sole authorisation is the minimum content of the recovery plan (čl. 167. st. 3). Čl. 7 st. 2-4 creates new organisational duties: an internal act on drawing up and updating the plan, its yearly and event-driven update, and an annual assessment of its effectiveness by internal audit, with čl. 9 giving 90 days to comply. None of these is in čl. 165-167 ZOO, and I searched the law for 'plan oporavka' (only čl. 165, 167, the group čl. 323, the withdrawal-of-approval grounds and the misdemeanour list) and found no internal-act or internal-audit duty tied to it. A duty on companies, enforceable through supervisory measures, without a legal basis is ultra vires (Ustav čl. 16, 49, 90).",
+   "defence": "Čl. 91-99 ZOO (system of governance, internal audit) allow the Agency to demand sound internal procedures, and the internal act is only organisational.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G229-10",
+  "bylaw": "2021/68/1319",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/68/1319",
+   "title": "Pravilnik o minimalnom sadržaju plana oporavka društva za osiguranje i društva za reosiguranje",
+   "id": "2021/68/1319#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1-2; čl. 6 st. 5",
+   "bylaw_quote": "Društvo je dužno u razdoblju cjelokupnog trajanja oporavka HANFA-i dostavljati Izvještaj o primjeni plana oporavka",
+   "law_provision": "Zakon o osiguranju (NN 30/15, 112/18, 63/20, 133/20, 151/22, 152/24), čl. 165. st. 9.",
+   "law_quote": "Ako Agencija donese rješenje o produljenju roka iz stavka 7. ovoga članka, društvo za osiguranje dužno je svaka tri mjeseca Agenciji dostavljati izvješće o napretku",
+   "explanation": "The law imposes quarterly progress reports only after the Agency has extended the deadline under čl. 165. st. 7 (exceptionally adverse situation). Čl. 8 st. 1 of the Pravilnik requires a quarterly report for every recovery period, with a 5-week deadline after each quarter, and čl. 8 st. 2 adds the 5-week deadline to the statutory report. Čl. 6 st. 5 likewise requires a full recovery plan for the extended period before the extension decision. These are reporting duties and deadlines outside 'minimalni sadržaj plana' (čl. 167. st. 3), and the preamble does not cite čl. 201. st. 7. A general on-request duty exists (čl. 201. st. 4), but not a standing quarterly one.",
+   "defence": "The Agency needs monitoring of an approved plan, čl. 201. st. 4 lets it demand reports, and the quarterly rhythm only mirrors čl. 165. st. 9.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G229-11",
+  "bylaw": "2021/68/1319",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/68/1319",
+   "title": "Pravilnik o minimalnom sadržaju plana oporavka društva za osiguranje i društva za reosiguranje",
+   "id": "2021/68/1319#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 4-5",
+   "bylaw_quote": "HANFA može odlučiti da Društvo nije obvezno dostaviti plan oporavka",
+   "law_provision": "Zakon o osiguranju (NN 30/15, 112/18, 63/20, 133/20, 151/22, 152/24), čl. 165. st. 3.",
+   "law_quote": "Društvo za osiguranje dužno je u roku od dva mjeseca od dana kad je utvrđeno postojanje neusklađenosti",
+   "explanation": "Čl. 165. st. 3 ZOO obliges every undertaking in breach of the SCR to submit a recovery plan within two months; failure is a misdemeanour (čl. 438. t. 16) and a ground for withdrawal measures. Čl. 2 st. 4-5 of the Pravilnik lets the Agency waive the duty by decision if the undertaking restores the SCR within the two months, replacing it with a duty to cooperate and submit data. A bylaw cannot create an exemption from a statutory duty or a discretion the law does not give. The EU Solvency II text (not checked here) also has no such exemption in my recollection.",
+   "defence": "The waiver favours the undertaking, avoids a pointless plan, and čl. 165. st. 2 ZOO already requires immediate measures; the Agency retains oversight through the data to be submitted.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G229-13",
+  "bylaw": "2016/7/105",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/7/105",
+   "title": "Pravilnik o sadržaju zahtjeva za izdavanje odobrenja za prijenos odnosno preuzimanje portfelja osiguranja društva za osiguranje odnosno društva za reosiguranje",
+   "id": "2016/7/105#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "na društvo za osiguranje osnovano u Republici Hrvatskoj ili na društvo za osiguranje sa sjedištem u drugoj državi članici Europske unije ili Europskog gospodarskog prostora, odnosno u trećoj državi.",
+   "law_provision": "Zakon o osiguranju (NN 30/15, 112/18, 63/20, 133/20, 151/22, 152/24), čl. 89. st. 1. i st. 10.",
+   "law_quote": "za prijenos cijelog ili dijela portfelja ugovora o osiguranju njegove podružnice osnovane u Republici Hrvatskoj, na društvo za osiguranje preuzimatelja osnovano u Republici Hrvatskoj",
+   "explanation": "Čl. 89. ZOO regulates approvals for a third-country insurer's Croatian branch to transfer its portfolio to a company in Croatia (st. 1), a company in another Member State (st. 2) and a branch in another Member State (st. 3). It says nothing about a transfer to an undertaking in a third country, and čl. 86. st. 11 and čl. 89. st. 10 authorise the Agency to prescribe only the content of requests and the documents. Čl. 5 st. 1 of the Pravilnik states that such a company 'mora imati prethodno odobrenje Agencije' for a transfer to a company in a third state, so the bylaw creates an approval requirement (and in st. 4 a licence condition for the transferee) for a case the law does not regulate. I searched the law for 'portfelj' together with 'treće države' and found only čl. 89 and an unrelated reference in čl. 48 (statutory mergers).",
+   "defence": "Čl. 90. st. 1 ZOO says approval is issued if 'uvjeti za prijenos propisani ovim Zakonom i pravilnikom iz članka 86.' are met, so the pravilnik may set conditions, and čl. 89 is not exhaustive; the Agency has general competence over its branches.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G229-17",
+  "bylaw": "2021/144/2477",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/144/2477",
+   "title": "Pravilnik o izvještavanju Hrvatske agencije za nadzor financijskih usluga o pritužbama i prigovorima zainteresiranih osoba upućenim društvima za osiguranje",
+   "id": "2021/144/2477#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 t. 1-2",
+   "bylaw_quote": "1. zainteresirane osobe su osobe kako su definirane odredbom članka 375. Zakona o osiguranju",
+   "law_provision": "Zakon o osiguranju (NN 30/15, 112/18, 63/20, 133/20, 151/22, 152/24), čl. 201. st. 1. t. 10. i čl. 375.",
+   "law_quote": "o pritužbama ugovaratelja osiguranja, osiguranika ili korisnika iz ugovora o osiguranju.",
+   "explanation": "The law requires reporting on complaints of policyholders, insured persons and beneficiaries under the insurance contract. The Pravilnik reports on complaints of all 'zainteresirane osobe' under čl. 375, which includes legal persons, users of intermediary services and 'oštećenici' in non-contractual liability claims, and expressly covers contacts 'koja se odnose na osnovanost i visinu odštetnog zahtjeva'. The group of complainants is therefore wider than čl. 201. st. 1. t. 10, adding a duty to log and report third-party claimant contacts. The bylaw cites čl. 201. st. 1. t. 10 as the content to be reported, so the widening goes beyond the cited basis.",
+   "defence": "Čl. 201. st. 7 delegates the content of the report, 'korisnik iz ugovora' covers a third-party beneficiary of liability insurance, and čl. 375 is the Zakon's own term for complainants.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
