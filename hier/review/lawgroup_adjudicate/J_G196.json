@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G196-00",
+  "bylaw": "2016/108/2348",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/108/2348",
+   "title": "Pravilnik o obavještavanju kod trgovanja udjelima UCITS fondova u drugoj državi članici",
+   "id": "2016/108/2348#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "Preamble (Na temelju članka 122. stavka 3. Zakona) and arts 3-4",
+   "bylaw_quote": "Na temelju članka 122. stavka 3. Zakona o otvorenim investicijskim fondovima s javnom ponudom",
+   "law_provision": "ZOIFJP čl. 122 st. 3 (original text), deleted by Zakon o izmjenama i dopunama ZOIFJP 2021/110/1927 čl. 14",
+   "law_quote": "Agencija će pravilnikom propisati postupak notifikacije u skladu s odredbama članaka 30. do 33. Direktive Komisije 2010/44/EU od 1. srpnja 2010. ... U članku 122. stavak 3. briše se.",
+   "explanation": "The only authorisation named in the preamble, art. 122(3) ZOIFJP, was deleted by art. 14 of the 2021 amending act (NN 110/21, in force from 21 October 2021). I searched the whole consolidated text and the amending acts for a replacement delegation concerning notification for cross-border marketing of UCITS and found none; art. 138-140, 151-154a now regulate the matter directly in the statute (rewritten by the 2021 act to implement Directive 2019/1160). The bylaw nonetheless still imposes duties on management companies (art. 3: keep the art. 139(2) and 151 documents available on a website in a usual electronic format; art. 4: use a designated e-mail address for changes) and was not repealed or harmonised although art. 61 of the 2021 act ordered HANFA to harmonise other named bylaws within 12 months. A bylaw without a statutory delegation cannot validly add obligations to the statute (Ustav art. 5, art. 3(1) ZOIFJP does not cover Directive-implementing bylaws).",
+   "defence": "The bylaw is a transposition of arts. 30-33 of Directive 2010/44/EU, which still stands; the Directive-based duties can be seen as implementing the statute (art. 139(1)-(2), 140) and are partly obligations of HANFA itself (art. 2, website publication in English). The deleted delegation was arguably redundant because the 2021 act put the content into the statute; the Directive provisions are also covered by the general task of HANFA. Nothing says a bylaw lapses automatically when its authorising paragraph is deleted.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G196-04",
+  "bylaw": "2019/16/346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/16/346",
+   "title": "Pravilnik o naknadi štete ulagateljima UCITS fonda i/ili UCITS fondu",
+   "id": "2019/16/346#1",
+   "category": "contra_legem",
+   "bylaw_provision": "Art. 10(2) point 1 (threshold for compensation procedure on breach of investment limits)",
+   "bylaw_quote": "prekoračenje ograničenja ulaganja iznosi više od 10% od ukupno dozvoljenog ulaganja propisanog člankom 254. stavkom 1. i člancima 255., 256., 257. i 258. Zakona",
+   "law_provision": "ZOIFJP čl. 259 st. 4; čl. 110 st. 5 and 7 point 2",
+   "law_quote": "Društvo za upravljanje dužno je fondu i/ili ulagateljima nadoknaditi tako nastalu štetu. ... bagatelne granice u kojima bi takve mjere naknade štete prouzrokovale nerazmjeran trošak",
+   "explanation": "Art. 259(4) ZOIFJP obliges the management company, where the limits were exceeded through its own transactions, to compensate the fund and/or investors for the resulting damage, without any threshold. Art. 110(7) point 2 allows the bylaw to set only \"bagatelne granice\" below which compensation measures would cause disproportionate cost; a relative threshold of 10 % of the permitted investment is not cost-based and can be far above that. Under art. 10(2) point 1 no compensation procedure is triggered at all for a smaller breach, even where a loss occurred, so an investor loses a statutory claim route without statutory basis. The loss requirement in point 2 is in line with the statute, but the 10 % test is an additional condition.",
+   "defence": "Art. 110(7) point 1 lets HANFA set a \"minimalna visina\" and a simplified procedure for NAV errors, and the bylaw can be read as an analogous materiality rule for limit breaches; the statutory claim for damages under art. 259(4) (civil law) remains and the bylaw only regulates the internal procedure. The Agency may argue that the 10 % relates to the procedure, not to the liability.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G196-05",
+  "bylaw": "2019/16/346",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/16/346",
+   "title": "Pravilnik o naknadi štete ulagateljima UCITS fonda i/ili UCITS fondu",
+   "id": "2019/16/346#2",
+   "category": "contra_legem",
+   "bylaw_provision": "Art. 21(2) (no audit of compensation procedures in small cases)",
+   "bylaw_quote": "nije potrebno provoditi reviziju provedenih postupaka naknade štete u okviru revizije godišnjih izvještaja UCITS fonda",
+   "law_provision": "ZOIFJP čl. 110 st. 6 and st. 7 point 6",
+   "law_quote": "Postupci naknade štete iz stavka 5. ovoga članka moraju biti revidirani od strane revizora u okviru revizije godišnjih izvještaja UCITS fonda. ... sadržaj i opseg revizije plana naknade štete i mjera naknade štete od strane revizora",
+   "explanation": "Art. 110(6) states without exception that the compensation procedures must be audited as part of the annual audit. Art. 21(2) of the bylaw dispenses with that audit for plans below the amount thresholds of para. 1 (6.500 EUR total / 330 EUR per investor in current euro text). The bylaw may regulate the \"opseg\" of the audit, but a complete exemption removes the statutory duty rather than defining its scope.",
+   "defence": "Art. 110(7) point 6 expressly delegates \"sadržaj i opseg revizije\"; a de minimis exclusion can be defended as scope. Only the audit of cases, not of the procedures as such, is dispensed with (the procedure itself remains in the rules of the fund).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G196-07",
+  "bylaw": "2020/136/2612",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/136/2612",
+   "title": "Pravilnik o izdavanju odobrenja za rad i stjecanju kvalificiranog udjela društva za upravljanje UCITS fondovima",
+   "id": "2020/136/2612#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "Art. 5(1) point 11, art. 6(1) point 11 and art. 7a(1) (any other documentation HANFA may request)",
+   "bylaw_quote": "Hanfa može tijekom postupka obrade zahtjeva zatražiti i drugu dokumentaciju koju ocijeni potrebnom za odlučivanje o izdavanju odobrenja ... drugu dokumentaciju na zahtjev Hanfe",
+   "law_provision": "ZOIFJP čl. 79 st. 2-3 (2019/126/2526 čl. 33) and čl. 80 st. 2",
+   "law_quote": "Agencija u postupku odlučivanja neće tražiti niti procjenjivati podatke koji nisu važni za bonitetnu ocjenu stjecatelja i stjecanja kvalificiranog udjela. ... Urednim zahtjevom iz stavka 1. ovoga članka smatra se zahtjev kojem je priložena dokumentacija iz članka 79. stavka 1. ovoga Zakona",
+   "explanation": "For qualifying holdings the statute fixes the content of the application in the bylaw (art. 79(1), (4)) and lets HANFA ask for additional documents only \"uzimajući u obzir\" the proportionality rule of art. 79(2), with art. 79(3) forbidding requests for data not relevant for the prudential assessment. Arts. 5(1)(11) and 6(1)(11) (original) and now art. 7a(1) allow any further documentation \"koju ocijeni potrebnom\" without the proportionality limit and without a list, and the 2026 text adds AML data collected by obliged entities. Because the 60-working-day period only runs from a complete (\"uredan\") application (art. 80), an open-ended request can in practice postpone the decision without a statutory basis.",
+   "defence": "Art. 80(2) expressly contemplates additional documentation requested by the Agency, so a general clause is within the delegation; art. 79(3) still binds HANFA directly as statute, so the bylaw can be read in conformity with it. The licence procedure for the management company (arts. 23-25) is not covered by this finding.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G196-10",
+  "bylaw": "2022/79/1152",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/79/1152",
+   "title": "Pravilnik o naknadama i troškovima koje naplaćuje društvo za upravljanje",
+   "id": "2022/79/1152#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "Art. 2(3)-(7) (rules on entry/exit fees, FIFO redemption order, switching) against art. 1(1) (scope: fund-paid fees)",
+   "bylaw_quote": "Ovim se Pravilnikom propisuju naknade i troškovi koji se mogu plaćati izravno iz imovine otvorenog investicijskog fonda ... Društvo za upravljanje otkupljuje udjele onim redoslijedom kojim su udjeli izdavani",
+   "law_provision": "ZOIFJP čl. 249 st. 2 (2021/110/1927 čl. 38) and deletion of čl. 247 st. 6 (2021/110/1927 čl. 36)",
+   "law_quote": "Agencija propisuje pravilnikom naknade te troškove koji se mogu plaćati izravno iz imovine UCITS fonda, kao i uvjete za njihovu naplatu, visinu i način izračuna. ... Stavak 6. briše se.",
+   "explanation": "Before 2021 art. 247(6) delegated \"uvjete za naplatu, visinu i način izračuna naknada iz ovoga članka\" (all fees of art. 247, including entry and exit fees charged to investors). The 2021 amendment deleted that paragraph and replaced it by art. 249(2), which authorises rules only on fees and costs \"koji se mogu plaćati izravno iz imovine UCITS fonda\". The bylaw states in art. 1(1) that this is its scope, yet art. 2(3)-(7) regulates fees charged to investors (basis of calculation, exit fee graduated by holding period with a binding first-in-first-out redemption rule, fees on switching, bans on exit fees on liquidation or merger). The FIFO rule imposes a duty on management companies that is found in neither the statute nor the delegation. The 2026 amendment (NN 50/2026) adds art. 2a, a \"uvjetna odgođena prodajna naknada\" charged to investors, extending the problem.",
+   "defence": "Art. 247(3) as amended refers to \"druge naknade propisane pravilnikom iz članka 249. stavka 2.\", and \"naknade\" in art. 249(2) is not textually limited to fund-paid fees; an interpretation that the delegation covers all fees of arts. 247-248 is plausible and matches the pre-2021 scheme. Art. 179(2) says entry/exit fees may be income of the fund, which links them to fund assets. The deletion of para. 6 may simply have been a restructuring.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G196-11",
+  "bylaw": "2022/79/1152",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/79/1152",
+   "title": "Pravilnik o naknadama i troškovima koje naplaćuje društvo za upravljanje",
+   "id": "2022/79/1152#2",
+   "category": "contra_legem",
+   "bylaw_provision": "Art. 3(6) as inserted by NN 50/2026 (UOPN amounts reducing the capitalised distribution cost \"do not count as charging investors\")",
+   "bylaw_quote": "pri čemu se takvo umanjenje ne smatra terećenjem ulagatelja u smislu članka 248. stavka 5. Zakona",
+   "law_provision": "ZOIFJP čl. 248 (claims for costs charged to the fund may be satisfied only from fund assets, not from investors)",
+   "law_quote": "Tražbine s naslova troškova i naknada koje se u skladu s prospektom UCITS fonda naplaćuju UCITS fondu, mogu se podmiriti isključivo iz imovine UCITS fonda, bez mogućnosti da se za njih tereti ulagatelje.",
+   "explanation": "The new para. 3-6 of art. 3 (2026) lets distribution costs of UOPN funds be capitalised as a prepaid expense and amortised from fund assets, and para. 6 provides that using UOPN paid by exiting investors to reduce the unamortised balance \"ne smatra terećenjem ulagatelja\" within the meaning of art. 248(5) ZOIFJP. A bylaw cannot define away a prohibition set in the statute: whether investors are in substance charged for fund costs is a question of the statute. The list of costs payable from fund assets in art. 248(2) is closed (\"isključivo\"); capitalised distribution costs are not an obvious item, and the Agency rests on the catch-all for costs set by the bylaw under art. 249(2) (point 11 of the new numbering).",
+   "defence": "Art. 248(2) final point and art. 249(2) permit costs prescribed by the bylaw; UOPN is characterised in art. 2a as an exit fee for the fund, so the charge falls on the investor only under a statutory exit fee (art. 247(1), 179(2)), and para. 6 only clarifies that.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G196-13",
+  "bylaw": "2024/89/1550",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/89/1550",
+   "title": "Pravilnik o utvrđivanju neto vrijednosti imovine UCITS fonda i cijene udjela u UCITS fondu",
+   "id": "2024/89/1550#1",
+   "category": "contra_legem",
+   "bylaw_provision": "Art. 12(9) (mandatory suspension of issue and redemption)",
+   "bylaw_quote": "U slučaju nemogućnosti izrade procjene u navedenom roku društvo za upravljanje dužno je obustaviti izdavanje i otkup udjela UCITS fonda dok se navedena procjena fer vrijednosti ne izradi.",
+   "law_provision": "ZOIFJP čl. 177 st. 1-2 (and čl. 174 st. 2 after 2026/13/119)",
+   "law_quote": "Otkup udjela UCITS fonda može se obustaviti samo ako društvo za upravljanje i depozitar smatraju da postoje osnovani i dostatni razlozi za obustavu otkupa u interesu imatelja ili potencijalnih imatelja udjela.",
+   "explanation": "The statute treats suspension of issue and redemption as an exceptional discretionary measure of the management company (jointly with the depositary in the original text; \"može ... samo u iznimnim slučajevima\" in the 2026 text of art. 177) which must be notified to HANFA and published, and the investor right to redemption (art. 174(2)) is limited only \"u slučajevima kada je to propisano odredbama ovoga Zakona\". Art. 12(9) of the bylaw makes suspension a mandatory consequence of a NAV estimation failure above 0.2 % (money market funds) or 1 % (other funds), with no depositary involvement, no reference to art. 177 notification, and no end other than completion of the estimate. A bylaw issued under art. 168(2) (details of NAV calculation) cannot create a statutory case for restricting investor redemption.",
+   "defence": "Art. 168(2) lets the bylaw regulate calculation of NAV in detail and a price that cannot be determined is a classic ground for suspension under art. 177 (\"osnovani i dostatni razlozi\"); the provision can be read as specifying when the management company must regard the ground as present, with art. 177 procedure still applying. The suspension is temporary.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
