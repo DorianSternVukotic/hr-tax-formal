@@ -1,54 +1,54 @@
 {
  "task_start_utc": "2026-12-04T13:36:25Z",
- "as_of_utc": "2026-12-15T23:04:26+00:00",
+ "as_of_utc": "2026-12-15T23:30:14+00:00",
  "total": {
-  "input_tokens": 74874,
-  "cache_creation_input_tokens": 174539070,
-  "cache_read_input_tokens": 6362161484,
-  "output_tokens": 44690110,
-  "requests": 37334,
-  "thinking_tokens": 27059305,
-  "total": 6581465538
+  "input_tokens": 78670,
+  "cache_creation_input_tokens": 182149219,
+  "cache_read_input_tokens": 6667256911,
+  "output_tokens": 46815229,
+  "requests": 39230,
+  "thinking_tokens": 28307473,
+  "total": 6896300029
  },
  "main_session": {
-  "input_tokens": 5634,
-  "cache_creation_input_tokens": 9396979,
-  "cache_read_input_tokens": 665916800,
-  "output_tokens": 2102002,
-  "requests": 2819,
-  "thinking_tokens": 581051,
-  "total": 677421415
+  "input_tokens": 5878,
+  "cache_creation_input_tokens": 9577637,
+  "cache_read_input_tokens": 697508694,
+  "output_tokens": 2172091,
+  "requests": 2941,
+  "thinking_tokens": 583866,
+  "total": 709264300
  },
  "subagents": {
-  "count": 599,
-  "input_tokens": 69240,
-  "cache_creation_input_tokens": 165142091,
-  "cache_read_input_tokens": 5696244684,
-  "output_tokens": 42588108,
-  "requests": 34515,
-  "thinking_tokens": 26478254,
-  "total": 5904044123
+  "count": 632,
+  "input_tokens": 72792,
+  "cache_creation_input_tokens": 172571582,
+  "cache_read_input_tokens": 5969748217,
+  "output_tokens": 44643138,
+  "requests": 36289,
+  "thinking_tokens": 27723607,
+  "total": 6187035729
  },
  "by_group": {
   "Adjudicate law-group": {
-   "agents": 218,
-   "input_tokens": 27858,
-   "cache_creation_input_tokens": 62400934,
-   "cache_read_input_tokens": 2323846650,
-   "output_tokens": 17267183,
-   "requests": 13873,
-   "thinking_tokens": 11545707,
-   "total": 2403542625
+   "agents": 240,
+   "input_tokens": 29960,
+   "cache_creation_input_tokens": 66641440,
+   "cache_read_input_tokens": 2486421742,
+   "output_tokens": 18444567,
+   "requests": 14923,
+   "thinking_tokens": 12319940,
+   "total": 2571537709
   },
   "Law-group review": {
-   "agents": 225,
-   "input_tokens": 17146,
-   "cache_creation_input_tokens": 46204423,
-   "cache_read_input_tokens": 1276625531,
-   "output_tokens": 10111339,
-   "requests": 8563,
-   "thinking_tokens": 5518298,
-   "total": 1332958439
+   "agents": 236,
+   "input_tokens": 18596,
+   "cache_creation_input_tokens": 49393408,
+   "cache_read_input_tokens": 1387553972,
+   "output_tokens": 10988985,
+   "requests": 9287,
+   "thinking_tokens": 5989418,
+   "total": 1447954961
   },
   "Scale review": {
    "agents": 36,
@@ -10214,18 +10214,18 @@
    "model_requested": "opus"
   },
   {
-   "input_tokens": 92,
-   "cache_creation_input_tokens": 200828,
-   "cache_read_input_tokens": 6568294,
-   "output_tokens": 49277,
-   "requests": 46,
-   "thinking_tokens": 33832,
+   "input_tokens": 104,
+   "cache_creation_input_tokens": 213450,
+   "cache_read_input_tokens": 8004846,
+   "output_tokens": 55744,
+   "requests": 52,
+   "thinking_tokens": 34635,
    "first": "2026-12-15T22:49:42.121Z",
-   "last": "2026-12-15T23:03:18.000Z",
+   "last": "2026-12-15T23:04:53.500Z",
    "models": {
-    "claude-opus-5-5": 46
+    "claude-opus-5-5": 52
    },
-   "total": 6818491,
+   "total": 8274144,
    "agent": "agent-a9bbbe919b12bff45",
    "description": "Adjudicate law-group G311",
    "model_requested": "opus"
@@ -10265,326 +10265,887 @@
    "model_requested": "opus"
   },
   {
-   "input_tokens": 104,
-   "cache_creation_input_tokens": 239328,
-   "cache_read_input_tokens": 8032639,
-   "output_tokens": 41253,
-   "requests": 52,
-   "thinking_tokens": 27914,
+   "input_tokens": 126,
+   "cache_creation_input_tokens": 272041,
+   "cache_read_input_tokens": 11238978,
+   "output_tokens": 68262,
+   "requests": 63,
+   "thinking_tokens": 40966,
    "first": "2026-12-15T22:53:00.137Z",
-   "last": "2026-12-15T23:02:30.359Z",
+   "last": "2026-12-15T23:06:29.575Z",
    "models": {
-    "claude-opus-5-5": 52
+    "claude-opus-5-5": 63
    },
-   "total": 8313324,
+   "total": 11579407,
    "agent": "agent-a3b3da253bcbd671b",
    "description": "Adjudicate law-group G313",
    "model_requested": "opus"
   },
   {
-   "input_tokens": 96,
-   "cache_creation_input_tokens": 227360,
-   "cache_read_input_tokens": 8120614,
-   "output_tokens": 42644,
-   "requests": 48,
-   "thinking_tokens": 32076,
+   "input_tokens": 118,
+   "cache_creation_input_tokens": 259964,
+   "cache_read_input_tokens": 11218635,
+   "output_tokens": 71705,
+   "requests": 59,
+   "thinking_tokens": 48703,
    "first": "2026-12-15T22:53:00.221Z",
-   "last": "2026-12-15T23:02:30.865Z",
+   "last": "2026-12-15T23:07:11.288Z",
    "models": {
-    "claude-opus-5-5": 48
+    "claude-opus-5-5": 59
    },
-   "total": 8390714,
+   "total": 11550422,
    "agent": "agent-a57325762be5d7173",
    "description": "Adjudicate law-group G312",
    "model_requested": "opus"
   },
   {
-   "input_tokens": 98,
-   "cache_creation_input_tokens": 266147,
-   "cache_read_input_tokens": 9073131,
-   "output_tokens": 44740,
-   "requests": 49,
-   "thinking_tokens": 34310,
+   "input_tokens": 120,
+   "cache_creation_input_tokens": 319016,
+   "cache_read_input_tokens": 12668922,
+   "output_tokens": 84606,
+   "requests": 60,
+   "thinking_tokens": 59921,
    "first": "2026-12-15T22:53:00.260Z",
-   "last": "2026-12-15T23:02:31.269Z",
+   "last": "2026-12-15T23:09:09.090Z",
    "models": {
-    "claude-opus-5-5": 49
+    "claude-opus-5-5": 60
    },
-   "total": 9384116,
+   "total": 13072664,
    "agent": "agent-af5c9d5c3e67399ea",
    "description": "Adjudicate law-group G310",
    "model_requested": "opus"
   },
   {
-   "input_tokens": 100,
-   "cache_creation_input_tokens": 200871,
-   "cache_read_input_tokens": 7258935,
-   "output_tokens": 43886,
-   "requests": 50,
-   "thinking_tokens": 31197,
+   "input_tokens": 128,
+   "cache_creation_input_tokens": 242410,
+   "cache_read_input_tokens": 10796206,
+   "output_tokens": 77896,
+   "requests": 64,
+   "thinking_tokens": 50064,
    "first": "2026-12-15T22:53:45.790Z",
-   "last": "2026-12-15T23:03:58.028Z",
+   "last": "2026-12-15T23:09:14.322Z",
    "models": {
-    "claude-opus-5-5": 50
+    "claude-opus-5-5": 64
    },
-   "total": 7503792,
+   "total": 11116640,
    "agent": "agent-ae4c366662a56c23f",
    "description": "Adjudicate law-group G314",
    "model_requested": "opus"
   },
   {
-   "input_tokens": 114,
-   "cache_creation_input_tokens": 204806,
-   "cache_read_input_tokens": 8131368,
-   "output_tokens": 32478,
-   "requests": 57,
-   "thinking_tokens": 19654,
+   "input_tokens": 176,
+   "cache_creation_input_tokens": 290042,
+   "cache_read_input_tokens": 16903261,
+   "output_tokens": 84373,
+   "requests": 88,
+   "thinking_tokens": 53068,
    "first": "2026-12-15T22:53:45.953Z",
-   "last": "2026-12-15T23:04:07.473Z",
+   "last": "2026-12-15T23:18:40.907Z",
    "models": {
-    "claude-opus-5-5": 57
+    "claude-opus-5-5": 88
    },
-   "total": 8368766,
+   "total": 17277852,
    "agent": "agent-af0c1d7826733d3be",
    "description": "Adjudicate law-group G319",
    "model_requested": "opus"
   },
   {
-   "input_tokens": 60,
-   "cache_creation_input_tokens": 141288,
-   "cache_read_input_tokens": 3162304,
-   "output_tokens": 14741,
-   "requests": 30,
-   "thinking_tokens": 7158,
+   "input_tokens": 118,
+   "cache_creation_input_tokens": 205581,
+   "cache_read_input_tokens": 9170628,
+   "output_tokens": 48093,
+   "requests": 59,
+   "thinking_tokens": 26318,
    "first": "2026-12-15T22:55:45.777Z",
-   "last": "2026-12-15T23:02:26.520Z",
+   "last": "2026-12-15T23:27:11.160Z",
    "models": {
-    "claude-opus-5-5": 30
+    "claude-opus-5-5": 59
    },
-   "total": 3318393,
+   "total": 9424420,
    "agent": "agent-ad203be397042373a",
    "description": "Adjudicate law-group G318",
    "model_requested": "opus"
   },
   {
-   "input_tokens": 16,
-   "cache_creation_input_tokens": 51712,
-   "cache_read_input_tokens": 492665,
-   "output_tokens": 2569,
-   "requests": 8,
-   "thinking_tokens": 778,
+   "input_tokens": 110,
+   "cache_creation_input_tokens": 234732,
+   "cache_read_input_tokens": 8808859,
+   "output_tokens": 50417,
+   "requests": 55,
+   "thinking_tokens": 26570,
    "first": "2026-12-15T23:02:40.629Z",
-   "last": "2026-12-15T23:03:39.503Z",
+   "last": "2026-12-15T23:14:40.771Z",
    "models": {
-    "claude-sonnet-5-5": 8
+    "claude-sonnet-5-5": 55
    },
-   "total": 546962,
+   "total": 9094118,
    "agent": "agent-a0eb4242156c8117e",
    "description": "Law-group review G322",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 30,
-   "cache_creation_input_tokens": 77533,
-   "cache_read_input_tokens": 1201509,
-   "output_tokens": 5086,
-   "requests": 15,
-   "thinking_tokens": 1560,
+   "input_tokens": 144,
+   "cache_creation_input_tokens": 308796,
+   "cache_read_input_tokens": 15210676,
+   "output_tokens": 66261,
+   "requests": 72,
+   "thinking_tokens": 37331,
    "first": "2026-12-15T23:02:40.746Z",
-   "last": "2026-12-15T23:04:17.875Z",
+   "last": "2026-12-15T23:14:32.538Z",
    "models": {
-    "claude-sonnet-5-5": 15
+    "claude-sonnet-5-5": 72
    },
-   "total": 1284158,
+   "total": 15585877,
    "agent": "agent-ae12b44adeee5c6bd",
    "description": "Law-group review G323",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 24,
-   "cache_creation_input_tokens": 54290,
-   "cache_read_input_tokens": 797645,
-   "output_tokens": 4663,
-   "requests": 12,
-   "thinking_tokens": 1814,
+   "input_tokens": 130,
+   "cache_creation_input_tokens": 243555,
+   "cache_read_input_tokens": 11084218,
+   "output_tokens": 74319,
+   "requests": 65,
+   "thinking_tokens": 42789,
    "first": "2026-12-15T23:02:40.849Z",
-   "last": "2026-12-15T23:04:03.582Z",
+   "last": "2026-12-15T23:15:13.100Z",
    "models": {
-    "claude-sonnet-5-5": 12
+    "claude-sonnet-5-5": 65
    },
-   "total": 856622,
+   "total": 11402222,
    "agent": "agent-a9c4e4a7b49385bde",
    "description": "Law-group review G328",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 18,
-   "cache_creation_input_tokens": 72251,
-   "cache_read_input_tokens": 605747,
-   "output_tokens": 3020,
-   "requests": 9,
-   "thinking_tokens": 1057,
+   "input_tokens": 56,
+   "cache_creation_input_tokens": 174245,
+   "cache_read_input_tokens": 3543877,
+   "output_tokens": 55587,
+   "requests": 28,
+   "thinking_tokens": 33851,
    "first": "2026-12-15T23:02:40.868Z",
-   "last": "2026-12-15T23:03:36.494Z",
+   "last": "2026-12-15T23:11:49.096Z",
    "models": {
-    "claude-sonnet-5-5": 9
+    "claude-sonnet-5-5": 28
    },
-   "total": 681036,
+   "total": 3773765,
    "agent": "agent-a389b781c6f2039ca",
    "description": "Law-group review G326",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 26,
-   "cache_creation_input_tokens": 74753,
-   "cache_read_input_tokens": 943334,
-   "output_tokens": 6520,
-   "requests": 13,
-   "thinking_tokens": 3868,
+   "input_tokens": 68,
+   "cache_creation_input_tokens": 158379,
+   "cache_read_input_tokens": 4004385,
+   "output_tokens": 37565,
+   "requests": 34,
+   "thinking_tokens": 18764,
    "first": "2026-12-15T23:02:41.018Z",
-   "last": "2026-12-15T23:04:20.628Z",
+   "last": "2026-12-15T23:09:04.626Z",
    "models": {
-    "claude-sonnet-5-5": 13
+    "claude-sonnet-5-5": 34
    },
-   "total": 1024633,
+   "total": 4200397,
    "agent": "agent-af0b70d791a263b13",
    "description": "Law-group review G325",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 18,
-   "cache_creation_input_tokens": 54182,
-   "cache_read_input_tokens": 559376,
-   "output_tokens": 3911,
-   "requests": 9,
-   "thinking_tokens": 1940,
+   "input_tokens": 74,
+   "cache_creation_input_tokens": 205512,
+   "cache_read_input_tokens": 5280099,
+   "output_tokens": 45323,
+   "requests": 37,
+   "thinking_tokens": 28110,
    "first": "2026-12-15T23:02:41.027Z",
-   "last": "2026-12-15T23:03:45.106Z",
+   "last": "2026-12-15T23:10:26.888Z",
    "models": {
-    "claude-sonnet-5-5": 9
+    "claude-sonnet-5-5": 37
    },
-   "total": 617487,
+   "total": 5531008,
    "agent": "agent-a32a3f53c3a6d198e",
    "description": "Law-group review G329",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 12,
-   "cache_creation_input_tokens": 56100,
-   "cache_read_input_tokens": 334671,
-   "output_tokens": 2512,
-   "requests": 6,
-   "thinking_tokens": 849,
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 88013,
+   "cache_read_input_tokens": 1267254,
+   "output_tokens": 16072,
+   "requests": 15,
+   "thinking_tokens": 6538,
    "first": "2026-12-15T23:02:41.192Z",
-   "last": "2026-12-15T23:03:35.506Z",
+   "last": "2026-12-15T23:05:43.487Z",
    "models": {
-    "claude-sonnet-5-5": 6
+    "claude-sonnet-5-5": 15
    },
-   "total": 393295,
+   "total": 1371369,
    "agent": "agent-a1d6b1b7592afdce6",
    "description": "Law-group review G332",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 16,
-   "cache_creation_input_tokens": 62136,
-   "cache_read_input_tokens": 516334,
-   "output_tokens": 1573,
-   "requests": 8,
-   "thinking_tokens": 161,
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 84389,
+   "cache_read_input_tokens": 919811,
+   "output_tokens": 15815,
+   "requests": 12,
+   "thinking_tokens": 7709,
    "first": "2026-12-15T23:02:41.204Z",
-   "last": "2026-12-15T23:03:27.459Z",
+   "last": "2026-12-15T23:05:28.843Z",
    "models": {
-    "claude-sonnet-5-5": 8
+    "claude-sonnet-5-5": 12
    },
-   "total": 580059,
+   "total": 1020039,
    "agent": "agent-ac40b1e732ad300ed",
    "description": "Law-group review G324",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 22,
-   "cache_creation_input_tokens": 63817,
-   "cache_read_input_tokens": 747837,
-   "output_tokens": 3740,
-   "requests": 11,
-   "thinking_tokens": 1592,
+   "input_tokens": 52,
+   "cache_creation_input_tokens": 134429,
+   "cache_read_input_tokens": 2828511,
+   "output_tokens": 29710,
+   "requests": 26,
+   "thinking_tokens": 13221,
    "first": "2026-12-15T23:02:41.238Z",
-   "last": "2026-12-15T23:03:48.474Z",
+   "last": "2026-12-15T23:07:29.284Z",
    "models": {
-    "claude-sonnet-5-5": 11
+    "claude-sonnet-5-5": 26
    },
-   "total": 815416,
+   "total": 2992702,
    "agent": "agent-a5774809549da929c",
    "description": "Law-group review G327",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 26,
-   "cache_creation_input_tokens": 84651,
-   "cache_read_input_tokens": 999128,
-   "output_tokens": 5317,
-   "requests": 13,
-   "thinking_tokens": 2384,
+   "input_tokens": 122,
+   "cache_creation_input_tokens": 195614,
+   "cache_read_input_tokens": 9315226,
+   "output_tokens": 49825,
+   "requests": 61,
+   "thinking_tokens": 23544,
    "first": "2026-12-15T23:02:41.242Z",
-   "last": "2026-12-15T23:04:23.759Z",
+   "last": "2026-12-15T23:11:40.199Z",
    "models": {
-    "claude-sonnet-5-5": 13
+    "claude-sonnet-5-5": 61
    },
-   "total": 1089122,
+   "total": 9560787,
    "agent": "agent-afc325d3a36ad3d20",
    "description": "Law-group review G330",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 14,
-   "cache_creation_input_tokens": 45462,
-   "cache_read_input_tokens": 412798,
-   "output_tokens": 1840,
-   "requests": 7,
-   "thinking_tokens": 427,
+   "input_tokens": 92,
+   "cache_creation_input_tokens": 212691,
+   "cache_read_input_tokens": 6984098,
+   "output_tokens": 44845,
+   "requests": 46,
+   "thinking_tokens": 21560,
    "first": "2026-12-15T23:02:41.251Z",
-   "last": "2026-12-15T23:04:12.437Z",
+   "last": "2026-12-15T23:12:08.940Z",
    "models": {
-    "claude-sonnet-5-5": 7
+    "claude-sonnet-5-5": 46
    },
-   "total": 460114,
+   "total": 7241726,
    "agent": "agent-ac2c972f556ebd07a",
    "description": "Law-group review G331",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 24,
-   "cache_creation_input_tokens": 75032,
-   "cache_read_input_tokens": 833965,
-   "output_tokens": 3953,
-   "requests": 12,
-   "thinking_tokens": 1694,
+   "input_tokens": 44,
+   "cache_creation_input_tokens": 113469,
+   "cache_read_input_tokens": 2120510,
+   "output_tokens": 23603,
+   "requests": 22,
+   "thinking_tokens": 9790,
    "first": "2026-12-15T23:02:41.294Z",
-   "last": "2026-12-15T23:04:08.367Z",
+   "last": "2026-12-15T23:06:47.718Z",
    "models": {
-    "claude-sonnet-5-5": 12
+    "claude-sonnet-5-5": 22
    },
-   "total": 912974,
+   "total": 2257626,
    "agent": "agent-affe15217ebd04944",
    "description": "Law-group review G321",
    "model_requested": "sonnet"
   },
   {
-   "input_tokens": 18,
-   "cache_creation_input_tokens": 50179,
-   "cache_read_input_tokens": 537287,
-   "output_tokens": 3121,
-   "requests": 9,
-   "thinking_tokens": 918,
+   "input_tokens": 126,
+   "cache_creation_input_tokens": 227818,
+   "cache_read_input_tokens": 9868587,
+   "output_tokens": 59848,
+   "requests": 63,
+   "thinking_tokens": 36757,
    "first": "2026-12-15T23:03:11.890Z",
-   "last": "2026-12-15T23:04:17.871Z",
+   "last": "2026-12-15T23:16:34.930Z",
    "models": {
-    "claude-opus-5-5": 9
+    "claude-opus-5-5": 63
    },
-   "total": 590605,
+   "total": 10156379,
    "agent": "agent-aec772174b42a19c7",
    "description": "Adjudicate law-group G317",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 56,
+   "cache_creation_input_tokens": 115625,
+   "cache_read_input_tokens": 2723476,
+   "output_tokens": 36263,
+   "requests": 28,
+   "thinking_tokens": 23642,
+   "first": "2026-12-15T23:06:51.218Z",
+   "last": "2026-12-15T23:12:57.953Z",
+   "models": {
+    "claude-opus-5-5": 28
+   },
+   "total": 2875420,
+   "agent": "agent-aaa14b5db9c8e5e4a",
+   "description": "Adjudicate law-group G324",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 92,
+   "cache_creation_input_tokens": 156440,
+   "cache_read_input_tokens": 5544679,
+   "output_tokens": 45789,
+   "requests": 46,
+   "thinking_tokens": 28746,
+   "first": "2026-12-15T23:06:51.220Z",
+   "last": "2026-12-15T23:15:22.566Z",
+   "models": {
+    "claude-opus-5-5": 46
+   },
+   "total": 5747000,
+   "agent": "agent-ae0f31da914157bc0",
+   "description": "Adjudicate law-group G332",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 92,
+   "cache_creation_input_tokens": 188076,
+   "cache_read_input_tokens": 6098798,
+   "output_tokens": 43152,
+   "requests": 46,
+   "thinking_tokens": 25482,
+   "first": "2026-12-15T23:07:24.549Z",
+   "last": "2026-12-15T23:15:40.957Z",
+   "models": {
+    "claude-opus-5-5": 46
+   },
+   "total": 6330118,
+   "agent": "agent-a3e41fa6216c13322",
+   "description": "Adjudicate law-group G321",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 144,
+   "cache_creation_input_tokens": 222075,
+   "cache_read_input_tokens": 11534608,
+   "output_tokens": 75353,
+   "requests": 71,
+   "thinking_tokens": 47457,
+   "first": "2026-12-15T23:07:56.847Z",
+   "last": "2026-12-15T23:23:41.189Z",
+   "models": {
+    "claude-opus-5-5": 71
+   },
+   "total": 11832180,
+   "agent": "agent-acd44a4ede33001e6",
+   "description": "Adjudicate law-group G327",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 96,
+   "cache_creation_input_tokens": 227682,
+   "cache_read_input_tokens": 7177286,
+   "output_tokens": 62890,
+   "requests": 48,
+   "thinking_tokens": 42938,
+   "first": "2026-12-15T23:09:28.717Z",
+   "last": "2026-12-15T23:21:30.973Z",
+   "models": {
+    "claude-opus-5-5": 48
+   },
+   "total": 7467954,
+   "agent": "agent-a677c33a8aad31307",
+   "description": "Adjudicate law-group G325",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 94,
+   "cache_creation_input_tokens": 167828,
+   "cache_read_input_tokens": 5934764,
+   "output_tokens": 54527,
+   "requests": 47,
+   "thinking_tokens": 33297,
+   "first": "2026-12-15T23:10:42.236Z",
+   "last": "2026-12-15T23:22:55.156Z",
+   "models": {
+    "claude-opus-5-5": 47
+   },
+   "total": 6157213,
+   "agent": "agent-a2328c5a9beb7004e",
+   "description": "Adjudicate law-group G329",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 140,
+   "cache_creation_input_tokens": 277523,
+   "cache_read_input_tokens": 11755870,
+   "output_tokens": 95638,
+   "requests": 70,
+   "thinking_tokens": 64728,
+   "first": "2026-12-15T23:11:57.563Z",
+   "last": "2026-12-15T23:28:42.508Z",
+   "models": {
+    "claude-opus-5-5": 70
+   },
+   "total": 12129171,
+   "agent": "agent-a7d71a8534529e5e2",
+   "description": "Adjudicate law-group G330",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 122,
+   "cache_creation_input_tokens": 281337,
+   "cache_read_input_tokens": 10311973,
+   "output_tokens": 75558,
+   "requests": 61,
+   "thinking_tokens": 58438,
+   "first": "2026-12-15T23:12:12.692Z",
+   "last": "2026-12-15T23:27:28.087Z",
+   "models": {
+    "claude-opus-5-5": 61
+   },
+   "total": 10668990,
+   "agent": "agent-a2cbfe3c725509dad",
+   "description": "Adjudicate law-group G326",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 142,
+   "cache_creation_input_tokens": 265736,
+   "cache_read_input_tokens": 11869824,
+   "output_tokens": 86308,
+   "requests": 71,
+   "thinking_tokens": 56363,
+   "first": "2026-12-15T23:12:32.341Z",
+   "last": "2026-12-15T23:26:36.024Z",
+   "models": {
+    "claude-opus-5-5": 71
+   },
+   "total": 12222010,
+   "agent": "agent-ae2b21fd4bd208d67",
+   "description": "Adjudicate law-group G331",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 140,
+   "cache_creation_input_tokens": 303830,
+   "cache_read_input_tokens": 13652235,
+   "output_tokens": 67447,
+   "requests": 70,
+   "thinking_tokens": 50718,
+   "first": "2026-12-15T23:14:49.256Z",
+   "last": "2026-12-15T23:29:13.605Z",
+   "models": {
+    "claude-opus-5-5": 70
+   },
+   "total": 14023652,
+   "agent": "agent-aae212893bfa908b3",
+   "description": "Adjudicate law-group G323",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 100,
+   "cache_creation_input_tokens": 263082,
+   "cache_read_input_tokens": 7735759,
+   "output_tokens": 55812,
+   "requests": 50,
+   "thinking_tokens": 42565,
+   "first": "2026-12-15T23:15:05.626Z",
+   "last": "2026-12-15T23:29:38.905Z",
+   "models": {
+    "claude-opus-5-5": 50
+   },
+   "total": 8054753,
+   "agent": "agent-a5fb7c4f1a8fd7dce",
+   "description": "Adjudicate law-group G322",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 108,
+   "cache_creation_input_tokens": 298003,
+   "cache_read_input_tokens": 9727170,
+   "output_tokens": 76970,
+   "requests": 54,
+   "thinking_tokens": 64603,
+   "first": "2026-12-15T23:15:30.365Z",
+   "last": "2026-12-15T23:29:48.393Z",
+   "models": {
+    "claude-opus-5-5": 54
+   },
+   "total": 10102251,
+   "agent": "agent-a98782eab3b4725c1",
+   "description": "Adjudicate law-group G328",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 40,
+   "cache_creation_input_tokens": 119609,
+   "cache_read_input_tokens": 1959215,
+   "output_tokens": 35066,
+   "requests": 20,
+   "thinking_tokens": 18133,
+   "first": "2026-12-15T23:18:49.208Z",
+   "last": "2026-12-15T23:24:09.330Z",
+   "models": {
+    "claude-sonnet-5-5": 20
+   },
+   "total": 2113930,
+   "agent": "agent-aa1fc2b95854fe5a0",
+   "description": "Law-group review G333",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 66,
+   "cache_creation_input_tokens": 180156,
+   "cache_read_input_tokens": 4344066,
+   "output_tokens": 35951,
+   "requests": 33,
+   "thinking_tokens": 18337,
+   "first": "2026-12-15T23:18:49.568Z",
+   "last": "2026-12-15T23:25:49.211Z",
+   "models": {
+    "claude-sonnet-5-5": 33
+   },
+   "total": 4560239,
+   "agent": "agent-a472b1f07f19ec38b",
+   "description": "Law-group review G343",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 62,
+   "cache_creation_input_tokens": 144922,
+   "cache_read_input_tokens": 3726618,
+   "output_tokens": 34959,
+   "requests": 31,
+   "thinking_tokens": 21743,
+   "first": "2026-12-15T23:18:49.681Z",
+   "last": "2026-12-15T23:28:05.474Z",
+   "models": {
+    "claude-sonnet-5-5": 31
+   },
+   "total": 3906561,
+   "agent": "agent-a94e9e5a884335a7a",
+   "description": "Law-group review G336",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 68,
+   "cache_creation_input_tokens": 149840,
+   "cache_read_input_tokens": 3840730,
+   "output_tokens": 30533,
+   "requests": 34,
+   "thinking_tokens": 14611,
+   "first": "2026-12-15T23:18:49.906Z",
+   "last": "2026-12-15T23:24:22.238Z",
+   "models": {
+    "claude-sonnet-5-5": 34
+   },
+   "total": 4021171,
+   "agent": "agent-aaf123dfaa285566c",
+   "description": "Law-group review G335",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 86,
+   "cache_creation_input_tokens": 198414,
+   "cache_read_input_tokens": 6395594,
+   "output_tokens": 45157,
+   "requests": 43,
+   "thinking_tokens": 26058,
+   "first": "2026-12-15T23:18:49.953Z",
+   "last": "2026-12-15T23:27:06.730Z",
+   "models": {
+    "claude-sonnet-5-5": 43
+   },
+   "total": 6639251,
+   "agent": "agent-a41202cfe5a84b0dd",
+   "description": "Law-group review G341",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 62,
+   "cache_creation_input_tokens": 140031,
+   "cache_read_input_tokens": 3470581,
+   "output_tokens": 35105,
+   "requests": 31,
+   "thinking_tokens": 17515,
+   "first": "2026-12-15T23:18:49.976Z",
+   "last": "2026-12-15T23:24:57.402Z",
+   "models": {
+    "claude-sonnet-5-5": 31
+   },
+   "total": 3645779,
+   "agent": "agent-a35b4410b37cb5070",
+   "description": "Law-group review G338",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 42,
+   "cache_creation_input_tokens": 107603,
+   "cache_read_input_tokens": 2088831,
+   "output_tokens": 23280,
+   "requests": 21,
+   "thinking_tokens": 9573,
+   "first": "2026-12-15T23:18:50.073Z",
+   "last": "2026-12-15T23:22:56.739Z",
+   "models": {
+    "claude-sonnet-5-5": 21
+   },
+   "total": 2219756,
+   "agent": "agent-a7ddccae371d2a12c",
+   "description": "Law-group review G342",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 86,
+   "cache_creation_input_tokens": 160150,
+   "cache_read_input_tokens": 5322414,
+   "output_tokens": 45930,
+   "requests": 43,
+   "thinking_tokens": 25078,
+   "first": "2026-12-15T23:18:50.642Z",
+   "last": "2026-12-15T23:27:48.131Z",
+   "models": {
+    "claude-sonnet-5-5": 43
+   },
+   "total": 5528580,
+   "agent": "agent-ab3aa46246e59faa9",
+   "description": "Law-group review G339",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 56,
+   "cache_creation_input_tokens": 156236,
+   "cache_read_input_tokens": 3629324,
+   "output_tokens": 32181,
+   "requests": 28,
+   "thinking_tokens": 17442,
+   "first": "2026-12-15T23:18:50.656Z",
+   "last": "2026-12-15T23:24:34.165Z",
+   "models": {
+    "claude-sonnet-5-5": 28
+   },
+   "total": 3817797,
+   "agent": "agent-a66d37892c2440c2d",
+   "description": "Law-group review G337",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 86,
+   "cache_creation_input_tokens": 249540,
+   "cache_read_input_tokens": 6935249,
+   "output_tokens": 50541,
+   "requests": 43,
+   "thinking_tokens": 27219,
+   "first": "2026-12-15T23:18:50.700Z",
+   "last": "2026-12-15T23:27:26.391Z",
+   "models": {
+    "claude-sonnet-5-5": 43
+   },
+   "total": 7235416,
+   "agent": "agent-a82feaac58fb609c9",
+   "description": "Law-group review G340",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 96,
+   "cache_creation_input_tokens": 200579,
+   "cache_read_input_tokens": 6293304,
+   "output_tokens": 44305,
+   "requests": 47,
+   "thinking_tokens": 23758,
+   "first": "2026-12-15T23:18:50.718Z",
+   "last": "2026-12-15T23:28:33.031Z",
+   "models": {
+    "claude-sonnet-5-5": 47
+   },
+   "total": 6538284,
+   "agent": "agent-ad503e2fe2669b252",
+   "description": "Law-group review G334",
+   "model_requested": "sonnet"
+  },
+  {
+   "input_tokens": 40,
+   "cache_creation_input_tokens": 108201,
+   "cache_read_input_tokens": 1504029,
+   "output_tokens": 27980,
+   "requests": 20,
+   "thinking_tokens": 23746,
+   "first": "2026-12-15T23:23:28.995Z",
+   "last": "2026-12-15T23:29:50.993Z",
+   "models": {
+    "claude-opus-5-5": 20
+   },
+   "total": 1640250,
+   "agent": "agent-ada68813305ae1db8",
+   "description": "Adjudicate law-group G342",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 64,
+   "cache_creation_input_tokens": 152818,
+   "cache_read_input_tokens": 3595371,
+   "output_tokens": 22960,
+   "requests": 32,
+   "thinking_tokens": 15523,
+   "first": "2026-12-15T23:25:14.265Z",
+   "last": "2026-12-15T23:29:29.242Z",
+   "models": {
+    "claude-opus-5-5": 32
+   },
+   "total": 3771213,
+   "agent": "agent-a313c81257a1b83d7",
+   "description": "Adjudicate law-group G337",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 44,
+   "cache_creation_input_tokens": 102747,
+   "cache_read_input_tokens": 2124411,
+   "output_tokens": 6453,
+   "requests": 22,
+   "thinking_tokens": 1858,
+   "first": "2026-12-15T23:25:14.383Z",
+   "last": "2026-12-15T23:27:37.169Z",
+   "models": {
+    "claude-opus-5-5": 22
+   },
+   "total": 2233655,
+   "agent": "agent-a213214b8089920cf",
+   "description": "Adjudicate law-group G333",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 42,
+   "cache_creation_input_tokens": 75170,
+   "cache_read_input_tokens": 1653374,
+   "output_tokens": 7434,
+   "requests": 21,
+   "thinking_tokens": 1587,
+   "first": "2026-12-15T23:25:14.384Z",
+   "last": "2026-12-15T23:29:37.550Z",
+   "models": {
+    "claude-opus-5-5": 21
+   },
+   "total": 1736020,
+   "agent": "agent-a713c2e212777694b",
+   "description": "Adjudicate law-group G335",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 44,
+   "cache_creation_input_tokens": 90017,
+   "cache_read_input_tokens": 1810043,
+   "output_tokens": 21048,
+   "requests": 22,
+   "thinking_tokens": 16111,
+   "first": "2026-12-15T23:25:34.644Z",
+   "last": "2026-12-15T23:29:25.909Z",
+   "models": {
+    "claude-opus-5-5": 22
+   },
+   "total": 1921152,
+   "agent": "agent-a17ca7f5ed7c98edc",
+   "description": "Adjudicate law-group G338",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 54,
+   "cache_creation_input_tokens": 121394,
+   "cache_read_input_tokens": 2698267,
+   "output_tokens": 10896,
+   "requests": 27,
+   "thinking_tokens": 4269,
+   "first": "2026-12-15T23:26:17.872Z",
+   "last": "2026-12-15T23:29:12.407Z",
+   "models": {
+    "claude-opus-5-5": 27
+   },
+   "total": 2830611,
+   "agent": "agent-a8151146a59c597cd",
+   "description": "Adjudicate law-group G343",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 56,
+   "cache_creation_input_tokens": 109491,
+   "cache_read_input_tokens": 2387632,
+   "output_tokens": 12075,
+   "requests": 28,
+   "thinking_tokens": 5689,
+   "first": "2026-12-15T23:27:36.219Z",
+   "last": "2026-12-15T23:30:00.602Z",
+   "models": {
+    "claude-opus-5-5": 28
+   },
+   "total": 2509254,
+   "agent": "agent-aef51aa5df8418485",
+   "description": "Adjudicate law-group G341",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 36,
+   "cache_creation_input_tokens": 71965,
+   "cache_read_input_tokens": 1384283,
+   "output_tokens": 4894,
+   "requests": 18,
+   "thinking_tokens": 918,
+   "first": "2026-12-15T23:28:20.860Z",
+   "last": "2026-12-15T23:29:37.079Z",
+   "models": {
+    "claude-opus-5-5": 18
+   },
+   "total": 1461178,
+   "agent": "agent-a33a55d40f24fad5d",
+   "description": "Adjudicate law-group G339",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 56506,
+   "cache_read_input_tokens": 872117,
+   "output_tokens": 3923,
+   "requests": 13,
+   "thinking_tokens": 772,
+   "first": "2026-12-15T23:28:20.862Z",
+   "last": "2026-12-15T23:29:26.629Z",
+   "models": {
+    "claude-opus-5-5": 13
+   },
+   "total": 932572,
+   "agent": "agent-a8e520ce5f31d3ebb",
+   "description": "Adjudicate law-group G340",
+   "model_requested": "opus"
+  },
+  {
+   "input_tokens": 36,
+   "cache_creation_input_tokens": 85445,
+   "cache_read_input_tokens": 1493632,
+   "output_tokens": 5627,
+   "requests": 18,
+   "thinking_tokens": 1410,
+   "first": "2026-12-15T23:28:39.897Z",
+   "last": "2026-12-15T23:29:43.593Z",
+   "models": {
+    "claude-opus-5-5": 18
+   },
+   "total": 1584740,
+   "agent": "agent-ae560e6fd039de096",
+   "description": "Adjudicate law-group G336",
    "model_requested": "opus"
   }
  ]

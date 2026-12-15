@@ -706,3 +706,31 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   2010/85/2422).
 - Not checked: EU texts (Reg. 3577/92, Dir. 2002/59, SOLAS, EMIR čl. 35, Reg. 2016/1191 and the EU hygiene and
   pension directives); EUR-Lex holds titles only for most of them.
+
+## Round 36 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G310-G320 (11 batches): sustav civilne zaštite, mjeriteljstvo, higijena hrane, služba u Oružanim
+  snagama, zdravstvena zaštita, zaštita na radu, socijalna skrb, sustav državne uprave, ustanove, lijekovi, obvezni
+  mirovinski fondovi. Round 37 (G321-G332) and round 38 (G333-G343) are in adjudication.
+- Results: 83 rows adjudicated: 39 confirmed (18 high, 20 medium, 1 low), 43 rejected, 1 unsure (G317-05: whether
+  the Vijeće opinion and union consultation required by the pay law preceded the DZS decree's pay coefficients).
+- Report: law-group final 1582 (819 high / 700 medium / 63 low); 930 of 1675 new bylaws in force have a confirmed
+  defect (563 a high one). The report counts every adjudication on disk, so round-37 batches already closed are
+  included.
+- Strongest: municipalities told to fill civil-protection units from voter rolls, military records and utility
+  lists, and blood group recorded for every unit member (G310-07/11); ordinary guards may search and bring in
+  civilians (G313-02); the hunters' association made sole trainer and examiner of game inspectors, and shellfish
+  purification allowed only in Croatian plants (G312-04/01); nurses pay for a repeat specialist exam, every breach
+  of working hours a serious breach of duty, inspection powers over private defibrillator owners (G314-06/02/11);
+  "nacionalnost" a mandatory field for every social-welfare user (G316-03); the metrology office given vehicle
+  market surveillance and withdrawal powers by an internal-organisation decree (G317-00); adverse-reaction reports
+  barred from liability proceedings, and all shortage-monitoring data kept secret (G319-08/14); the metrology office
+  freed from liability for destroyed samples (G311-03); a capital-report audit with no delegation since 2018
+  (G320-02).
+- Cost: 5.47M subagent tokens (G310-G320).
+- Notes: the Hrvatski restauratorski zavod Uredba 1997/2/27 keeps a 7-member board although 2022/83/1245 čl. 37
+  st. 1 allows 3 or 5 (found by the G318 adjudicator, not yet reviewed). check_adj_quotes.py checks quotes only
+  against the base bylaw; quotes taken from an amending act (G319-02, from 2015/107/2092) are verified with
+  scratch/find_quote_nn.py. The G321 adjudicator reports some 4,400 NN acts published since 2024 missing from the
+  cache, so in-force checks for recent acts partly rest on index titles.
+- Not checked: EU texts (MDR, Dir. 2011/24, Reg. 2022/123, Reg. 2018/858, GDPR), the Uredba o nazivima radnih
+  mjesta NN 22/24 (not cached).
