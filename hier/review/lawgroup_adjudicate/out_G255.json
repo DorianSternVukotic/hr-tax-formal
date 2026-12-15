@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G255-00",
+  "bylaw": "2024/153/2541",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 12. st. 2.-3. i čl. 13.",
+  "bylaw_quote": "Upisnik iz stavka 1. ovoga članka javno je dostupan na mrežnoj stranici Agencije.",
+  "law_provision": "Zakon o hrani, čl. 20. st. 5. i st. 2. (2023/18/302); Zakon o Hrvatskoj agenciji za poljoprivredu i hranu, čl. 3. (2018/111/2143)",
+  "law_quote": "Ministar nadležan za poljoprivredu pravilnikom uređuje postupak i rokove izdavanja znanstvenog mišljenja",
+  "reason": "Čl. 20 st. 2 of the Zakon leaves to the Agency's general acts the »sadržaj, obrazloženje, objava i uvjeti izrade znanstvenog mišljenja«, i.e. the content and publication of the opinions themselves. Čl. 12-13 of the Pravilnik do not regulate how opinions are published: they set up a register of requests whose stated purpose is that it »omogućuje praćenje procesa izrade znanstvenog mišljenja« (čl. 12 st. 2), listing only procedural data (file number, applicant, dates, subject, status, deadline). That is part of the »postupak i rokove izdavanja znanstvenog mišljenja« delegated to the minister by čl. 20 st. 5, and the HAPIH Act already gives the Agency the task of »obavještavanje javnosti o pitanjima u okviru djelatnosti Agencije«. The duty falls on the Agency itself, not on citizens, and no right is limited. At most there is some overlap of regulatory spheres, which is not a conflict with the law. The Zakon has not been amended since NN 18/23, and the Pravilnik is still in force.",
+  "one_line": "The ministry's rule that the food agency keep a public online register of requests for scientific opinions is part of the procedure the law lets the minister regulate, so it does not breach the law."
+ },
+ {
+  "key": "G255-06",
+  "bylaw": "2025/42/583",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6. st. 1. i 2.",
+  "bylaw_quote": "Institucije s Popisa elektroničkim putem obavještavaju Agenciju o promjenama u podacima iz članka 5. stavka 2. ovoga Pravilnika u roku od 30 dana od dana nastale promjene.",
+  "law_provision": "Zakon o hrani, čl. 22. st. 1. i 5. (2023/18/302)",
+  "law_quote": "Hrvatska agencija za poljoprivredu i hranu uspostavlja i koordinira nacionalnu mrežu institucija te provjerava udovoljavaju li institucije uvjetima propisanima za nacionalnu mrežu institucija propisom iz stavka 5. ovoga članka.",
+  "reason": "The law itself gives the Agency a continuing task of checking whether listed institutions meet the conditions set by the st. 5 pravilnik (čl. 22 st. 1). St. 5 authorises the minister to set the »pravila uspostave nacionalne mreže institucija te kriterije za uvrštavanje«. A duty on listed institutions to report changes in their application data, and the loss of the criteria, is what makes that statutory check possible; it is not a free-standing new obligation. Listing is voluntary: institutions apply (čl. 5) and may ask to be removed at any time (čl. 6 st. 4). The only consequence of not reporting is that the institution may lose its listing: neither the bylaw nor the Zakon's offence provisions (čl. 37-40) attach a fine or other sanction. This is detail within the authorisation, not a duty without a legal basis.",
+  "one_line": "Requiring institutions that volunteer for the national food-safety network to report changes within 30 days is a normal condition of membership that supports the agency's legal duty to check them, not a new legal obligation without a basis in law."
+ },
+ {
+  "key": "G255-07",
+  "bylaw": "2025/42/583",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "remedies",
+  "bylaw_provision": "čl. 6. st. 3.",
+  "bylaw_quote": "U slučaju da Agencija utvrdi da je institucija s Popisa prestala udovoljavati kriterijima propisanim člankom 4. ovoga Pravilnika istu briše s Popisa institucija.",
+  "law_provision": "Zakon o hrani, čl. 22. st. 1. (2023/18/302); Zakon o općem upravnom postupku, čl. 3. st. 2. (2009/47/1065)",
+  "law_quote": "provjerava udovoljavaju li institucije uvjetima propisanima za nacionalnu mrežu institucija propisom iz stavka 5. ovoga članka",
+  "reason": "Under čl. 22 st. 1 of the Zakon, membership depends on meeting the conditions and the Agency must verify them. Removing an institution that no longer meets them is the inherent counterpart of listing, not a new sanction. Under čl. 7 st. 4 of the Pravilnik, list updates are made »uz suglasnost nadležnog tijela«, which mirrors the consent step of čl. 22 st. 3-4. The bylaw's silence on hearing, reasons and appeal does not remove a remedy. If deletion affects a party's rights or legal interests, ZUP applies by force of law, to administrative matters (čl. 3 st. 1) and to »svako drugo postupanje javnopravnih tijela iz područja upravnog prava, koje ima neposredan učinak na prava, obveze ili pravne interese stranaka« (čl. 3 st. 2), together with the remedies that follow. If it does not, there is no right left unprotected.",
+  "one_line": "Removing an institution from the voluntary national network once it no longer meets the criteria follows from the law, and general administrative-procedure law still gives it a hearing and remedies, so no remedy is taken away."
+ },
+ {
+  "key": "G255-08",
+  "bylaw": "2025/42/583",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 5. st. 2.",
+  "bylaw_quote": "popis djelatnika sa znanstvenim stupnjem veznim za područje sigurnosti hrane i hrane za životinje, uključujući zdravlje i dobrobit životinja te zdravlje bilja, uključujući kontakt podatke i naziv organizacijske jedinice institucije",
+  "law_provision": "Ustav RH, čl. 37. (2010/85/2422); Zakon o hrani, čl. 22. st. 3. (2023/18/302)",
+  "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+  "reason": "The data are the names, work contact details and organisational unit of an institution's scientific and professional staff. The institution submits them in a voluntary application, to show that it meets the expertise criteria. The Zakon itself requires the Agency to send the ministry »dokaze da predložene institucije udovoljavaju uvjetima« (čl. 22 st. 3). For criteria such as having »visoku razinu stručnosti« (Pravilnik čl. 4 d), that evidence necessarily identifies the experts, so the collection follows from a statutory procedure and is not created by the bylaw. The general conditions for processing by a public body are set by the directly applicable GDPR, which the Zakon o provedbi Opće uredbe o zaštiti podataka (2018/42/805) implements; I did not check the GDPR text itself. Ustav čl. 37 does not require each field of an application form to be listed in a statute.",
+  "one_line": "Asking institutions that apply to the network for a list of their experts with work contact details follows from the law's requirement to prove the criteria are met, within general data-protection law, so it is not unconstitutional."
+ },
+ {
+  "key": "G255-09",
+  "bylaw": "2025/85/1129",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4. st. 1.",
+  "bylaw_quote": "Hrana se ne smije staviti na tržište ako nije označena lot oznakom.",
+  "law_provision": "Zakon o hrani, čl. 33. st. 8. i st. 1., čl. 38. st. 1. t. 6., čl. 42. st. 1., čl. 43. (2023/18/302)",
+  "law_quote": "pravilnikom uređuje sadržaj, oblik i način navođenja oznaka ili znakova koji omogućuju identifikaciju serije ili lota kojemu hrana pripada.",
+  "reason": "The lot authorisation sits in čl. 33 »Obveze subjekata«, and čl. 33 st. 1 makes it a statutory duty of operators to comply with »propisima donesenim na temelju ovoga Zakona«. The legislature also kept the 2013 lot Pravilnik (NN 26/13) in force (čl. 43) and ordered a new one under čl. 33 st. 8 within a year (čl. 42 st. 1). It therefore knowingly delegated the whole lot regime, and the »sadržaj« of the lot-marking rules includes when a mark is required. The Zakon further recognises and sanctions a duty to mark or identify food for traceability under Reg. 178/2002 Art. 18(4): an operator commits an offence if it »ne označi ili na drugi način ne identificira hranu ili hranu za životinje kako bi se omogućila sljedivost« (čl. 38 st. 1 t. 6). The Pravilnik transposes Directive 2011/91/EU (čl. 2). A directive cannot bind operators directly, so a national measure is needed, and the Zakon assigned that measure to this pravilnik. The bylaw's exemptions (čl. 4 st. 2, čl. 7) narrow the duty, and the bylaw creates no sanction. Not checked: the EU texts (Directive 2011/91, Reg. 178/2002, Reg. 1169/2011) are not cached; this conclusion relies only on Croatian texts.",
+  "one_line": "The rule that food may not be sold without a lot number is within what the Food Act lets the minister regulate: the Act places lot marking among operators' duties and requires operators to follow such regulations."
+ }
+]
