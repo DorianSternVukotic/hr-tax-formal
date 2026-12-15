@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G202-00",
+  "bylaw": "2016/12/302",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/12/302",
+   "title": "Pravilnik o polaganju stručnog ispita, obuci i usavršavanju povjerenika",
+   "id": "2016/12/302#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 1. i 3. (uz čl. 7. st. 3. i čl. 9. st. 2.)",
+   "bylaw_quote": "Visinu troškova iz stavka 1. ovog članka i nagrade iz stavka 2. ovog članka posebnim rješenjem određuje ministar.",
+   "law_provision": "Zakon o stečaju potrošača, čl. 35. st. 5. (NN 100/15, 2015/100/1936)",
+   "law_quote": "propisat će pravilnikom program, pretpostavke i način polaganja stručnoga ispita za povjerenike, stručne obuke i stručnoga usavršavanja",
+   "explanation": "Art. 35(5) of the law authorises the minister to prescribe the programme, preconditions and manner of taking the exam, the training and the continuing education. It does not provide for any fee or cost payable by the candidate, nor for remuneration of commission members. Art. 6 makes the candidate bear the exam costs (st. 1), fixes the amount by a separate ministerial 'rješenje' (st. 3), art. 7(3) makes proof of payment a condition of the application and art. 9(2) forfeits the payment if the candidate does not appear. This is a duty to pay money and a forfeiture, set without a statutory basis (Ustav čl. 16, 54-55). I searched the whole Zakon o stečaju potrošača (čl. 32-36, 43 and the rest) and the Zakon o upravnim pristojbama/Uredba o Tarifi upravnih pristojbi (2021/92/1662, no item for this exam) and the Zakon o Pravosudnoj akademiji (2019/52/993); none authorises an exam fee. In data/nn_index.jsonl I found no published rješenje fixing the amount, so the amount is not set in any published norm.",
+   "defence": "Costs of the examination are part of the 'način polaganja' and are a cost-recovery charge for the state, not a levy; the amount is fixed by an individual act of the minister, and the sister rulebook for stečajni upravitelji has the same rule.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G202-01",
+  "bylaw": "2016/12/302",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/12/302",
+   "title": "Pravilnik o polaganju stručnog ispita, obuci i usavršavanju povjerenika",
+   "id": "2016/12/302#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 19.",
+   "bylaw_quote": "Pravne izvore za polaganje stručnog ispita utvrđuje Ispitno povjerenstvo.",
+   "law_provision": "Zakon o stečaju potrošača, čl. 35. st. 5. (NN 100/15, 2015/100/1936)",
+   "law_quote": "propisat će pravilnikom program, pretpostavke i način polaganja stručnoga ispita za povjerenike, stručne obuke i stručnoga usavršavanja",
+   "explanation": "The law orders the minister to prescribe the programme of the exam by pravilnik. After 2019/1/23 (čl. 3-4) the Pravilnik deleted the lists of legal sources (former čl. 19-25) and leaves the content of the exam to the Ispitno povjerenstvo, with no requirement that it be published. The syllabus a candidate must master is therefore no longer set by the pravilnik but by an unpublished decision of a three-member commission, which is a sub-delegation of the very matter that art. 35(5) assigns to the minister's pravilnik (Ustav čl. 90: binding rules must be published). Čl. 1(1) and čl. 2 still say the exam is taken 'prema programu propisanom ovim Pravilnikom', which is no longer true.",
+   "defence": "The pravilnik still fixes the subjects (čl. 10) and the commission only identifies the sources inside them; detailed reading lists are technical, not normative.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G202-02",
+  "bylaw": "2016/12/302",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/12/302",
+   "title": "Pravilnik o polaganju stručnog ispita, obuci i usavršavanju povjerenika",
+   "id": "2016/12/302#3",
+   "category": "procedure",
+   "bylaw_provision": "čl. 27. st. 2.",
+   "bylaw_quote": "Jedinstveni program stručne obuke iz stavka 1. ovog članka utvrđuje ministarstvo.",
+   "law_provision": "Zakon o stečaju potrošača, čl. 35. st. 5. (NN 100/15, 2015/100/1936)",
+   "law_quote": "propisat će pravilnikom program, pretpostavke i način polaganja stručnoga ispita za povjerenike, stručne obuke i stručnoga usavršavanja",
+   "explanation": "Art. 35(5) requires the programme of the stručna obuka (which art. 35(3) makes a condition for sitting the exam) to be prescribed by pravilnik. Čl. 27 only says the training consists of practice in a savjetovalište and a court and leaves the 'jedinstveni program' to an unspecified act of the ministry (čl. 33(1) set a 30-day deadline), with no publication requirement. The content of a statutory precondition for a profession is thus set outside the pravilnik. I found no NN publication of such a programme in data/nn_index.jsonl.",
+   "defence": "A training programme is an internal administrative document; the pravilnik prescribes its framework (duration of one year from the law, places of practice, certificates).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G202-08",
+  "bylaw": "2016/2/13",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/2/13",
+   "title": "Pravilnik o uvjetima za dobivanje dozvole za obavljanje poslova savjetovališta i načinu rada savjetovališta",
+   "id": "2016/2/13#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 4.",
+   "bylaw_quote": "Troškove rada Povjerenstva snosi podnositelj zahtjeva, a visinu troškova određuje ministar.",
+   "law_provision": "Zakon o stečaju potrošača, čl. 9. st. 3. (NN 100/15)",
+   "law_quote": "Pravilnik o uvjetima za dobivanje dozvole za obavljanje poslova savjetovališta i načinu rada savjetovališta donijet će ministar nadležan za poslove pravosuđa.",
+   "explanation": "Art. 9(3) authorises the minister to set the conditions for a licence and the manner of work of savjetovališta. It says nothing on fees or costs of the licensing procedure. Čl. 6(4) imposes on the applicant the cost of the ministry's three-member inspection commission, in an amount fixed by the minister without any criterion or ceiling. A money duty linked to access to a regulated activity (Ustav čl. 16, 49, 54) is created without legal basis. I searched art. 9-11 and the whole law for 'dozvol', 'naknad', 'trošk' and found no authorisation; the Zakon o upravnim pristojbama/Tarifa (2021/92/1662) has no item for it.",
+   "defence": "The costs are actual costs of the inspection, recoverable from the beneficiary; 'uvjeti za dobivanje dozvole' includes the procedure of verifying them.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G202-11",
+  "bylaw": "2016/3/19",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/3/19",
+   "title": "Pravilnik o uvjetima za dobivanje dozvole za obavljanje poslova posrednika",
+   "id": "2016/3/19#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1. i 3. (uz čl. 2. st. 1., 4.-6.)",
+   "bylaw_quote": "Visinu troškova obuke iz stavka 1. ovoga članka i nagrade iz stavka 2. ovoga članka određuje ministar nadležan za poslove pravosuđa (u daljnjem tekstu: ministar) posebnom odlukom.",
+   "law_provision": "Zakon o stečaju potrošača, čl. 10. st. 5. (NN 100/15)",
+   "law_quote": "Pravilnik o uvjetima za dobivanje dozvole za obavljanje poslova posrednika donijet će ministar nadležan za poslove pravosuđa.",
+   "explanation": "The law lists the conditions for a posrednik in art. 10(4) (capacity, degree, experience, dignity) and delegates only the 'uvjeti za dobivanje dozvole'. The Pravilnik adds a mandatory 40-hour training (čl. 2(1), (5)), makes the candidate pay its cost, in an amount and trainer's reward fixed by the minister's separate 'odluka' (čl. 3), forfeits candidacy if not paid eight days before the start (čl. 6(2)). A fee and a loss of the chance to obtain a licence are created without a basis in the law (Ustav čl. 16, 54-55). I searched the whole law, ZUP and the Tarifa for an authorisation of training fees and found none; no published 'odluka' appears in data/nn_index.jsonl.",
+   "defence": "A training requirement is a licence condition authorised by 'uvjeti', and cost-bearing by the candidate is incidental to it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G202-12",
+  "bylaw": "2016/3/19",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/3/19",
+   "title": "Pravilnik o uvjetima za dobivanje dozvole za obavljanje poslova posrednika",
+   "id": "2016/3/19#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. st. 2.",
+   "bylaw_quote": "Smatra se da fizička osoba iz stavka 1. ovoga članka ima iskustva u mirnom rješavanju sporova između strana sa suprotnim interesima odnosno iskustva u vođenju postupka u kojima su sudjelovale strane sa suprotnim interesima ako to proizlazi iz njezinog radnog iskustva što dokazuje:",
+   "law_provision": "Zakon o stečaju potrošača, čl. 10. st. 4. t. 3. (NN 100/15)",
+   "law_quote": "koja ima iskustva u mirnom rješavanju sporova između strana sa suprotnim interesima ili iskustva u vođenju postupaka u kojima su sudjelovale strane sa suprotnim interesima",
+   "explanation": "The law requires 'iskustva' of mediation or of proceedings with opposing parties, without limiting its source. The Pravilnik narrows it to experience resulting from 'radno iskustvo', provable only by the HZMO electronic record of employment and a CV. Experience gained outside employment recorded at HZMO (volunteer mediation, arbitration, practice as a self-employed person outside that record) cannot be proved, so the definition narrows the law's.",
+   "defence": "The provision is a deeming rule that gives a convenient way of proof; the CV with reasoned explanation allows other experience to be shown.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G202-13",
+  "bylaw": "2016/3/19",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/3/19",
+   "title": "Pravilnik o uvjetima za dobivanje dozvole za obavljanje poslova posrednika",
+   "id": "2016/3/19#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 4.",
+   "bylaw_quote": "Izdana dozvola za obavljanje poslova posrednika prestaje vrijediti trenutkom brisanja posrednika iz Očevidnika savjetovališta i posrednika.",
+   "law_provision": "Zakon o stečaju potrošača, čl. 10. st. 1. (NN 100/15)",
+   "law_quote": "kojoj je ministar nadležan za poslove pravosuđa izdao dozvolu za obavljanje poslova posrednika",
+   "explanation": "The law says nothing on the termination or revocation of a posrednik's dozvola. The bylaws supply the grounds: the licence lapses when the posrednik is deleted from the Očevidnik, and the Očevidnik pravilnik (2016/7/90, čl. 8) orders deletion 'kada posrednik umre ili prestane biti dostojan'. Loss of the right to practise thus rests on a bylaw, with an undefined ground ('prestane biti dostojan') and no procedure, while Ustav čl. 16 and 54 require limits on rights to be set by law. Law art. 10(4)(4) requires dignity to 'be' a posrednik, which is the defence.",
+   "defence": "Dignity under art. 10(4)(4) is a continuing condition, so deletion when it ceases follows from the law itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G202-16",
+  "bylaw": "2016/7/90",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/7/90",
+   "title": "Pravilnik o obliku, sadržaju i načinu vođenja Očevidnika savjetovališta i posrednika",
+   "id": "2016/7/90#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2. st. 1., 2. i 4., čl. 4. st. 1. t. 3., 4. i 6., čl. 7. st. 1. t. 3.",
+   "bylaw_quote": "Svatko ima pravo uvida, bez dokazivanja pravnog interesa, u podatke upisane u Očevidnik.",
+   "law_provision": "Zakon o stečaju potrošača, čl. 11. st. 2. (NN 100/15)",
+   "law_quote": "Pravilnik o obliku, sadržaju i načinu vođenja očevidnika savjetovališta i posrednika donijet će ministar nadležan za poslove pravosuđa.",
+   "explanation": "Art. 11 only says that the ministry keeps the Očevidnik and that a pravilnik regulates its form, content and manner of keeping. By contrast, for the Registar nesolventnosti the law itself provides 'Registar je javan i vidljiv na mrežnim stranicama' (art. 28(3)). The Pravilnik makes the Očevidnik public to everyone without legal interest, posts the latest data on the ministry website (čl. 2(4)), and the entries include natural persons' OIB (čl. 4(1)(3), 7(1)(3)), residential address (čl. 4(1)(4)) and the giro account (čl. 4(1)(6)). Public disclosure of personal data requires a statutory basis (Ustav čl. 37; GDPR art. 5(1)(c), 6(1)(c)/(e)). I searched the law (all articles, 'javan', 'podaci', 'osobn') and found no such basis for the Očevidnik.",
+   "defence": "'Sadržaj i način vođenja' of a public register naturally includes its publicity; the register of licensed persons is a public-interest register, and the OIB is a legally regulated identifier.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
