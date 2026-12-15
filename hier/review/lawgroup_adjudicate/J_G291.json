@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G291-00",
+  "bylaw": "2013/54/1108",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/54/1108",
+   "title": "Pravilnik o načinu vođenja medicinske dokumetnacije te osiguranju sljedivosti svih pribavljenih, dodijeljenih i presađenih ljudskih organa",
+   "id": "2013/54/1108#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 2, čl. 9 st. 2, čl. 11 st. 2, čl. 12 st. 4-6",
+   "bylaw_quote": "Preslika izvješća o uništenju organa obvezno se dostavlja Nacionalnom koordinacijskom tijelu najkasnije u roku od 2 dana od datuma eksplantacije.",
+   "law_provision": "Zakon o presađivanju ljudskih organa u svrhu liječenja, čl. 25 st. 3 (2012/144/3071)",
+   "law_quote": "Način bilježenja i pohranjivanja podataka iz stavaka 1. i 2. ovoga članka i način izvješćivanja drugih država članica Europske unije propisuje ministar pravilnikom.",
+   "explanation": "The only delegation in čl. 25 st. 3 covers the way data is recorded and stored and the way other EU Member States are informed. The Pravilnik also creates domestic reporting duties with hard deadlines for hospitals and transplant centres towards the Ministry (copy of the destruction report within 2 days, transplant report within 48 hours, immediate telephone and written notice of non-transplantation, immediate transmission of explantation data). Law čl. 27 sets an obligation to report to the Ministry only for serious adverse events, and čl. 35 sanctions only that omission. I searched the whole law (čl. 25, 27, 33, 23 st. 2 'osiguranje sljedivosti') and found no basis for deadlines of reporting to the Ministry of ordinary traceability data. These are duties of third parties (health institutions) set by a ministerial rulebook.",
+   "defence": "Čl. 25 st. 1 obliges the Ministry and institutions to keep documentation and ensure traceability, čl. 23 st. 2 lists 'osiguranje sljedivosti' among operating procedures the minister regulates, and Directive 2010/53 art. 10 requires traceability data to be available; 'način bilježenja' can reasonably include when and to whom data is delivered.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G291-01",
+  "bylaw": "2013/54/1108",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/54/1108",
+   "title": "Pravilnik o načinu vođenja medicinske dokumetnacije te osiguranju sljedivosti svih pribavljenih, dodijeljenih i presađenih ljudskih organa",
+   "id": "2013/54/1108#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 8 st. 3",
+   "bylaw_quote": "Transplantacijski centar obvezan je podatke o zdravstvenom stanju živog darivatelja dostavljati u Nacionalni registar živih darivatelja na način propisan naputkom Nacionalnog koordinacijskog tijela.",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 36 st. 3 (2019/66/1290); Zakon o presađivanju..., čl. 12 st. 3",
+   "law_quote": "Naputkom se detaljnije propisuje način rada u tijelima državne uprave te način obavljanja povjerenih poslova državne uprave.",
+   "explanation": "The binding manner of delivering donor health data to the national registry is left to a 'naputak' of a unit of the Ministry. Law čl. 12 st. 3 gives the minister, by pravilnik, the power to regulate 'način vođenja registra darivatelja', and under ZSDU čl. 36 st. 3 a naputak only regulates working methods inside state administration bodies and delegated state-administration tasks, not duties of hospitals (separate legal entities). The naputak is not published in NN (Ustav čl. 90 st. 1), so the content of the duty cannot be found in the legal order.",
+   "defence": "A naputak of the Ministry may be seen as an internal technical instruction (format, IT channel) of the Ministry's own registry; no content of the duty itself is delegated, and hospitals use the registry on the Ministry's terms.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G291-03",
+  "bylaw": "2013/54/1109",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/54/1109",
+   "title": "Pravilnik o načinu i uvjetima odabira, procjene i praćenja zdravstvenog stanja živog darivatelja organa",
+   "id": "2013/54/1109#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 2",
+   "bylaw_quote": "Ako medicinski tim iz stavka 1. ovoga članka utvrdi da uzimanje organa predstavlja rizik za život ili zdravlje živog darivatelja, koji je dao informirani pristanak, konačnu odluku o prihvatljivosti darivatelja organa donosi medicinski tim.",
+   "law_provision": "Zakon o presađivanju ljudskih organa u svrhu liječenja, čl. 12 st. 2 and čl. 11 st. 1 (2012/144/3071)",
+   "law_quote": "Organ se ne smije uzeti ako postoji rizik za život ili zdravlje darivatelja.",
+   "explanation": "Law čl. 12 st. 2 is an absolute prohibition on taking an organ where there is a risk to the donor's life or health, and čl. 11 st. 1 gives the decision on taking an organ from a living donor to the transplant centre's stručni tim together with its etičko povjerenstvo (exempt only for first-line relatives). The Pravilnik, in the very case where the team has found such a risk, vests 'the final decision on acceptability' in the information/assessment team (which by st. 1 consists of experts not treating the recipient), phrased so that it implies a decision to proceed is possible despite the risk and without the ethics committee. It sets a different decision-maker and a weaker standard than the law.",
+   "defence": "The sentence can be read as meaning only that the independent team has the last word to REFUSE a donor who consented (protecting the donor from his own consent), which is consistent with čl. 12 st. 2; the stručni tim and etičko povjerenstvo of čl. 11 still decide on the actual taking.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G291-08",
+  "bylaw": "2013/62/1253",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/62/1253",
+   "title": "Pravilnik o načinu procjene obilježja preminulog davatelja i organa za presađivanje",
+   "id": "2013/62/1253#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula",
+   "bylaw_quote": "Na temelju članka 12. stavka 3. Zakona o presađivanju ljudskih organa u svrhu liječenja (»Narodne novine«, broj 144/2012) ministar zdravlja donosi",
+   "law_provision": "Zakon o presađivanju ljudskih organa u svrhu liječenja, čl. 12 st. 3 and čl. 24, čl. 31 st. 2 (2012/144/3071)",
+   "law_quote": "Način i uvjeti odabira i procjene zdravstvenog stanja živog darivatelja, način njegova praćenja nakon presađivanja, te način vođenja registra darivatelja propisuje ministar pravilnikom.",
+   "explanation": "Čl. 12 st. 3 concerns only living donors (selection, assessment of the health of a living donor, follow-up, donor register). The Pravilnik regulates assessment of deceased donors and of organs, testing and non-acceptance criteria (čl. 1: 'preminule osobe darivatelja'). The correct bases are čl. 24 (procjena obilježja darivatelja i organa 'na način propisan pravilnikom koji donosi ministar') and čl. 31 st. 2 (testing of donors), neither of which the preamble cites; 2013/54/1109 (living donors) has the same preamble, so it looks copied. Čl. 4 st. 5 (ISO 15189 accreditation of laboratories) and čl. 4 st. 11 (30-year retention of samples) set duties on laboratories that the cited article cannot cover.",
+   "defence": "Čl. 24 and čl. 31 st. 2 do exist and authorise the same minister to issue exactly this content, so the error is only in the citation and the act would survive as a rulebook of the right issuer; a wrong preamble citation does not make a pravilnik unlawful.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G291-10",
+  "bylaw": "2016/92/1964",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/92/1964",
+   "title": "Pravilnik o načinu prijave primatelja organa i načinu vođenja Nacionalne liste čekanja za organe te kriterijima dodjele organa",
+   "id": "2016/92/1964#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1",
+   "bylaw_quote": "kandidat osobno i/ili njegov nadležni liječnik, obvezni su obavijestiti nadležnog transplantacijskog internistu, telefonski odmah po saznanju za tu promjenu te u pisanom obliku u roku od 24 sata od saznanja za nastalu promjenu.",
+   "law_provision": "Zakon o presađivanju ljudskih organa u svrhu liječenja, čl. 10 st. 3 (2012/144/3071)",
+   "law_quote": "Način prijave primatelja i vođenja nacionalne liste čekanja, te kriterije dodjele organa propisuje ministar pravilnikom.",
+   "explanation": "The Pravilnik puts a personal duty on the patient (candidate), with a telephone-at-once and 24-hour written deadline, to report any change of health that temporarily or permanently prevents receiving an organ. Čl. 10 st. 3 delegates the manner of registering recipients, of keeping the list and the allocation criteria; it creates no duty for patients, and the law contains no duty or consequence for recipients anywhere (čl. 21 only requires recipient's consent; čl. 35 sanctions only institutions and persons performing procedures). A duty on a private person with a short deadline and the implied consequence of removal from the list (čl. 8 st. 3) affecting access to treatment is a restriction of rights that Ustav čl. 16 and 90 reserve to law.",
+   "defence": "The provision is a practical rule for keeping the list accurate; it names the doctor alongside the patient ('i/ili') and carries no sanction, so it is a cooperation duty inside the 'način vođenja liste'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G291-11",
+  "bylaw": "2016/92/1964",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/92/1964",
+   "title": "Pravilnik o načinu prijave primatelja organa i načinu vođenja Nacionalne liste čekanja za organe te kriterijima dodjele organa",
+   "id": "2016/92/1964#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 11 (also čl. 4 st. 5, čl. 5 st. 3, čl. 7 st. 2, čl. 8 st. 2)",
+   "bylaw_quote": "te drugim kriterijima određenim Priručnikom Eurotransplanta i nacionalnim smjernicama za presađivanje organa.",
+   "law_provision": "Zakon o presađivanju ljudskih organa u svrhu liječenja, čl. 10 st. 2-4 (2012/144/3071); Ustav čl. 90 st. 1-2",
+   "law_quote": "Način prijave primatelja i vođenja nacionalne liste čekanja, te kriterije dodjele organa propisuje ministar pravilnikom.",
+   "explanation": "Čl. 10 st. 3 obliges the minister to set the allocation criteria by pravilnik and čl. 10 st. 2 requires them to be transparent and objective. After listing six criteria, čl. 11 adds open-ended 'other criteria' set by the Eurotransplant Manual (a document of a foreign private foundation, not published in NN) and by 'nacionalne smjernice' that čl. 5 st. 3 says are available on the Ministry's website (given with a mistyped address 'w.w.w.miz.hr'). Čl. 4 st. 5, 7 and 8 st. 2 likewise make candidates' registration and updating subject to the Manual. Binding rules on access to organs therefore sit in documents outside the Pravilnik and outside NN.",
+   "defence": "Čl. 10 st. 4 of the law expressly lets allocation within Eurotransplant membership be governed by the international cooperation agreement, so the Manual applies to international allocation by force of that agreement; the Pravilnik only refers to it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
