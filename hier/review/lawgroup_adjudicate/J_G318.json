@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G318-00",
+  "bylaw": "1996/103/1996",
+  "kind": "single",
+  "a": {
+   "bylaw": "1996/103/1996",
+   "title": "Uredba o podjeli Hrvatskoga filološkoga instituta, Zagreb",
+   "id": "1996/103/1996#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 1 i 2",
+   "bylaw_quote": "Upravno vijeće ima predsjednika i dva člana koje imenuje ministar znanosti i tehnologije.",
+   "law_provision": "Zakon o visokom obrazovanju i znanstvenoj djelatnosti, čl. 33 st. 1 i 2 (NN 2022/119/1834)",
+   "law_quote": "Upravno vijeće javnog znanstvenog instituta sastoji se od pet do devet članova.",
+   "explanation": "The Uredba (the founding act of two public scientific institutes, still the only act that fixes their governing board) gives the upravno vijeće three members and a two-year mandate (čl. 7 st. 2: \"Mandat predsjednika i članova upravnog vijeća traje dvije godine.\"). The current ZVOZD, which applies to a javni znanstveni institut (čl. 29-30, with ZoU as a fallback under čl. 5 st. 1), requires five to nine members and a four-year mandate (čl. 33 st. 2: \"Mandat članova upravnog vijeća javnog znanstvenog instituta traje četiri godine\"), and requires one member named by the znanstveno vijeće and one chosen from the employees. The Uredba predates the law (1996) and was never aligned; čl. 7 as printed contradicts the law in force today on size and term. The quoted clause also lets the founder dismiss members early (st. 3), which ZVOZD does not mention. I did not find a transitional rule in ZVOZD that preserves the founding act's board rules (I checked the arts on znanstveni institut, not every transitional article).",
+   "defence": "Lex posterior: the later law displaces the Uredba rule automatically, so the Uredba text is a dead letter rather than a live conflict; ZVOZD čl. 33 st. 1 also says the composition is regulated by the statut, so a statut-based composition may already apply.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G318-02",
+  "bylaw": "1997/2/27",
+  "kind": "single",
+  "a": {
+   "bylaw": "1997/2/27",
+   "title": "Uredba o spajanju javnih ustanova restauratorske djelatnosti",
+   "id": "1997/2/27#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 5 st. 3 (as amended by NN 72/2014, čl. 2)",
+   "bylaw_quote": "Predsjednika i tri člana upravnog vijeća imenuje ministar kulture",
+   "law_provision": "Zakon o ustanovama, čl. 35 st. 3 (added by NN 2019/127/2562, čl. 25)",
+   "law_quote": "Ako zakonom nije drukčije određeno, predstavnike osnivača u upravno vijeće imenuje: 1. Vlada Republike Hrvatske, za ustanove kojima je osnivač Republika Hrvatska",
+   "explanation": "Since 1 January 2020 ZoU čl. 35 st. 3 says that, unless a law provides otherwise, the representatives of the founder on the upravno vijeće of an ustanova founded by the Republic of Croatia are appointed by the Government. The Uredba (as amended in 2014) has the minister of culture appoint the president and three members, who are the founder's representatives (the other four seats are chosen by staff). Only a \"zakon\" may derogate, and I searched the Zakon o zaštiti i očuvanju kulturnih dobara (2024; čl. 87, 89 on HRZ), which has no rule on the HRZ board; so no law displaces the default. Contrast the Uredba on the Agency for EU funds (2007/90/2734), amended in 2012 to make the Government the appointer, which conforms.",
+   "defence": "ZoU čl. 35 st. 2 lets the akt o osnivanju fix the manner of appointment, and the Uredba is that act, adopted by the Government itself; st. 3 is only a default and the 2014 clause predates it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
