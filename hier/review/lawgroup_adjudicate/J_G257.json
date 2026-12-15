@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G257-02",
+  "bylaw": "2015/66/1260",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/66/1260",
+   "title": "Pravilnik o vrsti i načinu dostave podataka državama članicama EU, u svrhu istraživanja prometnih prekršaja",
+   "id": "2015/66/1260#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3a (added by 2019/108/2171)",
+   "bylaw_quote": "policijski službenici će zaštićenim pristupom EU mreži za vozačke dozvole (RESPER) pristupati podacima o izdanim vozačkim dozvolama",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 296 st. 9 (as rewritten by 2019/70/1450 čl. 51)",
+   "law_quote": "Ministar nadležan za unutarnje poslove propisuje pravilnikom vrstu i način dostave podatka iz stavka 8. ovoga članka.",
+   "explanation": "The only delegation is čl. 296 st. 9, which covers the kind and manner of delivering the data in st. 8 (vehicle and owner/lessee data to other Member States' contact points). Čl. 3a instead gives Croatian police officers access to driver-licence data through RESPER, a different data set, direction and purpose (domestic traffic supervision). Processing of personal data must rest on a law (Ustav čl. 37); I searched the whole ZSPNC for RESPER, 'mreža za vozačke dozvole' and exchange of licence data and found nothing (also in the amending acts 2017/108, 2019/70, 2022/85, 2022/114, 2024/145). The amendment's own preamble cites only čl. 296 st. 9.",
+   "defence": "RESPER access is required by EU driving-licence law (Directive 2006/126 as amended by 2018/645, cited in čl. 1) and the police already hold licence data under čl. 296 st. 1; the clause merely describes a technical channel. Other laws (police powers, driving-licence rules) may give the basis; I did not find it in the cache.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G257-06",
+  "bylaw": "2018/71/1456",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/71/1456",
+   "title": "Pravilnik o osposobljavanju vojnih osoba za vozače motornih vozila i načinu polaganja vozačkih ispita",
+   "id": "2018/71/1456#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2",
+   "bylaw_quote": "te državni službenici i namještenici raspoređeni u Oružane snage u skladu s potrebama Oružanih snaga",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 210 st. 1",
+   "law_quote": "Vojna osoba i službenik ministarstva nadležnog za unutarnje poslove, koji su u oružanim snagama Republike Hrvatske, odnosno ministarstvu nadležnom za unutarnje poslove osposobljeni za upravljanje vozilima, mogu vozački ispit polagati u oružanim snagama",
+   "explanation": "The law lets a 'vojna osoba' (and an MUP official) be trained and take the driving test inside the armed forces; everything else (čl. 200 st. 2, čl. 206) reserves training and tests for autoškole and the authorised stručna organizacija. Čl. 2 also admits civil servants and employees (državni službenici i namještenici) of the armed forces, who are not 'vojne osobe' and are not named in čl. 210. For them the exemption from the public driving-school system has no legal basis. I did not find a provision elsewhere in the ZSPNC that covers MORH civil staff (searched 'vojn', 'oružan', 'obran'); the definition of 'vojna osoba' lies in the defence-service law, which I could not check in the cache here.",
+   "defence": "Defence-service legislation may treat civil staff in the armed forces as covered, and the Pravilnik is limited to vehicles of the armed forces; the risk is low because the licence itself is issued by the police.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G257-08",
+  "bylaw": "2018/71/1457",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/71/1457",
+   "title": "Pravilnik o uvjetima za upravljanje i načinu prijevoza na vozilima Oružanih snaga RH",
+   "id": "2018/71/1457#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 5 t. 3",
+   "bylaw_quote": "po nalogu Vojne policije ili čelnika ustrojstvene jedinice u kojoj je vozač raspoređen, kada se opravdano posumnja da vozač zbog zdravstvenih razloga više nije sposoban",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 231 st. 5-6",
+   "law_quote": "Na izvanredni nadzorni zdravstveni pregled vozača upućuje policijska uprava, odnosno policijska postaja prema mjestu prebivališta",
+   "explanation": "Čl. 231 st. 5 only lets bodies supervising traffic (and the employer) request an extraordinary check, and st. 6 gives the referral itself to the police administration or station. The Pravilnik makes the check mandatory 'po nalogu' of Vojna policija or the unit commander, i.e. the military order replaces the police referral. The delegation in čl. 217 st. 10 covers 'uvjeti za upravljanje i način prijevoza', not the competence to refer drivers to health checks or who bears the cost (čl. 232).",
+   "defence": "Vojna policija is a traffic-supervision body (čl. 149) and the commander is the employer under st. 5, so each may request the check; 'po nalogu' can be read as an internal duty to ask the police to refer. The unit also has a duty-of-care interest.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G257-09",
+  "bylaw": "2018/71/1457",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/71/1457",
+   "title": "Pravilnik o uvjetima za upravljanje i načinu prijevoza na vozilima Oružanih snaga RH",
+   "id": "2018/71/1457#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 t. 9-10",
+   "bylaw_quote": "minimalna starosna dob za kategoriju C je 18 godina.",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 217 st. 7 (added by 2017/108/2491 čl. 21)",
+   "law_quote": "minimalna starosna dob za upravljanje vozilima C i CE kategorije je 18 godina, a za upravljanje vozilima D kategorije 21 godina, za vozila koja koriste Oružane snage Republike Hrvatske.",
+   "explanation": "The law lowers the age (C and CE to 18, D to 21) only 'za vozila koja koriste Oružane snage'. Čl. 4 states the 18-year age for C and CE (and 21 for D) as a general condition of a member holding a licence of that category ('Pripadnik Oružanih snaga može imati vozačku dozvolu ... kategorija'), without the vehicle limit. Read literally it would allow an 18-year-old soldier a C or CE licence valid for any vehicle, which the law (čl. 217 st. 1 t. 9-10: 21 years; since 2020 'najniža' dob) does not. The Pravilnik also keeps the old word 'minimalna' while the law now says 'najniža' (2019/70/1450 čl. 38, from 23.5.2020), a wording drift only.",
+   "defence": "Čl. 1-2 limit the Pravilnik to vehicles of the Armed Forces and driver posts in them, so čl. 4 is read together with čl. 217 st. 7; the issuing police still apply the law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G257-11",
+  "bylaw": "2020/130/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/130/2482",
+   "title": "Pravilnik o međunarodnim vozačkim dozvolama i dozvolama za upravljanje tuđim vozilom u inozemstvu (Hrvatski autoklub)",
+   "id": "2020/130/2482#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 2",
+   "bylaw_quote": "Upravni odbor Hrvatskog autokluba propisuje iznose naknada za izdavanje MVD i Dozvola. Hrvatski autoklub i ovlašteni subjekti iz članka 2. ovog Pravilnika obvezni su ih primjenjivati.",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 208 st. 12 (pattern: fees set by the minister and published in NN); čl. 228 (no fee)",
+   "law_quote": "Visinu naknade za polaganje vozačkog ispita utvrđuje ministar nadležan za unutarnje poslove. Odluka o visini naknade objavljuje se u »Narodnim novinama«.",
+   "explanation": "The fee for issuing an international driving permit is a charge imposed on drivers for a public-authority service. Čl. 228 ZSPNC and čl. 6 st. 1 t. 2-3 Zakona o Hrvatskom autoklubu (NN 2/94) entrust the issuing to HAK but say nothing about a fee, who sets it or that it is published; where the ZSPNC does provide fees (exams, health checks, technical inspection) it assigns the amount to a minister and requires publication in NN. Here the HAK board fixes the amount by its own act, binding on all sub-issuers. I searched ZSPNC čl. 206 and 228 and the HAK law (čl. 4-8: public powers, Statut) and found no fee basis.",
+   "defence": "HAK is an association whose Statut (approved by the Government as to public powers, HAK law čl. 8) may fix prices of its services, and the issue of an IDP is requested voluntarily; the Pravilnik is a general act under čl. 206 st. 5.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G257-12",
+  "bylaw": "2020/130/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/130/2482",
+   "title": "Pravilnik o međunarodnim vozačkim dozvolama i dozvolama za upravljanje tuđim vozilom u inozemstvu (Hrvatski autoklub)",
+   "id": "2020/130/2482#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 2",
+   "bylaw_quote": "Posredno poslove izdavanja MVD i Dozvola mogu obavljati autoklubovi i druge pravne i fizičke osobe ovlaštene odlukom Upravnog odbora Hrvatskog autokluba.",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 228 st. 3; Zakon o Hrvatskom autoklubu, čl. 8 (NN 2/94)",
+   "law_quote": "Međunarodnu vozačku dozvolu izdaje stručna organizacija iz članka 206. ovoga Zakona.",
+   "explanation": "Issuing the permit is a public power. The ZSPNC gives it to the stručna organizacija; the HAK law (čl. 8) lets HAK entrust public powers only to autoklubs and legal persons associated in HAK under its Statut. Čl. 2 st. 2 extends this to any 'druge pravne i fizičke osobe' by a board decision, so private individuals and non-members may exercise public powers on a bylaw's authority alone. Čl. 5 st. 1 then allows the board to withdraw this right without any stated remedy.",
+   "defence": "Čl. 8 of the HAK law lets HAK entrust powers 'u skladu sa svojim Statutom', and the Statut (a source named in the preamble) may allow wider delegation; the sub-issuers act in HAK's name and under its responsibility.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G257-13",
+  "bylaw": "2020/130/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/130/2482",
+   "title": "Pravilnik o međunarodnim vozačkim dozvolama i dozvolama za upravljanje tuđim vozilom u inozemstvu (Hrvatski autoklub)",
+   "id": "2020/130/2482#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 4 i čl. 12",
+   "bylaw_quote": "dužni su obavljati poslove izdavanja MVD i Dozvola sukladno ovom Pravilniku i Naputku o načinu i uvjetima izdavanja međunarodnih vozačkih dozvola i dozvola za upravljanje tuđim vozilom u inozemstvu (u nastavku teksta: Naputak) Glavnog tajnika Hrvatskog autokluba, osiguravajući propisane materijalne, tehničke, kadrovske i druge uvjete.",
+   "law_provision": "Zakon o sigurnosti prometa na cestama, čl. 206 st. 5; Ustav čl. 90",
+   "law_quote": "Opći akti objavljuju se u »Narodnim novinama«.",
+   "explanation": "Čl. 206 st. 5 requires the general acts by which the authorised organisation regulates its public tasks to be published in NN and čl. 206 st. 6 lets MUP review their legality. Čl. 4 and 12 make a 'Naputak' of the General Secretary (not shown to be published in NN or reviewed by MUP) binding on all issuers, including 'materijalne, tehničke, kadrovske i druge uvjete'. Binding conditions are thus set by a document outside the published, supervised bylaw.",
+   "defence": "The Naputak is an internal technical instruction implementing the published Pravilnik for the sub-issuers (who are bound by contract) and does not affect applicants.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
