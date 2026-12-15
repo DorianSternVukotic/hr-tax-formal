@@ -583,3 +583,24 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Not cached: Vlada Odluka NN 24/02, 2022/154/2444, 2018/103/2030, 2022/6/64, eel Odluke NN 124/23 and 139/25,
   Uredba 2024/22/354. Not checked: EU texts (Reg. 2016/429, 2021/2116, 1379/2013, 2023/2429, Dir. 2001/83,
   Schengen Borders Code, Reg. 1169/2011).
+
+## Rounds 29-30, rest (2026-12-15/16; dorian/claude-code, same instruction)
+- Integrated here: G256-G262 (7 batches, 38 bylaws): socijalna skrb, sigurnost prometa na cestama (HAK, Oružane
+  snage), strateško planiranje, zaštita zraka, ustanove (Vlada uredbe: parks, museums), prijevoz u cestovnom
+  prometu, alternativni investicijski fondovi. Round 31 (G263-G268) is in review or adjudication.
+- Results: 48 rows adjudicated: 27 confirmed (8 high, 15 medium, 4 low), 17 rejected, 4 unsure (G257-13 unpublished
+  HAK Naputak; G259-06 consent of the European-affairs minister not visible in NN; G260-04/06 museum headcount).
+- Report: law-group final 1325 (683 high / 591 medium / 51 low); 761 of 1269 new bylaws in force have a confirmed
+  defect (460 a high one).
+- Strongest: dormitory-cost decisions declared "neupravni akt" (G256-00) and partial debt write-off capped at 50%
+  (G256-18); municipal executives ordering any "dopunske mjere" after an emission breach (G259-11); the minister
+  fixing bus-station entry prices (G261-10) and a fee for registering own-account transport (G261-00/01); a Croatian-
+  language duty for third-country fund branches (G262-12) and compulsory suspension of redemptions since NN 60/26
+  (G262-04); Ministry-only consent for park property deals of EUR 0.5-1M where the law requires the Vlada (G260-00/02).
+- Cost: 3.3M subagent tokens (G256-G262).
+- Notes: 2023/71/1177 ordered 2022/103/1510 and 2023/6/102 to be aligned within 60 days; not done (G256). The 2026
+  Dinara founding uredba 2026/26/293 repeats the Ministry consent tier (G260, not adjudicated). NN 60/26 misnumbers
+  paragraphs in 2019/25/503 čl. 9 and čl. 15 now points to a deleted article (G262). Our consolidations of the
+  strategic-planning law (čl. 14, 26, 48 after 2022/151/2349) and of the AIF pravilnici are stale.
+- Not cached: Ustavni sud U-II-2645/2021 (2021/125/2130), HAK Statut, Uredba 2024/22/354. Not checked: EU texts
+  (Dir. 2004/42, 2010/75, AIFMD, Reg. 1370/2007), Geneva Convention on road traffic.
