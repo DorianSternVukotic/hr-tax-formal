@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G343-03",
+  "bylaw": "2022/155/2484",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/155/2484",
+   "title": "Pravilnik o dokumentaciji za izdvajanje poslova ili funkcija društva za osiguranje odnosno društva za reosiguranje",
+   "id": "2022/155/2484#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1.",
+   "bylaw_quote": "najkasnije 60 dana prije nego ugovorne strane potpišu pisani ugovor o izdvajanju poslova ili funkcija",
+   "law_provision": "Zakon o osiguranju, čl. 104. st. 6. (NN 30/15)",
+   "law_quote": "Društvo za osiguranje dužno je prije izdvajanja poslova, odnosno funkcija obavijestiti Agenciju i obavještavati je o svim naknadnim značajnim promjenama",
+   "explanation": "Law cl. 104 st. 6 requires only notice 'prije izdvajanja' and cl. 104 st. 9 authorises the bylaw to prescribe the documentation proving the conditions and the 'izvještavanje Agencije o izdvojenim poslovima'. The bylaw adds a fixed 60-day minimum period before signing (shortenable only on a reasoned request, st. 3), which in effect is a standstill period for every key or important outsourcing, a duty and a limit on contractual freedom (Ustav cl. 16, 49) that no provision of the law sets. I searched cl. 104 and the rest of the law for 'izdvajanj' and found no deadline. Cl. 104 st. 5-7 already give Agencija the tools to stop harmful outsourcing.",
+   "defence": "A notice 'before' outsourcing is meaningless without a lead time, so fixing the period is 'izvještavanje' detail; the EU Solvency II framework requires notification in a timely manner and Agencija can shorten the period (st. 3).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G343-06",
+  "bylaw": "2023/76/1231",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/76/1231",
+   "title": "Pravilnik o minimalnim standardima koji se primjenjuju u postupku obračuna statutarnih tehničkih pričuva",
+   "id": "2023/76/1231#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1.",
+   "bylaw_quote": "Društvo je dužno najmanje 6 mjeseci prije kraja tekuće poslovne godine imenovati ovlaštenog aktuara",
+   "law_provision": "Zakon o osiguranju, čl. 187. st. 1. i čl. 189. st. 1. (NN 30/15)",
+   "law_quote": "Društvo za osiguranje prije početka obavljanja poslova osiguranja, odnosno poslova reosiguranja mora imenovati ovlaštenog aktuara",
+   "explanation": "The law sets when the actuary is appointed (before the start of business, cl. 187 st. 1), the cap of two months for the Agency to step in (st. 4) and a 30-day period to replace an actuary who lost the licence or became disqualified (cl. 189 st. 1). The bylaw adds a new deadline: the actuary for the current year must be appointed at least six months before year-end. None of the three cited delegations covers appointment: cl. 173 st. 3 (minimum standards for calculating reserves), cl. 188 st. 9 (when the duty to document is met) and cl. 200 st. 7 (audit for the Agency). I searched cl. 185-193 and 200-201 for another basis and found none. The rule also collides with cl. 189 st. 1: a company whose actuary is replaced in the second half of the year would by definition breach the bylaw although it follows the 30-day rule of the law. It is a duty and a deadline imposed without a legal basis.",
+   "defence": "Cl. 173 st. 3 allows 'minimalne standarde' for the reserve process and the 6-month rule can be read as a process standard ensuring the actuary can do the work for the year.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G343-07",
+  "bylaw": "2023/76/1231",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/76/1231",
+   "title": "Pravilnik o minimalnim standardima koji se primjenjuju u postupku obračuna statutarnih tehničkih pričuva",
+   "id": "2023/76/1231#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 3. st. 6. (i preambula)",
+   "bylaw_quote": "u roku od 15 dana od dana primitka revizorskog izvještaja, a najkasnije u roku od četiri mjeseca od isteka poslovne godine",
+   "law_provision": "Zakon o osiguranju, čl. 193. i čl. 192. st. 8. (NN 30/15)",
+   "law_quote": "Društvo za osiguranje dužno je u roku iz članka 192. stavka 8. ovoga Zakona dostaviti Agenciji i izvješće imenovanog ovlaštenog aktuara",
+   "explanation": "The deadline for delivering the actuary's report is, by cl. 193, the one set under cl. 192 st. 8 ('Agencija pravilnikom detaljnije propisuje rokove za dostavu izvješća iz stavka 1.'). The preamble of this bylaw cites only cl. 173 st. 3, 188 st. 9 and 200 st. 7, none of which authorises deadlines for delivering the report. The delivery deadlines are already set under cl. 192 st. 8 in the 2023 pravilnik on financial and additional reports (2023/20/345, cl. 10: four months after year-end for the reports of cl. 192 st. 1), and this bylaw sets a second, differently worded deadline (15 days after receipt of the audit report, at the latest four months) on a legal basis it does not invoke. Two deadlines for the same obligation from two bylaws is a legal-certainty problem.",
+   "defence": "Cl. 188 st. 9 together with cl. 193 can be read as covering the report's delivery, and the 4-month outer limit agrees with 2023/20/345; the 15-day clause only adds a trigger.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G343-08",
+  "bylaw": "2023/76/1231",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/76/1231",
+   "title": "Pravilnik o minimalnim standardima koji se primjenjuju u postupku obračuna statutarnih tehničkih pričuva",
+   "id": "2023/76/1231#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 1. i 3.",
+   "bylaw_quote": "Postupak provjere i ocjene stanja i promjena statutarnih tehničkih pričuva za potrebe vanjske revizije obavlja nezavisni ovlašteni aktuar",
+   "law_provision": "Zakon o osiguranju, čl. 200. st. 1. t. 1. i st. 7. (NN 30/15)",
+   "law_quote": "Agencija će donijeti pravilnik kojim pobliže uređuje sadržaj revizije za potrebe Agencije, način i rokove dostave, kao i razloge za odbijanje ocjene",
+   "explanation": "By cl. 200 st. 1 t. 1 the audit firm gives the assessment of the statutory technical reserves. The bylaw makes a third person, an 'nezavisni ovlašteni aktuar', the one who performs the verification and makes his report a part of the auditor's report (st. 3), i.e. it creates a mandatory new participant and cost for the insurer and the audit firm. I searched the whole law for an independent or external actuary in the audit (cl. 186-201): the only actuary roles are the 'imenovani ovlašteni aktuar' (cl. 187-189) and the actuarial function (cl. 103); no provision requires an independent actuary. 'Sadržaj revizije' in cl. 200 st. 7 arguably covers what is audited, not who must be engaged. The concept appears again in 2023/20/345 cl. 11, but that does not supply a statutory basis.",
+   "defence": "'Sadržaj revizije' and 'način' in cl. 200 st. 7 are broad enough to prescribe the expert input into the reserves assessment; the auditor remains responsible.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G343-12",
+  "bylaw": "2025/92/1263",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/92/1263",
+   "title": "Pravilnik o obliku i sadržaju periodičnih statističkih izvještaja distributera iz trećih zemalja",
+   "id": "2025/92/1263#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2. st. 1.-2. i čl. 3. st. 1.-2.",
+   "bylaw_quote": "Osobe iz članka 2. stavka 1. ovog Pravilnika dužne su Hanfi dostaviti polugodišnji statistički izvještaj iz članka 2. ovoga Pravilnika najkasnije do isteka narednog mjeseca od isteka polugodišta za koje se izvještaj sastavlja.",
+   "law_provision": "Zakon o osiguranju, čl. 419.c st. 5. i st. 8. (NN 30/15, as amended)",
+   "law_quote": "Agencija će pravilnikom detaljnije propisati oblik i sadržaj periodičnih statističkih izvještaja o pružanju usluga distribucije osiguranja odnosno usluga distribucije reosiguranja na području Republike Hrvatske.",
+   "explanation": "Cl. 419.c st. 5 lets the Agency 'zatražiti' periodic statistical reports from the third-country distributors, and st. 8 authorises the bylaw to regulate their 'oblik i sadržaj' only. The bylaw instead creates an automatic standing duty to draw up half-yearly and annual reports (30 June / 31 December) and fixes filing deadlines (one month, three months). Frequency, reporting dates and deadlines are neither 'oblik' nor 'sadržaj', and the duty does not wait for the Agency's request. I searched cl. 419.a-419.c and cl. 204 and 201 (st. 7: bylaw may set 'način i rokove' only for reports of insurers) and found no authorisation for deadlines of distributors from third countries. It burdens foreign service providers with a recurring duty and fixed deadlines (Ustav cl. 16, 49).",
+   "defence": "Periodic reporting necessarily implies a frequency and a due date, and st. 5 plus st. 7 (duty to supply on request) can be read as allowing the Agency to ask in general form through the bylaw.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G343-13",
+  "bylaw": "2025/92/1263",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/92/1263",
+   "title": "Pravilnik o obliku i sadržaju periodičnih statističkih izvještaja distributera iz trećih zemalja",
+   "id": "2025/92/1263#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5. st. 1. i 3.; čl. 3. st. 3.",
+   "bylaw_quote": "Iz tehničkih razloga, standardni obrasci iz stavka 1. ovoga članka ne objavljuju se u »Narodnim novinama«.",
+   "law_provision": "Zakon o osiguranju, čl. 419.c st. 8. (NN 30/15, as amended)",
+   "law_quote": "Agencija će pravilnikom detaljnije propisati oblik i sadržaj periodičnih statističkih izvještaja",
+   "explanation": "The law requires the bylaw to prescribe the 'oblik' (form) of the reports. Cl. 5 does not: it lists four form names (SI-TZ, SP 1-O, SP 1-RE and its supplement) that the Agency 'objavljuje na svojim internetskim stranicama', describes their content in four headings, and states expressly that they are not published in Narodne novine; delivery rules are in two 'Tehničke upute' on Hanfa's website (cl. 3 st. 3). A binding form that exists only on the regulator's website, and can be changed without NN publication, conflicts with Ustav cl. 90 st. 1-2 (regulations must be published in NN before they enter into force) and shifts the delegated regulation of 'oblik' to a document that is not the bylaw.",
+   "defence": "Forms are an annex of technical character, the bylaw names them and their content headings, and the Agency's practice of publishing forms on its website is established.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G343-14",
+  "bylaw": "2025/92/1263",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/92/1263",
+   "title": "Pravilnik o obliku i sadržaju periodičnih statističkih izvještaja distributera iz trećih zemalja",
+   "id": "2025/92/1263#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1.",
+   "bylaw_quote": "osobe iz članka 2. postupit će u skladu s uputom Hanfe, donesenom u skladu s člankom 204. stavkom 10. Zakona o osiguranju koja će biti objavljena na internetskoj stranici Hanfe ili će biti dostavljena osobama iz članka 2. ovog Pravilnika na drugi primjeren način",
+   "law_provision": "Zakon o osiguranju, čl. 204. st. 10. (NN 30/15)",
+   "law_quote": "Agencija je ovlaštena raznim vrstama objava (uputama, smjernicama i sl.) obavještavati određene skupine subjekata nadzora i druge adresate o objašnjenju ili načinu primjene određenih propisa iz njezine nadležnosti",
+   "explanation": "In an 'izvanredna ili druga situacija' the persons must follow a Hanfa 'uputa', which may change the manner and deadlines of reporting set in cl. 3. The cited cl. 204 st. 10 only allows the Agency to inform addressees about the explanation or manner of applying regulations; it does not allow an uputa to alter deadlines fixed in a bylaw, still less one that may be delivered 'na drugi primjeren način' and never published in NN. The trigger ('druga situacija') is open-ended.",
+   "defence": "The clause is a pragmatic emergency relief valve (the persons are told to follow Hanfa guidance) and cl. 204 st. 10 gives the power to issue such guidance.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
