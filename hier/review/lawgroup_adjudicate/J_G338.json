@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G338-02",
+  "bylaw": "2022/121/1869",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/121/1869",
+   "title": "Pravilnik o mjerilima, postupku utvrđivanja te o izboru članova i načinu rada Povjerenstva za utvrđivanje posebne zdravstvene sposobnosti službenika pravosudne policije",
+   "id": "2022/121/1869#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 2. i 4., čl. 4. st. 1. i 4.",
+   "bylaw_quote": "Kandidati moraju zadovoljiti kriterije za provjeru razine tjelesne (motoričke) spremnosti utvrđene u Prilogu 1. ovoga Pravilnika i to prije upućivanja na zdravstveni pregled",
+   "law_provision": "Zakon o sudovima, čl. 116. st. 1. i čl. 115. st. 1.",
+   "law_quote": "Posebnu zdravstvenu sposobnost za obavljanje poslova službenika pravosudne policije utvrđuje povjerenstvo osnovano odlukom ministra nadležnog za poslove pravosuđa.",
+   "explanation": "The law lists two special conditions for entering the pravosudna policija: 'posebnu zdravstvenu sposobnost' and an age limit (čl. 115 st. 1), and gives the finding of the former to a povjerenstvo (čl. 116 st. 1). The Pravilnik adds a separate physical (motor) fitness test as an elimination stage before the medical examination, assessed by a single ministry officer who is a kinesiologist (čl. 4 st. 1), with the sanction that the person 'više se ne smatra kandidatom' (čl. 3 st. 4; failing to attend and not excusing within three days has the same effect, st. 5). Either the test is part of 'zdravstvena sposobnost' and then the law reserves its finding to the Povjerenstvo, not an official; or it is not, and the law gives no basis for an extra eligibility condition limiting access to public service (Ustav čl. 44, čl. 16). I searched ZoS for tjelesn/motorič/zdravstven and ZDS 2023 for candidate health tests: the only hits are the use-of-force provisions (čl. 113) and no physical-fitness condition. Prilog 1 is not in the published text I have, so the criteria themselves could not be reviewed.",
+   "defence": "Physical readiness is an aspect of health for security work (čl. 3 st. 1 says 'podrazumijeva'), the pravilnik covers 'mjerila' and 'postupak', and the old Pravilnik NN 123/15 may have had a similar stage; the Povjerenstvo still decides on the medical result.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G338-06",
+  "bylaw": "2022/71/1055",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/71/1055",
+   "title": "Pravilnik o odori službenika pravosudne policije (izmijenjen NN 10/23)",
+   "id": "2022/71/1055#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 3.",
+   "bylaw_quote": "Službenik pravosudne policije koji je obvezan nadoknaditi štetu zbog oštećenja ili uništenja dijela odore ili opreme, štetu nadoknađuje u visini nabavne cijene novog dijela.",
+   "law_provision": "Zakon o državnim službenicima, čl. 129. st. 1. i čl. 130. st. 1. (NN 155/23, 2023/155/2358)",
+   "law_quote": "Državni službenik dužan je naknaditi štetu koju u službi ili u svezi sa službom namjerno ili iz krajnje nepažnje nanese državnom tijelu.",
+   "explanation": "ZoS čl. 115 st. 12 authorises the minister to prescribe the odora and equipment, not the measure of an officer's liability for damage. ZDS čl. 129 limits an official's liability to intent or gross negligence (st. 3: any special rules must keep that basis), čl. 130 st. 1 has the head of the body establish 'nastanak štete, njezinu visinu i okolnosti' after hearing the official, and čl. 131 sends the rest to general obligations law. Čl. 7 st. 3 fixes the amount by rule at the price of a new item, with no regard to wear (the uniform parts have use periods of 12 to 36 months, čl. 8) and without the individual quantification the law requires. The clause says 'koji je obvezan', which presupposes liability under the law, but it then sets a pecuniary measure the law does not authorise and which exceeds ordinary compensation (value of the destroyed item). Imposes a monetary duty by bylaw, hence medium at least; I treat it as a quantum rule, not a basis of liability.",
+   "defence": "The clause only applies to someone already 'obvezan' under ZDS/ZOO, and for destroyed items replacement cost is a reasonable convention; ZDS čl. 132 st. 3 even allows flat sums by agreement.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G338-07",
+  "bylaw": "2022/71/1055",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/71/1055",
+   "title": "Pravilnik o odori službenika pravosudne policije (izmijenjen NN 10/23)",
+   "id": "2022/71/1055#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 3. st. 5. (dodan Pravilnikom NN 10/23, 2023/10/224)",
+   "bylaw_quote": "Dijelovi odore službenika pravosudne policije opisani su u propisniku koji donosi čelnik ustrojstvene jedinice nadležne za osiguranje pravosudnih tijela.",
+   "law_provision": "Zakon o sudovima, čl. 115. st. 12.",
+   "law_quote": "Ministar nadležan za poslove pravosuđa posebnim pravilnikom propisuje zvanja, znakovlje, odoru i službenu iskaznicu te obuku službenika pravosudne policije.",
+   "explanation": "The law gives the power to prescribe the odora to the minister, by pravilnik. The 2023 amendment says the parts of the uniform are 'described' in a propisnik issued by the head of an organisational unit of the ministry, which is not published in NN (the amendment says nothing on publication). Čl. 3 st. 2-3 list the parts but not their specification; the binding description of the uniform is thus delegated to an unpublished act of an official below the minister, which the law does not allow and which sits poorly with Ustav čl. 90 (publication before entry into force). The wording ('opisani su') is also ambiguous whether the propisnik is binding or only illustrative.",
+   "defence": "'Opisani su' may only note that a technical catalogue exists; the binding list of parts and their usage periods is in čl. 3 and 8 of the Pravilnik itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
