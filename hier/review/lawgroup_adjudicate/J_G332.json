@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G332-00",
+  "bylaw": "2024/112/1890",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/112/1890",
+   "title": "Pravilnik o metodologiji izrade plana upravljanja destinacijom",
+   "id": "2024/112/1890#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16 (podstavak 5)",
+   "bylaw_quote": "je minimalne vrijednosti 1.000.000,00 eura",
+   "law_provision": "Zakon o turizmu, čl. 34 st. 1 (2023/156/2382)",
+   "law_quote": "Projekt od posebnog značaja za razvoj destinacije je projekt koji je kao projekt od posebnog značaja naveden u planu upravljanja destinacijom, a pridonosi provedbi plana upravljanja destinacijom i strateškom cilju",
+   "explanation": "The Zakon itself defines a project of special significance (čl. 34 st. 1) by two elements only: it is listed as such in the plan and it serves the plan and a strategic goal. The Pravilnik čl. 16 adds cumulative conditions the Zakon does not contain: a minimum value of EUR 1,000,000, a significant measurable financial effect on tourism, start of implementation within the plan period and minimum study documentation. Such projects get priority in Fond za turizam co-financing (čl. 34 st. 3) and the Fond finances projects listed as such in the plan (čl. 39 st. 2 area), so the added conditions narrow access to a statutory benefit and in effect override the Zakon's definition. Searched whole Zakon (čl. 25, 34, 39 and key words 'posebnog značaja', '1.000.000'); the only EUR 1,000,000 figures concern tax relief in čl. 38 and are unrelated.",
+   "defence": "Čl. 25 st. 12 lets the minister regulate the methodology for 'definiranje projekata značajnih za razvoj destinacije', so the criteria can be read as a methodological specification of the legal concept, and a value floor is a normal selection criterion.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G332-01",
+  "bylaw": "2024/112/1890",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/112/1890",
+   "title": "Pravilnik o metodologiji izrade plana upravljanja destinacijom",
+   "id": "2024/112/1890#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18 st. 2",
+   "bylaw_quote": "Turističko vijeće izvješće o provedbi plana upravljanja destinacijom za prethodnu godinu dostavlja predstavničkom tijelu jedinice lokalne odnosno područne (regionalne) samouprave na čije se područje plan upravljanja destinacijom donosi do 31. ožujka tekuće godine.",
+   "law_provision": "Zakon o turizmu, čl. 25 st. 12 (2023/156/2382)",
+   "law_quote": "Metodologiju izrade plana upravljanja destinacijom, uključivanja ključnih dionika iz stavka 5. ovoga članka, izrade analize stanja i definiranja projekata značajnih za razvoj destinacije donosi ministar pravilnikom.",
+   "explanation": "The authorisation covers the methodology of drawing up the plan, involving stakeholders, the situation analysis and defining projects. It does not cover monitoring or reporting on implementation. Čl. 18 creates a new annual reporting duty with a fixed deadline (31 March) for the turističko vijeće towards the representative body of each local or regional unit. I searched the Zakon (čl. 24, 25, 15, 'izvješć') and the old Zakon o turističkim zajednicama (2019/52/990): the Zakon o turizmu has no reporting duty of the vijeće on plan implementation (čl. 15 concerns data on sustainability indicators, not reports to representative bodies), and the ZoTZ reporting provisions concern the programme of work. The deadline and addressee are therefore set only by the bylaw.",
+   "defence": "Čl. 24 st. 1 gives the TZ the role of 'praćenje ostvarenih ciljeva' and čl. 25 st. 11 contemplates amending the plan; reporting is a modest implementing detail of those duties and the new ZoTZ (not in our cache beyond 2019 text) may carry a basis.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G332-05",
+  "bylaw": "2024/112/1891",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/112/1891",
+   "title": "Pravilnik o pokazateljima za praćenje razvoja i održivosti turizma",
+   "id": "2024/112/1891#1",
+   "category": "missing_content",
+   "bylaw_provision": "Prilog III (čl. 8)",
+   "bylaw_quote": "POPIS I METODOLOŠKA TABLICA OBVEZNIH POKAZATELJA ODRŽIVOSTI",
+   "law_provision": "Zakon o turizmu, čl. 14 st. 2-3 (2023/156/2382)",
+   "law_quote": "Svaka grupa pokazatelja sadrži obvezne i specifične pokazatelje održivosti.",
+   "explanation": "Čl. 14 st. 2 lists fifteen groups of indicators including 'gospodarenje otpadnim vodama', and st. 3 says every group contains both mandatory and specific indicators; st. 4 makes mandatory indicators binding in every destination. Prilog III (17 mandatory indicators) has indicators for the other groups (water resources, waste, biodiversity, energy, climate, etc.) but none for gospodarenje otpadnim vodama: the wastewater indicators (SGOV-1, SGOV-2) appear only in Prilog IV as specific indicators. The Pravilnik therefore leaves one statutory group without a mandatory indicator, contrary to st. 3 (checked by searching 'otpadn' in the text of Prilog III: no hit).",
+   "defence": "Čl. 14 st. 6 delegates the list of mandatory and specific indicators to the minister, and 'sadrži' can be read as a general description rather than a duty for every group; also wastewater data are not available in a uniform way for all destinations.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

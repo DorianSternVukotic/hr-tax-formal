@@ -1,0 +1,44 @@
+[
+ {
+  "key": "G332-00",
+  "bylaw": "2024/112/1890",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 16 podstavak 5",
+  "bylaw_quote": "je minimalne vrijednosti 1.000.000,00 eura",
+  "law_provision": "Zakon o turizmu čl. 25 st. 12 (2023/156/2382); also čl. 34 st. 1-3 and čl. 43 st. 2",
+  "law_quote": "Metodologiju izrade plana upravljanja destinacijom, uključivanja ključnih dionika iz stavka 5. ovoga članka, izrade analize stanja i definiranja projekata značajnih za razvoj destinacije donosi ministar pravilnikom.",
+  "reason": "The statutory definition in čl. 34 st. 1 makes the status depend on designation in the plan (\"kao projekt od posebnog značaja naveden u planu upravljanja destinacijom\"), so no project has a statutory claim to be designated. Čl. 25 st. 12 expressly gives the minister the methodology for \"definiranja projekata značajnih za razvoj destinacije\". The criteria in čl. 16 (including the EUR 1,000,000 floor) only govern which projects a plan may designate, which is the delegated subject. They do not contradict the statutory elements, which still apply. The floor does affect access to Fond za turizam (čl. 34 st. 3; čl. 43 st. 2, not čl. 39 as the reviewer wrote), but this is a policy choice within the authorisation. The possible holders are all public bodies (čl. 34 st. 2), so no individual right is limited. The Zakon and the Pravilnik are unamended up to NN 142/2026.",
+  "one_line": "The ministry's rule that only projects worth at least EUR 1 million can be 'projects of special significance' falls within the law's express delegation to set how such projects are defined."
+ },
+ {
+  "key": "G332-01",
+  "bylaw": "2024/112/1890",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 18 st. 2",
+  "bylaw_quote": "Turističko vijeće izvješće o provedbi plana upravljanja destinacijom za prethodnu godinu dostavlja predstavničkom tijelu jedinice lokalne odnosno područne (regionalne) samouprave na čije se područje plan upravljanja destinacijom donosi do 31. ožujka tekuće godine.",
+  "law_provision": "Zakon o turizmu čl. 24 st. 1 (2023/156/2382); also čl. 33 st. 2, čl. 25 st. 8 and 11, čl. 14; Zakon o turističkim zajednicama i promicanju hrvatskog turizma čl. 18 toč. 10 (2019/52/990)",
+  "law_quote": "Uloga turističke zajednice u upravljanju destinacijom je planiranje i provedba mjera turističke politike, razvoj destinacije i praćenje ostvarenih ciljeva.",
+  "reason": "Read alone, čl. 25 st. 12 (\"Metodologiju izrade plana upravljanja destinacijom\") is narrow, but the reporting duty is not new: it rests on the Zakon itself. Čl. 24 st. 1 gives the tourist board the monitoring of achieved goals. Under čl. 33 st. 2 the board must \"osigurati podatke za donošenje odluka o upravljanju razvojem održivog turizma\" and \"predlagati donošenje odluka na temelju plana upravljanja destinacijom\" for the local unit, whose council adopts and amends the plan (čl. 25 st. 8 and 11). Plan implementation status is also an annual mandatory sustainability indicator (OUD-1, Prilog III of 2024/112/1891, under čl. 14). The tourist-board law still in force (NN 52/19, 42/20; no newer act in the cache up to NN 142/2026, and the 2026 Pravilnik 2026/53/672 cites it) lets the turističko vijeće do \"druge poslove utvrđene ovim Zakonom ili drugim propisom\" (čl. 18 toč. 10). So the bylaw only fixes the addressee and the date of an existing duty between two public bodies, and it limits no right.",
+  "one_line": "The rule that the tourist board's council reports to the municipal or county assembly by 31 March on the destination plan only sets the timing of the board's statutory duty to monitor the plan and inform the local authority."
+ },
+ {
+  "key": "G332-05",
+  "bylaw": "2024/112/1891",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "missing_content",
+  "bylaw_provision": "čl. 8 with Prilog III",
+  "bylaw_quote": "Popis obveznih pokazatelja i povezanost pokazatelja sa sustavima pokazatelja, obilježjima pokazatelja, podacima, metodologijom izračuna i učestalosti mjerenja pokazatelja propisan je Prilogom III. ovoga Pravilnika i njegov je sastavni dio.",
+  "law_provision": "Zakon o turizmu čl. 14 st. 3 (2023/156/2382), with st. 2 and 4",
+  "law_quote": "Svaka grupa pokazatelja sadrži obvezne i specifične pokazatelje održivosti.",
+  "reason": "Čl. 14 st. 2 lists 15 groups, including \"gospodarenje otpadnim vodama\". St. 3 requires every group to contain mandatory indicators, and st. 4 says mandatory indicators are monitored in every destination. Prilog III has 17 mandatory indicators, each tied by its \"Povezanost sa Zakonom o turizmu\" row to a čl. 14 st. 2 group. They cover 14 groups; the environmental part goes from 2.1 Upravljanje vodnim resursima straight to 2.2 Gospodarenje otpadom, and the Prilog has no wastewater wording at all. Wastewater appears only in Prilog IV (section 2.2, SGOV-1 to SGOV-4) as specific indicators, which the plan may choose (st. 5). The delegation in st. 6 covers the list but cannot override st. 3 (\"Svaka grupa\"), and neither act has been amended up to NN 142/2026.",
+  "one_line": "The law says every group of sustainability indicators must include mandatory ones, but the ministry's list has no mandatory wastewater indicator, so destinations need not track wastewater at all."
+ }
+]
