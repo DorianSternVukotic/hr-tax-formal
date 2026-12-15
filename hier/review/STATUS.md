@@ -555,3 +555,31 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   G237 side note, not adjudicated: 2024/152/2527 Prilog 2 on the non-indexed option predates ZMOD čl. 116 st. 3-4.
 - Not cached: 2024/22/353, 2018/83/1664, HAK fee decisions 2009/33/743 and 2022/126/1926. Not checked: EU texts
   (IVDR 2017/746, Dir. 2009/12, Del. Reg. 2017/565 and 153/2013, EMIR, GDPR, Reg. 2026/343-344, 617/2008).
+
+## Rounds 27-29, part (2026-12-15; dorian/claude-code, user: "resume without stopping, use small batches")
+- plan-r27/28/29: G243-G257 (15 batches). Integrated here: G243-G255 (13 batches, 68 bylaws): morsko ribarstvo,
+  lijekovi, zdravlje životinja, Pomorski zakonik, obnova Vukovara, sudovi, poljoprivreda, računovodstvo neprofitnih
+  organizacija, stranci, obvezno zdravstveno osiguranje, faktoring, izvršavanje kazne zatvora, hrana. G256-G262 are
+  still in review or adjudication.
+- Results: 111 rows adjudicated: 51 confirmed (27 high, 21 medium, 3 lapse claims: 2001/73/1260 and 2009/53/1231
+  lapsed, 2022/36/436 lapsed on 2026-07-01 by the sunset in 2024/152/2517 čl. 38 st. 2), 57 rejected, 3 unsure.
+  G255 (Zakon o hrani) had 0 of 5 confirmed.
+- Report: law-group final 1299 (676 high / 576 medium / 47 low); 739 of 1246 new bylaws in force have a confirmed
+  defect (453 a high one).
+- Strongest: licence gifts limited to close family (G243-00); a ban on staff of larger pig and poultry farms keeping
+  such animals at home or hunting wild boar (G245-00) and compensation limited to culls by individual rješenje (G245-09); an inspector's ban on a
+  named qualified person (G244-00); a shipping-agent business ban where the law has only a fine (G246-09) and the
+  navigation-safety fee charged to the owner on a date the Ministry picks (G246-02); the Vukovar contribution refund
+  tied to employees' residence (G247-01); court guards seizing property (G248-01); a detained relative paying the
+  others' removal costs (G251-06); liability for misuse of an unreported lost EHIC (G252-06); fees left to website
+  notices (G249-13) and traders struck off by the bylaw itself (G249-17); prison officers paying for lost cards
+  without fault (G254-06); a public liquidation notice with no basis (G253-02).
+- Cost: 5.8M subagent tokens (G243-G255). Weekly usage 97% -> reset at 21:00Z -> low single digits.
+- Notes: our consolidations miss 2022 changes to 2015/52/1021 čl. 3 st. 2 (G253), 2023/137/1863 čl. 10 st. 2-5 in
+  2021/145/2502 (G251), and the 2008 amendments of the Vukovar law čl. 30.a (G247). 2025/107/1534 cites the Zakon o
+  zdravlju životinja as "152/22 i 152/24" (G245). Side notes, not adjudicated: 2026/50/634 čl. 31 (HZZO central
+  office as first instance) against ZOZO čl. 125 (G252); 2022/75/1103 applied to state attorney's offices although
+  ZDO čl. 129 gives no security powers (G248).
+- Not cached: Vlada Odluka NN 24/02, 2022/154/2444, 2018/103/2030, 2022/6/64, eel Odluke NN 124/23 and 139/25,
+  Uredba 2024/22/354. Not checked: EU texts (Reg. 2016/429, 2021/2116, 1379/2013, 2023/2429, Dir. 2001/83,
+  Schengen Borders Code, Reg. 1169/2011).
