@@ -650,3 +650,33 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   the customs-laboratory tariff under EU customs law (ZPCZEU čl. 22) is left for a separate review (G275).
 - Not cached: Ispravak 2015/39/817, Plan 2023/84/1335. Not checked: EU texts (Dir. 1999/105, Reg. 996/2010, EU
   flight-time rules).
+
+## Round 34 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G286-G297 (12 batches): svjetlosno onečišćenje, naoružanje i vojna oprema, državna izmjera i
+  katastar, središnji registar stanovništva, odgoj i obrazovanje (with osobna asistencija), presađivanje organa,
+  hrvatski branitelji, sigurnost prometa na cestama, institucionalni okvir fondova EU, šume, ustanove, putne
+  isprave. Round 35 (G298-G309) is in adjudication, round 36 (G310-G320) in review.
+- Results: 103 rows adjudicated: 51 confirmed (18 high, 31 medium, 2 low), 49 rejected, 3 unsure (G289-15 depends
+  on Odluka 2025/121/1725, not cached; G290-11 on the Državni pedagoški standard, not cached; G294-08 on a prior
+  opinion not recorded in NN). One lapse claim rejected: Uredba 2009/64/1438 (HANDA) is still in force.
+- Report: law-group final 1467 (760 high / 651 medium / 56 low); 846 of 1497 new bylaws in force have a confirmed
+  defect (516 a high one). The report is built from every adjudication on disk, so batches of this round closed
+  before integrate-r33 were already counted there.
+- Strongest: lit billboards banned at junctions, outside settlements, in forests and near water, and compulsory
+  five-yearly light measurement with reports kept permanently (G286-03/09/10); a ban on patent applications for
+  inventions made under armed-forces contracts and a prior defence-ministry approval for any filing (G287-09/10),
+  NATO NCAGE registration imposed on every supplier (G287-13); inspectors pay for a lost ID card whatever the cause
+  (G288-07) and OIB and ID-card numbers of everyone who receives a boundary invitation (G288-11); tuition for some
+  foreign pupils in public schools, a 7.50 EUR/h minimum wage for teaching assistants and early enrolment cut to
+  children turning six by 31 December (G290-17/21/07); free temporary graves and repayments imposed on cemetery
+  owners and removal of Vukovar memorial-cemetery monuments at the builder's cost (G292-00/02); one owner barred
+  from a second inspection station in a municipality, against U-II-16/2006 (G293-00), and a HAK fee for a failed
+  competence check set by HAK itself (G293-05); a ministerial pravilnik on eligible EU-fund costs with no statutory
+  power (G294-07); the other parent's consent still required for a child's passport after NN 10/2023 (G297-00).
+- Cost: 5.4M subagent tokens (G286-G297).
+- Notes: Uredba 2009/64/1438 still names HANDA and was never harmonised after the 2017 merger (needs a full
+  review); Pravilnik 2003/5/48 (armaments) and the tree-marking pravilnik 2019/71/1506 were never aligned within the
+  deadlines their amending laws set. The All-findings doc tab hit the 20,000-block limit; allf_split.py now also
+  renders the laws-in-force tables as bullets.
+- Not cached: Odluka 2025/121/1725, Državni pedagoški standard 2008/63/2129-2130, Ispravak 2025/80/1069, Ispravak NN
+  22/2010. Not checked: EU texts (Reg. 2021/1060, Reg. 765/2008, Dir. 2000/79, Reg. 2016/1191).
