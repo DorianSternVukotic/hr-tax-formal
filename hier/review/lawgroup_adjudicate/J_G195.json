@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G195-00",
+  "bylaw": "2016/57/1469",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/57/1469",
+   "title": "Testing procedure and minimum conditions left to guidelines published only on the DUZS website",
+   "id": "2016/57/1469#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 3 st. 2",
+   "bylaw_quote": "objavljuje na svojim web-stranicama Smjernice za izradu poslovnika za ispitivanje ispravnosti tehničkih sredstava i opreme civilne zaštite, kojima se uređuje način, metode i kriteriji provođenja postupka ispitivanja",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 13 st. 2 (NN 82/15; 'ministar' since NN 118/18)",
+   "law_quote": "pravilnik o popisu tehničkih sredstava i opreme civilne zaštite (vozila, uređaji, alati i sredstva) koji se moraju ispitivati, postupku ispitivanja, sadržaju, obliku i načinu izdavanja isprava o ispravnosti",
+   "explanation": "Čl. 13 st. 2 requires the pravilnik itself to regulate the testing procedure and the conditions for authorised testers. The pravilnik defines testing only as a check against a technical specification (čl. 2 st. 1) and in čl. 3 st. 2 says that the method, criteria and minimum staffing and technical conditions are 'regulated' by Smjernice that the authority publishes on its own web pages (čl. 3 st. 1 al. 2 then makes a poslovnik drawn up on that basis a condition of authorisation). Binding conditions for obtaining and keeping an authorisation therefore sit in an unpublished-in-NN document that can be changed without the procedure of Ustav čl. 90 (publication of regulations), and the delegated 'postupak ispitivanja' is in substance not regulated. I searched the whole law (čl. 12, 13, 66) for any basis for guidelines of this kind and found none.",
+   "defence": "The guidelines are only a model for the tester's own poslovnik, the pravilnik sets the general conditions (registration, equipment, premises, staff) itself, and the Državna uprava needs some technical detail it cannot fit into the pravilnik.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-06",
+  "bylaw": "2016/69/1655",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/69/1655",
+   "title": "Register rules written for DUZS organs and for fire inspectors, neither of which exists as described any more",
+   "id": "2016/69/1655#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 1; čl. 2 st. 1; čl. 9",
+   "bylaw_quote": "viši inspektor za vatrogastvo i inspektor za vatrogastvo (u daljnjem tekstu: inspektor) za svaku godinu posebno, u elektroničkom obliku ... Ravnatelj i zamjenik ravnatelja Državne uprave za zaštitu i spašavanje imaju neograničen pristup podacima Očevidnika svih inspektora.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 76 st. 2 and čl. 84 st. 2 (NN 118/18, čl. 45 and 48); Zakon o vatrogastvu, čl. 99 st. 2 (NN 125/19)",
+   "law_quote": "i drugi inspektori Ministarstva u sjedištu Ministarstva i područnim ustrojstvenim jedinicama Ministarstva ... Inspekcijski nadzor iz stavka 1. ovoga članka provode inspektori vatrogastva, Hrvatske vatrogasne zajednice",
+   "explanation": "In-force check: the basis (čl. 84 st. 2) survives and inspection in civil protection stayed with the Ministarstvo unutarnjih poslova (ZUDTDU NN 85/20, čl. 6: 'Ministarstvo obavlja inspekcijske poslove u području civilne zaštite, zaštite od požara...'); it did NOT move to the Državni inspektorat (NN 115/18 contains no civil-protection field) and no later pravilnik replaced this one, so it is in force, protected by čl. 54 of NN 118/18. But it was never aligned: čl. 1 and 9 still regulate the register 'iz djelokruga Državne uprave', give access to its Ravnatelj and the head of a 'Samostalna služba za inspekcijske poslove', and čl. 2 st. 1 obliges 'inspektori za vatrogastvo' of that body, whereas fire-protection inspection is now done by inspectors of the Hrvatska vatrogasna zajednica (Zakon o vatrogastvu čl. 99). The access rule in čl. 9 therefore names offices that do not exist and the rule for fire inspectors binds nobody within the Ministarstvo.",
+   "defence": "Čl. 54 of the 2018 act keeps the pravilnik in force; successors are read in; the fire-inspector wording is then simply spent for the Ministarstvo.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-09",
+  "bylaw": "2017/33/729",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/33/729",
+   "title": "Costs borne by whoever issued the mobilisation order, but the law allocates costs otherwise in several cases",
+   "id": "2017/33/729#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1 st. 2",
+   "bylaw_quote": "Troškove materijalnih prava iz stavka 1. ovog članka snose nadležna tijela koja su izdala nalog za mobilizaciju",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 74 st. 3 and 4 (NN 82/15)",
+   "law_quote": "jedinica lokalne i područne (regionalne) samouprave snosi troškove njihova aktiviranja i djelovanja ... stvarne troškove angažiranja operativnih snaga više razine snosi podnositelj zahtjeva niže razine",
+   "explanation": "Čl. 74 of the law ties the cost to who requested or who failed to activate, not to who issued the order: if the national Stožer activates a unit's forces because the unit did not (st. 3) the local unit pays; if a lower level asks a higher level for help without exhausting its own means (st. 4) the requesting lower level pays. In both cases the order for mobilisation of the higher level's forces would come from the higher level, yet čl. 1 st. 2 of the Uredba says the issuer bears the costs of the members' material rights ('sukladno članku 74' notwithstanding). The Uredba thus risks shifting costs from the unit the law makes liable to the issuing body, in the very field (who pays) its basis (čl. 45 st. 5, 'način i uvjeti ostvarivanja prava') leaves to the Vlada only in detail.",
+   "defence": "The words 'sukladno članku 74.' import the allocation of the law; 'nadležno tijelo koje je izdalo nalog' can be read as the body that bears costs under čl. 74 and the Uredba merely names who pays the member.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-14",
+  "bylaw": "2021/66/1281",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/66/1281",
+   "title": "Duties on all 'institutions' and legal persons to report threats and to propose binding measures, set in a pravilnik on planning documents",
+   "id": "2021/66/1281#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 st. 1 and st. 3",
+   "bylaw_quote": "Pravne osobe koje raspolažu podacima od značaja za rano upozoravanje dužne su tijelu državne uprave nadležnom za poslove civilne zaštite dostaviti i prijedloge obveznih mjera i aktivnosti koje su na temelju tih informacija dužni poduzeti sudionici sustava civilne zaštite.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 49 st. 2 (NN 118/18, čl. 27); čl. 36 st. 4 (NN 20/21, čl. 4)",
+   "law_quote": "pravilnikom će propisati nositelje, sadržaj i postupke izrade planskih dokumenata u civilnoj zaštiti te način informiranja javnosti o postupku njihova donošenja ... Pravna osoba dužna je Ministarstvu i jedinicama lokalne i područne (regionalne) samouprave bez naknade dostavljati podatke potrebne za izradu procjene rizika i plana djelovanja civilne zaštite",
+   "explanation": "The authorisation in čl. 49 st. 2 covers carriers, content and procedures of preparing planning documents and public information on their adoption. Čl. 14 st. 1 of the pravilnik obliges 'sve institucije' which collect information of importance for civil protection to report threats 'odmah po saznanju', and čl. 14 st. 3 obliges legal persons to propose obligatory measures for other participants. The law imposes information duties on state bodies (čl. 14 st. 1 al. 1), on legal persons to notify centre 112 of threats (čl. 36 st. 7) and to deliver data for risk assessments and plans (čl. 36 st. 4), but not a duty of all institutions (public or private, local units included) to report threats to the Ministry, and nowhere a duty to propose binding measures. The early-warning flow has its own basis (čl. 50 st. 3, pravilnik NN 91/23). I searched čl. 14, 36, 50 and 80 of the law for such a duty. New duties of private persons need a legal basis (Ustav čl. 16, 50 st. 1).",
+   "defence": "Čl. 36 st. 4 and 7 already oblige legal persons to deliver data and to report threats, and the Državni plan has to say who delivers what; čl. 14 only organises the information flow into the plan ('postupci izrade').",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-15",
+  "bylaw": "2021/66/1281",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/66/1281",
+   "title": "Heads of local units made participants in public information on Vanjski plan by a ministerial pravilnik",
+   "id": "2021/66/1281#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 36 st. 5",
+   "bylaw_quote": "U informiranju javnosti dužni su sudjelovati i čelnici JLS koje mogu biti zahvaćene negativnim učincima velike nesreće u području postrojenja za koje se Vanjski plan izrađuje.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 17 st. 5 (NN 20/21, čl. 3); Ustav RH, čl. 135 st. 3",
+   "law_quote": "Izvršno tijelo jedinice područne (regionalne) samouprave, osim poslova navedenih u stavku 3. ovoga članka, donosi Vanjski plan ... pruža redovito i u najprimjerenijem obliku jasne i lako razumljive, preispitane i usklađene informacije o sigurnosnim mjerama i nužnom ponašanju u slučaju velike nesreće na području svoje nadležnosti ... Poslovi lokalnog i područnog (regionalnog) djelokruga uređuju se zakonom.",
+   "explanation": "Under čl. 17 st. 5 of the law the duty to inform the persons at risk lies on the executive body of the regional unit that adopts the Vanjski plan. Čl. 36 st. 5 of the pravilnik adds a duty of the heads of local units (čelnici JLS) in the affected area to take part, and čl. 33 st. 2 requires representatives of those units in the working group. Local units are not mentioned in čl. 17 st. 5 and their civil-protection tasks are set by čl. 17 st. 3; Ustav čl. 135 st. 3 requires the matters of local competence to be regulated by law. I searched čl. 16, 17, 18 and 36 for a basis for this participation duty and found none.",
+   "defence": "'Način informiranja javnosti' in čl. 49 st. 2 covers who informs; Directive 2012/18/EU (which the pravilnik says it transposes, čl. 2) wants the public informed, and municipalities close to the plant are the natural channel.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-16",
+  "bylaw": "2021/66/1281",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/66/1281",
+   "title": "Environment ministry's consent not obtained although the pravilnik regulates operators' internal plans",
+   "id": "2021/66/1281#3",
+   "category": "procedure",
+   "bylaw_provision": "uvodna odredba; čl. 30 st. 1; čl. 31 st. 1",
+   "bylaw_quote": "po prethodno pribavljenom mišljenju ministra nadležnog za obranu, zaštitu okoliša i graditeljstvo te uz prethodnu suglasnost ministra vanjskih i europskih poslova ... Unutarnji plan operatera, pored dijelova koje propisuje tijelo državne uprave nadležno za zaštitu okoliša, sadrži i podatke o sudjelovanju u mjerama i aktivnostima civilne zaštite",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38 st. 2 (NN 66/19)",
+   "law_quote": "Provedbeni propis kojim se uređuje dio upravnog područja u djelokrugu drugog tijela državne uprave donosi se uz prethodnu suglasnost čelnika toga tijela.",
+   "explanation": "The preamble itself invokes ZSDU čl. 38 st. 2 but records only a 'mišljenje' of the ministers for defence, environment and construction (the law's čl. 49 st. 2 asks for a mišljenje) and the consent of the minister for foreign and European affairs. Čl. 31 st. 1 prescribes content of the operator's Unutarnji plan, which is a document of the environmental-protection area (safety report under the Uredba o sprječavanju velikih nesreća), and čl. 30 st. 1, 31 st. 2 attach duties to that area. If these provisions regulate part of the administrative area of the environment ministry, ZSDU čl. 38 st. 2 required that ministry's consent, not only an opinion. Whether the provisions 'regulate' the area or only add civil-protection content is arguable.",
+   "defence": "Čl. 49 st. 2 of the law is the special rule and asks only for a prior opinion; the pravilnik only adds civil-protection content to operators' plans and leaves the environment-law content to the environment ministry.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-21",
+  "bylaw": "2023/134/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/134/1831",
+   "title": "Three-year bar on a new application after withdrawal of the authorisation",
+   "id": "2023/134/1831#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 25",
+   "bylaw_quote": "Ovlaštenik kojemu je oduzeto ovlaštenje, zahtjev za izdavanje novoga ovlaštenja može podnijeti nakon proteka roka od tri godine, ako ispunjava propisane uvjete.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 12 al. 23 and čl. 49 st. 3 (NN 82/15; NN 118/18)",
+   "law_quote": "daje suglasnost pravnim osobama (ovlaštenicima) za obavljanje stručnih poslova za izradu planskih dokumenata u području civilne zaštite i vodi očevidnik o izdanim suglasnostima ... pravilnik o uvjetima koje moraju ispunjavati ovlaštene pravne osobe za obavljanje stručnih poslova u području planiranja civilne zaštite",
+   "explanation": "The authorisation in čl. 49 st. 3 is for 'uvjeti koje moraju ispunjavati' the authorised persons. A three-year ban on reapplying after withdrawal is not a condition for authorisation but a sanction that closes a market (Ustav čl. 49 and 54 allow limiting entrepreneurship and work only by law, čl. 16) and for which neither čl. 12 al. 23 nor any other provision of the law gives a basis; the law lists no sanction of this kind (čl. 86-91 only fine). Even a person who again meets all conditions is barred, which is more than any condition. I searched čl. 12, 49, 80-91 for a ban or waiting period.",
+   "defence": "The pravilnik fixes the conditions of authorisation, including the consequences of having lost it, and the ban only protects the system from unreliable consultants.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-22",
+  "bylaw": "2023/134/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/134/1831",
+   "title": "Employees of authorised persons must pass a Ministry exam; no exam is provided in the law",
+   "id": "2023/134/1831#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13; čl. 14; čl. 18",
+   "bylaw_quote": "Voditelji i stručnjaci zaposleni kod ovlaštenika dužni su položiti stručni ispit koji organizira i provodi Ministarstvo najmanje dva puta godišnje.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 49 st. 3 (NN 82/15; NN 118/18)",
+   "law_quote": "pravilnik o uvjetima koje moraju ispunjavati ovlaštene pravne osobe za obavljanje stručnih poslova u području planiranja civilne zaštite",
+   "explanation": "The delegation concerns conditions that the authorised legal persons must meet. Čl. 13-19 add a professional exam for natural persons (heads and experts employed), with commission, syllabus, pass marks (70% and 80%) and certificate - a personal qualification condition for working in the field, which restricts the choice of work (Ustav čl. 54, limitation only by law, čl. 16). The law mentions no exam in čl. 12, 49 or elsewhere (searched 'ispit' in the whole law: only 'ispitivanje' of equipment). The pravilnik also makes the exam a duty of employees, not of the authorised person.",
+   "defence": "Staff competence is a classical condition for authorising a legal person; an exam organised by the Ministry is a proof of that condition, and the same exam existed under the earlier pravilnik.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-23",
+  "bylaw": "2023/134/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/134/1831",
+   "title": "Withdrawal of the authorisation on grounds set by pravilnik, including a client's report of breach of contract",
+   "id": "2023/134/1831#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 23; čl. 24",
+   "bylaw_quote": "kada naručitelj izvijesti Ministarstvo da ovlaštenik ne poštuje obveze preuzete ugovorom, osim u slučaju opravdanih razloga koje u pokrenutom postupku utvrđuju inspektori civilne zaštite",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 12 al. 17 and al. 23; Zakon o općem upravnom postupku, čl. 130 st. 1 t. 1",
+   "law_quote": "daje i oduzima suglasnost pravnim osobama za obavljanje djelatnosti u području ispitivanja tehničke ispravnosti ... daje suglasnost pravnim osobama (ovlaštenicima) za obavljanje stručnih poslova za izradu planskih dokumenata ... ako je ukidanje tog rješenja dopušteno zakonom",
+   "explanation": "Čl. 23-24 let the Ministry revoke ('ukinuti') the authorisation ex officio if no renewal is requested, if the person stops meeting conditions or ignores inspection measures, if inspection of a plan written for a local unit finds it non-compliant and measures were not implemented twice, if a client reports a breach of contract, and for breach of secrecy rules. For the authorisation of testers the law says the Ministry 'daje i oduzima suglasnost' (čl. 12 al. 17; also for training bodies, al. 14), but for the planning authorised persons it says only 'daje suglasnost'. A lawful rješenje that gave a right can be revoked only if a law allows or the rješenje reserved it (ZUP čl. 130 st. 1). Grounds of revocation (especially one triggered by a private party's report of a contract dispute) are therefore set by the pravilnik without statutory authority; the law's 'uvjeti koje moraju ispunjavati' covers only revocation for no longer meeting conditions.",
+   "defence": "Revocation for no longer meeting the conditions follows from čl. 49 st. 3 and ZUP čl. 130 st. 1 t. 2/3, the rješenje can contain a reservation of revocation, and inspection under čl. 78 allows the measures; the client's report is merely the trigger of an inspection.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-24",
+  "bylaw": "2023/134/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/134/1831",
+   "title": "Authorisation limited to three years with an obligation to renew three months before expiry",
+   "id": "2023/134/1831#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21 st. 2; čl. 22 st. 1; čl. 23 st. 1",
+   "bylaw_quote": "Ovlaštenje iz stavka 1. ovoga članka izdaje se s rokom važenja od tri godine. ... Ovlaštenik je dužan postupak obnove ovlaštenja pokrenuti najkasnije tri mjeseca prije isteka roka na koji je izdano prethodno ovlaštenje.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 12 al. 23 and čl. 49 st. 3 (NN 82/15; NN 118/18)",
+   "law_quote": "daje suglasnost pravnim osobama (ovlaštenicima) za obavljanje stručnih poslova za izradu planskih dokumenata",
+   "explanation": "The law gives the consent without a term and authorises the pravilnik to prescribe 'uvjeti'. Čl. 1 of the pravilnik declares that it regulates 'rok na koji se ovlaštenje izdaje', and čl. 21-23 impose a time limit, a duty to start renewal three months before expiry, and revocation if the application is late (čl. 23 st. 1). A time limit and a renewal duty burden holders of a licence and are not conditions that the persons 'must meet'. I found no basis in the law. EU services-law questions about time-limited authorisations are not verified here.",
+   "defence": "A periodic renewal is the way to verify continuing compliance with the conditions (čl. 22 st. 2) and is part of regulating the 'uvjeti'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-25",
+  "bylaw": "2023/134/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/134/1831",
+   "title": "Craftsmen admitted, but the condition of registration in the court register cannot be met by them",
+   "id": "2023/134/1831#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 1; čl. 2; čl. 4 t. 1; čl. 20 st. 3",
+   "bylaw_quote": "Pravna osoba ili obrtnik koji podnose Ministarstvu zahtjev za izdavanje ovlaštenja za obavljanje stručnih poslova u području planiranja civilne zaštite moraju ispunjavati sljedeće opće uvjete: 1. u registru Trgovačkog suda mora imati upisanu djelatnost",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 49 st. 3 and čl. 12 al. 23 (NN 82/15); Zakon o obrtu, čl. 15 st. 1 (NN 143/13)",
+   "law_quote": "pravilnik o uvjetima koje moraju ispunjavati ovlaštene pravne osobe za obavljanje stručnih poslova ... Obrt se upisuje u Obrtni registar na temelju rješenja koje izdaje mjesno nadležni ured državne uprave",
+   "explanation": "The law authorises conditions for 'ovlaštene pravne osobe'; the pravilnik extends the right to obrtnici (čl. 1, 2, 21 st. 1). Čl. 4 t. 1 and čl. 20 st. 3 then require, for all applicants including obrtnici, an extract from the 'registar Trgovačkog suda', while obrts are entered in the Obrtni registar (Zakon o obrtu čl. 15 st. 1; NN 114/26 amends the Zakon o obrtu but keeps the register). The extension thus goes beyond the statute and is internally unworkable for the group it adds. The Zakon o obrtu was amended by NN 114/2026, which I checked only for the register.",
+   "defence": "'Registar' may be read as the register competent for the applicant (čl. 20 st. 2 allows other proofs of registration), and the extension to obrtnici benefits the applicants.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-26",
+  "bylaw": "2023/134/1831",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/134/1831",
+   "title": "Home address and date of birth of responsible persons in the register and public list including withdrawals",
+   "id": "2023/134/1831#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 26 st. 2-3",
+   "bylaw_quote": "ime, prezime, datum rođenja i adresu stanovanja odgovorne osobe ovlaštenika ... Popis ovlaštenika kojima je dano ili ukinuto ovlaštenje objavljuje se na službenim web-stranicama Ministarstva.",
+   "law_provision": "Ustav RH, čl. 37 st. 1; Zakon o sustavu civilne zaštite, čl. 12 al. 23",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom. ... vodi očevidnik o izdanim suglasnostima",
+   "explanation": "Čl. 12 al. 19 of the law mentions only an 'očevidnik o izdanim suglasnostima'; no provision authorises the pravilnik to define its content (čl. 49 st. 3 deals with conditions) nor to publish it. The pravilnik collects the date of birth and home address of the responsible person, and publishes on the Ministry website the list of persons to whom authorisation was given or withdrawn (for obrtnici, natural persons). Ustav čl. 37 allows processing without consent only 'uz uvjete određene zakonom'. The data minimisation of date of birth and home address for a register of consultancies is also doubtful. I note the OIB in the register is also collected.",
+   "defence": "A public register of licensed experts serves transparency; the data of the responsible person are needed to identify them, and processing for a public task has its basis in the law that provides for the očevidnik.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G195-30",
+  "bylaw": "2023/91/1401",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/91/1401",
+   "title": "Early-warning decision-making assigned to heads of other bodies without any consent noted in the preamble",
+   "id": "2023/91/1401#1",
+   "category": "procedure",
+   "bylaw_provision": "uvodna odredba; čl. 5; čl. 10 st. 1-2",
+   "bylaw_quote": "Kod ugroza od vremenskih nepogoda odluku donosi ravnatelj Državnog hidrometeorološkog zavoda ili osoba koju on ovlasti. ... Na temelju članka 50. stavka 3. Zakona o sustavu civilne zaštite (»Narodne novine«, br. 82/15., 118/18., 31/20., 20/21. i 114/22.) ministar unutarnjih poslova donosi",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38 st. 2 (NN 66/19); Zakon o sustavu civilne zaštite, čl. 50 st. 3",
+   "law_quote": "Provedbeni propis kojim se uređuje dio upravnog područja u djelokrugu drugog tijela državne uprave donosi se uz prethodnu suglasnost čelnika toga tijela. ... pravilnik o postupku primanja, prenošenja obavijesti ranog upozoravanja, neposredne opasnosti te davanju uputa stanovništvu",
+   "explanation": "Čl. 50 st. 3 authorises a pravilnik on the procedure of receiving and passing on early-warning notices and giving instructions to the population. The pravilnik does more than receive notices: čl. 5 states which officials of other bodies decide on early warning (ravnatelj DHMZ, the chief flood-defence manager, the chief fire commander, the Glavni ravnatelj policije) and čl. 10 obliges these decision-makers to submit decisions on a form and to phone the Operativni centar. Defining the decision-making competence and duties of heads of other state bodies is regulation of part of their administrative area; ZSDU čl. 38 st. 2 requires that head's prior consent, and the preamble mentions none. Čl. 5 st. 4 also refers to a procedure 'propisan Zakonom o obrani' (not checked). The consent might simply not be recorded; I checked the preamble only.",
+   "defence": "The law itself (čl. 14 st. 1, 21 st. 3, 50) makes state bodies deliver early-warning notices and the Ministry is competent to organise the procedure; the pravilnik only names who in existing competence decides.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
