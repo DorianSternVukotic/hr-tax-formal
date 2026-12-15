@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G267-00",
+  "bylaw": "2014/60/1128",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/60/1128",
+   "title": "Pravilnik o sadržaju i načinu vođenja registra mirovinskih osiguravajućih društava",
+   "id": "2014/60/1128#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 2 (with čl. 3 st. 1 t. 7 and 9, čl. 6 st. 1)",
+   "bylaw_quote": "Agencija prestaje s javnom objavom podataka za društvo kojem je ukinuto ili poništeno odobrenje za rad.",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 13 st. 7 (NN 22/14) (wording in 2014/22/399)",
+   "law_quote": "U slučaju ukidanja rješenja o odobrenju za rad Društva Agencija će Društvo brisati iz registra Društava.",
+   "explanation": "The law says that when a licence is revoked the Društvo is deleted from the register. The bylaw instead keeps the revoked company in the register: čl. 6 st. 1 and čl. 3 st. 1 t. 7 and 9 record the date and class of the revocation decision and the date the board's licence was revoked, and čl. 6 st. 2 only stops public disclosure. A register that retains the entry and adds revocation data is not a deletion. The bylaw also treats 'poništenje' of the licence as a ground, which čl. 13 st. 7 does not mention. Searched čl. 13 and the other articles for any retention or archive rule for deleted entries; found none. Law amending acts 2018/29/588, 2018/115/2239, 2023/156/2394, 2025/52/671 and 2026/13/118 do not touch čl. 13 (SHAKY file does not list it).",
+   "defence": "'Brisati iz registra' can be read as removing the company from the active (public) register while the Agency keeps historical data internally, and čl. 13 st. 6 lets the bylaw define 'način vođenja' of the register.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-04",
+  "bylaw": "2019/121/2405",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/121/2405",
+   "title": "Pravilnik o uvjetima za obavljanje ključne funkcije u mirovinskom osiguravajućem društvu",
+   "id": "2019/121/2405#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 3",
+   "bylaw_quote": "Nositelj ključne funkcije mora bez odgađanja o prestanku postojanja uvjeta iz članka 49.b Zakona o tome obavijestiti Društvo.",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 49.b st. 11 (NN 29/18, 115/18; intro of st. 1 amended by 2025/52/671) (wording in 2018/115/2239)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje uvjete i dokumentaciju kojom se dokazuje ispunjenje uvjeta za imenovanje i obavljanje poslova nositelja ključne funkcije.",
+   "explanation": "Čl. 49.b st. 11 authorises the Agency to specify the conditions and the documents proving them. It does not authorise new duties for the individual holder of a key function. Čl. 2 st. 3 imposes on a natural person a duty to notify the Društvo 'bez odgađanja' when a condition ceases, and čl. 2 st. 2 makes the Društvo dismiss him. The law handles loss of conditions differently: the Društvo must establish the conditions (čl. 49.b st. 5) and the Agency orders dismissal (st. 7); the only individual duty in the law is the whistle-blowing duty of čl. 49.a st. 5. I searched čl. 49.a, 49.b and the other articles on key functions for a duty of the holder to report loss of fitness; none found. The duty carries no sanction in the law.",
+   "defence": "Čl. 49.b st. 1 says a key function holder 'može biti samo' a person meeting the conditions, so continuing compliance and self-notification are an implementation detail of the 'uvjeti' the Agency may specify.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-05",
+  "bylaw": "2019/121/2405",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/121/2405",
+   "title": "Pravilnik o uvjetima za obavljanje ključne funkcije u mirovinskom osiguravajućem društvu",
+   "id": "2019/121/2405#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4",
+   "bylaw_quote": "Nositelj ključne funkcije ispunjava uvjete iz članka 49.b stavka 1. točke 2. Zakona potrebne za primjereno obavljanje povjerenih poslova pažnjom dobrog stručnjaka, ako ispunjava uvjete iz Zakona i ima:",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 49.b st. 2 (NN 29/18, 115/18) (wording in 2018/115/2239)",
+   "law_quote": "Pod iskustvom iz stavka 1. točke 2. ovoga članka podrazumijeva se najmanje trogodišnje radno iskustvo u Društvu ili u obavljanju odgovarajućih poslova u drugoj pravnoj osobi.",
+   "explanation": "The law itself defines the experience condition (3 years of work in the Društvo or in corresponding work in another legal person) and speaks only of 'odgovarajuće stručne kvalifikacije' without prescribing a degree. Čl. 4 adds, for every key function, a mandatory university degree (at least 300 ECTS or the old VSS) and restricts the experience to 'rukovođenje' or work in a closed list of fields (financije, bankarstvo, pravo, aktuaristika, revizija, upravljanje rizicima). A person with three years' corresponding experience and a different qualification meets the law's text but not the bylaw's. This narrows the statutory definition and the access to a function (Ustav čl. 54-55) beyond what 'detaljnije propisuje uvjete' clearly allows.",
+   "defence": "Čl. 49.b st. 11 expressly lets the Agency specify the conditions in more detail, and 'odgovarajuće stručne kvalifikacije' can reasonably be concretised as a university degree; 'odgovarajući poslovi' naturally means work in finance-related fields.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-08",
+  "bylaw": "2019/35/741",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/35/741",
+   "title": "Pravilnik o rasporedu člana obveznog mirovinskog fonda u mirovinsko osiguravajuće društvo",
+   "id": "2019/35/741#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 2",
+   "bylaw_quote": "Rok od 6 mjeseci od dana ostvarivanja prava na mirovinu računa se od datuma donošenja rješenja kojim je Hrvatski zavod za mirovinsko osiguranje osiguraniku priznao pravo na osnovnu mirovinu.",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 131 st. 4 (NN 115/18) (wording in 2018/115/2239)",
+   "law_quote": "Ako član obveznog mirovinskog fonda ne odabere Društvo u roku od šest mjeseci od ostvarivanja prava na mirovinu, član se raspoređuje u Društvo rasporedom Središnjeg registra osiguranika",
+   "explanation": "The law starts the six-month period 'od ostvarivanja prava na mirovinu'. The bylaw fixes the start as the date of the HZMO decision recognising the right. In pension insurance the right may be recognised with effect from an earlier day than the decision (I could not check the pension act in this batch), so the two dates can differ. The bylaw therefore redefines the statutory trigger and so the date on which a member is assigned without choosing. Čl. 131 st. 4 only leaves the manner of the allocation to the bylaw ('na način kako je to propisano pravilnikom'), not the length or start of the period.",
+   "defence": "The date of the decision is the only moment at which the member and REGOS can know that the right was 'ostvareno', and the bylaw's date favours the member (a later start).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-10",
+  "bylaw": "2024/121/2021",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/121/2021",
+   "title": "Pravilnik o distribuciji mirovinskih programa mirovinskih osiguravajućih društava",
+   "id": "2024/121/2021#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 t. 3 (and t. 2)",
+   "bylaw_quote": "3. da osoba koja je u Društvu zadužena odnosno odgovorna za nadzor i kontrolu postupka distribucije mirovinskih programa vodi urednu i potpunu evidenciju o tome da:",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 121 st. 13 (NN 156/23) (wording in 2023/156/2394)",
+   "law_quote": "Agencija će pravilnikom propisati dokumentaciju kojom se dokazuje ispunjavanje uvjeta iz stavaka 2., 3. i 4. ovoga članka te sadržaj, format i način izvještavanja o sklopljenim ugovorima iz stavka 9. ovoga članka.",
+   "explanation": "Čl. 121 st. 13 lets the bylaw prescribe the documents proving that conditions of st. 2-4 are met and the format of the contract report. Čl. 3 goes further: it presupposes a designated person in the Društvo responsible for supervising and controlling distribution who keeps records of delivery of documents, of use of approved promotional content and of the distributor's disclosure of conflicts, and it requires the Društvo to have delivered a list of valid documents with start dates and to have 'no objections' to the distributor's conflict management. The law has no such organisational role, record duty or approval step; st. 4 only requires the Društvo to ensure that distributors are informed, and st. 11 only a record of requests received. I searched čl. 120-124 and the organisational articles (čl. 49 ff.) for a supervision officer and for these record duties and found none.",
+   "defence": "The article is framed as examples ('primjerice') of documentation 'iz kojih proizlazi' that the st. 4 obligation is met, so it prescribes proof rather than new duties, and čl. 123 st. 1 t. 3 already requires use of promotional content approved by the Društvo.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-13",
+  "bylaw": "2024/152/2531",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2531",
+   "title": "Pravilnik o vrednovanju imovine mirovinskog osiguravajućeg društva",
+   "id": "2024/152/2531#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 st. 1 (last two indents) and st. 2",
+   "bylaw_quote": "Isti ovlašteni procjenitelj može obavljati procjenu fer vrijednosti financijske imovine odnosno procjenu fer vrijednosti nekretnina za mirovinsko osiguravajućeg društvo najviše sedam uzastopnih godina, nakon čega isti ovlašteni procjenitelj ne smije sljedeće četiri godine obavljati procjenu imovine ",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 97 st. 3 and čl. 97.a st. 2 (NN 22/14; 97.a added 156/23) (wording in 2014/22/399)",
+   "law_quote": "Agencija će pravilnikom propisati način vrednovanja imovine.",
+   "explanation": "Čl. 14 sets conditions for every external appraiser used for ordinary valuation: independence, registration, professional guarantees, a 5-year bar on previous work for the Društvo, a cap of 50% of the appraiser's annual income from one Društvo, and a rotation rule (7 consecutive years, then 4 years' pause). The law sets appraiser conditions only in čl. 97.a st. 2-4 for the external appraiser the Agency requires in case of doubt (independence, registration, guarantees, 5-year bar). The 50% income cap and the 7+4 year rotation appear nowhere in the law (the law's rotation rule, čl. 100.b, concerns auditors, ten years). The rules restrict the business of appraisers and are justified only by 'način vrednovanja imovine'. I searched the whole law for 'procjenitelj' (čl. 92 st. 1 t. 16, 97.a) and found no further basis.",
+   "defence": "Čl. 97.a st. 3 t. 2 refers to 'pravilnik iz članka 97. stavka 3.' for the appraiser's professional guarantees, so the law contemplates the bylaw setting appraiser requirements; independence rules for appraisers are a way to regulate the 'način vrednovanja'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-14",
+  "bylaw": "2024/152/2531",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2531",
+   "title": "Pravilnik o vrednovanju imovine mirovinskog osiguravajućeg društva",
+   "id": "2024/152/2531#2",
+   "category": "internal",
+   "bylaw_provision": "čl. 14 st. 1 (4th indent) v. st. 2",
+   "bylaw_quote": "nije prethodno najmanje pet godina obavljao procjenu i/ili reviziju za mirovinsko osiguravajuće društvo",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 97.a st. 2 t. 3 (NN 156/23) (wording in 2023/156/2394)",
+   "law_quote": "nije prethodno najmanje pet godina obavljala procjenu i/ili reviziju Društva.",
+   "explanation": "Čl. 14 st. 1 allows appointment only of an appraiser who has not worked for the Društvo in the previous five years, while st. 2 allows the same appraiser to work for the Društvo for up to seven consecutive years. Read literally, an appraiser could be appointed only once (after a five-year gap) and could never reach year two, so st. 2 would be meaningless; the same wording is in čl. 97.a st. 2 t. 3 of the Zakon, which the bylaw copied. How the rules apply to the annual engagement required by čl. 13 st. 8 depends on which reading the Agency adopts, and the Društvo bears the risk. Recorded as an internal defect that changes meaning.",
+   "defence": "The five-year bar was obviously meant for the first appointment only, and st. 2 states the limit for repeated engagement.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-15",
+  "bylaw": "2024/152/2531",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2531",
+   "title": "Pravilnik o vrednovanju imovine mirovinskog osiguravajućeg društva",
+   "id": "2024/152/2531#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 8",
+   "bylaw_quote": "Mirovinsko osiguravajuće društvo mora, najmanje jednom godišnje, angažirati ovlaštenog procjenitelja, radi procjene fer vrijednosti nekretnine.",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 92 st. 1 t. 16 (NN 22/14) and čl. 97 st. 3 (wording in 2023/156/2394)",
+   "law_quote": "nezavisni vanjski procjenitelj dao je procjenu vrijednosti nekretnine, koja sadržava eventualnu opterećenost hipotekama i izjavu da bi nekretnina mogla u primjereno kratkom roku biti otuđena po procijenjenoj vrijednosti",
+   "explanation": "The law requires an independent external appraisal when real estate is acquired (čl. 92 st. 1 t. 16 c) and on the Agency's request in case of doubt (čl. 97.a). Čl. 13 st. 8 creates a standing annual duty to hire an external appraiser for every property, which costs money and goes beyond 'način vrednovanja'; it also sits oddly with st. 6, under which the Društvo may value the property itself ('ili angažirati'). I searched the law for periodic appraisal duties and found none. Record as a doubt on scope of čl. 97 st. 3.",
+   "defence": "How often fair value must be measured and verified is part of the 'način vrednovanja', and annual external appraisal of property is common prudential practice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G267-03",
+  "bylaw": "2014/86/1735",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2014/86/1735",
+   "title": "Pravilnik o redovitim izvješćima mirovinskog osiguravajućeg društva",
+   "id": "2014/86/1735#1",
+   "category": "none",
+   "bylaw_provision": "-",
+   "bylaw_quote": "Ovim Pravilnikom propisuje se sadržaj redovitih izvješća koje mirovinsko osiguravajuće društvo",
+   "law_provision": "-",
+   "law_quote": "",
+   "explanation": "Repealed by 2019/99/2001 (implied, not by an express clause): the 2019 Pravilnik has the same title and the same legal basis (čl. 102 st. 3 and čl. 106 st. 3 of the Zakon), regulates the same subject (content, manner and deadlines of regular reports) and has no express repeal clause for NN 86/14 or 91/16 in its text; but the later act 2024/145/2405 (final provisions, st. 2) repeals only the Pravilnik 'NN 99/19 i 155/22' and names no earlier act, which suggests the Agency treats the 2019 act as having replaced the 2014 one. 2016/91/1948 amended the 2014 act. Not reviewed further.",
+   "defence": "If the 2014 act were still formally in force it would be a gap in the repeal clauses, but the successor acts cover the whole subject.",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
