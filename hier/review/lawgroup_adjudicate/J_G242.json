@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G242-00",
+  "bylaw": "2022/47/591",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/47/591",
+   "title": "Pravilnik o aerodromima",
+   "id": "2022/47/591#1",
+   "category": "procedure",
+   "bylaw_provision": "Preamble; čl. 1 st. 1 t. a",
+   "bylaw_quote": "tijekom projektiranja, izgradnje, rekonstrukcije, održavanja i označavanja aerodroma, gradnje i postavljanja prepreka na području aerodroma",
+   "law_provision": "Zakon o zračnom prometu, čl. 144 (text in NN eli 2013/127/2757)",
+   "law_quote": "Ministar, uz suglasnost ministra nadležnog za poslove graditeljstva i prostornog uređenja, donosi propise o: uvjetima za projektiranje, gradnju, rekonstrukciju i označavanje aerodroma (članak 76. stavak 3.), gradnji i postavljanju prepreka na području aerodroma (članak 78. stavak 1.).",
+   "explanation": "The Pravilnik is issued on čl. 142 t. 8 alone ('ministar mora, prometa i infrastrukture donosi') with no consent of the minister for construction and spatial planning. Yet čl. 1 st. 1 t. a and Dio treći (čl. 12-66, runway, taxiway, apron geometry; obstacle-limitation surfaces in Dio četvrti) set the technical conditions for design, construction, reconstruction and marking of aerodromes and for obstacles, which čl. 76 st. 3 and čl. 78 st. 1 route to a propis whose adoption čl. 144 makes subject to that minister's consent. Searched the whole law for other bases: čl. 142 t. 8 covers 'aerodromima (čl. 32 st. 1, čl. 36)', 'vremenu otvorenosti', 'održavanju', but the design/construction/obstacle subjects are listed only in čl. 144 (and čl. 143/144a for noise/health, not at issue). A missing consent makes the part of the act on design/construction/obstacles formally defective.",
+   "defence": "čl. 142 t. 8 'o aerodromima' is a general delegation and the minister may argue the technical standards are 'aerodromi' rules, not separate 'uvjeti za projektiranje' (the 2019 predecessor was issued the same way); čl. 76 st. 3 also says design is done by 'posebnim propisima' (building law), and the act mostly transposes ICAO Annex 14.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-01",
+  "bylaw": "2022/47/591",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/47/591",
+   "title": "Pravilnik o aerodromima",
+   "id": "2022/47/591#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 89",
+   "bylaw_quote": "Neaeronautička svjetla koja nisu u funkciji zrakoplovstva, postavljena u blizini aerodroma na način da mogu ugroziti sigurnost zrakoplova, moraju se isključiti, zakloniti ili na drugi način prilagoditi",
+   "law_provision": "Zakon o zračnom prometu, čl. 78.a st. 4 (text in NN eli 2013/127/2757)",
+   "law_quote": "Uvjeti za određivanje područja letenja u kojima je ograničena uporaba izvora laserskih zračenja utvrđuju se propisom donesenim na temelju ovog Zakona ili EU propisima.",
+   "explanation": "Čl. 89 imposes a duty (switch off, shield, adapt) on every owner or user of non-aeronautical lights near an aerodrome: persons who are not aerodrome operators and are not addressed by any provision of the law. I searched the whole law for 'svjetl', 'laser', obstacles and neighbouring land use: the only duty on the public is the laser ban in čl. 78.a (with a misdemeanour in čl. 150 st. 1 t. 6), which is specific to lasers; čl. 78 covers 'zrakoplovne prepreke' with consent of the Agencija, not light sources. The law gives no basis to oblige third parties to extinguish or modify lights, and no sanction or procedure attaches. A duty on private persons that limits property use needs a law (Ustav čl. 16, čl. 50).",
+   "defence": "čl. 149 st. 2 lets the minister adopt rules aligning national law with ICAO standards and Annex 14 contains this provision as a recommended practice; the clause may be read as a requirement on the operator to ensure the lights are dealt with via čl. 8 st. 2 procedures.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-03",
+  "bylaw": "2015/65/1251",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/65/1251",
+   "title": "Pravilnik o naknadama zračnih luka",
+   "id": "2015/65/1251#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 2-3 and čl. 8 st. 4",
+   "bylaw_quote": "Agencija odobrava cjenik naknada zračnih luka i njegove izmjene, prije njegovog stupanja na snagu.",
+   "law_provision": "Zakon o zračnom prometu, čl. 42 st. 2 (text in NN eli 2014/92/1841)",
+   "law_quote": "Agencija odobrava cjenik naknada zračnih luka i njegove izmjene, prije njihova stupanja na snagu, kada je to predviđeno primjenjivim EU propisima.",
+   "explanation": "The law makes Agencija's prior approval of the airport price list conditional ('kada je to predviđeno primjenjivim EU propisima') and čl. 42 st. 1 leaves setting fees to the operator after consultation. The Pravilnik makes the approval unconditional for every covered airport (čl. 4 st. 2, also approval of incentive schemes in st. 3 and of every decision on changes in čl. 8 st. 4) and adds a second approval of priority criteria (čl. 12 st. 5). Unless the directive transposed (cited in čl. 1) itself provides for approval of tariffs, the Pravilnik widens a statutory limit; I could not check the directive text (not in the local cache) and say so.",
+   "defence": "If Directive 2009/12/EZ or the Croatian supervisory model implementing it treats approval as the means of supervision, čl. 42 st. 2 is satisfied and čl. 149 st. 2 authorises the minister to transpose the directive.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-04",
+  "bylaw": "2015/65/1251",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/65/1251",
+   "title": "Pravilnik o naknadama zračnih luka",
+   "id": "2015/65/1251#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 4",
+   "bylaw_quote": "Svi podaci iz stavaka 2. i 3. ovoga članka smatraju se poslovnom tajnom zbog čega nije dopuštena njihova dostava trećim pravnim ili fizičkim osobama bez posebnoga pisanog dopuštenja vlasnika tih podataka.",
+   "law_provision": "Zakon o zračnom prometu, čl. 142 t. 8 (text in NN eli 2009/69/1663)",
+   "law_quote": "o aerodromskim naknadama (članak 42.)",
+   "explanation": "A ministerial rule declares all consultation data (cost structure, forecasts, users' fleet plans) a business secret and bans their disclosure to third parties without the owner's written consent. The delegation is only 'o naknadama zračnih luka (čl. 42)'; čl. 42 and the rest of the law contain no secrecy rule (I searched the law for 'tajn'; no hit). Defining what is a trade secret and prohibiting disclosure limits freedom of information and expression (Ustav čl. 38, 16) and cuts across the access-to-information and trade-secret laws, which are not named in the preamble. The prohibition also reaches Agencija and the Ministry, whose reporting duties (čl. 4 st. 5, čl. 13) it can obstruct.",
+   "defence": "The directive's confidentiality safeguards and čl. 149 st. 2 (transposition) may carry the rule; it only protects commercially sensitive data, which sector rules commonly do.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-06",
+  "bylaw": "2017/50/1144",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/50/1144",
+   "title": "Pravilnik o odobravanju letova inozemnih zrakoplova u hrvatskom zračnom prostoru",
+   "id": "2017/50/1144#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1 t. b, st. 2, st. 4",
+   "bylaw_quote": "Ukoliko hrvatski operator izrijekom odbije dati svoju suglasnost, smatrat će se da je time preuzeo obvezu obavljanja traženih letova.",
+   "law_provision": "Zakon o zračnom prometu, čl. 15 st. 6 (text in NN eli 2009/69/1663)",
+   "law_quote": "Uvjeti i način izdavanja odobrenja utvrđuju se propisom donesenim na temelju ovog Zakona i",
+   "explanation": "To obtain a permit for fourth, fifth and seventh freedom rights the foreign operator must collect a 'non-objection letter' from all Croatian operators (st. 1 t. b, st. 2); Croatian operators must answer in 2 working days, silence counts as consent (st. 3) and an express refusal is deemed to oblige the refusing operator to perform the requested flights (st. 4). The law (čl. 15, whole law searched for 'uzajamnost', 'non-objection', 'slobod') provides no consent of competitors and no duty of an operator to carry out flights; čl. 15 st. 6 delegates 'uvjeti i način izdavanja odobrenja', not a competitor veto or a statutory-style obligation imposed on third parties who are not party to the procedure. This conditions market access on the consent of incumbents (Ustav čl. 49 st. 2, equal position of undertakings) and imposes a duty on private operators by a bylaw (Ustav čl. 16, 90).",
+   "defence": "Traffic rights beyond the bilateral framework are granted 'iznimno' and reciprocity is classic aviation practice; čl. 15 st. 3 t. 4 already routes such permits through Agencija with the Ministry's opinion, and 'uvjeti' arguably include protecting national carriers.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-07",
+  "bylaw": "2017/50/1144",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/50/1144",
+   "title": "Pravilnik o odobravanju letova inozemnih zrakoplova u hrvatskom zračnom prostoru",
+   "id": "2017/50/1144#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 st. 1 t. 2",
+   "bylaw_quote": "ministarstvo nadležno za civilni zračni promet nije dalo prethodno pozitivno mišljenje o podnesenom zahtjevu za izdavanje odobrenja",
+   "law_provision": "Zakon o zračnom prometu, čl. 15 st. 3 t. 4 (text in NN eli 2009/69/1663)",
+   "law_quote": "Agencija uz prethodno mišljenje Ministarstva.",
+   "explanation": "The law requires only the Ministry's prior opinion ('prethodno mišljenje') before the Agencija issues a permit to a foreign civil operator not flying under a bilateral or multilateral agreement. The Pravilnik turns the opinion into a binding positive consent: without a 'pozitivno' opinion the permit 'neće se izdati', which removes the Agencija's own decision-making and narrows the law's formula to a veto of the Ministry (a consent would be written 'suglasnost', as the same law does for other bodies). The opinion requirement is also extended in čl. 8 st. 7 to every fourth/fifth/seventh freedom flight, whereas the law ties it to flights not based on treaties.",
+   "defence": "In practice an opinion that is negative is meant to be followed, and čl. 15 st. 6 lets the Pravilnik regulate 'uvjeti i način' of issue.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-08",
+  "bylaw": "2022/137/2054",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/137/2054",
+   "title": "Pravilnik o načinu vođenja očevidnika i izgledu iskaznice zrakoplovnog inspektora",
+   "id": "2022/137/2054#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 3",
+   "bylaw_quote": "Troškove oglašavanja u »Narodnim novinama« i troškove izdavanja nove iskaznice snosi zrakoplovni inspektor koji je iskaznicu izgubio ili na drugi način ostao bez iskaznice.",
+   "law_provision": "Zakon o zračnom prometu, čl. 138 st. 2 (text in NN eli 2009/69/1663)",
+   "law_quote": "Način vođenja očevidnika i izgled iskaznice inspektora utvrđuju se propisom donesenim na temelju ovog Zakona.",
+   "explanation": "The delegation covers the form of the card and the register, not who bears costs. The Pravilnik puts the cost of publishing a loss notice in NN and of a new card on the individual inspector, also where the card is lost 'na drugi način' (theft, destruction in service, not culpable). That is a financial duty of an employee imposed by a bylaw; the law (čl. 5 st. 5 refers employment matters to the Agencija's Statut and 'opće propise o radu') does not authorise it, and the general labour rules allow employer recovery only for culpable damage. Searched law for 'iskaznic' and 'troškov': only čl. 138.",
+   "defence": "The Agencija may treat card replacement as an incident of employment within its own general acts and the inspector is only charged where he is at fault in practice.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-09",
+  "bylaw": "2022/137/2054",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/137/2054",
+   "title": "Pravilnik o načinu vođenja očevidnika i izgledu iskaznice zrakoplovnog inspektora",
+   "id": "2022/137/2054#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 5 t. a",
+   "bylaw_quote": "neometanog i neograničenog pristupa i pregleda zrakoplova, zrakoplovne komponente, aerodroma i objekata, sredstava i opreme za sigurnost zračnog prometa, poslovnog prostora, isprava, knjiga, evidencija i druge dokumentacije",
+   "law_provision": "Zakon o zračnom prometu, čl. 135 st. 1 (text in NN eli 2009/69/1663)",
+   "law_quote": "zrakoplovni inspektor je ovlašten obaviti pregled zrakoplova, zrakoplovne komponente, aerodroma i objekata, sredstava i opreme za sigurnost zračnog prometa, isprava, knjiga i druge dokumentacije",
+   "explanation": "The Pravilnik, whose delegation is limited to the register and the card's form (čl. 138 st. 2), widens the inspector's powers beyond čl. 135 st. 1: it adds access to 'poslovnog prostora' (business premises) and 'evidencija', and makes access 'neometan i neograničen'. The law lists what may be inspected and lets inspectors only order, prohibit and temporarily seize documents (čl. 134-136); čl. 128 obliges supervised persons to enable supervision and hand over data, but names no premises. Entry into business premises touches the inviolability of premises (Ustav čl. 34, 16) and must rest on law. Searched the law for 'poslovn' prostor and 'policij': no hit beyond other subjects.",
+   "defence": "čl. 128 obliges the supervised to 'omogućiti obavljanje poslova nadzora', which arguably includes access to premises where the aircraft, aerodrome facilities and books are kept, and čl. 5 st. 5 t. d refers back to the law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-11",
+  "bylaw": "2021/83/1545",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/83/1545",
+   "title": "Pravilnik o uvjetima i načinu upotrebe sportsko rekreativnih zrakoplova",
+   "id": "2021/83/1545#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 66 st. 5 t. a",
+   "bylaw_quote": "Agencija će ukinuti odobrenje ispitivaču ako utvrdi da: a) je protiv ispitivača pokrenut prekršajni postupak za prekršaje iz područja zračnog prometa",
+   "law_provision": "Zakon o zračnom prometu, čl. 88 st. 1 t. 1 (text in NN eli 2009/69/1663)",
+   "law_quote": "ako je protiv nje u kaznenom ili prekršajnom postupku izrečena sigurnosna mjera ili zaštitna mjera zabrane obavljanja određenih poslova dok te mjere traju",
+   "explanation": "The examiner's approval is revoked, mandatorily ('će ukinuti'), on the sole ground that misdemeanour proceedings have been instituted, before any finding of guilt. The law's own revocation regime (čl. 88) requires an imposed ('izrečena') safety or protective measure, and čl. 81 st. 3 delegates only the 'uvjeti' for persons who assess competence, not new grounds of withdrawal. Loss of a professional authorisation because of an unproven charge conflicts with the presumption of innocence (Ustav čl. 28, not in the excerpt) and with Ustav čl. 16 (limits on rights only by law). Searched čl. 81, 88, 142 t. 1 and čl. 5 st. 10 (Agencija may withdraw acts used contrary to rules): none mentions mere institution of proceedings. The same pattern appears in the sister rulebook 2015/43/879 čl. 33 st. 4 (there on a vaguer ground).",
+   "defence": "čl. 81 st. 3 delegates 'uvjeti kojima moraju udovoljavati osobe koje utvrđuju stručnu sposobnost', and keeping the confidence of the authority is a continuing condition for a delegated examiner acting 'u ime Agencije'; revocation of an approval is not a penalty.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G242-12",
+  "bylaw": "2021/83/1545",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/83/1545",
+   "title": "Pravilnik o uvjetima i načinu upotrebe sportsko rekreativnih zrakoplova",
+   "id": "2021/83/1545#2",
+   "category": "eu",
+   "bylaw_provision": "čl. 8 st. 1 t. d",
+   "bylaw_quote": "se zrakoplov ne koristi za izvođenje operacija za koje se prima naknada, osim u slučaju provođenja osposobljavanja ili sudjelovanja na zrakoplovnim priredbama ili natjecanjima",
+   "law_provision": "Zakon o zračnom prometu, čl. 22 st. 1 (text in NN eli 2013/127/2757)",
+   "law_quote": "Komercijalni zračni prijevoz, druge komercijalne operacije i nekomercijalne operacije, mogu obavljati samo oni poduzetnici koji udovoljavaju uvjetima utvrđenima propisima donesenim na temelju ovoga Zakona ili EU propisima",
+   "explanation": "Čl. 4 lets operators of Croatian-registered sport-recreational aircraft carry out paid (commercial) operations after a declaration to the Agencija, whereas čl. 8 st. 1 t. d bans any paid operation (tourist flights, parachute dropping, towing) by a foreign-registered sport-recreational aircraft, even by an operator of an EU Member State who meets the same conditions. Čl. 22 st. 1 of the law links the right to operate to meeting the conditions and not to the state of registration. The rule distinguishes by registration state and bars service providers from other Member States, an apparent restriction of the freedom to provide services (TFEU art. 56, not in the local cache and cited from general knowledge, unchecked) and a Ustav čl. 49 equal-position issue; it also removes a right that the law grants to any undertaking.",
+   "defence": "Aircraft outside EASA scope are a national matter; safety oversight of foreign non-certified aircraft is hard, and the restriction may be justified by safety and a transitional character of foreign aircraft access.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
