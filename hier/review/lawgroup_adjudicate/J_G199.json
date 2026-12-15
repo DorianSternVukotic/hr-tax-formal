@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G199-00",
+  "bylaw": "2004/92/1759",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/92/1759",
+   "title": "Pravilnik o stručnom nadzoru nad radom medicinskih sestara",
+   "id": "2004/92/1759#1",
+   "category": "procedure",
+   "bylaw_provision": "amending acts 2011/3/63 (preamble) and 2011/148/3003 (preamble)",
+   "bylaw_quote": "Vijeće Komore na 26. sjednici održanoj 23. travnja 2010. donosi",
+   "law_provision": "Zakon o sestrinstvu, čl. 26. st. 2. (NN 2003/121/1710); Zakon o zdravstvenoj zaštiti, čl. 203. st. 2. (NN 2018/100/1929)",
+   "law_quote": "Način i uvjete pod kojima se obavlja stručni nadzor iz stavka 1. podstavka 3. ovoga članka propisuje općim aktom Komora uz suglasnost ministra nadležnog za zdravstvo.",
+   "explanation": "Čl. 26 st. 2 ZoS lets the Komora regulate the manner and conditions of stručni nadzor by a general act only 'uz suglasnost ministra'; ZZZ 2018 čl. 203 st. 2 repeats that the minister gives prior consent to the chamber's acts on stručni nadzor. The 2004 Pravilnik was adopted 'uz suglasnost ministra zdravstva', but both amending acts (2011/3/63, which changes who may carry out extraordinary supervision: 'iz kruga istaknutih stručnjaka ... ne mora biti sa liste', and 2011/148/3003, which adds čl. 19 extending the Pravilnik to other health workers) recite only the Statut (and, for the second, the Law), with no ministerial consent. A substantive amendment of the act needs the same consent as the act. I could not see the consent itself (not published in NN).",
+   "defence": "The published preamble may simply omit the consent that was in fact given; the amendments are small, and the Pravilnik as a whole stands on the consent given in 2004.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G199-01",
+  "bylaw": "2004/92/1759",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/92/1759",
+   "title": "Pravilnik o stručnom nadzoru nad radom medicinskih sestara",
+   "id": "2004/92/1759#2",
+   "category": "remedies",
+   "bylaw_provision": "čl. 15. st. 2.-5.",
+   "bylaw_quote": "Odluka po prigovoru iz stavka 2. ovoga članka je konačna.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 12. st. 1. (NN 2009/47/1065); Ustav čl. 18.",
+   "law_quote": "Protiv prvostupanjske odluke, odnosno ako javnopravno tijelo nije o upravnoj stvari riješilo u propisanom roku, stranka ima pravo žalbe, ako zakonom nije drukčije propisano.",
+   "explanation": "The supervisor 'donosi rješenje' ordering measures with a deadline (čl. 15 st. 1) - an individual act of a body with public powers (the Komora is a javnopravno tijelo under ZUP čl. 1). The law (ZoS, ZZZ čl. 203) does not exclude a žalba against it; ZUP čl. 12 st. 1 allows only a law to do so. The Pravilnik replaces the žalba by a 'prigovor' to the Povjerenstvo, which is the Komora's own organising body for the supervision, within 15 days, without suspensive effect (čl. 15 st. 3), and calls its decision final. A bylaw cannot swap the statutory remedy (Ustav čl. 18 st. 2: exclusion only by law).",
+   "defence": "The prigovor to a Komora organ works as an internal appeal, and ZUP čl. 12 st. 2 keeps an upravni spor open against a first-instance decision when žalba is not allowed, so judicial protection (Ustav čl. 19) survives; ZZZ čl. 203 st. 3 says measures follow the chamber's own acts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G199-05",
+  "bylaw": "2011/79/1692",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/79/1692",
+   "title": "Pravilnik o sestrinskoj dokumentaciji u bolničkim zdravstvenim ustanovama",
+   "id": "2011/79/1692#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 6. st. 2. (as replaced by 2012/131/2805 čl. 2.)",
+   "bylaw_quote": "mora zadovoljiti u postupku provjere spremnosti programskih rješenja sukladno Odluci o provedbi provjere spremnosti programske podrške za vođenje sestrinske dokumentacije koju donosi ministar nadležan za zdravstvo.",
+   "law_provision": "Zakon o sestrinstvu, čl. 17. st. 3. (NN 2003/121/1710; 'sestrinske liste' replaced by 'sestrinske dokumentacije' in 2011/57/1255 čl. 14.); Ustav čl. 90. st. 1.",
+   "law_quote": "Sadržaj i obrazac sestrinske liste na prijedlog Hrvatske komore medicinskih sestara propisuje ministar nadležan za zdravstvo.",
+   "explanation": "Hospitals keeping nursing records electronically must pass a software readiness check under a minister's 'Odluka'. The law delegates only 'sadržaj i obrazac' of the documentation (čl. 17 st. 3), not a conformity procedure for software, and the Odluka is a binding norm imposing a duty on hospitals (čl. 3 of the 2012 amendment set a deadline of 31 March 2013). I searched data/nn_index.jsonl for it (titles with 'spremnosti', 'programsk', 'Odluka o provedbi') and found no such Odluka in Narodne novine, so its binding content is outside the published bylaw (Ustav čl. 90 st. 1: regulations of state bodies are published in NN before they take effect). Not found does not prove unpublished.",
+   "defence": "The Odluka may be an internal administrative procedure of the Ministry rather than a general norm, and the check follows from the minister's power to prescribe the form of the documentation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G199-07",
+  "bylaw": "2018/35/690",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/35/690",
+   "title": "Pravilnik o dodatnom usavršavanju medicinskih sestara",
+   "id": "2018/35/690#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5.",
+   "bylaw_quote": "može upisati medicinska sestra s najmanje završenom temeljnom naobrazbom za medicinsku sestru i odobrenjem za samostalan rad",
+   "law_provision": "Zakon o sestrinstvu, čl. 10. st. 2. (NN 2011/57/1255 čl. 6.)",
+   "law_quote": "Potrebu, sadržaj i duljinu trajanja programa dodatnog usavršavanja medicinskih sestara utvrđuje općim aktom Hrvatska komora medicinskih sestara uz suglasnost ministra nadležnog za zdravstvo.",
+   "explanation": "Čl. 10 st. 2 authorises the Komora to fix the need, content and length of additional training programmes. Who may enrol is a condition of access to education, not one of the three delegated items. The Pravilnik requires a valid 'odobrenje za samostalan rad' (licence) for enrolment, which excludes, for example, nurses whose licence is pending, expired or not yet issued (a nurse from another EU state whose qualification is recognised but who has no Croatian licence yet) and makes access to training depend on the Komora's licence decision. Ustav čl. 16 (limits on rights only by law) and čl. 66 (education available to everyone under equal conditions).",
+   "defence": "Entry requirements are part of a programme's 'sadržaj'; additional training is meant for working, licensed nurses (čl. 9 ZoS: when scope of work requires extra education).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G199-08",
+  "bylaw": "2018/35/690",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/35/690",
+   "title": "Pravilnik o dodatnom usavršavanju medicinskih sestara",
+   "id": "2018/35/690#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 1.",
+   "bylaw_quote": "izrađuje obrazovna ustanova ili visoko učilište na kojem se provodi program, uz suglasnost Hrvatske komore medicinskih sestara.",
+   "law_provision": "Zakon o sestrinstvu, čl. 10. st. 2. i čl. 11. (NN 2011/57/1255 čl. 6. i 7.); Ustav čl. 68.",
+   "law_quote": "Potrebu, sadržaj i duljinu trajanja programa dodatnog usavršavanja medicinskih sestara utvrđuje općim aktom Hrvatska komora medicinskih sestara uz suglasnost ministra nadležnog za zdravstvo.",
+   "explanation": "The Komora already fixes content and duration under čl. 10 st. 2. The Pravilnik also gives it a power of consent over the implementation plan drawn up by schools and higher education institutions (which čl. 11 ZoS lets conduct the training). The law gives the Komora no approval power over third parties' plans, and for universities this reaches into the autonomy guaranteed by Ustav čl. 68 st. 2 ('samostalno odlučuje o svom ustrojstvu i djelovanju, u skladu sa zakonom'): a restriction must be in a law, not in a chamber's rulebook.",
+   "defence": "Consent over the plan only secures that the plan matches the Komora-approved programme (sadržaj), so it is part of the delegated power; universities remain free whether to offer the programme.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G199-09",
+  "bylaw": "2018/35/690",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/35/690",
+   "title": "Pravilnik o dodatnom usavršavanju medicinskih sestara",
+   "id": "2018/35/690#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 5. (added by 2019/31/639 čl. 1.)",
+   "bylaw_quote": "Program dodatnog usavršavanja medicinskih sestara u području specijalističke palijativne skrbi tiskan je u Prilogu III ovoga Pravilnika i čini njegov sastavni dio.",
+   "law_provision": "Zakon o sestrinstvu, čl. 10. st. 3. (NN 2011/57/1255 čl. 6.)",
+   "law_quote": "Potrebu, sadržaj i trajanje specijalističkog usavršavanja medicinskih sestara utvrđuje ministar nadležan za zdravstvo.",
+   "explanation": "Since 2011 the law reserves the need, content and duration of 'specijalističko usavršavanje' of nurses to the minister (and čl. 27 t. 5 says the Komora's programme power is 'osim specijalističkog usavršavanja'). The Komora's 2019 amendment adopts a programme named 'specijalistička palijativna skrb' (Prilog III, 180 hours). Using the statutory term for a Komora-set programme contradicts the allocation of competence in čl. 10 st. 3. Note: our consolidation of the Law does not show čl. 10 st. 3 (listed failed in SHAKY); the amending act 2011/57/1255 čl. 6 does add it, and the 2024 amendment (čl. 16.a st. 7) still refers to 'pravilnik iz članka 10. stavka 3.'.",
+   "defence": "Prilog III is a short (180 h) 'dodatno usavršavanje' course, not a specialist training in the sense of the minister's pravilnici; 'specijalistička' is a descriptive word in the title.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
