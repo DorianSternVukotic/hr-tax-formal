@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G307-00",
+  "bylaw": "2012/18/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/18/503",
+   "title": "Uredba o Uredu zastupnika Republike Hrvatske pred Europskim sudom za ljudska prava",
+   "id": "2012/18/503#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10. st. 2.",
+   "bylaw_quote": "bez obzira na stupanj njihove tajnosti ili zaštićenosti",
+   "law_provision": "Zakon o tajnosti podataka, čl. 18. st. 1. i čl. 20. st. 1. (NN 79/07, as amended by NN 86/12)",
+   "law_quote": "Pristup klasificiranim podacima imaju osobe kojima je to nužno za obavljanje poslova iz njihovog djelokruga te koje imaju izdano Uvjerenje o obavljenoj sigurnosnoj provjeri",
+   "explanation": "Čl. 10. st. 2. obliges all state bodies to make available to the agent 'spise predmeta, ... strateške političke dokumente' and other documents 'bez obzira na stupanj njihove tajnosti ili zaštićenosti'. The Zakon o tajnosti podataka allows access to classified data only to persons who need it for their duties and hold a security certificate (čl. 18. st. 1.); čl. 20. st. 1. lists the only persons with access without a certificate (saborski zastupnik, ministar, državni tajnik središnjega državnog ureda, sudac, Glavni državni odvjetnik), and the agent and Office staff are not among them. An uredba cannot lift that statutory barrier or oblige data owners to disclose classified data irrespective of classification; čl. 16. also reserves declassification/release to the data owner after a proportionality review. Searched ZoV (čl. 27. st. 3.), ZSDU and the 2018 amendment (NN 84/18) for a provision overriding classification: none found. Not checked: a possible separate statute on the agent (none found in nn_index).",
+   "defence": "The clause can be read as subject to the secrecy regime (the agent or staff may hold certificates and the duty then runs 'bez obzira' only on the classification label, not on the access rules); it also serves the Convention duty of cooperation.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-01",
+  "bylaw": "2012/18/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/18/503",
+   "title": "Uredba o Uredu zastupnika Republike Hrvatske pred Europskim sudom za ljudska prava",
+   "id": "2012/18/503#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 4. (druga rečenica)",
+   "bylaw_quote": "zastupnik je ovlašten prikupljati podatke i od drugih pravnih i fizičkih osoba",
+   "law_provision": "Ustav RH, čl. 37. st. 1.",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "The uredba empowers the agent to collect data from any private legal and natural person. The only statutory basis cited is ZoV čl. 27. st. 3., which lets an uredba detail the competence and manner of work of a Vlada office; it does not authorise collecting (personal) data from private persons. Ustav čl. 37. requires the conditions for collecting personal data to be set by law, not by an uredba, and the clause names no purpose limit, categories or safeguards. Searched ZoV, the cited ustroj law, ZTP and nn_index for a statutory basis for the agent's data collection: none found.",
+   "defence": "'Ovlašten' creates only a power to ask, not a duty to comply, and the data are collected for a defined purpose (defending the State before the ECtHR); processing by a public body in the public interest may rest on general law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-02",
+  "bylaw": "2012/18/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/18/503",
+   "title": "Uredba o Uredu zastupnika Republike Hrvatske pred Europskim sudom za ljudska prava",
+   "id": "2012/18/503#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 1.-4. i 6. te čl. 12. st. 2.",
+   "bylaw_quote": "Državna tijela dužna su surađivati sa zastupnikom i njegovim Uredom i omogućiti mu nesmetan rad.",
+   "law_provision": "Zakon o Vladi RH, čl. 27. st. 3. (NN 150/11)",
+   "law_quote": "Nadležnost i način rada ureda Vlade detaljnije se uređuju uredbom Vlade.",
+   "explanation": "The uredba binds 'državna tijela' generally (čl. 10. st. 1.-4., 6.) to cooperate, to hand over files, case-law analyses and documents within a deadline set by the agent, and to answer his calls to align their regulations; čl. 12. places representatives of the Ustavni sud, Vrhovni sud and DORH in the Office's Stručni savjet. ZoV čl. 27. st. 3. lets the uredba regulate only the competence and manner of work of a Vlada office. It gives no power to impose duties on courts, the Constitutional Court, the State Attorney's Office or other bodies outside the executive, whose independence is guaranteed (Ustav čl. 118. st. 2.; DORH čl. 125.). A duty to supply 'spise predmeta' and 'pravna shvaćanja' also touches judicial independence.",
+   "defence": "Cooperation duties of state bodies serve the State's Convention obligations, are in practice accepted by the judiciary, and 'državna tijela' can be read as the bodies of the state administration only.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-06",
+  "bylaw": "2021/37/758",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/37/758",
+   "title": "Uredba o financiranju javnih potreba nacionalnih manjina",
+   "id": "2021/37/758#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula",
+   "bylaw_quote": "Na temelju članka 30. stavka 1. Zakona o Vladi Republike Hrvatske",
+   "law_provision": "Zakon o Vladi RH, čl. 30. st. 1. (NN 150/11); Ustav čl. 113. (uredbe za izvršenje zakona)",
+   "law_quote": "Vlada donosi uredbe u skladu s Ustavom i zakonom.",
+   "explanation": "The only legal basis cited is ZoV čl. 30. st. 1., a general clause saying that the Vlada issues uredbe 'u skladu s Ustavom i zakonom'. It authorises no particular matter, and Ustav čl. 113. gives the Vlada uredbe 'za izvršenje zakona'. The Uredba sets rules for State-budget funding of minority associations (public call or direct grant, čl. 4.-5.; tax-compliance condition for direct grants, čl. 7.; guidelines by the Ured, čl. 6.) but does not cite the provisions it executes: Zakon o udrugama čl. 33. st. 1.-2. (financing 'na temelju provedenog javnog poziva ... ili na temelju posebnog propisa o financiranju javnih potreba') and Ustavni zakon o pravima nacionalnih manjina čl. 15. st. 2. and 28. st. 2. Searched the whole ZoV for a specific authorisation of this subject: none.",
+   "defence": "ZoU čl. 33. st. 1. itself refers to a 'posebni propis o financiranju javnih potreba', which this Uredba is; the missing citation is a formal omission only.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-09",
+  "bylaw": "2024/135/2218",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/135/2218",
+   "title": "Uredba o mjerama racionalizacije radi ubrzanja realizacije transeuropske prometne mreže (TEN-T)",
+   "id": "2024/135/2218#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 1.",
+   "bylaw_quote": "automatizmom se uvrštavaju na Listu strateških projekata",
+   "law_provision": "Zakon o strateškim investicijskim projektima RH, čl. 7. st. 4., čl. 11. (NN 29/18, 114/18)",
+   "law_quote": "Središnje tijelo državne uprave nadležno za gospodarstvo na prijedlog Povjerenstva donosi odluku o uvrštenju ili odbijanju uvrštenja projekta na Listu strateških projekata.",
+   "explanation": "ZSIP makes entry on the Lista strateških projekata depend on the Povjerenstvo's assessment against the criteria of čl. 7. (e.g. conformity with spatial plans, minimum value) and on a decision of the economy ministry on the Povjerenstvo's proposal (čl. 11., numbered st. 5 after NN 114/18; čl. 7. st. 4.). The Uredba says TEN-T projects financed from ESI funds are entered 'automatizmom', removing the criteria check, the Povjerenstvo's proposal and the ministry's decision. The Uredba rests on ZoV čl. 30. st. 2., which allows an uredba only to transpose EU acts where no law is needed; a derogation from the statutory entry procedure is a matter for law. I checked Directive 2021/1187 only through the text of the Uredba (not verified against EUR-Lex), so I cannot say whether the Directive requires 'automatic' status.",
+   "defence": "The Directive requires priority status for TEN-T projects, and the Uredba says 'sukladno odredbama zakona', which can be read as automatic entry only for projects that already meet the statutory criteria.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-10",
+  "bylaw": "2024/135/2218",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/135/2218",
+   "title": "Uredba o mjerama racionalizacije radi ubrzanja realizacije transeuropske prometne mreže (TEN-T)",
+   "id": "2024/135/2218#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 1.",
+   "bylaw_quote": "Povjerenstvo u smislu zakona kojim se uređuju strateški investicijski projekti Republike Hrvatske (u daljnjem tekstu: Povjerenstvo) može na zahtjev nositelja projekta odobriti produljenje roka od četiri godine",
+   "law_provision": "Zakon o strateškim investicijskim projektima RH, čl. 10. st. 8. (NN 29/18, 114/18)",
+   "law_quote": "Zadaće Povjerenstva su:",
+   "explanation": "ZSIP čl. 10. st. 8. enumerates the Povjerenstvo's tasks (assessing proposals, proposing entry on the List, setting up Operativna skupina, monitoring, proposing annulment or deletion). Granting extensions of a permit-procedure deadline is not among them, nor is there any such power elsewhere in ZSIP (searched the full text for 'rok', 'produlj'). The Uredba (čl. 5. st. 4. also adds a monitoring task for the Operativna skupina 'osim zadaća propisanih zakonom') assigns the Povjerenstvo a new decision-making power and creates an extension procedure with no remedy, relying on ZoV čl. 30. st. 2. only.",
+   "defence": "ZoV čl. 30. st. 2. lets the Vlada transpose a directive by uredba, and the extension mechanism is mandated by the Directive; giving it to the existing body is organisational detail.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-11",
+  "bylaw": "2024/135/2218",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/135/2218",
+   "title": "Uredba o mjerama racionalizacije radi ubrzanja realizacije transeuropske prometne mreže (TEN-T)",
+   "id": "2024/135/2218#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 3.",
+   "bylaw_quote": "Nositelj projekta odgovoran je sukladno zakonu kojim se uređuju strateški investicijski projekti Republike Hrvatske za nepridržavanje roka od četiri godine",
+   "law_provision": "Zakon o strateškim investicijskim projektima RH, čl. 13. st. 3. (NN 29/18)",
+   "law_quote": "ugovorna kazna u visini vrijednosti 0,1 % ukupne vrijednosti strateškog projekta i to u slučaju prekoračenja krajnjeg roka realizacije strateškog projekta krivnjom investitora",
+   "explanation": "The four-year limit in čl. 5. st. 1. is the duration of the permit-granting procedure, which depends on the authorities. The Uredba makes the project promoter 'odgovoran sukladno zakonu' for exceeding it. ZSIP contains no liability for that deadline: its only sanction is the contractual penalty in čl. 13. st. 3. for exceeding the krajnji rok realizacije projekta agreed in the Sporazum, and deletion from the list for the investor's fault (čl. 11.). The cross-reference therefore points to a liability the law does not create, and an uredba cannot create one. Searched ZSIP for 'odgovor', 'krivnj', 'kazn', 'prekršaj'.",
+   "defence": "The clause is only a cross-reference ('sukladno zakonu') and creates nothing by itself; liability arises, if at all, under ZSIP (e.g. deletion from the list for fault).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-14",
+  "bylaw": "2025/8/58",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/8/58",
+   "title": "Uredba o Uredu za opće poslove Hrvatskoga sabora i Vlade Republike Hrvatske",
+   "id": "2025/8/58#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 2. i čl. 3.",
+   "bylaw_quote": "Ured je zajednička stručna služba Hrvatskoga sabora, Vlade Republike Hrvatske, Ureda predsjednika Vlade Republike Hrvatske te ureda i stručnih službi Vlade Republike Hrvatske",
+   "law_provision": "Zakon o Vladi RH, čl. 28. (NN 150/11)",
+   "law_quote": "Na temelju pisanoga sporazuma između Vlade i drugih tijela državne vlasti, mogu se ustrojiti određene zajedničke službe.",
+   "explanation": "The Uredba makes the Ured a joint service of the Hrvatski sabor and the Vlada and fixes by uredba which tasks it performs for the Sabor (čl. 3.: budget coordination, accounting, procurement, ICT, catering, vehicles). ZoV čl. 28. allows joint services of the Vlada and another branch of state power only on the basis of a written agreement. Neither the preamble (it cites ZoV čl. 27. st. 3. and ZSDU čl. 54. st. 1.) nor the text refers to such an agreement; čl. 4. st. 1. requires a written agreement only for services for 'druga državna tijela'. A government decree cannot define duties towards the Sabor, an independent branch, on its own.",
+   "defence": "ZoV čl. 27. st. 1. lists the Ured za opće poslove Hrvatskoga sabora i Vlade Republike Hrvatske by name, so its joint character is statutory; the agreement with the Sabor presumably exists from earlier years and need not be recited.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G307-05",
+  "bylaw": "2016/44/1139",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2016/44/1139",
+   "title": "Uredba o privremenoj izvanrednoj pomoći poljoprivrednicima u sektoru stočarstva",
+   "id": "2016/44/1139#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: a one-off 2016 measure. Čl. 4 fixes the aid envelope 'za 2016. godinu' from the EAGF and the 2016 State budget, čl. 5 limits beneficiaries to those who received the 2015 coupled support, and čl. 7 st. 1 sets the reporting deadline 30 August 2016; the Commission Delegated Regulation 2015/1853 it implements concerned a single 2015/16 emergency measure. No later amending or repealing act is needed: the payment was completed and the Uredba is spent by its own terms. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
