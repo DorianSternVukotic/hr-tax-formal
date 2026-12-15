@@ -527,3 +527,31 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Not checked: EU texts (Dir. 2000/78 for G228-01, Reg. 2017/625 for G224, GDPR for G216-09); whether ministerial
   consents under ZSDU čl. 38 were given (G224-11/24/30 unsure); unpublished ministerial decisions on hardship
   supplements (G228-04).
+
+## Rounds 24-26 (2026-12-15; dorian/claude-code, user: "continue work in smaller batches until 98% usage")
+- plan-r24/25/26: select_lawgroup.py new 24 6 each -> G229-G242 (14 batches, 76 bylaws): osiguranje, računovodstvo,
+  Porezna uprava, medicinska biokemija, ustanove (Vlada uredbe), poljoprivreda, leasing, tržište kapitala, obvezni
+  mirovinski fondovi, humanitarna pomoć, sigurnost prometa na cestama, policija, geodetska djelatnost, zračni promet.
+  Same pipeline (reviewer Sonnet, adjudicator Opus); rounds kept small to stop near the cap.
+- Results: 122 rows adjudicated: 74 confirmed (42 high, 28 medium, 1 low, 3 repeal claims: 2017/78/1924,
+  2010/107/2872, 2011/6/104), 41 rejected, 7 unsure (4 on whether Visoka pomorska škola still exists under its 1998
+  uredbe, G233-06 to 09; EU texts for G232-14, G236-08, G242-03).
+- Report: law-group final 1251 (649 high / 555 medium / 47 low) over 1272 bylaws in 242 batches; 708 of 1158 new
+  bylaws in force have a confirmed defect (432 a high one).
+- Strongest: seized goods given away or destroyed before a final decision (G231-02) and tax inspectors' cards
+  withdrawn for any pending case (G231-04); Fina publishing only abridged statements of small companies, the full
+  set for a fee (G230-00); Hanfa demanding prior filing of all life-insurance conditions (G229-00) and quarterly
+  recovery reports the law does not require (G229-10); a hard 20% exposure cap and misdemeanours created by a
+  leasing pravilnik (G235-11/12); pension-fund compensation skipped below 10% of a limit breach (G237-00); the
+  biochemists' chamber given consent powers over bedside testing (G232-10); the Olympic centre's board without a
+  worker member (G233-00); paper-only appeals in two copies (G234-11); exempt persons still filing yearly after
+  the legal basis was deleted (G236-04); a refusing operator deemed obliged to fly a foreign operator's flights
+  (G242-06); HAK-set exam fees (G239-04/00) and a bar for pending misdemeanour cases (G239-03).
+- Cost: 6.6M subagent tokens recorded with task.py done (G229-G242). Weekly usage 93% (14:59Z) -> 97% (17:00Z),
+  including the doc refresh.
+- Notes: the ZPU consolidation still shows čl. 19 st. 6, repealed by 2023/155/2359 (G231); consolidated
+  2016/57/1475 misses 2017/72/1758 and 2018/86/1702 misses 2022/150/2317 (G235); 2024/105/1813 misses 2026/123/1480
+  (G237). 2026/142/1793 amends 2014/101/1979 from 17 December 2026 (G237-01 then ends, G237-00 continues at 5%).
+  G237 side note, not adjudicated: 2024/152/2527 Prilog 2 on the non-indexed option predates ZMOD čl. 116 st. 3-4.
+- Not cached: 2024/22/353, 2018/83/1664, HAK fee decisions 2009/33/743 and 2022/126/1926. Not checked: EU texts
+  (IVDR 2017/746, Dir. 2009/12, Del. Reg. 2017/565 and 153/2013, EMIR, GDPR, Reg. 2026/343-344, 617/2008).
