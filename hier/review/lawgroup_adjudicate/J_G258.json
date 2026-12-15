@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G258-00",
+  "bylaw": "2023/37/622",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/37/622",
+   "title": "Uredba o smjernicama za izradu akata strateškog planiranja od nacionalnog značaja i od značaja za jedinice lokalne i područne (regionalne) samouprave",
+   "id": "2023/37/622#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 5 (and čl. 22)",
+   "bylaw_quote": "dužni su tijekom izrade akata strateškog planiranja iz stavka 1. ovoga članka te provedbe postupaka propisanih ovom Uredbom primjenjivati upute Koordinacijskog tijela.",
+   "law_provision": "Zakon o sustavu strateškog planiranja i upravljanja razvojem Republike Hrvatske, čl. 45 (NN 151/22, čl. 24)",
+   "law_quote": "su dužni prikupljati pokazatelje o provedbi akata strateškog planiranja u skladu s uputama i rokovima, sukladno članku 15. stavku 1. ovoga Zakona.",
+   "explanation": "The Uredba makes unpublished 'upute' of the Koordinacijsko tijelo binding on state coordinators and on regional and local coordinators (that is, on local and regional self-government units, Ustav čl. 133-135) for the whole drafting of strategic acts, and čl. 22 and 5(5), 9(2), 21(2) add further binding forms and instructions. The only statutory basis for 'upute' that I found is čl. 45, which covers collecting indicators on implementation (monitoring); čl. 15(2) authorises the Government to prescribe the guidelines itself, not to hand their content to a body's instructions. I searched the whole law for 'upute/uputa' (čl. 45, 51 only) and found no authorisation for instructions on drafting. Not checked: whether the upute are published anywhere (if only on a website, Ustav čl. 90 st. 2 is also engaged).",
+   "defence": "Čl. 15 st. 1 of the Law obliges bodies to follow the guidelines, and čl. 33 gives the Koordinacijsko tijelo the task of proposing methodology; instructions that explain how to apply a methodology can be read as 'postupci' inside the guidelines, and čl. 45 shows the legislator expects upute.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G258-06",
+  "bylaw": "2023/44/771",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/44/771",
+   "title": "Pravilnik o provedbi postupka vrednovanja akata strateškog planiranja od nacionalnog značaja i od značaja za jedinice lokalne i područne (regionalne) samouprave",
+   "id": "2023/44/771#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18 st. 2 and 3",
+   "bylaw_quote": "(3) Postupak vrednovanja Nacionalne razvojne strategije, na prijedlog Koordinacijskog tijela, donošenjem odluke o pokretanju postupka vrednovanja pokreće Vlada.",
+   "law_provision": "Zakon o sustavu strateškog planiranja i upravljanja razvojem Republike Hrvatske, čl. 48 (NN 123/17; st. 4, now st. 3)",
+   "law_quote": "Zajednička načela, kriterije i standarde provedbe postupaka vrednovanja pravilnikom propisuje čelnik Koordinacijskog tijela.",
+   "explanation": "A pravilnik of the head of the Koordinacijsko tijelo (a minister) assigns decisions to the Government: it obliges the Government to start the evaluation of the Nacionalna razvojna strategija (st. 3) and lets it order bodies to start evaluations (st. 2). Čl. 48 authorises only 'common principles, criteria and standards' of evaluation, and nothing in čl. 48 or čl. 33 gives the Government a role in evaluation (čl. 33 t. 3 and 9 give the NRS procedure and monitoring to the Koordinacijsko tijelo). Ustav čl. 114 says the acts the Government adopts are set by law and by its Poslovnik, not by a ministerial rulebook. The same article also contradicts čl. 13 st. 2 ('isključiva nadležnost tijela zaduženog za izradu ili provedbu akta'). I searched the whole Law for 'vrednovanj' and found no Government role.",
+   "defence": "The clause restates what the Government may do anyway under its general competence (Ustav čl. 108-114), and the Government can decide to start any evaluation; as 'standard of procedure' it only says who starts the procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G258-08",
+  "bylaw": "2023/44/772",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/44/772",
+   "title": "Pravilnik o rokovima i postupcima praćenja i izvješćivanja o provedbi akata strateškog planiranja od nacionalnog značaja i od značaja za jedinice lokalne i područne (regionalne) samouprave",
+   "id": "2023/44/772#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 2 (the paragraph numbered (2) after the first)",
+   "bylaw_quote": "Odredbe ovog Pravilnika primjenjuju se na akte strateškog planiranja čija provedba je tijekom kalendarske godine za koju se podnosi izvješće trajala više od 180 dana.",
+   "law_provision": "Zakon o sustavu strateškog planiranja i upravljanja razvojem Republike Hrvatske, čl. 21 st. 4 (NN 151/22, čl. 10)",
+   "law_quote": "Tijelo državne uprave izvješćuje godišnje, putem unutarnje ustrojstvene jedinice iz članka 34. ovoga Zakona, Koordinacijsko tijelo o provedbi provedbenog programa iz stavka 1. ovoga članka.",
+   "explanation": "The Law imposes an annual reporting duty on every implementing programme (and on strategies, national plans and development plans, čl. 17-19, 23-26), with no minimum duration. The Pravilnik, which is authorised only to set 'rokove i postupke', limits its own application to acts implemented for more than 180 days in the reporting year. A programme adopted late in a year (the Law allows 120 days after the Government takes office, čl. 21 st. 2) is implemented fewer than 180 days in that year, so for it no deadline, content or procedure exists, and the statutory duty is left without the regulated deadline.",
+   "defence": "The limit only removes the Pravilnik's deadlines for very short periods; the statutory reporting duty itself is unaffected and can be fulfilled with the next annual report.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
