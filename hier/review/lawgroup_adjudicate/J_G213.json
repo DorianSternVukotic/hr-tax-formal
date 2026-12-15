@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G213-01",
+  "bylaw": "2026/49/615",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/49/615",
+   "title": "Pravilnik o evidenciji uporabe poljoprivrednog zemljišta",
+   "id": "2026/49/615#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 1 (with čl. 3 st. 1)",
+   "bylaw_quote": "Podaci o ARKOD parceli iz članka 3. stavaka 1. i 2. ovoga Pravilnika su javni i dostupni su na ARKOD pregledniku (www.arkod.hr).",
+   "law_provision": "Zakon o poljoprivredi, čl. 121 st. 9 (NN 118/18) read with čl. 117 st. 1 t. a) podt. 3 and čl. 117 st. 6",
+   "law_quote": "Agencija za plaćanja omogućit će tijelima javne vlasti pristup prostornim podacima iz ARKOD-a u skladu s odredbama posebnog propisa o Nacionalnoj infrastrukturi prostornih podataka.",
+   "explanation": "The law lists ARKOD among 'evidencije koje sadrže osobne podatke' (čl. 117 st. 1 a) 3) and, in čl. 121 st. 9, opens ARKOD spatial data only to public authorities. Where the legislator wanted public disclosure it said so expressly (čl. 118a: the Upisnik poljoprivrednika is 'javna službena evidencija', čl. 118a st. 3 publishes its data except the OIB); nothing of the kind is said for ARKOD. The Pravilnik nevertheless makes the parcel data of čl. 3 st. 1 public on a web viewer, and čl. 3 st. 1 includes the name and MIBPG of the farmer, i.e. it publishes who farms which parcel, to anyone. Ustav čl. 37 (personal data only under conditions set by law) and the GDPR requirement of a legal basis laid down by law (art. 6 st. 3) are not met by a ministerial rulebook. Searched the whole Zakon o poljoprivredi for 'ARKOD' and 'javno': no public-access rule for ARKOD.",
+   "defence": "čl. 117 st. 6 lets the minister regulate 'sadržaj' of ARKOD; the farmer's name and MIBPG are public anyway through the Upisnik (čl. 118a st. 3); the viewer has existed for years and public parcel data serves transparency of CAP payments (Reg. 2021/2116 transparency rules). A court could read 'sadržaj' and 'način vođenja' as covering accessibility.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G213-02",
+  "bylaw": "2026/49/615",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/49/615",
+   "title": "Pravilnik o evidenciji uporabe poljoprivrednog zemljišta",
+   "id": "2026/49/615#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 4",
+   "bylaw_quote": "za upis u ARKOD dužan je dostaviti potvrdu/suglasnost JLS kojom se potvrđuje, odnosno daje suglasnost za korištenje istog, uz uvjet da poljoprivrednik ima prebivalište/sjedište u toj ili susjednoj JLS",
+   "law_provision": "Zakon o poljoprivredi, čl. 121 st. 2 and čl. 117 st. 6",
+   "law_quote": "Upis u ARKOD obvezan je za sve poljoprivredne površine koje koriste poljoprivrednici upisani u Upisnik poljoprivrednika.",
+   "explanation": "For land in which the Republic is co-owner and that is not in an approved disposal programme, the Pravilnik makes entry into ARKOD conditional on a consent of a local self-government unit and on the farmer's residence or seat in that or a neighbouring unit. The law makes entry obligatory for all agricultural areas used by registered farmers (čl. 121 st. 2) and delegates only 'uvjete, sadržaj te način vođenja' of ARKOD (čl. 117 st. 6). A residence/seat requirement and a consent power for JLS are substantive conditions on access to the register that decides eligibility for direct payments; the Zakon o poljoprivrednom zemljištu uses residence only as a criterion in public tenders for state land (and since 2022 excludes co-owned land from tenders), not as a condition of registration. It also gives a task and a discretionary power to local self-government by a ministerial rule, without a statute. Restriction of entrepreneurship (Ustav čl. 49) and, for farmers from other Member States, a seat/residence discrimination (Art. 49/54 TFEU). Searched ZPZ (2018/20/402, 2022/57/806, 2025/136/2013) for 'suvlasni', 'prebivali', 'sjedište', 'potvrd': no rule on ARKOD registration.",
+   "defence": "'Uvjeti' for the register in čl. 117 st. 6 can include proof of a legal basis of use; where the State is co-owner without a programme there is no title, so the JLS consent stands in for one and the local link follows the ZPZ's own preference for local farmers; čl. 121 st. 2 only says that registration is mandatory, not unconditional.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G213-04",
+  "bylaw": "2022/76/1120",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/76/1120",
+   "title": "Pravilnik o proizvodnji, označivanju, zaštićenim oznakama, stavljanju u promet i službenim kontrolama jakih alkoholnih pića",
+   "id": "2022/76/1120#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 3",
+   "bylaw_quote": "U slučaju kad je podnositelj iz stavka 1. ovoga članka pojedinac uz zahtjev mora dostaviti Izjavu kojom potvrđuje da je jedini proizvođač proizvoda čiji naziv želi zaštititi.",
+   "law_provision": "Zakon o poljoprivredi, čl. 71 st. 2 (NN 52/21, čl. 22)",
+   "law_quote": "ili jedna fizička ili pravna osoba ako je jedini proizvođač tog proizvoda koji je voljan podnijeti zahtjev",
+   "explanation": "The law lets a single person apply if he is the only producer of the product 'koji je voljan podnijeti zahtjev', i.e. other producers may exist but be unwilling. The Pravilnik requires an Izjava that he is 'jedini proizvođač proizvoda', dropping the qualifier. Read literally, a producer who knows of other (unwilling or non-participating) producers cannot truthfully make the declaration and is excluded from applying, or must file a false one; this narrows the statutory right to apply and the delegation of čl. 71 st. 3 covers only 'obrasce i dokaze', not the substantive test.",
+   "defence": "The Izjava form (Obrazac 1) may track the law's wording in full and 'jedini proizvođač proizvoda čiji naziv želi zaštititi' can be read as shorthand for 'only willing producer'; the delegation expressly covers 'dokaze vezane za podnositelja zahtjeva'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G213-05",
+  "bylaw": "2022/76/1120",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/76/1120",
+   "title": "Pravilnik o proizvodnji, označivanju, zaštićenim oznakama, stavljanju u promet i službenim kontrolama jakih alkoholnih pića",
+   "id": "2022/76/1120#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 st. 1",
+   "bylaw_quote": "U slučaju kada podnositelj zahtjeva smatra da postoji potreba za odobrenje izmjene na razini Europske unije, odobrenje standardne izmjene na razini države članice ili odobrenje privremene izmjene, može podnijeti zahtjev",
+   "law_provision": "Zakon o poljoprivredi, čl. 71.h st. 1 (also čl. 71.i st. 1 and 71.j st. 1)",
+   "law_quote": "Podnositelj zahtjeva iz članka 71. stavka 2. ovoga Zakona ili druga skupina s pravnim interesom može u skladu s člankom 31. Uredbe (EU) br. 2019/787 podnijeti Ministarstvu zahtjev za odobrenje izmjene specifikacije proizvoda",
+   "explanation": "Under čl. 71.h-71.j the request for a (Union, standard or temporary) amendment of a product specification may be filed by the original applicant or by 'druga skupina s pravnim interesom'. Čl. 11 of the Pravilnik gives the right to the 'podnositelj zahtjeva' only (defined in čl. 8 as the applicant for registration), while čl. 12 (cancellation) does keep the wider circle ('druga fizička ili pravna osoba'). The Pravilnik therefore narrows who may start the amendment procedure; the form (Obrazac 2) is also tied to the applicant. Čl. 71.h st. 16 delegates only the content of the request and forms, not the circle of persons entitled.",
+   "defence": "'Podnositelj zahtjeva' in čl. 11 can be read as 'person filing the amendment request', so any entitled group may use Obrazac 2; the law's circle is applied directly in any case.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G213-06",
+  "bylaw": "2022/76/1120",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/76/1120",
+   "title": "Pravilnik o proizvodnji, označivanju, zaštićenim oznakama, stavljanju u promet i službenim kontrolama jakih alkoholnih pića",
+   "id": "2026/39/474#3",
+   "category": "procedure",
+   "bylaw_provision": "Preamble of the amending Pravilnik NN 39/26 (čl. 3: new čl. 21.a)",
+   "bylaw_quote": "članka 38. stavka 3. Zakona o sustavu državne uprave (»Narodne novine«, broj 66/19.), ministar poljoprivrede, šumarstva i ribarstva donosi",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38 st. 3 (NN 66/19)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "The 2022 Pravilnik was adopted 'uz prethodnu suglasnost ministra vanjskih i europskih poslova'. The 2026 amendment (new čl. 21.a, and the replaced čl. 2 which states that the Pravilnik 'osigurava provedbu' of Reg. 2019/787 and Impl. Reg. 2017/1185) cites čl. 38 st. 3 ZSDU in its own preamble but drops the consent clause. Čl. 38 st. 3 ZSDU requires prior consent for every provedbeni propis that ensures implementation of binding EU acts; the amendment is such a propis (it adds an annual EU-reporting duty and ISAMM reporting). No consent is recorded. I cannot see whether it was in fact obtained.",
+   "defence": "Consent may have been given and merely not mentioned; the amendment mainly adds a national reporting duty under čl. 68.a ZoP rather than 'preuzima' an EU act.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G213-09",
+  "bylaw": "2021/7/145",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/7/145",
+   "title": "Pravilnik o državnim potporama sektoru poljoprivrede i ruralnom razvoju",
+   "id": "2021/7/145#1",
+   "category": "procedure",
+   "bylaw_provision": "Preamble and čl. 2",
+   "bylaw_quote": "Ovim se Pravilnikom osigurava provedba:",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38 st. 3 (NN 66/19)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "Čl. 2 states that the Pravilnik 'osigurava provedbu' of Reg. 1408/2013 (de minimis), Reg. 702/2014 (ABER), Reg. 794/2004 and their amendments. ZSDU (in force since July 2019) requires the prior consent of the minister for European affairs for such a provedbeni propis. The preamble names only čl. 39 st. 5 Zakona o poljoprivredi and records no consent, whereas other ministry rulebooks of the same batch (e.g. the 2022 spirits Pravilnik) record it. I cannot see whether consent was in fact given.",
+   "defence": "The Pravilnik regulates national procedure (notification to the Ministry, reporting, register) under čl. 37 st. 2 ZoP and the EU regulations are directly applicable; consent may exist but not be recited in the preamble.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G213-12",
+  "bylaw": "2019/85/1743",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/85/1743",
+   "title": "Pravilnik o prirodnim mineralnim, prirodnim izvorskim i stolnim vodama",
+   "id": "2019/85/1743#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 1",
+   "bylaw_quote": "Prirodna mineralna, prirodna izvorska i stolna voda stavlja se na tržište samo kao pretpakirana hrana.",
+   "law_provision": "Zakon o poljoprivredi, čl. 80 st. 4 and st. 17",
+   "law_quote": "Stolna voda proizvedena u Republici Hrvatskoj ili trećoj zemlji može se stavljati na tržište Republike Hrvatske ako udovoljava odredbama ovoga Zakona i zahtjevima zdravstvene ispravnosti, označavanja i kvalitete iz provedbenog propisa iz stavka 17. ovoga članka.",
+   "explanation": "The delegation (čl. 80 st. 17) covers requirements of 'zdravstvene ispravnosti, označavanja i kvalitete'. The Pravilnik adds a rule on the form of sale: all three kinds of water, including the national category of table water (not harmonised by Dir. 2009/54), may be placed on the market only as prepacked food. This bars dispensing, bulk or on-tap supply of table or spring water (e.g. carbonated 'soda voda' prepared on site, water from dispensers) irrespective of safety; it limits a trade activity (Ustav čl. 49) beyond the three delegated heads. For natural mineral water the Directive's packaging rules may support the rule; for spring and table water I found no EU or statutory basis. Searched ZoP čl. 1, 80, 172.b for packaging rules: none.",
+   "defence": "A hygiene/safety rule (closed packaging prevents contamination, čl. 6 st. 2) is part of 'zdravstvena ispravnost'; čl. 1 ZoP covers 'zahtjeve njihove sigurnosti'; the Pravilnik was notified under Dir. 2015/1535 (čl. 2 st. 3) and no objection is known.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G213-00",
+  "bylaw": "2021/131/2202",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2021/131/2202",
+   "title": "Pravilnik o provedbi Programa potpore primarnim poljoprivrednim proizvođačima u stočarstvu zbog otežanih uvjeta poslovanja uzrokovanih pandemijom COVID-19",
+   "id": "2021/131/2202#0",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: a one-off 2021 support programme. Art. 8 st. 8 allowed applications only for 10 days after entry into force (Dec 2021), the eligibility dates (e.g. 1.12.2021, 31.10.2021) and the aid under the Temporary Framework COVID-19 are all in the past, and a 2022 successor exists (2022/52/672, same title 'u 2022. godini'). Only the repayment clauses (art. 11) still point to the statutory regime of Zakon o poljoprivredi čl. 144-146, which applies in any case. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
