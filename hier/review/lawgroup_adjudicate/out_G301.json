@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G301-00",
+  "bylaw": "2004/44/1052",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6. st. 1.-2. (s čl. 4. st. 1.)",
+  "bylaw_quote": "(1) Očevidnik je javan. (2) Na temelju unesenih podataka u očevidnik obveznika plaćanja posebne naknade za okoliš na vozila na motorni pogon Fond je dužan pravnim i fizičkim osobama te mjerodavnim tijelima na njihov zahtjev davati izvatke, odnosno ispise iz očevidnika.",
+  "law_provision": "Ustav čl. 37. st. 1. (2010/85/2422); Zakon o Fondu čl. 18. st. 3. (2003/107/1405, unchanged by 2012/144/3082); Zakon o zaštiti osobnih podataka čl. 11. (2003/103/1364)",
+  "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+  "reason": "Still in force: nothing in the cache repeals or replaces it (the 2014 vehicle-fee Pravilnik 2014/156/2950 repealed only the 2004/20/549 payment Pravilnik), and the Fond law has been amended only by 2012/144/3082, which left čl. 18 and čl. 29 untouched. Čl. 4 st. 1 puts each natural-person payer's name, MBG and home address into the register, and čl. 6 declares the register public and obliges the Fond to give extracts to any legal or natural person on request. Čl. 18 st. 3 of the law delegates only the 'oblik, sadržaj i način vođenja' of the register and no provision of the law makes it public; čl. 29 st. 3 concerns information on the Fond's own work and sets no conditions for disclosing payers' personal data. Ustav čl. 37 allows processing of personal data without consent only under conditions set by law, and the data protection law in force in 2004 (2003/103/1364 čl. 11) allowed disclosure to others only on a written request showing a legal basis; a ministerial rulebook opening the register to everyone limits that right without a statutory basis.",
+  "one_line": "A ministry rulebook makes the Fund's register of vehicle-fee payers, with owners' names, personal ID numbers and home addresses, open to anyone who asks, although no law allows that disclosure."
+ },
+ {
+  "key": "G301-04",
+  "bylaw": "2004/95/1808",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 7. st. 1.-2.",
+  "bylaw_quote": "Obveznik plaćanja dužan je prijaviti Fondu i: – promjenu vlasništva, zakupa, posjeda ili drugog prava na pojedinačnom izvoru emisije SO2 i/ili NO2. – početak rada novoga pojedinačnog izvora emisije SO2 i/ili NO2.",
+  "law_provision": "Zakon o Fondu čl. 17. st. 2. i čl. 28. (2003/107/1405; čl. 28. rewritten by 2012/144/3082); čl. 18. st. 4.",
+  "law_quote": "Način i rokove obračunavanja i plaćanja naknada i posebne naknade propisat će pravilnikom ministar nadležan za zaštitu okoliša uz suglasnost ministra nadležnog za energetiku.",
+  "reason": "In force; 2013/142/3054 amended čl. 2-6 but left čl. 7 unchanged. Čl. 7 requires notice of a change of owner or user of a source, the start of a new source and the closure of a source; these are not the events of čl. 18 st. 4 of the law (cessation of business, status change, change of activity), so the 30-day rule does not contradict the law's 15-day rule, and the Pravilnik attaches no sanction (čl. 37 of the law punishes only breaches of čl. 18 st. 4). The facts reported decide who the payer is (čl. 13 st. 2: owner or user of the source) and from and until when the fee is calculated per source, so the notice is an ancillary step of the 'način i rokove obračunavanja' delegated by čl. 17 st. 2. Čl. 28 of the law confirms this: in 2003 it left 'obveznika plaćanja, pojedinačnih obveza za plaćanje, nastanka obveze obračunavanja' to the law and its implementing regulations, and the 2012 text still names 'obveznika plaćanja' and 'načina i rokova obračunavanja'. A sanctionless information duty of this kind, which changes neither the fee nor the circle of payers, is within the authorisation.",
+  "one_line": "The rule that payers of the SO2/NO2 fee must tell the Fund within 30 days when a source changes owner, starts or closes is a procedural detail of fee calculation that the law lets the minister regulate."
+ },
+ {
+  "key": "G301-06",
+  "bylaw": "2007/73/2280",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 7. (k3 i k4), s čl. 10.-12.",
+  "bylaw_quote": "k3 – korektivni poticajni koeficijent ovisan o ulaganju u projekte i programe energetske učinkovitosti i obnovljive izvore energije, k4 – korektivni poticajni koeficijent ovisan o izradi i provedbi programa smanjenja emisije CO2",
+  "law_provision": "Zakon o Fondu čl. 13. st. 4. (2003/107/1405), now čl. 13. st. 6. after renumbering by 2012/144/3082; čl. 17. st. 1.",
+  "law_quote": "kk – korektivni poticajni koeficijent ovisan o količini i podrijetlu emisije.",
+  "reason": "In force: amended by 2009/48/1069, 2018/2/58 and 2021/46/934, none of which touched čl. 7, čl. 10 st. 1-2, čl. 11 or čl. 12, and the 2025 Zakon o klimatskim promjenama (2025/67/855) still sends excluded installations to this Uredba; the law's wording of kk is unchanged since 2003 (2012/144/3082 only renumbered the paragraph). The law defines kk in N = N1 x E x kk as a coefficient depending on the quantity and origin of the emission, and the Uredba restates that in čl. 4, but čl. 7 builds kk from four factors, two of which depend on neither: k3 on the payer's investments in efficiency or renewables (down to 0.5 for investments of 50 million kuna or more, 2009/48/1069) and k4 on an approved CO2 reduction Programme. Čl. 17 st. 1 lets the Vlada set coefficients and 'pobliže kriterije i mjerila', that is details within the statutory parameters, not new grounds for lowering the fee. The discounts change the fee actually charged and treat payers with the same emissions differently; as they reduce rather than impose a fee, the severity is medium.",
+  "one_line": "The government decree lowers the CO2 emission fee for companies that invest in energy efficiency or have an approved reduction programme, although the law says the fee may vary only with the quantity and origin of the emissions."
+ },
+ {
+  "key": "G301-07",
+  "bylaw": "2007/73/2280",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 10. st. 2.; čl. 11. st. 3. i 5.; čl. 12. st. 2.",
+  "bylaw_quote": "Projekte i programe iz stavka 1. ovog članka ocjenjuje i odobrava Fond za zaštitu okoliša i energetsku učinkovitost.",
+  "law_provision": "Zakon o Fondu čl. 7. st. 2., čl. 26. st. 1.-3. (2003/107/1405; čl. 26. amended by 2012/144/3082), čl. 28. st. 2.",
+  "law_quote": "Obveznici plaćaju naknade i posebnu naknadu na temelju rješenja kojeg donosi Fond.",
+  "reason": "The approvals in čl. 10 st. 2, čl. 11 st. 3 and 5 and čl. 12 st. 2 serve only to decide whether k3 and k4 reduce the fee, and that calculation is entrusted by the law to the Fond itself (čl. 7 st. 2: rješenja to payers; čl. 26 st. 1-2: the Fond calculates and decides the fee by rješenje). The payer can contest a refusal through the appeal against the fee rješenje (čl. 26 st. 3), and ZUP applies (čl. 28 st. 2 as rewritten by 2012/144/3082), so no separate public power is created and no remedy is removed. The Uredba also gives criteria: the purpose and best available techniques in čl. 10 st. 1 and 3, the investment brackets of čl. 10 st. 3 (2009/48/1069) and the required content of the Programme in čl. 11 st. 2. What is unlawful is that k3 and k4 exist at all, which is the contra-legem defect confirmed in G301-06; the approval procedure adds no separate hierarchy defect.",
+  "one_line": "The Fund's role in approving investment projects and reduction programmes is only a step in calculating the fee, which the law already gives the Fund to decide, subject to appeal; the real problem is the discounts themselves (G301-06)."
+ },
+ {
+  "key": "G301-08",
+  "bylaw": "2007/73/2280",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 2. podstavci 15.-16. (obveznici; pojedinačni stacionarni izvor, 450 t since 2018/2/58)",
+  "bylaw_quote": "obveznici plaćanja naknade su pravne i fizičke osobe koje u okviru svoje djelatnosti imaju u vlasništvu ili koriste pojedinačni stacionarni izvor emisije CO2",
+  "law_provision": "Zakon o Fondu čl. 13. st. 3. (added by 2012/144/3082, in force 1.1.2013); čl. 13. st. 2. and čl. 17. st. 1. (2003/107/1405)",
+  "law_quote": "pravne i fizičke osobe koje u okviru svoje djelatnosti imaju u vlasništvu ili koriste pojedinačni izvor emisije CO2 za koje je ishođena dozvola za emisije stakleničkih plinova sukladno posebnim propisima kojima se uređuje zaštita zraka nisu obveznici plaćanja naknade na emisije CO2.",
+  "reason": "The main claim, that the 30 t (since 2018/2/58: 450 t) threshold narrows the statutory circle of payers, does not hold: 'pojedinačni izvor emisije' is an undefined term taken from emission-inventory rules that always had a size cut-off (the 1996 Pravilnik o katastru emisija čl. 2 counted only listed plants and boilers above 100 kW as individual sources, smaller ones being collective sources), the fee is calculated from emission-register data (CO2 Pravilnik 2007/77/2444 čl. 3), and the Uredba's threshold equals the register's CO2 reporting threshold (30,000 kg/year in 2008/35/1214, 450,000 kg/year in 2022/3/31); fixing that line is a 'pobliži kriterij i mjerilo' delegated by čl. 17 st. 1 and a policy choice within the authorisation. What remains is the second point: since 1 January 2013 the law exempts holders of an ETS greenhouse-gas permit (čl. 13 st. 3), but the Uredba's definition of payers, untouched by the 2018 and 2021 amendments, still covers every owner or user of a source above the threshold. The law prevails and the reader resolves the conflict by applying čl. 13 st. 3, so this is a low-severity stale definition.",
+  "one_line": "The decree's definition of who pays the CO2 fee was never updated for the 2013 law change that exempts installations in the EU emissions trading system; its minimum-emissions threshold, by contrast, is within what the law lets the government set."
+ }
+]
