@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G309-00",
+  "bylaw": "2022/26/346",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 5 st. 2 (as replaced by 2026/60/744 čl. 2, in force 2026-06-18), with st. 3-4",
+  "bylaw_quote": "30 dana prije primjene značajnih promjena izvijestiti Hanfu o svim predloženim odnosno planiranim značajnim promjenama pravila ili prospekta AIF-a te drugih dokumenata i podataka koji su dostavljeni uz zahtjev za izdavanje odobrenja za osnivanje i upravljanje zatvorenim AIF-om s pravnom osobnošću",
+  "law_provision": "ZAIF čl. 108 st. 2 as amended by 2024/152/2511 čl. 19 (from 2025-01-01); čl. 210 deleted by 2023/83/1300 čl. 34; čl. 210.a (replaced by 2026/13/120 čl. 90) covers private-offer AIFs only; čl. 106 st. 4 (2024/152/2511 čl. 18)",
+  "law_quote": "U članku 108. stavku 2. u uvodnoj rečenici riječi: »članaka 209., 209.a, 210. i 210.a« zamjenjuju se riječima: »članaka 209. i 209.a«.",
+  "reason": "The reviewer quoted the 2022 wording, but 2026/60/744 čl. 2 rewrote čl. 5 st. 2 (and st. 3-4 now point to st. 2): the reference to the deleted čl. 210 is gone, yet the 30-day advance-notice duty, the attached decision and further documents on request remain, now said to be 'u skladu s člankom 108. Zakona'. Čl. 108 contains no such duty: čl. 210 was deleted by 2023/83/1300 čl. 34 ('Naslov iznad članka 210. i članak 210. brišu se.'), 2024/152/2511 čl. 19 cut 210 and 210.a out of čl. 108 st. 2, and čl. 210.a only concerns 'AIF-om s privatnom ponudom'; čl. 108 st. 5 authorises rules on the licence application, not on later changes. The legislature thus deliberately removed the change-notification regime for closed public-offer AIFs with legal personality, and for the management contract it now prescribes notice under čl. 210.a (čl. 106 st. 4: 10 days), which the 30-day rule of the bylaw contradicts. The general power of HANFA under the HANFA Act čl. 15 (2012/12/333) for 'jedinstveno obavljanje nadzora' does not let a pravilnik re-create a duty the Zakon repealed.",
+  "one_line": "The agency's rulebook still makes fund managers notify it 30 days before changing the documents of a public closed-end fund company, although Parliament deleted the legal provision that required this."
+ },
+ {
+  "key": "G309-01",
+  "bylaw": "2022/26/346",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu",
+  "bylaw_provision": "čl. 2 st. 6",
+  "bylaw_quote": "strane isprave iz stavka 2. točaka 4. i 5. te stavka 4. točaka 1., 2. i 3. ovoga članka moraju biti i ovjerene u skladu sa zakonom i međunarodnim propisima (Apostille – Haška konvencija o ukidanju potrebe legalizacije stranih javnih isprava, od 5. listopada 1961. godine)",
+  "law_provision": "ZAIF čl. 209 st. 6 (2018/21/419; 's javnom ponudom' added by 2021/110/1928 čl. 72); Uredba (EU) 2016/1191 not verifiable from the local cache",
+  "law_quote": "Agencija pravilnikom detaljnije propisuje zahtjev za izdavanje odobrenja za osnivanje i upravljanje AIF-om bez pravne osobnosti te dokumentaciju koja se prilaže uz zahtjev.",
+  "reason": "The whole finding rests on the claim that Regulation (EU) 2016/1191 exempts company-register extracts, supervisory licences and auditor-register extracts from the apostille; the local EUR-Lex cache holds no text or metadata for 32016R1191 and the Croatian decision implementing it (2018/68/1401) is not cached, so that scope cannot be verified and is not relied on. On the texts available, čl. 209 st. 6 (and čl. 108 st. 5, 209.a) let HANFA prescribe the documentation, and a rule on authenticating foreign public documents is a formal detail within that power. The bylaw requires authentication 'u skladu sa zakonom i međunarodnim propisima', which leaves room for any directly applicable EU exemption, and such an exemption would prevail anyway. That the sister rulebook 2020/136/2613 adds an express EU proviso shows a drafting inconsistency, not a hierarchy defect.",
+  "one_line": "Requiring an apostille on foreign documents filed with a fund application is within the agency's power, and the claimed EU exemption could not be checked."
+ },
+ {
+  "key": "G309-04",
+  "bylaw": "2022/132/1994",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 12 st. 1-2 (unchanged by 2026/60/745), with čl. 13 st. 2",
+  "bylaw_quote": "UAIF je dužan dostaviti Hanfi izvještaj o izračunu regulatornog kapitala iz članka 10. stavka 1. ovoga Pravilnika revidiran od strane neovisnog vanjskog ovlaštenog revizora",
+  "law_provision": "ZAIF čl. 27 st. 2 and čl. 70 st. 1 (2018/21/419; neither changed by 2019/126/2527, 2021/110/1928, 2023/83/1300, 2024/152/2511 or 2026/13/120, which only changed čl. 70 st. 4)",
+  "law_quote": "Agencija pravilnikom detaljnije propisuje vrste i sadržaj izvještaja o izračunu regulatornog kapitala te način i rokove njihove dostave.",
+  "reason": "Čl. 27 st. 2 authorises rules on the types and content of the capital report and the manner and deadlines of its delivery; an annual external audit with an opinion of the auditor is a separate, paid obligation, not a detail of content or delivery. The Zakon imposes a statutory audit only on the annual financial statements ('Godišnji financijski izvještaji UAIF-a iz članka 69. ovoga Zakona podliježu obvezi zakonske revizije za svaku poslovnu godinu.'), and čl. 69 st. 6 covers only 'strukturu, sadržaj, način i rokove dostave' of other reports. The mention in čl. 70 st. 8 of 'drugim revidiranim izvještajima UAIF-a' only lets the Agency ask an auditor for clarifications; it does not itself require any audit. The sister law for UCITS managers expressly lets HANFA set the 'opseg i sadržaj revizije' of 'drugih izvještaja društva za upravljanje' (ZOIF 2016/44/1135 čl. 68 st. 4); the ZAIF has no such clause. So the audit duty, which applies to every licensed UAIF each year, has no basis in the law.",
+  "one_line": "The rulebook forces every alternative-fund manager to pay an external auditor to audit its capital report each year, but the law only allows the agency to set the report's content and deadlines, not to require an audit."
+ },
+ {
+  "key": "G309-05",
+  "bylaw": "2022/132/1994",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 12 st. 3 (unchanged by 2026/60/745)",
+  "bylaw_quote": "Revidirani izvještaj o izračunu regulatornog kapitala UAIF dužan je objaviti na svojim mrežnim stranicama u roku iz stavka 1. ovoga članka.",
+  "law_provision": "ZAIF čl. 27 st. 2 (2018/21/419); čl. 67 st. 5-6 as amended by 2021/110/1928 čl. 21",
+  "law_quote": "U stavku 6. iza riječi: »stranica UAIF-a« dodaju se riječi: »koji upravlja AIF-om s javnom ponudom«.",
+  "reason": "Čl. 27 st. 2, the cited basis, covers only delivery ('dostave') of the capital report to the Agency, not public disclosure. The only power to add website content is čl. 67 st. 6, and 2021/110/1928 čl. 21 restricted it to the website of a UAIF 'koji upravlja AIF-om s javnom ponudom'; for UAIFs managing private-offer AIFs the Zakon fixes the website content itself ('minimalno sadržava osnovne podatke'). The bylaw imposes publication on every licensed UAIF (čl. 2), so for managers of private-offer AIFs only it creates a disclosure duty with no basis in the law. For managers of public-offer AIFs čl. 67 st. 6 could cover it, although the bylaw does not cite it, so the defect is partial. The duty also depends on the audit in čl. 12 st. 1, which itself lacks a basis (G309-04).",
+  "one_line": "The rulebook makes every fund manager publish its audited capital report online, but the law lets the agency add such website duties only for managers of funds sold to the public."
+ }
+]
