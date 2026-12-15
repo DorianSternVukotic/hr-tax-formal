@@ -1,0 +1,302 @@
+[
+ {
+  "key": "G328-00",
+  "bylaw": "2013/140/3001",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/140/3001",
+   "title": "Pravilnik o registru vojnih zrakoplova i znacima državne pripadnosti vojnih zrakoplova",
+   "id": "2013/140/3001#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2 st. 3 (added by Pravilnik 2025/146/2179, čl. 1)",
+   "bylaw_quote": "Uvjeti za upis bespilotnih zrakoplova iz stavka 1. ovoga članka u Registar i način evidentiranja bespilotnih zrakoplova iz stavka 2. ovoga članka određuju se Uputom o upisu u Registar vojnih zrakoplova i evidenciji bespilotnih zrakoplova",
+   "law_provision": "Zakon o obrani, čl. 107. st. 2. i 3. (2013/73/1452)",
+   "law_quote": "Stvari koje nisu uređene općim propisima o zračnom prometu ministar obrane uredit će pravilnicima uz prethodnu suglasnost ministra nadležnoga za poslove civilnoga zračnog prometa.",
+   "explanation": "Čl. 107 st. 2-3 ZO gives the minister of defence, and only him, the power to regulate the register and marking of military aircraft by pravilnik, with the prior consent of the civil-aviation minister (the preamble of the 2025 amendment recites that consent). The 2025 amendment hands the substance, the conditions for entry of unmanned aircraft in the Register, to an 'Uputa' issued by an organisational unit of the Ministry, which is not subject to the consent requirement and is not shown to be published in Narodne novine (I found no such Uputa in the NN index). Conditions for entry into a public register are rules with external effect (owners must satisfy them), so this is a sub-delegation not provided by the law. The same Uputa sets which drones are evidenced only, outside the register, so the scope of the Registar's own duty is left to an unpublished internal act (Ustav čl. 90 st. 1-2). I searched ZO čl. 107, the whole law for 'registar' and 'bespilotn' and found no power to sub-delegate.",
+   "defence": "The Uputa governs only the Ministry's own internal handling of its drones (owner is the Republic of Croatia), so it is an internal instruction within čl. 13 st. 5 ZO, not a legal rule with external effect; the pravilnik itself fixes the principle (čl. 2 st. 1-2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-04",
+  "bylaw": "2017/125/2842",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/125/2842",
+   "title": "Pravilnik o materijalnom zbrinjavanju",
+   "id": "2017/125/2842#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 120 st. 1-2 and čl. 119 al. 2 (with čl. 118 st. 6, čl. 122 st. 1)",
+   "bylaw_quote": "Rashodovana materijalna sredstva ili dijelovi materijalnih sredstava mogu se upotrijebiti za popravak drugih sredstava, izložiti prodaji, uništiti iz sigurnosnih ili drugih razloga, pretvoriti u muzejsku građu te ustupiti bez naknade drugim fizičkim i pravnim osobama.",
+   "law_provision": "Zakon o obrani, čl. 80. st. 3. i 5. (st. 5 added by 2015/75/1430)",
+   "law_quote": "Odluku o ustupanju materijalnih sredstava iz stavka 3. ovoga članka fizičkim i pravnim osobama donosi ministar obrane.",
+   "explanation": "Čl. 80 st. 3 and 5 ZO: material means may be handed over with or without compensation to natural and legal persons, and the decision on such handover is made by the minister of defence. Čl. 125 Pravilnika repeats the minister's competence for 'ustupanje bez naknade', but čl. 120 st. 1-2 (and čl. 119 al. 2, giving means 'bez obveze vraćanja ili plaćanja protuvrijednosti' to civilian bodies) lets the same free handover to outsiders happen through the 'odluka o rashodu', which čl. 118 st. 6 and čl. 122 st. 1 assign to the various naredbodavatelji by type of asset. A second route therefore exists in which an official below the minister decides to give state property away free, contrary to the reserved competence in čl. 80 st. 5 ZO. I searched ZO čl. 79-80 and the amendments for another provision on rashod disposals; none transfers the competence.",
+   "defence": "Rashod and ustupanje are different procedures; čl. 120 only lists what may happen to written-off assets, and čl. 125 still reserves 'ustupanje' for the minister, so a rashod decision ordering a handover can be read as needing the minister's decision.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-05",
+  "bylaw": "2017/125/2842",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/125/2842",
+   "title": "Pravilnik o materijalnom zbrinjavanju",
+   "id": "2017/125/2842#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 117 st. 3, čl. 122 st. 2, čl. 113 st. 4",
+   "bylaw_quote": "Način i postupak provedbe rashoda te postupak s rashodovanim sredstvima propisuje čelnik ustrojstvene jedinice Ministarstva obrane za materijalne resurse uputom o provedbi rashoda materijalnih sredstava.",
+   "law_provision": "Zakon o obrani, čl. 80. st. 4. (as amended by 2015/75/1430)",
+   "law_quote": "Kriterije, postupak i slučajeve u kojima se materijalna sredstva proglašavaju neperspektivnima i koja se rashoduju pravilnikom propisuje ministar obrane.",
+   "explanation": "Čl. 80 st. 4 ZO reserves the criteria, procedure and cases of declaring assets unperspective and of rashod to the minister's pravilnik. The Pravilnik passes the rashod procedure (čl. 122 st. 2), the criteria for unusability (čl. 117 st. 3: 'propisuju nadležne ustrojstvene jedinice') and the rates and procedure for recognising kalo/rastep (čl. 113 st. 4) to heads of organisational units by internal instructions. That is a sub-delegation of precisely what the law reserved to the pravilnik. The preamble also cites only čl. 77 st. 2 ZO, not čl. 80 st. 4. I checked whether another ZO provision allows delegation (čl. 77-80, 13 st. 5); none.",
+   "defence": "The matters are internal accounting and technical instructions inside the Ministry; čl. 77 st. 2 lets the pravilnik regulate 'postupak materijalnog zbrinjavanja' and implementing instructions are normal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-06",
+  "bylaw": "2018/67/1379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/67/1379",
+   "title": "Pravilnik o tajnosti podataka obrane",
+   "id": "2018/67/1379#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 34 st. 1 i 5",
+   "bylaw_quote": "Neklasificiran podatak može biti dostupan korisniku prava na pristup informacijama i ponovnu uporabu informacija ako je to odlučio stvaratelj klasificiranog podatka.",
+   "law_provision": "Zakon o tajnosti podataka, čl. 23. st. 2. (2007/79/2483); Zakon o pravu na pristup informacijama, čl. 15. (2013/25/403)",
+   "law_quote": "Pristup neklasificiranim podacima imaju i zainteresirani ovlaštenici prava na informaciju na temelju podnesenog zahtjeva za ostvarivanje prava na pristup informacijama sukladno zakonu.",
+   "explanation": "The Pravilnik makes access of an information seeker to unclassified data depend on a discretionary decision of the creator of the data, and calls such data 'podaci određeni samo za službenu uporabu' (st. 1). ZTP čl. 23 st. 2 gives access on request under the access-to-information law, and ZPPI čl. 15 lists exhaustively when authorities may restrict access (classified data, trade secret, personal data, and so on) subject to the proportionality and public-interest test. A category 'for official use' with discretion of the author is not among them. Ustav čl. 38 st. 4: restrictions of the right of access 'propisuju se zakonom'. This removes or limits a statutory right (and a constitutional one) by a ministerial rulebook. I searched ZTP (all articles), ZPPI čl. 15 and its 2015 and 2022 amendments for a 'službena uporaba' ground and found none.",
+   "defence": "The sentence can be read as saying only that such data are not automatically public and the owner decides in each request, which ZPPI (čl. 15 st. 2 and 3, čl. 16 test) also leaves to the authority; st. 5 does not say access may be refused.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-07",
+  "bylaw": "2018/67/1379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/67/1379",
+   "title": "Pravilnik o tajnosti podataka obrane",
+   "id": "2018/67/1379#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20-33 and čl. 34 st. 2 (marking of documents)",
+   "bylaw_quote": "Neklasificirani podatak može biti bez oznake ili označen oznakom »NEKLASIFICIRANO«",
+   "law_provision": "Zakon o tajnosti podataka, čl. 17. (2007/79/2483)",
+   "law_quote": "Način označavanja stupnjeva tajnosti klasificiranih podataka, propisat će se uredbom koju donosi Vlada Republike Hrvatske.",
+   "explanation": "ZTP čl. 17 reserves the way of marking classified data to a Government uredba (Uredba o načinu označavanja klasificiranih podataka, NN 102/07, 2007/102/2985), and ZTP čl. 10 authorises ministries only to elaborate the criteria for degrees of secrecy. The Pravilnik nevertheless regulates marking itself in detail (čl. 20-33, additional marks, copying, envelopes) and in places differs from the Uredba: the Uredba čl. 15 says unclassified data 'označavaju se oznakom »NEKLASIFICIRANO« pri nastanku', while čl. 34 st. 2 of the Pravilnik makes the mark optional ('može biti bez oznake'). Also čl. 28 Pravilnika approves copies with the text 'ODOBRAVAM KOPIRANJE' whereas Uredba čl. 11 requires the mark KOPIJA. A ministerial pravilnik cannot contradict a Government uredba, and the area is reserved to the latter. I searched ZTP and the ZO čl. 93-95 (which refer to 'posebni zakon' and acts made under it) for another basis; ZTP čl. 25 refers protection to the information-security law, which does not cover marking.",
+   "defence": "The Pravilnik only details internal handling in the Ministry within the Uredba (Uredba čl. 5 allows marking by stamp or print, čl. 7 leaves additional marks to the owner), and optional marking of unclassified data is a policy choice that harms no one.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-08",
+  "bylaw": "2018/67/1379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/67/1379",
+   "title": "Pravilnik o tajnosti podataka obrane",
+   "id": "2018/67/1379#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 35 st. 1-2",
+   "bylaw_quote": "Za pristup klasificiranim podacima osobe moraju imati",
+   "law_provision": "Zakon o tajnosti podataka, čl. 20. st. 1. (as amended by 2012/86/1969) i čl. 24. (2007/79/2483)",
+   "law_quote": "Pristup klasificiranim podacima bez certifikata imat će u okviru obavljanja poslova iz njihovog djelokruga državni dužnosnici određeni odredbama Zakona o sustavu državne uprave, zastupnici u Hrvatskome saboru, pučki pravobranitelj, suci",
+   "explanation": "Čl. 35 st. 2 Pravilnika requires everyone who accesses classified data of the Ministry, the General Staff, the Armed Forces and the Agency to have a certificate, security briefing and a specific authorisation (the 'certifikat' is listed as the first condition). ZTP čl. 20 gives state officials (including ministers and state secretaries), MPs, the Ombudsman, judges and prosecutors access without a certificate, and čl. 24 exempts the President, the Speaker and the Prime Minister from the certificate procedure. The Pravilnik has no exception, so read literally it demands a certificate from persons the law exempts, and so narrows their access. I searched the Pravilnik for exceptions (čl. 35-38) and found none; čl. 37 only exempts the degree OGRANIČENO.",
+   "defence": "Čl. 35 st. 1 speaks of persons whose job description needs access, i.e. staff; the exempted officials are covered by ZTP directly, and čl. 38 Pravilnika refers to the Zakon.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-09",
+  "bylaw": "2018/67/1379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/67/1379",
+   "title": "Pravilnik o tajnosti podataka obrane",
+   "id": "2018/67/1379#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2 t. 6-8 (Odluka o pravnim osobama / civilnim lokacijama posebno važnim za obranu), čl. 8 st. 2 t. 1",
+   "bylaw_quote": "planovima djelovanja županija i Grada Zagreba u ratnom stanju i stanju neposredne ugroženosti",
+   "law_provision": "Zakon o tajnosti podataka, čl. 10. i čl. 2. (2007/79/2483)",
+   "law_quote": "Državna tijela koja provode postupak klasificikacije podataka pravilnikom će pobliže razraditi kriterije za određivanje stupnjeva tajnosti za podatke iz svog djelokruga.",
+   "explanation": "ZTP čl. 10 lets each state body specify criteria for data 'iz svog djelokruga', and under čl. 2 the 'vlasnik podatka' is the body in whose activity the data arose, who classifies (čl. 12-13). The Pravilnik of the Minister of Defence nevertheless fixes the degree for documents owned by others: plans of counties and the City of Zagreb for war (čl. 8 st. 2 t. 1, POVJERLJIVO), the Government's Odluka o civilnim lokacijama i građevinama posebno važnima za obranu (čl. 6 st. 2 t. 7, VRLO TAJNO; the Government decides it under ZO čl. 96 st. 3) and the Odluka o pravnim osobama posebno važnima za obranu. Local self-government bodies are not subordinate to the Minister and the Government is not bound by his pravilnik; classification of their data is for their owners (and the authorised persons of ZTP čl. 13). I found no ZO provision giving the Minister power to pre-classify data of other bodies; ZO čl. 93 only refers to the special law.",
+   "defence": "These are 'podaci obrane' (ZO čl. 93), created for the defence system and handled by MORH, and ZTP čl. 5 lets state bodies in the field of defence classify; the Pravilnik can state the degree that follows from content for any holder.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-10",
+  "bylaw": "2018/67/1379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/67/1379",
+   "title": "Pravilnik o tajnosti podataka obrane",
+   "id": "2018/67/1379#5",
+   "category": "web_only",
+   "bylaw_provision": "čl. 39 st. 3",
+   "bylaw_quote": "Prilozi iz članaka 18., 23., 26., 28., 29., 30. i 34. ovoga Pravilnika nalaze se u prilogu i sastavni su dio ovoga Pravilnika, a neće se objaviti u »Narodnim novinama«.",
+   "law_provision": "Ustav RH, čl. 90. st. 1.",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The Pravilnik declares seven annexes (čl. 18 st. 1 prilog 1, čl. 18 st. 3 prilog 2, čl. 23 prilog 3, čl. 28 prilog 4, čl. 29 prilog 5, čl. 30 prilog 6, čl. 34 prilog 7: forms and mandatory layouts for marking and handling classified and unclassified data) to be integral parts of the act and says they will not be published in Narodne novine. A regulation of a state body enters into force only after publication in NN (Ustav čl. 90 st. 1). Rules that bind staff and are part of the act cannot be left unpublished. The annexes show how to mark, copy, return and de-classify data, so they carry normative content. Ustav text taken from the project's ustav_excerpt.txt (not checked against NN).",
+   "defence": "The annexes are illustrations of forms (sample stamps), the binding rule is in the published articles, and publishing sample marking of classified documents is unnecessary.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-11",
+  "bylaw": "2018/67/1379",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/67/1379",
+   "title": "Pravilnik o tajnosti podataka obrane",
+   "id": "2018/67/1379#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 3",
+   "bylaw_quote": "načelnici ustrojstvenih jedinica zapovjedništava grana i Povjerenstvo za pregled snimaka iz zraka.",
+   "law_provision": "Zakon o tajnosti podataka, čl. 13. st. 3. i st. 2. (2007/79/2483)",
+   "law_quote": "Klasificiranje podataka stupnjevima tajnosti »POVJERLJIVO« i »OGRANIČENO«, pored osoba iz stavka 1. i 2. ovoga članka, mogu provoditi i čelnici ostalih državnih tijela.",
+   "explanation": "ZTP čl. 13 names who may classify: the listed top officials and persons they authorise in writing, within their djelokrug (st. 2), and for POVJERLJIVO and OGRANIČENO also heads of other state bodies (st. 3). The Pravilnik makes the 'Povjerenstvo za pregled snimaka iz zraka' a classifying authority up to POVJERLJIVO. That Povjerenstvo is a joint body of the Državna geodetska uprava and the Ministry of Defence whose members are appointed by the director of DGU (Uredba o snimanju iz zraka 2020/77/1464, čl. 13), so it is neither a head of a state body nor a person authorised in writing by the minister within his own djelokrug. The name used in the Pravilnik ('snimaka iz zraka') also differs from the Uredba ('zračnih snimaka'). The same ZTP provision is stretched by a general list in st. 2-3 (state secretaries, unit chiefs, brigade commanders) designated by the pravilnik itself rather than by individual written authorisation, but the Povjerenstvo is the clearest case.",
+   "defence": "ZTP čl. 13 st. 1-2 allow the persons named to authorise others in writing, and a pravilnik of the minister is a written authorisation; the Povjerenstvo reviews aerial images of military sites and classifies only its own findings.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-14",
+  "bylaw": "2020/77/1464",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/77/1464",
+   "title": "Uredba o snimanju iz zraka",
+   "id": "2020/77/1464#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 1-2 (with čl. 2 st. 1)",
+   "bylaw_quote": "Ciljano snimanje iz zraka izdvojenih lokacija i građevina koje se obavlja isključivo za potrebe vlasnika, odnosno korisnika može se obaviti sustavima bespilotnih zrakoplova bez odobrenja za snimanje iz zraka.",
+   "law_provision": "Zakon o obrani, čl. 98. st. 1. (2019/70/1451)",
+   "law_quote": "Pravne i fizičke osobe registrirane za djelatnost snimanja iz zraka mogu snimati područja u Republici Hrvatskoj nakon pribavljenog odobrenja za snimanje iz zraka.",
+   "explanation": "ZO čl. 98 st. 1 makes every aerial photography of areas of Croatia subject to an approval, and st. 4 requires the Ministry of Defence's prior consent where military sites are in the area. The Uredba exempts from the approval drone shooting for the needs of the owner or user (čl. 5 st. 1) and by inspection authorities (st. 2), and wholly excludes shooting by MORH, MUP and other state and local bodies (čl. 2 st. 1). The law has no exemption and čl. 100 ZO authorises the Government to regulate how aerial shooting is done, not to dispense with the approval. Because the exemption also covers shooting that shows military locations (čl. 96 ZO, ban on unauthorised recording; fine in čl. 119 st. 1 t. 2), it removes the control the law set. I searched ZO čl. 96-100 and 119 for any exemption of owners' shooting and found none.",
+   "defence": "ZO čl. 98 st. 1 speaks of persons registered for the activity of aerial photography; an owner photographing its own building with a drone is outside that category and the Uredba says such shooting must comply with air traffic rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-15",
+  "bylaw": "2020/77/1464",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/77/1464",
+   "title": "Uredba o snimanju iz zraka",
+   "id": "2020/77/1464#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 3",
+   "bylaw_quote": "Zračne snimke iz stavka 2. ovoga članka mogu se iznimno koristiti bez odobrenja za uporabu zračnih snimaka isključivo radi prijenosa uživo i izvještavanja javnosti",
+   "law_provision": "Zakon o obrani, čl. 98. st. 6-8. (2019/70/1451)",
+   "law_quote": "Zračne snimke iz stavka 7. ovoga članka ne smiju se umnožavati, objavljivati, razmjenjivati putem interneta i iznositi iz Republike Hrvatske prije dobivanja odobrenja iz stavka 7. ovoga članka",
+   "explanation": "ZO čl. 98 st. 6 requires aerial images to be delivered for review before use and at the latest within eight days of the shooting, and st. 7-8 forbid publishing or exchanging over the internet the images of areas with military sites before the DGU's approval. The Uredba lets the media use images without any approval for live transmission and sends the recording to the DGU 'najkasnije u roku od osam dana od završetka snimanja', i.e. a later start of the period than the law's 'od dana snimanja'. A live broadcast over the internet of images of an area with military sites without prior review is the very act st. 8 prohibits. I found no provision of the law that lets the Government waive the prior review for media.",
+   "defence": "St. 8 refers only to images from military-site areas under st. 4 and 7; the Uredba's exception (live reporting on events) is within the Government's regulatory room under čl. 100, and the review still happens afterwards.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-16",
+  "bylaw": "2020/77/1464",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/77/1464",
+   "title": "Uredba o snimanju iz zraka",
+   "id": "2020/77/1464#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2",
+   "bylaw_quote": "koje mogu obavljati isključivo televizijske kuće s nacionalnom koncesijom, Hrvatska izvještajna novinska agencija te pravne ili fizičke osobe koje obavljaju snimanja za njih",
+   "law_provision": "Zakon o obrani, čl. 98. st. 1. i čl. 100. (2019/70/1451); Ustav čl. 49. st. 2., čl. 38.",
+   "law_quote": "Pravne i fizičke osobe registrirane za djelatnost snimanja iz zraka mogu snimati područja u Republici Hrvatskoj nakon pribavljenog odobrenja za snimanje iz zraka.",
+   "explanation": "The Uredba reserves 'ciljano snimanje' for reporting on cultural and sporting events and extraordinary events (traffic jams, accidents, floods, fires, earthquakes) exclusively to national-concession television, HINA and persons shooting on their behalf. The law lets any registered person shoot after an approval (čl. 98 st. 1) and gives no priority to certain media; čl. 100 authorises rules on how aerial shooting is done, not an exclusive right of named undertakings. The rule excludes regional and local television, radio, print and online media, foreign media and independent journalists from aerial reporting. That limits entrepreneurial freedom and equal legal position on the market (Ustav čl. 49 st. 2) and media reporting (čl. 38 st. 2-3) without a statutory basis, and for providers from other Member States it is a restriction of the freedom to provide services (Art. 56 TFEU) with no stated public-interest justification. I searched ZO for any media privilege and found none.",
+   "defence": "The exclusive list is tied to the exceptional use without a separate approval for use (st. 3) and to media with public-service functions able to protect classified images; the general rule in čl. 4 still lets others shoot with approval.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-18",
+  "bylaw": "2020/77/1464",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/77/1464",
+   "title": "Uredba o snimanju iz zraka",
+   "id": "2020/77/1464#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15 st. 2",
+   "bylaw_quote": "Ako naručitelj snimanja nije u mogućnosti poduzeti mjere i postupke iz stavka 1. ovoga članka dužan je uništiti sve klasificirane zračne snimke",
+   "law_provision": "Zakon o obrani, čl. 98. st. 7. i 9. (2019/70/1451)",
+   "law_quote": "Naručitelj snimanja je vlasnik snimljenog materijala i odgovoran je za njegovu zaštitu i uporabu u skladu s izdanim odobrenjem.",
+   "explanation": "The law makes the client owner of the recorded material and responsible for its protection; the only way the law lets the material be taken away is the DGU's rješenje after review that says which images 'je potrebno izuzeti' (st. 7). The Uredba imposes a duty to destroy all classified images on a client who cannot meet the protection measures, without a decision, hearing or compensation, thereby ending the client's ownership of what may be costly material. A duty with loss of property, set only in the Uredba, is not provided by čl. 98 or čl. 100 ZO (Ustav čl. 48 and 50 st. 1: ownership limited by law only). I searched ZO and ZTP (čl. 27) for a duty to destroy images; ZTP čl. 27 speaks of consequences of destruction, not a duty.",
+   "defence": "Classified material that cannot be protected must not stay in unsafe hands; destruction is the least harmful way and čl. 100 lets the Uredba regulate handling, and the client may avoid it by taking the measures.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-19",
+  "bylaw": "2024/27/416",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/27/416",
+   "title": "Pravilnik o popuni pričuvnim sastavom Oružanih snaga Republike Hrvatske",
+   "id": "2024/27/416#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 46 st. 2",
+   "bylaw_quote": "Pozivanje pričuvnika i predavatelja materijalnih sredstava iz stavka 1. ovoga članka provodi se dostavom poziva poštom ili putem službene osobe, obavještavanjem telefonom, mobitelom, elektroničkim putem, javnom objavom (opći poziv) ili na drugi prikladan način.",
+   "law_provision": "Zakon o obrani, čl. 21.e st. 1. i 3. (2013/73/1452 as amended); čl. 119. st. 1. t. 1.",
+   "law_quote": "Pojedinačni poziv dostavlja se na adresu prebivališta ili boravišta vojnog obveznika i sadrži podatke o mjestu, vremenu i razlogu pozivanja.",
+   "explanation": "ZO čl. 21e knows two kinds of call, the general call published in the media (st. 2) and the individual call, which is delivered to the address of residence or stay and contains place, time and reason (st. 3); failing to answer 'pojedinačni odnosno opći poziv' is a misdemeanour (čl. 119 st. 1 t. 1, fine EUR 500 to 5,000). The Pravilnik lets an individual reservist be called by telephone, mobile phone or electronic means or 'na drugi prikladan način', without delivery at the address. Thus the duty to report and the sanction can attach to a call that does not meet the form the law prescribes. Čl. 21e st. 4 differs only in the 30-day notice for mobilisation calls, not in the form. I searched čl. 21e and 74 ZO for a looser form for mobilisation; none.",
+   "defence": "Čl. 74 st. 7 ZO authorises the pravilnik to regulate the way mobilisation is carried out, mobilisation calls are urgent, and čl. 21e st. 2 allows the general call 'na drugi prikladan način'; čl. 46 st. 1 refers to the pravilnik on military records for the procedure.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G328-20",
+  "bylaw": "2024/27/416",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/27/416",
+   "title": "Pravilnik o popuni pričuvnim sastavom Oružanih snaga Republike Hrvatske",
+   "id": "2024/27/416#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17 st. 1 al. 4-5",
+   "bylaw_quote": "– odlaskom u inozemstvo na rok dulji od 90 dana",
+   "law_provision": "Zakon o obrani, čl. 25.h st. 1. i čl. 25. st. 8. (2013/73/1452 as amended)",
+   "law_quote": "Pričuvnik koji ima ratni raspored i odlazi u inozemstvo na boravak dulji od 90 dana obvezan je prijaviti se nadležnom područnom odjelu za poslove obrane u kojem se vodi u evidenciji vojnih obveznika.",
+   "explanation": "The Pravilnik ends a reservist's raspored when he leaves abroad for more than 90 days (and when sentenced to unconditional imprisonment of over six months, al. 5). ZO čl. 25h st. 1 treats the same event differently: the reservist 'koji ima ratni raspored' must report to the defence department, so the raspored continues. The way of determining the ratni raspored is by the law reserved to a separate pravilnik (čl. 25 st. 8 ZO), which the preamble (only čl. 74 st. 7) does not cite, and the grounds for ending it are not in the law. I searched ZO čl. 21-25i for grounds of ending a raspored; there are none.",
+   "defence": "Ending the assignment is favourable to the reservist, military obligation continues by law, and čl. 74 st. 7 covers preparation of mobilisation including the manning of units.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
