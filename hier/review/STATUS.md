@@ -762,3 +762,30 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   the cached NN 127/25 text does contain the Obrazac 1 annex the reviewer thought missing.
 - Not checked: EU aviation regulations, the 2018 primary-school collective agreement and the training-programme
   act 2025/70/915 (not cached), Directive 2010/13 and the Commission guidelines.
+
+## Round 38 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G333-G343 (11 batches): plemeniti metali, ceste, policija, financiranje vodnoga gospodarstva,
+  mirovinska osiguravajuća društva, sudovi, zaštita prirode, vatrogastvo, elektroničke komunikacije, nabava i
+  posjedovanje oružja, osiguranje. Round 39 (G344-G355) is in review and adjudication.
+- Results: 77 rows adjudicated: 40 confirmed (19 high, 18 medium, 1 low, 2 lapse claims: two water-financing
+  uredbe orphaned when their basis was deleted in 2013 and 2024), 36 rejected, 1 unsure (G333-16: a hallmark fee
+  that depends on whether Croatia is bound by the 1972 Vienna Hallmarking Convention; treaties are not cached).
+- Report: law-group final 1655 (852 high / 738 medium / 65 low), unchanged since round 37 because the round-38
+  adjudications already on disk were counted then; 978 of 1736 new bylaws in force have a confirmed defect.
+- Strongest: platinum 850 left without a hallmark, fees for "other services" and for the hallmark pictures shops
+  must display (G333-00/14/15); police officers liable for a lost badge without fault, psychosocial procedures
+  compulsory for all ministry staff (G335-03/09); one change of pension-insurer choice per day, a 24-month
+  transfer window counted the wrong way (G337-00/10); an eliminating fitness test graded by one kinesiologist for
+  court police, the uniform described in an unpublished "propisnik" (G338-02/07); conservation objectives for most
+  of the ecological network posted only on the Ministry website, phone costs deducted from pay without consent
+  (G339-08/00); fire units charged by population for the county dispatch centre (G340-12); a mast operator made to
+  rebuild its mast for a competitor (G341-10); a 15-day appeal deadline and a 3-month wait for weapons-fitness
+  examinations, doctors reporting illnesses that "may" affect fitness (G342-00/01/10); an actuary appointment
+  deadline that the law makes impossible to meet (G343-06); border-road transit restricted by the carrier's seat
+  (G334-13); rafting and floating-object water fees without a statutory payer or basis (G336-00).
+- Cost: 4.84M subagent tokens (G333-G343).
+- Notes: ZEK čl. 41 was repealed by ZKS čl. 115 but our consolidated ZEK still shows it; 2026/45/523 čl. 36 keeps
+  the incident pravilnik in force (G341). Some NN texts carry a soft hyphen inside words (2023/7/110); quote checks
+  normalise it. The G336 adjudicator estimates the cache holds about a third of the 2024-2026 acts.
+- Not checked: Solvency II, EECC, Directive 2015/1535, the EU free-movement and transport texts, the Vienna
+  Hallmarking Convention.
