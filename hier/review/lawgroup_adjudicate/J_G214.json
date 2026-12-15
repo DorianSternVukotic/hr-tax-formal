@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G214-00",
+  "bylaw": "2023/20/342",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/20/342",
+   "title": "Pravilnik o upravljanju zračnim prostorom",
+   "id": "2023/20/342#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17 st. 1 (također čl. 5 st. 3, čl. 15, čl. 16 st. 2, čl. 19 st. 2)",
+   "bylaw_quote": "Jedinica za upravljanje zračnim prostorom (AMC) mora uspostavom struktura po ad hoc postupku ograničiti ili zabraniti letenje i provedbu aktivnosti svim korisnicima određenog volumena zračnog prostora na način koji smatra najprimjerenijim ovisno o situaciji u zračnom prostoru.",
+   "law_provision": "Zakon o zračnom prometu, čl. 18 st. 1 (NN 2009/69/1663)",
+   "law_quote": "Privremene rezervacije zračnog prostora i/ili privremena ili stalna ograničenja u zračnom prostoru, a radi sigurnosti zračne plovidbe i sprječavanja štetnih utjecaja zračne plovidbe na osobe ili stvari te potrage i spašavanja",
+   "explanation": "ZZP čl. 18 st. 1-2 reserves temporary reservations and temporary or permanent restrictions of airspace to the minister (with the defence minister's consent, on the proposal of the Povjerenstvo) or, for defence interests, the defence minister; st. 3 lets the minister set the conditions of flying through such areas; st. 4 lets only the air navigation service provider temporarily ban or restrict flying, and only on the written request of state administration bodies or the Agency and for defence/national security, safety of a particular flight or natural disasters (or at once in exceptional circumstances); st. 5 gives the airspace management unit (the Jedinica from čl. 95 st. 4) only activation and deactivation of areas already set. The bylaw makes the AMC (an organisational part of the provider, čl. 20 st. 1) itself the establishing authority for temporary P, R, D, TRA, TSA and UTR structures for up to 15 days (čl. 5 st. 3, 15 st. 3, 16 st. 2), and čl. 17 st. 1 lets it restrict or ban flying for all users 'na način koji smatra najprimjerenijim', on request of any 'drugih javnopravnih tijela' (not only state administration bodies or the Agency) and, under 17(1)(b), on its own motion for 48 hours for purposes (e.g. 'obilježavanje državnih obljetnica, mimohoda i priredbi', protection of 'važnih osoba') that čl. 18 st. 4 does not list. This moves a restriction of the freedom to fly (Ustav čl. 16, 49-50: rights limited only by law) from the minister to an operational unit by bylaw.",
+   "defence": "ZZP čl. 95 st. 4-6 creates the AMC for daily airspace management and leaves 'način upravljanja zračnim prostorom' to a bylaw; čl. 18 st. 4 ('odmah ako to zahtijevaju iznimne okolnosti') and Reg. 2150/2005 (flexible use of airspace, ad hoc reservations) arguably allow short operational restrictions, and the bylaw ties them to need and publication. The 'ad hoc' structures could be read as the daily-level activation that čl. 18 st. 5 gives the unit.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G214-01",
+  "bylaw": "2011/86/1813",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/86/1813",
+   "title": "Pravilnik o uvjetima i načinu stjecanja, izdavanja, obnavljanja i podržavanja dozvole i ovlaštenja zrakoplovnom osoblju za pripremu, otpremu i praćenje leta",
+   "id": "2011/86/1813#2",
+   "category": "eu",
+   "bylaw_provision": "čl. 24 st. 1",
+   "bylaw_quote": "Zahtjev za prvo izdavanje ili produljenje odobrenja tečaja osposobljavanja za licenciranje dispečera leta/operativnih kontrolora prometa može podnijeti pravna osoba registrirana i sa sjedištem u Republici Hrvatskoj.",
+   "law_provision": "Zakon o zračnom prometu, čl. 82 st. 1 (NN 2013/127/2757)",
+   "law_quote": "Stručno osposobljavanje zrakoplovnog osoblja smije obavljati poduzetnik ako udovoljava uvjetima koji se utvrđuju propisima donesenima na temelju ovoga Zakona ili EU propisima.",
+   "explanation": "The law allows any 'poduzetnik' who meets the conditions to give professional training of aviation personnel (čl. 82 st. 1) and requires foreign training to be recognised (čl. 84 st. 2). The bylaw lets only a legal person registered AND seated in Croatia apply for approval of a dispatcher training course. That is a seat/establishment requirement the law does not contain, it limits entrepreneurship (Ustav čl. 49) by bylaw (čl. 16), and it excludes training providers established in other Member States (and sole traders). On our unchecked reading it is contrary to the freedom of establishment and services (TFEU arts 49 and 56, Services Directive 2006/123/EC art. 14; cited from memory, not verified against EUR-Lex). Since čl. 10 st. 7 of the same bylaw recognises EU dispatcher licences 'bez dodatnih formalnosti', the seat rule for courses is internally inconsistent with that openness. The rule is still in the text in force (no later amendment found in data/nn_index.jsonl).",
+   "defence": "Pre-accession drafting (2011); the Agency can approve foreign courses through recognition of foreign training under čl. 84 st. 2 ZZP and ICAO states' certificates (bylaw čl. 6 st. 1 t. 3(b)), so the seat rule only concerns the approval of courses held in Croatia and ensures the Agency's oversight (čl. 25 st. 3 can withdraw).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G214-02",
+  "bylaw": "2011/86/1813",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/86/1813",
+   "title": "Pravilnik o uvjetima i načinu stjecanja ... dozvole i ovlaštenja zrakoplovnom osoblju za pripremu, otpremu i praćenje leta",
+   "id": "2011/86/1813#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 6 st. 1 i čl. 20 st. 1 t. a)",
+   "bylaw_quote": "obuhvaća sve teme navedene u ICAO dokumentu 7192, Dio D-3 i njegovim izmjenama i dopunama",
+   "law_provision": "Ustav RH, čl. 90 st. 1-2 (uz ZZP čl. 149 st. 3)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "Čl. 6 st. 1 makes the licence conditions depend on 'važećem amandmanu ICAO Aneksa 1', and čl. 20 st. 1(a) requires every approved course to cover all topics in ICAO Doc 7192 Part D-3 'i njegovim izmjenama i dopunama'. These are foreign, non-NN documents referenced dynamically, so the content of the binding condition can change without publication in Narodne novine and the applicant cannot learn it from the bylaw (Ustav čl. 90 st. 1; čl. 16). ZZP čl. 149 st. 3 (2009 wording) authorises the minister to harmonise national rules with ICAO standards by issuing national rules, i.e. by transposing them, not by an open reference.",
+   "defence": "Čl. 6 st. 1 spells out age, knowledge, experience and skill itself, so the ICAO reference only fills in detail; ICAO Annex 1 is binding on Croatia as a Chicago Convention party and ZZP čl. 149 st. 1 requires bylaws to correspond to ICAO standards; Doc 7192 is a manual and only used as a syllabus benchmark.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G214-04",
+  "bylaw": "2013/39/730",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/39/730",
+   "title": "Pravilnik o uspostavljanju pravila i postupaka u svezi uvođenja operativnih ograničenja vezanih za buku zrakoplova na zračnim lukama na teritoriju Republike Hrvatske",
+   "id": "2013/39/730#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 2 (također čl. 4 st. 1, čl. 7 st. 1 t. b)",
+   "bylaw_quote": "Izuzeće iz stavka 1. ovog članka odobrava operator zračne luke uz prethodno mišljenje Agencije.",
+   "law_provision": "Zakon o zračnom prometu, čl. 149a (NN 2011/84/1799)",
+   "law_quote": "Tijela nadležna za provedbu propisa koji se donose na temelju ovoga Zakona mogu u okviru svojih ovlasti utvrđenih pojedinim propisom odobriti izuzeća od primjene pojedinih odredaba tog propisa.",
+   "explanation": "The bylaw makes the airport operator, a commercial company, the body that introduces operating restrictions on aircraft of other operators (čl. 4 st. 1; čl. 7 st. 1 t. b allows it to demand up to 20% fewer movements of 'marginally compliant' aircraft) and that grants exemptions (čl. 8 st. 2). ZZP čl. 122 only obliges airport operators to take noise protection measures 'u skladu s propisom'; it does not authorise them to restrict other operators' access, and čl. 149a gives the power to approve exemptions to 'tijela nadležna za provedbu propisa' (the Agency, čl. 127 st. 1), not to an airport operator. Restrictions on the exercise of the business of airlines can be set only by law (Ustav čl. 16, 49-50); a bylaw cannot confer that regulatory power on a private-law operator. The bylaw gives an objection route to the Agency and the Ministry (čl. 11), which does not cure the lack of a legal basis for the power itself.",
+   "defence": "ZZP čl. 122 expressly binds operatori aerodroma to noise measures under a bylaw, the bylaw implements Directive 2002/30/EC which assumed the airport-level 'competent authority' would decide, the Agency's opinion is required, and čl. 11 gives a remedy through the Ministry.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G214-06",
+  "bylaw": "2014/153/2897",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/153/2897",
+   "title": "Pravilnik o stručnom osposobljavanju, dozvolama, ovlaštenjima i posebnim ovlastima pomoćnog zrakoplovnog osoblja koje obavlja poslove pružanja usluga zrakoplovne meteorologije",
+   "id": "2014/153/2897#7",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 13 st. 3 (također čl. 2 t. 10, čl. 17)",
+   "bylaw_quote": "Poslodavac izdaje dozvolu i u nju upisuje stečena ovlaštenja.",
+   "law_provision": "Zakon o zračnom prometu, čl. 93 st. 3 (NN 2009/69/1663)",
+   "law_quote": "Dozvolu i ovlaštenje pomoćnog zrakoplovnog osoblja izdaje, obnavlja i produžava pružatelj usluga u zračnoj plovidbi.",
+   "explanation": "ZZP čl. 93 st. 3 names one issuer of licences and ratings of auxiliary aviation personnel (MET staff included, st. 1 t. d): the air navigation service provider. The bylaw defines 'poslodavac' as any legal person 'za čije se potrebe zrakoplovno-meteorološko osoblje stručno osposobljava, ili kod koje je zaposleno' (čl. 2 t. 10) and gives that employer the powers to issue, renew (čl. 30) and set the exam questions and exam board (čl. 12, 24) and to write the training programme. Where the employer is not the air navigation service provider (e.g. a meteorological institute or an airport meteorological station operator), the bylaw confers a public licensing power the law gives only to the provider. The bylaw may be read as meaning the provider, but its own definition is wider.",
+   "defence": "In practice the only employers of this staff are certified air navigation service providers (MET provider under the SES rules), so 'poslodavac' coincides with the provider; the Agency approves programmes and expert lists.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G214-09",
+  "bylaw": "2016/67/1624",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/67/1624",
+   "title": "Pravilnik o uvjetima i načinu pružanja aerodromskih letnih informacija",
+   "id": "2016/67/1624#10",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20 st. 2",
+   "bylaw_quote": "Za pruženu uslugu na nekontroliranim aerodromima pružatelj usluga ima pravo odrediti odgovarajuću naknadu.",
+   "law_provision": "Zakon o zračnom prometu, čl. 105 st. 3 (NN 2013/127/2757)",
+   "law_quote": "naknade za pružanje usluga aerodromskih letnih informacija, kao i druga pitanja vezana uz pružanje usluga aerodromskih letnih informacija utvrđuju se propisom donesenim na temelju ovoga Zakona ili EU propisima",
+   "explanation": "ZZP čl. 105 st. 3 says the fees for AFIS services are determined by a bylaw (or EU rules), and čl. 1 t. e) of the bylaw announces that it regulates 'naknade za pružanje aerodromskih letnih informacija'. For controlled aerodromes čl. 20 st. 1 refers to the air navigation charges rules, but for uncontrolled aerodromes čl. 20 st. 2 leaves the amount and basis wholly to the provider ('pravo odrediti odgovarajuću naknadu'), with no criteria, cap, approval or publication duty. The bylaw therefore passes to the service provider the law's task of determining the fee, so a charge payable by aerodrome operators or airspace users has no legal-norm basis (Ustav čl. 16 and 50 para 2).",
+   "defence": "AFIS at uncontrolled aerodromes is provided by private undertakings on a contractual basis (čl. 10 requires contracts with the aerodrome operator), so the fee is a contractual price, not a public charge; the law only says the bylaw regulates fees, which it does by saying that the provider sets it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G214-10",
+  "bylaw": "2023/20/342",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/20/342",
+   "title": "Pravilnik o upravljanju zračnim prostorom",
+   "id": "2023/20/342#11",
+   "category": "web_only",
+   "bylaw_provision": "čl. 16 st. 7 (također čl. 4 st. 3 i st. 8, čl. 10 st. 3)",
+   "bylaw_quote": "Uvjet za provedbu aktivnosti iz stavka 6. ovoga članka je da je vlasnik ili operator sustava bespilotnog zrakoplova prijavljen za uporabu zračnog prostora, na način propisan od strane nadležnog pružatelja usluga u zračnoj plovidbi i objavljen putem proizvoda zrakoplovnih informacija.",
+   "law_provision": "Zakon o zračnom prometu, čl. 93a (NN 2011/84/1799)",
+   "law_quote": "Uvjeti za sigurnu uporabu bespilotnih zrakoplova, sustava bespilotnih zrakoplova i zrakoplovnih modela te uvjeti kojima moraju udovoljavati osobe koje sudjeluju u upravljanju tim zrakoplovima i sustavima utvrđuju se propisom donesenim na temelju ovoga Zakona.",
+   "explanation": "ZZP čl. 93a says the conditions for safe use of unmanned aircraft are set by a bylaw. The 2023 bylaw makes drone flights in URG/ULG/UAG zones conditional on registration 'na način propisan od strane' the air navigation service provider and published only in its aeronautical information products (čl. 16 st. 7), and says the rules for activities in and around airspace structures are 'propisuju se na ASM razini 1' (the Povjerenstvo) and published via aeronautical information products (čl. 4 st. 3), and the standard forms are prescribed by the Povjerenstvo (čl. 10 st. 3). Binding conditions on private drone operators are thus left to a company and a commission and are not published in Narodne novine (Ustav čl. 90 st. 1: publication in NN; st. 2 for bodies with public powers only 'na dostupan način u skladu sa zakonom'). In addition čl. 4 st. 8 makes drone flights near an uncontrolled aerodrome conditional on the consent of that aerodrome's operator, a private-party veto not found in čl. 93a. The preamble cites only čl. 146 (airspace), not čl. 93a / 142 t. 5, for the UAS parts.",
+   "defence": "AIP/NOTAM publication is the internationally standard way to publish airspace rules (ZZP čl. 18 st. 5 itself says the provider publishes areas and flight conditions 'na način uobičajen u zračnom prometu'), and Reg. 2019/947 art. 15 assigns zone definition to the competent authority; the registration is only a technical channel.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
