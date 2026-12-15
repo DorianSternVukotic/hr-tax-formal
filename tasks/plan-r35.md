@@ -1,10 +1,10 @@
 id: plan-r35
 title: plan round 35
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-15T22:19Z
+heartbeat: 2026-12-15T22:19Z
+expires: 2026-12-16T10:19Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ select_lawgroup.py new 60 6; create batch tasks
 
 ## Log
 - 2026-12-15T22:19Z dorian/claude-code: created
+- 2026-12-15T22:19Z dorian/claude-code: claimed
