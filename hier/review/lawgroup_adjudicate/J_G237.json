@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G237-00",
+  "bylaw": "2014/101/1979",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/101/1979",
+   "title": "Pravilnik o postupku naknade štete članovima obveznog mirovinskog fonda i/ili obveznom mirovinskom fondu",
+   "id": "2014/101/1979#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 st. 2 t. 1 (since 2026-12-17 the figure is 5 %, 2026/142/1793)",
+   "bylaw_quote": "kršenje ograničenja ulaganja iznosi više od 10% od ukupno dozvoljenog ulaganja u smislu članka 135. stavka 4. Zakona",
+   "law_provision": "ZOMF čl. 135 st. 4 (2014/19/361)",
+   "law_quote": "Mirovinsko društvo dužno je mirovinskom fondu nadoknaditi tako nastalu štetu.",
+   "explanation": "Čl. 135 st. 4 ZOMF obliges the pension company to make good, without any threshold, the damage caused by a transaction that exceeded the investment limits. Čl. 61 st. 5 t. 1 lets Hanfa set a minimum size only for the wrong unit-value calculation and a simplified procedure / bagatelle limits where the measures would be disproportionately costly; it does not authorise a percentage-of-limit threshold below which the damage-compensation procedure (plan, notice, payment, audit; čl. 11-15) is not run at all. A breach of up to 10 % of the permitted investment therefore carries no compensation duty under the bylaw although the law imposes one. Searched the whole ZOMF (all 2014-2023 amending acts) for naknad*/šteta/ograničenja ulaganja; the only bases are čl. 61 st. 3-5 and čl. 135 st. 4. The amendment 2026/142/1793 (published 2026-12-09, in force 2026-12-17, i.e. two days after today) lowers the figure to 5 % and replaces t. 2 with a 'loss or damage' condition, so a threshold remains.",
+   "defence": "The bylaw only defines when the formal plan procedure applies; čl. 14 st. 1-2 (and čl. 135 st. 4 directly) still require the company to restore compliance and the law's own damages claim is untouched. Čl. 61 st. 5 t. 2 'bagatelne granice' could be read to cover small breaches.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G237-01",
+  "bylaw": "2014/101/1979",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/101/1979",
+   "title": "Pravilnik o postupku naknade štete članovima obveznog mirovinskog fonda i/ili obveznom mirovinskom fondu",
+   "id": "2014/101/1979#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 1 t. 2 and čl. 11 st. 2 t. 2 (both replaced from 2026-12-17 by 2026/142/1793)",
+   "bylaw_quote": "od nastupa navedene pogreške izračuna vrijednosti obračunske jedinice nije proteklo više od godinu dana",
+   "law_provision": "ZOMF čl. 61 st. 5 t. 1 (2014/19/361)",
+   "law_quote": "pojedinosti postupka naknade štete, minimalnu visinu pogrešnog izračuna vrijednosti obračunske jedinice, nakon koje se provodi postupak naknade štete",
+   "explanation": "The bylaw makes the whole compensation procedure available only if no more than one year has passed since the error (čl. 4 st. 1 t. 2; same rule for investment-limit breaches in čl. 11 st. 2 t. 2: 'nije proteklo više od 1 (jedne) godine'), except where the auditor finds it. A time bar that extinguishes members' compensation is neither a 'minimalna visina' nor a 'pojedinost postupka' nor a bagatelle limit under čl. 61 st. 5, and čl. 61 st. 2 and čl. 135 st. 4 ZOMF contain no such limit (limitation is for ZOO). Ustav čl. 16 and 90 require limits of rights to rest on a law. Note: both clauses are in force today (2026-12-15) but 2026/142/1793 deletes the one-year condition from čl. 4 st. 1 and rewrites čl. 11 st. 2 t. 2 from 2026-12-17, so the defect is about to disappear; reported because the task asks for the position today.",
+   "defence": "'Pojedinosti postupka' is broad and a cut-off for the procedure (not for the civil claim under ZOO) is a procedural detail; the auditor exception (čl. 16 st. 4) keeps the duty alive when the audit finds the error.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G237-02",
+  "bylaw": "2014/101/1979",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/101/1979",
+   "title": "Pravilnik o postupku naknade štete članovima obveznog mirovinskog fonda i/ili obveznom mirovinskom fondu",
+   "id": "2014/101/1979#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 17 st. 2",
+   "bylaw_quote": "nije potrebno provoditi reviziju provedenih postupaka naknade štete u okviru revizije godišnjih izvještaja mirovinskog fonda",
+   "law_provision": "ZOMF čl. 61 st. 4 (2014/19/361)",
+   "law_quote": "Postupci naknade štete iz stavka 3. ovoga članka moraju biti revidirani od strane revizora u okviru revizije godišnjih izvještaja mirovinskog fonda.",
+   "explanation": "Čl. 61 st. 4 says compensation procedures 'moraju biti revidirani' without exception. Čl. 17 st. 2 of the bylaw exempts small cases (under 15,000 EUR total and 350 EUR per member after the 2022 conversion) from audit altogether. Čl. 61 st. 5 t. 6 lets Hanfa regulate 'sadržaj i opseg revizije', and t. 1-2 the simplified procedure, but an exemption from any audit contradicts the mandatory wording.",
+   "defence": "'Opseg revizije' (scope of audit) and 'pojednostavljeni postupak' in čl. 61 st. 5 t. 1 and 6 allow Hanfa to set the scope to nil for trivial amounts; the auditor still audits the fund's annual report.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G237-09",
+  "bylaw": "2024/105/1813",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/105/1813",
+   "title": "Pravilnik o troškovima koji se mogu plaćati iz imovine obveznog mirovinskog fonda te načinu i sadržaju izračuna pokazatelja ukupnih troškova obveznog mirovinskog fonda",
+   "id": "2024/105/1813#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 1 t. g) (compare čl. 4 st. 1 t. a))",
+   "bylaw_quote": "ostale troškove i naknade trećih osoba za poduzimanje radnji koje su nužne radi zadovoljavanja zakonskih uvjeta iz ili u vezi s postupkom preuzimanja dioničkih društva",
+   "law_provision": "ZOMF čl. 87 st. 2 and 3 (2023/156/2392 / 2014/19/361)",
+   "law_quote": "mirovinsko društvo može na razini svake godine iz imovine mirovinskog fonda izravno platiti i pokriće do najviše 50 % nužnih troškova vezanih uz stjecanje ili prodaju imovine mirovinskih fondova kod kojih mirovinsko društvo koristi usluge vanjskih suradnika",
+   "explanation": "Čl. 87 st. 2-3 caps costs of external collaborators connected with acquisition or sale of assets at 50 % of those costs (and 0.5 % of contributions). The bylaw's čl. 4 st. 1 t. a) itself counts costs of lawyers, advisers and auditors in a takeover procedure ('postupak preuzimanja dioničkog društva') as such capped costs, yet čl. 3 st. 1 t. g) lets the company pay all 'naknade trećih osoba' needed for a takeover, with the example 'revizija elaborata o procjeni fer vrijednosti', out of fund assets under čl. 3 without the cap. The two articles contradict each other and čl. 3 permits payment of capped external-collaborator costs in full from members' assets beyond what čl. 87 st. 2 allows. Checked čl. 87 st. 1 t. 3 (acquisition costs 'isključivo' payable) and st. 5 (duties towards external collaborators); the bylaw nowhere says čl. 3 costs count towards the cap.",
+   "defence": "Čl. 87 st. 1 t. 3 allows costs 'vezane uz stjecanje' without cap; the cap in st. 2 applies only to 'nužni troškovi' of external collaborators, and čl. 3 st. 1 t. g) may be read as covering only non-advisory fees of third parties (registries, notaries).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G237-12",
+  "bylaw": "2024/141/2315",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/141/2315",
+   "title": "Pravilnik o izvještavanju o održivosti za mirovinska društva i obvezne mirovinske fondove",
+   "id": "2024/141/2315#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 61 st. 1 and 3 (with čl. 5 st. 3, čl. 13 st. 1, čl. 17 st. 1, čl. 46, čl. 54)",
+   "bylaw_quote": "Iz tehničkih razloga, standardni obrasci iz stavka 1. ovoga ne objavljuju se u »Narodnim novinama«.",
+   "law_provision": "Zakon o Hrvatskoj agenciji za nadzor financijskih usluga, čl. 8 st. 3 (2005/140/2639)",
+   "law_quote": "Opći akti Agencije prije stupanja na snagu objavljuju se u »Narodnim novinama«.",
+   "explanation": "The five standard forms (PAI statement, statute annex for E/S products, statute annex for sustainable-investment products, two annual-report annexes) are made mandatory by čl. 5 st. 3, 13 st. 1, 17 st. 1, 46 and 54 ('dužno ... prikazati na standardnom obrascu'), and carry the actual disclosure content (tables and sections), but are published by Hanfa on its website only, and čl. 61 st. 3 says expressly that they are not published in NN. Čl. 8 st. 3 ZHANFA requires general acts of the Agency to be published in NN before entry into force (the 2012 amendment 2012/12/333 changed only the second sentence, on individual acts - the SHAKY list entry for čl. 8 does not affect the first sentence); Ustav čl. 90 st. 2 requires publication 'u skladu sa zakonom'. A binding form not in NN conflicts with that law, and non-publication of the čl. 56b-56i information is a misdemeanour under the ZOMF penal chapter (t. 34-39). Čl. 56b st. 5-6, 56f st. 5, 56g st. 8, 56h st. 3 and 56i st. 3 delegate to a 'pravilnik', not to forms.",
+   "defence": "The forms only 'razrađuju i konkretiziraju prikaz informacija' (čl. 61 st. 2) while the substance is in the pravilnik; Ustav čl. 90 st. 2 accepts publication 'na dostupan način'; they are templates like the EU RTS annexes.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G237-13",
+  "bylaw": "2024/141/2315",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/141/2315",
+   "title": "Pravilnik o izvještavanju o održivosti za mirovinska društva i obvezne mirovinske fondove",
+   "id": "2024/141/2315#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "dužno je do 30. lipnja svake godine na svojim internetskim stranicama",
+   "law_provision": "ZOMF čl. 56b st. 5 (2023/156/2392)",
+   "law_quote": "Agencija će pravilnikom propisati sadržaj, metodologije i prikaz informacija iz stavaka 2. do 4. ovoga članka",
+   "explanation": "Čl. 56b st. 1 requires 'redovito ažurirati' the information, and st. 5-6 delegate only 'sadržaj, metodologije i prikaz'. The bylaw adds an annual hard deadline (30 June), with a reference period of the preceding calendar year (st. 2), which is a duty with a time limit not named in the delegation or anywhere in čl. 56a-56k. Searched the section for 'rok', '30. lipnja', 'svake godine': nothing. Non-publication contrary to čl. 56b st. 1 is a misdemeanour (ZOMF penal chapter, t. 34), so a bylaw deadline turns into a sanction trigger.",
+   "defence": "A deadline is part of 'prikaz'/'način' of regular publication and mirrors the SFDR RTS annual statement date; čl. 56b st. 1 'redovito' would be meaningless without one.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G237-17",
+  "bylaw": "2024/152/2527",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2527",
+   "title": "Pravilnik o minimalnom sadržaju obavijesti o informativnom izračunu mirovine",
+   "id": "2024/152/2527#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2",
+   "bylaw_quote": "REGOS je dužan obavijest o informativnom izračunu mirovine, najkasnije 5 dana prije njegova korištenja ili bilo kakve naknadne izmjene, dostaviti Hanfi.",
+   "law_provision": "ZOMF čl. 104 st. 21 and st. 14 (2014/19/361)",
+   "law_quote": "Agencija će pravilnikom urediti minimalni sadržaj obavijesti o informativnom izračunu mirovine iz stavka 6. ovoga članka.",
+   "explanation": "The delegation (čl. 104 st. 21) is limited to the 'minimalni sadržaj' of REGOS's notice. Čl. 6 adds two duties of timing and procedure: REGOS must prepare the notice within nine months of entry into force (st. 1, after 1301; this one-off deadline has lapsed in 2025) and submit it to Hanfa 5 days before use or any change (st. 2, continuing). The law provides an analogous submission to Hanfa only for the different form under st. 9/13 prepared jointly and delivered by the pension companies, 15 days before use (st. 14-15); for REGOS's notice under st. 6 it provides none. Searched čl. 104 and čl. 1, 193-195 ZOMF for a REGOS duty to file with Hanfa: none. Pre-clearance duty and fixed period on REGOS exceed 'minimalni sadržaj'.",
+   "defence": "Hanfa supervises REGOS (čl. 1 ZOMF) and a notice filed to check minimum content is a means of supervising the pravilnik; čl. 15 st. 1 t. 7 ZHANFA allows 'postupke' for supervision.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G237-18",
+  "bylaw": "2024/152/2527",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/152/2527",
+   "title": "Pravilnik o minimalnom sadržaju obavijesti o informativnom izračunu mirovine",
+   "id": "2024/152/2527#2",
+   "category": "contra_legem",
+   "bylaw_provision": "Prilog 1 and 2, odjeljak III. t. 1 alineja 2 (as replaced by 2025/95/1301 čl. 2 and 3)",
+   "bylaw_quote": "cjelokupni iznos mirovine obvezno se usklađuje dva puta godišnje prema stopi promjene prosječnog indeksa potrošačkih cijena i prosječne bruto plaće svih zaposlenih u Republici Hrvatskoj, prema važećim propisima za usklađivanje mirovina iz I. stupa.",
+   "law_provision": "Zakon o mirovinskim osiguravajućim društvima, čl. 116 st. 1 (2026/13/118 čl. 8)",
+   "law_quote": "Društvo mora potencijalnom korisniku mirovine ponuditi mogućnost isplate mirovine tako da se visina mirovine usklađuje prema stopi promjene indeksa potrošačkih cijena u Republici Hrvatskoj koji se utvrđuje prema podacima Državnog zavoda za statistiku, najmanje dva puta godišnje za prethodno polugodi",
+   "explanation": "The mandatory notice text tells the member that 'the whole pension' is indexed to consumer prices and average gross wage under the first-pillar rules (ZOMO čl. 91 uses a 15/85 CPI-wage mix). For the second-pillar part paid by a pension insurer, ZMOD čl. 116 st. 1 (in this wording since 2023/156/2394, kept by 2026/13/118) provides indexation by consumer prices only, twice a year for the previous half-year, and the optional non-indexed variant in st. 2. The notice (obligatory content under čl. 3 and 104 st. 10 t. 3 ZOMF: 'ne smije članove dovoditi u zabludu') therefore misdescribes the legal indexation of the pension the member would actually buy. Only the text of the replacement alinea is available to me (the Prilog tables are not in the NN HTML), so the wider context of the Prilog is unverified.",
+   "defence": "'Cjelokupni iznos mirovine' may refer to the combined I+II pillar pension shown in the table, whose I-pillar part follows ZOMO rules, and 'prema važećim propisima' points to the laws in force.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
