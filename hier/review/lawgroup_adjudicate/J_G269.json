@@ -1,0 +1,242 @@
+[
+ {
+  "key": "G269-00",
+  "bylaw": "2023/64/1056",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/64/1056",
+   "title": "Pravilnik o parametrima zdravstvene ispravnosti materijala i predmeta koji dolaze u dodir s vodom namijenjenom za ljudsku potrošnju",
+   "id": "2023/64/1056#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1. podst. 3.-4., čl. 5. st. 3.-5., čl. 7.",
+   "bylaw_quote": "Uz materijale i predmete koji dolaze u dodir s vodom namijenjenom za ljudsku potrošnju mora biti priložena Izjava o sukladnosti proizvoda u kojoj se navodi da isti udovoljavaju odredbama ovoga Pravilnika.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 9. st. 1. podst. 2. i st. 3.; čl. 37. st. 1. (NN 2023/30/509)",
+   "law_quote": "Detaljniji higijenski zahtjevi za stavljanje na tržište predmeta i materijala koji dolaze u dodir s vodom namijenjenom za ljudsku potrošnju koji se ugrađuju u građevinu propisuju se i pravilnikom iz stavka 1. podstavka 2. ovoga članka.",
+   "explanation": "The delegation (čl. 9. st. 1. podst. 2.) is for 'parametre zdravstvene ispravnosti' of materials and objects, and st. 3 for 'detaljniji higijenski zahtjevi'. The bylaw adds new paperwork and conduct duties: a mandatory Izjava o sukladnosti with an attached Ispitni izvještaj for every material (čl. 5), duties of buyers/installers to demand them before procurement (čl. 4. st. 4.), labelling (čl. 6.) and a traceability system for installers, priority objects and suppliers (čl. 7.). Čl. 37. st. 1. of the Law lists the duties of manufacturers/importers/distributors and contains none of these; I searched the whole Law for izjav-, sljediv-, označ- and found no basis (the Law's only 'označiti' concerns official samples). The preamble names no law on predmeti opće uporabe either. Duties imposed on installers and 'svi ostali subjekti' (čl. 4. st. 1. podst. 3.-4.) have the weakest link to 'parametri zdravstvene ispravnosti'.",
+   "defence": "Čl. 9. st. 3. covers detailed hygiene requirements for placing on the market, čl. 37. st. 4. allows only conforming products on the market, the Directive (EU) 2020/2184 art. on materials (not checked here) expects a conformity procedure, and Zakon o predmetima opće uporabe (NN 39/13, 2022/53/683) may supply declaration/labelling duties; the bylaw refers to it for labelling.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-04",
+  "bylaw": "2023/64/1057",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/64/1057",
+   "title": "Pravilnik o parametrima sukladnosti, metodama analiza i monitorinzima vode namijenjene za ljudsku potrošnju",
+   "id": "2023/64/1057#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 5.",
+   "bylaw_quote": "Pravne i fizičke osobe u čijem objektu se nalaze točke uzorkovanja za provjeru parametara sukladnosti vode namijenjene za ljudsku potrošnju u državnom monitoringu vode namijenjene za ljudsku potrošnju u obvezi su omogućiti uzorkovanje.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 62. st. 1.",
+   "law_quote": "Pravna ili fizička osoba obvezna je nadležnom tijelu odnosno ovlaštenom inspektoru Državnog inspektorata omogućiti uzimanje potrebne količine uzoraka vode u svrhu provođenja službenih kontrola.",
+   "explanation": "The Law obliges persons to allow sampling only for 'službene kontrole' by the inspector (čl. 62. st. 1., čl. 64. st. 14.). Državni monitoring (čl. 41.-42.) is carried out by public-health institutes and laboratories under the HZJZ plan and is not an official control. The bylaw nonetheless obliges every owner or user of premises that hold a sampling point (private persons, businesses) to admit the sampling. This is a duty that burdens property and the home (Ustav čl. 16., 34., 48.) set by a ministerial bylaw. I searched the Law for 'omogući' and for the monitoring articles (čl. 41.-45., 21.) and found no basis; čl. 61. st. 4. only makes monitoring results equal to official sampling in inspection.",
+   "defence": "Čl. 9. st. 1. podst. 1. authorises the 'monitoring' and 'mjesta uzorkovanja'; the duty is an instrumental detail without which state monitoring cannot function, and there is no sanction attached in the Law (čl. 71.-78.).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-05",
+  "bylaw": "2023/64/1057",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/64/1057",
+   "title": "Pravilnik o parametrima sukladnosti, metodama analiza i monitorinzima vode namijenjene za ljudsku potrošnju",
+   "id": "2023/64/1057#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 15. st. 2.",
+   "bylaw_quote": "Procjenu utjecaja radioaktivnih tvari na zdravlje, na temelju procijenjene očekivane efektivne doze iz stavka 1. ovoga članka donosi Ministarstvo zdravstva (u daljnjem tekstu: Ministarstvo).",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 12.",
+   "law_quote": "te predlaganje mjera koje se moraju poduzeti obavlja tijelo državne uprave nadležno za poslove radiološke sigurnosti",
+   "explanation": "Čl. 12. of the Law gives the risk assessment of a radioactive-substance exceedance, and the proposal of measures, to the state body competent for radiological safety (also čl. 53. st. 9.). Čl. 15. of the bylaw has the Ministry of Health 'donosi' the assessment of the health impact of radioactive substances, on the basis of a dose estimate made by the authorised technical service 'in cooperation with' that body. That moves the assessment, in substance, to a different competent body than the Law names.",
+   "defence": "The Law (čl. 12.) is about 'procjena rizika' and proposing measures; the bylaw's Ministry decision is the formal adoption of the health-impact assessment based on the dose estimate, which the radiological body co-produces, and the Ministry is the body for the policy (čl. 8. st. 2.).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-06",
+  "bylaw": "2023/64/1057",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/64/1057",
+   "title": "Pravilnik o parametrima sukladnosti, metodama analiza i monitorinzima vode namijenjene za ljudsku potrošnju",
+   "id": "2023/64/1057#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 17. st. 11.",
+   "bylaw_quote": "investitor je dužan osigurati provedbu mjere dodatnog ispiranja te po potrebi, mjere dezinfekcije putem ovlaštene pravne osobe po posebnom propisu.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 9. st. 2.; čl. 22. st. 5.",
+   "law_quote": "Vrste i opseg analiza te broj potrebnih uzoraka vode u svrhu ispitivanja zdravstvene ispravnosti vode namijenjene za ljudsku potrošnju u građevinama prije izdavanja uporabne dozvole propisuju se pravilnikom iz stavka 1. podstavka 1. ovoga članka.",
+   "explanation": "Čl. 9. st. 2. of the Law delegates only the 'vrste i opseg analiza te broj potrebnih uzoraka' for pre-occupancy testing, and čl. 22. st. 5. obliges the investor only to 'osigurati ispitivanje'. The bylaw adds a substantive duty of the investor to carry out flushing and, where needed, disinfection through an authorised legal person after a microbiological exceedance. Corrective duties after a test are a different subject from the type and number of analyses, and the Law's corrective regime (čl. 53.) binds suppliers, not investors. I found no other basis in the Law (search for 'investitor', 'ispiranj').",
+   "defence": "Remedying a failed pre-occupancy test is the natural consequence of the test regime in čl. 22., and the investor already bears responsibility for the building; flushing is a minimal measure.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-12",
+  "bylaw": "2023/88/1382",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/88/1382",
+   "title": "Pravilnik o sanitarno-tehničkim i higijenskim te drugim uvjetima koje moraju ispunjavati građevine za vodoopskrbu i poslovanje u njima",
+   "id": "2023/88/1382#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula",
+   "bylaw_quote": "članka 38. stavka 3. Zakona o sustavu državne uprave (»Narodne novine«, broj 66/19) ministar zdravstva, uz prethodnu suglasnost ministra prostornoga uređenja, graditeljstva i državne imovine, donosi",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38. st. 3. (NN 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "The preamble itself cites ZSDU čl. 38. st. 3., the rule that an implementing regulation that takes over or ensures the implementation of binding EU acts requires the prior consent of the minister for European affairs. The sister rulebooks 2023/64/1056 and 2023/64/1057 cite the same provision and were issued with the consent of the Minister of Foreign and European Affairs; 2023/88/1382 names only the consent of the Minister of Spatial Planning (which čl. 9. st. 4. of the Law and ZSDU čl. 38. st. 2. require). Either the bylaw was adopted without the consent its own legal basis requires, or the citation of čl. 38. st. 3. is wrong (probably intended st. 2.). The consent is also not shown in NN, and I could not check the ministry's file. The bylaw does touch EU law (Uredba (EZ) 852/2004 in čl. 4. st. 2.; sampling for the water directive).",
+   "defence": "The preamble citation may be a slip for st. 2, and the bylaw may not 'preuzima' any EU act (no 'instrument usklađivanja' article), so no consent from European affairs was needed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-13",
+  "bylaw": "2023/88/1382",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/88/1382",
+   "title": "Pravilnik o sanitarno-tehničkim i higijenskim te drugim uvjetima koje moraju ispunjavati građevine za vodoopskrbu i poslovanje u njima",
+   "id": "2023/88/1382#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 13. st. 2.",
+   "bylaw_quote": "Planove uzrokovanja i provedbu plana operativnog monitoringa iz članaka 7. do 10. ovoga Pravilnika isporučitelji vode su obvezni uskladiti s odredbama ovog Pravilnika u roku od 3 mjeseci od dana stupanja na snagu ovoga Pravilnika.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 81. st. 2.-3.",
+   "law_quote": "moraju uskladiti svoje poslovanje s odredbama članka 25. ovoga Zakona i podnijeti zahtjev za izdavanje rješenja iz članka 26. stavka 4. ovoga Zakona do 12. siječnja 2029.",
+   "explanation": "Čl. 81. of the Law gives suppliers deadlines (1 January 2025 for large, 12 January 2029 for smaller ones) to align with čl. 25. (Plan sigurnosti vode), and until then they keep the HACCP system under the old rulebook (st. 3). Čl. 13. st. 2. of the bylaw requires all suppliers to align their sampling plans and operational monitoring with čl. 7.-10. within three months of entry into force, and čl. 10. of the bylaw is the Plan sigurnosti vode itself. For the smaller suppliers this shortens the Law's transitional deadline by more than five years; čl. 14. of the bylaw, which keeps the old čl. 6. until 12 January 2029, contradicts čl. 13. st. 2. A bylaw cannot bring forward a duty the Law has deferred.",
+   "defence": "Operational monitoring and the annual sampling plan under čl. 47. and čl. 25. st. 6. are already duties of the Law from entry into force (čl. 81. st. 5. even assumes operational monitoring); čl. 13. st. 2. only sets time for filing the plans and does not touch the Plan sigurnosti vode deadlines.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-14",
+  "bylaw": "2023/88/1382",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/88/1382",
+   "title": "Pravilnik o sanitarno-tehničkim i higijenskim te drugim uvjetima koje moraju ispunjavati građevine za vodoopskrbu i poslovanje u njima",
+   "id": "2023/88/1382#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 8.",
+   "bylaw_quote": "Učestalost i broj uzoraka iz stavka 7. ovoga članka može se smanjiti sukladno procjeni rizika nakon prve godine provedbe praćenja somatskih kolifaga uz prethodnu suglasnost Stručnog povjerenstva za vodu namijenjenu za ljudsku potrošnju iz članka 10. Zakona.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 10. st. 1. i čl. 11. st. 1. podst. 5.",
+   "law_quote": "kao stručno i savjetodavno tijelo koje predlaže mjere te daje preporuke i upute u cilju osiguravanja zdravstvene ispravnosti vode namijenjene za ljudsku potrošnju u Republici Hrvatskoj.",
+   "explanation": "The Stručno povjerenstvo of čl. 10. is, by the Law, an expert and advisory body whose powers are listed in čl. 11. (it proposes frequency changes, čl. 11. st. 1. podst. 5.). The bylaw makes its 'prethodna suglasnost' a condition for a supplier reducing a statutory monitoring frequency. That gives an advisory body a binding approval power over suppliers (and subjects them to a procedure with no deadline, form or remedy) which the Law does not provide; čl. 47. st. 6. of the Law sets somatic coliphage monitoring 'sukladno učestalosti ... utvrđeno pravilnikom' without such a consent.",
+   "defence": "Čl. 11. st. 1. podst. 5. lets the commission propose frequency changes, so asking for its consent is a procedural detail of the 'pravilnik' about 'dinamika'; the supplier is only favoured.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-17",
+  "bylaw": "2024/43/749",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/43/749",
+   "title": "Pravilnik o kontroli parametara kućne vodoopskrbne mreže potrošača i drugih sustava od javnozdravstvenog značaja te planu i programu edukacije svih dionika",
+   "id": "2024/43/749#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 2. i čl. 26.",
+   "bylaw_quote": "obvezni su do 31. prosinca 2025. godine u svojim objektima osigurati da sustav PTV ima povrat nepotrošene tople vode namijenjene za ljudsku potrošnju u spremnik tople vode namijenjene za ljudsku potrošnju.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 22. st. 4. i čl. 9. st. 1. podst. 4.",
+   "law_quote": "Prilikom projektiranja, izgradnje ili rekonstrukcije prioritetnih objekata mora biti osigurano da je na sustavu kućne vodoopskrbne mreže moguće provesti postupak pasterizacije sustava tople vode.",
+   "explanation": "The Law's only structural requirement for the house network is čl. 22. st. 4.: on design, construction or reconstruction of priority objects it must be possible to pasteurise the hot-water system. The delegation in čl. 9. st. 1. podst. 4. is for 'kontrolu parametara' and the 'plan i program edukacije'. The bylaw imposes on all existing priority objects, on non-priority accommodation for 20 or more persons (čl. 3. st. 1. podst. 2.) and on passenger vessels (podst. 9.) a mandatory technical retrofit, a hot-water return line, by 31 December 2025 (a deadline now passed). That is a construction duty with major costs on owners and a restriction of property, with no basis in the Law; čl. 82. of the Law sets the transitional duties of priority objects and none concerns recirculation. I searched the Law for 'povrat', 'recirkul', 'PTV' and found none.",
+   "defence": "The duty is a preventive 'kontrola' measure against Legionella needed to ensure the monitoring is meaningful, čl. 29. st. 3. t. 4. lets the pravilnik set preventive measures, and the Law's čl. 29. st. 4. ties owners to hot-water risk control.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-18",
+  "bylaw": "2024/43/749",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/43/749",
+   "title": "Pravilnik o kontroli parametara kućne vodoopskrbne mreže potrošača i drugih sustava od javnozdravstvenog značaja te planu i programu edukacije svih dionika",
+   "id": "2024/43/749#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 1.-3.",
+   "bylaw_quote": "Subjekti iz članka 29. stavka 1. i članka 31. stavka 1. Zakona kontinuirano provode preventivne mjere te utvrđuju dinamiku njihove provedbe u cilju prevencije pojave bakterija roda Legionella.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 29. st. 3. t. 4.",
+   "law_quote": "utvrđivanja svih preventivnih kontrolnih mjera uz navod dinamike njihova praćenja, a koje obvezno uključuju praćenja temperature u sustavima hladne i tople vode u svakom objektu",
+   "explanation": "Under čl. 29. st. 3. t. 4. of the Law the owner identifies the preventive control measures and their frequency in his own risk assessment; the Law refers to the pravilnik only for the assessment of contamination and corrective measures (čl. 29. st. 3. t. 5., 6.; čl. 46. st. 4.). Čl. 7. of the bylaw prescribes binding preventive measures (weekly flushing, 50 degrees C hot-water minimum, annual boiler cleaning and disinfection, seasonal disinfection) for all owners of priority objects and for accommodation for 20 or more persons, including those not subject to a risk assessment (čl. 31.). The delegation is for 'kontrolu parametara'; setting a detailed duty to operate and maintain installations goes beyond it. Čl. 78. of the Law fines failure to carry out the preventive measures of the risk assessment, so the bylaw's list becomes the content of a sanctioned duty.",
+   "defence": "Čl. 9. st. 1. podst. 4. plus čl. 29. st. 3. t. 5. and 6. and čl. 1. st. 4. of the bylaw ('preventivne i korektivne mjere') show the Law expects the pravilnik to define the measures; the measures follow Legionella practice and the Directive.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-19",
+  "bylaw": "2024/43/749",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/43/749",
+   "title": "Pravilnik o kontroli parametara kućne vodoopskrbne mreže potrošača i drugih sustava od javnozdravstvenog značaja te planu i programu edukacije svih dionika",
+   "id": "2024/43/749#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 5.",
+   "bylaw_quote": "Ako se provodi hiperkloriranje sustava isto se provodi putem ovlaštene pravne osobe pod nadzorom nadležnog zavoda za javno zdravstvo jedinica područne (regionalne) samouprave odnosno Grada Zagreba i/ili Hrvatskoga zavoda za javno zdravstvo.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 29. st. 5.-6.",
+   "law_quote": "iz stavka 3. podstavka 5. točaka b), c) i d) ovoga članka, snose subjekti iz stavka 1. ovoga članka.",
+   "explanation": "The Law makes owners pay the costs of ZZJZ/HZJZ 'izvidi' only in the cases of čl. 29. st. 3. t. 5. b)-d), with the amount set by the minister's decision (st. 6.). The bylaw makes any hyperchlorination (a method it lists in čl. 8. st. 3. among normal corrective measures) subject to execution through an 'authorised legal person' and 'supervision' of the institute, with no rule on who authorises, who pays and what the supervision costs. That restricts who may perform a service (Ustav čl. 49.) and creates a de facto cost for the owner without a legal basis.",
+   "defence": "Hyperchlorination is a hazardous measure, so a requirement of competence and supervision is a reasonable condition within 'korektivne mjere'; 'ovlaštena' may refer to biocide/occupational rules ('po posebnom propisu').",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-20",
+  "bylaw": "2024/43/749",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/43/749",
+   "title": "Pravilnik o kontroli parametara kućne vodoopskrbne mreže potrošača i drugih sustava od javnozdravstvenog značaja te planu i programu edukacije svih dionika",
+   "id": "2024/43/749#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20. i čl. 23. st. 2.",
+   "bylaw_quote": "datum, mjesto i država rođenja",
+   "law_provision": "Ustav RH, čl. 37. st. 1.",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "Čl. 20. of the bylaw obliges the HZJZ to keep a record of every examinee with date, place and country of birth, OIB or passport number, qualifications and employer, and čl. 23. st. 2. requires the HZJZ to inform the employer when a person fails the third attempt. The Law (čl. 30., 86.) provides for the education, the exam certificate and its 5-year renewal, but says nothing about processing of the examinees' personal data or notifying employers; čl. 30. st. 11. delegates only the 'plan i program edukacija'. Personal-data processing and disclosure to a third party (employer) set by a ministerial bylaw do not meet Ustav čl. 37. ('uvjete određene zakonom'). The extent (place and country of birth) goes beyond what the certificate needs.",
+   "defence": "GDPR art. 6. st. 1. t. (c)/(e) with the public task of HZJZ in čl. 30. of the Law is sufficient basis, a national bylaw may specify the data, and the Law itself obliges the examinee to prove knowledge to the employer; the employer is the person who sent the worker (čl. 24. st. 1.).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G269-21",
+  "bylaw": "2024/43/749",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/43/749",
+   "title": "Pravilnik o kontroli parametara kućne vodoopskrbne mreže potrošača i drugih sustava od javnozdravstvenog značaja te planu i programu edukacije svih dionika",
+   "id": "2024/43/749#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22. st. 2.",
+   "bylaw_quote": "Kod ponovne provjere znanja iz stavka 1. ovoga članka troškove ispita snosi sam polaznik tečaja.",
+   "law_provision": "Zakon o vodi za ljudsku potrošnju, čl. 30. st. 10.",
+   "law_quote": "Odluku o visini naknade za postupak provedbe edukacija iz stavaka 4. i 7. ovoga članka donosi ministar.",
+   "explanation": "Čl. 30. st. 10. of the Law gives the minister, by decision, the power to set the fee for the education procedure. The bylaw itself creates a charge: the examinee bears the 'troškove ispita' of every repeat test (up to two repeats, čl. 23. st. 1.) in an amount set by nobody in the bylaw. A fee for a procedure the Law requires every plumber to complete (čl. 86. st. 3.) has to rest on the Law or on the minister's decision, not on an allocation clause in the pravilnik.",
+   "defence": "The clause only allocates costs; the amount stays with the minister's decision under čl. 30. st. 10., so it supplements and does not conflict with the Law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
