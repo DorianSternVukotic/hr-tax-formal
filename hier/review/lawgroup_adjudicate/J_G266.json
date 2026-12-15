@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G266-00",
+  "bylaw": "2024/13/245",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/13/245",
+   "title": "Pravilnik o crnoj i bijeloj listi stranih vrsta",
+   "id": "2024/13/245#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 6",
+   "bylaw_quote": "Fizička i pravna osoba koja stavlja na tržište jedinke strane vrste navedene u Prilogu II ovoga Pravilnika mora na vidljivom mjestu istaknuti obavijest sljedećeg sadržaja:",
+   "law_provision": "Zakon o sprječavanju unošenja i širenja stranih te invazivnih stranih vrsta i upravljanju njima, čl. 9 st. 6 (NN 15/2018)",
+   "law_quote": "Crnu listu, bijelu listu te popis invazivnih stranih vrsta koje zahtijevaju pojačanu regionalnu suradnju, kriterije za uvrštavanje strane vrste na ove popise, provođenje revizije i ažuriranja popisa te druga pravila postupanja proizašla iz Uredbe (EU) br. 1143/2014",
+   "explanation": "Art. 9(6) authorises the minister to prescribe the lists, the listing criteria, revision and updating, and other rules of conduct 'proizašla iz' Reg. 1143/2014 and its implementing acts. Art. 6(6) of the Pravilnik instead imposes a new duty on every person who sells specimens of a white-list species: to display a notice of prescribed wording at a visible place. Nothing in the Zakon (I searched all articles for obavijest/istaknuti/označ and the sanction articles 43-47) provides for such a notice, and the duty does not follow from Reg. 1143/2014 as far as the Zakon cites it; it is a duty on traders (Ustav čl. 16, 49) set by a bylaw. Art. 6(6) is also not covered by any prekršaj provision of the Zakon, so it is an unsanctioned but binding duty.",
+   "defence": "'Druga pravila postupanja' is open-ended and the notice serves the aim of Art. 9(1) (preventing introduction into nature) and of public awareness under Reg. 1143/2014; the minister could say the rule is a rule of conduct attached to the white list.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G266-01",
+  "bylaw": "2024/13/245",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/13/245",
+   "title": "Pravilnik o crnoj i bijeloj listi stranih vrsta",
+   "id": "2024/13/245#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 i čl. 4, 6 (cijeli Pravilnik)",
+   "bylaw_quote": "Ovim Pravilnikom utvrđuje se crna lista, bijela lista, kriteriji za uvrštavanje strane vrste na ove popise, provođenje revizije i ažuriranja popisa.",
+   "law_provision": "Zakon o sprječavanju unošenja i širenja stranih te invazivnih stranih vrsta i upravljanju njima, čl. 9 st. 6 (NN 15/2018)",
+   "law_quote": "Crnu listu, bijelu listu te popis invazivnih stranih vrsta koje zahtijevaju pojačanu regionalnu suradnju",
+   "explanation": "Art. 9(6) names three lists the minister 'propisuje pravilnikom': the black list, the white list and the list of invasive alien species requiring enhanced regional cooperation, together with criteria and revision rules for these lists. The Pravilnik regulates only the first two (no occurrence of 'regionaln' in the whole act including Prilozi I and II). Art. 50(2) of the Zakon set a one-year deadline for this pravilnik. I checked the amending act 2019/14/275 (it does not touch art. 9) and searched nn_index for another pravilnik on the point (none by title).",
+   "defence": "The regional-cooperation list may be empty or not yet needed (it derives from Art. 11 of Reg. 1143/2014, which applies to Member States jointly), and silence can be read as 'no species designated'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G266-04",
+  "bylaw": "2024/102/1777",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/102/1777",
+   "title": "Uredba o procjeni ekološkog rizika i rizika invazivnosti stranih vrsta",
+   "id": "2024/102/1777#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 točke 1-2",
+   "bylaw_quote": "Prijedlog za pokretanje izrade procjene rizika invazivnosti strane vrste sukladno članku 20. Zakona podnosi se Ministarstvu, a sadrži:",
+   "law_provision": "Zakon o sprječavanju unošenja i širenja stranih te invazivnih stranih vrsta i upravljanju njima, čl. 21 st. 6 (NN 15/2018)",
+   "law_quote": "Kriterije za utvrđivanje ekološkog rizika strane vrste, način izrade te sadržaj, elemente, načela i metodologiju koja se treba primijeniti u procjeni rizika invazivnosti strane vrste, sadržaj zaključka procjene rizika invazivnosti strane vrste te način pribavljanja mišljenja javnosti",
+   "explanation": "Art. 21(6) delegates to the Government the criteria, the way of making and content/methodology of the risk assessment, the content of its conclusion and the manner of obtaining public opinion. It does not delegate the content of the applicant's request under art. 20(1) (the Zakon prescribes request contents itself for the permits in arts. 10, 12, 14, 17 but not for art. 20). Art. 6 of the Uredba nevertheless prescribes mandatory content of that request, including OIB, phone and e-mail of the applicant, i.e. a duty to supply personal data (Ustav čl. 37) set without statutory basis. I searched arts. 20-21 and the whole Zakon for 'prijedlog'/'zahtjev' content rules and found none for art. 20.",
+   "defence": "Art. 6 merely details 'način izrade' (how an assessment is initiated), and identification data of a party are required in any submission under ZUP, so the Uredba adds nothing substantial.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G266-07",
+  "bylaw": "2025/74/965",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2025/74/965",
+   "title": "Naredba o uklanjanju invazivne strane vrste Ailanthus altissima (pajasen)",
+   "id": "2025/74/965#1",
+   "category": "none",
+   "bylaw_provision": "čl. 1",
+   "bylaw_quote": "od stupanja na snagu ove Naredbe do 31. prosinca 2025. godine",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: the removal order runs by its own terms only until 31 December 2025, and today is 2026-12-15. Art. 6 allows an amendment to extend the deadline, but nn_index.jsonl holds no amending act of this Naredba (the only other act with this title is the earlier 2021/89/1633). Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
