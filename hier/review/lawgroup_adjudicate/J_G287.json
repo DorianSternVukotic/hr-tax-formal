@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G287-00",
+  "bylaw": "2003/5/48",
+  "kind": "single",
+  "a": {
+   "bylaw": "2003/5/48",
+   "title": "Pravilnik o općim i posebnim mjerama osiguranja i zaštite proizvodnje, prometa i remonta naoružanja i vojne opreme",
+   "id": "2003/5/48#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 (i čl. 14, čl. 16 st. 3)",
+   "bylaw_quote": "Opće i posebne mjere osiguranja i zaštite proizvodnje, prometa i remonta NVO-a obvezni su organizirati i provoditi proizvođači NVO-a, znanstvenoistraživačke institucije,",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 23 st. 2 (as amended by NN 17/19, čl. 14)",
+   "law_quote": "Opće i posebne mjere koje čine cjelovit sustav osiguranja i zaštite iz stavka 1. ovoga članka propisat će pravilnikom ministar nadležan za poslove obrane, u dijelu koji se odnosi na Oružane snage.",
+   "explanation": "Since NN 17/19 the Minister of Defence may prescribe the general and special security measures only 'u dijelu koji se odnosi na Oružane snage'. The 2003 Pravilnik (issued when the law had no such limit) still prescribes the measures for civilian producers, research institutions, the MUP's repair facilities, the Agency and all other participants in trade, and čl. 16 st. 3 has the defence and interior ministers prescribe how supervision is done. For the civilian and MUP part the Pravilnik now has no authorisation in čl. 23 st. 2; čl. 24 st. 2 of NN 17/19 required existing implementing acts to be aligned within six months and no amendment of this Pravilnik exists in the NN index. Searched: whole law (čl. 23 st. 1 and 3 bind all subjects and give supervision to MORH and MUP, but give no rulemaking power over them), NN index for amendments of the Pravilnik.",
+   "defence": "Čl. 23 st. 1 itself binds producers and others to apply the measures, so the Pravilnik only details a statutory duty; the phrase 'u dijelu koji se odnosi na OS' can be read as limiting the matters the minister may regulate in detail, not the addressees.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-01",
+  "bylaw": "2003/5/48",
+  "kind": "single",
+  "a": {
+   "bylaw": "2003/5/48",
+   "title": "Pravilnik o općim i posebnim mjerama osiguranja i zaštite proizvodnje, prometa i remonta naoružanja i vojne opreme",
+   "id": "2003/5/48#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 7 st. 2",
+   "bylaw_quote": "Odobrenje za prijevoz NVO-a iz stavka 1. ovoga članka izdaje nadležno tijelo uz suglasnost Ministarstva obrane koje prije davanja suglasnosti pribavlja suglasnost Vojne sigurnosne agencije.",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 20 st. 2 (NN 33/02)",
+   "law_quote": "Odobrenje za prijevoz NVO-a preko teritorija Republike Hrvatske izdaje Ministarstvo unutarnjih poslova uz suglasnost Ministarstva obrane.",
+   "explanation": "The law fixes the competent body (MUP) and a single consent (MORH) for the transit approval. The Pravilnik leaves the issuer as an unnamed 'nadležno tijelo' and adds a prior consent of the Vojna sigurnosna agencija, a step the law does not provide for. In addition, that agency ceased to exist when the SOA/VSOA system started (Zakon o sigurnosno-obavještajnom sustavu, NN 79/06, čl. 120 st. 1), so the clause cannot be applied as written. Searched: čl. 20 and the rest of the law for any VSA role (none); the dangerous-goods law is named only for the substance transport.",
+   "defence": "The clause concerns NVO that is a dangerous substance, where the dangerous-goods law may allow additional consents; MORH's internal consultation with a security service is an internal step, not a condition imposed on the applicant.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-02",
+  "bylaw": "2003/5/48",
+  "kind": "single",
+  "a": {
+   "bylaw": "2003/5/48",
+   "title": "Pravilnik o općim i posebnim mjerama osiguranja i zaštite proizvodnje, prometa i remonta naoružanja i vojne opreme",
+   "id": "2003/5/48#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 t. 1-3 u vezi s čl. 3",
+   "bylaw_quote": "Posebne mjere osiguranja i zaštite u smislu ovoga Pravilnika su: 1. sigurnosna provjera zaposlenika, 2. protuobavještajna zaštita, 3. sustav elektronske zaštite koji osim osnovnih funkcija obvezno omogućava audio-vizualni nadzor,",
+   "law_provision": "Zakon o sigurnosnim provjerama (NN 85/08), čl. 2",
+   "law_quote": "Sigurnosna provjera, u smislu ovoga Zakona, je postupak kojim nadležna tijela utvrđuju postojanje sigurnosnih zapreka za fizičke i pravne osobe u slučajevima iz članka 3. ovoga Zakona.",
+   "explanation": "Čl. 3 makes the 'special measures' mandatory for all producers and other private participants, and čl. 9 includes security vetting of employees, counter-intelligence protection and mandatory audio-visual surveillance. Vetting is a procedure of the state bodies only in the cases listed in the Zakon o sigurnosnim provjerama (access to classified data); a ministerial rulebook cannot add a further case that burdens employees and employers, and čl. 23 st. 2 of the defence law only lets the minister list the measures, not create new personal-data processing (Ustav čl. 37) or vetting duties. Audio recording of workers also needs its own legal basis. Searched: the whole defence law (no vetting rule), ZSP čl. 3-8.",
+   "defence": "Čl. 10 and čl. 24 of the law (secret data) and the classified-contract rules of ZSP čl. 8 could make vetting of staff at firms handling NVO secrets lawful, and the Pravilnik may only mean 'where ZSP requires it'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-04",
+  "bylaw": "2003/67/790",
+  "kind": "single",
+  "a": {
+   "bylaw": "2003/67/790",
+   "title": "Pravilnik o posebnim uvjetima za obavljanje poslova razvoja naoružanja i vojne opreme",
+   "id": "2003/67/790#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3",
+   "bylaw_quote": "subjekti su iz članka 8. Zakona o proizvodnji, remontu i prometu naoružanja i vojne opreme, te hrvatske vojne i civilne obrazovne ustanove",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 8 st. 1",
+   "law_quote": "Nositelji razvoja NVO-a, nositelji izrade prototipova ili prototipskih dijelova NVO-a te tehnološkog usvajanja proizvodnje i remonta NVO-a su proizvođači, znanstvenoistraživačke institucije koje imaju odobrenje za istraživanje i/ili razvoj prema ovom Zakonu i drugim zakonima te remontni kapaciteti Oružanih snaga.",
+   "explanation": "The law lists who the development holders are (producers, approved research institutions, armed forces repair facilities) and čl. 8 st. 2 lets the minister set only 'posebne uvjete' that these subjects must meet. The Pravilnik adds a further class of holders, military and civil educational institutions (and čl. 5 adds MUP repair facilities), and thereby widens the statutory definition. The educational institutions are not producers and are not required to hold the approval for research that the law demands of research institutions. Searched: čl. 8 and the whole law for educational institutions (none).",
+   "defence": "Educational institutions are mostly 'znanstvenoistraživačke institucije' under other laws, and čl. 4 only gives them auxiliary tasks.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-05",
+  "bylaw": "2003/67/790",
+  "kind": "single",
+  "a": {
+   "bylaw": "2003/67/790",
+   "title": "Pravilnik o posebnim uvjetima za obavljanje poslova razvoja naoružanja i vojne opreme",
+   "id": "2003/67/790#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 i čl. 8-10",
+   "bylaw_quote": "Ovim Pravilnikom propisuju se posebni uvjeti za obavljanje poslova razvoja naoružanja i vojne opreme (u daljnjem tekstu: NVO), nositelji razvoja NVO-a te postupak izbora nositelja razvoja NVO-a.",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 8 st. 2",
+   "law_quote": "Ministar nadležan za poslove obrane propisat će pravilnikom posebne uvjete za obavljanje poslova razvoja NVO-a koje moraju ispunjavati proizvođači i znanstvenoistraživačke institucije iz stavka 1. ovoga članka, ako drugim propisima nije drugačije propisano.",
+   "explanation": "The authorisation covers only special conditions for performing development work. The Pravilnik also regulates a competitive selection procedure (a commission, requests for offers, award criteria including price, a ministerial decision and a contract, čl. 8-10) which is a procurement-type procedure with duties for bidders and is not a 'condition for performing' development. The same čl. 8 st. 2 itself defers to other regulations ('ako drugim propisima nije drugačije propisano'), and the defence procurement rules exist separately (Uredba o javnoj nabavi u području obrane i sigurnosti, NN 19/18, in the index). Searched: whole law for a selection procedure (none).",
+   "defence": "A procedure for checking that conditions are met (čl. 9 st. 1) is an inherent part of 'uvjeti'; the selection among qualified bidders is the state's own internal contracting procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-07",
+  "bylaw": "2003/24/351",
+  "kind": "single",
+  "a": {
+   "bylaw": "2003/24/351",
+   "title": "Pravilnik o utvrđivanju sukladnosti i kakvoći proizvoda naoružanja i vojne opreme",
+   "id": "2003/24/351#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 31",
+   "bylaw_quote": "troškove ponovljenog postupka i sve posljedice koje iz toga proizađu snosi proizvođač.",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 27 st. 3",
+   "law_quote": "Odredbe stavaka 1. i 2. ovoga članka provode se za potrebe Oružanih snaga ili na zahtjev kupca u skladu s odredbama ovoga Zakona i ugovora sklopljenih između proizvođača i kupca.",
+   "explanation": "Čl. 31 lets the expert commission demand repetition of the conformity procedure at will and makes the producer bear the cost and 'all consequences' if the repeat results do not meet requirements. The law (čl. 27) states what the quality regulation contains and says conformity checks are carried out under the law and the contracts between producer and buyer; it contains no rule on costs or liability, and the law's former cost-bearing rule for export supervision (čl. 3 st. 2, NN 173/03) has itself been removed. A cost and liability duty for a private producer set only in a ministerial rulebook lacks a statutory basis (Ustav čl. 16, 50). Searched: whole law for costs/naknada/troškove (only the repealed čl. 3 st. 2 and the hladni pogon rules).",
+   "defence": "The producer is bound by contract and the general law of obligations; the clause only states the contractual allocation for defective deliveries, and the repeat arises only after a failure.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-09",
+  "bylaw": "2005/10/156",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/10/156",
+   "title": "Uredba o kriterijima za određivanje izuma povjerljivim i načinu priznavanja patenta za takve izume",
+   "id": "2005/10/156#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12",
+   "bylaw_quote": "ne mogu se podnijeti prijave za priznanje patenta za izum.",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 33 st. 1 i čl. 36 st. 2",
+   "law_quote": "Prijave za priznanje patenata za izume koji su od interesa za poslove obrane podnose se Državnom zavodu za intelektualno vlasništvo (u daljnjem tekstu: Zavod) u skladu s propisima o patentima.",
+   "explanation": "Čl. 12 of the Uredba forbids filing any patent application for inventions created at a producer within contractual obligations to the Armed Forces. The law has no such ban: čl. 33 lets applications for defence-relevant inventions be filed with the Zavod and čl. 36 st. 2 gives the inventor a one-off fee for patented confidential inventions. The Uredba is based only on čl. 38 (criteria for confidential inventions and the manner of recognising patents), which does not extend to extinguishing the right to apply for a patent, a limit on property and intellectual property that only a law may set (Ustav čl. 16, 48; the Zakon o patentu NN 16/20 gives the right to the patent to the applicant). Searched: the whole law, and the Zakon o patentu 2020 for a defence exclusion (čl. 121 st. 3 only blocks forwarding to the EPO).",
+   "defence": "Such inventions are the product of state-funded work, ownership is settled by the contract, and čl. 38 allows the government to set 'način zaštite' of defence inventions; filing is only replaced by the state's own protection.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-10",
+  "bylaw": "2005/10/156",
+  "kind": "single",
+  "a": {
+   "bylaw": "2005/10/156",
+   "title": "Uredba o kriterijima za određivanje izuma povjerljivim i načinu priznavanja patenta za takve izume",
+   "id": "2005/10/156#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 10 i čl. 11",
+   "bylaw_quote": "podnositelj prijave je dužan, pridržavajući se propisa o zaštiti tajnosti podataka, zatražiti od Ministarstva obrane odobrenje za pokretanje postupka za priznanje patenta za povjerljivi izum.",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 33 st. 1-2",
+   "law_quote": "Ako podnositelj prijave patenta u prijavi naznači ili ako Zavod u postupku ispitivanja prijave patenata utvrdi da se radi o izumu od mogućeg interesa za poslove obrane, o tom će u pisanom obliku odmah, a svakako prije objave prijave patenta",
+   "explanation": "The law's mechanism is filing with the Zavod, which then notifies the Ministry; a prior ministerial approval is required by the law only for seeking protection abroad (čl. 37 st. 2). The Uredba (čl. 10 for Armed Forces units, čl. 11 for producers) adds a duty to ask the Ministry of Defence for approval before starting the patent procedure at all, a precondition on the right to apply that the law does not contain. Searched: čl. 33-38 and the rest of the law for a pre-approval (none).",
+   "defence": "Čl. 38 delegates the 'način priznavanja patenata' and the Ministry must protect secrecy before anything reaches the Zavod; for service inventions the approval is an employer/contract matter.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G287-13",
+  "bylaw": "2020/139/2682",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/139/2682",
+   "title": "Pravilnik o kodifikaciji naoružanja i vojne opreme",
+   "id": "2020/139/2682#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 1, 6 i 7",
+   "bylaw_quote": "moraju biti registrirane u bazi podataka NATO kataloga referenci za logističare s ispravnim i aktivnim NATO kodom pravnih osoba i fizičkih osoba obrtnika.",
+   "law_provision": "Zakon o proizvodnji, remontu i prometu naoružanja i vojne opreme (NN 33/02, 173/03, 146/08, 17/19), čl. 27.b st. 2 (NN 17/19)",
+   "law_quote": "Pravilnik o kodifikaciji koji se odnosi na identifikaciju i kodifikaciju prema NATO sustavu kodifikacije te na implementaciju kodifikacijske klauzule NVO-a donosi ministar nadležan za poslove obrane.",
+   "explanation": "Čl. 27.a-27.b govern how the Ministry codifies NVO under STANAG norms and authorise a pravilnik on codification and on implementing the codification clause. Čl. 12 of the Pravilnik goes further and obliges all legal persons and craftsmen who count as producers and suppliers of goods and services to be registered in the NATO NCAGE database (providing OIB and DUNS data), to report changes in status, management and ownership structure, and to be responsible for supplying data under the clause. These are duties of private subjects (with personal identifier processing) that the law does not impose; the law's text addresses only the Ministry's procedure. Searched: čl. 27.a-27.b and the whole law for supplier duties (the only supplier duties are in čl. 25 and 26).",
+   "defence": "The duties follow from the codification clause in contracts and from the NATO system the state joined; 'implementacija kodifikacijske klauzule' is the very matter the minister may regulate, and registration is a condition of dealing with MORH, not a general duty.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
