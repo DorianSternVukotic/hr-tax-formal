@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G302-00",
+  "bylaw": "2015/16/299",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/16/299",
+   "title": "Pravilnik o načinu vođenja evidencije o obvezujućim izjavama, načinu pohranjivanja, čuvanja i ostvarivanja prava pristupa podacima iz obvezujućih izjava",
+   "id": "2015/16/299#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 2. i 3.",
+   "bylaw_quote": "Sud je dužan po pravomoćnosti odluke o prijedlogu za opoziv obvezujuće izjave zatražiti upis te odluke u Registar.",
+   "law_provision": "Zakon o zaštiti osoba s duševnim smetnjama, čl. 68. st. 3. (NN 76/2014, 2014/76/1414)",
+   "law_quote": "Ministar nadležan za poslove zdravlja i ministar nadležan za poslove pravosuđa u suradnji će pravilnikom propisati vođenje evidencije o obvezujućim izjavama, načinu pohranjivanja, čuvanja i ostvarivanja prava pristupa podacima iz obvezujućih izjava.",
+   "explanation": "Art. 4 paras 2-3 (read with art. 2 para 2 and art. 6) imposes statutory-type duties on third parties that the law does not name: the centar za socijalnu skrb must request an entry about pending revocation proceedings, and the court must request entry of its final decision. The authorisation in čl. 68 st. 3 covers the 'vođenje evidencije', storage, keeping and access, and is addressed to two ministers; čl. 72 st. 2 gives the centar only a power to start revocation proceedings, not a duty to report them to a register. A pravilnik of two ministers thereby creates procedural duties for a court (and for notaries in art. 4 st. 1 and art. 5 st. 2, and for HJK in art. 2 st. 2 and art. 6 st. 1), which would need a law. Searched: whole ZZOSDS for 'evidencij', 'obvezujuć', 'Registar' (only čl. 68-73), ZJB for a register of binding statements (only čl. 50a electronic archive of deeds, čl. 116 notary's own books); no basis found.",
+   "defence": "'Vođenje evidencije' necessarily implies who feeds and keeps it, and who must supply the entries; the duties are modest and serve čl. 72-73 (statement ceases by court decision), so a court would likely treat them as part of the operating method.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G302-01",
+  "bylaw": "2015/16/299",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/16/299",
+   "title": "Pravilnik o načinu vođenja evidencije o obvezujućim izjavama, načinu pohranjivanja, čuvanja i ostvarivanja prava pristupa podacima iz obvezujućih izjava",
+   "id": "2015/16/299#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1. t. 5., 6. i 8.",
+   "bylaw_quote": "podaci o davatelju obvezujuće izjave (osobno ime, osobni identifikacijski broj, datum i mjesto rođenja, prebivalište/boravište),",
+   "law_provision": "Zakon o zaštiti osoba s duševnim smetnjama, čl. 68. st. 3. (NN 76/2014, 2014/76/1414); Ustav čl. 37.",
+   "law_quote": "Ministar nadležan za poslove zdravlja i ministar nadležan za poslove pravosuđa u suradnji će pravilnikom propisati vođenje evidencije o obvezujućim izjavama, načinu pohranjivanja, čuvanja i ostvarivanja prava pristupa podacima iz obvezujućih izjava.",
+   "explanation": "The Registar is a health-related personal-data file: OIB, birth data and residence of the giver and of the trusted person, the scope of the medical procedures the trusted person may consent to (t. 7) and the fact that the giver was deprived of legal capacity (t. 8). Ustav čl. 37 allows processing of personal data without consent only 'uz uvjete određene zakonom' (and GDPR art. 9 requires a legal basis for health data). The law only delegates 'vođenje evidencije' and says nothing about which data are processed, retention period or who is controller; the data catalogue, including incapacity data, is set entirely by the pravilnik. No retention period for register data appears in the pravilnik either (art. 5 covers only the original deeds). Searched ZZOSDS for 'podac' and 'evidencij' and the Zakon o provedbi Opće uredbe; no list of register data exists elsewhere.",
+   "defence": "The delegation to prescribe 'vođenje evidencije' reasonably includes the content of the evidence, and the data are necessary for the register's purpose; the law itself creates the register in substance by čl. 68 and 73.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G302-05",
+  "bylaw": "2015/16/303",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/16/303",
+   "title": "Pravilnik o vrstama i načinu primjene mjera prisile prema osobi s težim duševnim smetnjama",
+   "id": "2015/16/303#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. st. 1. i 2.",
+   "bylaw_quote": "kada je to jedini način sprječavanja pacijenta da svojim postupcima ugrozi svoj ili tuđi život, zdravlje i sigurnost.",
+   "law_provision": "Zakon o zaštiti osoba s duševnim smetnjama, čl. 61. st. 1. (NN 76/2014, 2014/76/1414)",
+   "law_quote": "Mjere prisile prema osobi s težim duševnim smetnjama smiju se primijeniti samo iznimno ako je to jedino sredstvo da se otkloni neposredna opasnost koja proizlazi iz njezina ponašanja, a kojom ozbiljno i izravno ugrožava vlastiti ili tuđi život ili zdravlje.",
+   "explanation": "Čl. 61 st. 1 allows coercive measures only to remove an immediate danger of serious and direct threat to 'život ili zdravlje'. The pravilnik, in its general ground for applying measures (art. 2 st. 1 and 2), adds 'sigurnost' (safety). The legislature knew the word: čl. 28 st. 3 uses 'života, zdravlja ili sigurnosti' for admission without a referral, yet čl. 61 st. 1 omits it. A rule that widens the ground for physical restraint or isolation of a person (a limit on liberty, Ustav čl. 16) beyond the statutory ground lacks a legal basis. The pravilnik is authorised only for 'vrste i način primjene' (čl. 60 st. 2), not to widen the grounds.",
+   "defence": "'Sigurnost' of the patient or others is a species of danger to life or health in clinical practice, art. 2 st. 2 repeats the law's 'ozbiljno i izravno' standard, and čl. 6 st. 3 of the law permits limits 'radi zaštite drugih osoba'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G302-06",
+  "bylaw": "2015/16/303",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/16/303",
+   "title": "Pravilnik o vrstama i načinu primjene mjera prisile prema osobi s težim duševnim smetnjama",
+   "id": "2015/16/303#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "na zahtjev pacijenta, ako je procjena takva da je ugrožena sigurnost pacijenta i drugih osoba na odjelu te pacijentova okolina.",
+   "law_provision": "Zakon o zaštiti osoba s duševnim smetnjama, čl. 61. st. 1. i 4. (NN 76/2014, 2014/76/1414)",
+   "law_quote": "Mjere prisile prema osobi s težim duševnim smetnjama smiju se primijeniti samo iznimno ako je to jedino sredstvo da se otkloni neposredna opasnost koja proizlazi iz njezina ponašanja, a kojom ozbiljno i izravno ugrožava vlastiti ili tuđi život ili zdravlje.",
+   "explanation": "Art. 8 lists 'kliničke indikacije' for restraint that go beyond the single statutory ground (immediate, serious and direct danger to life or health as the only available means): 'nepredvidivo ili agresivno ponašanje', 'intoksikacija alkoholom ili lijekovima sa slabom kontrolom ponašanja', 'slaba ili nepostojeća samokontrola ... nakon primjene lijekova', 'sprječavanje samoozljeđivanja (npr. pad s kreveta ...)' and restraint 'na zahtjev pacijenta'. Several indications need no serious and direct danger and several are not mental-disorder emergencies; a restraint at the patient's request or to prevent falling from bed is not the 'jedino sredstvo' of čl. 61 st. 1 either. The pravilnik thus widens the grounds of a liberty-restricting measure (Ustav čl. 16), contradicting art. 2 of the same pravilnik, and exceeds 'vrste i način primjene'.",
+   "defence": "Art. 2 and 6 of the pravilnik require the statutory test in every case, so art. 8 is read as examples of conduct that may meet it, not as independent grounds.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G302-07",
+  "bylaw": "2015/16/303",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/16/303",
+   "title": "Pravilnik o vrstama i načinu primjene mjera prisile prema osobi s težim duševnim smetnjama",
+   "id": "2015/16/303#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 1.",
+   "bylaw_quote": "te kemijskim putem, primjerice, brzom trankvilizacijom ili sedacijom.",
+   "law_provision": "Zakon o zaštiti osoba s duševnim smetnjama, čl. 60. st. 1. (NN 76/2014, 2014/76/1414)",
+   "law_quote": "Mjere prisile su sredstva i metode za fizičko ograničavanje kretanja i djelovanja osobe s težim duševnim smetnjama koja je smještena u psihijatrijskoj ustanovi.",
+   "explanation": "The law defines mjere prisile as means and methods of 'fizičko ograničavanje kretanja i djelovanja', and art. 3 st. 1 of the pravilnik repeats 'fizičkog ograničavanja'. Art. 9 st. 1 nevertheless counts chemical restraint (rapid tranquillisation or sedation) as a form of sputavanje. Sedation is a medicinal procedure (čl. 3 st. 1 t. 4: 'liječenje') governed by the consent regime of the law; by classing it as a mjera prisile the pravilnik creates a way to sedate a patient without consent that the law does not list. The pravilnik may fix 'vrste' only within the statutory definition. (Art. 3 st. 2 lists only fiksacija and izolacija, so art. 9 is also internally inconsistent.)",
+   "defence": "Pharmacological sedation is a recognised restraint method in clinical guidelines and art. 5 st. 4 treats pharmacotherapy as a less restrictive step; the pravilnik is regulating the 'vrste' it was authorised to regulate.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G302-08",
+  "bylaw": "2015/16/303",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/16/303",
+   "title": "Pravilnik o vrstama i načinu primjene mjera prisile prema osobi s težim duševnim smetnjama",
+   "id": "2015/16/303#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19. i 20.",
+   "bylaw_quote": "Ustanova je obvezna donijeti strategiju prevencije nasilja na radnom mjestu i kontinuirano educirati zdravstvene radnike",
+   "law_provision": "Zakon o zaštiti osoba s duševnim smetnjama, čl. 60. st. 2. (NN 76/2014, 2014/76/1414)",
+   "law_quote": "Ministar nadležan za poslove zdravlja pravilnikom će propisati vrste i način primjene mjera prisile prema osobi s težim duševnim smetnjama.",
+   "explanation": "Art. 19 imposes on every institution a duty to adopt a workplace-violence prevention strategy and to train staff (communication skills, self-defence, restraint techniques, 'interventni timovi'), and art. 20 fixes a one-month deadline from entry into force. Čl. 60 st. 2 authorises only the 'vrste i način primjene mjera prisile'. A strategy for workplace violence and a training programme concern employer duties (occupational safety law) and staff organisation, not the type or manner of applying coercion to a patient. A duty with a deadline for institutions needs a legal basis. Searched ZZOSDS for 'edukac', 'obuk', 'strategij', 'radnom mjestu': nothing. (Art. 4 st. 4-5, 17-18 are closer to 'način primjene' and are not claimed.)",
+   "defence": "Staff training in restraint technique and de-escalation is part of the safe 'način primjene' and reduces use of coercion (art. 9 st. 2 of the law prefers voluntary cooperation over coercion).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
