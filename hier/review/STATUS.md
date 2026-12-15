@@ -734,3 +734,31 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   cache, so in-force checks for recent acts partly rest on index titles.
 - Not checked: EU texts (MDR, Dir. 2011/24, Reg. 2022/123, Reg. 2018/858, GDPR), the Uredba o nazivima radnih
   mjesta NN 22/24 (not cached).
+
+## Round 37 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G321-G332 (12 batches): obvezno zdravstveno osiguranje, zračni promet, sigurnost prometa na
+  cestama, nestale osobe, morsko ribarstvo, elektronički mediji, carinska služba, obrana, zaštita okoliša,
+  poljoprivredno zemljište, odgoj i obrazovanje u školi, turistička djelatnost. Round 38 (G333-G343) is adjudicated
+  except for closing; round 39 (G344-G355) is in review and adjudication.
+- Results: 108 rows adjudicated: 67 confirmed (31 high, 32 medium, 4 low), 41 rejected, 0 unsure.
+- Report: law-group final 1655 (852 high / 738 medium / 65 low); 978 of 1730 new bylaws in force have a confirmed
+  defect (592 a high one). The report counts every adjudication on disk, so round-38 batches already closed are
+  included.
+- Strongest: the aviation weapons pravilnik without a legal basis since NN 84/11 but still applied, a boat-skipper
+  licence demanded of seaplane commanders, landowners ordered to cut trees near aerodromes (G322-00/03/11); a
+  school security worker's contract ends automatically if training is not completed, "nacionalnost" and body
+  measurements recorded for every pupil, pupils with Serbian, Montenegrin or Bosnian as mother tongue barred from
+  preparatory Croatian (G331-00/16/02); a TV/radio concession revoked for not replacing a promissory note,
+  on-demand providers bound by broadcasters' logging duties (G326-07/10); public access to unclassified defence
+  data left to the author, aerial filming of news reserved to national TV and HINA, reservists called by phone
+  although the law requires delivery to the address (G328-06/16/19); review deadlines cut to 15 days for drivers
+  found unfit, a ban on refilling car air-conditioning, personalised plates deregistered for an unpaid renewal fee
+  (G323-02/13/04); the aquaculture water-right pravilnik never aligned with NN 57/22, tenant payments applied to
+  the oldest debt whatever the tenant designates, pomace and sludge rules without a statutory basis
+  (G330-11/14/07/04).
+- Cost: 5.66M subagent tokens (G321-G332).
+- Notes: the Zakon o provedbi Uredbe (EU) 2024/1083 (2026/27/304) repealed ZEM čl. 25 and 73-83 from 2026-03-26;
+  the Naputak 2022/107/1583 lost its basis and was not repealed (G326 adjudicator). The G330 adjudicator found that
+  the cached NN 127/25 text does contain the Obrazac 1 annex the reviewer thought missing.
+- Not checked: EU aviation regulations, the 2018 primary-school collective agreement and the training-programme
+  act 2025/70/915 (not cached), Directive 2010/13 and the Commission guidelines.

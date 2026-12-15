@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 1802 bylaws in 342 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 1772 were new. Of the new ones, 97 turned out repealed or lapsed; of the 1675 in force, 930 have a confirmed defect (563 a high one): 811 high and 695 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high). 122 findings still await adjudication.
+- **Law-grouped review, 1857 bylaws in 353 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 1827 were new. Of the new ones, 97 turned out repealed or lapsed; of the 1730 in force, 978 have a confirmed defect (592 a high one): 844 high and 733 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high). 61 findings still await adjudication.
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -62,8 +62,8 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
 - **Pravilnik o dobivanju odobrenja (licencije) za rad u casinu** (NN 2010/78/2246, čl. 12. st. 3.-5.): A ministry rulebook lets the state take away a casino worker's licence for workplace misconduct and bars the worker from re-qualifying for three years, although the law only allows rules on how the licence is obtained.
 - **Pravilnik o kućnom redu u zatvorima za izvršavanje istražnog zatvora** (NN 2010/8/174, čl. 29 st. 2): The remand-prison rulebook says a prisoner cannot challenge a decision moving him to another prison, although the law lets remand prisoners complain and go to court against any decision that unlawfully restricts their rights.
 - **Uredba o osnivanju sigurnosnog fonda za žitarice i industrijsko bilje** (NN 2010/83/2364, čl. 5 st. 2): A government decree forbids warehouse receipts for lots under 100 tonnes of grain, although the law lets a farmer demand a receipt for any part of his stored grain.
+- **Pravilnik o uvjetima za unošenje i način predaje te vraćanje hladnog i vatrenog oružja i streljiva u civilnom zračnom prometu** (NN 2010/97/2723, uvod): The rulebook on surrendering weapons at airports lost its legal basis when a 2011 amendment deleted the clause that authorised it, but it was never repealed and still imposes duties on handling agents, airlines and passengers.
 - **Pravila uspostavljanja i provođenja dodatnog zdravstvenog osiguranja Hrvatskog zavoda za zdravstveno osiguranje** (NN 2011/1/26, čl. 6. st. 4. i čl. 7. st. 3.): The health insurance fund's own rules order it to turn away anyone who owes it premiums, although the law says it must sign an additional-insurance contract with every insured person who asks.
-- **Pravilnik o načinu prikupljanja podataka te sadržaju i načinu vođenja zbirke podataka** (NN 2011/121/2415, čl. 4): The ministry's rule lets private detectives publish photos and information in the media, although the law forbids detectives to publish anything they learn on a job and revokes the licence of those who do.
 
 ## Laws in force: what the detectors found and how precise they were
 
@@ -112,12 +112,12 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-15T23:30:14+00:00: **6,896,300,029 tokens** in 39,230 model requests: 6,667,256,911 read from the prompt cache, 182,227,889 new input, 46,815,229 output (of which 28,307,473 thinking). Main session 709,264,300; 632 sub-agents 6,187,035,729. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-15T23:48:25+00:00: **7,052,163,684 tokens** in 40,232 model requests: 6,817,134,888 read from the prompt cache, 186,994,989 new input, 48,033,807 output (of which 29,029,707 thinking). Main session 725,237,488; 655 sub-agents 6,326,926,196. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
-| Adjudicate law-group | 240 | 2,571,537,709 | 18,444,567 |
-| Law-group review | 236 | 1,447,954,961 | 10,988,985 |
+| Adjudicate law-group | 251 | 2,669,063,209 | 19,262,015 |
+| Law-group review | 248 | 1,490,319,928 | 11,346,509 |
 | Scale review | 36 | 660,745,308 | 3,988,123 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
