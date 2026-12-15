@@ -1,0 +1,222 @@
+[
+ {
+  "key": "G212-00",
+  "bylaw": "2007/102/2985",
+  "kind": "single",
+  "a": {
+   "bylaw": "2007/102/2985",
+   "title": "Uredba o načinu označavanja klasificiranih podataka, sadržaju i izgledu Uvjerenja o obavljenoj sigurnosnoj provjeri i Izjave o postupanju s klasificiranim podacima",
+   "id": "2007/102/2985#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1, čl. 15-18",
+   "bylaw_quote": "označavaju se oznakom »NEKLASIFICIRANO« pri nastanku dokumenata ili drugih zapisa neklasificiranih podataka",
+   "law_provision": "Zakon o tajnosti podataka, čl. 17 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Način označavanja stupnjeva tajnosti klasificiranih podataka, propisat će se uredbom koju donosi Vlada Republike Hrvatske.",
+   "explanation": "Čl. 17 ZTP delegates to the Government only the manner of marking the degrees of secrecy of classified data (and čl. 21 the content and look of the certificate and the declaration). The Uredba nevertheless creates a duty, for every body handling unclassified official data, to mark them with the label NEKLASIFICIRANO at creation, and čl. 16-18 prescribe where and how (with an annex). The law itself nowhere requires unclassified data to be marked; čl. 2 only defines them. The duty therefore has no basis in the delegation and, because it binds all state bodies and legal persons with public powers, is a new duty by a bylaw (Ustav čl. 90, čl. 114 st. 1: Government regulations must stay within the law). The sector bylaws (MUP čl. 14, MP čl. 11, DUZS čl. 10) then build on it.",
+   "defence": "Čl. 1(1) and čl. 2 ZTP cover unclassified data as well, čl. 25 refers their protection to the information-security law, and marking is only a technical modality of the regime; the duty is internal to administration and carries no sanction.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-03",
+  "bylaw": "2008/75/2495",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/75/2495",
+   "title": "Pravilnik o tajnosti podataka Državne uprave za zaštitu i spašavanje",
+   "id": "2008/75/2495#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 1 and čl. 6 st. 1",
+   "bylaw_quote": "Oznakom POVJERLJIVO označavaju se podaci i svi izvori podataka čije bi neovlašteno otkrivanje nanijelo nepopravljivu štetu javnoj sigurnosti:",
+   "law_provision": "Zakon o tajnosti podataka, čl. 8 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Stupnjem tajnosti »POVJERLJIVO« klasificiraju se podaci čije bi neovlašteno otkrivanje naštetilo vrijednostima iz članka 6. ovoga Zakona.",
+   "explanation": "The law grades the harm: VRLO TAJNO = 'nepopravljivu štetu' (čl. 6), TAJNO = 'teško naštetilo' (čl. 7), POVJERLJIVO = 'naštetilo' (čl. 8), OGRANIČENO = 'naštetilo djelovanju i izvršavanju zadaća državnih tijela' (čl. 9). The DUZS Pravilnik defines both POVJERLJIVO (čl. 5) and OGRANIČENO (čl. 6: 'nanijelo nepopravljivu štetu sigurnosti građana') by the harm threshold that the law reserves for VRLO TAJNO, so its criteria do not 'razraditi' čl. 8 and 9 but replace them and collapse the scale. Čl. 12(1) ZTP requires the lowest degree that protects the interest; a threshold of irreparable harm for the two lowest degrees contradicts that logic. Practical effect: data meeting the statutory threshold but not 'irreparable' fall outside the bylaw's criteria.",
+   "defence": "Čl. 10 ZTP lets the body 'pobliže razraditi' the criteria, and a stricter criterion is a refinement that only narrows classification; the listed categories are in any case within čl. 5 (javna sigurnost).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-04",
+  "bylaw": "2008/75/2495",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/75/2495",
+   "title": "Pravilnik o tajnosti podataka Državne uprave za zaštitu i spašavanje",
+   "id": "2008/75/2495#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 23",
+   "bylaw_quote": "Neće se ukloniti oznaka stupnja tajnosti sa službenog podatka ako bi to bilo štetno za djelovanje posebnih sigurnosno-tehnoloških sustava DUZS-a.",
+   "law_provision": "Zakon o tajnosti podataka, čl. 2 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "deklasifikacija podatka je postupak kojim se utvrđuje prestanak postojanja razloga zbog kojih je određeni podatak klasificiran odgovarajućim stupnjem tajnosti",
+   "explanation": "In the law, declassification follows when the reasons for classification (the values and harm thresholds in čl. 5-9) cease, and where there is public interest the owner must weigh access to information against those values (čl. 16(1)). Čl. 23 of the Pravilnik adds an absolute, separate bar: the marking 'neće se ukloniti' whenever removal would harm DUZS's technical security systems, whether or not any čl. 6-9 value is still at stake and without the proportionality test. This is a new ground for keeping information secret, which limits access to information (Ustav čl. 38 st. 4 allows limits only by law).",
+   "defence": "The harm to security systems is the same harm to 'djelovanje i izvršavanje zadaća' that čl. 9 ZTP protects, so the clause only restates when the reasons for classification persist.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-07",
+  "bylaw": "2011/20/423",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/20/423",
+   "title": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Ministarstva pravosuđa Republike Hrvatske",
+   "id": "2011/20/423#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 al. 1",
+   "bylaw_quote": "osobni podaci sadržani u osobnim očevidnicima državnih dužnosnika, pravosudnih dužnosnika, državnih službenika, koji se odnose na adresu stanovanja i osobne podatke njihovih članova obitelji osim podataka o imovini,",
+   "law_provision": "Zakon o tajnosti podataka, čl. 9 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Stupnjem tajnosti »OGRANIČENO« klasificiraju se podaci čije bi neovlašteno otkrivanje naštetilo djelovanju i izvršavanju zadaća državnih tijela u obavljanju poslova iz članka 5. ovoga Zakona.",
+   "explanation": "Classification under the law depends on a harm to the work of state bodies in the fields of čl. 5 (defence, security-intelligence, foreign affairs, public security, criminal procedure, science, public finance, economy). Home addresses and personal data of family members of officials and civil servants do not fall into those fields, and the bylaw classifies them by category without any harm test. It is in effect a data-protection rule using the classification regime (and čl. 12(1) ZTP requires the lowest degree that protects an interest actually endangered). Personal data are protected by the data-protection law; a classification label blocks access under ZPPI and creates secrecy duties (čl. 26 ZTP) that the law's criteria do not support.",
+   "defence": "Disclosure of officials' (e.g. prison staff's, judges') addresses can endanger security of persons and the administration of justice (čl. 5 'javna sigurnost', 'kaznenog postupka'), so the category is a reasonable refinement.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-08",
+  "bylaw": "2011/20/423",
+  "kind": "single",
+  "a": {
+   "bylaw": "2011/20/423",
+   "title": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Ministarstva pravosuđa Republike Hrvatske",
+   "id": "2011/20/423#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 20 (with čl. 19)",
+   "bylaw_quote": "Neće se ukloniti oznaka stupnja tajnosti s podatka ako bi to bilo štetno za djelovanje posebnog sigurnosnog sustava Ministarstva.",
+   "law_provision": "Zakon o tajnosti podataka, čl. 16 st. 1 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Kad postoji interes javnosti, vlasnik podatka dužan je ocijeniti razmjernost između prava na pristup informacijama i zaštite vrijednosti propisanih u člancima 6., 7., 8. i 9. ovoga Zakona",
+   "explanation": "Čl. 16(1) ZTP obliges the owner to weigh the public interest in access against the protected values and then decide on keeping, changing or lifting the secrecy. Čl. 19 of the same Pravilnik repeats this duty, but čl. 20 adds an unconditional bar on removing the marking when removal would harm the Ministry's 'posebni sigurnosni sustav', which is neither a value in čl. 6-9 nor subject to the weighing. The clause contradicts čl. 19 internally and limits access to information (Ustav čl. 38 st. 4) on a ground the law did not set.",
+   "defence": "Harm to the Ministry's security system is a harm to its tasks under čl. 9 ZTP, so the clause only states a case in which the balance necessarily favours secrecy.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-09",
+  "bylaw": "2012/107/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/107/2354",
+   "title": "Pravilnik o tajnosti službenih podataka Ministarstva unutarnjih poslova",
+   "id": "2012/107/2354#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11 (al. 'sadržani u kadrovskim evidencijama Ministarstva' and 'evidenciji hrvatskih branitelja')",
+   "bylaw_quote": "sadržani u kadrovskim evidencijama Ministarstva,",
+   "law_provision": "Zakon o tajnosti podataka, čl. 9 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Stupnjem tajnosti »OGRANIČENO« klasificiraju se podaci čije bi neovlašteno otkrivanje naštetilo djelovanju i izvršavanju zadaća državnih tijela u obavljanju poslova iz članka 5. ovoga Zakona.",
+   "explanation": "Čl. 11 classifies as OGRANIČENO by category the whole of the Ministry's personnel records and (in another alinea) the register of Croatian veterans employed by the Ministry (apart from certificates on status). Personnel and veteran records are ordinary HR/personal data; they are not data whose disclosure harms the Ministry's performance of tasks in the fields of čl. 5 ZTP, and the law (čl. 12(1)) requires classification of data on their own merits at the lowest necessary degree. A category-wide classification of personnel files uses classification as data protection and as a bar to access under ZPPI. Defence is that police HR data can reveal identities of covert officers.",
+   "defence": "Personnel records of the police contain identities and postings of covert officers and special-police members, so disclosure could harm the Ministry's tasks in public security; the clause is a category shorthand for these.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-10",
+  "bylaw": "2012/107/2354",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/107/2354",
+   "title": "Pravilnik o tajnosti službenih podataka Ministarstva unutarnjih poslova",
+   "id": "2012/107/2354#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 34",
+   "bylaw_quote": "Neće se ukloniti oznaka stupnja tajnosti sa službenog podatka ako bi to:",
+   "law_provision": "Zakon o tajnosti podataka, čl. 16 st. 1 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Kad postoji interes javnosti, vlasnik podatka dužan je ocijeniti razmjernost između prava na pristup informacijama i zaštite vrijednosti propisanih u člancima 6., 7., 8. i 9. ovoga Zakona",
+   "explanation": "Čl. 34 lists three situations (harm to the Ministry's security-technology systems, to official actions or court proceedings, danger to life, health, liberty or property of staff or others) in which the marking 'neće se ukloniti', unconditionally. The law does not set such absolute bars: declassification turns on whether the reasons in čl. 6-9 have ceased and, where there is public interest, on the weighing in čl. 16(1). The second and third grounds are close to values in čl. 5-9 (safety of citizens, criminal procedure), the first is not. The clause removes the proportionality weighing, which limits access to information (Ustav čl. 38) on grounds the bylaw itself created.",
+   "defence": "The three situations are concrete instances of the harm to public security and criminal procedure that čl. 5-9 ZTP protect, and nothing stops the weighing under čl. 16 from being done before the bar applies.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-14",
+  "bylaw": "2015/135/2551",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/135/2551",
+   "title": "Pravilnik o uredskom poslovanju (Državno sudbeno vijeće)",
+   "id": "2015/135/2551#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 1 and preamble",
+   "bylaw_quote": "vode se odgovarajuće evidencije u knjizi primljene pošte, dostavnoj knjizi za poštu i knjizi pismohrane te pomoćnim knjigama imenskog registra i upisniku predmeta",
+   "law_provision": "Uredba o uredskom poslovanju, čl. 7 (NN 75/2021, eli 2021/75/1415)",
+   "law_quote": "Pismena se evidentiraju u informacijskom sustavu uredskog poslovanja javnopravnog tijela.",
+   "explanation": "The Pravilnik is made 'na temelju članka 7. Uredbe o uredskom poslovanju (NN 7/09)', which was repealed by čl. 68 of the 2021 Uredba. The 2021 Uredba applies to 'druga državna tijela' (čl. 1(2)), requires primarily electronic correspondence (čl. 3) and recording of documents in an information system of office operations (čl. 7, čl. 62(1)), with a duty to set it up by 1 January 2023 (čl. 67). The Pravilnik still prescribes paper books (receipt book, delivery book, archive book, annual closing and binding of registers, čl. 5, 7), a stamp-and-book regime and paper-based delivery receipts. Where it conflicts with the Government's Uredba, the Uredba prevails; and the cited legal basis no longer exists. There is no general article in the 2021 Uredba that lets the body keep its own paper regime (searched for 'pravilnik' / unutarnji akt: none).",
+   "defence": "The Pravilnik can be read as supplementing the Uredba for matters it leaves open, and čl. 7(4) already allows electronic registers printed at year end.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-15",
+  "bylaw": "2015/135/2551",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/135/2551",
+   "title": "Pravilnik o uredskom poslovanju (Državno sudbeno vijeće)",
+   "id": "2015/135/2551#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 st. 3",
+   "bylaw_quote": "te koji imaju izdano Uvjerenje o obavljenoj sigurnosnoj provjeri (certifikat), odnosno koji po Zakonu o tajnosti podataka imaju pravo pristupa bez certifikata",
+   "law_provision": "Zakon o tajnosti podataka, čl. 18 st. 4 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Certifikat se izdaje za stupnjeve tajnosti »VRLO TAJNO«, »TAJNO« i »POVJERLJIVO« na rok od pet godina.",
+   "explanation": "Čl. 12(3) makes a certificate (or a statutory exemption under čl. 20 ZTP) the condition of access to classified data of any degree. The law issues certificates only for VRLO TAJNO, TAJNO and POVJERLJIVO, so for OGRANIČENO data no certificate exists and the condition cannot be met except by persons covered by čl. 20; ordinary staff of the Vijeće handling OGRANIČENO data are left with no way to get access. The clause narrows the law's rule for OGRANIČENO.",
+   "defence": "The sentence mirrors čl. 18(1) ZTP and should be read as 'where a certificate is required'; OGRANIČENO is not mentioned.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-17",
+  "bylaw": "2023/4/70",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/4/70",
+   "title": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Državnoodvjetničkog vijeća",
+   "id": "2023/4/70#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 al. 2",
+   "bylaw_quote": "spisi i odluke koje Državnoodvjetničko vijeće stvara i donosi povodom prigovora na ocjenu obnašanja dužnosti državnih odvjetnika i zamjenika državnih odvjetnika",
+   "law_provision": "Zakon o tajnosti podataka, čl. 9 (NN 79/2007, eli 2007/79/2483)",
+   "law_quote": "Stupnjem tajnosti »OGRANIČENO« klasificiraju se podaci čije bi neovlašteno otkrivanje naštetilo djelovanju i izvršavanju zadaća državnih tijela u obavljanju poslova iz članka 5. ovoga Zakona.",
+   "explanation": "The Pravilnik classifies whole files and decisions on objections against performance evaluations as OGRANIČENO, by category and without any harm test. These are personnel/disciplinary-type matters of individual officials, not one of the fields in čl. 5 ZTP (defence, security-intelligence, foreign affairs, public security, criminal procedure, science, public finance, economy), and čl. 12(1)-(2) ZTP requires classification case by case at the lowest degree and without classifying non-sensitive parts. With čl. 6 (access only for members and staff with the President's authorisation) the affected state attorney's own access to the decision is not provided for. I did not find in ZDOV a rule on publicity of such decisions (čl. 41 only names the competence); the Zakon o državnom odvjetništvu was not searched, so a rule there could settle it.",
+   "defence": "The objection files contain assessments of performance and personal data, and publication could harm the independence and functioning of the state attorney's office, a 'kaznenog postupka' adjacent field; classification keeps them internal.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G212-18",
+  "bylaw": "2023/4/70",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/4/70",
+   "title": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Državnoodvjetničkog vijeća",
+   "id": "2023/4/70#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6",
+   "bylaw_quote": "a temeljem ovlasti Predsjednika Državnoodvjetničkog vijeća za pristup klasificiranim podacima",
+   "law_provision": "Zakon o tajnosti podataka, čl. 20 st. 1 (NN 86/2012, eli 2012/86/1969)",
+   "law_quote": "Pristup klasificiranim podacima bez certifikata imat će u okviru obavljanja poslova iz njihovog djelokruga državni dužnosnici određeni odredbama Zakona o sustavu državne uprave, zastupnici u Hrvatskome saboru, pučki pravobranitelj, suci, Glavni državni odvjetnik, zamjenici Glavnog državnog",
+   "explanation": "Čl. 20(1) ZTP gives, by the law itself, access to classified data without a certificate, within their tasks, to MPs and to deputies of the Chief State Attorney, among others (the Vijeće has two MPs and three deputies of the Chief State Attorney among its 11 members, čl. 5 ZDOV). Čl. 6 of the Pravilnik makes access of 'članovi Vijeća' to OGRANIČENO data depend on being briefed and on an authorisation of the President of the Vijeće. That adds a condition set by a body's bylaw, controlled by one member, to an access the law grants directly (the only law condition is the declaration under čl. 20(2)). It can restrict members' access to data of the body they sit in.",
+   "defence": "Čl. 20 ZTP concerns the certificate; need-to-know and internal authorisation for OGRANIČENO data (for which no certificate exists) are what čl. 18(1) leaves to the owner, and the President signs for the Vijeće.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
