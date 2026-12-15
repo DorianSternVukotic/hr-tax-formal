@@ -1,0 +1,222 @@
+[
+ {
+  "key": "G289-00",
+  "bylaw": "2025/114/1654",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/114/1654",
+   "title": "Uredba o sadržaju podataka u Središnjem registru stanovništva",
+   "id": "2025/114/1654#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 2 t. 8",
+   "bylaw_quote": "bračno stanje",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 10 st. 2 t. 2 i 3 (NN 67/2025, 2025/67/856)",
+   "law_quote": "podaci o rođenju, smrti i državljanstvu osobe – iz državnih matica i evidencije o državljanstvu tijela državne uprave nadležnog za upravu i zbirki podataka tijela državne uprave nadležnog za unutarnje poslove",
+   "explanation": "Čl. 5 st. 2 Uredbe puni 'podatke o rođenju, smrti i državljanstvu strane osobe' iz MUP-ovih zbirki, ali među njih stavlja 'bračno stanje' (i 'rođeno prezime', 'spol'). Zakon čl. 10 st. 2 t. 2 iz MUP-ovih zbirki dopušta samo podatke o rođenju, smrti i državljanstvu, a podaci o braku (t. 3) smiju dolaziti samo iz državnih matica odnosno registra životnog partnerstva. Bračno stanje stranca iz zbirke o strancima je dakle novi osobni podatak bez zakonske osnove (Ustav čl. 37 st. 1, čl. 16); čl. 10 st. 5 delegira samo 'sadržaj' podataka iz st. 2 i 3, ne njihovo proširenje. Searched: whole Zakon for 'brak', 'bračn' (only čl. 10 st. 2 t. 3, čl. 14, 19, 23 on matice and izjave).",
+   "defence": "Uredba samo precizira sadržaj 'podataka o državljanstvu' i boravku stranaca; bračno stanje je uobičajeno obilježje u zbirkama o strancima, a čl. 10 st. 5 daje Vladi pravo propisati sadržaj podataka. Također 'rođeno prezime' i 'spol' su tipična obilježja rođenja.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-01",
+  "bylaw": "2025/114/1654",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/114/1654",
+   "title": "Uredba o sadržaju podataka u Središnjem registru stanovništva",
+   "id": "2025/114/1654#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 1 t. 1-5, 8, 11",
+   "bylaw_quote": "OIB poslodavca",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 10 st. 3 t. 3 (NN 67/2025, 2025/67/856)",
+   "law_quote": "podaci o osnovi mirovinskog osiguranja i podaci o umirovljenicima – iz Informacijskog sustava zavoda nadležnog za mirovinsko osiguranje",
+   "explanation": "Zakon u posebni dio upisuje 'podatke o osnovi mirovinskog osiguranja'. Čl. 12 st. 1 Uredbe pod tim nazivom upisuje radnopravne i poslodavačke podatke: OIB i naziv poslodavca, općinu/grad mjesta rada, djelatnost poslodavca, zanimanje, vrstu ugovora o radu, stručnu spremu i dnevno radno vrijeme. To nisu 'osnova osiguranja' (ona je t. 9) nego opis radnog odnosa; slično čl. 11 t. 4-5 (OIB i djelatnost obveznika prijave uz 'osnovu zdravstvenog osiguranja'). Uredba time proširuje zakonski opseg obrade osobnih podataka (Ustav čl. 37 st. 1: uvjeti određeni zakonom; čl. 37 st. 3 svrha). Searched: whole Zakon for 'zaposl', 'poslodav', 'radn' (only čl. 16, 45 unrelated).",
+   "defence": "'Osnova osiguranja' u HZMO-u nužno se veže uz poslodavca i radni odnos; čl. 10 st. 5 izričito delegira 'sadržaj podataka' Vladi, pa su ti podaci sadržaj osnove osiguranja.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-02",
+  "bylaw": "2025/114/1654",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/114/1654",
+   "title": "Uredba o sadržaju podataka u Središnjem registru stanovništva",
+   "id": "2025/114/1654#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 1 t. 6-8",
+   "bylaw_quote": "OIB vlasnika/suvlasnika",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 10 st. 3 t. 4 i čl. 6 t. 6 i 11 (NN 67/2025, 2025/67/856)",
+   "law_quote": "podaci o stambenoj jedinici i kvaliteti stanovanja – iz Informacijskog sustava Državne geodetske uprave",
+   "explanation": "Zakon iz sustava DGU preuzima 'podatke o stambenoj jedinici i kvaliteti stanovanja' (stambena jedinica = kuća ili stan; kvaliteta = prostorije, grijanje, energent, infrastruktura). Čl. 13 st. 1 t. 6-8 Uredbe dodaje vlasničke podatke fizičkih osoba: OIB, ime i prezime i status vlasnika/suvlasnika. Vlasništvo nije obilježje stambene jedinice ni kvalitete stanovanja nego podatak o osobi/imovini, za koji Zakon nema osnove (Ustav čl. 37, čl. 48). Searched: Zakon for 'vlasn' (only čl. 6 t. 7 on financing of legal persons).",
+   "defence": "Vlasnik je nužan za povezivanje stambene jedinice s kućanstvom, a podatak se uzima iz službene evidencije DGU; delegacija čl. 10 st. 5 pokriva 'sadržaj'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-03",
+  "bylaw": "2025/114/1654",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/114/1654",
+   "title": "Uredba o sadržaju podataka u Središnjem registru stanovništva",
+   "id": "2025/114/1654#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 3",
+   "bylaw_quote": "prikupljaju se podaci o kvaliteti stanovanja",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 8 st. 2 i čl. 10 st. 3 t. 4 (NN 67/2025, 2025/67/856)",
+   "law_quote": "Podaci se u Središnji registar upisuju preuzimanjem podataka iz izvora podataka navedenih u članku 10. stavcima 2. i 3. ovoga Zakona te prikupljanjem podataka na temelju izjava u slučajevima utvrđenim ovim Zakonom.",
+   "explanation": "Zakon poznaje samo dva načina upisa: preuzimanje iz propisanih izvora (za kvalitetu stanovanja: Informacijski sustav DGU) i prikupljanje na temelju izjave osobe u slučajevima koje određuje Zakon (čl. 10 st. 4, čl. 24-25). Čl. 13 st. 3 Uredbe uvodi treći način: za 'zatečene višestambene zgrade u postupku određivanja i dodjeljivanja OIB-a zajednici suvlasnika' 'prikupljaju se' podaci o kvaliteti stanovanja, ne navodeći od koga, na temelju čega i kome je to obveza. Takav izvor i obveza dostave nisu u Zakonu, a čl. 10 st. 5 delegira samo sadržaj. Searched: Zakon čl. 8, 10-13, 38, 44.",
+   "defence": "Podatke prikuplja DGU u svom sustavu (čl. 38, 44 Zakona) pa se u registar i dalje preuzimaju iz IS DGU; odredba samo opisuje sadržaj za prijelazno razdoblje.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-04",
+  "bylaw": "2025/114/1654",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/114/1654",
+   "title": "Uredba o sadržaju podataka u Središnjem registru stanovništva",
+   "id": "2025/114/1654#5",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 10 st. 4",
+   "bylaw_quote": "upisuju se podaci o obrazovanju strane osobe.",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 10 st. 3 t. 1 i st. 5 (NN 67/2025, 2025/67/856)",
+   "law_quote": "Vlada Republike Hrvatske uredbom propisuje sadržaj podataka iz stavaka 2. i 3. ovoga članka.",
+   "explanation": "Zakon nalaže Vladi da uredbom propiše sadržaj podataka iz st. 3, uključujući obrazovanje stranaca iz MUP-ovih zbirki. Čl. 10 st. 4 Uredbe samo ponavlja 'podaci o obrazovanju strane osobe', bez ijednog konkretnog podatka (za razliku od st. 1-3 koji nabrajaju točke). Sadržaj nije propisan, pa nema ni preciznih granica obrade (Ustav čl. 37) niti se na njega može pozivati u čl. 6-26 Pravilnika 2026/71/857 (npr. čl. 11, 14, 15, 26 upućuju na 'članka 10. stavka 4. Uredbe').",
+   "defence": "Sadržaj određuje izvor (zbirke MUP-a o strancima) i 'podaci o obrazovanju' su dovoljno određeni pojam; tehnički opis ide u Poslovne specifikacije (čl. 16).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-07",
+  "bylaw": "2025/157/2364",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/157/2364",
+   "title": "Pravilnik o sadržaju podataka u izjavama i podataka u Središnjem registru stanovništva te o identifikacijskim oznakama kućanstava",
+   "id": "2025/157/2364#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6",
+   "bylaw_quote": "U izjavama iz članka 3. do članka 5. ovoga Pravilnika, osoba dostavlja podatke za kontakt",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 10 st. 4 t. 4, čl. 13 st. 2, čl. 17 (NN 67/2025, 2025/67/856)",
+   "law_quote": "Podnošenje izjava iz stavka 1. ovoga članka je dobrovoljno.",
+   "explanation": "Zakon podatke za kontakt navodi kao zasebnu, dobrovoljnu kategoriju (čl. 10 st. 4 t. 4), a čl. 13 st. 2 kaže da je podnošenje izjava dobrovoljno. Čl. 6 Pravilnika glagolom 'dostavlja' ugrađuje kontaktne podatke (telefon, e-pošta i neodređeno 'ostalo') u svaku izjavu o izvanbračnoj zajednici, vjeri/jeziku i nacionalnosti, tako da je izjava o npr. nacionalnosti bez kontakta nepotpuna. To je obveza koja ne proizlazi iz Zakona, a otvorena kategorija 'ostalo' ne određuje podatke (Ustav čl. 37). Zakon čl. 17 delegira 'obvezne podatke' izjave o kontaktu, ali ne i prisilu kontakta u drugim izjavama.",
+   "defence": "Čl. 17 Zakona ovlašćuje ministra da propiše obvezne podatke izjava; kontakt je potreban za obavijest drugom partneru (čl. 14 st. 3).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-08",
+  "bylaw": "2025/157/2364",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/157/2364",
+   "title": "Pravilnik o sadržaju podataka u izjavama i podataka u Središnjem registru stanovništva te o identifikacijskim oznakama kućanstava",
+   "id": "2025/157/2364#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 st. 1-2",
+   "bylaw_quote": "u Središnjem registru generira se jedno kućanstvo s identifikacijskom oznakom stambene jedinice te osobe",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 26 st. 1-2 (NN 67/2025, 2025/67/856)",
+   "law_quote": "Ako u istoj stambenoj jedinici ima više kućanstava, identifikacijsku oznaku kućanstva čini identifikacijska oznaka stambene jedinice kojoj se dodaje slijedni broj.",
+   "explanation": "Prema Zakonu svako kućanstvo ima jedinstvenu oznaku, a ako je u istoj stambenoj jedinici više kućanstava oznaci stambene jedinice dodaje se slijedni broj. Čl. 12 Pravilnika kućanstvu iz izjave o članovima kućanstva (čl. 24-25 Zakona) dodjeljuje oznaku stambene jedinice podnositelja bez slijednog broja (za razliku od čl. 11 st. 2). Ako u toj jedinici već postoji kućanstvo (npr. podstanar, drugi par), dva kućanstva dobila bi istu oznaku, što je protivno čl. 26 st. 1-2.",
+   "defence": "Izjavom podnositelj zamjenjuje kućanstvo iz čl. 23 pa u jedinici ostaje jedno kućanstvo; čl. 11 st. 2 općenito vrijedi i za čl. 12.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-09",
+  "bylaw": "2025/157/2364",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/157/2364",
+   "title": "Pravilnik o sadržaju podataka u izjavama i podataka u Središnjem registru stanovništva te o identifikacijskim oznakama kućanstava",
+   "id": "2025/157/2364#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 13 st. 2",
+   "bylaw_quote": "promjena prebivališta",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 25 st. 1 (NN 67/2025, 2025/67/856)",
+   "law_quote": "članom kućanstva može se smatrati i osoba ili osobe koje ne nastanjuju istu stambenu jedinicu bez obzira na srodstvo, ako te osobe zajedno privređuju i troše.",
+   "explanation": "Čl. 13 Pravilnika proglašava promjenu prebivališta ili stambene jedinice okolnošću koja 'dovodi do prestanka' kućanstva (oznaka postaje neaktivna). Zakon čl. 25 izričito dopušta kućanstvo osoba koje ne žive u istoj stambenoj jedinici; za takvo kućanstvo preseljenje jednog člana ne bi smjelo samo po sebi prekinuti kućanstvo. Pravilnik time propisuje razlog prestanka koji Zakon ne zna i koji može ukinuti prava vezana uz kućanstvo (čl. 46 Zakona).",
+   "defence": "Pravilnik govori o 'okolnostima koje dovode do prestanka i promjene', dakle ne automatski; kućanstvo se obnavlja novom izjavom.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-14",
+  "bylaw": "2026/71/857",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/71/857",
+   "title": "Pravilnik o izdavanju potvrde i korištenju podataka iz Središnjeg registra stanovništva",
+   "id": "2026/71/857#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 2 st. 2",
+   "bylaw_quote": "U Potvrdi se iskazuju sljedeći podaci:",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 28 st. 1-2 i čl. 36 (NN 67/2025, 2025/67/856)",
+   "law_quote": "Na zahtjev upisane osobe Porezna uprava izdaje potvrdu o podacima upisanim u Središnji registar za tu osobu, bez naknade.",
+   "explanation": "Zakon daje osobi pravo na potvrdu o svim 'podacima upisanim u Središnji registar za tu osobu' (javna isprava, st. 3). Čl. 2 st. 2 Pravilnika iscrpno nabraja samo podatke po Uredbi i podatke iz dobrovoljnih izjava, pa izostaju podaci generirani u registru: srodstvo (čl. 18-19), kućanstvo i njegova identifikacijska oznaka (čl. 22-26, uključujući kućanstva generirana po službenoj dužnosti), podaci o institucionalnom kućanstvu te oznaka 'podatak u provjeri' je dodana tek čl. 3. Time je sadržaj potvrde uži od prava iz čl. 28 st. 2; čl. 36 delegira 'sadržaj potvrde', ali ne i njegovo sužavanje ispod 'podataka upisanih'.",
+   "defence": "Čl. 36 Zakona izričito delegira 'sadržaj potvrde'; generirani podaci su izvedeni i osoba uvid ima prema čl. 28 st. 1 u svim podacima.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-15",
+  "bylaw": "2026/71/857",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/71/857",
+   "title": "Pravilnik o izdavanju potvrde i korištenju podataka iz Središnjeg registra stanovništva",
+   "id": "2026/71/857#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16 st. 2 i čl. 21",
+   "bylaw_quote": "članka 9. točaka 1. do 3., 5. i 7. do 10.",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 30 st. 1 i čl. 4 (NN 67/2025, 2025/67/856)",
+   "law_quote": "Podatke iz Središnjeg registra mogu koristiti bez naknade korisnici podataka za obavljanje poslova iz svoje nadležnosti, na temelju posebnih propisa.",
+   "explanation": "Čl. 16 st. 2 daje Ministarstvu zaštite okoliša pristup podacima o invaliditetu (čl. 9 Uredbe: postotak oštećenja organizma, stupanj funkcionalnog oštećenja itd.) za identifikaciju korisnika mjera, energetsko siromaštvo i praćenje emisija; čl. 21 daje Ministarstvu pravosuđa, uprave i digitalne transformacije cijeli čl. 9 Uredbe za EU lisnicu digitalnog identiteta. To su zdravstveni podaci posebne kategorije; zadaće iz navedenih 'propisa o klimatskim promjenama' ili o lisnici ne pokazuju potrebu za njima. Zakon čl. 30 st. 1 dopušta uporabu samo za poslove iz nadležnosti na temelju posebnih propisa, a čl. 4 traži sukladnost sa zaštitom osobnih podataka (Ustav čl. 37 st. 3, čl. 16 razmjernost). Podzakonski akt ne može sam stvoriti osnovu.",
+   "defence": "Čl. 36 Zakona delegira 'svrhu, sadržaj i obuhvat pristupa' pojedinom korisniku; invaliditet je upisan u opći dio na temelju zakona, a socijalne mjere klimatske politike mogu ciljati osobe s invaliditetom.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G289-16",
+  "bylaw": "2026/71/857",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/71/857",
+   "title": "Pravilnik o izdavanju potvrde i korištenju podataka iz Središnjeg registra stanovništva",
+   "id": "2026/71/857#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22",
+   "bylaw_quote": "analitičke obrade fizičkih osoba koje djeluju u svojstvu članova, prokurista, ovlaštenih zastupnika u pravnim osobama",
+   "law_provision": "Zakon o Središnjem registru stanovništva, čl. 30 st. 1 i čl. 3 (NN 67/2025, 2025/67/856)",
+   "law_quote": "Podatke iz Središnjeg registra mogu koristiti bez naknade korisnici podataka za obavljanje poslova iz svoje nadležnosti, na temelju posebnih propisa.",
+   "explanation": "Carinskoj upravi čl. 22 daje širok skup podataka (srodstvo/kućanstvo, vlasništvo nekretnina, zdravstveno i mirovinsko osiguranje, radni podaci) za 'analitičku obradu' fizičkih osoba i njihove 'direktne ili indirektne povezanosti s drugim pravnim osobama i obrtima preko člana obitelji i/ili kućanstva' te za 'upravljanje ljudskim potencijalima'. Svrha je opća profilacija, a ne obavljanje konkretnog posla iz nadležnosti 'na temelju posebnih propisa' (čl. 30 st. 1), i nije povezana s podacima o osiguranju (Uredba čl. 11, 12). Ustav čl. 37 st. 3 zabranjuje uporabu protivnu svrsi prikupljanja.",
+   "defence": "Čl. 36 Zakona delegira svrhu pristupa pojedinog korisnika; Carinska uprava ima porezne i ovršne zadaće, a čl. 3 Zakona spominje 'porezne i druge postupke'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
