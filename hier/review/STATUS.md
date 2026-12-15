@@ -604,3 +604,27 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   strategic-planning law (čl. 14, 26, 48 after 2022/151/2349) and of the AIF pravilnici are stale.
 - Not cached: Ustavni sud U-II-2645/2021 (2021/125/2130), HAK Statut, Uredba 2024/22/354. Not checked: EU texts
   (Dir. 2004/42, 2010/75, AIFMD, Reg. 1370/2007), Geneva Convention on road traffic.
+
+## Rounds 31-32 (2026-12-15/16; dorian/claude-code, user: "Do large batches with usage limit of 80%")
+- Integrated here: G263-G273 (11 batches): ustanove (Vlada founding uredbe), pas pomagač, rodiljne i roditeljske
+  potpore, invazivne strane vrste, mirovinska osiguravajuća društva, proračun, voda za ljudsku potrošnju, ceste,
+  radiološka i nuklearna sigurnost, mirovinsko osiguranje 2025, privatna zaštita. Rounds now planned at
+  `new 60 6` again (round 33: G274-G285, round 34: G286-G297, in review or adjudication).
+- Results: 90 rows adjudicated: 39 confirmed (21 high, 12 medium, 2 low; plus 3 lapsed and 1 repealed act),
+  49 rejected, 2 unsure (G264-00 castration rule depends on IGDF/ADI standards; G269-12 consent of the European-
+  affairs minister not visible in NN).
+- Report: law-group final 1368 (708 high / 607 medium / 53 low); 788 of 1370 new bylaws in force have a confirmed
+  defect (480 a high one).
+- Strongest: road-patrol work closed to every person with a disability (G270-07); retrofitting hot-water return
+  lines in existing hotels, hospitals and ships by 31.12.2025 (G269-17); a personal reactor-operator licence and
+  Ministry approval of plant changes and dose limits that the nuclear-safety law does not provide (G271-15/00/05);
+  a lifetime exam ban after three failures, card and exam fees, and no-fault liability of inspectors for lost IDs
+  (G273-01/00/03/11); a pension-review register declared "tajni podatak" (G272-04); online publication of private
+  donors of cultural institutions (G268-13); duty to return assistance-dog cards within 8 days (G264-09).
+- Cost: 5.2M subagent tokens (G263-G273).
+- Notes: our consolidations miss NN 156/25 (repeal of Zakon o cestama čl. 9 st. 1-18) and NN 133/23 (čl. 88-89);
+  the 2017 Vojna policija and 2018 nuclear pravilnici still name bodies abolished in 2018. One adjudicator (G265)
+  killed a process it thought was its own; prompts now forbid stopping processes an agent did not start.
+- Not cached: HAPU wind-up decision text (2000/54/1204), Ispravak 2023/88/1384, Government guarantee and travel
+  decisions. Not checked: EU texts (Dir. 2020/2184, 2014/87, 2013/59, 2011/85, 2022/362, Reg. 1143/2014), IGDF/ADI
+  standards.
