@@ -484,3 +484,46 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   ZSDU, the HNB decisions 2003/95/1213, 2005/59/1140, 2009/1/29, Pravilnik o poslovima s posebnim uvjetima rada
   NN 5/84. The G153 reviewer missed the ZVOZD amendment 2026/110/1308 (adjudicator checked it; čl. 26 st. 2 unchanged).
 - Not checked: EU texts (Dir. 2005/36, 2009/148, noise directive, GDPR, TFEU free movement for G152-01 and G158-21).
+
+## Rounds 16 and 18-23 (2026-12-14/15; integrate-r23 by dorian/claude-code)
+- Batches: G140-G149 (planned in round 16 by matija/claude-code) and G160-G198, planned (plan-r18 to r21) and run by
+  vvaluemedia-sudo/claude-code; G199-G228 (the rest of plan-r21, plan-r22, plan-r23) by dorian/claude-code. Same
+  pipeline as rounds 10-17 (reviewer Sonnet, adjudicator Opus). Stopped after G228 at the 95% weekly usage cap.
+- Results, adjudicated rows (confirmed / rejected / unsure):
+  - G140-G149: 99 rows, 49/40/10 (21 high, 21 medium, 1 low, 6 lapse or repeal claims).
+  - G160-G198: 435 rows, 230/182/23 (81 high, 133 medium, 7 low, 9 lapse, repeal or orphan claims; 1 lapse claim
+    rejected).
+  - G199-G228: 270 rows, 134/128/8 (63 high, 62 medium, 4 low, 5 lapse or repeal claims).
+- Report: law-group final 1182 (609 high / 527 medium / 46 low) over 1196 bylaws in 228 batches, up from 799 over
+  794; 665 of 1085 new bylaws in force have a confirmed defect (405 a high one); 81 new bylaws not in force.
+- Strongest, G140-G198: GMO field-trial applications closed to individuals (G147-14); a year for a hotel quality
+  mark against ZUP's 60 days (G165-19); HANFA position-report duties kept after their legal basis was deleted
+  (G166-15); antiques dealers made to certify clean title and report every sale (G167-10/11); border-police data
+  kept up to 15 years where the law allows 10 (G180-00); the notaries' chamber ordering courts to report to its
+  archive (G182-14); a 20,000 kn cap on car-adaptation refunds the law promises at invoiced cost (G187-09); students'
+  free-textbook right with no rules to claim it (G187-39); an exam fee left to an unpublished decision (G189-00).
+- Strongest, G199-G228: right of appeal removed for vehicle conformity refusals (G207-08) and inspection-station
+  staff taking number plates (G207-25); effective interest rate left out of business leasing contracts (G208-16);
+  a criminal-record bar for water-utility jobs set by uredba (G217-04); park wardens telling a person who refuses a search to
+  wait for the police, and owners told to clear their land (G216-07/12); home-stay hosts the law exempts pulled into food
+  registration (G224-00) and a Croatian-seat condition for feed importers set by naputak (G224-23); police told to
+  arrest anyone merely suspected of breaching a protective measure (G226-14) and a bar without time limit on treatment
+  providers with any pending case or conviction (G226-04); pupils' absence for a protest "ne može se opravdati" (G227-13); a
+  diplomat's spouse loses a whole year of pension insurance after more than 60 days of unjustified absence (G228-02).
+- Spot check of G140-G198: 11 rows re-adjudicated blind (Opus) agree on 8. G187-27 (confirmed medium) and G195-06
+  (confirmed low) were rejected blind; G167-23 (rejected: a naputak removing an inspector's card and badge outside
+  ZDS čl. 126-127) was confirmed high blind; G177-14 rated high instead of medium. The outputs were not changed.
+  Quotes of all 279 confirmed rows checked again by script: 558 of 558 verbatim.
+- Cost: 36.6M subagent tokens recorded with task.py done (22.3M for G140-G149 and G160-G198, 14.3M for
+  G199-G228), plus 0.33M for the spot check. Weekly usage on the maintainer's account 84% (12:32Z) -> 93% (14:45Z)
+  for G199-G228 (155 bylaws) and the spot check.
+- Notes: G200 adjudicator's side note, not adjudicated or checked: Zakon o zaštiti pučanstva od zaraznih bolesti
+  čl. 62 was deleted in 2017, but the funeral rulebook čl. 11 and 19 still approve exhumations. 2026/22/257 cites "članka 86. stavka 3.", which is st. 1 since 2018 (G227).
+  hier/review/scratch/check_adj_quotes.py only reads the acts a row names: G207-19's quote is in the amending act
+  2019/2/42 (checked by hand).
+- Consolidation gaps: the school law čl. 152 (the 2023 instruction quotes "ovog Zakona," where the text reads
+  "ovoga Zakona,"); 2015/64/1232 misses part of 2025/50/648; no consolidated text for 2003/22/322 or 2009/15/316
+  (rebuilt from the NN acts by the reviewers).
+- Not checked: EU texts (Dir. 2000/78 for G228-01, Reg. 2017/625 for G224, GDPR for G216-09); whether ministerial
+  consents under ZSDU čl. 38 were given (G224-11/24/30 unsure); unpublished ministerial decisions on hardship
+  supplements (G228-04).

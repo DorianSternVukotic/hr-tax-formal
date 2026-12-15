@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 794 bylaws in 149 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 764 were new. Of the new ones, 62 turned out repealed or lapsed; of the 702 in force, 441 have a confirmed defect (278 a high one): 439 high and 312 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
+- **Law-grouped review, 1196 bylaws in 228 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 1166 were new. Of the new ones, 81 turned out repealed or lapsed; of the 1085 in force, 665 have a confirmed defect (405 a high one): 601 high and 522 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -62,8 +62,8 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
 - **Pravilnik o ovlaštenjima za izradu elaborata zaštite od požara** (NN 2011/141/2825, čl. 5 st. 1): The rulebook refuses a fire-safety study licence to anyone with a fire-related conviction, a bar the law does not contain.
 - **Pravilnik o načinu obavljanja i organiziranja vozačkih ispita te načinu izdavanja i oduzimanja dopuštenja ovlaštenom ispitivaču** (NN 2011/141/2829, čl. 6 st. 1 t. 1): The law only bars an examiner who fails or misses a competence check from working until he passes, but the rulebook takes his licence away altogether.
 - **Pravilnik o načinu izvršavanja sigurnosne mjere obveznog psihijatrijskog liječenja i obveznog liječenja od ovisnosti izrečene maloljetnicima** (NN 2013/150/3177, čl. 9): A health-ministry rulebook lets a treatment team decide how long a minor's court-ordered compulsory psychiatric or addiction treatment lasts, though the law gives that decision to the juvenile court.
+- **Pravilnik o utvrđivanju sukladnosti motornih vozila i njihovih prikolica** (NN 2013/80/1692, čl. 36 st. 2): The rulebook takes away the right to appeal against a refusal of a vehicle conformity certificate, which only a law can do.
 - **Pravilnik o bitnim zahtjevima, razvrstavanju, upisu proizvođača u očevidnik proizvođača, upisu medicinskih proizvoda u očevidnik medicinskih proizvoda te ocjenjivanju sukladnosti medicinskih proizvoda** (NN 2013/84/1875, čl. 12): To register as a medical-device maker, the rulebook demands proof of 'enough' qualified staff and of owned or rented production premises, conditions the law never set and did not let the minister add.
-- **Uredba o jediničnim naknadama ... posebne naknade za okoliš na vozila na motorni pogon** (NN 2014/114/2168, čl. 6. i čl. 8.): The car environmental fee is raised by up to 100% based on kilometres driven, a factor the law does not list as a basis for the fee.
 
 ## Laws in force: what the detectors found and how precise they were
 
@@ -112,23 +112,23 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-12T01:11:04+00:00: **4,368,295,333 tokens** in 24,154 model requests: 4,227,809,200 read from the prompt cache, 112,218,306 new input, 28,267,827 output (of which 17,116,005 thinking). Main session 424,774,834; 328 sub-agents 3,943,520,499. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-15T14:45:21+00:00: **5,039,202,646 tokens** in 27,959 model requests: 4,871,953,110 read from the prompt cache, 133,012,610 new input, 34,236,926 output (of which 20,883,882 thinking). Main session 529,570,505; 403 sub-agents 4,509,632,141. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
-| Adjudicate law-group | 96 | 1,216,726,133 | 8,860,704 |
+| Adjudicate law-group | 126 | 1,519,358,473 | 11,077,937 |
+| Law-group review | 121 | 822,730,609 | 6,211,757 |
 | Scale review | 36 | 660,745,308 | 3,988,123 |
-| Law-group review | 91 | 647,029,971 | 4,774,626 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
+| Maintainer's private work (not in this repository) | 28 | 190,559,598 | 2,891,298 |
 | Adjudicate pilot batch | 6 | 69,557,054 | 495,900 |
 | Verify re-enactment of annulled laws | 1 | 48,652,936 | 146,373 |
 | Verify orphan bylaws pack H2-1 | 1 | 43,581,266 | 203,364 |
 | Verify re-enactment of annulled bylaws | 1 | 39,449,999 | 118,125 |
 | Verify orphan bylaws pack H2-2 | 1 | 39,394,809 | 210,915 |
 | Verify orphan bylaws pack H2-0 | 1 | 29,920,704 | 135,308 |
-| Verify retroactive/basis pack HX-0 | 1 | 29,804,580 | 135,578 |
-| other verification (35 kinds) | 35 | 403,225,220 | 2,507,648 |
+| other verification (23 kinds) | 23 | 330,248,866 | 1,745,971 |
 
 ## Appendices
 
