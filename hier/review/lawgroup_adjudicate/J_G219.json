@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G219-00",
+  "bylaw": "2013/70/1390",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1390",
+   "title": "Pravilnik o načinu rada Državnog registra o medicinski pomognutoj oplodnji i dodjeli jedinstvenog identifikacijskog broja",
+   "id": "2013/70/1390#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 2",
+   "bylaw_quote": "Zahtjevu za davanje odobrenja ministra nadležnog za zdravlje za provođenje postupaka iz članka 38. stavka 2. točke 3. i 4. Zakona zdravstvena ustanova mora priložiti sklopljeni predugovor o uvjetima korištenja usluga Državnog registra",
+   "law_provision": "Zakon o medicinski pomognutoj oplodnji, čl. 40. st. 1. (NN 86/2012)",
+   "law_quote": "Zahtjev za davanjem odobrenja iz članka 38. ovoga Zakona zdravstvena ustanova podnosi ministarstvu nadležnom za zdravlje (u daljnjem tekstu: ministarstvo), a mora sadržavati:",
+   "explanation": "Čl. 40 st. 1 Zakona lists what the application for the ministerial approval must contain (eight items, none is a contract with the Državni registar), and čl. 39 st. 1 and 4 list the conditions for the approval (prostor, radnici, oprema, sustav kvalitete). The only authorisation behind this Pravilnik, čl. 52 st. 4, covers \"način rada Državnog registra i dodjele jedinstvenog identifikacijskog broja\". Čl. 7 adds a new document to the application and so a new condition for obtaining an approval needed to practise (Ustav čl. 16, 49, 54), for ICSI and freezing only. I searched the whole Zakon for \"ugovor\" (only čl. 39 st. 5 on a substitute-treatment contract and čl. 21 on donation) and for the Registry: nothing authorises a user contract or a pre-contract. Čl. 7 also refers to \"stavka 1.\" though the article has no numbered paragraphs, and speaks of \"ugovor\" in one sentence and \"predugovor\" in the next.",
+   "defence": "The Registry is run by the ministry and čl. 47 st. 3 obliges every authorised institution to deliver its data to it, so a technical connection agreement is part of \"način rada\" of the Registry; the application list in čl. 40 is not stated to be exhaustive (\"mora sadržavati\" sets a minimum).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G219-03",
+  "bylaw": "2013/70/1393",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1393",
+   "title": "Pravilnik o načinu izvješćivanja te o načinu vođenja evidencije i rokovima izvješćivanja o ozbiljnim štetnim događajima i ozbiljnim štetnim reakcijama u postupcima medicinski pomognute oplodnje",
+   "id": "2013/70/1393#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 2",
+   "bylaw_quote": "Zdravstvena ustanova koja obavlja djelatnosti prijevoza osoba, zbrinjavanja i bolničkog liječenja komplikacija vezanih uz postupke medicinske oplodnje te trudnoće i porođaja obvezna je bez odgađanja izvijestiti Ministarstvo o svakoj ozbiljnoj štetnoj reakciji i ozbiljnom štetnom događaju.",
+   "law_provision": "Zakon o medicinski pomognutoj oplodnji, čl. 49. st. 2. (NN 86/2012)",
+   "law_quote": "O svakom ozbiljnom štetnom događaju i ozbiljnoj štetnoj reakciji ovlaštene zdravstvene ustanove obvezne su pisanim putem bez odgađanja izvijestiti ministarstvo.",
+   "explanation": "The Zakon imposes the reporting duty (čl. 49 st. 1-2) only on \"ovlaštene zdravstvene ustanove\", i.e. those with the ministerial approval under čl. 38; čl. 49 st. 3 authorises only the manner, records and deadlines of that reporting. Čl. 5 st. 2 of the Pravilnik extends a duty to report \"bez odgađanja\" to any health institution that transports patients or treats complications, pregnancy or delivery, which are not authorised institutions; those entities are not in čl. 56-57 (prekršaji) either, so the extension has no basis in the Zakon. Similarly čl. 4 st. 3 puts a personal reporting duty on \"stručni radnici\" to report to the bank. I searched the Zakon for other provisions that bind non-authorised institutions (čl. 46-49, 55-57, 38): none. Imposing a duty on a new class of addressees is a matter for law (Ustav čl. 16, 49), so high.",
+   "defence": "Directive 2006/86/EZ requires tracing and reporting of adverse reactions by users of tissues and cells, and a duty to inform the ministry is a mild obligation within \"način izvješćivanja\"; unauthorised hospitals treating complications are the natural source of such reports.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G219-04",
+  "bylaw": "2013/70/1393",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1393",
+   "title": "Pravilnik o načinu izvješćivanja te o načinu vođenja evidencije i rokovima izvješćivanja o ozbiljnim štetnim događajima i ozbiljnim štetnim reakcijama u postupcima medicinski pomognute oplodnje",
+   "id": "2013/70/1393#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 2 i čl. 7",
+   "bylaw_quote": "koje obavlja procjenu ozbiljne štetne reakcije ili ozbiljnog štetnog događaja i utvrđuje mjere postupanja.",
+   "law_provision": "Zakon o medicinski pomognutoj oplodnji, čl. 50. st. 1. (NN 86/2012)",
+   "law_quote": "Radi sustavnog praćenja pojava, razmatranja pitanja i obavljanja drugih poslova u vezi s primjenom ovoga Zakona, ministar osniva i imenuje Nacionalno povjerenstvo za medicinski pomognutu oplodnju",
+   "explanation": "The Zakon creates one expert body, the Nacionalno povjerenstvo (čl. 50-51), whose list of tasks contains no biovigilance, and gives the ministry the register and the reports (čl. 49 st. 4-5) and the inspection supervision (čl. 55). The Pravilnik creates a new \"Povjerenstvo za biovigilanciju u medicinski pomognutoj oplodnji\", appointed by the minister, which assesses events and \"utvrđuje mjere postupanja\" (decides measures). I searched the Zakon for \"biovigil\" and \"povjerenstvo\": nothing authorises it, and čl. 49 st. 3 covers only manner, records and deadlines of reporting. Giving an organ the power to determine measures is a competence rule that belongs to law (Ustav čl. 16, 19).",
+   "defence": "A minister may set up advisory bodies for his own sphere; the commission only assesses and proposes, and the measures are then adopted by the ministry (and the inspection under čl. 55), so no competence of third parties is changed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G219-06",
+  "bylaw": "2013/70/1396",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1396",
+   "title": "Pravilnik o uvjetima u pogledu prostora, medicinsko-tehničke opreme i sustava kvalitete za provođenje postupaka medicinski pomognute oplodnje",
+   "id": "2013/70/1396#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 13 st. 2",
+   "bylaw_quote": "Ako zdravstvena ustanova ne provede usklađivanje u roku iz stavka 1. ovoga članka, odobrenje prestaje važiti.",
+   "law_provision": "Zakon o medicinski pomognutoj oplodnji, čl. 42. st. 1. (NN 86/2012)",
+   "law_quote": "Ministar donosi rješenje o oduzimanju odobrenja iz članka 38. ovoga Zakona ako utvrdi da zdravstvena ustanova:",
+   "explanation": "The Zakon allows an approval to end before its five-year term (čl. 39 st. 2) only by the minister's rješenje on withdrawal (čl. 42), on a proposal of the Nacionalno povjerenstvo (st. 2), with the right to an administrative dispute (čl. 39 st. 3) and the ZUP procedure. Čl. 13 st. 2 makes the approval lapse by operation of the Pravilnik, without a decision, a hearing or a proposal, which bypasses the procedure and the remedy and imposes a sanction (loss of the right to perform the activity) that neither čl. 39 st. 7 (conditions on prostor, oprema, sustav kvalitete) nor any other article authorises. I searched the Zakon for \"prestaje\", \"oduzim\" and \"važiti\": only čl. 42 and the closing čl. 63. Status today: the six-month deadline of st. 1 ran out in 2014, so the clause is spent in its effect; the conflict is recorded because lapse by operation of the Pravilnik would have deprived institutions of approvals without a decision. If the adjudicator treats it as spent, the finding is weaker.",
+   "defence": "Čl. 42 st. 1 pt 1 (institution \"više ne ispunjava uvjete iz članka 39.\") already allows withdrawal, so the Pravilnik only anticipates the result; and the clause is a transitional rule that has been spent since 2014.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G219-07",
+  "bylaw": "2013/70/1398",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1398",
+   "title": "Pravilnik o minimalnim uvjetima u pogledu prostora, radnika i medicinsko-tehničke opreme za obavljane djelatnosti banke spolnih stanica, spolnih tkiva i zametaka",
+   "id": "2013/70/1398#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 8 st. 2",
+   "bylaw_quote": "Ako Banka ne provede usklađivanje u roku iz stavka 1. ovoga članka odobrenje prestaje važiti.",
+   "law_provision": "Zakon o medicinski pomognutoj oplodnji, čl. 22. st. 3. (NN 86/2012)",
+   "law_quote": "Odobrenje za rad banke spolnih stanica, spolnih tkiva i zametaka daje ministar rješenjem.",
+   "explanation": "Čl. 22 st. 4 authorises only the \"minimalne uvjete u pogledu prostora, radnika i medicinsko-tehničke opreme\" of a bank. The approval of a bank is given by a rješenje (st. 3), and the Zakon provides for withdrawal of the approval only by rješenje (čl. 42 st. 1, which names the approval under čl. 38; the bank approval under čl. 22 st. 3 has no explicit withdrawal rule, so čl. 42 applies by analogy at best). Čl. 8 st. 2 makes the approval lapse automatically after six months, a sanction and loss of a right with no basis in the Zakon and without a decision against which a remedy lies. I searched the Zakon for \"prestaje\" and \"oduzim\": only čl. 42. As with 2013/70/1396 čl. 13, the six-month period ran out in 2013-2014, so the clause is spent today.",
+   "defence": "A transitional rule that ties continued approval to meeting minimal conditions; spent since 2014; the Zakon itself lets approval go when the conditions are no longer met.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G219-09",
+  "bylaw": "2013/70/1398",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/70/1398",
+   "title": "Pravilnik o minimalnim uvjetima u pogledu prostora, radnika i medicinsko-tehničke opreme za obavljane djelatnosti banke spolnih stanica, spolnih tkiva i zametaka",
+   "id": "2013/70/1398#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 3",
+   "bylaw_quote": "Državni registar o medicinski pomognutoj oplodnji mora sadržavati podatke o primljenim, obrađenim, pohranjenim, otpuštenim ili odbačenim spolnim stanicama",
+   "law_provision": "Zakon o medicinski pomognutoj oplodnji, čl. 52. st. 1. (NN 86/2012)",
+   "law_quote": "Državni registar sadrži podatke o korisnicima postupaka medicinski pomognute oplodnje, o rođenju djeteta začetog medicinski pomognutom oplodnjom s darovanim spolnim stanicama i zamecima prema odredbama ovoga Zakona te o rođenju djeteta začetog homolognom oplodnjom.",
+   "explanation": "The content of the Državni registar is set by čl. 52 st. 1-2 (users, births, donors) and its operation by the registry Pravilnik (2013/70/1390), while čl. 22 st. 4, the only basis of this Pravilnik, covers minimum conditions of space, staff and equipment of the bank. Čl. 5 st. 3 widens the content of the Registry to all processing phases of gametes (\"primljene, obrađene, pohranjene, otpuštene ili odbačene\") and to third parties involved, which is the data of the bank's own register of st. 2 and 4 (the text seems to mix up the two registers). Widening the data processed in a central registry of sensitive data is for law (Ustav čl. 37).",
+   "defence": "The sentence is probably a drafting slip for the bank's own register (st. 2 and 4); read that way it binds only the bank and the Directive 2006/17 traceability requirement.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
