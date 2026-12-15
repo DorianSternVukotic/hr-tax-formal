@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G201-00",
+  "bylaw": "2021/26/581",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/26/581",
+   "title": "Naputak o ustroju, vođenju i korištenju podataka iz statističkih registara Državnog zavoda za statistiku",
+   "id": "2021/26/581#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 11 st. 2-3",
+   "bylaw_quote": "Preslika sadržaja registara čuva se najmanje 30 godina u svrhu analize.",
+   "law_provision": "Zakon o službenoj statistici, čl. 55 (2020/25/598); čl. 81 st. 1",
+   "law_quote": "Način čuvanja, vrijeme, tehnika i organizacija čuvanja statističkoga gradiva uređuje se pravilnikom koji donosi glavni ravnatelj Zavoda",
+   "explanation": "Čl. 55 reserves the retention period ('vrijeme') of statistical material to a pravilnik, while čl. 56 st. 3 (the basis of this act) only lets a naputak regulate establishment, keeping and use of registers. The Naputak itself fixes a 30-year retention period for the yearly register copies, which fall under 'statističko gradivo' (čl. 5 st. 1 t. 17: results, statistical reports, analyses). I searched the law for another basis and for a čl. 55 pravilnik in the NN index (title search) and found none, so the period is set in an act of the wrong kind. Čl. 81 st. 1 required the implementing regulations under čl. 55 within 12 months.",
+   "defence": "Retention of register snapshots is part of 'vođenje' (keeping) registers under čl. 56 st. 3, and a register copy is arguably not 'statističko gradivo' in the sense of čl. 5; the period only binds DZS itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G201-02",
+  "bylaw": "2021/59/1140",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/59/1140",
+   "title": "Pravilnik o pristupu povjerljivim podacima Državnog zavoda za statistiku unutar sustava službene statistike",
+   "id": "2021/59/1140#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 i čl. 6 st. 1-3",
+   "bylaw_quote": "Zavod može drugim nositeljima službene statistike u Republici Hrvatskoj omogućiti pristup povjerljivim podacima",
+   "law_provision": "Zakon o službenoj statistici, čl. 67 st. 1-2 (2020/25/598)",
+   "law_quote": "imaju pravo pristupa povjerljivim statističkim podacima prikupljenima statističkim istraživanjima koja provode drugi nositelji službene statistike, pod uvjetom da je to potrebno",
+   "explanation": "Čl. 67 st. 1 gives DZS and other nositelji a right of access when it is necessary and justified, and čl. 67 st. 2 only authorises the pravilnik to regulate the manner of access and of protection measures. The Pravilnik turns the right into a discretionary permission ('može omogućiti'), makes access depend on a chain of opinions and a decision of the glavni ravnatelj (čl. 6) and adds a condition of its own (čl. 5 st. 2: the requester must show why non-confidential data would not do). I searched the whole law and found no provision making such access discretionary. The Pravilnik also sets no remedy for a refusal.",
+   "defence": "Čl. 67 st. 1 itself makes the right conditional on necessity and justification, so someone must assess them, and the Pravilnik only regulates that assessment ('način pristupa'); čl. 5 st. 2 is a way of showing 'opravdana'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G201-03",
+  "bylaw": "2021/78/1464",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/78/1464",
+   "title": "Naputak o pravilima i metodama zaštite pri diseminaciji službenih statističkih podataka Državnog zavoda za statistiku",
+   "id": "2021/78/1464#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 2",
+   "bylaw_quote": "Statistička povjerljivost u smislu ovoga Naputka ne odnosi se na podatke tijela javne vlasti, osim u slučajevima kada je informacija profesionalna ili poslovna tajna",
+   "law_provision": "Zakon o službenoj statistici, čl. 63 (2020/25/598)",
+   "law_quote": "statistički podaci o fizičkim ili pravnim osobama, ako se oni izravno ili neizravno mogu dovesti u vezu s fizičkom ili pravnom osobom, statistički su povjerljivi i službena su tajna",
+   "explanation": "Čl. 63 makes statistical data on any natural or legal person confidential and an official secret once they can be linked to the person; it has no exception for public authorities (čl. 5 st. 1 t. 23 defines them as legal persons, which are reporting units under t. 5). The Naputak, issued under čl. 58 st. 4 (conditions and manner of dissemination), removes public authorities from statistical confidentiality except where another law protects the data. I searched the law for an exception for public bodies and found none; čl. 58 st. 1 also requires dissemination in unidentifiable form for all units.",
+   "defence": "Data of public bodies are in principle public under access-to-information rules, and the Naputak keeps protection where a special law makes the information secret; the EU regulation also speaks of confidentiality for units whose disclosure would harm them.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G201-04",
+  "bylaw": "2021/78/1464",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/78/1464",
+   "title": "Naputak o pravilima i metodama zaštite pri diseminaciji službenih statističkih podataka Državnog zavoda za statistiku",
+   "id": "2021/78/1464#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 1-2",
+   "bylaw_quote": "Primjena načela »pasivne povjerljivosti« znači da se zaštita povjerljivih statističkih podataka provodi samo na zahtjev izvještajnih jedinica",
+   "law_provision": "Zakon o službenoj statistici, čl. 58 st. 1 i čl. 65 st. 2 (2020/25/598)",
+   "law_quote": "Nositelji službene statistike diseminiraju službene statističke podatke u obliku u kojem statističku jedinicu nije moguće identificirati ni izravno ni neizravno",
+   "explanation": "Čl. 58 st. 1 and čl. 65 st. 2 require dissemination in a form in which no statistical unit can be identified, and čl. 63 makes the data confidential automatically; exceptions only in the cases of Reg. 223/2009 čl. 20 st. 3 (čl. 66). Passive confidentiality means protection happens only if a reporting unit asks for it, and čl. 10 st. 1 lets the organisational units of DZS set such exceptions in their own rules (čl. 7), so identifying data could be published by default. The law gives the naputak authority over conditions and manner, not over making the protection depend on a request.",
+   "defence": "The clause is limited to cases where passive confidentiality is prescribed or recommended at European or international level, and it concerns business data, where such practice exists.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G201-06",
+  "bylaw": "2023/5/94",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/5/94",
+   "title": "Pravilnik o uvjetima i načinu pristupa i korištenja povjerljivih statističkih podataka Državnog zavoda za statistiku za znanstvene svrhe",
+   "id": "2023/5/94#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 14 st. 2",
+   "bylaw_quote": "Odluka iz stavka 1. ovoga članka nije upravni akt.",
+   "law_provision": "Ustav RH čl. 18-19; Zakon o službenoj statistici, čl. 68 st. 1 i 3 (2020/25/598)",
+   "law_quote": "Uvjete i način pristupa podacima iz stavka 1. ovoga članka utvrđuje pravilnikom glavni ravnatelj Državnog zavoda za statistiku",
+   "explanation": "A bylaw declares that the glavni ravnatelj's decision on an applicant's request for access is not an administrative act. Whether it is an upravni akt depends on ZUP and the nature of the matter, not on the bylaw; čl. 68 st. 3 authorises 'uvjeti i način pristupa', not the exclusion of ZUP remedies (appeal, upravni spor, Ustav čl. 18-19). The decision rejects or approves a request of a legal person on the basis of conditions set by the bylaw. I searched the law for a provision excluding appeal or declaring the decision a non-administrative act and found none.",
+   "defence": "Čl. 68 st. 1 says access 'iznimno ... može se omogućiti', so there is no right to access and the decision decides no right or duty, hence no upravna stvar; the contract is the legal instrument.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G201-07",
+  "bylaw": "2023/5/94",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/5/94",
+   "title": "Pravilnik o uvjetima i načinu pristupa i korištenja povjerljivih statističkih podataka Državnog zavoda za statistiku za znanstvene svrhe",
+   "id": "2023/5/94#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19 st. 1 i 3",
+   "bylaw_quote": "Zavod može korisniku podataka na određeno vrijeme ili trajno zabraniti pristup povjerljivim statističkim podacima i raskinuti Ugovor",
+   "law_provision": "Zakon o službenoj statistici, čl. 68 st. 2-3, čl. 75 (2020/25/598)",
+   "law_quote": "sklapa se poseban ugovor na temelju kojeg se korisnik obvezuje, pod materijalnom i kaznenom odgovornošću",
+   "explanation": "Čl. 19 creates a sanction of temporary or permanent ban on access (and immediate suspension on mere knowledge of non-compliance, st. 1) for researchers and their institution. The law handles breaches through the contract (čl. 68 st. 2) and misdemeanour fines (čl. 75 of the law); čl. 68 st. 3 authorises conditions and manner of access, not new grounds for loss of access or a ban. The ban can also hit a named researcher who is not a party to the contract. I searched the law for a ban or exclusion sanction and found none.",
+   "defence": "Suspension and termination follow from the contract and from the 'uvjeti' of access; refusing access is within the discretion of an exceptional access, and the Odbor reviews the facts first (st. 2).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G201-08",
+  "bylaw": "2023/5/94",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/5/94",
+   "title": "Pravilnik o uvjetima i načinu pristupa i korištenja povjerljivih statističkih podataka Državnog zavoda za statistiku za znanstvene svrhe",
+   "id": "2023/5/94#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21",
+   "bylaw_quote": "prema cjeniku Zavoda",
+   "law_provision": "Zakon o službenoj statistici, čl. 12 st. 5 i 7 (2020/25/598)",
+   "law_quote": "Visinu naknade utvrđenu u visini troškova obavljanja poslova iz stavka 5. ovoga članka određuje glavni ravnatelj Državnog zavoda za statistiku pravilnikom.",
+   "explanation": "Čl. 12 st. 7 requires the amount of the fee for processing services to be set by a pravilnik. This Pravilnik makes the researcher bear the costs of 'pristupa, pripreme, obrade i kontrole' according to an unpublished 'cjenik Zavoda' instead, and costs of 'access' are wider than the processing service of čl. 12 st. 4. The fee Pravilnik NN 132/2024 now sets prices (Prilog 1) for preparing confidential data for science, so the price list reference is superseded for that item, but čl. 21 still points to an act not in NN. I searched the law for a basis for other price lists and found none.",
+   "defence": "Čl. 12 st. 5 itself puts the costs on the requesting user, and čl. 21 only repeats that; the 2024 Pravilnik now supplies the pravilnik required by st. 7.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G201-11",
+  "bylaw": "2024/132/2195",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/132/2195",
+   "title": "Pravilnik o utvrđivanju visine naknade za pružanje usluge statističke obrade podataka",
+   "id": "2024/132/2195#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 3",
+   "bylaw_quote": "dostavi dokaz o uplati utvrđenog iznosa",
+   "law_provision": "Zakon o službenoj statistici, čl. 12 st. 5 (2020/25/598)",
+   "law_quote": "iznimno ako je korisnik proračunski korisnik državnog proračuna, sredstva za financiranje dodatnih troškova Državnog zavoda za statistiku osiguravaju se preraspodjelom unutar državnog proračuna",
+   "explanation": "Čl. 12 st. 5 says that for a user who is a budget user of the state budget the funding is secured by reallocation within the state budget (so it does not pay). Čl. 6 st. 3 and čl. 7 of the Pravilnik apply to every user the same rule: the service starts only after proof of payment, and fees are paid into the state budget. A budget user cannot meet this condition and the Pravilnik has no exception, so it conflicts with st. 5. I checked the Pravilnik's other articles and Prilog 1 for an exemption and found none.",
+   "defence": "Reallocation can be carried out as an internal payment, which can be evidenced; the Pravilnik is about fee amounts and the offer procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
