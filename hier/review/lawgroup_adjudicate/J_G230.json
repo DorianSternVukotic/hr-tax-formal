@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G230-00",
+  "bylaw": "2026/70/847",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/70/847",
+   "title": "Pravilnik o načinu vođenja Registra godišnjih financijskih izvještaja te načinu primanja i postupku provjere potpunosti i točnosti godišnjih financijskih izvještaja i godišnjeg izvještaja",
+   "id": "2026/70/847#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 21. st. 6. i 7.",
+   "bylaw_quote": "Godišnji financijski izvještaji malog i mikro poduzetnika objavljuju se u skraćenom obliku.",
+   "law_provision": "Zakon o računovodstvu, čl. 51. st. 7. (NN 85/24)",
+   "law_quote": "U javnom dijelu Registra godišnjih financijskih izvještaja objavljuje se za svakog pojedinog poduzetnika dokumentacija koju je radi javne objave dužan dostaviti u skladu s odredbama ovoga Zakona.",
+   "explanation": "Zakon (čl. 47. st. 3., čl. 51. st. 6. t. 1., st. 7.) makes the full annual financial statements the public part of the Registar, and čl. 18. st. 3. obliges small and micro entrepreneurs to prepare bilanca, RDG and bilješke, which čl. 47. obliges them to file. Bylaw čl. 21. st. 6.-7. publishes small/micro statements only in an abridged form (selected balance-sheet and P&L positions) and čl. 21. st. 4. says the standard contents are not published separately. I searched čl. 47, 48, 51, 52, 54 and the whole law for 'skraćen' and any exemption of small entities from full publication and found none; the authorisation in čl. 52. st. 19. covers keeping the Registar and receiving/checking documents, not narrowing what is made public. Public disclosure is a statutory duty of Fina (čl. 51. st. 6-8, čl. 52. st. 3.).",
+   "defence": "Directive 2013/34/EU allows Member States to relax disclosure for small undertakings, and the abridged form may be a technical way of publishing the standardised forms; the same rule existed in the earlier Pravilnik (NN 1/16).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G230-02",
+  "bylaw": "2026/70/847",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/70/847",
+   "title": "Pravilnik o načinu vođenja Registra godišnjih financijskih izvještaja te načinu primanja i postupku provjere potpunosti i točnosti godišnjih financijskih izvještaja i godišnjeg izvještaja",
+   "id": "2026/70/847#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. st. 5., 6. i 7.",
+   "bylaw_quote": "Poduzetnik u likvidaciji predaje godišnje financijske izvještaje za razdoblje od pokretanja postupka likvidacije do njezina završetka, u roku od šest mjeseci po završetku likvidacijskoga postupka.",
+   "law_provision": "Zakon o računovodstvu, čl. 47. st. 6. i čl. 52. st. 19. (NN 85/24)",
+   "law_quote": "dužan je godišnje financijske izvještaje dostaviti u roku od 90 dana od dana nastanka statusne promjene, pokretanja postupka likvidacije ili otvaranja stečaja",
+   "explanation": "Čl. 47. st. 5.-7. of the Zakon fixes the filing deadlines, and čl. 52. st. 16. makes a missed deadline of čl. 47. st. 5.-7. a misdemeanour. Bylaw čl. 11. st. 5., 6. and 7. create further deadlines (each year of a bankruptcy, six months after the end of liquidation, six months after deletion in a simplified procedure) that appear nowhere in the Zakon. The authorisation (čl. 52. st. 19.) is for 'način vođenja Registra' and 'način primanja i postupak provjere'; it does not mention rokovi, although the bylaw's čl. 1. claims to regulate 'rokovi dostave'. I read čl. 18. st. 7.-8., čl. 47., čl. 50., čl. 52. and čl. 53. (the only other deadline-setting power, by naredba in special circumstances) and found no basis for these deadlines.",
+   "defence": "The deadlines fill a gap for statements the Zakon requires (čl. 18. st. 7.-8.) but gives no date for, and are in the debtor's favour compared to the 90-day rule; 'način dostave' can include timing.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G230-03",
+  "bylaw": "2026/70/847",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/70/847",
+   "title": "Pravilnik o načinu vođenja Registra godišnjih financijskih izvještaja te načinu primanja i postupku provjere potpunosti i točnosti godišnjih financijskih izvještaja i godišnjeg izvještaja",
+   "id": "2026/70/847#4",
+   "category": "web_only",
+   "bylaw_provision": "čl. 8. st. 1.-4., čl. 7. st. 2.",
+   "bylaw_quote": "Oblik za dostavu standardne dokumentacije utvrđuje Fina i objavljuje na svojoj internetskoj stranici.",
+   "law_provision": "Zakon o računovodstvu, čl. 52. st. 19. (NN 85/24)",
+   "law_quote": "Ministar financija detaljnije pravilnikom propisuje način vođenja Registra godišnjih financijskih izvještaja te način primanja i postupak provjere potpunosti i točnosti godišnjih financijskih izvještaja",
+   "explanation": "The Zakon authorises the minister to regulate by pravilnik how documents are received and checked. The bylaw hands the binding 'oblik', the electronic format, the data fields and the conditions for using the e-Građani service (čl. 7. st. 2., čl. 8. st. 1., 2., 4.) to Fina, a commercial-law entity, to be set and published on its website; and completeness and accuracy are then checked against 'propisani obrasci' (čl. 17. st. 4.) and a filing that does not fit is deemed not submitted (čl. 18.). Binding rules with legal consequences (misdemeanour exposure under čl. 52. st. 16.) are thus made outside the Narodne novine by a body not empowered by law to make rules (Ustav čl. 90. st. 1.-2.). The Zakon gives Fina such a power only for the rules of notifying consolidation (čl. 52. st. 11.).",
+   "defence": "These are technical specifications (file format, field layout) that follow from the forms prescribed by the pravilnik on the structure of financial statements; Ustav čl. 90. st. 2. allows publication 'na dostupan način'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G230-04",
+  "bylaw": "2026/70/847",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/70/847",
+   "title": "Pravilnik o načinu vođenja Registra godišnjih financijskih izvještaja te načinu primanja i postupku provjere potpunosti i točnosti godišnjih financijskih izvještaja i godišnjeg izvještaja",
+   "id": "2026/70/847#5",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 19. st. 2. i čl. 18. st. 4.",
+   "bylaw_quote": "Smatra se da je poduzetnik ispunio obvezu dostave dokumentacije radi javne objave, odnosno za statističke i druge potrebe u zakonskom roku i u slučaju kada istu dostavi po isteku zakonski propisanoga roka",
+   "law_provision": "Zakon o računovodstvu, čl. 47. st. 5. i čl. 50. st. 1. (NN 85/24)",
+   "law_quote": "Poduzetnik iz stavka 1. ovoga članka dužan je nekonsolidirane izvještaje iz stavaka 2. i 3. ovoga članka i revizorski izvještaj dostaviti najkasnije u roku od šest mjeseci od zadnjeg dana poslovne godine",
+   "explanation": "The deadlines in čl. 47. st. 5. and čl. 50. st. 1. are set by law and enforced by misdemeanour liability (čl. 52. st. 16.-17.). Bylaw čl. 19. st. 2. deems a filing made after the statutory deadline to be on time if the filer follows Fina's notice and cures within the three days of čl. 18. st. 4. A bylaw cannot extend or waive a statutory deadline, and the 3-day and 7-day periods are themselves new rules. The effect is favourable to filers, which is why it is argued as a conflict rather than a rights violation; it also leaves Fina and the misdemeanour authority applying two different deadlines.",
+   "defence": "Čl. 52. st. 19. authorises 'postupak provjere potpunosti i točnosti', and a cure period inside that procedure is a favourable procedural rule that the law's strict reading does not forbid.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G230-10",
+  "bylaw": "2026/70/848",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/70/848",
+   "title": "Pravilnik o pretvaranju knjigovodstvenih isprava koje se čuvaju u izvornom pisanom obliku u elektronički zapis",
+   "id": "2026/70/848#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1.-2.",
+   "bylaw_quote": "Teret dokazivanja istovjetnosti pretvorene isprave s izvornikom snosi poduzetnik.",
+   "law_provision": "Zakon o računovodstvu, čl. 10. st. 9. (NN 85/24)",
+   "law_quote": "Ministar financija detaljnije pravilnikom propisuje uvjete pretvaranja knjigovodstvenih isprava koje se čuvaju u izvornom pisanom obliku u elektronički zapis.",
+   "explanation": "Čl. 10. st. 9. empowers the minister to set the 'uvjeti pretvaranja'. Bylaw čl. 5. goes beyond conditions: st. 1. declares the converted document equivalent to the original and with the legal force of an original 'prema trećim osobama', and st. 2. places the burden of proving equivalence on the entrepreneur. The legal effect of a document towards third parties and the allocation of the burden of proof in judicial or administrative proceedings are matters for statute (evidence law, Ustav čl. 16. and čl. 19.); čl. 10. st. 7. of the Zakon says only that conversion is allowed if it does not reduce authenticity and probative force. I searched the Zakon for 'teret dokaz', 'istovjetn' and 'pravnu snagu' and found nothing. The burden is a new duty with consequences for the entrepreneur.",
+   "defence": "St. 1.-2. only spell out the condition of čl. 10. st. 7. ('ne umanjuje vjerodostojnost i dokaznu snagu'): conversion is accepted only if equivalence can be shown, and the entrepreneur, who wants to use the electronic copy, naturally carries it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G230-11",
+  "bylaw": "2026/70/848",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/70/848",
+   "title": "Pravilnik o pretvaranju knjigovodstvenih isprava koje se čuvaju u izvornom pisanom obliku u elektronički zapis",
+   "id": "2026/70/848#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1.-2.",
+   "bylaw_quote": "Ako se knjigovodstvena isprava koja je izvorno kreirana na nositelju elektroničkog zapisa ispisuje na papir, elektronički zapis pretvara se u papirnati oblik u kojem slučaju je potrebno papirnatom obliku knjigovodstvene isprave osigurati vjerodostojnost podrijetla.",
+   "law_provision": "Zakon o računovodstvu, čl. 10. st. 9. (NN 85/24)",
+   "law_quote": "Ministar financija detaljnije pravilnikom propisuje uvjete pretvaranja knjigovodstvenih isprava koje se čuvaju u izvornom pisanom obliku u elektronički zapis.",
+   "explanation": "The authorisation, and the title of the Pravilnik, cover conversion of paper documents kept in original written form into electronic records. Čl. 3. regulates the opposite direction (electronic to paper) and lays down a deemed-authenticity rule for printouts. I read čl. 8., 9. and 10. of the Zakon: nothing authorises the minister to regulate printouts. Since čl. 9. st. 4. of the Zakon already treats an electronic record as an authentic document, a duty to 'secure authenticity' of printouts is an extra condition.",
+   "defence": "Čl. 3. is a clarification that favours the entrepreneur (a printout is deemed authentic if identical and linkable to the transaction) and the Zakon (čl. 9.) already gives rules on authenticity of documents.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G230-19",
+  "bylaw": "2025/153/2285",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/153/2285",
+   "title": "Pravilnik o strukturi i sadržaju financijskih izvještaja pružatelja usluga povezanih s kriptoimovinom",
+   "id": "2025/153/2285#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 6. st. 2. i čl. 2. st. 4.-5.",
+   "bylaw_quote": "objavljuju se na internetskim stranicama Hanfe te se iz tehničkih razloga ne objavljuju u »Narodnim novinama«",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 27. st. 8. (NN 85/24)",
+   "law_quote": "Agencija pravilnikom pobliže uređuje kontni plan te sadržaj, oblik, način i rokove izrade i dostave godišnjih financijskih izvještaja",
+   "explanation": "Čl. 27. st. 8. of the Zakon requires the Agencija to regulate the chart of accounts and the content and form of the statements by pravilnik. Bylaw čl. 2. st. 5. binds the CASP to use accounts 'najmanje u opsegu' of the chart in Prilog 2. and čl. 2. st. 4. to file on the forms in Prilog 1., but čl. 6. st. 2. states that both annexes are published only on Hanfa's website and not in the NN. A binding chart of accounts and the statement forms are thus 'published' only on the issuer's own website. Ustav čl. 90. st. 2. requires publication 'na dostupan način u skladu sa zakonom' for bodies with public authority, and I found no provision of the Zakon that allows web-only publication of such annexes (searched for 'internetskoj stranici', 'Narodnim novinama').",
+   "defence": "Ustav čl. 90. st. 2. only asks for an accessible publication, a stable public website is accessible, and the annexes are an integral part of the Pravilnik published in the NN by reference; the annex format is typical for large forms.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G230-20",
+  "bylaw": "2025/153/2285",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/153/2285",
+   "title": "Pravilnik o strukturi i sadržaju financijskih izvještaja pružatelja usluga povezanih s kriptoimovinom",
+   "id": "2025/153/2285#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 2. st. 3. i čl. 5. st. 1.",
+   "bylaw_quote": "sukladno strukturi i sadržaju koji su definirani tehničkom uputom",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2023/1114, čl. 27. st. 8. (NN 85/24)",
+   "law_quote": "Agencija pravilnikom pobliže uređuje kontni plan te sadržaj, oblik, način i rokove izrade i dostave godišnjih financijskih izvještaja",
+   "explanation": "For the interim statements (quarterly, half-year, nine-month) and the unaudited annual statements, the Pravilnik gives no structure or content at all: čl. 2. st. 3. says they are filed 'sukladno strukturi i sadržaju koji su definirani tehničkom uputom' and čl. 5. st. 1. requires electronic filing 'u skladu s tehničkom uputom Hanfe'. Čl. 27. st. 8. of the Zakon requires the 'sadržaj, oblik' to be regulated by pravilnik; the bylaw's čl. 1. promises to regulate structure and content of the statements, and čl. 3. only lists the names of the statements. The binding content of the interim reports sits in an unpublished-in-NN, unidentified instruction of the supervisor (no date, no ELI, no place of publication).",
+   "defence": "A 'tehnička uputa' is a technical file-format instruction; the content is in čl. 3. (the five statements under IFRS) and the forms in Prilog 1.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
