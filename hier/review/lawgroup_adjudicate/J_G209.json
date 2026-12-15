@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G209-00",
+  "bylaw": "2013/125/2692",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/125/2692",
+   "title": "Pravilnik o praćenju štetnih događaja vezano uz medicinske proizvode",
+   "id": "2013/125/2692#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 1. t. 1.",
+   "bylaw_quote": "Korisnik je o takvom štetnom događaju obvezan obavijestiti proizvođača",
+   "law_provision": "Zakon o medicinskim proizvodima, čl. 61. st. 1. (NN 76/13, 2013/76/1521)",
+   "law_quote": "Zdravstveni radnik, proizvođač ili ovlašteni zastupnik proizvođača, kao i pravne i fizičke osobe koje obavljaju promet na veliko ili uvoz medicinskih proizvoda obvezni su pisano obavijestiti Agenciju",
+   "explanation": "Čl. 4. t. 15. Pravilnika defines 'korisnik' as a health institution, health worker, servicer OR PATIENT. Art. 9(1)(1) then imposes on every such user (including a patient or a servicer) a duty to notify the manufacturer of defects that the user can always detect before use. The Zakon's reporting duty (čl. 61.) binds only health workers, manufacturers/authorised representatives, wholesalers and importers, and only towards the Agencija; čl. 62. binds manufacturers. No provision of the Zakon creates a duty of patients or servicers. I searched the whole Zakon (čl. 61-64, 84-85 sanctions) and the 2018 implementing act (2018/100/1930) for 'korisnik'/'pacijent' duties and found none. The only anchor is the general delegation in čl. 64. st. 2. ('praćenje štetnih događaja').",
+   "defence": "Čl. 64. st. 2. Zakona lets the minister regulate 'praćenje štetnih događaja' by pravilnik, which can be read widely enough to cover the information flow from users to manufacturers; the duty carries no sanction (čl. 84-85 Zakona do not mention it) and merely repeats the vigilance guidance of the old EU MEDDEV document.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G209-01",
+  "bylaw": "2013/125/2692",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/125/2692",
+   "title": "Pravilnik o praćenju štetnih događaja vezano uz medicinske proizvode",
+   "id": "2013/125/2692#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9. st. 1. t. 5.-6.",
+   "bylaw_quote": "štetni događaji koji bi mogli dovesti do smrti ili ozbiljnog pogoršanja zdravstvenog stanja, a rizik za njihov nastanak je kvantificiran i zanemarivo je malen",
+   "law_provision": "Zakon o medicinskim proizvodima, čl. 61. st. 1. al. 1. (2013/76/1521)",
+   "law_quote": "o svakoj neispravnosti ili izmjeni karakteristika ili izvedbi medicinskog proizvoda, kao i o neodgovarajućem označivanju ili uputi o uporabi, a što bi moglo uzrokovati smrt ili ozbiljno pogoršanje zdravstvenog stanja pacijenta ili korisnika",
+   "explanation": "Čl. 61. st. 1. Zakona obliges the listed persons to report EVERY defect that 'bi moglo uzrokovati smrt ili ozbiljno pogoršanje'. Čl. 9. st. 1. Pravilnika lists categories of events that need not be reported although they could lead to death or serious deterioration (t. 6: risk quantified as negligible; t. 5: expected, foreseeable events; t. 4: events prevented by a design feature). A bylaw cannot narrow a statutory reporting duty (exemptions from the duty are for the Zakon). The conflict is tied to the same wording ('moglo/mogli dovesti do smrti ili ozbiljnog pogoršanja').",
+   "defence": "The exemptions only reproduce the interpretation of the EU vigilance guidance (MEDDEV 2.12-1) and the Zakon's 'bi moglo uzrokovati' is naturally read as requiring a causal link; čl. 64. st. 2. empowers the minister to regulate the monitoring in detail, and the Pravilnik still requires reporting of increases in frequency (čl. 10.).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G209-04",
+  "bylaw": "2013/125/2693",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/125/2693",
+   "title": "Pravilnik o dobroj praksi u prometu na veliko medicinskim proizvodima i uvjetima za upis u očevidnik veleprodaja medicinskih proizvoda",
+   "id": "2013/125/2693#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "Dodatak I, t. 22.2.",
+   "bylaw_quote": "Veleprodaje su obvezne čuvati zapise iz točke 22. ovoga Dodatka najmanje deset godina.",
+   "law_provision": "Zakon o medicinskim proizvodima, čl. 3. t. 35. (2013/76/1521)",
+   "law_quote": "Dobra praksa u prometu medicinskim proizvodima na veliko je standard za skladištenje i prijevoz na veliko medicinskih proizvoda",
+   "explanation": "The Zakon defines 'dobra praksa' as a standard for storage and transport and čl. 46. st. 3. only authorises a pravilnik on that good practice; čl. 47. st. 4. authorises 'uvjete te potrebne dokumente i podatke za upis'. A ten-year record-retention duty for all wholesalers (twice the five years the Zakon itself sets for manufacturers' technical documentation and declarations, čl. 27. st. 1. al. 4.) is a separate statutory-type duty (and a breach is sanctioned through čl. 84. st. 1. t. 20.) that the Zakon neither sets nor delegates. I searched čl. 46.-55. and 84. of the Zakon for record-keeping rules and found none for wholesalers.",
+   "defence": "Record keeping and traceability are inherent in 'organizacija, izvođenje i nadzor' of storage and transport, which the definition in čl. 3. t. 35. covers; the length of retention is a technical detail of good practice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G209-05",
+  "bylaw": "2013/125/2693",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/125/2693",
+   "title": "Pravilnik o dobroj praksi u prometu na veliko medicinskim proizvodima i uvjetima za upis u očevidnik veleprodaja medicinskih proizvoda",
+   "id": "2013/125/2693#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 7., čl. 8., čl. 9. (postupak upisa u očevidnik veleprodaja)",
+   "bylaw_quote": "Zahtjev za upis u očevidnik veleprodaja medicinskih proizvoda Agenciji za lijekove i medicinske proizvode (u daljnjem tekstu: Agencija) podnosi fizička ili pravna osoba iz članka 2. ovoga Pravilnika.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2017/745 i Uredbe (EU) 2017/746, čl. 9. st. 1. (2018/100/1930)",
+   "law_quote": "Prije početka obavljanja djelatnosti prometa na veliko i malo medicinskim proizvodima i in vitro dijagnostičkim medicinskim proizvodima distributeri se upisuju u registar distributera.",
+   "explanation": "The later Zakon 2018/100 čl. 9. replaced the registration of wholesalers and retailers with a 'registar distributera' (Agencija decides within 30 days, no appeal; the minister must issue a pravilnik on the criteria, čl. 9. st. 5., within 18 months, čl. 33.). The 2013 Zakon čl. 47.-49., 53. (očevidnik, 60 days) was not expressly repealed (2018/100 has no repeal clause) and the cache holds no pravilnik on the 'registar distributera'. So the Pravilnik rests on a statutory regime that the later special act overlaps and (as lex posterior) arguably replaces for the same activity, with a different body of conditions and a different deadline; the Pravilnik was never aligned. I checked the 2018 act's whole text and the nn_index for later pravilnici: none.",
+   "defence": "No express repeal; the Agencija continues to apply ZMP čl. 47. with this Pravilnik, and čl. 9. of the 2018 act can be read as an additional registration for the EU-regulation roles (distributor) rather than a replacement of the national očevidnik.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G209-11",
+  "bylaw": "2013/83/1796",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/83/1796",
+   "title": "Pravilnik o posebnim zahtjevima za medicinske proizvode izrađene od neživog životinjskog tkiva",
+   "id": "2013/83/1796#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 2.",
+   "bylaw_quote": "Ako na temelju provjere iz stavka 1. ovoga članka bude neophodno da Ministarstvo izmjeni ovlaštenje prijavljenom tijelu, Ministarstvo će o tome obavijestiti Europsku komisiju i druge države članice Europske unije.",
+   "law_provision": "Zakon o medicinskim proizvodima, čl. 39. st. 2. (2013/76/1521)",
+   "law_quote": "Ako prijavljeno tijelo više ne ispunjava uvjete iz članka 37. ovog Zakona i propisa donesenih na temelju ovoga Zakona, ministar će ukinuti rješenje iz članka 38. stavka 5. ovoga Zakona.",
+   "explanation": "Čl. 6. st. 3. Zakona only authorises the minister to lay down 'posebne zahtjeve' for animal-tissue devices. Čl. 5. Pravilnika creates a new power of the Ministry to review the notified body's state of knowledge and to AMEND (narrow) its authorisation, which changes the legal position of the body. The Zakon (čl. 38. st. 5., čl. 39. st. 2.) knows only the grant and revocation of the authorisation by a rješenje (with judicial review) and only on the ground that the conditions of čl. 37. are no longer met; no amendment procedure, grounds or remedy are set. I searched čl. 36.-40. of the Zakon.",
+   "defence": "Amending the scope of an authorisation is a lesser step than revoking it (a maiore ad minus) and čl. 39. st. 1. gives the Ministry supervision of notified bodies; the Pravilnik only says what the Ministry will do after a check.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G209-13",
+  "bylaw": "2019/5/95",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/5/95",
+   "title": "Pravilnik o mjerilima za stavljanje medicinskih proizvoda na osnovnu i dodatnu listu medicinskih proizvoda Hrvatskog zavoda za zdravstveno osiguranje te mjerilima za određivanje cijena medicinskih proizvoda",
+   "id": "2019/5/95#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 5., čl. 6. st. 2., čl. 11. st. 2., čl. 19.",
+   "bylaw_quote": "Postupak stavljanja medicinskog proizvoda na liste medicinskih proizvoda Zavoda te naziv, sastav, nadležnost i opseg djelovanja stručnog povjerenstva Zavoda iz stavka 1. ovoga članka, propisuje općim aktom Zavod.",
+   "law_provision": "Zakon o obveznom zdravstvenom osiguranju, čl. 22. st. 3. (NN 80/13, 2013/80/1666)",
+   "law_quote": "Način uvrštenja pomagala na osnovnu i dodatnu listu pomagala Zavoda te način utvrđivanja cijena pomagala propisuje pravilnom ministar nadležan za zdravlje, sukladno posebnom zakonu.",
+   "explanation": "The procedure for putting a device on the HZZO lists, the deletion procedure, the content of the health-economic analysis and the price-setting procedure are all handed to a general act of the Zavod (čl. 6. st. 2., 7. st. 5., 11. st. 2., 19.). ZOZO čl. 22. st. 3. gives the minister, by pravilnik, the 'način uvrštenja' and the 'način utvrđivanja cijena', and ZMP čl. 56. st. 2.-3. likewise only the minister; neither law lets the minister sub-delegate this to the Zavod. The only general-act powers of the Zavod in ZOZO that I found concern contracts with suppliers (čl. 87.-88.), not entry on the lists. The Pravilnik thus leaves the essential procedure (including who decides on the list and on what committee) to a lower act, and čl. 22. even keeps old rules in force until that act exists.",
+   "defence": "ZMP čl. 56. st. 1. says the Zavod itself 'donosi' the lists, so procedural rules in its own general act are a natural complement; the Pravilnik keeps the substantive criteria and the price rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G209-14",
+  "bylaw": "2019/5/95",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/5/95",
+   "title": "Pravilnik o mjerilima za stavljanje medicinskih proizvoda na osnovnu i dodatnu listu medicinskih proizvoda Hrvatskog zavoda za zdravstveno osiguranje te mjerilima za određivanje cijena medicinskih proizvoda",
+   "id": "2019/5/95#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11. st. 1. t. 7.",
+   "bylaw_quote": "nije ostvaren promet medicinskog proizvoda u razdoblju od 12 mjeseci nakon stavljanja na liste medicinskih proizvoda Zavoda.",
+   "law_provision": "Zakon o medicinskim proizvodima, čl. 56. st. 2. (2013/76/1521)",
+   "law_quote": "Mjerila za stavljanje medicinskih proizvoda na liste iz stavka 1. ovoga članka pravilnikom propisuje ministar.",
+   "explanation": "Čl. 56. st. 2. ZMP and čl. 22. st. 3. ZOZO authorise criteria for ENTRY on the lists and the manner of entry and pricing. Čl. 11. adds mandatory grounds for DELETION (no turnover for 12 months, price not accepted, permanent supply disturbance), a loss of the listing and of the commercial position of the manufacturer, for reasons that have nothing to do with the entry criteria and without fault of the proposer (t. 7). Neither law mentions deletion. Mandatory ('brisat će se') wording leaves the Zavod no discretion.",
+   "defence": "Deletion is the necessary counterpart of the lists the Zavod 'donosi' (ZMP čl. 56. st. 1.) and ZOZO čl. 22. st. 3. covers the 'način' of listing in a general sense; the grounds are close to the entry criteria (quality, justification).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
