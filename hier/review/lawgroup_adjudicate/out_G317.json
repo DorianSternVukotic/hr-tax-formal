@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G317-00",
+  "bylaw": "2020/97/1838",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 28 st. 1 and čl. 30.a, as amended and inserted by Uredba NN 9/2025 (2025/9/78) čl. 8-9",
+  "bylaw_quote": "odlučuje o povlačenju s tržišta vozila, sustava, sastavnog dijela i zasebne tehničke jedinice",
+  "law_provision": "Zakon o sustavu državne uprave čl. 4 st. 3 and čl. 6 st. 1 (2019/66/1290); Zakon o ustrojstvu i djelokrugu tijela državne uprave čl. 31 (2020/85/1593, DZM part unchanged by 2023/21/351 and 2024/57/982)",
+  "law_quote": "Djelokrug tijela državne uprave utvrđuje se zakonom.",
+  "reason": "The 2025 amendment (2025/9/78 čl. 8-9), adopted only on ZSDU čl. 54 st. 1, gives the DZM market surveillance of new vehicles and the power to decide on withdrawing vehicles, systems and components from the market, but ZSDU čl. 4 st. 3 and čl. 6 st. 1 require the djelokrug and the 'Stvarna nadležnost' of a state body to be set by law. The statutory vehicle tasks of the DZM in ZUDTDU čl. 31 (homologation rules, authorising test sites, 'potvrđivanja sukladnosti tipa vozila', records of importers, supervision of authorised legal persons) and ZSPC čl. 275 st. 2-3 (only 'Upravni nadzor nad određenim radnjama u postupku homologacije vozila' and power to adopt homologation rules) contain no market surveillance and no withdrawal power; the 2024 ZSPC amendment (2024/145/2377) lists Reg. (EU) 2018/858 among implemented acts but designates no market surveillance authority. A scan of all cached NN laws, uredbe and pravilnici 2019-2026 (cache coverage for these types is essentially complete) found no act naming the DZM as vehicle market-surveillance authority, so the 'posebnim zakonima' clause of ZUDTDU čl. 31 is not met. Withdrawal orders are coercive measures against economic operators, so a competence resting only on an organisation decree is high severity. Not checked: the text of Reg. (EU) 2018/858 and any designation notified to the Commission outside NN, which could not replace the statutory basis ZSDU čl. 4 st. 3 requires.",
+  "one_line": "A government decree on the internal organisation of the State Office for Metrology gave it the job of policing the new-vehicle market and ordering vehicles off the market, although no law gives the Office that power."
+ },
+ {
+  "key": "G317-05",
+  "bylaw": "2026/53/660",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 111",
+  "bylaw_quote": "Do stupanja na snagu posebnog propisa kojim će se urediti nazivi i koeficijenti za obračun plaće za odnosna radna mjesta, na položaj voditelja područne službe primjenjivat će se odredbe o koeficijentu za obračun plaće, platnom razredu i uvjetima za raspored",
+  "law_provision": "Zakon o plaćama u državnoj službi i javnim službama čl. 14 st. 3, with st. 1 and st. 6 (2023/155/2359; no amendment in the cache)",
+  "law_quote": "Nazive radnih mjesta, uvjete za raspored, klasifikaciju radnih mjesta i pripadajući platni razred te koeficijente za obračun plaće u državnim tijelima utvrđuje Vlada uredbom na prijedlog tijela državne uprave nadležnog za službeničke odnose, uz prethodno mišljenje Vijeća",
+  "reason": "Čl. 111 fixes, until a special regulation ('posebnog propisa') enters into force, the pay coefficient, pay grade and placement conditions of the renamed posts of voditelj područne službe and voditelj ispostave (čl. 105; under the 2020 decree 2020/97/1839 these units were headed by a voditelj službe and a 'voditelj s položajem voditelja odjela'), while the decree cites only ZSDU čl. 54 st. 1, which covers organisation, management and staff numbers but not pay. ZPDSJS čl. 14 st. 3 reserves coefficients and pay grades in state bodies to a Vlada uredba adopted on the proposal of the civil-service body after the prior opinion of the Vijeće, with union consultation (st. 6) and job evaluation (st. 1); the Vlada uses that basis when it adds posts to the Uredba NN 22/24 (e.g. 2025/108/1542), čl. 111 itself concedes the proper act is still to come, and none was adopted up to NN 142/2026 (the same bridge appears in 2025/83/1093 and 2025/90/1250). Against this, the organ and type of act are the same (Vlada, uredba) and even the proper pay decrees do not record the proposal or opinion in their preambles, so the outcome turns on facts not in the texts: whether the proposal of the civil-service body, the prior opinion of the Vijeće and union consultation were obtained for this provision. If they were not, it is a medium defect (pay of two posts set outside the statutory procedure); it lowers no one's pay, since it keeps the pre-2026 coefficients. Not checked: Uredba NN 22/24 (2024/22/353) itself, which is not in the cache.",
+  "one_line": "The statistics office decree sets the pay level of two renamed manager posts, a matter the pay law reserves for a separate decree adopted after set consultations; the published texts do not show whether those consultations took place."
+ }
+]
