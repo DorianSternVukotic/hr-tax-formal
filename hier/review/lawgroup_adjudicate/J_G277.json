@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G277-01",
+  "bylaw": "2014/132/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2482",
+   "title": "Pravilnik o podacima koje su energetski subjekti dužni dostavljati Ministarstvu",
+   "id": "2014/132/2482#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 2., čl. 6. st. 2., čl. 7. st. 2.",
+   "bylaw_quote": "Podaci iz stavka 1. ovoga članka moraju se dostaviti do 10. radnog dana u mjesecu za prethodni mjesec, odnosno do 31. siječnja svake godine za prethodnu godinu ispunjavanjem obrazaca (Tablica 3. i Tablica 4.) u prilogu ovoga Pravilnika.",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 17. st. 3. i 5. (2014/19/360)",
+   "law_quote": "Energetski subjekt koji obavlja energetsku djelatnost iz članka 4. stavka 1. točke 8. ovoga Zakona dužan je do 31. siječnja svake godine dostaviti Ministarstvu izvješće o isporučenim količinama naftnih derivata u prethodnoj godini.",
+   "explanation": "The law itself fixes one annual report (by 31 January) on produced/imported/delivered quantities for producers (čl. 17 st. 1), wholesalers (st. 2) and retailers (st. 3), and čl. 17 st. 5 lets the minister prescribe only 'sadržaj i oblik' of those reports. Art. 5 st. 2, 6 st. 2 and 7 st. 2 of the Pravilnik add a monthly report (by the 10th working day) of produced, delivered and, for retailers, sold quantities, a new recurring duty on all producers, wholesalers and retail traders (including retail traders who do not even need a licence, čl. 4 st. 3). Čl. 12 st. 3 gives the minister 'rokove' only for the data in čl. 12 st. 1-2 (import data, prices, investments), not for the quantities reports of čl. 17; ZoE čl. 9 st. 5-6 covers only an annual preliminary (31 Jan) and final (31 May) energy-balance return. The duty is sanctioned (čl. 28 st. 1) and limits entrepreneurship (Ustav čl. 49, čl. 16). Searched the whole law for 'mjesec' and 'rok' and the amending acts 2017/73/1768 and 2019/96/1862: no monthly quantities duty except čl. 4 st. 5 (own-needs storage) and čl. 17 st. 7 (monthly stock summary to the EC).",
+   "defence": "Čl. 12 st. 1 does require monthly-style import data with quantity, and čl. 12 st. 3 gives 'rokove'; the Ministry needs monthly data for energy planning and EU reporting, so the monthly cadence arguably sits within 'rokovi dostave' of the data in čl. 12 st. 1 (import/unos quantity). That defence covers import quantities (art. 6) but not production or retail delivery quantities.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-02",
+  "bylaw": "2014/132/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2482",
+   "title": "Pravilnik o podacima koje su energetski subjekti dužni dostavljati Ministarstvu",
+   "id": "2014/132/2482#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6. st. 4.",
+   "bylaw_quote": "Podaci iz stavka 3. ovoga članka moraju se dostaviti do 31. prosinca svake godine za iduću godinu.",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 17. st. 2. (2014/19/360)",
+   "law_quote": "dužan je do 31. siječnja svake godine dostaviti Ministarstvu preliminarno izvješće o uvezenim, odnosno unesenim i isporučenim količinama naftnih derivata u prethodnoj godini i planiranom uvozu, odnosno unosu naftnih derivata za tekuću godinu",
+   "explanation": "The law requires wholesalers and own-needs importers to report planned import for the current year, once, by 31 January. Art. 6 st. 3-4 of the Pravilnik instead require a report on planned import 'za iduću godinu' by 31 December each year. This is a different deadline and a different (forward) reporting period that the law does not set, and čl. 17 st. 5 only authorises 'sadržaj i oblik'. A second, earlier plan is thus an additional duty for entities caught by čl. 28 st. 1 t. 5. Note that art. 6 st. 3 does not mention the 31 January current-year plan the law demands, so the bylaw also fails to regulate what the law requires.",
+   "defence": "The forward plan can be read as the 'sadržaj' of planning data under čl. 12 (energy planning) with a deadline set under 'rokovi' in čl. 12 st. 3; the Ministry could argue the 31 Dec plan complements, not replaces, the statutory 31 Jan report.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-03",
+  "bylaw": "2014/132/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2482",
+   "title": "Pravilnik o podacima koje su energetski subjekti dužni dostavljati Ministarstvu",
+   "id": "2014/132/2482#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 3., 3a, čl. 5. st. 1., čl. 6. st. 1., čl. 7. st. 1.",
+   "bylaw_quote": "Energetski subjekti koji obavljaju djelatnost proizvodnje naftnih derivata i/ili biogoriva dužni su Ministarstvu dostavljati izvješće",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 12. st. 1., čl. 3. st. 2. t. 2. (2014/19/360)",
+   "law_quote": "podatke o cijenama naftnih derivata bez naknada, trošarina i poreza, kao i o cijenama naftnih derivata sa svim uključenim naknadama, trošarinama i porezima",
+   "explanation": "The law's reporting duties (čl. 12 st. 1, čl. 17 st. 1-4) cover only nafta and naftni derivati, a term the law defines separately from 'biogorivo' (čl. 3 st. 2 t. 2 vs t. 12), and producers of biofuels are not an energetska djelatnost under čl. 4. The Pravilnik nevertheless obliges producers of biofuels (art. 5 st. 1), wholesalers and retailers (art. 6 st. 1, 7 st. 1) to report biofuel quantities and, weekly (art. 3 st. 3) and on every change (art. 3a st. 1, 3), biofuel prices. No basis in the authorising law; I searched Zakon o biogorivima za prijevoz (2009/65/1454 as amended, 2018/94/1820, 2021/52/1055): its reporting duties concern 'obveznici stavljanja biogoriva na tržište' and county/city plans, not a general monthly or weekly data duty of producers, wholesalers and retailers. ZoE čl. 9 st. 5 gives only an annual energy-balance return.",
+   "defence": "Biofuels are blended into diesel and petrol sold by the same traders (čl. 6 of the law imposes a biofuel placing obligation on wholesalers and retailers), and ZoE čl. 9 st. 5-6 plus the title 'za potrebe energetskog planiranja i izvještavanja' give a broader energy-data basis; the Pravilnik can be read as one combined return.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-04",
+  "bylaw": "2014/132/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2482",
+   "title": "Pravilnik o podacima koje su energetski subjekti dužni dostavljati Ministarstvu",
+   "id": "2014/132/2482#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1.",
+   "bylaw_quote": "Energetski subjekti koji obavljaju djelatnost proizvodnje i/ili uvoza i/ili unosa nafte i/ili naftnih derivata i/ili transporta nafte naftovodima",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 12. st. 2. (2014/19/360)",
+   "law_quote": "Energetski subjekti koji obavljaju energetsku djelatnost iz članka 4. stavka 1. točke 1., 2., 3. i 9. ovoga Zakona dužni su Ministarstvu dostavljati:",
+   "explanation": "Čl. 12 st. 2 binds only those carrying out activities 1 (production), 2 and 3 (pipeline transport) and 9 (storage). The Pravilnik extends the investment/shutdown/overhaul reporting duty to anyone who 'uvozi i/ili unosi' oil or products, i.e. importers in general (wholesalers, point 7, and own-needs importers), who are in čl. 12 st. 1 but not st. 2. This widens the circle of persons bound (and exposed to čl. 28 st. 1 t. 2 fines) beyond the law, and čl. 12 st. 3 allows the minister to regulate content, way and deadlines, not to extend who must report.",
+   "defence": "Importers that run refineries or terminals fall within points 1 or 9 anyway, and the phrase can be read as descriptive of those same operators rather than a new class.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-05",
+  "bylaw": "2014/132/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2482",
+   "title": "Pravilnik o podacima koje su energetski subjekti dužni dostavljati Ministarstvu",
+   "id": "2014/132/2482#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 2.",
+   "bylaw_quote": "Ako Ministarstvo ustanovi nedosljednosti u dostavljanju podataka, obveznik je dužan, u roku koji ne smije biti duži od 10 dana, dostaviti obrazloženje.",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 12. st. 3. (2014/19/360)",
+   "law_quote": "Ministar će pravilnikom propisati sadržaj, način dostave, rokove i objave podataka iz stavaka 1. i 2. ovoga članka.",
+   "explanation": "A new substantive duty (to give an explanation within 10 days of a Ministry finding of 'nedosljednosti') is imposed on every reporting entity. The law authorises content, way of delivery, deadlines and publication of the data in čl. 12 st. 1-2 and the content and form of the čl. 17 reports; it does not authorise the Ministry to demand explanations or to set a procedure of this kind, and the law's inspection power lies with the energy inspectors (čl. 26 st. 3). The duty is open-ended ('nedosljednosti' undefined) and the 10-day limit is unilateral. Under Ustav čl. 16 and 49 duties of undertakings must rest on law.",
+   "defence": "It can be seen as ancillary to 'način dostave' (correction of defective returns), and ZUP lets a body call on parties to supply facts, so the duty could rest on general procedural law.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-06",
+  "bylaw": "2014/132/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2482",
+   "title": "Pravilnik o podacima koje su energetski subjekti dužni dostavljati Ministarstvu",
+   "id": "2014/132/2482#6",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8. st. 2.",
+   "bylaw_quote": "Podaci iz stavka 1. ovoga članka moraju se dostaviti do 31. siječnja svake godine za prethodnu godinu ispunjavanjem obrazaca (Tablica 3. i Tablica 4.) u prilogu ovoga Pravilnika.",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 4. st. 5. (2014/19/360)",
+   "law_quote": "Energetski subjekti koji obavljaju energetske djelatnosti iz stavka 4. ovoga članka dužni su dostavljati izvješće o količini uskladištene nafte i naftnih derivata Ministarstvu i Agenciji do 10. u mjesecu za prethodni mjesec, sukladno pravilniku iz članka 12. stavka 3. ovoga Zakona.",
+   "explanation": "Čl. 4 st. 5 of the law makes own-needs storage operators report stored quantities monthly by the 10th, 'sukladno pravilniku iz članka 12. stavka 3', and to the Agencija as well. Art. 8 of the Pravilnik, the only provision for storage operators, sets an annual return by 31 January to the Ministry alone and says nothing about this monthly stock report, its content or its addressee. The law's reference to the pravilnik is therefore left unfulfilled and the bylaw's deadline is inconsistent with the statutory one.",
+   "defence": "Art. 8 concerns transport and throughput data (čl. 17 st. 4), a different report from the stored-quantity report of čl. 4 st. 5, so there is no conflict, only an omission the law's own deadline cures directly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-07",
+  "bylaw": "2014/132/2482",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/132/2482",
+   "title": "Pravilnik o podacima koje su energetski subjekti dužni dostavljati Ministarstvu",
+   "id": "2014/132/2482#7",
+   "category": "web_only",
+   "bylaw_provision": "čl. 3a. st. 7. (dodan 2015/16/300)",
+   "bylaw_quote": "detaljnije će se urediti naputkom kojeg donosi ministar i koji će se objaviti na web-stranicama Ministarstva",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 12. st. 3. (2014/19/360); Ustav čl. 90.",
+   "law_quote": "Ministar će pravilnikom propisati sadržaj, način dostave, rokove i objave podataka iz stavaka 1. i 2. ovoga članka.",
+   "explanation": "The law gives the minister, by pravilnik, the power to prescribe the way of delivering the data. Art. 3a st. 7 (still in force, with 'Mzoe-gor' substituted for 'Min-go' by 2019/127/2573) leaves the detailed way of electronic delivery and entry into the app to a 'naputak' issued by the minister and published only on the Ministry's website, a binding rule outside NN with no legal form and no authorisation to subdelegate. Ustav čl. 90 requires laws and regulations to be published in Narodne novine before they apply.",
+   "defence": "Art. 3a st. 6 already lists the three delivery channels, so the naputak is only technical (formats, interfaces) and not a legal rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-10",
+  "bylaw": "2016/43/1121",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/43/1121",
+   "title": "Pravilnik o izračunu prosječnog dnevnog neto uvoza, prosječne dnevne potrošnje i količina obveznih zaliha nafte i naftnih derivata",
+   "id": "2016/43/1121#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 3.",
+   "bylaw_quote": "u bunkerima brodova za unutarnju plovidbu, na dnu spremnika, kao operativne zalihe, kod velikih potrošača, u skladu s važećim propisima",
+   "law_provision": "Zakon o tržištu nafte i naftnih derivata, čl. 14. st. 8. (2014/19/360)",
+   "law_quote": "količine goriva uskladištene kod krajnjih potrošača, kao ni zalihe goriva",
+   "explanation": "Čl. 14 st. 8 of the law (unchanged since 2014) says obvezne zalihe do not include 'operativne zalihe određene odredbama ovoga Zakona', fuel stored 'kod krajnjih potrošača' and fuel in ship tanks (law: 'spremnicima brodova'). Art. 5 st. 3 of the Pravilnik says the calculation of obvezne zalihe 'može uključivati' quantities held as 'operativne zalihe', 'kod velikih potrošača' and in inland-vessel bunkers. The bylaw permits counting what the law excludes, and the 2019 amendment (2019/116/2322, which re-aligned the bylaw after the 2019/96/1862 law amendment, čl. 10 of which required harmonisation) left this unchanged. Quote of law: 'te operativne zalihe određene odredbama ovoga Zakona i zakonom kojim se uređuje energetski sektor, količine goriva sadržane u spremnicima vozila' and the quoted passage on end consumers.",
+   "defence": "The bylaw mirrors the Directive 2009/119 rules on stocks that may count (inland-vessel bunkers, tank bottoms, major consumers' stocks held under obligation) and ends 'u skladu s važećim propisima'; čl. 2 of the law transposes the Directive, so the bylaw may be read as the Directive's conditions on counting, and the law's exclusions apply only to stocks held by the Agencija. I did not check the Directive text.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-00",
+  "bylaw": "2014/132/2481",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2014/132/2481",
+   "title": "Pravilnik o izračunu prosječnog dnevnog neto uvoza, odnosno unosa, prosječne dnevne potrošnje i količina zaliha nafte i naftnih derivata",
+   "id": "2014/132/2481#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Repealed by 2016/43/1121 (implied): the 2016 Pravilnik (same minister, same authorisation, art. 14 st. 7 ZTNND, almost identical title, regulating the same calculation and registers under the amended law and Directive 2018/1581 in art. 1a) replaced it. The 2016 act has no express repeal clause (its art. 10 only sets entry into force), so repeal is by lex posterior; recorded as a low internal finding on 2016/43/1121. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "G277-13",
+  "bylaw": "2026/138/1721",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2026/138/1721",
+   "title": "Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata",
+   "id": "2026/138/1721#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: by its own terms (čl. 4 st. 1) the maximum prices apply for an uninterrupted period of 7 days from entry into force (1 day after publication on 30 Nov 2026, so to about 7 Dec 2026), and a successor Uredba with the same title and a new 7-day period was published in NN 141/2026 (2026/141/1771, 7 Dec 2026). Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
