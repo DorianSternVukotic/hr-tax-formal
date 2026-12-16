@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G448-02",
+  "bylaw": "2024/56/976",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/56/976",
+   "title": "Pravilnik o Registru ugovora o doživotnom i dosmrtnom uzdržavanju",
+   "id": "2024/56/976#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 5. i 6.",
+   "bylaw_quote": "Za izdavanje potvrda iz stavka 3. i 4. ovoga članka javni bilježnik ima pravo na nagradu u iznosu od 10,00 eura.",
+   "law_provision": "Zakon o obveznim odnosima, čl. 580.a st. 7. (NN 155/23, 2023/155/2365)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa pravilnikom će propisati sadržaj i način vođenja Registra, naknadu za upis te pravo na neposredan pristup podacima iz Registra, kao i izdavanje potvrde o podacima iz Registra.",
+   "explanation": "Čl. 580.a st. 7. ZOO authorises the minister to prescribe the content and running of the Registar, the fee for entry (naknada za upis), the right of direct access and the issuing of the certificate. A fee is mentioned only for the entry. The Pravilnik also fixes a 10 EUR notary remuneration plus VAT, payable by the person requesting a certificate on himself or on a deceased person, which is a new pecuniary burden on citizens. Notary remuneration is otherwise set by the notarial tariff under the notary law, not by ZOO. Searched čl. 580.-589. ZOO and the amending act 2023/155/2365 for any other fee clause: none.",
+   "defence": "'Izdavanje potvrde' is within the delegation, and a regulation of an issuing duty of a notary reasonably includes its remuneration; the amount is set in the same breath as the entry fee.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G448-03",
+  "bylaw": "2024/56/976",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/56/976",
+   "title": "Pravilnik o Registru ugovora o doživotnom i dosmrtnom uzdržavanju",
+   "id": "2024/56/976#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 7.",
+   "bylaw_quote": "Za radnje upisa podataka u Registar i izdavanje potvrde sukladno odredbama ovog pravilnika ne plaćaju se javnobilježničke i sudske pristojbe.",
+   "law_provision": "Zakon o obveznim odnosima, čl. 580.a st. 7. (NN 155/23, 2023/155/2365)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa pravilnikom će propisati sadržaj i način vođenja Registra, naknadu za upis te pravo na neposredan pristup podacima iz Registra, kao i izdavanje potvrde o podacima iz Registra.",
+   "explanation": "A ministerial Pravilnik declares an exemption from court fees (sudske pristojbe, set by the Zakon o sudskim pristojbama) and notary fees. Ustav čl. 16 and the principle that public charges are fixed by law mean that an exemption from a statutory fee needs a basis in a law; čl. 580.a st. 7. ZOO gives the minister power over the Registar fee only. The exemption favours users, which is why this is medium and not high. I did not find an exemption in ZOO itself (search for 'pristojb' in the consolidated text: three hits, none on this subject).",
+   "defence": "The exemption merely states that entry in the Registar is not a separate fee-bearing act under the court and notary fee rules; it protects citizens from double charging and is within 'naknadu za upis'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G448-04",
+  "bylaw": "2024/56/976",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/56/976",
+   "title": "Pravilnik o Registru ugovora o doživotnom i dosmrtnom uzdržavanju",
+   "id": "2024/56/976#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1. st. 3.",
+   "bylaw_quote": "Uz podatke iz stavka 2. ovoga članka u Registar se mogu upisati podaci o drugim ispravama ili postupcima koji su u vezi ili se odnose na sklopljene, izmijenjene ili raskinute ugovore o doživotnom uzdržavanju ili ugovore o dosmrtnom uzdržavanju.",
+   "law_provision": "Zakon o obveznim odnosima, čl. 580.a st. 2. (NN 155/23)",
+   "law_quote": "U Registar se upisuju podaci o:",
+   "explanation": "Čl. 580.a st. 2. ZOO lists six categories of data entered in the Registar. The Pravilnik čl. 1. st. 3. opens the Registar to an unlimited category of further 'documents or proceedings' without naming them or the person who decides, in a register that holds personal data of both parties. Ustav čl. 37 requires the purposes and conditions of processing personal data to be set by law; the delegation covers 'sadržaj' but the list in st. 2 is closed in form ('podaci o:' followed by six items).",
+   "defence": "'Sadržaj' of the Registar is expressly delegated to the Pravilnik; the word 'mogu' makes it optional and tied to the listed contracts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
