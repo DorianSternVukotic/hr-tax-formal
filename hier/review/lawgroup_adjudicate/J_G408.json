@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G408-02",
+  "bylaw": "2023/27/453",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/27/453",
+   "title": "Pravilnik o određivanju područja s prirodnim i ostalim ograničenjima",
+   "id": "2023/27/453#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 1 st. 3",
+   "bylaw_quote": "(Split – NAS_MB= 059200)",
+   "law_provision": "Zakon o poljoprivredi čl. 132 st. 1 (2018/118/2343); predecessor 2019/38/787 čl. 1 st. 3",
+   "law_quote": "a) Split – NAS_MB=072150",
+   "explanation": "The Split urban-area carve-out uses settlement code 059200. In the predecessor pravilnik (2019/38/787 čl. 1 st. 3) 059200 is the code of Zagreb ('b) Zagreb – NAS_MB= 059200') and Split is 072150. The 2023 text drops the Zagreb exception and appears to have carried over Zagreb's code for Split. As written, the exception removes a settlement not belonging to Split (or nothing), so the legal status of Split's urban area (and thus eligibility of its holdings for ANC payments) is undetermined or wrong. I could not check the Registar prostornih jedinica; the conflict is between the two NN texts. 2024/50/851 (dopuna) only adds Privlaka to Dodatak 2.",
+   "defence": "The code may have been renumbered in the register or be a deliberate choice; the Dodatak lists decide in practice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G408-01",
+  "bylaw": "2019/38/787",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2019/38/787",
+   "title": "Pravilnik o određivanju područja s prirodnim ili ostalim posebnim ograničenjima",
+   "id": "2019/38/787#0",
+   "category": "none",
+   "bylaw_provision": "čl. 4-5",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Repealed by 2023/27/453 (čl. 4: 'Stupanjem na snagu ovog Pravilnika prestaje važiti Pravilnik o određivanju područja s prirodnim ili ostalim posebnim ograničenjima (NN ... 38/2019)'); the later pravilnik was in force from 2023-03-09. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

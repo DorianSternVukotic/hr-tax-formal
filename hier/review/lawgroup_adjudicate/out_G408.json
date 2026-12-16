@@ -1,0 +1,31 @@
+[
+ {
+  "key": "G408-02",
+  "bylaw": "2023/27/453",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "internal",
+  "bylaw_provision": "čl. 1 st. 3",
+  "bylaw_quote": "Iznimno, za područje JLS naziva Split (OG_MB – 04090) iz statusa pripadnosti područjima s prirodnim i ostalim ograničenjima izdvaja se urbano područje grada, u skladu s obuhvatom naselja iz Registra prostornih jedinica (Split – NAS_MB= 059200).",
+  "law_provision": "Zakon o poljoprivredi čl. 132 st. 1 (2018/118/2343), as amended by 2022/152/2374 čl. 51; compared text: repealed predecessor 2019/38/787 čl. 1 st. 3; register rules: Pravilnik o registru prostornih jedinica čl. 33 (2020/37/808)",
+  "law_quote": "Područja s ograničenjima predstavljaju gorsko-planinska područja, područja sa značajnim prirodnim ograničenjima i područja s posebnim ograničenjima, a određuje ih Ministar pravilnikom",
+  "reason": "Not a hierarchy defect: the finding compares the bylaw with its repealed predecessor (2019/38/787 čl. 1 st. 3: 'a) Split – NAS_MB=072150', 'b) Zagreb – NAS_MB= 059200'), which is not a higher norm, while Zakon o poljoprivredi čl. 132 st. 1 lets the minister determine the areas and says nothing on settlement codes, so excluding Split's urban settlement is within the authorisation. No NN act in the cache lists settlement codes (059200 and 072150 occur only in the 2017, 2019 and 2023 texts of this pravilnik), so the register itself could not be checked; but under 2020/37/808 čl. 33 a settlement code is the 'rednog broja naselja u okviru države' plus a mod-11 check digit and is never reassigned, both codes pass that check, and the JLS codes printed in the same Dodatak tables run alphabetically by name (Gračac 01317, Grad Zagreb 01333, Gradac 01341; Solin 04065, Split 04090; Zadar 05207; 98.4% of pairs in order), which puts 059200 under S (Split) and 072150 under Z (Zagreb): the 2017/2019 texts most likely swapped the two codes and the 2023 text corrected Split's. The 2023 text is also consistent with itself (Dodatak 3: 'Izdvojeno urbano naselje Split – NAS_MB=059200'), and Grad Zagreb (01333) is in none of its Dodatak lists, so dropping the Zagreb exception was logical. Even if the code were wrong, the provision names Split's 'urbano područje grada', an identifier slip a reader resolves (low at most); the bylaw is in force today, amended only by 2024/50/851.",
+  "one_line": "The 2023 rule gives Split's city settlement a different code from the 2019 rule, but the evidence suggests the old rule had Split's and Zagreb's codes swapped and the new one is right; either way it does not conflict with the law."
+ },
+ {
+  "key": "G408-01",
+  "bylaw": "2019/38/787",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "lapse",
+  "status": "repealed",
+  "bylaw_provision": "whole act (čl. 1-5)",
+  "bylaw_quote": "Na temelju članka 132. stavka 1. Zakona o poljoprivredi (»Narodne novine« broj 118/18) ministar nadležan za poljoprivredu donosi",
+  "law_provision": "Pravilnik o određivanju područja s prirodnim i ostalim ograničenjima čl. 4 and čl. 5 (2023/27/453)",
+  "law_quote": "Stupanjem na snagu ovog Pravilnika prestaje važiti Pravilnik o određivanju područja s prirodnim ili ostalim posebnim ograničenjima (»Narodne novine«, br. 34/2015, 65/2015, 91/2015, 19/2017 i 38/2019).",
+  "reason": "2023/27/453 čl. 4 expressly repeals the 'Pravilnik o određivanju područja s prirodnim ili ostalim posebnim ograničenjima' and lists NN 38/2019 among its numbers; 2019/38/787 is the only act of that title in NN 38/2019, so the repeal covers it even though it lumps it together with the 2015 pravilnik (34/15, 65/15, 91/15, 19/17) that 2019/38/787 had itself repealed. Under čl. 5 ('stupa na snagu prvoga dana od dana objave') and publication in NN 27/2023 on 8.3.2023, the repeal took effect on 2023-03-09. 2019/38/787 was never amended, the 2023 act has no transitional clause keeping it, and later acts (e.g. 2024/103/1787, 2026/51/644) cite only the 2023 pravilnik ('27/23 i 50/24'). Status: repealed; no review needed.",
+  "one_line": "The 2019 rule on areas with natural constraints was expressly repealed by the 2023 rule from 9 March 2023."
+ }
+]
