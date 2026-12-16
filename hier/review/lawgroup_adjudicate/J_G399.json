@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G399-00",
+  "bylaw": "2014/40/713",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/40/713",
+   "title": "Pravilnik o djelokrugu rada tajnika te administrativno-tehničkim i pomoćnim poslovima koji se obavljaju u osnovnoj školi",
+   "id": "2014/40/713#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6.a st. 5 (added by Pravilnik o dopunama, NN 71/2025, 2025/71/925)",
+   "bylaw_quote": "Zaposleniku iz stavka 4. ovoga članka koji obavlja poslove Operativnog djelatnika za sigurnost i civilnu zaštitu, a koji ne završi Program obrazovanja u propisanom roku prestaje ugovor o radu istekom posljednjeg dana roka za završetak Programa obrazovanja.",
+   "law_provision": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, čl. 112. st. 1 (2008/87/2789; unchanged by later amendments listed in the acts file)",
+   "law_quote": "Radniku školske ustanove ugovor o radu prestaje sukladno općim propisima o radu.",
+   "explanation": "The 2025 supplement (in force, part of the Pravilnik today) makes an employment contract end by operation of law when the worker does not finish a training programme within six months. ZOOSŠ čl. 112. st. 1 says that the contract of a school worker ends in accordance with the general labour rules, and the only statutory automatic terminations in the Act are spelled out by the Act itself (čl. 108. st. 4, 109. st. 3, 110. st. 4: trainee teachers, teachers lacking the stručni ispit or pedagogical competences). Čl. 103 authorises the minister only to prescribe the list of jobs, number of workers and working time for administrative-technical and auxiliary jobs, not grounds for termination. I searched the whole Act for 'prestaje' and for the subject (sigurnost, civilna zaštita): no authorisation for ostali radnici. A ministerial bylaw therefore creates a ground for ending employment (Ustav čl. 16, 54, 55) without a statutory basis, and removes the dismissal protections of the labour law (notice, otkazni razlozi).",
+   "defence": "The rule can be read as a condition attached to an exceptional hiring (fixed 'conditional' employment) that the worker accepts; and the legislator used the same technique in čl. 108-110 ZOOSŠ. Reply: in the Act the technique is written in the Act itself, and none of those provisions covers ostali radnici.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G399-01",
+  "bylaw": "2014/40/713",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/40/713",
+   "title": "Pravilnik o djelokrugu rada tajnika te administrativno-tehničkim i pomoćnim poslovima koji se obavljaju u osnovnoj školi",
+   "id": "2014/40/713#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6.a st. 3 and 4 (added by NN 71/2025)",
+   "bylaw_quote": "Poslove Operativnog djelatnika za sigurnost i civilnu zaštitu iz stavka 2. ovoga članka može obavljati samo osoba koja je završila Program obrazovanja za stjecanje djelomične kvalifikacije",
+   "law_provision": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, čl. 103. (2008/87/2789)",
+   "law_quote": "Administrativno-tehničke i pomoćne poslove koji se obavljaju u školskoj ustanovi, popis poslova, broj izvršitelja te količinu radnog vremena na tim poslovima propisuje ministar.",
+   "explanation": "Čl. 103 lets the minister set the list of jobs, number of workers and working time; it says nothing about qualifications. ZOOSŠ čl. 105 sets special conditions for employment only for persons in teaching work and for tajnik (st. 16); for other workers only the general labour-law conditions apply. Čl. 6.a st. 3 makes completion of a specific training programme a condition for doing the job (st. 4 only postpones it by six months), i.e. a limit on the freedom to work and to be employed that no law sets (Ustav čl. 16, 54). I searched ZOOSŠ for 'sigurnost', 'civilna zaštita', 'pomoćni' and 'ostali radnici' and found no basis; I did not find a sector law (civil protection, private security) in the cache that was named in the preamble, which cites only čl. 102-103 ZOOSŠ via the 2014 base.",
+   "defence": "A school may legitimately prescribe qualifications for a job it must create under the bylaw; a qualification for a security-related position is part of defining the job (popis poslova). A sector law on civil protection or private security might supply the requirement.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G399-02",
+  "bylaw": "2014/40/713",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/40/713",
+   "title": "Pravilnik o djelokrugu rada tajnika te administrativno-tehničkim i pomoćnim poslovima koji se obavljaju u osnovnoj školi",
+   "id": "2014/40/713#3",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 6.a st. 1 (added by NN 71/2025)",
+   "bylaw_quote": "Osnovnoškolska ustanova zapošljava operativnog djelatnika za sigurnost i civilnu zaštitu sukladno izrađenoj Procjeni postojećeg stanja i analize rizika te Plana sigurnosti školske ustanove.",
+   "law_provision": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, čl. 103. (2008/87/2789)",
+   "law_quote": "Administrativno-tehničke i pomoćne poslove koji se obavljaju u školskoj ustanovi, popis poslova, broj izvršitelja te količinu radnog vremena na tim poslovima propisuje ministar.",
+   "explanation": "Čl. 103 requires the minister himself to prescribe the number of workers and the working time. Every other post in the Pravilnik has a numerical criterion (m2, number of pupils, meals), but čl. 6.a leaves both the existence of the post and its number to the school's own risk assessment and security plan, documents that are not published in Narodne novine and are not defined in the Pravilnik. Binding rules are thus delegated to non-published school documents (Ustav čl. 90), and the mandatory content of the delegation is missing. The same gap exists, more mildly, in čl. 7.a st. 1-2 ('odgovarajuća količina radnog vremena').",
+   "defence": "Čl. 6.a is a framework: the number follows from an objective risk assessment, which cannot be fixed in advance for all schools; the school is bound by a plan, not free to choose. Reply: the law asks for the number to be fixed by the minister's bylaw.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G399-09",
+  "bylaw": "2025/71/924",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/71/924",
+   "title": "Pravilnik o odgoju i obrazovanju darovite djece i učenika",
+   "id": "2025/71/924#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11. st. 2",
+   "bylaw_quote": "Prijevremeni upis darovitoga djeteta predškolske dobi u osnovnu školu provodi se na prijedlog Tima za darovite uz suglasnost roditelja",
+   "law_provision": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, čl. 19. st. 3 today (st. 2 in 2012/126/2705, renumbered by 2023/156/2387; 'ured državne uprave' replaced by 'nadležno upravno tijelo županije' by 2019/98/1956)",
+   "law_quote": "Iznimno od stavka 1. ovoga članka, a na zahtjev roditelja, sukladno rješenju ureda državne uprave, odnosno Gradskog ureda, u prvi razred može se upisati dijete koje do 31. ožujka tekuće godine nema navršenih šest godina.",
+   "explanation": "Under čl. 19 st. 3 and čl. 20-21 ZOOSŠ early enrolment starts with the parent's request; the stručno povjerenstvo of the county body determines the psychophysical state (čl. 20 st. 3) and the county body decides by rješenje, with an appeal to the Ministry (čl. 21 st. 2). Čl. 11 st. 2 of the Pravilnik instead makes the procedure start from the Tim za darovite's proposal, with the parent only consenting, and adds conditions (stručno utvrđena visoka razina sposobnosti, socio-emotional maturity) that the law does not set. The preamble relies on čl. 63 st. 2 and čl. 64 st. 3 (finishing school sooner; programmes for the gifted), which do not cover enrolment, and the delegation in čl. 20 st. 4 (procedure of determining psychophysical state, with the health minister's prior consent) is neither cited nor was consent shown. The parent's statutory initiative and the legal route are thereby narrowed. Searched: whole ZOOSŠ for 'prijevremen' (only čl. 20-21) and ZPOO for the subject.",
+   "defence": "Čl. 11 regulates only how a gifted child can be proposed within the school/kindergarten and is expressly only a 'Tim' proposal that precedes the formal rješenje; the parent can still apply under čl. 19 st. 3 independently. Reply: the text says the early enrolment 'provodi se' on the Tim's proposal and does not preserve the parent's route.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G399-10",
+  "bylaw": "2025/71/924",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/71/924",
+   "title": "Pravilnik o odgoju i obrazovanju darovite djece i učenika",
+   "id": "2025/71/924#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12. st. 1 and čl. 6. st. 1 točka c)",
+   "bylaw_quote": "Daroviti učenik može završiti razred u razdoblju kraćem od propisanoga i prijeći u viši razred, odnosno može završiti dva razreda tijekom jedne školske godine.",
+   "law_provision": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, čl. 64. st. 1-2 (2008/87/2789)",
+   "law_quote": "Učenik koji se ističe znanjem i sposobnostima ima pravo završiti školu u kraćem vremenu od propisanog.",
+   "explanation": "Čl. 64 st. 1 gives every pupil who excels in knowledge and ability a right to finish school sooner; čl. 64 st. 3 delegates only the conditions and procedure. The Pravilnik (a) restricts the possibility to 'daroviti učenik', a status that is first fixed by the principal's decision under čl. 5 st. 8, (b) lists acceleration and early completion among forms of support that the institution 'može omogućiti' (čl. 6 st. 1 c), turning a right into discretion, and (c) has the principal decide on acceleration without criteria for refusal, without a time limit and without saying that the decision is reviewable; the parent's request (čl. 12 st. 3) only leads to the Tim 'obavješćuje' the vijeće. A pupil who excels but has not been formally identified as gifted has no route. A right limited by a bylaw is high.",
+   "defence": "'Daroviti učenik' (čl. 2 st. 2: 'dosljedno postizanje izrazito iznadprosječnih postignuća') is the same person as one who 'ističe se znanjem i sposobnostima'; čl. 12 st. 2 lets anyone start the procedure; the school's decision is subject to the general remedies (statut, upravni spor).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G399-11",
+  "bylaw": "2025/71/924",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/71/924",
+   "title": "Pravilnik o odgoju i obrazovanju darovite djece i učenika",
+   "id": "2025/71/924#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10. st. 4",
+   "bylaw_quote": "Iznimno od stavka 3. ovoga članka, uz prethodnu suglasnost ministarstva nadležnoga za obrazovanje, posebni razredni odjeli mogu biti ustrojeni kao kombinirani razredni odjeli od I. do VIII. razreda osnovne škole.",
+   "law_provision": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, čl. 53. st. 2 (2014/152/2864, čl. 13) and čl. 52. st. 3",
+   "law_quote": "U osnovnoj školi u kojoj zbog nedovoljnog broja učenika nije moguće ustrojiti razredni odjel od učenika istog razreda, ustrojit će se kombinirani razredni odjel učenika razredne nastave i/ili kombinirani razredni odjel predmetne nastave.",
+   "explanation": "Čl. 53 st. 2 permits combined class departments within razredna nastava (1-4) and/or within predmetna nastava (5-8), and čl. 52 st. 3 separates the two stages; čl. 54 st. 1 leaves only the numbers of pupils to the minister (per the pedagogical standards). Čl. 10 st. 4 creates a department that mixes grades I to VIII (both stages), and čl. 10 st. 3 does the same in secondary schools 'od I. do završnoga razreda', with an optional pupil number of five. The Ministry's consent does not replace a statutory basis for organising teaching across the two stages. Čl. 52 st. 4 (razredna nastava for pupils with disabilities in grades 5-8) is the nearest statutory exception.",
+   "defence": "Čl. 63 st. 2 gives the minister the 'način školovanja' of the gifted, čl. 52 st. 4 already allows deviation from the stage split for pupils with disabilities, and the departments are tiny (3-5 pupils), so the rule is within the delegation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
