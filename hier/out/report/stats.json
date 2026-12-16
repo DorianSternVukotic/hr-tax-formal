@@ -173,40 +173,39 @@
   }
  },
  "lawgroup_review": {
-  "adjudicated:CONFIRMED": 1847,
-  "adjudicated:REJECTED": 1686,
+  "adjudicated:CONFIRMED": 1889,
+  "adjudicated:REJECTED": 1719,
   "adjudicated:UNSURE": 156,
   "merged_duplicates:": 31,
-  "not_adjudicated:argument": 820,
-  "not_adjudicated:pitanje": 1999,
+  "not_adjudicated:argument": 823,
+  "not_adjudicated:pitanje": 2011,
   "not_adjudicated:sigurno": 434,
-  "pending_adjudication:argument": 74,
-  "pending_adjudication:sigurno": 1,
+  "pending_adjudication:argument": 7,
   "same_as_earlier_round:": 18,
-  "batches": 404,
-  "bylaws": 2120,
+  "batches": 409,
+  "bylaws": 2143,
   "calibration": 30,
-  "new": 2090,
-  "new_not_in_force": 112,
-  "new_in_force_reviewed": 1978,
-  "final": 1798,
+  "new": 2113,
+  "new_not_in_force": 113,
+  "new_in_force_reviewed": 2000,
+  "final": 1840,
   "final_by_severity": {
-   "high": 919,
-   "medium": 803,
-   "low": 76
+   "high": 932,
+   "medium": 829,
+   "low": 79
   },
-  "new_bylaws_with_finding": 1086,
-  "new_bylaws_with_high": 647,
+  "new_bylaws_with_finding": 1110,
+  "new_bylaws_with_high": 658,
   "new_bylaws_final_by_severity": {
-   "high": 911,
-   "medium": 798,
-   "low": 76
+   "high": 924,
+   "medium": 824,
+   "low": 79
   },
   "calibration_extra_by_severity": {
    "high": 8,
    "medium": 5
   },
-  "not_in_force_found": 113,
+  "not_in_force_found": 114,
   "calibration_recall": {
    "high": {
     "reference": 10,
@@ -327,6 +326,7 @@
   "2017/24/539": "lapsed: Spent one-off measure implementing Delegated Regulation (EU) 2016/1613 for 2017 only: eligible cows are those present on 31 March 2017 (čl. 4 st. 2), the money is the 2017 envelope (čl. 3), payment wa",
   "2017/1/7": "repealed: Čl. 20 of 2017/101/2321 expressly repeals the pravilnik, with its correction 2017/33/747, when that Law enters into force. Under its čl. 21 that is the eighth day after publication on 2017-10-12, i.e.",
   "2012/99/2208": "repealed: 2013/60/1234 čl. 1 repeals the base pravilnik as amended 'broj 32/11, 89/11 i 99/12', naming this amending act, and čl. 2 makes the repeal effective on the day of Croatia's accession to the EU (1 July",
+  "2022/53/685": "repealed: The new pravilnik with the same title (NN 140/2026, 'Datum tiskanog izdanja: 4.12.2026.') expressly repeals the NN 53/22 pravilnik in čl. 11, and its čl. 12 says it enters into force 'osmoga dana od d",
   "2021/100/1802": "lapsed: A one-off de minimis programme for sugar bought from 1.3.2021 to 1.9.2021 (čl. 3 a), with amounts based on the 2021 Evidencija (čl. 4) and requests to be posted by 15.10.2021, late ones not considered",
   "2022/119/1843": "lapsed: The bylaw itself limits implementation to 2022 (čl. 8), with a 2022 budget stated in kuna (čl. 11) and a single javni poziv (čl. 9-10); it came into force on 22.10.2022. The index shows no amendment o",
   "2023/115/1642": "lapsed: One-off aid under the Temporary Crisis Framework: in force from 14.10.2023, requests within 15 days (čl. 7 st. 6), amounts based on 2022 collection data (čl. 3-4), and the beneficiaries' obligations (",

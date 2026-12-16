@@ -866,3 +866,30 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Not checked: Reg. 883/2013, Reg. 1308/2013 and 2023/2465, Directive 2006/123, Directive 2013/59/Euratom, EU
   aviation regulations (139/2014, 2017/373, 2018/1139), EMIR art. 17; not cached: 2007/130/3730, 2012/61/1494,
   2021/80/1495.
+
+## Round 43 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G392-G404 (13 batches): mjeriteljstvo, tajnost podataka, elektronički mediji, zaštita od požara,
+  sigurnost prometa na cestama, radiološka i nuklearna sigurnost, sustav državne uprave (MVEP and other ministries),
+  odgoj i obrazovanje u osnovnoj i srednjoj školi, sustav civilne zaštite, pomorsko dobro i morske luke, proračun,
+  policija, plaće u državnoj službi i javnim službama. Round 44 (G405-G418) is in review and adjudication.
+- Results: 82 rows adjudicated: 45 confirmed (14 high, 27 medium, 3 low, 1 lapse claim: repealed), 37 rejected,
+  0 unsure.
+- Report: law-group final 1840 (932 high / 829 medium / 79 low); 1110 of 2000 new bylaws in force have a confirmed
+  defect (658 a high one).
+- Strongest: the Državno sudbeno vijeće classifying anything that would harm its work, outside the ZTP čl. 5
+  fields (G393-02); the 30% catalogue quota applied to on-demand services established abroad, and ARHIVA/SNIMKA
+  labels beyond the repeat-marking delegation (G394-07/00); a school security worker's contract ending by
+  operation of law if a training programme is not finished (G399-00); public-service staff with under six months'
+  service left unrated and without pay points (G404-00); radiological emergency plans and response costs put on
+  scrap dealers, food and water businesses and anyone at whose activity an event arose (G397-10/11); private
+  hotels, malls and stadiums made to buy and display alarm posters, siren tests put on media and telecom providers
+  (G400-04/01); the five port-authority founding uredbe omitting the ZPDML čl. 87 st. 2 status determination, with
+  the Rijeka and Ploče boundaries depending on unpublished drawings (G401); the MVEP mission-category list, tied to
+  diplomats' pay, withheld from NN since 2003 (G398-00); a pupil-driver rulebook with no legal basis since 2013
+  (G396-00/01). Officials paying for lost cards and uniforms regardless of fault recurs (G396-03, G397-14,
+  G400-11).
+- Cost: 5.29M subagent tokens (G392-G404).
+- Notes: the G393 DSV bylaw had been mapped to the wrong law (Državnoodvjetničko vijeće); the adjudicator reviewed it
+  against ZTP and ZDSV. The G392 and G403 batches confirmed nothing.
+- Not checked: Directive 2013/59/Euratom, AVMSD art. 13, Reg. 883/2013, Directive 2006/126 beyond the 2013
+  transposition list; not cached: 2011/141/2845, 2025/74/978, the Zakon o Narodnim novinama.
