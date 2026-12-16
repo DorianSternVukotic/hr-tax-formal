@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G385-00",
+  "bylaw": "2021/80/1494",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/80/1494",
+   "title": "Pravilnik o sadržaju osobnih podataka ... u računalnim aplikacijama Hrvatske vatrogasne zajednice",
+   "id": "2021/80/1494#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3",
+   "bylaw_quote": "podatak je li osoba umrla, krvna grupa, podaci o vozačkoj dozvoli",
+   "law_provision": "Zakon o vatrogastvu, čl. 9. st. 3. i 5. (NN 125/19); Ustav čl. 37. st. 1.",
+   "law_quote": "daju suglasnost da se njihovi osobni podaci mogu upisivati i koristiti u računalnim aplikacijama Hrvatske vatrogasne zajednice",
+   "explanation": "Čl. 9. st. 5. ZV lets the glavni vatrogasni zapovjednik set the \"sadržaj osobnih podataka\", but the Zakon gives no criteria and names no category of data; čl. 9. st. 3. rests on a consent given on joining a DVD or on employment. Čl. 3. of the Pravilnik lists some forty categories, including health data (krvna grupa, zdravstvena sposobnost, napomene uz liječničke preglede, psihička sposobnost), JMBG, ime oca, djevojačko prezime, photograph and full movement history. Ustav čl. 37. st. 1. allows processing without free consent only \"uz uvjete određene zakonom\"; health data are special-category data (GDPR čl. 9.) and a blanket delegation to a bylaw with no statutory limits, plus a consent that is a condition of membership or employment, is not a law-based condition. Čl. 4. also adds broad purposes (planning, statistics: \"Svi podaci koriste se i u statističke svrhe\") not tied to the individual firefighter. Searched whole ZV for \"osobn\", \"podat\", \"evidencij\": only čl. 9. and the intervention/evidence provisions; no data-protection basis for health data.",
+   "defence": "Čl. 9. st. 5. ZV expressly delegates \"sadržaj osobnih podataka\" to the bylaw, so the content list is within the delegation; fitness for duty (zdravstvena sposobnost) is required by ZV for firefighters (čl. 51.), and the Zakon o provedbi Opće uredbe/GDPR art. 6(1)(c)/(e) may supply the basis.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G385-01",
+  "bylaw": "2021/80/1494",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/80/1494",
+   "title": "Pravilnik o sadržaju osobnih podataka ... u računalnim aplikacijama Hrvatske vatrogasne zajednice",
+   "id": "2021/80/1494#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. i čl. 6.",
+   "bylaw_quote": "snimke telefonske i radio komunikacije obavljene tijekom vatrogasne intervencije, GPS koordinate uređaja za praćenje i povijest kretanja uređaja",
+   "law_provision": "Ustav čl. 36. st. 1.-2.; Zakon o vatrogastvu, čl. 9. st. 3. i 5.",
+   "law_quote": "Sloboda i tajnost dopisivanja i svih drugih oblika općenja zajamčena je i nepovrediva.",
+   "explanation": "The Pravilnik makes recordings of telephone and radio communications of firefighters and the GPS location history of their devices part of the personal data kept in HVZ applications and says they are used in \"analizi vatrogasnih intervencija\" and in tracking \"vatrogasnih vozila i osoba\". Čl. 9. ZV mentions only \"evidencije ... vatrogasaca\" and the consent in st. 3 covers entering data on membership/employment, not recording of communications or continuous location tracking. Ustav čl. 36. permits limits on secrecy of communication only by law (and only for state security or criminal procedure), and čl. 16. requires proportionality; a bylaw cannot create such a power. I found no provision in ZV on recording communications (searched \"snimk\", \"GPS\", \"praćen\").",
+   "defence": "The recordings are of operational radio traffic of a public-service intervention, not private correspondence, and are used for operational analysis; the consent in čl. 9. st. 3. ZV and the Pravilnik's limit \"u skladu sa svrhom\" narrow it.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G385-02",
+  "bylaw": "2021/80/1494",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/80/1494",
+   "title": "Pravilnik o sadržaju osobnih podataka ... u računalnim aplikacijama Hrvatske vatrogasne zajednice",
+   "id": "2021/80/1494#3",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 7. st. 1.",
+   "bylaw_quote": "čuvaju se i obrađuju u skladu sa svrhom radi koje su prikupljeni, a podložni su brisanju ako prestane postojati pravni temelj i svrha",
+   "law_provision": "Zakon o vatrogastvu, čl. 9. st. 5. (NN 125/19)",
+   "law_quote": "rok čuvanja evidencije i način ovlašćivanja za korištenje podataka pravilnikom propisuje glavni vatrogasni zapovjednik",
+   "explanation": "Čl. 9. st. 5. ZV obliges the glavni vatrogasni zapovjednik to prescribe the \"rok čuvanja evidencije\"; the title of the Pravilnik promises it too. Čl. 7. gives no period at all: only \"according to the purpose\" and deletion when the legal basis ceases or on request. No period is fixed anywhere else in the Pravilnik. Searched the whole Pravilnik for \"rok\", \"godin\", \"čuva\". The mandatory content is missing.",
+   "defence": "A purpose-bound retention rule (\"dok traje svrha\") is a rule of retention and mirrors GDPR art. 5(1)(e); a fixed number of years would be unworkable for membership records.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G385-04",
+  "bylaw": "2020/111/2195",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/111/2195",
+   "title": "Pravilnik o podacima koje mora sadržavati izvješće inspektora vatrogastva o događaju koji je prouzročio smrt radnika",
+   "id": "2020/111/2195#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. st. 2.",
+   "bylaw_quote": "najkasnije u roku od 24 sata od primljene obavijesti o događaju i obavljenog nadzora izvijestiti svoga čelnika",
+   "law_provision": "Zakon o vatrogastvu, čl. 106. st. 3. (NN 125/19)",
+   "law_quote": "najkasnije u roku od 24 sata od primljene obavijesti o događaju, izvijestiti svoga čelnika",
+   "explanation": "The Zakon runs the 24-hour deadline for the inspector to inform the superior from receipt of the notice. The Pravilnik adds \"i obavljenog nadzora\", which can be read as running the 24 hours from the later of notice and completed supervision, so the deadline can be longer than the statutory one. The bylaw may only prescribe the content of the report (čl. 106. st. 5.), not move the deadline. Čl. 2. st. 1. also repeats the duty to prepare a report.",
+   "defence": "A reading is possible that the clause means: report within 24 hours of the notice, and after the supervision is done; the extra words may just be careless drafting.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G385-06",
+  "bylaw": "2020/104/1950",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/104/1950",
+   "title": "Pravilnik o obliku i sadržaju službene značke i službene iskaznice inspektora vatrogastva ...",
+   "id": "2020/104/1950#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 5.",
+   "bylaw_quote": "troškove oglašavanja u »Narodnim novinama« i izdavanja nove značke ili iskaznice snosi sam inspektor",
+   "law_provision": "Zakon o vatrogastvu, čl. 101. st. 2. (NN 125/19)",
+   "law_quote": "Oblik i sadržaj službene značke i službene iskaznice, način izdavanja, uporabu i vođenje zapisnika o izdanim službenim iskaznicama pravilnikom propisuje glavni vatrogasni zapovjednik.",
+   "explanation": "Čl. 101. st. 2. ZV delegates form, content, manner of issue, use and the record of issued cards. It does not authorise a bylaw to shift costs to a state official or to set a liability for fault (\"namjera ili krajnja nepažnja\"). A financial duty on the inspector is imposed by the bylaw without a legal basis (searched ZV čl. 99.-109. for \"trošk\" and \"naknad\": no such rule). Liability of civil servants for damage is governed by the Zakon o državnim službenicima, with its own procedure; the Pravilnik bypasses it. The same rule appears unchanged in the amended text (2021/123/2114 did not touch čl. 9.).",
+   "defence": "The clause is an application of the general liability of a state official for damage caused by intent or gross negligence (ZDS, ZOO) and the costs are a form of damage, so it adds nothing new; the \"način izdavanja\" arguably includes who bears the cost.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G385-08",
+  "bylaw": "2020/107/2008",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/107/2008",
+   "title": "Uredba o osnivanju Državne vatrogasne škole",
+   "id": "2020/107/2008#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. toč. 9.-13.",
+   "bylaw_quote": "ispitivanje ispravnosti i funkcionalnosti izvedenih stabilnih sustava, uređaja i instalacija za otkrivanje i dojavu te gašenje požara",
+   "law_provision": "Zakon o vatrogastvu, čl. 10. st. 1. i 7. (NN 125/19)",
+   "law_quote": "Za potrebe obrazovanja u sustavu vatrogastva Republika Hrvatska osniva Državnu vatrogasnu školu.",
+   "explanation": "The Zakon establishes the school \"za potrebe obrazovanja u sustavu vatrogastva\"; čl. 10. st. 5.-6. add school fees and accommodation. The Uredba gives the school, besides education, a commercial testing and consulting activity: testing of stabilni sustavi, portable fire extinguishers, expert opinions (vještačenje), fire-threat assessments and plans, work equipment and rescue vehicles (toč. 9.-13.). Only the testing of vatrogasna tehnika (toč. 8.) has a hook in ZV čl. 86. st. 4. The Uredba under čl. 10. st. 7. may \"osnovati\" the school and set its structure and way of work, not add market activities outside the stated purpose; this also competes with private authorised firms funded from the budget. Searched ZV for \"ispitiv\", \"vještač\", \"procjen\": no authorisation for the school.",
+   "defence": "ZoU čl. 13. st. 1. t. 3. and čl. 29. let the founder define the ustanova's activity in the founding act, and ZV čl. 10. st. 5. allows \"vlastite prihode i druge prihode\"; testing is also training-related.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G385-10",
+  "bylaw": "2023/3/44",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/3/44",
+   "title": "Pravilnik o sadržaju, vrstama i načinu provođenja stručnog nadzora",
+   "id": "2023/3/44#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22. st. 3. (i čl. 6. st. 3., 10. st. 3., 14. st. 3.)",
+   "bylaw_quote": "te se nakon tog proglašava tajnim i o njemu mogu biti upoznati samo članovi povjerenstva",
+   "law_provision": "Zakon o tajnosti podataka, čl. 13. st. 3. (NN 79/07); Zakon o vatrogastvu, čl. 109. st. 3.",
+   "law_quote": "Klasificiranje podataka stupnjevima tajnosti »POVJERLJIVO« i »OGRANIČENO«, pored osoba iz stavka 1. i 2. ovoga članka, mogu provoditi i čelnici ostalih državnih tijela.",
+   "explanation": "The Pravilnik has the commander (including an općinski, gradski or područni vatrogasni zapovjednik) approve the plan of an inspection and declare it \"tajnim\", restricting knowledge to the commission members. ZV čl. 109. st. 3. authorises only the manner and content of stručni nadzor. Secrecy classification is governed by the Zakon o tajnosti podataka: only data of state bodies in the fields of čl. 5. may be classified, and only by the persons in čl. 13.; a local zajednica commander is no \"čelnik državnog tijela\". A bylaw cannot create a secrecy regime; restricting access to information also needs a law (not checked here against Ustav čl. 38. and the ZPPI). Searched ZV čl. 104. st. 2: refers to classification \"sukladno propisima koji uređuju tajnost podataka\", i.e. not to such a bylaw rule.",
+   "defence": "The word \"tajnim\" only means that the inspection plan is confidential until the unannounced check, an internal working-confidentiality rule needed for unannounced inspections; it is not a classification under the ZTP.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G385-11",
+  "bylaw": "2023/3/44",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/3/44",
+   "title": "Pravilnik o sadržaju, vrstama i načinu provođenja stručnog nadzora",
+   "id": "2023/3/44#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 28. st. 3. (i čl. 8. st. 3., 12. st. 3., 16. st. 3., 20. st. 3., 24. st. 3.)",
+   "bylaw_quote": "trebaju utvrditi najnužnije mjere koje će sufinancirati sa lokalne razine i mjere koje će sufinancirati pravna osoba",
+   "law_provision": "Zakon o vatrogastvu, čl. 109. st. 3. i čl. 110. st. 1., 7.",
+   "law_quote": "Sredstva za financiranje redovite djelatnosti profesionalnih i dobrovoljnih vatrogasnih postrojbi u gospodarstvu osigurava osnivač, sukladno planu zaštite od požara i svojim općim aktima.",
+   "explanation": "After a stručni nadzor finds \"ozbiljni nedostaci\", the Pravilnik requires the commander, the zajednica president and the supervised legal person (or the founder / the župan / HVZ at higher levels) to determine the necessary measures and which of them HVZ, the county, the municipality or the legal person will co-finance. ZV čl. 109. st. 3. delegates only the manner and content of the supervision; čl. 110. fixes who funds what (budget of the općina/grad; for gospodarstvo units the founder under its own plan). A bylaw may not impose a co-financing duty on a municipality, county or private company. Čl. 28. st. 3. is the clearest, as it addresses a private legal person.",
+   "defence": "\"Trebaju utvrditi\" is a recommendation to agree; no sanction attaches, and the measures are drawn from the plan of protection from fire which already binds the legal person.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
