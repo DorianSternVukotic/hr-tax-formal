@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G354-00",
+  "bylaw": "2012/115/2512",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 5 st. 2-3 (inserted by 2014/125/2389 čl. 1, in force 2015-01-01; amount '5,00 eura' since 2024/74/1233 čl. 1)",
+  "bylaw_quote": "Za upis zadužnice ili bjanko zadužnice u Registar plaća se jedinstvena naknada u iznosu od 10,00 kn (slovima: deset kuna). Naknadu iz stavka 2. ovoga članka dužna je platiti osoba koja je zatražila potvrdu zadužnice ili bjanko zadužnice.",
+  "law_provision": "Ovršni zakon čl. 216 st. 3 (2012/112/2421; st. 1-5 untouched by 2014/93/1877 čl. 70, 2017/73/1770 čl. 31, 2020/131/2487, 2022/114/1716); compare st. 5",
+  "law_quote": "Pravilnik o sadržaju i načinu vođenja registra iz stavka 1. ovoga članka propisat će ministar nadležan za poslove pravosuđa.",
+  "reason": "The fee rests on OZ čl. 216 st. 3 alone (2024/74/1233 cites only that; 2014/125/2389 adds ZID OZ 2014/93/1877 čl. 81, which only orders amendments 'radi usklađenja' with a ZID that created no fee), and st. 3 delegates the content and manner of keeping the register, with no power to charge anyone. The same article shows that the legislature names money where it wants it: st. 5 lets the minister fix the notary's 'nagradu i naknadu troškova' for confirming zadužnice (done in 2021/9/174, which sets only the notary's nagrada), and the 2012 st. 7 (deleted by 2014/93/1877 čl. 70) dealt with charges for register entries in the law itself. No provision of OZ and its amending acts, the Zakon o javnom bilježništvu (incl. 2022/57/807), the Zakon o javnobilježničkim pristojbama, ZPONS 2018/68/1389 or the Zakon o Financijskoj agenciji provides for a register-entry charge, and the charge is not framed as the notary's cost but as a payment for the register the Komora keeps (its 2014 Statut, 2014/64/1232 čl. 51 st. 2 t. 5, books register services as Komora revenue). A compulsory charge (5 EUR today) on whoever asks for a confirmation, created by ministerial pravilnik without statutory authorisation, conflicts with OZ čl. 216 and Ustav čl. 5 st. 1.",
+  "one_line": "A Justice Ministry rulebook makes anyone who has a promissory note (zadužnica) confirmed by a notary pay a 5-euro register fee, but the Enforcement Act only lets the minister regulate how the register is kept, not charge for it."
+ },
+ {
+  "key": "G354-01",
+  "bylaw": "2012/115/2512",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3",
+  "bylaw_quote": "Podatke o izvršenoj naplati po zadužnici ili bjanko zadužnici, u cijelosti ili djelomično, u Registar dostavlja Agencija nakon izvršene naplate.",
+  "law_provision": "Ovršni zakon čl. 216 st. 3 and 4 (2012/112/2421, unchanged since); Zakon o Financijskoj agenciji čl. 3 st. 2 and 7 (2001/117/1953, not amended in čl. 3)",
+  "law_quote": "Pravilnik o sadržaju i načinu vođenja registra iz stavka 1. ovoga članka propisat će ministar nadležan za poslove pravosuđa.",
+  "reason": "OZ čl. 216 st. 3 delegates the 'sadržaj' of the register as well as the manner of keeping it, so recording whether a registered zadužnica has been collected, in full or in part, is a detail of content: it is status data on the registered instrument itself and serves the purpose fixed in st. 4 (the Agencija checking a zadužnica when collection is requested), alongside the Agencija's annotation duty in čl. 214 st. 6. The 'duty on another body' point fails: the Agencija is the register's only statutory user and performs the collection itself, and the Zakon o Financijskoj agenciji čl. 3 st. 2 and 7 lets FINA carry out tasks set 'posebnim zakonima ili drugim propisima', not only by law. No right of debtor or creditor is limited and no outcome of enforcement changes; the data stay inside the confidentiality regime of st. 4, which OZ itself sets (Ustav čl. 37 considered). The mismatch with the bylaw's own čl. 1 st. 2 list is internal drafting, not a hierarchy defect.",
+  "one_line": "The rule that FINA records collections in the promissory-note register is a detail of how the register is kept, which the Enforcement Act lets the minister regulate."
+ }
+]

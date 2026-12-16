@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G354-00",
+  "bylaw": "2012/115/2512",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/115/2512",
+   "title": "Pravilnik o registru zadužnica i bjanko zadužnica",
+   "id": "2012/115/2512#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 2-3 (as inserted by 2014/125/2389 čl. 1; amount changed to 5,00 eura by 2024/74/1233)",
+   "bylaw_quote": "Za upis zadužnice ili bjanko zadužnice u Registar plaća se jedinstvena naknada u iznosu od 10,00 kn (slovima: deset kuna).",
+   "law_provision": "Ovršni zakon, čl. 216. st. 3 and 5 (NN 2012/112/2421; st. 3 and 5 unchanged by later amendments)",
+   "law_quote": "Pravilnik o sadržaju i načinu vođenja registra iz stavka 1. ovoga članka propisat će ministar nadležan za poslove pravosuđa.",
+   "explanation": "The Pravilnik, issued under čl. 216 st. 3 OZ (content and manner of keeping the register), imposes a monetary fee on whoever asks a notary to confirm a zadužnica (5,00 eura today; st. 3: 'Naknadu iz stavka 2. ovoga članka dužna je platiti osoba koja je zatražila potvrdu'). Čl. 216 OZ authorises the minister to regulate only content and manner of keeping the register; the only money provision is st. 5, which authorises the minister to fix the notary's nagrada and naknada troškova for confirming the isprava and says notaries charge no javnobilježnička pristojba. No provision of OZ (searched whole law for naknad*/registar/pristojb*, plus all amending acts 2014/93/1877, 2017/73/1770, 2020/131/2487, 2022/114/1716), of the Zakon o javnom bilježništvu (no mention of zadužnica or this register; searched the consolidated text) or of the Zakon o javnobilježničkim pristojbama (no mention of zadužnica) creates a fee for registry entry or says who receives it. A fee imposed on private persons without statutory basis offends Ustav čl. 16 and čl. 19 (acts of bodies with public powers must rest on a law); 2014/93/1877 čl. 81 only ordered conformity of the register pravilnik with the amended OZ, which did not add a fee.",
+   "defence": "The fee could be read as part of 'način vođenja' (cost recovery for the Komora's IT system) or as part of the notary's 'naknada troškova' under čl. 216 st. 5; the minister fixes it in the same Pravilnik.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G354-01",
+  "bylaw": "2012/115/2512",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/115/2512",
+   "title": "Pravilnik o registru zadužnica i bjanko zadužnica",
+   "id": "2012/115/2512#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3",
+   "bylaw_quote": "Podatke o izvršenoj naplati po zadužnici ili bjanko zadužnici, u cijelosti ili djelomično, u Registar dostavlja Agencija nakon izvršene naplate.",
+   "law_provision": "Ovršni zakon, čl. 216. st. 1 (NN 2012/112/2421)",
+   "law_quote": "Registar zadužnica i bjanko zadužnica sadrži podatke o osobi koja ih je izdala, vrsti zadužnice",
+   "explanation": "Čl. 216 st. 1 OZ lists what the register contains (issuer, type, beneficiary, guarantor, amount, notary, date and number of the confirmation); payment data are not in the list, and the Pravilnik's own čl. 1 st. 2 repeats the closed list. Čl. 3 nevertheless imposes on the Financijska agencija a duty to report collections into the register, i.e. adds a content element and a duty on another body that the law does not provide. The Agencija's duties are set in OZ (čl. 214 st. 6: it marks the collected amount on the isprava) and not in a ministerial pravilnik; čl. 216 st. 3 authorises only content and manner of keeping, not new data categories or duties for third parties.",
+   "defence": "Čl. 216 st. 3 delegates 'sadržaj i način vođenja' of the register, so recording collections is a detail of content; and čl. 214 st. 6 already has the Agencija annotating collections.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
