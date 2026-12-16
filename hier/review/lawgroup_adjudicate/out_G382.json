@@ -1,0 +1,44 @@
+[
+ {
+  "key": "G382-00",
+  "bylaw": "2016/92/1966",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "internal",
+  "bylaw_provision": "čl. 11. zadnja rečenica (uz čl. 18. st. 3.)",
+  "bylaw_quote": "Za utege u uporabi dozvoljena je dvostruko veća pogreška od NDP pri ovjeravanju.",
+  "law_provision": "Zakon o mjeriteljstvu čl. 25. st. 2. (2014/74/1391)",
+  "law_quote": "Kada se tijekom ovjeravanja mjerila utvrdi da mjerilo ne zadovoljava propisane zahtjeve, mjerilo se označuje oznakom »Mjerilo je neispravno«.",
+  "reason": "No conflict: čl. 11 sets an in-service tolerance measured against the verification limit ('od NDP pri ovjeravanju'), so the limit at verification stays the single NDP, and čl. 18 st. 3 ('NDP pri redovnoj i izvanrednoj ovjeri jednake su NDP pri prvoj ovjeri') applies that single NDP to every regular and extraordinary verification. The two rules govern different stages: verification, where the single NDP decides the mark 'Mjerilo je neispravno' under čl. 25 st. 2 of the Zakon, and use between verifications, the in-service limit that the framework Pravilnik 2016/112/2454 čl. 16 calls 'granice dopuštene pogreške u uporabi'; the sister Pravilnik 2016/92/1965 (čl. 8 and 12) has the same two-tier pattern. The reviewer reads the doubled limit as a verification limit, which the sentence's own baseline excludes; even on that reading it would only be an internal inconsistency a reader resolves with čl. 18 st. 3 as the specific rule (low), not a medium conflict. The bylaw is unamended and in force, and the amending acts 2018/111/2150 and 2022/114/1738 do not touch čl. 20 or 25 of the Zakon.",
+  "one_line": "The heavy-weights rulebook lets a weight in everyday use be off by twice the normal limit but requires the normal limit at every re-check; these are two different stages, not a contradiction."
+ },
+ {
+  "key": "G382-02",
+  "bylaw": "2016/96/2072",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 3. st. 2. (u vezi sa st. 1.)",
+  "bylaw_quote": "Zahtjev za izvanredno ispitivanje ne može se podnijeti ako mjerilo ne ispunjava zahtjeve iz stavka 1. ovoga članka.",
+  "law_provision": "Zakon o mjeriteljstvu čl. 35. st. 1., 3. i 4. (2014/74/1391)",
+  "law_quote": "Vlasnik zakonitog mjerila u slučaju sumnje korisnika zakonitog mjerila u njegovu ispravnost, dužan je nakon pisane predstavke korisnika zatražiti od Zavoda izvanredno ispitivanje mjerila i izdavanje ispitnog izvješća.",
+  "reason": "Čl. 35 st. 1 obliges the owner, without any condition, to request extraordinary testing after a user's written complaint (a misdemeanour under čl. 65 st. 1 t. 3 if he does not), st. 3 lets the inspection body request it ex officio, and st. 4 delegates only the 'Postupak izvanrednog ispitivanja mjerila, sadržaj i rok čuvanja ispitnog izvješća te troškove'. Čl. 3 st. 2 of the bylaw instead bars every request, the user-triggered and the inspector's alike, when a verification or protective seal is damaged or the verification period has expired, which includes cases where the seller failed its own duty to re-verify (čl. 28 st. 3); excluding a class of meters from a statutory remedy is substance, not procedure. The defence from čl. 26 fails on the text: it ends the validity of the verification but says nothing about testing, a 'zakonito mjerilo' is defined by its use (čl. 20 st. 1) and not by valid verification, and čl. 35 st. 1 has no validity condition. It stays arguable because a court could read čl. 35 as presupposing a lawfully verified meter (čl. 22 st. 1, čl. 29 st. 1) and leave such meters to inspection under čl. 59; čl. 35 was not amended in 2018 or 2022, and the bylaw is unamended and in force.",
+  "one_line": "The law lets a consumer who doubts a utility meter make the supplier have it officially tested, but the rulebook forbids the test whenever the meter's seal is broken or its verification has expired."
+ },
+ {
+  "key": "G382-04",
+  "bylaw": "2016/120/2618",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 2. st. 1.-2. i čl. 3. st. 1.-3.",
+  "bylaw_quote": "Pričuvna kopija stvara se nakon svakog ažuriranja podataka, a najmanje jednom mjesečno (za nove podatke).",
+  "law_provision": "Zakon o mjeriteljstvu čl. 23. st. 3. i st. 1. t. 5. (2014/74/1391)",
+  "law_quote": "Ravnatelj Zavoda propisat će pravilnikom obvezu vođenja evidencije obračunskih komunalnih mjerila (plinomjeri, vodomjeri, brojila električne energije i brojila toplinske energije) u uporabi.",
+  "reason": "Čl. 23 st. 3 delegates the duty itself, the broader power: a duty to keep a register is only determinate once its minimum content and medium are set, and the Zakon already makes such record-keeping a sanctioned statutory duty ('voditi evidenciju o održavanju i ovjeravanju zakonitih mjerila u uporabi, kada je to propisano', čl. 23 st. 1 t. 5; misdemeanour in čl. 67 st. 1 t. 6). The ten items are identity and verification data (type approval mark, verification mark, expiry date, place of installation) of exactly the meters listed in st. 3, and the electronic form, summaries and backups are modalities of that duty, not new duties. The contrast the reviewer draws is miscited (čl. 24 of the Zakon has no st. 6; 'Oblik i način vođenja evidencije' is čl. 7 st. 6) and does not hold: čl. 7 st. 5 and čl. 63 st. 1 create those registers in the Zakon itself, so only form or manner was left to the bylaw, whereas here the whole duty was delegated. No other article delegates this register's content (čl. 68 st. 1 lists only čl. 23 st. 2 and 3), no later act amends čl. 23 or the bylaw, which is in force; it stays arguable only because čl. 39 st. 3 shows the legislator sometimes writes 'Obvezu i način' expressly.",
+  "one_line": "The law tells the metrology office to impose a duty to keep a register of utility meters, and saying what the register must contain and that it is kept on computer with backups is part of that task."
+ }
+]
