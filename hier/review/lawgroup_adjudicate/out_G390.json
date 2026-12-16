@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G390-00",
+  "bylaw": "2014/125/2383",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 7 st. 2",
+  "bylaw_quote": "Podaci iz Katastra vojnih lokacija nisu javni te se vojne građevine neće evidentirati u područnim uredima za katastar odnosno tijelu nadležnom za katastarske poslove Grada Zagreba.",
+  "law_provision": "Zakon o obrani čl. 91 st. 4 (2013/73/1452; renumbered st. 5 by 2015/75/1430 čl. 23, which the Ustavni sud abolished in 2017/110/2605, so st. 4 again; untouched by 30/18, 70/19, 136/25); against: Zakon o državnoj izmjeri i katastru nekretnina 2007 čl. 52 st. 2 (2007/16/651) and 2018 čl. 6 st. 1, čl. 62 st. 1, čl. 135, čl. 167 st. 2 (2018/112/2167); Zakon o tajnosti podataka čl. 23 st. 2 (2007/79/2483); ZPPI čl. 15 (2013/25/403); Ustav čl. 38 st. 4 (2010/85/2422)",
+  "law_quote": "Vlada uredbom na prijedlog ministra obrane i uz suglasnost ministra nadležnoga za graditeljstvo propisuje vrste, kategorizaciju, upis u katastar nekretnina i vođenje registra vojnih građevina",
+  "reason": "The finding assumes the 2018 cadastre law brought in the minister-director agreement; in fact ZDIKN 2007 čl. 52 st. 2 already said entry of defence real estate 'uredit će sporazumno ministar nadležan za poslove obrane i ravnatelj', and the later, special Zakon o obrani 2013 still expressly gave the Vlada the power to prescribe 'upis u katastar nekretnina' of military buildings. ZDIKN 2018 čl. 62 st. 1 only re-enacts that rule, and ZoO amendments after it (70/19, 136/25) kept the delegation, so any overlap is between two laws and the Uredba follows the special one; ZDIKN 2018 itself lets inspection be limited for defence to the extent 'određen posebnim propisima' (čl. 167 st. 2) and excludes MORH infrastructure (čl. 135), while čl. 6 st. 1 concerns state cadastre data, not MORH's own Katastar vojnih lokacija. The 'nisu javni' clause makes that internal register non-public but cannot and does not displace the ZPPI/ZTP request route (ZTP čl. 23 st. 2 gives access to unclassified data on request; ZPPI čl. 15 restricts classified data, which most of the register is under Uredba čl. 8), so no limitation of the Ustav čl. 38 st. 4 right without a law is shown. The tension with Uredba čl. 26 st. 3 (ex-JNA buildings may be entered 'u katastarskom operatu') is an internal inconsistency, not a medium hierarchy defect.",
+  "one_line": "Keeping military buildings out of the public cadastre rests on an express power in the Defence Act; the cadastre law's agreement clause already existed when that power was given and does not override it."
+ },
+ {
+  "key": "G390-02",
+  "bylaw": "2014/125/2383",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 24 st. 2",
+  "bylaw_quote": "postrojbe oružanih snaga partnerskih država u suradnji s Oružanim snagama Republike Hrvatske, na teritoriju Republike Hrvatske mogu pružati pomoć lokalnoj zajednici i institucijama civilnog društva u provedbi humanitarnih projekata i projekata od općeg interesa, na temelju odluke ministra obrane.",
+  "law_provision": "Zakon o obrani čl. 91 st. 4 (2013/73/1452; st. 5 under 2015/75/1430 until the Ustavni sud abolished that renumbering, 2017/110/2605); also ZoO čl. 64 and čl. 8 t. 4 (2013/73/1452), čl. 56 st. 2 (2018/30/606); Ustav čl. 7 st. 3 and st. 9 (2010/85/2422)",
+  "law_quote": "uporabi inženjerijskih postrojbi Oružanih snaga i oružanih snaga partnerskih država pri građenju vojnih građevina",
+  "reason": "The only basis the Uredba cites (ZoO čl. 91 st. 4, wording unchanged since 2013) covers the use of partner-state engineer units 'pri građenju vojnih građevina'; čl. 24 st. 2 instead lets them carry out humanitarian and general-interest projects for local communities, and does so 'Iznimno od stavka 1. ovoga članka', i.e. outside the international agreements st. 1 requires, on the defence minister's decision alone. No other provision covers this: ZoO čl. 64 (community assistance decided by the minister) applies only to Croatia's own forces ('Oružane snage' is defined as Oružane snage Republike Hrvatske), while for allied forces the Ustav reserves activity inside Croatia to treaties and a Sabor decision (čl. 7 st. 3: 'djelovati unutar njezinih granica u skladu sa sklopljenim međunarodnim ugovorima, na temelju odluke Hrvatskoga sabora') and humanitarian aid or exercises to a Vlada decision with the President's prior consent (čl. 7 st. 9; ZoO čl. 8 t. 4, čl. 56 st. 2). Reading st. 2 as covering only units already lawfully present does not save the express exception from the treaty requirement or the scope beyond military construction. No individual right or duty is affected, so severity is medium: it gives a minister a power the law does not grant over foreign forces' activities.",
+  "one_line": "The decree lets the defence minister alone send foreign military engineers to do community projects in Croatia, although the Defence Act only allowed the decree to cover their help in building military facilities and the Constitution reserves such decisions to Parliament or the Government with the President's consent."
+ }
+]

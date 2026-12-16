@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G390-00",
+  "bylaw": "2014/125/2383",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/125/2383",
+   "title": "Uredba o vojnom graditeljstvu",
+   "id": "2014/125/2383#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 2.",
+   "bylaw_quote": "Podaci iz Katastra vojnih lokacija nisu javni te se vojne građevine neće evidentirati u područnim uredima za katastar odnosno tijelu nadležnom za katastarske poslove Grada Zagreba.",
+   "law_provision": "Zakon o državnoj izmjeri i katastru nekretnina, čl. 62. st. 1. (NN 112/18); Ustav čl. 38. st. 4.",
+   "law_quote": "Unošenje podataka u katastarski operat o nekretninama koje se koriste za djelatne potrebe obrane uredit će sporazumom ministar nadležan za poslove obrane i ravnatelj.",
+   "explanation": "Čl. 91. st. 5. Zakona o obrani lets the Uredba regulate the 'upis u katastar nekretnina' of military buildings, but since 2018 the Zakon o državnoj izmjeri i katastru nekretnina (čl. 62. st. 1.) itself provides that the entry of data on real estate used for defence is settled by an agreement between the defence minister and the director of the cadastre. Čl. 7. st. 2. Uredbe unilaterally declares the cadastral data non-public and excludes military buildings from entry in the state cadastral offices, which pre-empts that statutory mechanism and, by čl. 6. st. 1. of the same Zakon, public cadastral data may be withheld only by law or special law (Ustav čl. 38. st. 4: limits on access to information are set by law). Searched ZoO for 'katastar': only čl. 91. st. 5. gives the delegation.",
+   "defence": "Čl. 91. st. 5. ZoO expressly delegates the rules on 'upis u katastar nekretnina' to the Uredba, ZDIKN čl. 167. st. 2. allows restricting inspection for defence interests 'određen posebnim propisima', and the Uredba predates ZDIKN 2018, which may be read as leaving it standing.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G390-02",
+  "bylaw": "2014/125/2383",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/125/2383",
+   "title": "Uredba o vojnom graditeljstvu",
+   "id": "2014/125/2383#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 24. st. 2.",
+   "bylaw_quote": "Iznimno od stavka 1. ovoga članka, inženjerijske postrojbe oružanih snaga partnerskih država u suradnji s Oružanim snagama Republike Hrvatske, na teritoriju Republike Hrvatske mogu pružati pomoć lokalnoj zajednici i institucijama civilnog društva u provedbi humanitarnih projekata i projekata od općeg interesa, na temelju odluke ministra obrane.",
+   "law_provision": "Zakon o obrani, čl. 8. t. 4. (NN 73/13) and čl. 91. st. 5.",
+   "law_quote": "donosi odluku o ulasku oružanih snaga država saveznica u Republiku Hrvatsku radi pružanja humanitarne pomoći, uz prethodnu suglasnost Predsjednika Republike",
+   "explanation": "Čl. 91. st. 5. ZoO authorises the Uredba to regulate the use of engineer units of partner states 'pri građenju vojnih građevina' only. Čl. 24. st. 2. (with čl. 22.) extends it to humanitarian and general-interest projects for local communities, on a decision of the defence minister alone. The law itself requires a Vlada decision with the President's prior consent for allied forces to act in Croatia for humanitarian aid (čl. 8. t. 4., today čl. 56. st. 2.), limits foreign forces' entry for exercises and training (čl. 69. st. 2.), and for the domestic armed forces čl. 64. ZoO adds conditions (no distortion of competition, criteria set by the minister) that the Uredba does not carry over. The competent body and the scope therefore differ from the law, and the delegation covers neither. Searched ZoO for 'humanitarn', 'partnersk', 'inženjerij', 'saveznic'.",
+   "defence": "Čl. 24. st. 1. subjects the use of foreign engineers to international agreements; the minister's decision under st. 2. may be an implementation of such an agreement, and čl. 56. st. 2. covers emergency aid (čl. 3. st. 1. t. 13.), not construction-type community projects.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
