@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G388-00",
+  "bylaw": "2022/34/403",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3 st. 1",
+  "bylaw_quote": "broj računa na koji se uplaćuje iznos sudjelovanja",
+  "law_provision": "Zakon o socijalnoj skrbi, čl. 124 (2022/18/181), not amended to date; read with čl. 76 st. 1-2 as amended by 2023/71/1177 čl. 14, čl. 126 st. 2, čl. 249 st. 1 and čl. 19",
+  "law_quote": "O iznosu sudjelovanja korisnika i obveznika uzdržavanja u cijeni plaćanja usluge odlučuje se rješenjem o priznavanju prava na uslugu ili uputnicom kojom se odobrava korištenje usluge.",
+  "reason": "The reviewer missed čl. 124 (never amended), which makes the uputnica the act that decides how much the user and the maintenance obligor pay, and čl. 76 st. 1 (also as rewritten by 2023/71/1177 čl. 14) makes it the basis for the cost calculation, so fields on the payer, the amounts and the account for payment carry out the law. Residence follows from čl. 126 st. 2 (the Zavod approves these services by uputnica 'prema prebivalištu korisnika'), and citizenship, residence and type of service determine entitlement (čl. 19) and are data the law already allows in the social-welfare data collections (čl. 249 st. 1), which satisfies Ustav čl. 37. čl. 76 st. 2 lists what an uputnica must at least contain and st. 5 leaves the form to the minister; a register of issued uputnice naturally holds their data. The bylaw is still in force (nothing repealed or replaced it).",
+  "one_line": "The referral form may say who pays, how much and into which account, because the social welfare law itself says the referral decides those amounts."
+ },
+ {
+  "key": "G388-01",
+  "bylaw": "2022/99/1454",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 9 and čl. 8 st. 1 (also čl. 7, čl. 8 st. 2 and the duty text in čl. 6 b))",
+  "bylaw_quote": "Stručni radnik kojemu prestaje radni odnos obvezan je vratiti iskaznicu danom prestanka radnog odnosa, a najkasnije u roku 3 dana od dana prestanka radnog odnosa.",
+  "law_provision": "Zakon o socijalnoj skrbi, čl. 254 st. 2 (2022/18/181), not amended to date; contrast čl. 270 st. 2",
+  "law_quote": "Sadržaj i oblik iskaznice stručnih radnika Zavoda, Obiteljskog centra, doma socijalne skrbi i drugih pružatelja usluga pravilnikom propisuje ministar.",
+  "reason": "čl. 254 st. 2 lets the minister prescribe only the 'sadržaj i oblik' of the card, while for inspectors' cards the same law expressly adds 'način izdavanja i vođenja upisnika' (čl. 270 st. 2; same contrast in the 2013 law, čl. 210 and 225), so issuance, registers and rules of use lie outside this authorisation. The Pravilnik nonetheless imposes duties on workers (return the card within 3 days after employment ends, čl. 9; report a loss at once, čl. 8 st. 1; show it and wear it visibly, text in čl. 6 b) and on every provider, including associations and craftsmen (keep a register with set contents, čl. 7; issue a substitute written authorisation, čl. 8 st. 2). No other basis exists: the Zakon o službenoj iskaznici (2023/30/510, čl. 2) and the Zakon o državnim službenicima (2023/155/2358) cover only state bodies, the Zavod is a javna ustanova (ZSS čl. 176 st. 2), no ZSS article sets such duties, and no amending act (46/22, 119/22, 71/23, 61/25) widened čl. 254 (71/23 čl. 65 only ordered the Pravilnik to be brought into line with the law). The official-use-only rule (čl. 3) restates the statutory purpose and is not part of the defect; the burden is small and there is no sanction, but under the scale an unauthorised duty counts as high.",
+  "one_line": "A rule that the law allowed only to describe what social workers' ID cards look like also orders workers to return them within 3 days, report a loss and wear them visibly, and orders employers to keep a register, none of which the law allows the minister to impose."
+ },
+ {
+  "key": "G388-03",
+  "bylaw": "2022/129/1953",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6 st. 4",
+  "bylaw_quote": "Rok za dostavu očitovanja na izvješće od strane ovlaštenih osoba iz stavka 3. ovoga članka je 30 dana od zaprimanja izvješća.",
+  "law_provision": "Zakon o socijalnoj skrbi, čl. 282 st. 2 (2022/18/181), not amended to date; with čl. 285-286",
+  "law_quote": "Način provođenja upravnog nadzora i njegov sadržaj pravilnikom propisuje ministar.",
+  "reason": "A deadline for the supervised body's response to the supervision report is a step of the supervision procedure, i.e. the 'način provođenja upravnog nadzora' that čl. 282 st. 2 expressly leaves to the pravilnik. The law itself provides for a report with measures and deadlines (čl. 285 st. 1), a 30-day deadline for delivering it (čl. 285 st. 2), and lets the Ministry request reports and data and discuss the situation with the supervised body (čl. 286 st. 3), so a 30-day response is an implementing detail with no sanction that in effect gives the body a hearing. The addressees are the Zavod and bodies carrying out delegated state administration tasks under the Ministry's supervision and instructions (ZSDU čl. 29, 2019/66/1290), not private persons. No amending act touched čl. 282-286 and the bylaw is still in force.",
+  "one_line": "Giving supervised social-welfare offices 30 days to comment on a supervision report is an ordinary procedural detail that the law lets the minister set."
+ },
+ {
+  "key": "G388-05",
+  "bylaw": "2023/90/1398",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 12 st. 4",
+  "bylaw_quote": "Jedinice područne (regionalne) samouprave i Grad Zagreb dužne su socijalni plan dostaviti ministarstvu nadležnom za poslove socijalne skrbi u obliku prikladnom za daljnju elektroničku obradu.",
+  "law_provision": "Zakon o socijalnoj skrbi, čl. 241 st. 6-7 (2022/18/181), not amended to date; with Zakon o lokalnoj i područnoj (regionalnoj) samoupravi čl. 79 st. 2 (2013/19/323 as amended by 2019/98/1935 čl. 6)",
+  "law_quote": "Socijalni plan donosi se za razdoblje od tri godine i javno je dostupan na mrežnim stranicama jedinica područne (regionalne) samouprave odnosno Grada Zagreba.",
+  "reason": "čl. 241 does not itself require the plan to be sent to the Ministry, but the plan is a three-year act adopted by the county assembly within its self-government scope that binds county financing (ZSS čl. 289 st. 1), and ZLPRS čl. 79 st. 2 (as amended by 2019/98/1935 čl. 6) already requires the president of the representative body to deliver every 'statut, poslovnik, proračun ili drugi opći akt' within 15 days to the state administration body 'u čijem je djelokrugu opći akt', here the social-welfare ministry. What the Pravilnik adds is only the format, suitable for electronic processing, of a document that čl. 241 st. 6 already makes public, whose forms (Obrasci 9 and 10) the methodology lays down, and which the Ministry needs for the network decision taken after the counties' opinion (čl. 240 st. 3). That is a procedural detail, not a new duty that limits self-government; it would be at most a low-severity excess if the plan were held not to be an 'opći akt'. The reviewer's contrast with čl. 118 (express electronic reporting) does not change this, and the bylaw is still in force.",
+  "one_line": "Asking counties to send their already-public social plan to the ministry in an electronic format is a technical detail, since local-government law already requires acts of this kind to be sent to the competent ministry."
+ }
+]
