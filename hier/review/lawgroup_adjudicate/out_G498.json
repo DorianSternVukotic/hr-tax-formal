@@ -1,0 +1,44 @@
+[
+ {
+  "key": "G498-00",
+  "bylaw": "2003/16/215",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 5 st. 1 (also st. 3-4; čl. 2 st. 3)",
+  "bylaw_quote": "Mjesečno izvješće iz članka 4. ovoga Pravilnika porezni obveznici dostavljaju nadležnoj ispostavi Porezne uprave do 15. u mjesecu za protekli mjesec.",
+  "law_provision": "Opći porezni zakon čl. 73 st. 1 and 4, čl. 74 st. 1 and 3 (2016/115/2519; not touched by 2018/106/2065 to 2025/151/2263); Zakon o porezu na premije osiguranja od automobilske odgovornosti i premije kasko osiguranja cestovnih vozila čl. 11 (2002/150/2442, never amended)",
+  "law_quote": "Porezna prijava mora se podnijeti u roku od dva mjeseca od isteka zakonom određenog razdoblja oporezivanja, osim ako posebnim propisom nije uređeno drugačije.",
+  "reason": "Čl. 11 of the tax law covers only the form and content of records, but the filing duty does not come from the bylaw. OPZ čl. 73 st. 1 obliges every taxpayer to file a tax return. Čl. 74 st. 1 lets a 'pravilnikom donesenim na temelju zakona' set its form and content, and čl. 74 st. 3 requires documentation 'u skladu s poreznim propisima' to be attached, which covers the E-PAO/E-PKO records. The tax law sets no taxation period (tax arises per contract and is paid within 30 days, čl. 8-9), so the OPZ two-month default has no period to run from and no statutory deadline is shortened. Since OPZ 2008 (2008/147/4043 čl. 62 st. 4) the exception has read 'posebnim propisom', which admits a rulebook; OPZ 2000 said 'posebnim zakonom'. The remaining flaw is that the preamble cites only čl. 11. That is a formal citation issue, not a missing legal basis. The bylaw is in force; 2017/1/13 changed only its forms.",
+  "one_line": "The insurance-tax rulebook's monthly and annual report deadlines rest on the general tax code's duty to file returns, which lets a special regulation set the deadline, so the rulebook does not exceed its authority."
+ },
+ {
+  "key": "G498-02",
+  "bylaw": "2013/54/1110",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "missing_content",
+  "bylaw_provision": "čl. 1 (no operative article among čl. 3-6 regulates records)",
+  "bylaw_quote": "Ovim Pravilnikom propisuje se način izvješćivanja o ozbiljnim štetnim događajima i ozbiljnim štetnim reakcijama te način vođenja evidencije i rokovi izvješćivanja",
+  "law_provision": "Zakon o presađivanju ljudskih organa u svrhu liječenja čl. 27 st. 3 (2012/144/3071, never amended; USRH 2023/34/601 confirms no amendment up to 2023)",
+  "law_quote": "Pravilnik o načinu izvješćivanja o ozbiljnim štetnim događajima i ozbiljnim štetnim reakcijama, te o načinu vođenja evidencije, rokovima i načinu izvješćivanja tijela iz stavka 2. ovoga članka, te država članica Europske unije donosi ministar.",
+  "reason": "Čl. 27 st. 3 requires this pravilnik to regulate 'način vođenja evidencije', and the bylaw's own čl. 1 announces it. Yet no operative article (čl. 3-6) says who records what, how, or for how long, so this part of the mandate is unfulfilled. It is only low because the gap is filled elsewhere: the law makes the Ministry keep the Registar (čl. 27 st. 4), the companion Pravilnik 2013/54/1108 čl. 6 lists that Registar among the NKT's records, and the report forms in Prilog I-II fix the data. The urgency/Eurotransplant limb is not established. In čl. 4 st. 1-2 the clause 'koji zahtijevaju hitno postupanje' can grammatically qualify only the suspected events, a reading that fits čl. 27 st. 2, which covers actual events. The law's duty to report every event in writing 'bez odgađanja' also applies directly and supplies the deadline the bylaw omits.",
+  "one_line": "The organ-transplant rulebook says it sets out how records of serious adverse events are kept, as the law requires, but contains no such rules; the gap matters little because the law and a companion rulebook already set up the registry."
+ },
+ {
+  "key": "G498-05",
+  "bylaw": "2021/37/762",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "missing_content",
+  "bylaw_provision": "čl. 9 (and čl. 7)",
+  "bylaw_quote": "Sadržaj potvrde iz članka 14.a stavka 3. Zakona koju će općinski sud izdati podnositelju zahtjeva",
+  "law_provision": "Zakon o izmjenama i dopunama Zakona o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji čl. 15, with čl. 8 amending čl. 14.a (2022/53/682); authorisation čl. 35 and čl. 14.a st. 3 and 5 of the law (2012/143/3030, 2015/105/2039)",
+  "law_quote": "Ministar nadležan za pravosuđe dužan je uskladiti Pravilnik o kaznenoj evidenciji (»Narodne novine«, br. 37/21. i 39/21.) s odredbama ovoga Zakona u roku od 30 dana od dana stupanja na snagu ovoga Zakona.",
+  "reason": "This is an instructional deadline. Čl. 15 of 2022/53/682 ordered alignment within 30 days and no aligning act exists in the cache (only 2021/39/783, earlier), but the finding shows no legal gap left by the delay. Čl. 9 only fixes the content of the potvrda (Obrazac VI b), which the 2022 act did not change. The issuer follows from the law itself, and a stalna služba is an organisational unit of the court (Zakon o sudovima čl. 16 st. 3, 2015/33/679), so 'općinski sud' is stale wording a reader resolves. The other 2022 changes apply directly from the law: the potvrda for rights abroad (čl. 10 st. 2), the čl. 11 t. l requester, the new čl. 6 t. a data, ECRIS-TCN (čl. 29 st. 7-10) and e-Građani. A request form for čl. 14 st. 3 already exists in čl. 7, though its label 'posebno uvjerenje' is now outdated, and the reviewer could not show any annexed form conflicting with these changes. The bylaw is in force; the law was last amended by 2022/53/682, which 2026/44/514 also cites as the last amendment.",
+  "one_line": "The criminal-records rulebook was never updated after the 2022 law change as ordered, but that deadline is only instructional and the changes apply directly from the law, so no real legal gap is shown."
+ }
+]
