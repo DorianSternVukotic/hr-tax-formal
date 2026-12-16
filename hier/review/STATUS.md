@@ -893,3 +893,34 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   against ZTP and ZDSV. The G392 and G403 batches confirmed nothing.
 - Not checked: Directive 2013/59/Euratom, AVMSD art. 13, Reg. 883/2013, Directive 2006/126 beyond the 2013
   transposition list; not cached: 2011/141/2845, 2025/74/978, the Zakon o Narodnim novinama.
+
+## Rounds 44-46 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G405-G426 (22 batches; round 45 G419-G420, round 46 G421-G426). `select_lawgroup.py new` is
+  exhausted after G426: every law left has fewer than 3 bylaws from 1995. Round 47 (G427-G440, in review) uses
+  the new `pack` mode (task infra-select-pack): two or three small groups per batch, up to 5 bylaws.
+- Results: 46 rows adjudicated: 25 confirmed (3 high, 9 medium, 13 lapse claims: 6 lapsed, 7 repealed),
+  20 rejected, 1 unsure (G407-06: whether the IMO cargo codes made "sastavni dio" of 2018/69/1413 were published
+  in NN Međunarodni ugovori, which is not cached). Six batches had nothing to adjudicate (G416, G421-G424, G426).
+- Report: law-group final 1851 (935 high / 837 medium / 79 low); 1117 of 2073 new bylaws in force have a confirmed
+  defect (661 a high one).
+- Strongest: the cadastral-survey pravilnik never aligned with NN 152/24 although its čl. 94 ordered it within six
+  months: owners still mark boundary points at their own cost (G411-06, high), disagreeing owners are sent to the
+  abolished javni uvid, the justice minister's deleted consent is still required, and binding technical
+  specifications sit only on the DGU website (G411-07 to -10); inspected jewellery producers and suppliers made to
+  pay for testing failed samples without a legal basis (G415-00, high); trail marking in every protected area tied
+  to the park institution's consent and handed to HPS by a visual-identity pravilnik (G406-02, high); the CARNet
+  board still appointed by the minister although since 2020 the ZoU gives founder appointments to the Vlada
+  (G405-03); the Ured predsjednika Vlade given a consent veto over the EU-funds coordinating body where the law
+  says only "u suradnji" (G410-00); no procedure for the housing and schooling rights of families of killed or
+  disabled police officers (G418-00); unit praise awarded by commanders the ZSOS does not name (G409-00).
+- Rejected after checking: the ecological-network map as a GIS layer (the ZZP itself defines it so, G406-00); the
+  Ministry as appeal body for school inspection (transitional čl. 45 of the law still applies, G412-00); the
+  metrology inspector's card against the Zakon o službenoj iskaznici (a separate card under a special law, G420);
+  the 2007 crew pravilnik for offshore objects (ZID 2008 extends the crew chapter to them, G407-00).
+- Road-traffic homologation rulebooks (TPV; G413, G419, G421, G423-G426, 41 bylaws): no confirmed defect; 9 old
+  editions confirmed repealed; recurring open questions on national homologation as a market condition after EU
+  accession and on Croatian-only staff qualifications, not checkable offline.
+- Cost: 5.78M subagent tokens (G405-G426, including 0.77M for the six batches without adjudication).
+- Not checked: Directive 2014/32 (MID), Directives 2003/96 and 92/83 (G416 excise minima stay open questions),
+  EU type-approval regulations (2018/858, 167/2013, 168/2013), Reg. 2021/1060; not cached: NN Međunarodni
+  ugovori, the 2025/123/1774 correction, the framework TPV pravilnici 2009/16/339-340 (stubs only).
