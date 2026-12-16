@@ -1,0 +1,31 @@
+[
+ {
+  "key": "G439-01",
+  "bylaw": "2012/124/2702",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 7",
+  "bylaw_quote": "Neažurno i netočno unošenje podataka u aplikaciju smatra se neizvršavanjem, nesavjesnim, nepravodobnim, odnosno nemarnim izvršavanjem službenih obveza.",
+  "law_provision": "Zakon o državnim službenicima čl. 110 st. 2, with čl. 111 t. 9-10 and čl. 112 st. 1 t. 1 and 3 (2023/155/2358); same rule at adoption in čl. 97 st. 2, 98, 99 (2012/49/1166); authorisation only Zakon o prosvjetnoj inspekciji čl. 10 st. 2 (2011/61/1351)",
+  "law_quote": "Teške povrede službene dužnosti propisuju se zakonom, a lake povrede zakonom, uredbom Vlade i pravilnikom o unutarnjem redu.",
+  "reason": "The Pravilnik's only basis, čl. 10 st. 2 of the Zakon o prosvjetnoj inspekciji ('Obrazac i način vođenja očevidnika ... propisuje ministar'), covers the form and method of the register, not disciplinary liability, and the ZDS reserves heavy breaches to statute (čl. 110 st. 2 today, čl. 97 st. 2 in the 2012 text). Čl. 7 copies the heavy-breach formula of ZDS čl. 112 st. 1 t. 1 ('neizvršavanje, nesavjesno, nepravodobno ili nemarno izvršavanje službenih obveza') and deems every late or inaccurate entry to fall under it, while the ZDS itself grades such conduct: as light breaches in čl. 111 t. 9-10 ('nesavjesno ili nemarno izvršenje službene zadaće') and, for wrong data, as a heavy breach only where harm follows (čl. 112 st. 1 t. 3). The defence that it only applies the statutory formula fails because the deeming takes away the fault, gravity and light/heavy assessment that the statute leaves to the čelnik and the Službenički sud; the law's own čl. 39 does not save it, since it covers an inspector's failure to take mandated inspection 'mjere ili radnje' or to take them 'u propisanom roku' (the Pravilnik sets no entry deadline) and does not reach inaccurate entries. Medium, not high: the duty to enter data accurately is itself within 'način vođenja', and any sanction still comes only from ZDS proceedings, which the deeming cannot bind.",
+  "one_line": "A ministry rulebook on the school inspectors' case register declares every late or inaccurate entry to be the kind of misconduct the civil-service law treats as a serious disciplinary offence, although only a statute may define serious offences."
+ },
+ {
+  "key": "G439-00",
+  "bylaw": "2011/38/916",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "lapsed",
+  "status": "lapsed",
+  "bylaw_provision": "čl. 2 st. 1 (and čl. 3-9)",
+  "bylaw_quote": "APN je dužan u roku od 5 dana od dana stupanja na snagu ovoga Naputka u javnim glasilima objaviti poziv svim poslovnim bankama",
+  "law_provision": "Zakon o subvencioniranju i državnom jamstvu stambenih kredita čl. 1 st. 2, čl. 27 st. 2, čl. 36 (2011/31/678)",
+  "law_quote": "Subvencioniranje kredita Republike Hrvatske iz stavka 1. ovoga članka građani mogu zatražiti u razdoblju važenja ovoga Zakona do 31. prosinca 2012., a za jamstvo do 31. prosinca 2011.",
+  "reason": "The parent law was a temporary act: requests were possible only until 31 Dec 2012 (guarantees until 31 Dec 2011, each guarantee valid until 31 Dec 2012 under čl. 27 st. 2), and čl. 36 keeps only budget funding of contracts 'nakon prestanka važenja ovoga Zakona s danom 31. prosinca 2012. godine'; no act in the cache amends, extends or cites it, and the 2017 Zakon o subvencioniranju stambenih kredita is a separate scheme with its own Naputak (2017/76/1897). The Naputak's content is one-off or tied to that window: the bank call within 5 days and the 8-day offer and contract periods (čl. 2-3), the contract template (čl. 4), the opening notice (čl. 5), application-stage requirements (čl. 6-7, 9) and the guarantee form (čl. 8). On the reviewer's question whether granted subsidies still run: the subsidy pays half the instalments only for the first four years of repayment, paid by APN a year in advance (čl. 11-12), and the refund-on-sale rule ends after six years of repayment (čl. 23 st. 2); for loans requested by end-2012 these windows closed years before 2026 (contract dates are not in the texts, but only a grace period of about a decade could keep one open), so the annual report in čl. 10 has nothing left to cover. The Naputak is spent together with its temporary parent law and imposes no remaining duties or limits on rights, so it is lapsed rather than an orphan with live effects.",
+  "one_line": "The 2011 instruction on how the property agency ran the 2011-2012 housing-loan subsidy and guarantee scheme is spent: the scheme and its law ended on 31 December 2012 and the subsidy and refund periods have since run out."
+ }
+]
