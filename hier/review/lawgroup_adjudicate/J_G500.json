@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G500-01",
+  "bylaw": "2021/93/1671",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/93/1671",
+   "title": "Pravilnik o poljoprivrednim i prehrambenim proizvodima, pokvarljivim te proizvodno i tržišno osjetljivim poljoprivrednim i prehrambenim proizvodima",
+   "id": "2021/93/1671#1",
+   "category": "contra_legem",
+   "bylaw_provision": "Prilog I. (bilješka uz stupac PPPP, uvedena NN 24/22; Prilog I. zamijenjen i dopunjen NN 130/21, 24/22, 21/23)",
+   "bylaw_quote": "Iz ove kategorije izuzimaju se oni proizvodi koji su prema tarifnoj KN oznaci razvrstani u popis pokvarljivih proizvoda (PPPP), ali je zbog prirode ili faze prerade tih proizvoda, njihov proizvođač utvrdio rok dulji od 30 dana",
+   "law_provision": "Zakon o zabrani nepoštenih trgovačkih praksi u lancu opskrbe hranom, čl. 2 st. 1 t. 4 (NN 117/17, 52/21 - 2021/52/1052 čl. 3)",
+   "law_quote": "pokvarljivi poljoprivredni i prehrambeni proizvodi su svježe voće, svježe povrće, jaja, svježe meso, svježa riba, sirovo mlijeko, svježe mlijeko, svježi sirevi, fermentirani mliječni proizvodi, kruh i svježi pekarski proizvodi, svježi kolači",
+   "explanation": "The law defines perishable products by named categories (fresh fruit, vegetables, eggs, fresh meat, fresh milk, fresh cheeses, bread, etc.) and only for the residual clause applies the test 'unfit for sale within 30 days'. The footnote to the Prilog lets a product that the KN code places in the perishable list drop out of the category when 'its producer' has set a shelf life longer than 30 days. That (a) narrows the statutory definition for named categories, and (b) hands the legal classification to the unilateral declaration of a private party, who is typically the supplier whose position the law protects. Classification as perishable has legal effects (shorter payment terms and the 30-day cancellation rule in čl. 5 and čl. 11 of the law). Searched: čl. 2 st. 1-2 and the later amendment 2024/27/405 (which did not change t. 4); the law gives the minister the power to publish the list, not to add exemptions.",
+   "defence": "The footnote can be read as applying the law's own 30-day test to goods classed by KN code, i.e. as a clarification of the residual clause; the ministry may say the list is only indicative of tariff lines.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G500-02",
+  "bylaw": "2021/93/1671",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/93/1671",
+   "title": "Pravilnik o poljoprivrednim i prehrambenim proizvodima, pokvarljivim te proizvodno i tržišno osjetljivim poljoprivrednim i prehrambenim proizvodima",
+   "id": "2021/93/1671#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 4 (i čl. 3 kako je izmijenjen NN 21/23)",
+   "bylaw_quote": "Popis proizvodno i tržišno osjetljivih poljoprivrednih i prehrambenih proizvoda iz članka 2. stavka 1. ovoga Pravilnika prestaje važiti na dan 1. travnja 2024.",
+   "law_provision": "Zakon o zabrani nepoštenih trgovačkih praksi u lancu opskrbe hranom, čl. 2 st. 2 (NN 117/17, 52/21, 27/24)",
+   "law_quote": "pravilnikom propisuje ministar",
+   "explanation": "The bylaw is only partly spent: the lists of agri-food and perishable products remain, but the list of 'proizvodno i tržišno osjetljivi' products lapsed on 1 April 2024. By NN 21/23 the list was to start on 31 March 2024 and čl. 4 was not amended, so it was in force for a single day and no replacement list exists in the index (searched titles of 2024-2026). The law still requires that this list be prescribed by pravilnik (čl. 2 st. 2 as amended by 2024/27/405, now referring to t. 17) and, since 2024/27/405 (in force 14 March 2024), attaches rules to 'proizvodno i tržišno osjetljivi' products (čl. 11 st. 1 t. 8, čl. 12 st. 2 t. 2). The delegation is therefore left unexercised from 1 April 2024 and those rules have no list to refer to. Misdemeanour-relevant duties resting on the same notion lack the list, so legal certainty is affected.",
+   "defence": "Čl. 2 st. 1 t. 17 of the law itself lists the categories (milk, fresh beef/pork/poultry, eggs, fruit and vegetables, flour, bread, sugar, oils), so the sub-statutory list is only an aid and its lapse leaves the statutory definition operative.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G500-06",
+  "bylaw": "2024/116/1920",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/116/1920",
+   "title": "Pravilnik o postupku službenog nadzora nad proizvodnjom poljoprivrednog reprodukcijskog materijala",
+   "id": "2024/116/1920#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 3 i čl. 5 st. 3",
+   "bylaw_quote": "može obavljati i dobavljač nad vlastitom proizvodnjom, a registriran je za proizvodnju sjemena ili nadzornik koji:",
+   "law_provision": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja, čl. 26 st. 2 (NN 110/21); isto čl. 41 st. 4",
+   "law_quote": "Za određene vrste bilja i njihove kategorije Agencija može odobriti dobavljaču registriranom za proizvodnju sjemena da na vlastitoj proizvodnji obavlja nadzor.",
+   "explanation": "Under čl. 26 st. 1-2 (and čl. 41 st. 1, 4 for planting material) official supervision is carried out by the Agencija; self-supervision by a supplier is an exception that the Agencija may approve for certain species and categories. The Pravilnik instead provides that for all plant groups in its čl. 1 the supplier 'može obavljati' supervision of own production, with no reference to the Agencija's approval or to a limited set of species/categories. Further, the conditions in the dash list (no private interest, university degree, 3 or 5 years' experience, Potvrda of the Agencija) are drafted with 'nadzornik koji', and if read as applying to the supplier too they are self-contradictory (a supplier supervising its own production has a private interest). The delegation in čl. 26 st. 5 covers only 'detaljnije uvjete' and the training programme, not turning an approval-based exception into a general entitlement. Searched the law for 'nadzornik': it appears only in čl. 26 st. 5 and in a registration condition (expert person may be a nadzornik approved by the Agencija for supervision under expert control).",
+   "defence": "The Dodatci (not in the cache) may require Agency approval; 'nadzornik' is defined in čl. 3 as a person authorised by the Agencija, and čl. 26 st. 5 does presuppose nadzornici; the law's 'Agencija može odobriti' may be read as applying through the Potvrda.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G500-07",
+  "bylaw": "2024/116/1920",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/116/1920",
+   "title": "Pravilnik o postupku službenog nadzora nad proizvodnjom poljoprivrednog reprodukcijskog materijala",
+   "id": "2024/116/1920#2",
+   "category": "procedure",
+   "bylaw_provision": "preambula",
+   "bylaw_quote": "Na temelju članka 25. stavka 4., članka 26. stavka 5., članka 41. stavka 5. i članka 71. stavka 8. Zakona o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38 st. 3 (NN 66/19)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "The Zakon o sjemenu transposes the seed and plant-material directives, among them Implementing Directive 2014/98/EU on 'detaljna pravila o službenim inspekcijskim pregledima', and the Pravilnik regulates exactly official supervision (field inspection, inspection of planting material, packaging). The 2023 Pravilnik o ekološkom heterogenom materijalu of the same ministry cites čl. 38 st. 3 ZSDU and states 'uz prethodnu suglasnost ministra nadležnog za europske poslove'; this one cites neither and does not state that it implements EU acts. If the Dodatci transpose the directives' inspection rules, the required consent is missing. Not verifiable from the cache (Dodatci absent).",
+   "defence": "The bylaw does not say it transposes EU law, the consent may have been obtained without being recited, and the directive rules may already be fully contained in the Zakon.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

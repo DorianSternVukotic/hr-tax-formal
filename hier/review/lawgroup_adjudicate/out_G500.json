@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G500-01",
+  "bylaw": "2021/93/1671",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "Prilog I., bilješka uz stupac PPPP (Prilog I. kako je zamijenjen NN 24/22, 2022/24/302; bilješka prvi put uvedena NN 130/21, 2021/130/2190)",
+  "bylaw_quote": "Iz ove kategorije izuzimaju se oni proizvodi koji su prema tarifnoj KN oznaci razvrstani u popis pokvarljivih proizvoda (PPPP), ali je zbog prirode ili faze prerade tih proizvoda, njihov proizvođač utvrdio rok dulji od 30 dana od dana berbe, proizvodnje ili prerade",
+  "law_provision": "Zakon o zabrani nepoštenih trgovačkih praksi u lancu opskrbe hranom, čl. 2 st. 1 t. 4 (2021/52/1052 čl. 3; not changed by 2024/27/405), with čl. 2 st. 2",
+  "law_quote": "pokvarljivi poljoprivredni i prehrambeni proizvodi su svježe voće, svježe povrće, jaja, svježe meso, svježa riba, sirovo mlijeko, svježe mlijeko, svježi sirevi, fermentirani mliječni proizvodi, kruh i svježi pekarski proizvodi, svježi kolači te ostali poljoprivredni i prehrambeni proizvodi koji",
+  "reason": "The law makes the named categories (among them fresh milk, fresh cheeses, fermented dairy products, bread, fresh meat) perishable outright and applies the 30-day test only to 'ostali' products, and čl. 2 st. 2 lets the minister only publish the list. The footnote (first in NN 130/21, kept in the Prilog I substituted by NN 24/22, so the reviewer's dating is slightly off) drops every PPPP-listed product whose producer set a period over 30 days, with no carve-out for the named categories, although PPPP lines include yogurt, kefir and other fermented milk (KN 0403). For the residual class, and for over-inclusive KN lines also marked PPPP (Emmentaler, processed or grated cheese), the footnote is a fair application of the statutory 30-day test, so the conflict is limited to named-category products with a producer-set life over 30 days. For those it allows 60-day instead of 30-day payment terms (čl. 5 st. 3-7) and lifts the order-cancellation protection (čl. 11 st. 1 t. 2). It is medium, not high, because it is a classification note whose effect on suppliers is indirect and limited to that subset.",
+  "one_line": "The product list lets a producer's own shelf-life date take items such as long-life yogurt out of the 'perishable' category that the law defines outright, which weakens suppliers' 30-day payment protection for those products."
+ },
+ {
+  "key": "G500-02",
+  "bylaw": "2021/93/1671",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "missing_content",
+  "bylaw_provision": "čl. 4 (with čl. 3 as amended by NN 21/23, 2023/21/363)",
+  "bylaw_quote": "Popis proizvodno i tržišno osjetljivih poljoprivrednih i prehrambenih proizvoda iz članka 2. stavka 1. ovoga Pravilnika prestaje važiti na dan 1. travnja 2024.",
+  "law_provision": "Zakon o zabrani nepoštenih trgovačkih praksi u lancu opskrbe hranom, čl. 2 st. 1 t. 17 and st. 2 (2021/52/1052 čl. 3, amended by 2024/27/405 čl. 1); čl. 11 st. 1 t. 8 (2024/27/405 čl. 4)",
+  "law_quote": "8. zahtijeva od dobavljača i/ili ugovara i/ili dobavljaču naplaćuje naknadu za stavljanje na tržište poljoprivrednih i prehrambenih proizvoda, pokvarljivih poljoprivrednih i prehrambenih proizvoda odnosno proizvodno i tržišno osjetljivih poljoprivrednih i prehrambenih proizvoda",
+  "reason": "The facts are right: NN 21/23 moved the start of the sensitive-products list to 31 March 2024, čl. 4 ends it on 1 April 2024, and no later list exists in the index, so the delegation in čl. 2 st. 2 (kept by 2024/27/405, now pointing to t. 17) is unexercised for that list. But this is an omission, not a conflicting rule, and the finding shows no legal gap. 2024/27/405 čl. 4 ('Točke 26. i 27. brišu se.', in force 14 March 2024) removed the only rules that treated sensitive products differently before the list ever applied. The remaining mentions (čl. 11 st. 1 t. 8, čl. 12 st. 2 t. 2) name sensitive products alongside all agricultural and food products, so whether a product is 'sensitive' changes no duty or fine, and the statutory definition in t. 17 still applies on its own. Under the brief, an unexercised delegation without a shown legal gap is not a defect of the bylaw itself.",
+  "one_line": "The ministry's list of 'market-sensitive' foods expired in April 2024 although the law still mentions such a list, but since 2024 the law no longer treats those foods differently, so no right or duty depends on the missing list."
+ },
+ {
+  "key": "G500-06",
+  "bylaw": "2024/116/1920",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 4 st. 3 (and čl. 5 st. 3)",
+  "bylaw_quote": "Službeni nadzor za skupine bilja i njihove kategorije iz članka 1. ovoga Pravilnika u tijeku vegetacije, žetve ili berbe, skladištenja i dorade sjemena može obavljati i dobavljač nad vlastitom proizvodnjom, a registriran je za proizvodnju sjemena ili nadzornik koji:",
+  "law_provision": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja, čl. 26 st. 2 (2021/110/1926); also čl. 41 st. 4-5 and čl. 6 st. 1",
+  "law_quote": "Za određene vrste bilja i njihove kategorije Agencija može odobriti dobavljaču registriranom za proizvodnju sjemena da na vlastitoj proizvodnji obavlja nadzor.",
+  "reason": "The clause is loosely drafted but does not dispense with the statutory approval. It does not say that self-supervision needs no approval, and the law's requirement applies directly (čl. 26 st. 2, čl. 41 st. 4, and čl. 6 st. 1 'odobravanje dobavljaču obavljanja nadzora'). The Pravilnik also defines a nadzornik as a person the Agencija 'ovlasti' (čl. 3 a) and leaves material conditions to the group rules (čl. 4 st. 4, čl. 5 st. 4). The group-specific pravilnici, adopted under the same čl. 26 st. 5 and čl. 41 st. 5, limit self-supervision to named categories and make it depend on approval, e.g. 2022/28/360 čl. 8 st. 3 (cereals, certified categories only), 2023/73/1199 čl. 10 st. 8 (fruit, packaging and labelling only) and 2023/72/1188 čl. 12 st. 2. As lex specialis they decide which species qualify, and 2022/28/360 čl. 8 st. 5 c) imposes the same 'no private interest' condition on a supplier's employed nadzornik, so that condition is not self-contradictory. Dodatci I-IV are in fact in nn.html('2024/116/1920'), contain only training and inspection procedures, and widen nothing; the missing 'određene vrste' and approval wording is at most an imprecision a reader resolves.",
+  "one_line": "The rule that a seed supplier 'may' supervise its own production is worded too broadly, but the law and the crop-specific rules still require the Agency's approval and limit it to certain categories, so it does not create a general right."
+ },
+ {
+  "key": "G500-07",
+  "bylaw": "2024/116/1920",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "preambula",
+  "bylaw_quote": "Na temelju članka 25. stavka 4., članka 26. stavka 5., članka 41. stavka 5. i članka 71. stavka 8. Zakona o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+  "law_provision": "Zakon o sustavu državne uprave, čl. 38 st. 3 (2019/66/1290)",
+  "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+  "reason": "ZSDU čl. 38 st. 3 requires the prior consent; it does not require the preamble to recite it, so the silent preamble proves nothing. Sibling bylaws of the same ministry that expressly transpose directives, e.g. 2022/28/360 ('Ovim Pravilnikom u hrvatsko zakonodavstvo preuzimaju se sljedeći akti Europske unije:'), do not mention the consent either, while 2023/152/2226 does. The Pravilnik itself has no transposition clause and no reference to EU acts, and its Dodatci I-IV (present in the cache) set out training and field-inspection procedures. Whether it ensures the implementation (osigurava provedba) of EU acts such as Directive 2014/98/EU, which law čl. 2 lists, cannot be settled without the EU texts, which were not checked. The finding therefore depends on facts not in the NN texts: whether the consent was obtained (not published) and whether the Dodatci implement directive inspection rules.",
+  "one_line": "The bylaw does not mention the EU-affairs minister's consent, but the law does not require it to be mentioned and whether it was given is not public, so this cannot be decided from the published texts."
+ }
+]
