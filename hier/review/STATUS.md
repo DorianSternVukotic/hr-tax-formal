@@ -812,3 +812,25 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   adjudicators distinguish "lapsed" (basis law gone, Ustavni sud U-II-4094/2005) from "orphan". The consolidated
   Zakon o građevinskoj inspekciji lacks čl. 61.a-61.f added by 2024/145/2375 (not on the SHAKY list; G356).
 - Not checked: EU blood, seed and ADR directives, Reg. 1321/2014, Reg. 909/2014; NN Međunarodni ugovori.
+
+## Round 40 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G356-G367 (12 batches): građevinska inspekcija, Fond za zaštitu okoliša, Zakon o radu, zaštita na
+  radu, Pomorski zakonik, Obiteljski zakon, eksplozivne tvari i oružje, tržište kapitala, carinsko zakonodavstvo EU,
+  sprječavanje pranja novca, morsko ribarstvo, zdravstvena zaštita. Round 41 (G368-G379) is in adjudication, round
+  42 (G380-G391) in review.
+- Results: 82 rows adjudicated: 38 confirmed (15 high, 19 medium, 2 low, 2 lapse claims), 42 rejected, 2 unsure
+  (G360-02: whether the environment minister's consent was given; G363-13: depends on Reg. 909/2014 art. 24).
+- Report: law-group final 1720 (882 high / 767 medium / 71 low); 1027 of 1866 new bylaws in force have a confirmed
+  defect (617 a high one).
+- Strongest: a 2015 family-law rulebook still routes every child under 14 through a special guardian, a rule the
+  Ustavni sud struck down (G361-02); employers made to keep records and personnel files on pupils, community-service
+  persons and agency workers they do not employ, workers given an 8-day reporting duty (G358-12/14/13); crypto
+  providers filing monthly AML reports the law requires only on request (G365-09/10); collectors and museums made
+  to install monitored alarms, a visitor log for shooting ranges (G362-00/07); mandatory online filing through the
+  Chamber of Commerce portal against ZUP (G364-00); counties ordered to set a minimum number of tourist clinics
+  (G367-08); officials paying for lost cards and uniforms regardless of fault against ZDS čl. 129 (G378-07/11).
+- Cost: 5.21M subagent tokens (G356-G367).
+- Notes: several consolidated laws were stale (Zakon o građevinskoj inspekciji čl. 57.a-61.f, Obiteljski zakon
+  after U-I-3941/2015 and NN 156/23, Pomorski zakonik čl. 180); the adjudicators rebuilt the articles from the NN
+  acts. G370 (izvanparnični postupak, round 41) had nothing to adjudicate.
+- Not checked: Directive 89/656, CJEU C-55/18, ILO conventions, Reg. 1224/2009, Reg. 909/2014, Directive 2012/34/EU.
