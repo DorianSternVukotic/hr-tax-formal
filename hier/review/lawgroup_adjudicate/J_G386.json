@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G386-00",
+  "bylaw": "2019/84/1726",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/84/1726",
+   "title": "Pravilnik o voćnim džemovima, želeima, marmeladama, pekmezu te zaslađenom kesten pireu",
+   "id": "2019/84/1726#1",
+   "category": "procedure",
+   "bylaw_provision": "Preamble; čl. 2",
+   "bylaw_quote": "Na temelju članka 78. stavka 2. Zakona o poljoprivredi (»Narodne novine«, broj 118/18) ministrica poljoprivrede donosi || Ovim se Pravilnikom u pravni poredak Republike Hrvatske prenose odredbe Direktive Vijeća (EU) 2001/113/EZ",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 38. st. 3. (NN 66/19, eli 2019/66/1290)",
+   "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+   "explanation": "The pravilnik was published on 2019-09-06, after the Zakon o sustavu državne uprave (NN 66/19) entered into force (promulgated 5 July 2019, in force eight days after publication). Its čl. 2 states that it transposes Directive 2001/113/EZ, so ZSDU čl. 38 st. 3 requires the prior consent of the minister for European affairs. The preamble names only ZoP čl. 78 st. 2 and the minister of agriculture; it records no consent, unlike the later egg (2024), honey and juice (2025) pravilnici and the 2025 amending act 2025/144/2158 on this very pravilnik, whose preambles do recite one. The 2025 amendment does not retroactively supply the missing consent for the base text (čl. 1, 3-10, 14-18 and the unamended annexes). Searched ZoP čl. 78 and the rest of ZoP for any carve-out from the ZSDU consent rule and found none.",
+   "defence": "Consent may have been given and merely not recited in the preamble; ZSDU does not say the preamble must mention it. The 2025 amending act (with consent) re-enacted the key provisions (čl. 2, 4, 5, Prilozi I-III), so any defect in the base has been largely overtaken. A formal defect in the adoption procedure of a long-applied act may also not be treated as invalidating.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G386-01",
+  "bylaw": "2024/80/1367",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/80/1367",
+   "title": "Pravilnik o tržišnim standardima za jaja",
+   "id": "2024/80/1367#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 2.",
+   "bylaw_quote": "Daljnja podjela u težinske razrede uz upotrebu različitih boja, simbola, trgovačkih znakova ili slično na pakiranju nije dopuštena.",
+   "law_provision": "Zakon o poljoprivredi, čl. 51. st. 5. (NN 118/18)",
+   "law_quote": "te izuzeća u pogledu stavljanja na tržište konzumnih jaja, jaja za valenje i podmlatka domaće peradi ministar propisuje pravilnikom",
+   "explanation": "ZoP čl. 51 st. 5 lets the minister lay down by pravilnik 'detaljnije odredbe' under Art. 83(1) and (5) of Reg. 1308/2013 and the exemptions for table eggs. Čl. 4 st. 2 of the pravilnik goes further: it flatly forbids traders to use any further weight-class sub-division with colours, symbols or trade marks on packaging. That is a new prohibition limiting commercial expression and the use of trade marks (Ustav čl. 49 on entrepreneurship, čl. 16 limits only by law), not an exemption and not a detail of the EU weight classes in Art. 5 of Delegated Reg. 2023/2465 (which čl. 4 st. 1 already cross-refers to). I searched all of ZoP for 'jaja', 'tržišni standard' and the prekršajne odredbe and found no other basis for such a ban; the pravilnik also carries no Directive 2015/1535 notification recital, unlike the sister food-quality pravilnici. Could not check the EU text of 2023/2465 itself offline, so whether the EU rule already forbids this is not verified.",
+   "defence": "Art. 5 and the labelling rules of the EU egg standards are exhaustive for weight grades, and a national ban on confusing additional grading merely protects the meaning of the EU grades; it could be read as a 'detaljnija odredba' implementing Art. 83 Reg. 1308/2013 and so within čl. 51 st. 5.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

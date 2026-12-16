@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G386-00",
+  "bylaw": "2019/84/1726",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "low",
+  "category": "procedure",
+  "bylaw_provision": "preamble; čl. 2",
+  "bylaw_quote": "Na temelju članka 78. stavka 2. Zakona o poljoprivredi (»Narodne novine«, broj 118/18) ministrica poljoprivrede donosi || Ovim se Pravilnikom u pravni poredak Republike Hrvatske prenose odredbe Direktive Vijeća (EU) 2001/113/EZ",
+  "law_provision": "Zakon o sustavu državne uprave čl. 38. st. 3. (2019/66/1290, published 10.7.2019, in force 18.7.2019 under čl. 71; no transitional exemption in čl. 65-70)",
+  "law_quote": "Provedbeni propis kojim se preuzima ili osigurava provedba pravno obvezujućih akata Europske unije donosi se uz prethodnu suglasnost ministra nadležnog za europske poslove.",
+  "reason": "The consent rule applied: ZSDU 66/19 was in force from 18 July 2019, the pravilnik was signed on 12 August 2019 (Klasa 011-01/18-01/68) and its čl. 2 transposes Directive 2001/113/EZ. But neither ZSDU nor ZoP requires the consent to be recited, and in the cache none of the Ministry of Agriculture's EU-implementing pravilnici from NN 75/2019 to 65/2020 recites a consent (e.g. 2019/85/1743, mineral waters, Directive 2009/54/EZ); its recitals begin only with 2020/141/2741 (December 2020). So the missing recital proves nothing; whether the consent exists is a fact in the ministry file, not in the NN texts. If it was missing, the defect is purely procedural: the content rests on ZoP čl. 78 st. 2 and is applied the same way, so on the literal scale it is low (severity conditional). The 2025 amendment 2025/144/2158, adopted with prior consent, rewrote only čl. 2, 4(2), 5(1), 9, 11-13 and parts of the annexes.",
+  "one_line": "The 2019 jam rules needed the European-affairs minister's prior approval; the published text does not mention it, but that alone does not prove the approval was never given."
+ },
+ {
+  "key": "G386-01",
+  "bylaw": "2024/80/1367",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4. st. 2.",
+  "bylaw_quote": "Daljnja podjela u težinske razrede uz upotrebu različitih boja, simbola, trgovačkih znakova ili slično na pakiranju nije dopuštena.",
+  "law_provision": "Zakon o poljoprivredi čl. 51. st. 5. (2018/118/2343; not amended by 2020/42/893, 2021/52/1054, 2022/152/2374, 2024/152/2517); fine in čl. 172.b st. 1. t. 9. (added by 2022/152/2374)",
+  "law_quote": "detaljnije odredbe u pogledu kvalitete i posebnog standarda u skladu s člankom 83. stavcima 1. i 5. Uredbe (EU) br. 1308/2013 te izuzeća u pogledu stavljanja na tržište konzumnih jaja, jaja za valenje i podmlatka domaće peradi ministar propisuje pravilnikom",
+  "reason": "ZoP čl. 51 st. 5 is not limited to egg exemptions: it also lets the minister adopt 'detaljnije odredbe u pogledu kvalitete i posebnog standarda' for products with EU marketing standards under Subsection II of Reg. 1308/2013 (eggs included), within Art. 83(1) and (5) of that regulation, and breaches are fined under ZoP čl. 172.b st. 1 t. 9. Čl. 4 st. 2 hangs on the EU weight grades of st. 1 (Art. 5 of Delegated Reg. 2023/2465) and bars only using colours, symbols or marks to create extra weight sub-grades on packs, not trade marks as such; the same sentence has stood in Croatian egg rules since the pre-accession Pravilnik o kakvoći jaja (2006/115/2561 čl. 12 st. 3) and in 2021/90/1649, which suggests an EU origin. Whether it restates EU law, is a permitted detail or is a national add-on without basis depends on Art. 5 of Reg. 2023/2465 and Art. 83(1),(5) of Reg. 1308/2013, which are not in the local cache. The missing Directive 2015/1535 recital proves nothing (2021/90/1649 has none either, and notification is an EU-law question, not a ZoP hierarchy defect). If confirmed it would be a fined duty without legal basis, so high (severity conditional).",
+  "one_line": "The egg rules forbid extra weight sub-classes on egg boxes; whether the agriculture law allows this depends on EU egg rules that could not be checked here, and the ban looks like a detail of the EU size grades."
+ }
+]
