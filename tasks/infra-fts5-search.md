@@ -1,10 +1,10 @@
 id: infra-fts5-search
 title: Full-text search over the NN cache (SQLite FTS5) for reviewers
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-16T13:00Z
+heartbeat: 2026-12-16T13:00Z
+expires: 2026-12-17T13:00Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ tokens:
 
 ## Log
 - 2026-12-10T12:00Z dorian/claude-code: created
+- 2026-12-16T13:00Z dorian/claude-code: claimed
