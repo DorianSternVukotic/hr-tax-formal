@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G470-04",
+  "bylaw": "2024/23/370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/23/370",
+   "title": "Deemed refusal of the card and revocation of certificates after 120 days of non-collection",
+   "id": "2024/23/370#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16. st. 1.-2.",
+   "bylaw_quote": "smatra se da nije prihvatio iskaznicu s certifikatima i certifikati će biti opozvani",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 11. st. 1. i čl. 7. st. 3. (NN 2023/30/510)",
+   "law_quote": "Registracijski ured dužan je bez odgode poništiti službenu iskaznicu i opozvati pripadajuće certifikate:",
+   "explanation": "Čl. 7 st. 3 of the Zakon authorises the naputak only for 'način rada registracijskih ureda' and the keeping of the register. Čl. 11 st. 1 sets the grounds on which the registration office must annul the card and revoke the certificates (loss, abuse, end of service, damage, change of powers, change of data); non-collection within a time limit is not among them. The Naputak creates a deadline for the employee, a legal fiction of non-acceptance, revocation of certificates and destruction of the card, a loss of a position the employee has under čl. 4 and 7 of the Zakon, by a rule of an administrative head without a statutory basis. Searched the whole Zakon for preuzimanje/rok.",
+   "defence": "Čl. 11 st. 1 t. 4 ends with 'zbog bilo kojeg drugog razloga ne služi svrsi', and a card never collected serves no purpose; the rule is a housekeeping measure within 'način rada'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G470-05",
+  "bylaw": "2024/23/370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/23/370",
+   "title": "Suspension of certificates: 8-day withdrawal deadline and automatic permanent revocation",
+   "id": "2024/23/370#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19. st. 2.-4.",
+   "bylaw_quote": "Ako zahtjev za povlačenjem suspenzije nije zaprimljen u navedenom roku sustav za izdavanje certifikata automatski trajno opoziva suspendirani certifikat",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 11. st. 1. (NN 2023/30/510)",
+   "law_quote": "Registracijski ured dužan je bez odgode poništiti službenu iskaznicu i opozvati pripadajuće certifikate:",
+   "explanation": "The Zakon knows annulment of the card and revocation of certificates on listed grounds, and a 3-year validity (čl. 10); it has no suspension of certificates at all. The Naputak (čl. 17-20) introduces suspension, a short preclusive deadline of eight days for the employee to ask for lifting it, and automatic permanent revocation afterwards, so that a new request must be made. That is a time limit and a sanction on the employee that the law neither sets nor delegates (the delegation covers 'način rada' and the register). Searched the Zakon for suspenz-, opoziv, rok.",
+   "defence": "Suspension and revocation of certificates are technical incidents of trust-service operation under eIDAS and the provider's policy; the Naputak only organises how the registration office handles them.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G470-06",
+  "bylaw": "2024/23/370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/23/370",
+   "title": "Further grounds for revoking certificates, including on request of 'institucije za sprečavanje kaznenih djela'",
+   "id": "2024/23/370#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18. st. 1.-2.",
+   "bylaw_quote": "Certifikat može biti opozvan na zahtjev institucija za sprečavanje kaznenih djela",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 11. st. 1. (NN 2023/30/510)",
+   "law_quote": "ako korisnik službene iskaznice zlouporabi službenu iskaznicu",
+   "explanation": "Čl. 11 st. 1 lists the grounds for annulment and revocation. Čl. 18 of the Naputak adds suspension and revocation grounds (retirement, death, change of organisation name or identifier, and revocation at the request of unnamed crime-prevention institutions or for 'binding regulatory requirements') and leaves open which body decides. A power to cut off an employee's electronic identity at the request of an unspecified outside institution is not found in the Zakon and is not 'način rada registracijskog ureda'.",
+   "defence": "Čl. 11 st. 1 t. 3, 5 and 6 already cover end of service, change of powers and change of data, and revocation for technical or regulatory reasons follows from eIDAS and the provider's rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G470-07",
+  "bylaw": "2024/23/370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/23/370",
+   "title": "Collection of personal data (residence, place of birth, citizenship, mobile, e-mail) not provided by law",
+   "id": "2024/23/370#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 2.",
+   "bylaw_quote": "datum i mjesto rođenja, adresa prebivališta, OIB ili drugi nacionalni identifikacijski broj iz identifikacijskog dokumenta, broj mobitela, adresa elektroničke pošte",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 5. st. 7.-8. (NN 2023/30/510)",
+   "law_quote": "ime i prezime korisnika službene iskaznice",
+   "explanation": "The Zakon fixes the data on the card and in the certificates (name, OIB, validity, issuer; čl. 5 st. 7-8) and says nothing on the data an employee must hand to the registration office. The Naputak orders collection of citizenship, date and place of birth, residence address, mobile number and e-mail for every applicant. Ustav čl. 37 requires data processing to be regulated by law; the Zakon delegates only 'način rada'. Searched the Zakon for podaci/osobni.",
+   "defence": "Identity checking is inherent in issuing a qualified certificate, and the data come from eIDAS-based trust-service rules and GDPR art. 6(1)(e) tasks of the state body, so the data list only specifies the procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G470-08",
+  "bylaw": "2024/23/370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/23/370",
+   "title": "Request form fixed by the private provider, published on its website, instead of a pravilnik",
+   "id": "2024/23/370#5",
+   "category": "web_only",
+   "bylaw_provision": "čl. 3. st. 2.-3.",
+   "bylaw_quote": "Obrazac zahtjeva za izdavanje službene iskaznice mora biti javno dostupan na mrežnim stranicama pružatelja usluga povjerenja.",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 5. st. 10. (NN 2023/30/510)",
+   "law_quote": "Čelnik tijela državne uprave nadležnog za službeničke odnose pravilnikom će propisati obrazac službene iskaznice i obrazac zahtjeva za izdavanje službene iskaznice.",
+   "explanation": "The Zakon gives the form of the request to a pravilnik of the head of the civil-service body. The Naputak, issued by a different body, makes the request form a document that the private trust service provider publishes on its own website, and on that form the employee must accept the provider's terms (čl. 4 st. 2 t. 5, čl. 9 t. 5, čl. 10 st. 1 t. 5), a refusal ground. I found no pravilnik on the request form in nn_index.jsonl (titles with obrazac/iskaznic, 2023-2026). Ustav čl. 90 does not allow binding content to be left to unpublished private documents.",
+   "defence": "A pravilnik on the card form may exist but not be published in NN, and the Naputak only requires the existing form to be accessible.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G470-09",
+  "bylaw": "2024/23/370",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/23/370",
+   "title": "Retention, destruction and handling rules delegated to the private provider's own rules",
+   "id": "2024/23/370#6",
+   "category": "web_only",
+   "bylaw_provision": "čl. 23.",
+   "bylaw_quote": "u skladu s pravilima i rokovima čuvanja propisanim od strane pružatelja usluge povjerenja",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 7. st. 3. (NN 2023/30/510)",
+   "law_quote": "Način rada registracijskih ureda i način vođenja evidencije o izdanim službenim iskaznicama propisuje naputkom čelnik tijela državne uprave nadležnog za poslove razvoja digitalnog društva.",
+   "explanation": "The Zakon makes the head of the digital-society office responsible for prescribing the working method of the registration offices. The Naputak instead refers state bodies to rules set by the private provider: retention periods and manner of keeping documents (čl. 23, also čl. 11 st. 3 and 4), manner of destroying cards (čl. 16 st. 2), and obliges the RA officer to follow the provider's written instructions (čl. 10 st. 4). Those rules are not published in NN, so the duties of state bodies are fixed outside the legal text (Ustav čl. 90).",
+   "defence": "These are operational and security rules of a qualified trust service provider, referred to for technical detail only; the duty to keep the documents is in the Naputak itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G470-00",
+  "bylaw": "2013/122/2618",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2013/122/2618",
+   "title": "Pravilnik o početnoj i prijelaznoj hrani za dojenčad",
+   "id": "2013/122/2618#1",
+   "category": "none",
+   "bylaw_provision": "cijeli akt",
+   "bylaw_quote": "",
+   "law_provision": "Zakon o provedbi Uredbe (EU) br. 609/2013, čl. 17. st. 4. (NN 2017/69/1604)",
+   "law_quote": "Pravilnik o početnoj i prijelaznoj hrani za dojenčad (»Narodne novine«, br. 122/13. i 29/14.) prestaje važiti 21. veljače 2021.",
+   "explanation": "Repealed by 2017/69/1604 čl. 17 st. 4: the Pravilnik (NN 122/13, amended by 29/14) ceased to apply on 21 February 2021, and the parts for infant formula not made from protein hydrolysates already on 21 February 2020. The authorising basis (čl. 4 st. 2 t. 1 of the 2013 Zakon, NN 39/13) was itself repealed by čl. 22 of the 2017 law. No in-force review made.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
