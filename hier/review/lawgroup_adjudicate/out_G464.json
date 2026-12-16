@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G464-01",
+  "bylaw": "2018/91/1782",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "čl. 4 st. 2",
+  "bylaw_quote": "Potrebu za dodatnim stručnim usavršavanjem iz članka 1. ovoga Pravilnika Hrvatska komora zdravstvenih radnika – Strukovni razred za medicinsko-laboratorijsku djelatnost (HKZR – SR MLD) utvrđuje na temelju iskazanih potreba zdravstvenih ustanova ili stručnih udruga",
+  "law_provision": "Zakon o djelatnostima u zdravstvu čl. 62 st. 3, read with čl. 60 st. 2 (2009/87/2127)",
+  "law_quote": "Potrebu, sadržaj i duljinu trajanja programa dodatnog usavršavanja stručnih prvostupnika medicinsko-laboratorijske dijagnostike utvrđuje općim aktom Hrvatska komora zdravstvenih radnika.",
+  "reason": "ZDZ čl. 62 st. 3 itself gives the HKZR the power to fix the need, content and length of the additional-training programme by general act, so čl. 4 st. 2 of the bylaw (how the need is established) is within that power; the preamble's citation of čl. 60 st. 1 instead of čl. 62 st. 3 is only imprecise. The HKMB opinion in čl. 60 st. 2 is a separate statutory precondition for carrying out the training: the bylaw neither repeats nor excludes it, and it applies directly whatever the bylaw says. A bylaw's silence on a step the law already imposes is not a conflict; whether HKMB actually gave its opinion is a question of application, not of the text. ZDZ (2009/87/2127) has no amending acts in the cache and the bylaw is still in force.",
+  "one_line": "The training rulebook does not mention the opinion of the medical biochemists' chamber that the law requires, but it does not exclude it either, and the law's requirement applies anyway."
+ },
+ {
+  "key": "G464-05",
+  "bylaw": "2019/65/1278",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 10 st. 3 (with st. 4)",
+  "bylaw_quote": "Štetu u poljoprivredi mogu prijaviti svi poljoprivredni proizvođači upisani u Upisnik poljoprivrednika.",
+  "law_provision": "Zakon o ublažavanju i uklanjanju posljedica prirodnih nepogoda čl. 25 st. 1 and 3, čl. 2 st. 1 t. 3 and t. 8 (2019/16/314)",
+  "law_quote": "Sadržaj i način dostave podataka iz stavaka 1. i 2. ovoga članka propisuje ministar financija pravilnikom.",
+  "reason": "ZPN čl. 25 st. 1 lets every oštećenik (čl. 2 st. 1 t. 8: any person whose property suffered damage) report damage, and čl. 2 st. 1 t. 3 defines a poljoprivrednik by the activity, expressly including self-supply farms; the ZPN, never amended, nowhere requires entry in the Upisnik poljoprivrednika. The pravilnik limits agricultural damage reports to registered producers and makes the MIBPG, which only registration gives (Zakon o poljoprivredi 2018/118/2343 čl. 120 st. 6), mandatory content of every report (čl. 10 st. 4), so an unregistered farmer cannot report and, by ZPN čl. 20 st. 4 t. 6, cannot get aid. The delegation in čl. 25 st. 3 covers only content and way of delivery, not who may report, and the Zakon o poljoprivredi makes registration obligatory only for certain agricultural support schemes and for farmers who sell (čl. 118 st. 3), not for natural-disaster aid under the ZPN. Confidence is 'argument' only because st. 3 is worded permissively ('mogu ... svi'); read with st. 4 it works as an exclusion.",
+  "one_line": "The damage-register rulebook lets only farmers listed in the official farm register report crop and livestock damage, although the law lets everyone who suffered damage report it and requires no registration."
+ },
+ {
+  "key": "G464-06",
+  "bylaw": "2019/65/1278",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 18 st. 1 and 3",
+  "bylaw_quote": "u roku od 20 dana od dana donošenja Odluke Vlade Republike Hrvatske o dodjeli sredstava pomoći",
+  "law_provision": "Zakon o ublažavanju i uklanjanju posljedica prirodnih nepogoda čl. 39 st. 1, 3, 6 and 7 (2019/16/314)",
+  "law_quote": "Oblik i način dostave izvješća iz stavaka 1., 3. i 6. ovoga članka ministar financija propisuje pravilnikom.",
+  "reason": "The duty to submit the spending reports is in the law itself (ZPN čl. 39 st. 1, 3 and 6, also čl. 14 st. 2 t. 6), and st. 7 lets the minister prescribe their form and way of delivery; the content lists in čl. 18 st. 2, 4 and 6 mirror čl. 39 st. 2 and 4. What the bylaw adds is only when commissions deliver an internal report to another public body (20 or 30 days after the Vlada decision). The deadline binds public commissions, not citizens, has no sanction attached and affects no one's right to aid, so it is a procedural detail of delivery, not a new duty or a limit on a right. Whether 20 days is long enough to report on spending is a policy question, not a hierarchy defect.",
+  "one_line": "The rulebook gives local damage commissions 20 or 30 days to send internal spending reports the law already requires, which is a procedural detail rather than a breach of the law."
+ },
+ {
+  "key": "G464-10",
+  "bylaw": "2026/18/197",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "točka 9 (Zajedničke odredbe), paragraph on the day of payment",
+  "bylaw_quote": "Danom uplate poreza, obveznih doprinosa te drugih prihoda podrazumijeva se dan kada su sredstva evidentirana na računu državnog proračuna",
+  "law_provision": "Opći porezni zakon čl. 127 st. 2 (2016/115/2519, not amended since); Zakon o platnom prometu čl. 57 st. 1 (2018/66/1330)",
+  "law_quote": "Porezi i kamate iz stavka 1. ovoga članka smatraju se plaćeni danom kad je banka kod koje se vode uplatni računi primila uplatu.",
+  "reason": "OPZ čl. 127 st. 2 ties payment to receipt by the bank at which the receiving (uplatni) accounts are kept, i.e. the recipient's side, not the payer's bank. The Naputak ties it to the day the funds are recorded on that same receiving account (state budget, local budget, shared-revenue, HZZO accounts). Under the Zakon o platnom prometu čl. 57 st. 1 the value date of a credit to the payee's account is at the latest the business day on which the payee's provider's account received the amount, so both texts name the same day; the reviewer shows no case in which they diverge. The sentence also covers non-tax revenue and attaches no consequence of its own; for taxes OPZ governs interest in any case. The 2026/39/470 amendment did not touch this sentence.",
+  "one_line": "The payment instruction's rule on which day counts as the payment day describes the same moment as the tax code, so there is no real conflict."
+ },
+ {
+  "key": "G464-11",
+  "bylaw": "2026/18/197",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "točka 9.5.3, last paragraph (the same mechanism is repeated in the text added by 2026/39/470 čl. VI)",
+  "bylaw_quote": "Nakon zaprimljene obavijesti Ministarstvo financija će obustaviti isplate iz državnog proračuna te provesti prijeboj do namirenja duga, a ako za pojedinu jedinicu lokalne i područne (regionalne) samouprave nema nikakvih isplata iz državnog proračuna, pokrenuti ovršni postupak.",
+  "law_provision": "Zakon o izvršavanju Državnog proračuna RH za 2026. čl. 42 (2025/152/2277; not changed by 2026/126/1504); cf. same law čl. 33 st. 2 and ZFJLPRS čl. 12 st. 2 (2017/127/2874)",
+  "law_quote": "Ministar financija donosi naputak o načinu uplaćivanja prihoda proračuna, obveznih doprinosa te prihoda za financiranje drugih javnih potreba u 2026. godini.",
+  "reason": "The only authorisation, ZIDP 2026 čl. 42, covers the way revenue is paid in; točka 9.5.3 instead sets a 15-day duty on local units to repay state-budget advances for refunds and, if they miss it, has the Ministry stop payments from the state budget, set off and start enforcement. No such power is in the ZIDP 2026, the Zakon o proračunu 2021/144/2457 (čl. 69-70 deal with refunds to payers and recovery of unlawfully paid or misused funds), the ZFJLPRS (which allows only a temporary stop of decentralised-function transfers for failure to report, čl. 12 st. 2) or the OPZ (čl. 129 concerns taxpayers' debts). Set-off could rest on the general ZOO rules (čl. 195-196) and enforcement on general enforcement law, but a blanket stop of state-budget payments, which would also stop the fiscal-equalisation aid that ZIDP čl. 33 st. 2 orders paid monthly by the 15th, is a sanction on local self-government units that no law provides. The 2026/39/470 amendment kept this text and added the same stop for 2025 income-tax refunds.",
+  "one_line": "A payment instruction lets the Finance Ministry cut off all state-budget payments to a town or county that misses a 15-day repayment deadline, a sanction no law provides."
+ }
+]

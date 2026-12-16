@@ -1,0 +1,107 @@
+[
+ {
+  "key": "G464-01",
+  "bylaw": "2018/91/1782",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/91/1782",
+   "title": "Pravilnik o dodatnom stručnom usavršavanju prvostupnika medicinsko-laboratorijske dijagnostike u području citodijagnostike",
+   "id": "2018/91/1782#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 4. st. 2.",
+   "bylaw_quote": "utvrđuje na temelju iskazanih potreba zdravstvenih ustanova ili stručnih udruga medicinsko-laboratorijske djelatnosti",
+   "law_provision": "Zakon o djelatnostima u zdravstvu, čl. 60. st. 2. (2009/87/2127)",
+   "law_quote": "Dodatno usavršavanje stručnih prvostupnika medicinsko-laboratorijske dijagnostike provodi se na temelju mišljenja Hrvatske komore medicinskih biokemičara",
+   "explanation": "Čl. 60 makes the mišljenje of the Hrvatska komora medicinskih biokemičara the basis on which additional training is carried out. The bylaw ties the need only to the stated needs of institutions and associations and never mentions that opinion, so the programme can be set up without the step the law requires. Searched čl. 60-62 and the rest of the law: čl. 62 st. 3 gives the HKZR the power to determine need by general act but does not repeal the opinion requirement.",
+   "defence": "Čl. 62 st. 3 gives the need determination to the HKZR, and the opinion can be obtained outside the bylaw; the bylaw need not restate it.",
+   "confidence": "argument",
+   "severity": "medium",
+   "_quotes_verified": true
+  },
+  "b": null
+ },
+ {
+  "key": "G464-05",
+  "bylaw": "2019/65/1278",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/65/1278",
+   "title": "Pravilnik o registru šteta od prirodnih nepogoda",
+   "id": "2019/65/1278#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10. st. 3.",
+   "bylaw_quote": "Štetu u poljoprivredi mogu prijaviti svi poljoprivredni proizvođači upisani u Upisnik poljoprivrednika.",
+   "law_provision": "Zakon o ublažavanju i uklanjanju posljedica prirodnih nepogoda, čl. 2. st. 1. t. 3. (2019/16/314)",
+   "law_quote": "poljoprivrednik je fizička ili pravna osoba ili skupina fizičkih ili pravnih osoba koja obavlja poljoprivrednu djelatnost na području Republike Hrvatske",
+   "explanation": "The law defines the damaged farmer by the activity carried out, and gives the right to report to every oštećenik (čl. 25 st. 1); no registration in the Upisnik is a condition anywhere. Searched the whole law for 'Upisnik', 'MIBPG' and 'ARKOD': no hits. The bylaw thus narrows the circle of persons who can report agricultural damage (and so receive aid) to registered producers, a condition on a right set by a pravilnik whose delegation (čl. 25 st. 3) covers only 'sadržaj i način dostave podataka'. Same issue for the mandatory MIBPG/ARKOD data in st. 4.",
+   "defence": "The Upisnik is the only practical way to verify a farmer and the pravilnik regulates the way of delivering data; an unregistered farmer can still report under čl. 25 on other property.",
+   "confidence": "argument",
+   "severity": "high",
+   "_quotes_verified": true
+  },
+  "b": null
+ },
+ {
+  "key": "G464-06",
+  "bylaw": "2019/65/1278",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/65/1278",
+   "title": "Pravilnik o registru šteta od prirodnih nepogoda",
+   "id": "2019/65/1278#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 18. st. 1. i 3.",
+   "bylaw_quote": "u roku od 20 dana od dana donošenja Odluke Vlade Republike Hrvatske o dodjeli sredstava pomoći",
+   "law_provision": "Zakon o ublažavanju i uklanjanju posljedica prirodnih nepogoda, čl. 39. st. 7. (2019/16/314)",
+   "law_quote": "Oblik i način dostave izvješća iz stavaka 1., 3. i 6. ovoga članka ministar financija propisuje pravilnikom.",
+   "explanation": "Čl. 39 sets no deadline for the utrošak reports and delegates only 'oblik i način dostave'. The bylaw introduces new deadlines (20 days for municipal/city commissions, 30 days for county and Zagreb commissions) and a content list for the reports (st. 2, 4, 6). Where the law wants deadlines it states them (čl. 25, 28, 31). Searched the whole law for the report deadline and found none.",
+   "defence": "A deadline is part of the 'način dostave', and the duty falls on commissions, not on citizens.",
+   "confidence": "argument",
+   "severity": "medium",
+   "_quotes_verified": true
+  },
+  "b": null
+ },
+ {
+  "key": "G464-10",
+  "bylaw": "2026/18/197",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/18/197",
+   "title": "Naputak o načinu uplaćivanja prihoda proračuna, obveznih doprinosa te prihoda za financiranje drugih javnih potreba u 2026. godini",
+   "id": "2026/18/197#1",
+   "category": "contra_legem",
+   "bylaw_provision": "točka 9. (opće odredbe o uplatama), stavak o danu uplate",
+   "bylaw_quote": "Danom uplate poreza, obveznih doprinosa te drugih prihoda podrazumijeva se dan kada su sredstva evidentirana na računu državnog proračuna",
+   "law_provision": "Opći porezni zakon, čl. 127. st. 2. (2016/115/2519; no later act amends it)",
+   "law_quote": "Porezi i kamate iz stavka 1. ovoga članka smatraju se plaćeni danom kad je banka kod koje se vode uplatni računi primila uplatu.",
+   "explanation": "Under OPZ the day of payment is the day the bank holding the payment account received the payment. The Naputak defines it instead as the day the funds are recorded on the budget account, which can be later and so can move a payment past its due date (interest, late-payment consequences). The authorisation (čl. 42 ZIDP 2026) covers only the way of paying, not the legal moment of payment. Checked the amending acts of OPZ (2018, 2019, 2022, 2024, 2025): none touches čl. 127.",
+   "defence": "For the budget account the 'bank' is the HNB and the entry on the account is the receipt, so the clause may only describe the same moment; the sentence also appears in earlier years' naputci.",
+   "confidence": "argument",
+   "severity": "medium",
+   "_quotes_verified": true
+  },
+  "b": null
+ },
+ {
+  "key": "G464-11",
+  "bylaw": "2026/18/197",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/18/197",
+   "title": "Naputak o načinu uplaćivanja prihoda proračuna, obveznih doprinosa te prihoda za financiranje drugih javnih potreba u 2026. godini",
+   "id": "2026/18/197#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "točka 9.5.3.",
+   "bylaw_quote": "Nakon zaprimljene obavijesti Ministarstvo financija će obustaviti isplate iz državnog proračuna te provesti prijeboj do namirenja duga, a ako za pojedinu jedinicu lokalne i područne (regionalne) samouprave nema nikakvih isplata iz državnog proračuna, pokrenuti ovršni postupak.",
+   "law_provision": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2026. godinu, čl. 42. (2025/152/2277)",
+   "law_quote": "Ministar financija donosi naputak o načinu uplaćivanja prihoda proračuna, obveznih doprinosa te prihoda za financiranje drugih javnih potreba u 2026. godini.",
+   "explanation": "The Naputak sets a 15-day duty on local units to execute FINA orders and attaches a stop of state budget payments, set-off and enforcement. Čl. 42 delegates only the way of paying revenue. I searched the ZIDP 2026, the Zakon o financiranju JLP(R)S (čl. 12 allows only a temporary stop of decentralised-function funds) and the Zakon o proračunu (čl. 69 on refunds) and found no basis for a general stop, set-off or enforcement against local budgets. The same applies to the 15-day order in 9.6.",
+   "defence": "The mechanism may rest on other sector rules or on long practice (it recurs yearly), and it concerns funds that the state advanced on behalf of the units.",
+   "confidence": "argument",
+   "severity": "high",
+   "_quotes_verified": true
+  },
+  "b": null
+ }
+]
