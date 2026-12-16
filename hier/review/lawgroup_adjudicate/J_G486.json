@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G486-00",
+  "bylaw": "2021/142/2422",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/142/2422",
+   "title": "Pravilnik o odnosu državne mreže i drugih meteoroloških i hidroloških mreža",
+   "id": "2021/142/2422#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 2.",
+   "bylaw_quote": "Službeni podaci druge mreže se mogu davati na zahtjev vanjskim korisnicima, uz suglasnost vlasnika podataka.",
+   "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti, čl. 19. st. 1. (NN 66/19)",
+   "law_quote": "Podaci i informacije o vremenu, klimi, stanju tla i voda te fizičkim karakteristikama površinskog sloja mora, koje posjeduje Državni zavod, javni su te se mora omogućiti njihova dostupnost, sukladno propisima o pravu na pristup informacijama.",
+   "explanation": "Law čl. 19 st. 1 makes data held by the Državni zavod public and available under the access-to-information rules; čl. 13 st. 2 makes properly collected data of other networks official data. The Pravilnik (čl. 3 st. 6, čl. 7 st. 2) makes release of official other-network data stored in the Zavod's archive depend on the owner's consent, an extra condition on access that the law does not provide and that limits the right of access to information (Ustav čl. 38 st. 4, čl. 16). Searched the whole law for 'druge mreže', 'suglasnost vlasnika' and data ownership: no provision gives owners of other networks a veto; čl. 7 st. 6 authorises only 'opseg i dinamiku razmjene podataka'. ",
+   "defence": "The Zakon on access to information (ZPPI) itself lets a body refuse data protected by third-party intellectual property or commercial secrecy, and čl. 7 st. 6 lets the pravilnik regulate the scope of exchange with other systems; consent may be a consensual condition of the other network joining. Also the clause says only 'mogu se davati', so it may not be a binding bar.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G486-02",
+  "bylaw": "2021/142/2423",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/142/2423",
+   "title": "Pravilnik o arhivu podataka, produkata i informacija",
+   "id": "2021/142/2423#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2.",
+   "bylaw_quote": "Gradivo iz članka 1. stavka 1. ovoga Pravilnika čuva se i pohranjuje u papirnatom i/ili u elektroničkom obliku.",
+   "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti, čl. 14. st. 2. (NN 66/19)",
+   "law_quote": "Državni zavod pohranjuje gradivo u strojno čitljivom obliku, a čuvanje gradiva vodi u elektroničkom obliku.",
+   "explanation": "The law requires the Zavod to store the gradivo in machine-readable form and to keep it in electronic form. The Pravilnik, issued under čl. 14 st. 3 (content and manner of keeping the archive), allows storage in paper form only ('i/ili'), and čl. 7 st. 2 and čl. 11 provide for paper originals and publications kept on paper. Čl. 13 st. 3 likewise allows delivery by inspection of paper records, whereas law čl. 19 st. 3 requires machine-readable publication. The 2022 amendment (NN 114/2022) changed only čl. 24, so čl. 14 st. 2 stands as originally enacted. Searched the law for 'papir', 'strojno čitljiv', 'elektroničkom': no exception for legacy paper records.",
+   "defence": "Paper may be a supplementary form for pre-digital historical records that cannot otherwise be kept; 'i/ili' can be read as allowing paper in addition to electronic, and čl. 14 st. 3 delegates the manner of keeping.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

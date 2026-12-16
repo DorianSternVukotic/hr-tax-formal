@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G486-00",
+  "bylaw": "2021/142/2422",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 7 st. 2 (with čl. 3 st. 6)",
+  "bylaw_quote": "Službeni podaci druge mreže se mogu davati na zahtjev vanjskim korisnicima, uz suglasnost vlasnika podataka.",
+  "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti čl. 19 st. 1 (2019/66/1287; not amended, 2022/114/1737 changed only čl. 24); read with Zakon o zaštiti okoliša čl. 158 st. 3 and 5 (2013/80/1659) and ZPPI čl. 15-16 (2013/25/403 as amended by 2015/85/1649)",
+  "law_quote": "Podaci i informacije o vremenu, klimi, stanju tla i voda te fizičkim karakteristikama površinskog sloja mora, koje posjeduje Državni zavod, javni su te se mora omogućiti njihova dostupnost, sukladno propisima o pravu na pristup informacijama.",
+  "reason": "Official other-network data sit in the Zavod's archive (Pravilnik čl. 3 st. 3), so ZMHD čl. 19 st. 1 makes them public and accessible under the access-to-information rules; ZMHD čl. 7 st. 6 authorises only the 'opseg i dinamiku razmjene podataka' with other observing systems, not third-party access. The defence is partly right: Zakon o zaštiti okoliša čl. 158 st. 3 lets a body refuse environmental data supplied voluntarily 'osim ako su dale pristanak o objavi podataka', and ZPPI čl. 15 st. 2 t. 2 and 5 cover trade secrets and IP. But those grounds are discretionary and need a case-by-case public-interest test (ZZO čl. 158 st. 5, ZPPI čl. 16, Ustav čl. 38 st. 4), whereas čl. 7 st. 2 with čl. 3 st. 6 ('samostalno donosi odluku') gives the owner an absolute veto over all official other-network data, including data collected under a legal duty. Medium, not high: a statutory consent ground exists for the typical voluntary case, so the defect is the blanket form, not a restriction with no basis at all.",
+  "one_line": "The weather-service rulebook lets private station owners veto every release of their officially certified data, while the law makes data held by the service public and allows refusals only case by case after weighing the public interest."
+ },
+ {
+  "key": "G486-02",
+  "bylaw": "2021/142/2423",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 2 (with čl. 7 st. 2, čl. 11, čl. 13 st. 3)",
+  "bylaw_quote": "Gradivo iz članka 1. stavka 1. ovoga Pravilnika čuva se i pohranjuje u papirnatom i/ili u elektroničkom obliku.",
+  "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti čl. 14 st. 2 (2019/66/1287; unchanged, 2022/114/1737 amended only čl. 24)",
+  "law_quote": "Državni zavod pohranjuje gradivo u strojno čitljivom obliku, a čuvanje gradiva vodi u elektroničkom obliku.",
+  "reason": "ZMHD čl. 14 st. 2 fixes the form: the gradivo is stored machine-readably and kept electronically; the authorisation in čl. 14 st. 3 covers content, manner of keeping and use, and the law has no exception or transition for legacy paper records. The bylaw's 'i/ili' permits paper-only storage and the bylaw relies on that option: čl. 7 st. 2 treats data kept on paper as a category, čl. 11 says 'Publikacije se čuvaju u papirnatom obliku', and čl. 13 st. 3 offers requesters only 'osiguranjem uvida u papirnati zapis' on site, so a conforming reading (paper alongside electronic) fails. The Zakon o arhivskom gradivu i arhivima (2018/61/1265) čl. 8-9 governs how conversion is done (HDA confirmation) but does not exempt the Zavod from ZMHD čl. 14 st. 2. Medium: no right is removed (on-site inspection is still access), but the conflict changes how the archive is kept and in what form data reach users.",
+  "one_line": "The law requires the weather service to store its archive in machine-readable electronic form, but its rulebook allows records to be kept on paper only and offered to the public just for inspection on site."
+ }
+]
