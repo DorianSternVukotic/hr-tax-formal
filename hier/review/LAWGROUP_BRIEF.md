@@ -39,6 +39,18 @@ than reading whole files when a file is long. Do not paste whole files into your
 - Before you claim the law lacks something, check its amending acts (`law_<slug>_acts.txt`, then
   `nn.html(eli)`), and whether another law gives the authorisation (ZUP, ZUS, the GDPR implementation act,
   sector laws named in the preamble).
+- **Search before any "no legal basis" finding.** Before you write that a bylaw rule lacks a basis in law
+  (missing authorisation, fee, duty, sanction or register without a basis), run the full-text search over the
+  cached acts, first in the authorising law, then in all laws:
+  `NN_OFFLINE=1 python -I -X utf8 tools/nn_search.py "<stems of the subject>" --law "<law's name, slug or ELI>"`
+  and `... --laws-only`. Write stems with `*` (Croatian inflects: `naknad* evidencij*`; `--stem` does it for
+  you; diacritics are ignored), read the top 20 hits of each, and name in the explanation the queries you ran and
+  any hit you set aside. A hit with kind `law` is our consolidated text (UNVERIFIED): confirm it against
+  `nn.html(eli)` before relying on it. Tested on 46 earlier rejections where the authorisation was missed, this
+  search showed the provision in the top 20 for 20 of them, often below the top 5, so read all 20. It does not
+  replace reading the articles you already cite: most such rejections came from misreading those. If
+  `data/nn_fts.sqlite` is missing, build it once with `NN_OFFLINE=1 python -I -X utf8 tools/nn_fts_build.py`
+  (about 2 minutes, 1.2 GB; local files only).
 - Check every quote with a script against `nn.html(eli)` text before writing it.
 
 ## Lessons from rounds 3-4 (adjudicators rejected 257 of 448 medium/high findings)

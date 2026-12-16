@@ -2,7 +2,9 @@
 
     python -I -X utf8 tools/make_data_bundle.py TAG [OUT_DIR]      e.g. data-2026-12-10 dist
 
-nn-cache.zip  data/raw/ (Narodne novine acts and metadata as fetched), data/nn_index.jsonl, data/eurlex/
+nn-cache.zip  data/raw/ (Narodne novine acts and metadata as fetched, including the yearly Kazalo files in
+              data/raw/kazalo/), data/nn_index.jsonl, data/nn_kazalo.jsonl (official type, issuer and status per
+              ELI, built by ingest/kazalo.py), data/eurlex/
 corpora.zip   texts and catalogues built from the cache: sweep/corpus/, hier/bylaw_corpus/, corpus/, hier/out/*.json
 
 Left out on purpose: data/zakonhr/ and other third-party copies, fetch logs, backups. Paths inside the zips are
@@ -19,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BUNDLES = {
-    "nn-cache.zip": [("data/raw", "*"), ("data", "nn_index.jsonl"), ("data/eurlex", "*")],
+    "nn-cache.zip": [("data/raw", "*"), ("data", "nn_index.jsonl"), ("data", "nn_kazalo.jsonl"), ("data/eurlex", "*")],
     "corpora.zip": [("sweep/corpus", "*"), ("hier/bylaw_corpus", "*"), ("corpus", "*"), ("hier/out", "*.json")],
 }
 SKIP_NAMES = {"token_usage.json"}          # already in git
