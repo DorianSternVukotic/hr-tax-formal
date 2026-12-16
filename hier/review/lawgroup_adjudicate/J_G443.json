@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G443-02",
+  "bylaw": "2000/105/2079",
+  "kind": "single",
+  "a": {
+   "bylaw": "2000/105/2079",
+   "title": "Pravilnik o uvjetima za obavljanje obuke ronjenja i športsko-rekreativnog ronjenja",
+   "id": "2000/105/2079#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 st. 1-2 i čl. 13 st. 2",
+   "bylaw_quote": "Nadzornik je dužan narediti prekid obuke ronjenja ili rekreativno ronjenje ako utvrdi da su u obavljanju podvodnih aktivnosti ugroženi životi ili zdravlje ronilaca",
+   "law_provision": "Zakon o tehničkoj kulturi, čl. 34 st. 2 i čl. 36 (NN 76/93); Zakon o športu, čl. 66 st. 1 (NN 111/97)",
+   "law_quote": "Osobe koje će obavljati stručni nadzor prema stavku 1. ovoga članka određuje Ministarstvo kulture i prosvjete",
+   "explanation": "The Pravilnik creates 'nadzornici podvodnih aktivnosti' appointed by the minister, who may order a halt of training or diving (cl. 14), whose orders must be obeyed (cl. 14 st. 2) and to whom documents and information must be handed over (cl. 13 st. 2). Zakon o tehnickoj kulturi cl. 34 only provides 'stručni nadzor' (systematic monitoring of professional work) by persons designated by the ministry; coercive measures (rok za otklanjanje, rješenje o zabrani) are reserved to the upravno tijelo under cl. 35-36, and Zakon o športu 1997 cl. 66 st. 1 gives inspection to the Ministry itself, not to private appointees. Searched both laws for nadzor, naredb, prekid, inspekc: no power for appointees to order a halt or demand documents. Duties and a power of interference with a trade without a legal basis (Ustav cl. 16, 49, 90).",
+   "defence": "Cl. 34 st. 2 TK law and cl. 7 st. 5 / cl. 66 ZoŠ 1997 delegate supervision to the ministry, and an order to stop a life-threatening dive is a protective measure within 'nadzor'; the preamble also cites ZoŠ cl. 7 st. 2 ('druge uvjete').",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G443-07",
+  "bylaw": "2024/88/1539",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/88/1539",
+   "title": "Pravilnik o načinu praćenja pristupa, pretraživanja, korištenja i zaštite podataka, te uvjeti za siguran pristup informacijama o bankovnim računima sadržanim u jedinstvenom registru računa",
+   "id": "2024/88/1539#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 5",
+   "bylaw_quote": "Zapis iz stavka 1. ovoga članka čuva se pet godina od isteka godine u kojoj je zapis nastao",
+   "law_provision": "Zakon o olakšavanju uporabe financijskih i drugih informacija ..., čl. 7 st. 4 (NN 151/22)",
+   "law_quote": "a brišu se pet godina od dana izvršenog pretraživanja, osim ako su potrebni za postupke praćenja",
+   "explanation": "The law fixes the end of retention for the access log at five years from the day of the search (cl. 7 st. 4; cl. 15 st. 4 similarly 'pet godina nakon njihova stvaranja'). The Pravilnik counts five years from the end of the calendar year of creation, so a record is kept up to almost 12 months longer than the law allows (a record of 2 January 2025 until 31 December 2030 instead of 2 January 2030). Retention of personal data longer than the law sets is a processing condition that only a law may set (Ustav cl. 37; GDPR/LED storage limitation). The delegation in cl. 7 st. 5 covers 'način praćenja ... i zaštite podataka', not a different deletion period. Searched the whole law (cl. 7, 14, 15, 18) for other retention rules.",
+   "defence": "The Pravilnik only specifies 'način' of deleting (annual batch deletion), and the law's 'osim ako su potrebni' gives room; a few extra months of storage in an audit log is minor and protective.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G443-00",
+  "bylaw": "1997/125/1814",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "1997/125/1814",
+   "title": "Pravilnik o sudjelovanju privatizacijskih investicijskih fondova u kuponskoj privatizaciji",
+   "id": "1997/125/1814#0",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: spent by its own terms. It regulates the one-off 1997-98 procedure of coupon privatisation (permit requests 45 days before the first auction round, point-balance deliveries on diskette, auction rounds). All privatisation investment funds were approved in 1999 and continued as closed investment funds from 2002-2003 (NN 2002/17/414, 2002/31/687, 2002/44/907, 2003/57/702 in nn_index); no coupon round can occur again. No repeal act found in nn_index, the ZPIF itself (NN 109/97, 114/01) is only referred to in Zakon o investicijskim fondovima 2005 (NN 150/2005 cl. 246), not repealed there. Not reviewed further per brief. (For the record: cl. 5 c) adds a refusal condition 'nije pod istragom' beyond the closed list in ZPIF cl. 5 st. 1, delegation only in cl. 7 st. 3, but the act is spent.)",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "G443-01",
+  "bylaw": "1998/142/1750",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "1998/142/1750",
+   "title": "Pravilnik o procjeni vrijednosti prikupljenih dionica u postupku osnivanja privatizacijskog investicijskog fonda",
+   "id": "1998/142/1750#0",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: spent by its own terms. It prescribes how a Drustvo values shares collected in the 1997-98 coupon privatisation within 30 days after the auction (ZPIF cl. 13), with categories tied to profit/loss in the business years 1995-1997 (cl. 8, 12). All funds were founded by 1999 and converted to closed funds by 2003; no new valuation can arise. No repeal act found in nn_index. Not reviewed further per brief. Preamble cites only ZPIF cl. 13 st. 2 (valuation rules by the Komisija), which matches the issuer.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
