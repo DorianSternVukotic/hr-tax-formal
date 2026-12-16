@@ -1,0 +1,45 @@
+[
+ {
+  "key": "G479-01",
+  "bylaw": "2017/79/1963",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu",
+  "bylaw_provision": "čl. 3. st. 2. (with st. 1. and čl. 5.)",
+  "bylaw_quote": "Hrana koju proizvodi subjekt iz stavka 1. ovoga članka izuzeta je od obveznog navođenja nutritivne deklaracije.",
+  "law_provision": "Zakon o informiranju potrošača o hrani čl. 4. st. 4. as rewritten by 2019/32/655 (same limit in čl. 4. st. 4. of 2013/56/1136 at the bylaw's date); Uredba (EU) br. 1169/2011 Prilog V. točka 19. (Regulation not cached and not checked; its wording taken from the NN reproduction in 2013/8/140 Prilog V. točka 19., a national pravilnik repealed by 2013/56/1136 čl. 13.)",
+  "law_quote": "pitanja za koja Uredba (EU) br. 1169/2011 dopušta donošenje nacionalnih mjera, pod uvjetom da se time ne zabranjuje, ne sprječava ili ne ograničava sloboda kretanja unutar Europske unije proizvoda koji su u skladu s Uredbom (EU) br. 1169/2011",
+  "reason": "The Naputak deems every non-VAT-payer a small-quantity producer (čl. 3. st. 1.) and then exempts all food such an operator produces (st. 2.); the only thing an inspector may ask for is proof of VAT status (čl. 5.). Annex V point 19, as reproduced in the cached NN text 2013/8/140 (Prilog V. točka 19.), covers only food that the small-quantity producer \"izravno isporučuje krajnjem potrošaču ili lokalnim maloprodajnim trgovinama\" (directly supplies to the final consumer or local retail), so the Naputak drops the direct/local supply condition and widens an exemption fixed by a directly applicable Regulation, which ZIPOH čl. 4. st. 4. does not allow (national measures only where the Regulation permits them; the 2019 power to regulate questions 'nužna za provedbu ovoga Zakona' cannot override the Regulation). Not confirmed: that the VAT proxy as such is unlawful (whether the Regulation leaves Member States room to define 'small quantities' could not be checked) and that VAT-registered small producers lose the exemption (st. 1. only deems one group; others can still rely on point 19 directly). The Naputak is not repealed and ZIPOH is still in force (the 2023 Zakon o hrani 2023/18/302 does not repeal it).",
+  "one_line": "A 2017 ministry instruction lets any food maker below the VAT threshold leave the nutrition table off all its food, even food sold through ordinary shops far from where it is made, although the EU rule it claims to apply exempts only small producers who sell directly to consumers or to local shops."
+ },
+ {
+  "key": "G479-03",
+  "bylaw": "2018/53/1058",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3. st. 2. i 4.",
+  "bylaw_quote": "Ako mirovinsko društvo koje upravlja mirovinskim fondom člana čija se mirovinska prava prenose ne izvrši prijenos sredstava u roku iz stavka 2. ovoga članka, mirovinsko društvo je dužno obračunati kamatu prema stopi utvrđenoj posebnim zakonom",
+  "law_provision": "Zakon o prijenosu mirovinskih prava čl. 8. st. 6. i čl. 19. (2017/117/2704, never amended); Zakon o obveznim odnosima čl. 29. st. 1. i čl. 183. st. 1. (2005/35/707)",
+  "law_quote": "daje nalog REGOS-u koji prenosi sredstva s osobnog računa osiguranika na račun državnog proračuna kao sredstva depozita u roku od 30 dana od zaprimanja naloga",
+  "reason": "ZPMP čl. 19. delegates the whole 'postupak prijenosa' of the capitalised funds from the member's personal account, and čl. 8. st. 6. already requires those funds to be moved within 30 days of the HZMO order; the funds sit in the mandatory fund run by the pension company, which is how ZOMF moves member funds to the budget in comparable cases (2014/19/361 čl. 101. st. 1.: 'mirovinsko društvo će putem Središnjeg registra osiguranika prenijeti u državni proračun'). A five-working-day step for the company inside the statutory 30 days is a procedural time limit within 'postupak', not a new duty. St. 4. sets no penalty and no rate of its own: it applies interest 'prema stopi utvrđenoj posebnim zakonom', which is the general statutory consequence of late payment (ZOO čl. 29. st. 1.: 'Dužnik koji zakasni s ispunjenjem novčane obveze duguje, pored glavnice, i zatezne kamate'; čl. 183. st. 1.: delay starts when the time set for performance expires). Whether ZOO applies to this public-law transfer is at most a question, not a defect a court would likely accept. ZPMP has no amending acts and the Pravilnik is in force.",
+  "one_line": "The rule giving pension companies five working days to move a member's savings and making them pay legal default interest if late stays within the transfer procedure the law delegates and only repeats the ordinary legal consequence of paying late."
+ },
+ {
+  "key": "G479-00",
+  "bylaw": "2013/5/71",
+  "verdict": "REJECTED",
+  "status": "in_force",
+  "confidence": "argument",
+  "severity": null,
+  "category": "none",
+  "bylaw_provision": "uvod (pravna osnova)",
+  "bylaw_quote": "Na temelju članka 91. Zakona o financijskom poslovanju i predstečajnoj nagodbi (»Narodne novine«, broj 108/12) ministar financija donosi",
+  "law_provision": "Stečajni zakon čl. 442. st. 1. i čl. 445. st. 2. (2015/71/1365); Zakon o financijskom poslovanju i predstečajnoj nagodbi čl. 91. st. 1. (2012/108/2361, not amended)",
+  "law_quote": "Postupci predstečajne nagodbe pokrenuti na temelju Zakona o financijskom poslovanju i predstečajnoj nagodbi (»Narodne novine«, br. 108/12., 144/12., 81/13. i 112/13.) dovršit će se prema odredbama toga Zakona.",
+  "reason": "Stečajni zakon čl. 445. st. 2. did repeal ZFPPN čl. 18.-86. (including čl. 86. st. 3.) from 1.9.2015, but the Pravilnik's preamble basis is ZFPPN čl. 91. (st. 1.: 'pravilnikom propiše tarifu za vođenje postupka predstečajne nagodbe'), which lies outside that range and was not changed by any amending act (2012/144/3091, 2013/81/1705, 2013/112/2444, 2015/78/1495, 2022/114/1678). Stečajni zakon čl. 442. st. 1. keeps proceedings opened under ZFPPN governed by that law until they are completed, so the Pravilnik still applies to them; no act repeals or replaces it (a full-text search of the cache finds it named only in itself and its amendment 2013/23/389; the 2015 FINA cost rulebook 2015/106/2075 covers only the new predstečajni postupak), and legislation as late as 2024/152/2519 still refers to an undertaking 'u postupku predstečajne nagodbe prema Zakonu o financijskom poslovanju i predstečajnoj nagodbi'. It is therefore in force with a closed, residual scope (ZFPPN proceedings opened before 1.9.2015); whether any is still pending is a fact not in the texts, and nothing makes the Pravilnik spent by its own terms. The bylaw (with 2013/23/389) still needs a review, at low priority given that scope.",
+  "one_line": "The 2013 rulebook on costs of the old pre-bankruptcy settlement was never repealed and its legal basis survives for settlement cases opened before September 2015, so it is still formally in force and still needs a review."
+ }
+]
