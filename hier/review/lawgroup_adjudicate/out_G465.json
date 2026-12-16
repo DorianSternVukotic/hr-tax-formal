@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G465-00",
+  "bylaw": "2009/55/1269",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 4 st. 2 (with čl. 1)",
+  "bylaw_quote": "Postojanje pravnog interesa stranka iz stavka 1. ovoga članka dokazuje prilaganjem akta nadležnog suda iz kojeg je vidljivo da su joj traženi podaci potrebni u parničnom postupku koji se provodi pred tim sudom.",
+  "law_provision": "Zakon o parničnom postupku čl. 143.a st. 6 and čl. 143.b st. 1, added by ZID ZPP čl. 17 (2008/84/2720); 143.a st. 1, 4, 5 and 143.b st. 1 amended by 2022/80/1170 čl. 24-25, st. 6 unchanged; poseban propis today: Zakon o prebivalištu čl. 15 st. 2-3 (2012/144/3072)",
+  "law_quote": "posebnim će pravilnikom propisati način zaprimanja izjava iz ovoga članka, te načine davanja podataka o prebivalištu, boravištu, odnosno drugom mjestu ili načinu dostave fizičkih osoba protiv kojih se namjerava pokrenuti sudski postupak iz članka 143.b ovoga Zakona.",
+  "reason": "ZPP čl. 143.a st. 6 tells the minister to regulate how address data are given on persons 'protiv kojih se namjerava pokrenuti sudski postupak', and čl. 143.b st. 1 lets anyone obtain them 'uz predočenje dokaza o postojanju pravnog interesa'. The Pravilnik instead covers only persons 'protiv kojih je pokrenut parnični postupak' (čl. 1) and accepts a single proof of legal interest: a court act showing the data are needed in a case 'koji se provodi pred tim sudom' (čl. 4 st. 2), which a would-be plaintiff by definition cannot produce. The delegation covers the 'način', not new conditions, and the 2022 amendments (2022/80/1170 čl. 24-25) left st. 6 and the open proof rule intact; Zakon o prebivalištu 2012 čl. 15 st. 2 likewise gives the data to citizens 'koji za to imaju pravni interes' without such a limit. The defence (the minister may choose the mode of proof; the court can look up the address under čl. 143) does not save a rule that excludes the very category the law names. The reviewer's claim that no later act touched 143.a/143.b is wrong, but the 2022 changes do not affect the point.",
+  "one_line": "A police rulebook lets people get a defendant's address only once a lawsuit is already running, although the Civil Procedure Act gives this route precisely to people who are about to sue."
+ },
+ {
+  "key": "G465-01",
+  "bylaw": "2008/114/3300",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 2 st. 2",
+  "bylaw_quote": "podružnicama kreditnih institucija sa sjedištem izvan Republike Hrvatske koje su od Hrvatske narodne banke dobile odobrenje za rad u Republici Hrvatskoj, provjeri stanje osobnih računa i financijske transakcije iznad 100.000,00 kuna u posljednje dvije (2) godine.",
+  "law_provision": "Zakon o sigurnosnim provjerama čl. 18 indent 2, with čl. 5 st. 1 and 4 and čl. 30 (2008/85/2729; 2012/86/1968 did not touch these articles)",
+  "law_quote": "ostvarivanja uvida u evidencije i zbirke osobnih podataka, poslovnu ili drugu službenu dokumentaciju koju su pravni subjekti dužni voditi sukladno zakonu",
+  "reason": "The reviewer reads ZSP čl. 18 as listing no financial checks, but its second indent expressly allows, for the I. stupanj, inspection of 'evidencije i zbirke osobnih podataka, poslovnu ili drugu službenu dokumentaciju koju su pravni subjekti dužni voditi sukladno zakonu', which covers the account and transaction records banks must keep. The consent is by law an integral part of the Upitnik (čl. 5 st. 1), čl. 5 st. 4 extends it to data 'u svezi s pitanjima iz sigurnosnog upitnika' (the Upitnik asks for 'podaci o imovinskom stanju', čl. 2 st. 1), and čl. 30 lets the Vlada set the Upitnik's content, covering 'pitanja od značaja za utvrđivanje postojanja sigurnosnih zapreka'. The Uredba thus spells out the scope of a consent the Law already requires for a procedure the Law already lists, and even narrows it (above 100,000 kn, two years). No hierarchy defect; whether the measure is proportionate is a policy question within the authorisation.",
+  "one_line": "The security-vetting questionnaire's consent to a bank check is covered by the vetting law, which allows checks of records that companies must keep by law, so the decree does not go beyond the law."
+ },
+ {
+  "key": "G465-04",
+  "bylaw": "2003/168/2436",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 13 st. 1",
+  "bylaw_quote": "Odobrenje za pristup do klasificiranih informacija i autorizaciju za ulazak u posebno štićeno područje daje čelnik ustrojstvene jedinice isključivo uz suglasnost VSA.",
+  "law_provision": "Zakon o tajnosti podataka čl. 33 st. 2-3 and čl. 18 (2007/79/2483); Zakon o sigurnosno-obavještajnom sustavu čl. 120 st. 1 (2006/79/1912); Pravilnik o tajnosti podataka obrane čl. 35 (2018/67/1379)",
+  "law_quote": "Podzakonski propisi doneseni na temelju Zakona o zaštiti tajnosti podataka (»Narodne novine«, br. 108/96.) primjenjuju se do stupanja na snagu odgovarajućih podzakonskih propisa na temelju ovoga Zakona.",
+  "reason": "Superseded, not a live conflict. The 2003 Pravilnik survives only through ZTP čl. 33 st. 3, which keeps old bylaws only 'do stupanja na snagu odgovarajućih podzakonskih propisa na temelju ovoga Zakona'; for access to classified data in MORH that act exists: the Pravilnik o tajnosti podataka obrane, based on ZTP čl. 10 (2008/39/1337, now 2018/67/1379, čl. 35 requiring the certificate, security briefing and an 'ovlast za pristup'), and ZTP čl. 33 st. 2 already limited old internal access permits to the time until certificates are issued. The VSA itself ceased to exist in 2006 (ZSOS čl. 120 st. 1), so čl. 13 cannot operate as written. A reader applies ZTP čl. 18 and the 2018 Pravilnik under lex superior and lex posterior. The entry authorisation for protected areas is an internal physical-security measure that ZTP čl. 18 does not regulate.",
+  "one_line": "The old defence rule requiring the abolished military security agency's consent for access to classified data was overtaken by the 2007 secrecy law and the ministry's 2018 rulebook, so it no longer governs access."
+ },
+ {
+  "key": "G465-05",
+  "bylaw": "2003/168/2436",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 42 st. 1 (also čl. 22 st. 1, čl. 23 st. 1, čl. 25 st. 3)",
+  "bylaw_quote": "Suglasnost za operativnu uporabu sustava u sladu s člankom 87. Zakona o sigurnosnim službama (»Narodne novine«, broj 32/02) daje Zavod za informacijsku sigurnost i kriptozaštitnu tehnologiju na zahtjev VSA.",
+  "law_provision": "Zakon o sigurnosnim službama čl. 87 st. 3 (2002/32/693) and Uredba o osnivanju Zavoda čl. 3 t. 4, 5, 7, 10 (2003/83/1014); today Zakon o sigurnosno-obavještajnom sustavu čl. 14, 120 st. 1, 125 (2006/79/1912) and Zakon o informacijskoj sigurnosti čl. 17, 19 (2007/79/2484)",
+  "law_quote": "Sigurnosne službe mogu od Zavoda za informacijsku sigurnost i kripto-zaštitnu tehnologiju tražiti podatke ili usluge iz njegovog djelokruga, kada im je to nužno radi obavljanja njihovih sigurnosnih poslova, a Zavod im je dužan dati tražene podatke i pružiti tražene usluge.",
+  "reason": "When adopted, the Pravilnik had a basis: every Zavod approval is triggered 'na zahtjev VSA', and ZSS čl. 87 st. 3 obliged the Zavod to provide services within its scope on a security service's request. That scope included testing protection equipment and 'izdavanje atesta za sve kripto-zaštitne uređaje' and services 'na zahtjev sigurnosnih službi' (Uredba 2003/83/1014 čl. 3 t. 4, 5, 10). The rule binds only MORH's own units, not citizens. Today the point is moot: ZSOS 2006 repealed ZSS and the founding Uredba (čl. 125) and ended the Zavod and VSA (čl. 120 st. 1). Security accreditation of information systems and certificates for protection technology now lie with ZSIS by statute (ZSOS čl. 14; ZIS čl. 17, 19), so external approval of MORH systems has a legal basis. What remains is a stale reference to defunct bodies, not a conferral of powers without legal basis.",
+  "one_line": "The defence rulebook's reliance on a state crypto institute to approve military IT systems was backed by the 2002 law, and since 2006 a new statutory agency does this job, so there is no lack of legal basis."
+ },
+ {
+  "key": "G465-08",
+  "bylaw": "2022/154/2411",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 9 st. 7",
+  "bylaw_quote": "Ako sudionik postupka ne obavijesti sud o tehničkim poteškoćama zbog kojih ne može pristupiti ročištu smatrat će se da je neopravdano izostao s ročišta.",
+  "law_provision": "Zakon o parničnom postupku čl. 115 st. 6, added by 2022/80/1170 čl. 11; consequences in čl. 291 st. 4 and čl. 295 st. 2 (2022/80/1170 čl. 39, 43) and čl. 248, 255 (2011/148/2993); no later change in 2022/114/1713, 2023/155/2366, 2025/146/2168",
+  "law_quote": "Način održavanja ročišta na daljinu uz korištenje odgovarajućih audiovizualnih uređaja i tehnološke platforme za komunikaciju na daljinu ili izvođenje pojedinog dokaza na taj način uređuje se pravilnikom koji donosi ministar nadležan za poslove pravosuđa.",
+  "reason": "ZPP čl. 115 st. 6 delegates only the 'način' of holding a remote hearing. Čl. 9 st. 7 instead fixes, by an irrebuttable deeming rule, the legal qualification of an absence, which the ZPP leaves to the court and on which it hangs sanctions. Under čl. 291 st. 4 and čl. 295 st. 2 (2022/80/1170) an absent plaintiff who 'neopravdano izostane' is deemed to have withdrawn the claim, and witnesses and experts whose absence is not justified are fined (čl. 248, 255), while čl. 248 lets a witness justify the absence afterwards ('Ako svjedok naknadno opravda svoj izostanak'). The deeming rule also bites where the technical failure itself prevented notice, and colours povrat u prijašnje stanje (čl. 117: 'ako ocijeni da postoje opravdani razlozi'). Nothing in čl. 115 or the later amendments authorises it, and Ustav čl. 119 st. 3 reserves court procedure to law. Since it can cost a party the claim or expose a witness to a fine without legal basis, it is high under the literal scale.",
+  "one_line": "A ministry rulebook on video hearings says anyone who fails to report a technical problem is treated as absent without excuse, which under the law can mean losing the lawsuit or a fine, although the law only let the minister set how such hearings are run."
+ }
+]
