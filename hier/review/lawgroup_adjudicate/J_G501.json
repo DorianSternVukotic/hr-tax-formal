@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G501-00",
+  "bylaw": "2008/10/305",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/10/305",
+   "title": "Pravilnik o obrascu suglasnosti te obrascu izjave o odbijanju pojedinog dijagnostičkog, odnosno terapijskog postupka",
+   "id": "2008/10/305#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3",
+   "bylaw_quote": "uz prethodno pribavljeno mišljenje nadležnih komora i uz suglasnost Agencije za kvalitetu i akreditaciju u zdravstvu",
+   "law_provision": "Zakon o zaštiti prava pacijenata, čl. 16. st. 3. (NN 169/04)",
+   "law_quote": "Obrazac suglasnosti te obrazac izjave o odbijanju pojedinoga dijagnostičkog, odnosno terapijskog postupka pravilnikom propisuje ministar nadležan za zdravstvo || Zakon o kvaliteti zdravstvene zaštite (NN 118/18): \"Agencija prestaje danom upisa brisanja u sudskom registru\" (and čl. 32: Ministarstvo preuzima poslove Agencije).",
+   "explanation": "The only authorisation (ZZPP čl. 16 st. 3) is for the forms of consent and refusal. Art. 3 of the Pravilnik adds a duty on every nositelj zdravstvene djelatnosti to fix the content of the information sheet only after a chamber opinion and with the consent of the Agencija za kvalitetu i akreditaciju u zdravstvu. I searched the whole ZZPP (all articles; the only act naming it in NN is the 2004 base law, no amendments) for 'komor' and 'Agencij' and found neither; čl. 8-9 give the information right but delegate no rule-making. Moreover the Agencija was abolished by the Zakon o kvaliteti zdravstvene zaštite (NN 118/18): its tasks passed to the Ministarstvo, so the consent requirement names a body that no longer exists and cannot be met as written.",
+   "defence": "Čl. 8-9 ZZPP give the information right and the Pravilnik can be read as detailing the consent form's annex; chamber/agency involvement was an administrative quality arrangement of 2008 and is now simply spent.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G501-01",
+  "bylaw": "2024/3/73",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/3/73",
+   "title": "Pravilnik o sadržaju i načinu vođenja Upisnika zdravstvenog turizma",
+   "id": "2024/3/73#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2. st. 2. i čl. 4.",
+   "bylaw_quote": "Upisnik je javan.",
+   "law_provision": "Zakon o zdravstvenoj zaštiti, čl. 40. st. 3. (NN 33/23); Ustav čl. 37.",
+   "law_quote": "Sadržaj i način vođenja Upisnika zdravstvenog turizma pravilnikom propisuje ministar.",
+   "explanation": "ZZZ čl. 40 only says the Ministarstvo keeps the Upisnik and that the minister prescribes its 'sadržaj i način vođenja'. The law does not say the register is public. Art. 2 st. 2 makes it public and art. 4 st. 1 points 2, 5-7 requires GPS coordinates, e-mail, telephone and web address of every entry, including privatni zdravstveni radnici (natural persons, art. 1 st. 2), so personal data of natural persons are made public by a ministerial bylaw only. Ustav čl. 37 allows processing without consent only 'uz uvjete određene zakonom'. I searched ZZZ čl. 39-40 and the penalty provisions for 'javan' and found no publicity rule; I did not check the Zakon o pravu na pristup informacijama or the GDPR implementation act as an alternative basis.",
+   "defence": "'Sadržaj i način vođenja' of a register plausibly includes its accessibility; the data are business contact data of service providers, and GDPR art. 6(1)(e) with the register's purpose (promotion of health tourism, protected sign) supports publication.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

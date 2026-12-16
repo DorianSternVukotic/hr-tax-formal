@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G501-00",
+  "bylaw": "2008/10/305",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3",
+  "bylaw_quote": "Sadržaj obavijesti o pojedinom preporučenom dijagnostičkom, odnosno terapijskom postupku koja se prilaže Suglasnosti utvrđuje nositelj zdravstvene djelatnosti uz prethodno pribavljeno mišljenje nadležnih komora i uz suglasnost Agencije za kvalitetu i akreditaciju u zdravstvu.",
+  "law_provision": "Zakon o zaštiti prava pacijenata čl. 16 st. 3 (2004/169/2953, never amended); Zakon o kvaliteti zdravstvene zaštite čl. 32 st. 1 i 3 (2018/118/2339)",
+  "law_quote": "Obrazac suglasnosti te obrazac izjave o odbijanju pojedinoga dijagnostičkog, odnosno terapijskog postupka pravilnikom propisuje ministar nadležan za zdravstvo",
+  "reason": "ZZPP čl. 16 st. 3 (2004/169/2953; no amending act found, USRH 2008/37/1267 repealed only čl. 35) authorises the minister to prescribe only the consent and refusal forms, and neither ZZPP nor the Agency's statutory task lists (Zakon o kvaliteti zdravstvene zaštite 2007/107/3129 čl. 24 and 2011/124/2472 čl. 36, whose catch-all covers only acts adopted under that law) give the Agency a power to approve providers' patient-information texts or oblige providers to obtain chamber opinions. Pravilnik čl. 3 nevertheless makes every nositelj zdravstvene djelatnosti (institutions, companies and private practitioners) determine the information sheet only after a chamber opinion and with the Agency's consent, so a ministerial bylaw imposes a procedural duty on providers and gives a separate legal person a binding approval power; it does not quote the law and no later act amended or repealed it (still in force). The named Agency was replaced in 2011 (2011/124/2472) and abolished by 2018/118/2339 čl. 32 st. 1 and 3, which moved its tasks to the Ministry; that transfer cannot create the missing statutory basis and leaves a condition that cannot be met as written. Severity is high on the literal scale (a duty imposed without legal basis), although the requirement carries no sanction and is in practice inoperable.",
+  "one_line": "A 2008 health-ministry rule makes clinics and doctors get chamber opinions and the approval of a quality agency (abolished in 2018) for patient information sheets, although the patients' rights law only lets the minister prescribe the consent and refusal forms."
+ },
+ {
+  "key": "G501-01",
+  "bylaw": "2024/3/73",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 2 st. 2 (with čl. 4 and čl. 7)",
+  "bylaw_quote": "Upisnik je javan.",
+  "law_provision": "Zakon o zdravstvenoj zaštiti čl. 40 st. 3 as replaced by 2023/33/582 čl. 17 (unchanged by 2024/36/579 and 2025/102/1405); Zakon o pravu na pristup informacijama čl. 10 st. 1 t. 5 as replaced by 2015/85/1649 čl. 5",
+  "law_quote": "Sadržaj i način vođenja Upisnika zdravstvenog turizma pravilnikom propisuje ministar.",
+  "reason": "ZZZ čl. 40 (2023/33/582 čl. 17) itself creates the Upisnik as a register kept by the Ministry of \"pravnim i fizičkim osobama\", ties to it the right to use the protected health-tourism sign and (čl. 242, 245, 246 as replaced by 2023/33/582) punishes use of the sign without registration, a function that presupposes that the public can check who is registered; making the register public is therefore a choice about its \"način vođenja\" within the authorisation. Independently, the Zakon o pravu na pristup informacijama čl. 10 st. 1 t. 5 (2015/85/1649 čl. 5) obliges every public authority by statute to publish on the internet \"registre i baze podataka ili informacije o registrima i bazama podataka iz njihove nadležnosti\", subject to the personal-data restriction of čl. 10 st. 2 and čl. 15, so publicity of registers has a basis in law for the purposes of Ustav čl. 37. The data in čl. 4 are business name, location and contact data of practices that enter the register through a rješenje issued on their own request (čl. 39.b st. 5 and 8), not private-life data. Whether publishing a natural-person practitioner's e-mail, phone and GPS location is proportionate under the GDPR is a data-protection compliance question that could not be checked here (GDPR not cached), not a hierarchy defect a court would accept on these texts.",
+  "one_line": "The rule that the health-tourism register is public stays within the minister's power to regulate how the register is kept, and the freedom-of-information law already requires authorities to publish their registers online."
+ }
+]
