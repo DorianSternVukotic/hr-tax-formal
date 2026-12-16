@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G368-00",
+  "bylaw": "2020/23/561",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 11 st. 8",
+  "bylaw_quote": "Upravitelj infrastrukture za materijale voznog reda za javnu upotrebu iz stavka 7. ovoga članka podnositelju zahtjeva može naplatiti naknadu u visini troškova tiskanja izvadaka iz voznog reda za putnike.",
+  "law_provision": "Zakon o željeznici čl. 48 st. 1, 5, 13-14, čl. 45 st. 1-2 and Prilog 2 t. 1 f), t. 2 a), t. 4 b) (2019/32/642; not changed by 2021/20/441 or 2022/114/1733)",
+  "law_quote": "Za željezničke usluge iz Priloga 2. ovoga Zakona podnositelj zahtjeva plaća naknadu.",
+  "reason": "The Zakon itself gives the payment duty: čl. 48 st. 1 makes the applicant pay for the services in Prilog 2, and Prilog 2 t. 2 a) covers passenger stations 'uključujući displeje za prikaz informacija o vlakovima' (see also t. 1 f) on information in the minimum access package and t. 4 b) 'pružanje dodatnih informacija'). Those charges are capped at cost, or cost plus reasonable profit (čl. 48 st. 5, 13, 14), and the manager sets and publishes them in the network statement (čl. 45 st. 1-2). Posting passenger timetable extracts in stations is such a service. Čl. 11 st. 8 only allows ('može') a charge no higher than printing cost, which stays inside that statutory framework. The reviewer treated čl. 43 st. 12 (printed network statement) as the only fee basis and missed čl. 48 and Prilog 2. The bylaw is still in force (the NN index shows no amendment or repeal). Directive 2012/34/EU and Reg. 2017/2177 were not checked, because the local EUR-Lex cache holds only metadata.",
+  "one_line": "The railway law already makes train operators pay cost-based charges for station information services, so letting the track manager recover the printing cost of posted timetables is not an unlawful new fee."
+ },
+ {
+  "key": "G368-01",
+  "bylaw": "2020/23/561",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 9 st. 1",
+  "bylaw_quote": "Ako upravitelj infrastrukture u propisanom roku ne dobije primjedbe na nacrt, smatra se da je podnositelj zahtjeva suglasan s nacrtom.",
+  "law_provision": "Zakon o željeznici čl. 60 st. 8-10 (2019/32/642); čl. 61 st. 10 as replaced by 2021/20/441",
+  "law_quote": "Rok za dostavu pisanih primjedbi na nacrt voznog reda je 30 dana od dana objave poziva na davanje očitovanja na mrežnim stranicama upravitelja infrastrukture.",
+  "reason": "Čl. 60 st. 8 sets a binding 30-day comment period, and st. 9 obliges the manager to deal only with the comments actually raised ('svih iznesenih primjedbi'). Čl. 60 st. 10 delegates the 'način izrade' of the timetable to the minister, and what follows when an applicant lets the statutory period pass is a procedural detail of that process. The fiction is limited to the draft: under the Pravilnik the draft is only an offer (čl. 8 st. 2), and the applicant still decides whether to accept it (čl. 9 st. 6). Nothing in čl. 9 bars the proceedings before the Regulator that čl. 61 st. 10 (2021/20/441; st. 9 in the original text) gives a dissatisfied applicant, so the rule conflicts with the Zakon neither in its 2020 text nor today (2022/114/1733 changed only amounts). The Delegated Decision 2017/2075 referred to in čl. 60 st. 1 was not checked, because EU texts are not in the local cache.",
+  "one_line": "Treating silence on the draft timetable as agreement follows from the law's 30-day comment deadline, and the operator still chooses whether to accept the offer and can still complain to the regulator."
+ },
+ {
+  "key": "G368-02",
+  "bylaw": "2020/23/561",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 20 st. 2 i 3",
+  "bylaw_quote": "Izvadak iz voznog reda za putnike ističe operator uslužnog objekta na mjestu koje je vidljivo putnicima u kolodvorima i stajalištima.",
+  "law_provision": "Zakon o željeznici čl. 60 st. 10, čl. 24 st. 2 and Prilog 2 t. 2 a) (2019/32/642); čl. 57 st. 6",
+  "law_quote": "Način izrade i objavljivanja voznog reda detaljnije se uređuje pravilnikom koji donosi ministar.",
+  "reason": "Čl. 60 st. 10 delegates the 'objavljivanje' of the timetable without limiting it to the infrastructure manager, and the Zakon does not say who publishes the final timetable. Naming the station operator and the passenger carriers as publishers is therefore a way of publishing, within the delegation. St. 2 also matches the role the Zakon gives the operator: Prilog 2 t. 2 a) makes 'displeje za prikaz informacija o vlakovima' part of the passenger-station facility, which the operator must provide under čl. 24 st. 2. Čl. 25 st. 1-4 lists reporting duties and is not an exhaustive list of what an operator does. St. 3 is a light duty on carriers to publish their own departures and arrivals online, with no sanction attached; it does not conflict with čl. 57 st. 6, which concerns public-service carriers publishing the draft timetable for passengers ('javno će objaviti nacrt voznog reda po relacijama u obliku prihvatljivom za putnike'). The EU passenger-information rules were not checked, because they are not in the local cache.",
+  "one_line": "The law lets the minister decide how timetables are published, so requiring stations to post them and passenger operators to put their times online stays within that power."
+ },
+ {
+  "key": "G368-05",
+  "bylaw": "2022/58/838",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "čl. 3 st. 3",
+  "bylaw_quote": "Kategorizaciju kolodvora II. i III. kategorije, uz prethodnu suglasnost nadležnog Ministarstva, izrađuje upravitelj infrastrukture.",
+  "law_provision": "Zakon o željeznici čl. 25 st. 5, čl. 24 st. 6, čl. 76 and Prilog 2 t. 2 a) (2019/32/642; not changed by 2021/20/441 or 2022/114/1733)",
+  "law_quote": "Opremljenosti pojedinih vrsta uslužnih objekata iz Priloga 2. točke 2. ovoga Zakona detaljnije će se urediti pravilnikom koji donosi ministar.",
+  "reason": "Čl. 25 st. 5 delegates the equipment of 'pojedinih vrsta uslužnih objekata'. Dividing passenger stations into categories (čl. 3 st. 1) and setting an equipment level for each (čl. 4) is exactly regulating equipment by type, and assigning stations to categories is a necessary step in applying it, not a new subject. The duty falls on the infrastructure manager, which the Zakon itself treats as a possible operator of service facilities (čl. 24 st. 6: 'Kada uslužnim objektom upravlja upravitelj infrastrukture'). The prior consent of the Ministry keeps the classification under the body the Zakon empowered, which also supervises implementation of the Zakon (čl. 76), and it limits no right of carriers or passengers. One weakness remains: the Pravilnik gives no criteria separating categories II and III, so the classification is left to an act that is not published, but that is a drafting and policy choice, not the defect the reviewer asserted. The bylaw is still in force (the NN index shows no amendment or repeal); Reg. 2017/2177 was not checked because it is not in the local cache.",
+  "one_line": "Sorting stations into categories with their own equipment standards is part of the equipment rules the law asked the minister to write, and requiring ministry approval of the sorting takes away no one's rights."
+ }
+]

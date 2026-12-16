@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G368-00",
+  "bylaw": "2020/23/561",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/23/561",
+   "title": "Pravilnik o voznom redu u željezničkom prometu",
+   "id": "2020/23/561#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 8",
+   "bylaw_quote": "podnositelju zahtjeva može naplatiti naknadu u visini troškova tiskanja izvadaka iz voznog reda za putnike.",
+   "law_provision": "Zakon o željeznici, čl. 43 st. 12 (2019/32/642); čl. 60 st. 10",
+   "law_quote": "Izvješće o mreži može se objaviti i u tiskanom obliku i dostupno je podnositeljima zahtjeva, na njihov zahtjev i uz plaćanje naknade koja ne smije biti veća od troškova tiskanja izvješća o mreži.",
+   "explanation": "The Pravilnik creates a charge payable by the applicant (podnositelj zahtjeva) to the infrastructure manager for the passenger timetable extracts that the manager itself must display at stations. Čl. 60 st. 10 authorises only 'način izrade i objavljivanja voznog reda'; it does not authorise a fee. The Zakon provides a printing-cost fee in exactly one place (network statement, čl. 43 st. 12), which shows the legislator regulates such fees in the Zakon; for the timetable there is no equivalent. I searched the whole Zakon (words vozni red, tisk, naknad, izvadak) and the amendments 2021/20/441 and 2022/114/1733: no fee basis for timetable material. A pecuniary duty imposed on carriers without a statutory basis conflicts with Ustav čl. 16 and čl. 90 (bylaws must stay within the law).",
+   "defence": "Cost-recovery only, printing cost; čl. 60 st. 10 'objavljivanje' plus Directive 2012/34 charging rules may be read to cover reasonable administrative charges; the extract is a service to the applicant, not a levy.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G368-01",
+  "bylaw": "2020/23/561",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/23/561",
+   "title": "Pravilnik o voznom redu u željezničkom prometu",
+   "id": "2020/23/561#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 1",
+   "bylaw_quote": "Ako upravitelj infrastrukture u propisanom roku ne dobije primjedbe na nacrt, smatra se da je podnositelj zahtjeva suglasan s nacrtom.",
+   "law_provision": "Zakon o željeznici, čl. 60 st. 8; čl. 61 st. 8 i 10 (2021/20/441)",
+   "law_quote": "Rok za dostavu pisanih primjedbi na nacrt voznog reda je 30 dana od dana objave poziva na davanje očitovanja na mrežnim stranicama upravitelja infrastrukture.",
+   "explanation": "Čl. 60 st. 8 Zakona only fixes a 30-day period for comments; it attaches no legal fiction of consent to silence. The Pravilnik adds a deemed-consent rule which the law does not provide, and which can be set against the applicant who later disputes the allocation: čl. 61 st. 10 Zakona gives a dissatisfied applicant the right to start proceedings before the Regulatorno tijelo without any condition that comments were filed. Together with čl. 9 st. 7 (a path not accepted is removed and its use may be forbidden) the rule narrows the applicant's position beyond what the Zakon sets. I searched the Zakon for 'suglasan'/'smatra se' in the timetable chapter (čl. 56-69) and found no such fiction.",
+   "defence": "The fiction only concerns the consultation stage on the draft and does not bar the later choice to accept or refuse the offer (čl. 9 st. 6) or proceedings before the Regulator; it is a procedural detail of 'način izrade'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G368-02",
+  "bylaw": "2020/23/561",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/23/561",
+   "title": "Pravilnik o voznom redu u željezničkom prometu",
+   "id": "2020/23/561#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 20 st. 2 i 3",
+   "bylaw_quote": "Izvadak iz voznog reda za putnike ističe operator uslužnog objekta na mjestu koje je vidljivo putnicima u kolodvorima i stajalištima.",
+   "law_provision": "Zakon o željeznici, čl. 60 st. 10; čl. 25 st. 1-5 (2019/32/642)",
+   "law_quote": "Način izrade i objavljivanja voznog reda detaljnije se uređuje pravilnikom koji donosi ministar.",
+   "explanation": "Čl. 60 Zakona is addressed to the infrastructure manager (upravitelj infrastrukture) and its delegation covers how the manager draws up and publishes the timetable. Čl. 20 st. 2 imposes a duty on a different subject, the operator of a service facility (who may be a private entity, čl. 25 st. 1-4 Zakona lists the operator's duties exhaustively: publication of conditions, data to the Regulator, notification of fee changes), and čl. 20 st. 3 imposes a duty on every applicant for passenger transport (carrier) to publish departures and arrivals on its website seven days before a new timetable. Neither duty appears in the Zakon (searched čl. 25, 57, 60-63 and the penal provisions). New duties of third parties require a statutory basis.",
+   "defence": "'Objavljivanje voznog reda' can reasonably be read to include the final publication to passengers, and the sector law's passenger-information rules (Uredba (EZ) 1371/2007 as cited in čl. 27) require such information; the duties are minor and customary.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G368-05",
+  "bylaw": "2022/58/838",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/58/838",
+   "title": "Pravilnik o opremljenosti pojedinih vrsta uslužnih objekata",
+   "id": "2022/58/838#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 3 st. 3",
+   "bylaw_quote": "Kategorizaciju kolodvora II. i III. kategorije, uz prethodnu suglasnost nadležnog Ministarstva, izrađuje upravitelj infrastrukture.",
+   "law_provision": "Zakon o željeznici, čl. 25 st. 5 (2019/32/642)",
+   "law_quote": "Opremljenosti pojedinih vrsta uslužnih objekata iz Priloga 2. točke 2. ovoga Zakona detaljnije će se urediti pravilnikom koji donosi ministar.",
+   "explanation": "Čl. 25 st. 5 authorises a pravilnik on the equipment ('opremljenost') of service facilities. The Pravilnik goes further: it assigns the infrastructure manager a duty to categorise stations II and III and makes the result subject to the Ministry's prior consent. A consent power of the Ministry over a manager's decision, and the categorisation duty itself, are not in the Zakon. I searched the Zakon (words kolodvor, stajališt, kategoriz, suglasnost ministarstva): the Zakon has no station categorisation and gives the Ministry no consent role over service-facility operators (the operator's duties are in čl. 25 st. 1-4 and are supervised by the Regulatorno tijelo).",
+   "defence": "Equipment standards by category presuppose a categorisation, so the categorisation is a necessary part of regulating 'opremljenost'; the Ministry's consent is a normal supervision tool over the state's infrastructure manager.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
