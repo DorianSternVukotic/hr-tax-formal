@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G454-00",
+  "bylaw": "2019/65/1279",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 8 st. 2",
+  "bylaw_quote": "Izvadak mora biti ovjeren od nadležnog tijela i u trenutku podnošenja prijave za upis u registar ne smije biti stariji od trideset dana.",
+  "law_provision": "Zakon o sudskom registru čl. 40 st. 8 (enacted as st. 9 by 2010/91/2572 čl. 29; renumbered st. 8 by 2019/40/817 čl. 26)",
+  "law_quote": "Izvaci iz sudskih registara i upisnika ne smiju biti stariji od 30 dana od dana podnošenja prijave u sudski registar.",
+  "reason": "The 30-day limit is not the bylaw's invention: Zakon o sudskom registru čl. 40 (rewritten by 2010/91/2572 čl. 29) itself says that 'Izvaci iz sudskih registara i upisnika ne smiju biti stariji od 30 dana od dana podnošenja prijave u sudski registar', and 2019/40/817 čl. 26 kept it while renumbering it st. 8; no later ZSR amendment (2022/34/397, 2023/123/1697) touched it. The one-year rule the reviewer relied on (čl. 43 st. 3 t. 4, and čl. 40 st. 7) is the general rule for documents; čl. 40 st. 8 is the special rule for registry extracts, and a foreign founder's registry extract is exactly such an extract. Čl. 8 st. 2 of the bylaw therefore repeats the statute, so the narrow delegation in ZTD čl. 397.a (authentication system and security level only) does not matter for this point. Bylaw in force (no repeal found up to NN 142/2026).",
+  "one_line": "The 30-day age limit for a foreign company's registry extract comes from the court-register law itself, so the rulebook only repeats it."
+ },
+ {
+  "key": "G454-02",
+  "bylaw": "2023/27/450",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "medium",
+  "category": "missing_content",
+  "bylaw_provision": "čl. 1 (cijeli Pravilnik)",
+  "bylaw_quote": "Ovim Pravilnikom propisuje se sadržaj, način vođenja i uvjeti korištenja evidencije o osobama koje ne mogu biti članovi uprave trgovačkog društva",
+  "law_provision": "ZTD čl. 239 st. 5 as amended by 2023/130/1794 čl. 7 (in force 10.11.2023); 2023/130/1794 čl. 119; ZSR čl. 76.c (2023/123/1697 čl. 13)",
+  "law_quote": "a iza riječi: »članka« dodaju se riječi: »te postupak obavještavanja o upisu novih osoba u evidenciju«",
+  "reason": "Since NN 130/23 (čl. 7) ZTD čl. 239 st. 5 requires the minister's pravilnik to prescribe also the 'postupak obavještavanja o upisu novih osoba u evidenciju', and čl. 119 of the same act ordered this very pravilnik (NN 27/23) to be aligned 'do 1. siječnja 2024.'. The pravilnik (čl. 1, 3-7) covers only content, maintenance and use, and the NN index up to 142/2026 shows no amendment or replacement. This is not a mere late adoption: ZSR čl. 76.c (2023/123/1697 čl. 13) makes the ministry notify 'subjekt upisa, registarski sud i ostale osobe prema pravilniku iz članka 239. stavka 5.', so who the 'ostale osobe' are and how they are notified is left to this pravilnik, which says nothing; the core notice to the company and court does follow from ZSR čl. 76.c and ZTD čl. 68 st. 6, which limits the effect to medium.",
+  "one_line": "Since 2024 the law has required this rulebook to say how new entries in the register of people barred from company boards are notified, and nearly three years later it still does not."
+ },
+ {
+  "key": "G454-03",
+  "bylaw": "2023/27/450",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 7 st. 1",
+  "bylaw_quote": "Dok se ne uspostavi sustav evidencije iz članka 4. ovoga Pravilnika sudovima i javnim bilježnicima za potrebe upisa u sudski registar osigurava se neposredan pristup podacima iz kaznene evidencije",
+  "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji čl. 13 st. 5 (added by 2022/53/682 čl. 6, in force before the bylaw); ZSR čl. 43 st. 6 (2022/34/397)",
+  "law_quote": "Ministarstvo može omogućiti elektronski pristup podacima iz kaznene evidencije nadležnim tijelima javne vlasti kad postupaju po posebnim zakonima.",
+  "reason": "The criminal-records law itself (ZPPO čl. 13 st. 5, added in 2022) lets the Ministry, which also issues this pravilnik, open electronic access to criminal-record data to public authorities acting under special laws. Registration courts are such authorities, and ZSR čl. 43 st. 6 obliges them to check whether a board member is in the barred-persons evidencija, which by ZTD čl. 239 st. 2 consists of exactly these convictions and security measures; čl. 7 st. 1 limits access to those categories and only until the evidencija system works. Notaries carry out 'javnog bilježništva kao javne službe' (ZJB čl. 1) in the registration procedure, and ZTD čl. 239 st. 5 delegates the 'uvjete korištenja evidencije', so reading them as covered is defensible; whether a notary is a 'tijelo javne vlasti' in ZPPO čl. 13 st. 5 is an open point, not a clear defect. Whether the transitional clause is already spent (the evidencija was due by 1.8.2023 under 2022/34/398) cannot be seen from the texts.",
+  "one_line": "The temporary direct access of registry courts and notaries to conviction data has a basis in the criminal-records law, which lets the ministry open such access to public bodies acting under special laws."
+ },
+ {
+  "key": "G454-04",
+  "bylaw": "2018/47/901",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "web_only",
+  "bylaw_provision": "čl. 5 st. 1 (as replaced by 2022/142/2172 čl. 1, from 1.1.2023)",
+  "bylaw_quote": "Izvješća iz članka 3. stavaka 2. i 3. te članka 4. stavka 2. ovog Pravilnika dostavljaju se na način i u skladu s Uputama Hanfe.",
+  "law_provision": "Zakon o Hrvatskoj agenciji za nadzor financijskih usluga čl. 8 st. 3 prva rečenica (2005/140/2639; 2012/12/333 changed only the second sentence); ZPUEU čl. 14 st. 2 (2016/44/1134); Ustav čl. 90 st. 2",
+  "law_quote": "Opći akti Agencije prije stupanja na snagu objavljuju se u »Narodnim novinama«.",
+  "reason": "ZPUEU čl. 14 st. 2 says Hanfa 'svojim će odlukama ... propisati način obavještavanja', and the Hanfa law (čl. 8 st. 3, the 'zakon' Ustav čl. 90 st. 2 refers to) requires Hanfa's general acts to be published in NN before entry into force. From 1.1.2023 the bylaw deleted its own delivery and signing rules (2022/142/2172: 'Stavci 2., 3., 4. i 5. brišu se.') and made delivery binding 'na način i u skladu s Uputama Hanfe', an unnamed instrument that no NN act up to 142/2026 publishes or defines; čl. 3 st. 2-3 and čl. 4 st. 3 (2022/13/136) likewise bind filers to an XML schema 'objavljenoj na internetskim stranicama Hanfe'. A general binding rule for all CSDs and settlement internalisers thus sits outside NN. Not high: the duty to report, its content and deadlines are in the published bylaw and EU acts, and only the technical manner is outsourced; the ESMA-guidelines references are covered by ZPUEU čl. 14 st. 3 and are not part of this defect.",
+  "one_line": "The financial regulator's rulebook says reports must be filed according to 'Hanfa instructions' that are not published in the official gazette, although the law requires its general rules to be published there."
+ }
+]

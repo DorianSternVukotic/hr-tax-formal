@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G454-00",
+  "bylaw": "2019/65/1279",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/65/1279",
+   "title": "Pravilnik o poduzimanju radnji u postupku osnivanja trgovačkih društava na daljinu",
+   "id": "2019/65/1279#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 2",
+   "bylaw_quote": "Izvadak mora biti ovjeren od nadležnog tijela i u trenutku podnošenja prijave za upis u registar ne smije biti stariji od trideset dana.",
+   "law_provision": "Zakon o sudskom registru, čl. 43 st. 3 t. 4 (NN 40/19, ELI 2019/40/817, čl. 27)",
+   "law_quote": "ako su uz prijavu priložene propisane isprave u zakonom propisanom obliku i ako nisu starije od godinu dana",
+   "explanation": "The ZSR (which governs the registration application, ZTD čl. 397.e and the bylaw's own čl. 10) fixes a one-year maximum age for documents attached to a registration application. The bylaw cuts this to 30 days for the extract of a foreign legal-person founder. Its only stated basis is ZTD čl. 397.a, whose delegation (today st. 4) covers only the authentication system / security level for access and acts in the founding procedure, not document validity periods. I searched ZTD (all of Odjeljak 1.a, čl. 397.a-397.f and the 2022/2023 amendments) and the ZSR amendments 2019/40/817, 2022/34/397 and 2023/123/1697 for a 30-day rule and found none. The bylaw thus imposes a stricter duty on foreign founders without legal basis.",
+   "defence": "Defence: the bylaw is lex specialis for online founding; a fresh extract is a reasonable proof of existence, and ZSR 'propisane isprave' could be read as leaving room for a shorter period set by sub-legislation; the ZSR figure is a maximum, not a minimum. Counter: a bylaw cannot tighten a statutory time limit without a delegation, and ZTD 397.a(4) does not give one.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G454-02",
+  "bylaw": "2023/27/450",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/27/450",
+   "title": "Pravilnik o sadržaju, načinu vođenja i uvjetima korištenja evidencije o osobama koje ne mogu biti članovi uprave trgovačkog društva",
+   "id": "2023/27/450#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 (cijeli Pravilnik)",
+   "bylaw_quote": "Ovim Pravilnikom propisuje se sadržaj, način vođenja i uvjeti korištenja evidencije o osobama koje ne mogu biti članovi uprave trgovačkog društva",
+   "law_provision": "Zakon o trgovačkim društvima, čl. 239 st. 5 i čl. 119 Zakona NN 130/23 (ELI 2023/130/1794, čl. 7 i čl. 119)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa uskladit će Pravilnik o sadržaju, načinu vođenja i uvjetima korištenja evidencije o osobama koje ne mogu biti članovi uprave trgovačkog društva (»Narodne novine«, br. 27/23.) s odredbama ovoga Zakona do 1. siječnja 2024.",
+   "explanation": "Since 10 Nov 2023 (NN 130/23, čl. 7) čl. 239 st. 5 ZTD also obliges the minister to prescribe 'postupak obavještavanja o upisu novih osoba u evidenciju'. Čl. 119 of the same act set a deadline of 1 Jan 2024 to bring this very bylaw into line. The bylaw regulates only content, maintenance and use (čl. 1, 3-7) and has no notification procedure; the index of NN acts (data/nn_index.jsonl) lists no amendment of it. The mandatory content required by the law is therefore missing and the express alignment duty was not performed. I checked ZTD 2024/136/2248 and 2026/142/1784 for further changes to čl. 239 and found none.",
+   "defence": "Defence: the notification procedure may be run by registry practice or by the Zakon o sudskom registru, and the bylaw's čl. 3-5 already cover how data reach courts and notaries; an overdue alignment does not make existing provisions invalid. Counter: the law's wording names the procedure as part of what the pravilnik shall prescribe.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G454-03",
+  "bylaw": "2023/27/450",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/27/450",
+   "title": "Pravilnik o sadržaju, načinu vođenja i uvjetima korištenja evidencije o osobama koje ne mogu biti članovi uprave trgovačkog društva",
+   "id": "2023/27/450#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 1 (i čl. 4)",
+   "bylaw_quote": "Dok se ne uspostavi sustav evidencije iz članka 4. ovoga Pravilnika sudovima i javnim bilježnicima za potrebe upisa u sudski registar osigurava se neposredan pristup podacima iz kaznene evidencije",
+   "law_provision": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji, čl. 10, 11, 13 (NN 143/12, izmjena NN 53/22, ELI 2022/53/682, čl. 6)",
+   "law_quote": "Ministarstvo može omogućiti elektronski pristup podacima iz kaznene evidencije nadležnim tijelima javne vlasti kad postupaju po posebnim zakonima.",
+   "explanation": "ZTD čl. 239 st. 4-5 only empowers the minister to prescribe content, maintenance and use of the evidencija and the notification procedure. The criminal record is governed by the ZPPO: data are issued by the Ministry as certificates (čl. 10), to a closed list of requesters (čl. 11, no notaries), and čl. 13 st. 2 gives commercial courts only a special certificate on the security measure; electronic access is a discretionary power of the Ministry for 'tijela javne vlasti' (čl. 13 st. 5, added 2022). The bylaw itself grants courts and notaries direct access to criminal-record data on convictions (ZTD 239 st. 2 t. 1). A notary is not a 'tijelo javne vlasti' in that sense, and the grant comes from a bylaw of the Ministry of Justice, not from the ZPPO or ZTD. I searched ZTD čl. 239 and the ZPPO and its amendments (2015/105/2039, 2017/32/708, 2022/53/682) for notary access and found none (Ustav čl. 37).",
+   "defence": "Defence: ZTD 239(5) gives 'uvjete korištenja evidencije', the register procedure is a special law within ZPPO čl. 13 st. 5, the clause is only transitional, and notaries act in the registration procedure as part of the public function. Counter: neither text names notaries or direct access.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G454-04",
+  "bylaw": "2018/47/901",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/47/901",
+   "title": "Pravilnik o izvještavanju o neuspjelim namirama i o internaliziranoj namiri",
+   "id": "2018/47/901#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5 st. 1 (NN 142/22, ELI 2022/142/2172), čl. 3 st. 2-3 i čl. 4 st. 3 (NN 13/22)",
+   "bylaw_quote": "Izvješća iz članka 3. stavaka 2. i 3. te članka 4. stavka 2. ovog Pravilnika dostavljaju se na način i u skladu s Uputama Hanfe.",
+   "law_provision": "Ustav RH, čl. 90 st. 2",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "Since 1 Jan 2023 the manner, format and signature of reports is left to 'Upute Hanfe', which the bylaw neither defines nor publishes (NN 142/22 deleted the former čl. 5 st. 2-5 with the signing and authorisation rules). NN 13/22 likewise makes binding the XML schema 'objavljena na internetskim stranicama Hanfe' and ESMA Smjernice (ESMA70-156-4717, ESMA70-151-367). Binding duties of CSDs and settlement internalisers (their form of delivery) are thus set by documents outside the Narodne novine. ZPUEU čl. 14 st. 2 lets Hanfa regulate the 'način obavještavanja' by 'odluke', and st. 3 by 'odluke ili pravilnike', not by unpublished instructions.",
+   "defence": "Defence: purely technical delivery details; čl. 14 st. 2-3 ZPUEU authorises Hanfa to prescribe the manner of notification; the instructions are published on Hanfa's website, which can be 'dostupan način'. I could not check what Hanfa actually publishes (no web access).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
