@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G505-04",
+  "bylaw": "2017/53/1208",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6 st. 4",
+  "bylaw_quote": "Korisnici analogne radijske mreže samostalno nabavljaju radijsku opremu za svoje potrebe prema specifikacijama Državne uprave za zaštitu i spašavanje, od koje dobivaju odobrenje za korištenje mreže.",
+  "law_provision": "Zakon o sustavu civilne zaštite čl. 42 (2015/82/1567; uvodna rečenica: 2018/118/2351 čl. 24)",
+  "law_quote": "pravilnik o načinu rada u aktivnostima radijske komunikacije za potrebe djelovanja sustava civilne zaštite u velikim nesrećama i katastrofama, uz suglasnost nadležne regulatorne agencije",
+  "reason": "The bylaw is still in force: 2018/118/2351 čl. 54 keeps ZSCZ implementing regulations in force after the DUZS was folded into MUP, and čl. 42 still authorises it, now for the Ministar. Čl. 6 st. 4 does not license an activity or limit a right. It sets the terms on which third parties may join a closed network that the authority itself runs ('Analognom radijskom mrežom upravlja Državna uprava za zaštitu i spašavanje', čl. 6 st. 3), on spectrum it uses under ZEK čl. 86 st. 2 (2008/73/2420; today 2022/76/1116 čl. 72 st. 2). The law also obliges it to take 'djelotvorne mjere za sprječavanje i uklanjanje smetnja' (čl. 86 st. 3; čl. 72 st. 3), so deciding who transmits and with what equipment is part of the 'način rada' the bylaw may regulate, and it was adopted with the required HAKOM consent. The core equipment parameters are published in the bylaw itself (čl. 2 t. 1: 168-174 MHz; čl. 6 st. 2: 'Analogna radijska mreža koristi semidupleksne i simpleksne kanale s razmakom između kanala 25 kHz', 16K0F3E, 4,5 MHz repeater offset), and no fee or sanction applies; other networks remain available (čl. 3), and a refusal by a public body falls under ZUP, so no remedy is removed.",
+  "one_line": "Requiring users of the civil-protection analogue radio network to get the network manager's approval and to use compatible equipment is how a state-run closed network is administered, not an unlawful licensing scheme."
+ },
+ {
+  "key": "G505-05",
+  "bylaw": "2017/53/1208",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "web_only",
+  "bylaw_provision": "čl. 13 st. 1 (with čl. 12 st. 1, 4-6 and čl. 13 st. 2)",
+  "bylaw_quote": "Prilikom korištenja radijskih kanala upotrebljavaju se pozivne oznake na početku svakog radio komunikacijskog prometa, uz obaveznu upotrebu pozivnih oznaka prema planovima veza.",
+  "law_provision": "Zakon o sustavu civilne zaštite čl. 13 st. 1 (2015/82/1567; amended by 2018/118/2351 čl. 5)",
+  "law_quote": "Za obavljanje poslova iz djelokruga Državne uprave čelnik Državne uprave donosi odluke, naredbe, smjernice, upute, komunikacijske standardne operativne postupke i protokole.",
+  "reason": "The Planovi veza are not 'propisi' within Ustav čl. 90. They are operational planning documents of the civil-protection system. The planning pravilnik adopted under ZSCZ čl. 49 st. 2 lists the plan veza as an annex to the Državni plan ('7. plan veza.', 2017/49/1131 čl. 24), and today states that operational forces communicate 'sukladno Planu veza kojega definira i ažurira tijelo državne uprave nadležno za poslove civilne zaštite' (2021/66/1281 čl. 18 st. 4); ZSCZ čl. 13 st. 1 also lets the head of the authority issue communication SOPs and protocols, which need no NN publication. Their addressees are a determinate group (stožeri, fire services, HGSS and other operational forces) who help draft them and are briefed on them ('S planovima veza se upoznaju svi dionici sustava civilne zaštite', čl. 12 st. 6). The binding criteria are in the published bylaw itself: channel split by traffic load (čl. 12 st. 3) and call-sign structure (čl. 13 st. 3). No right of the public is limited and no ZSCZ penalty clause (čl. 86-91) applies.",
+  "one_line": "The unpublished radio 'link plans' that assign channels and call signs are internal operational plans for emergency services, provided for by the civil-protection planning rules, not hidden regulations binding the public."
+ }
+]

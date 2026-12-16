@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G505-04",
+  "bylaw": "2017/53/1208",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/53/1208",
+   "title": "Pravilnik o načinu rada u aktivnostima radijske komunikacije za potrebe djelovanja sustava civilne zaštite u velikim nesrećama i katastrofama",
+   "id": "2017/53/1208#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 4",
+   "bylaw_quote": "Korisnici analogne radijske mreže samostalno nabavljaju radijsku opremu za svoje potrebe prema specifikacijama Državne uprave za zaštitu i spašavanje, od koje dobivaju odobrenje za korištenje mreže.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 42. (NN 82/15)",
+   "law_quote": "pravilnik o načinu rada u aktivnostima radijske komunikacije za potrebe djelovanja sustava civilne zaštite u velikim nesrećama i katastrofama, uz suglasnost nadležne regulatorne agencije.",
+   "explanation": "The authorisation covers the 'način rada' in radio communication. The bylaw makes use of the network conditional on an approval (odobrenje) by the Državna uprava and binds users to equipment specifications set by it, with no criteria, form, deadline or remedy, and the specifications are not published in the bylaw or NN. That is a licensing condition and an unpublished binding standard (Ustav čl. 16, čl. 90). Searched the whole law for 'radijsk', 'radio', 'komunikacij', 'veze': no provision gives the Državna uprava/Ministarstvo such an approval power over radio network users; čl. 12-13 list tasks only generally.",
+   "defence": "DUZS runs its own network (st. 3), so controlling access and equipment compatibility is an incident of managing it, and 'način rada' is a loose term.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G505-05",
+  "bylaw": "2017/53/1208",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/53/1208",
+   "title": "Pravilnik o načinu rada u aktivnostima radijske komunikacije za potrebe djelovanja sustava civilne zaštite u velikim nesrećama i katastrofama",
+   "id": "2017/53/1208#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 12 st. 1; čl. 13 st. 1-2",
+   "bylaw_quote": "uz obaveznu upotrebu pozivnih oznaka prema planovima veza.",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 42. (NN 82/15)",
+   "law_quote": "pravilnik o načinu rada u aktivnostima radijske komunikacije za potrebe djelovanja sustava civilne zaštite u velikim nesrećama i katastrofama, uz suglasnost nadležne regulatorne agencije.",
+   "explanation": "Binding content (division of radio channels and talk groups, call signs) is left to 'Planovi veza' and a 'Plan radijskih veza sustava civilne zaštite' drawn up by the Državna uprava (čl. 12 st. 4-5, čl. 13 st. 2). These plans are not published in NN and the bylaw gives no publication or approval route, yet use of call signs according to them is mandatory. Ustav čl. 90 requires binding rules to be published; the law's authorisation does not allow delegation to the Državna uprava.",
+   "defence": "Operational frequency/channel plans are technical, security-sensitive and internal to the services; the bylaw only prescribes how to use them.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
