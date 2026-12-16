@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G442-00",
+  "bylaw": "2019/106/2122",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/106/2122",
+   "title": "Pravilnik o postupku prijma vježbenika u pravosudna tijela",
+   "id": "2019/106/2122#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "Strukturiranom razgovoru može pristupiti kandidat koji je na temelju članka 3. i 4. ovog Pravilnika ostvario najmanje 51 bod.",
+   "law_provision": "Zakon o vježbenicima u pravosudnim tijelima i pravosudnom ispitu, čl. 7. st. 1. i 5. (NN 14/19)",
+   "law_quote": "Na slobodno vježbeničko mjesto primit će se oni kandidati koji u postupku odabira ostvare ukupno najveći broj bodova.",
+   "explanation": "Zakon čl. 7 st. 1 selects candidates solely by highest total points (study, written test, interview) and čl. 7 st. 5 delegates only the method of counting points and the content of the written test and interview. The Pravilnik adds an elimination threshold (51 of the 90 points available before the interview) that the law does not contain: a candidate below it is never interviewed and cannot reach the total, even if the vacancies would otherwise go to them. This limits access to a public-service post (Ustav čl. 44) by a condition set by a bylaw. Searched whole law for \"najmanji\", \"prag\", minimum points for admission: the only minimum-points rules concern the pravosudni ispit (čl. 29), not prijam.",
+   "defence": "A threshold is part of the \"način utvrđivanja broja bodova i vrednovanja\" and of the content of the interview stage; the law does not forbid a qualifying stage; 51 is a modest pass mark.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G442-01",
+  "bylaw": "2019/106/2122",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/106/2122",
+   "title": "Pravilnik o postupku prijma vježbenika u pravosudna tijela",
+   "id": "2019/106/2122#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 8",
+   "bylaw_quote": "Ako se kandidata zatekne u korištenju materijala i pomagala iz stavka 7. ovog članka, oduzet će mu se do tada napisana radnja, udaljit će se s mjesta provjere znanja i utvrdit će se da više nije kandidat.",
+   "law_provision": "Zakon o vježbenicima u pravosudnim tijelima i pravosudnom ispitu, čl. 7. st. 5. (NN 14/19)",
+   "law_quote": "Način utvrđivanja broja bodova iz stavka 2. ovoga članka, sadržaj pisane provjere znanja i strukturiranog razgovora pravilnikom propisuje ministar nadležan za poslove pravosuđa.",
+   "explanation": "The Pravilnik provides a sanction (loss of candidate status, exclusion from the procedure) for using aids. The delegation covers points counting and the content of the tests, not grounds for ending a candidacy. For the pravosudni ispit the law itself lists such grounds (čl. 33 st. 1, as rewritten by 2023/30/512), which shows the legislator regulates exclusion in the law; the law has no counterpart for prijam. Searched the law for \"nedopuštenih pomagala\" and \"isključ\": only in the exam provisions.",
+   "defence": "Exclusion for cheating is an inherent rule for conducting a written test (its \"sadržaj\"/procedure) and an obvious consequence of the ban in st. 7; courts accept such order-of-procedure rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G442-04",
+  "bylaw": "2014/55/1044",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/55/1044",
+   "title": "Pravilnik o provedbi postupka odobravanja biocidnih proizvoda",
+   "id": "2014/55/1044#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 3.",
+   "bylaw_quote": "Ako u navedenom roku ne predlože novog ocjenjivača, smatrat će se da ne mogu obavljati ocjenjivanje dokumentacije.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) br. 528/2012, čl. 3. st. 2. i čl. 8. st. 4. (NN 39/13)",
+   "law_quote": "Za provedbu posebnih stručnih poslova i savjetovanja Ministarstva, ministar nadležan za zdravlje (u daljnjem tekstu: ministar) može ovlastiti pravne osobe s javnim ovlastima i druge javne ustanove.",
+   "explanation": "The law leaves the authorisation of public bodies to the minister's decision (čl. 3 st. 2) and delegates in čl. 8 st. 4 only \"provedbu postupka odobravanja\". The Pravilnik imposes duties on those bodies (30-day notice, 60-day replacement of evaluators) and attaches an automatic loss of capacity to the evaluate function. Neither the duties nor the consequence is in the law; the effect on the authorisation is a matter for the minister's decision, not an automatic bylaw rule. Searched whole law for \"ocjenjivač\" and \"ovlašt\": only čl. 3 st. 2 and čl. 8a-related references.",
+   "defence": "The conditions of authorisation are a modality of \"provedba postupka\" and the bodies are public institutions under the minister's oversight; a court would likely treat this as organisational.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
