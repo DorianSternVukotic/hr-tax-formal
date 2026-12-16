@@ -1,25 +1,26 @@
 {
- "tag": "data-2026-12-10",
+ "tag": "data-2026-12-16",
  "repo": "DorianSternVukotic/hr-tax-formal",
- "created_utc": "2026-12-10T13:11Z",
+ "created_utc": "2026-12-16T22:14Z",
  "source": "Narodne novine (narodne-novine.nn.hr), official texts; EUR-Lex SPARQL results (c) European Union",
  "bundles": {
   "nn-cache.zip": {
-   "sha256": "a1c1846b15c351e4044bdd2a67afb49d71e766fa5ddce7f095b725b323ee6df6",
-   "bytes": 637738267,
-   "files": 47573,
-   "unpacked_bytes": 5838390234,
+   "sha256": "3648448c6f68ff83413a402e8d19bad10be9540f1162a264e48483045bd0d190",
+   "bytes": 645082531,
+   "files": 47698,
+   "unpacked_bytes": 5895506418,
    "folders": [
     "data/raw",
+    "data",
     "data",
     "data/eurlex"
    ]
   },
   "corpora.zip": {
-   "sha256": "934a5aac050baa38553a1802cbde0e5cb8fbcea84d51ff32db8e8e8487d9ef08",
-   "bytes": 114716200,
-   "files": 15622,
-   "unpacked_bytes": 529762537,
+   "sha256": "e1f13cd71fa7f4156d0c43141face66ebd9ca89d0489e1100b46e7d9a44d0e55",
+   "bytes": 114838905,
+   "files": 15629,
+   "unpacked_bytes": 530281176,
    "folders": [
     "sweep/corpus",
     "hier/bylaw_corpus",
