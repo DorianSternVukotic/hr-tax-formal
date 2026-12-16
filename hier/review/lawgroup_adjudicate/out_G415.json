@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G415-00",
+  "bylaw": "2017/53/1207",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 st. 3 (with st. 2 and 4)",
+  "bylaw_quote": "Troškove ispitivanja uzoraka snosi proizvođač ili dobavljač ako se utvrdi da uzorci ne odgovaraju propisanim tehničkim zahtjevima u pogledu stupnja čistoće.",
+  "law_provision": "Zakon o nadzoru predmeta od plemenitih kovina čl. 35 st. 4 (2015/36/733; not changed by 2022/114/1739); cf. čl. 23 st. 4-5",
+  "law_quote": "Način uzimanja uzoraka i način plaćanja troškova za uzimanje uzoraka iz stavka 3. ovoga članka pravilnikom propisuje ravnatelj Zavoda.",
+  "reason": "The bylaw is still in force (no repeal or replacement in the cache) and rests only on čl. 35 st. 4, which delegates the manner of paying the costs of taking samples; it names no payer and delegates no amount, yet čl. 4 st. 3 makes the producer or supplier pay for testing failed inspection samples, priced by the fee schedule (st. 2). Wherever this law shifts testing costs it names the payer itself and delegates only amount and manner: čl. 19 st. 3, and for chemical analysis čl. 23 st. 4 'troškove kemijske analize snosi podnositelj zahtjeva' with st. 5 'Visinu i način plaćanja troškova', so the loser-pays rule for inspection samples is a choice the legislator did not make. No other law supplies it: Zakon o mjeriteljstvu (2014/74/1391, applied by čl. 2 st. 1) shifts inspection costs only for prepackages (čl. 47 st. 2), Zakon o državnom inspektoratu čl. 85 (2018/115/2243) binds only the Državni inspektorat's tržišni inspektor, and čl. 19 st. 3 concerns the mandatory testing-and-stamping procedure on request. ZUP (2009/47/1065, applied by čl. 2 st. 2) has the body bear 'redovite troškove postupka' and the costs of an ex officio case that ends favourably (čl. 161 st. 1 and 5), and charges only the 'stranka' who caused the whole procedure (čl. 162 st. 5), whereas the bylaw charges the producer or supplier, whom čl. 3 st. 2 records separately from the party the samples were taken from. Confidence is 'argument' because a court could read 'način plaćanja troškova za uzimanje uzoraka' purposively as presupposing that the inspected trader pays sampling costs including testing.",
+  "one_line": "A bylaw of the metrology office makes jewellery producers and suppliers pay laboratory fees when inspection samples fail, although the law only lets the office set how sampling costs are paid, not who pays them."
+ },
+ {
+  "key": "G415-01",
+  "bylaw": "2017/53/1207",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 st. 1 (with čl. 5)",
+  "bylaw_quote": "Pravna ili fizička osoba mora inspektoru besplatno staviti na raspolaganje potrebne količine predmeta od plemenitih kovina od kojih se uzimaju uzorci za ispitivanje.",
+  "law_provision": "Zakon o nadzoru predmeta od plemenitih kovina čl. 35 st. 3 and 4 (2015/36/733); Zakon o mjeriteljstvu čl. 54 st. 1 (2014/74/1391)",
+  "law_quote": "Mjeriteljski inspektori u obavljanju inspekcijskog nadzora mogu uzimati uzorke predmeta od plemenitih kovina i dati ih na ispitivanje radi utvrđivanja njihove sukladnosti s tehničkim zahtjevima u pogledu stupnja čistoće.",
+  "reason": "Čl. 35 st. 3 gives inspectors the power to take samples and send them for testing, and inspected persons 'dužne su omogućiti obavljanje nadzora' (Zakon o mjeriteljstvu čl. 54 st. 1, applied through čl. 2 st. 1 and čl. 35 st. 1), so the duty to hand over the sample pieces follows from the law, and how they are handed over is the 'Način uzimanja uzoraka' delegated by čl. 35 st. 4. The bylaw transfers no property: čl. 5 says 'Nakon provedenog ispitivanja, uzorci se vraćaju stranci od koje su uzeti', so 'besplatno' only means the State pays nothing for temporarily holding goods the law entitles it to take. The comparison with čl. 23 st. 3 ('bez obveze plaćanja naknade za oštećeni predmet') does not carry the finding: that clause excludes compensation for damage, while čl. 4 st. 1 says nothing about damage, and destructive quantitative analysis is used only when touchstone or XRF is inconclusive (2016/108/2340 čl. 16). The free-of-charge clause in Zakon o državnom inspektoratu čl. 85 st. 1 (2018/115/2243) governs another inspectorate, so it does not show that a missing statutory clause is needed here; the reviewer's claim that samples are consumed without compensation is not in the bylaw's text.",
+  "one_line": "The rule that traders must let inspectors take jewellery samples without payment stays within the law, because the law lets inspectors take samples and the rule requires the pieces to be returned after testing."
+ }
+]

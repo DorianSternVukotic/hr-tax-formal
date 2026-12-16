@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G415-00",
+  "bylaw": "2017/53/1207",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/53/1207",
+   "title": "Pravilnik o načinu uzimanja uzoraka i načinu plaćanja troškova za uzimanje uzoraka predmeta od plemenitih kovina prilikom obavljanja inspekcijskog nadzora",
+   "id": "2017/53/1207#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 3 i 4",
+   "bylaw_quote": "Troškove ispitivanja uzoraka snosi proizvođač ili dobavljač ako se utvrdi da uzorci ne odgovaraju propisanim tehničkim zahtjevima u pogledu stupnja čistoće.",
+   "law_provision": "Zakon o nadzoru predmeta od plemenitih kovina, čl. 35. st. 4. (NN 36/15)",
+   "law_quote": "Način uzimanja uzoraka i način plaćanja troškova za uzimanje uzoraka iz stavka 3. ovoga članka pravilnikom propisuje ravnatelj Zavoda.",
+   "explanation": "Čl. 35. st. 4. delegates only the manner of taking samples and the manner of paying the costs of TAKING samples (troškovi za uzimanje uzoraka). Čl. 4. st. 3. of the bylaw instead decides who bears the costs of TESTING the samples (and st. 4 shifts them to the Zavod), i.e. it creates a pecuniary burden on producers/suppliers that the law does not set for inspection samples. The law fixes cost-bearing for testing only for testing and stamping at the applicant's request (čl. 19. st. 3.) and for chemical analysis after an applicant's request (čl. 23. st. 4.), not for inspection sampling under čl. 35. Searched the whole law (troškov*, uzork*, inspekcij*) and Zakon o mjeriteljstvu (2014/74/1391, 2018/111/2150, 2022/114/1738) for a cost rule on inspection samples: none found. Also, the cross-referenced fee pravilnik (NN 66/18, 150/22) binds the 'podnositelj zahtjeva', who does not exist in an inspection.",
+   "defence": "Čl. 19. st. 3. makes the producer/supplier bear testing costs generally, and 'način plaćanja troškova' can be read to include who ultimately pays; the rule (loser pays) is the natural reading and favourable to traders when samples conform.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G415-01",
+  "bylaw": "2017/53/1207",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/53/1207",
+   "title": "Pravilnik o načinu uzimanja uzoraka i načinu plaćanja troškova za uzimanje uzoraka predmeta od plemenitih kovina prilikom obavljanja inspekcijskog nadzora",
+   "id": "2017/53/1207#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 1",
+   "bylaw_quote": "Pravna ili fizička osoba mora inspektoru besplatno staviti na raspolaganje potrebne količine predmeta od plemenitih kovina od kojih se uzimaju uzorci za ispitivanje.",
+   "law_provision": "Zakon o nadzoru predmeta od plemenitih kovina, čl. 35. st. 2.-4. (NN 36/15)",
+   "law_quote": "Mjeriteljski inspektori u obavljanju inspekcijskog nadzora mogu uzimati uzorke predmeta od plemenitih kovina i dati ih na ispitivanje radi utvrđivanja njihove sukladnosti s tehničkim zahtjevima u pogledu stupnja čistoće.",
+   "explanation": "The bylaw imposes on any person a duty to hand over, free of charge, the needed quantities of goods; the law lets inspectors take samples (st. 3) and obliges traders to provide data, documentation and access (st. 2) but says nothing about supplying goods free of charge. Compare čl. 23. st. 3. of the law, where the legislator itself spelled out damage 'bez obveze plaćanja naknade' for testing at the Zavod. A gratuitous transfer of property limits Ustav čl. 50 rights, which only law may limit (čl. 16). Mitigated by čl. 5 of the bylaw (samples returned), but destructive chemical analysis (cupellation) consumes the sample and no compensation is given.",
+   "defence": "St. 4 delegates 'način plaćanja troškova za uzimanje uzoraka'; 'besplatno' can be read as one such manner (nil price), and samples are returned under čl. 5.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
