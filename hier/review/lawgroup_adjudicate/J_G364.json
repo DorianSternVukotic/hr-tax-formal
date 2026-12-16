@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G364-00",
+  "bylaw": "2023/53/924",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/924",
+   "title": "Pravilnik o podnošenju zahtjeva i izdavanju potvrde o nepovlaštenom podrijetlu",
+   "id": "2023/53/924#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1.-2.",
+   "bylaw_quote": "Zahtjev za izdavanje potvrde o nepovlaštenom podrijetlu se podnosi Hrvatskoj gospodarskoj komori u elektroničkom obliku, sigurnim elektroničkim kanalom (korisnički pretinac), putem sustava Digitalna komora.",
+   "law_provision": "Zakon o provedbi carinskog zakonodavstva EU, čl. 24. st. 3. (NN 40/16)",
+   "law_quote": "Ministar financija pravilnikom propisuje obrazac zahtjeva za izdavanje potvrde o nepovlaštenom podrijetlu i obrazac potvrde o nepovlaštenom podrijetlu.",
+   "explanation": "Čl. 24. st. 3. authorises only the forms (obrazac zahtjeva, obrazac potvrde). The bylaw also makes electronic filing through one private-body portal (Digitalna komora) the rule and allows paper only \"zbog izvanrednih okolnosti\" (čl. 5. st. 2.), so an applicant has no ordinary paper route. That is a duty on traders regarding the manner of filing that neither čl. 24 nor any other article of the Zakon provides for (searched the whole Zakon: čl. 13. only makes e-Carina use binding between traders and Carinska uprava, and does not cover applications to HGK; Zakon o HGK, NN 144/21, gives HGK public powers only by special law and says nothing on the procedure). The preamble also cites ZSDU čl. 38. st. 3, but that does not itself authorise new duties (čl. 38. st. 1: only \"u granicama dane ovlasti\").",
+   "defence": "The title of the bylaw and the Zakon's heading speak of \"način podnošenja\"; the electronic route is the sensible implementation of issuing a certificate and paper stays as fallback; čl. 24. st. 1. makes HGK the issuer so its procedure may need regulating.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G364-01",
+  "bylaw": "2023/53/924",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/53/924",
+   "title": "Pravilnik o podnošenju zahtjeva i izdavanju potvrde o nepovlaštenom podrijetlu",
+   "id": "2023/53/924#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8. st. 4.-6. i čl. 10.",
+   "bylaw_quote": "Hrvatska gospodarska komora daje ovlaštenje za tiskanje potvrde i vodi evidenciju izdanih ovlaštenja.",
+   "law_provision": "Zakon o provedbi carinskog zakonodavstva EU, čl. 24. st. 1. i 3. (NN 40/16)",
+   "law_quote": "Hrvatska gospodarska komora potvrdu o nepovlaštenom podrijetlu robe izdaje ako su ispunjeni uvjeti za izdavanje potvrde o podrijetlu robe",
+   "explanation": "The bylaw creates a licensing scheme for printers of the certificate (čl. 8. st. 4.-5.: HGK authorises, keeps a register, the certificate must carry the printer's authorisation) and a two-year retention duty for HGK (čl. 10.). The Zakon (čl. 24. st. 1.-3.) gives HGK only the power to issue certificates and authorises the minister to prescribe the two forms; it contains no power for HGK to authorise printers or to keep such records, and the printer-authorisation regime affects printers' freedom to trade (Ustav čl. 49) and is a transfer of a public power by bylaw (Ustav čl. 16, 90). Searched ZPCZEU and Zakon o HGK for tiskanje/ovlaštenje/evidencija: nothing found.",
+   "defence": "Technical specifications of the paper form (size, paper, serial number, guilloche) are arguably part of \"obrazac potvrde\"; the authorised-printer rule is only a way to guarantee the form's security, and record keeping is an internal duty of the issuer.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

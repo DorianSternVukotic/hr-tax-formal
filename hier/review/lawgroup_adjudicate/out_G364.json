@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G364-00",
+  "bylaw": "2023/53/924",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 5 st. 1-2",
+  "bylaw_quote": "Zahtjev za izdavanje potvrde o nepovlaštenom podrijetlu se podnosi Hrvatskoj gospodarskoj komori u elektroničkom obliku, sigurnim elektroničkim kanalom (korisnički pretinac), putem sustava Digitalna komora.",
+  "law_provision": "Zakon o provedbi carinskog zakonodavstva EU čl. 24 st. 3 (2016/40/1045; not touched by the only amending act 2025/52/672); ZUP čl. 71 st. 3 and čl. 75 st. 1 as amended by 2021/110/1930; ZSDU čl. 38 st. 1 and 3 (2019/66/1290)",
+  "law_quote": "Ministar financija pravilnikom propisuje obrazac zahtjeva za izdavanje potvrde o nepovlaštenom podrijetlu i obrazac potvrde o nepovlaštenom podrijetlu.",
+  "reason": "The bylaw is in force (no repeal, amendment or replacement in the cache through NN 142/2026), and čl. 24 st. 3 is its only authorisation: it covers the two forms, while the bylaw itself (čl. 1) adds \"način podnošenja zahtjeva i izdavanje potvrde\" as a separate subject; the preamble's ZSDU čl. 38 st. 3 is only the EU-affairs consent rule, and čl. 38 st. 1 confines implementing rules to \"u granicama dane ovlasti\". Čl. 5 st. 1 makes filing through HGK's Digitalna komora mandatory and st. 2 admits the paper form only \"Zbog izvanrednih okolnosti (nedostupnost informatičkog sustava i sl.)\", whereas ZUP čl. 71 st. 3 (NN 110/21), which applies to HGK as a legal person with public powers issuing a certificate prescribed by law (ZUP čl. 3, čl. 160), lets the party file \"u pisanom obliku neposredno, poslati poštom, dostaviti elektroničkim putem ili usmeno izjaviti na zapisnik\"; only a law may depart from ZUP (čl. 3 st. 1). Refutations fail: ZUP čl. 75 st. 1 (\"primarno komuniciraju elektroničkim putem\") states a preference and was enacted together with the unchanged choice of filing modes in čl. 71 st. 3; ZPCZEU čl. 13 binds only exchanges with the Carinska uprava (e-Carina); the Zakon o HGK (NN 144/21) has no rule on how applications are filed; the Zakon o državnoj informacijskoj infrastrukturi (NN 92/14, now NN 72/25) puts its duties on public bodies and contains no duty for applicants to file electronically. High because it imposes a filing duty and removes the statutory paper/post/oral routes without a legal basis; EU customs texts were not checked (not in the cache).",
+  "one_line": "The rulebook makes exporters apply for a certificate of non-preferential origin only online through the Chamber of Commerce's own portal (paper only in emergencies), although the law lets the minister set only the forms and the general administrative-procedure law lets applicants file on paper, by post or in person."
+ },
+ {
+  "key": "G364-01",
+  "bylaw": "2023/53/924",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 st. 4-5 (čl. 10 rejected)",
+  "bylaw_quote": "Hrvatska gospodarska komora daje ovlaštenje za tiskanje potvrde i vodi evidenciju izdanih ovlaštenja.",
+  "law_provision": "Zakon o HGK čl. 3 st. 1 (2021/144/2461); Zakon o provedbi carinskog zakonodavstva EU čl. 24 st. 1 and 3 (2016/40/1045, unamended); Ustav čl. 117 st. 2 (2010/85/2422)",
+  "law_quote": "Komori se povjeravaju poslovi koje obavlja kao javne ovlasti propisane posebnim zakonom.",
+  "reason": "Čl. 24 ZPCZEU gives HGK only the power to issue the certificate (st. 1: \"... izdaje Hrvatska gospodarska komora\") and the minister only the power to prescribe the two forms (st. 3); čl. 8 st. 4 goes further and makes HGK an approving authority that grants printers individual printing authorisations and keeps a register of them, and st. 5 requires every certificate to bear the \"odobrenje za tiskanje ovlaštene tiskare\". Public powers may be entrusted to a legal person only by law (Ustav čl. 117 st. 2), and the Zakon o HGK čl. 3 st. 1 limits HGK's public powers to those prescribed by a special law; no law in the cache (ZPCZEU incl. the 2025 amendment, Zakon o HGK) gives HGK a printer-approval power, so the competence rests on the bylaw alone. The defence that paper size, guilloche, printer mark and serial number are features of the \"obrazac\" saves st. 1-3, st. 5 t. 2 and st. 6, but not the creation of an approval competence over third parties; the two-year retention in čl. 10 binds only HGK as issuer and is an organisational rule with no effect on applicants, so that part is not a defect. Medium, not high: the rule mainly decides which paper forms are valid, and paper certificates are now exceptional (čl. 6 st. 2); EU customs texts were not checked, but even an EU option for approved printers would leave the choice of the approving body to national law.",
+  "one_line": "The rulebook lets the Chamber of Commerce decide which printing houses may print origin-certificate forms, a public power that no law gives it."
+ }
+]
