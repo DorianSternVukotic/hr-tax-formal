@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G502-00",
+  "bylaw": "2005/111/2046",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "missing_content",
+  "bylaw_provision": "čl. 10",
+  "bylaw_quote": "Izgled medalje i povelje utvrdit će ministar nadležan za obitelj prema prijedlogu Povjerenstva za izradu medalje i povelje.",
+  "law_provision": "Zakon o Nagradi za promicanje prava djeteta, čl. 7 (2003/96/1222); minister wording replaced by »Ministar nadležan za obitelj« by čl. 1 of 2005/33/640; no later amendment found",
+  "law_quote": "Ministar nadležan za poslove socijalne skrbi donosi pravilnik kojim se detaljnije uređuje način raspisivanja natječaja, postupak predlaganja kandidata, kriteriji za dodjelu Nagrade i opis medalje-povelje.",
+  "reason": "Law čl. 7 names the content the pravilnik must regulate, including the 'opis medalje-povelje'. Pravilnik čl. 10, headed 'OPIS MEDALJE I POVELJE', describes nothing. It says only that the minister will set the design later, on the proposal of a commission. The pravilnik thus leaves part of its statutory content unregulated and moves it to an unnamed, unpublished act, which the law does not allow. The 2005/33/640 amendment only changed which minister is competent. No pravilnik amendment and no published act on the design exists in the NN cache. Medium, not high: a medal design creates no duty and limits no right. The unregulated commission is not a separate defect, since a minister may set up working bodies.",
+  "one_line": "The law says the ministry's rulebook must describe the award's medal and charter, but the rulebook describes nothing and leaves the design to a later ministerial decision that was never published."
+ },
+ {
+  "key": "G502-01",
+  "bylaw": "2005/111/2046",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3 (with čl. 2 st. 1)",
+  "bylaw_quote": "Natječajem se mogu odrediti i posebni kriteriji za svaku godinu u kojoj se Nagrada dodjeljuje.",
+  "law_provision": "Zakon o Nagradi za promicanje prava djeteta, čl. 7 (2003/96/1222); minister wording replaced by »Ministar nadležan za obitelj« by čl. 1 of 2005/33/640; no later amendment found; see also čl. 6 st. 1 and čl. 10",
+  "law_quote": "Ministar nadležan za poslove socijalne skrbi donosi pravilnik kojim se detaljnije uređuje način raspisivanja natječaja, postupak predlaganja kandidata, kriteriji za dodjelu Nagrade i opis medalje-povelje.",
+  "reason": "Law čl. 7 gives the 'kriteriji za dodjelu Nagrade' to the pravilnik. Pravilnik čl. 3 lets each year's natječaj add 'posebni kriteriji' with no limit, and under čl. 2 st. 1 the ministry issues that natječaj. That natječaj is a one-off call, not a pravilnik, so the minister passes a statutory rule-making task to an individual act without legal basis. It also lets the ministry narrow the choice of the Sabor-appointed Odbor, which grants the award under law čl. 6 st. 1, although law čl. 10 gives the ministry only 'Stručne i administrativne poslove'. Publication in NN under law čl. 8 does not cure the missing basis. Čl. 2 st. 3 only says the natječaj publishes the criteria, so it is not itself a defect. Medium, not high: the award confers no enforceable right, but the conflict changes who may be chosen for a cash award.",
+  "one_line": "The law says the award criteria belong in the minister's rulebook, but the rulebook lets the ministry add any extra criteria it likes in each year's call for nominations."
+ }
+]
