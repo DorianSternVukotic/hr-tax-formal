@@ -953,3 +953,31 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Cost: 6.35M subagent tokens (G427-G440).
 - Not checked: Directive 2003/87 (ETS), Reg. 2018/1727 (Eurojust), GDPR, eIDAS, the 2023 HGK Statut amendment,
   the NN 110/98 correction.
+
+## Round 48 (2026-12-16; dorian/claude-code, same instruction)
+
+- Integrated here: G441-G454, 14 packed batches (`select_lawgroup.py pack 60 3 5`). Round 49 (G455-G469) is in
+  adjudication and round 50 (G470-G486, 17 batches, 60 bylaws) in review; about 82 bylaws from 1995 remain
+  unpicked after round 50.
+- Results: 110 rows adjudicated: 54 confirmed (27 high, 21 medium, 6 lapse claims: 5 lapsed, 1 repealed),
+  50 rejected, 6 unsure (G441-02 and -03, two in G444, one each in G445 and G452).
+- Report: law-group final 1965 (995 high / 887 medium / 83 low); 1153 of 2270 new bylaws reviewed (G16-G454) have
+  a confirmed defect.
+- Strongest: a textbook Naputak refusing all new-year textbooks to pupils who have not returned or paid for old ones,
+  with a flat 50% damage charge (G447); patent applicants charged the Zavod's conversion and bank costs (G447);
+  the investment-incentive decree taking away the whole 10-year tax benefit for missing a 10% productivity rise and
+  demanding the full minimum investment in the first year against the law's three years (G445); the patent and
+  trademark attorney exam limited to two attempts for life (G446-00); OPZ settlement reductions barred for income
+  tax and contributions (G446-09); a refund proof for discounts to small VAT-exempt businesses that ZPDV no longer
+  requires (G446-18); a Paying Agency entry for historic vineyards made to wait for a positive HAPIH opinion
+  (G450-08); force or jamming against drones merely for being in a restricted zone (G451-05); cybersecurity contact
+  data due in 8 days where the law gives 15 (G451-11); owners' minority, Roma or disability status on mandatory
+  forms with no legal basis (G451-01); a ban on class 3R/3B/4 laser pointers anywhere in public space (G441-09);
+  investigation-commission members made personally liable for "svu štetu" (G441-18).
+- Rejected after checking: a two-year tax refund limitation (a 2021 law now provides it, G446-01); police assistance
+  in enforcement charged as a cost (Ovršni zakon čl. 48 st. 5, G451-06); the exposed-workers register (health-care
+  law basis, G441-01); the wine-notice exemption (G450-15).
+- Cost: 6.24M subagent tokens (G441-G454).
+- Not checked: the 1984 occupational-health pravilnici (NN 5/84, 3/84), whether the telecoms minister's 2016 opinion
+  was obtained (G441-02), the 2013 VAT-rulebook correction (NN 85/13), the 2023/81/1288 correction, GDPR and the
+  EU directives cited.

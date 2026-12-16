@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 2345 bylaws in 454 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 2315 were new. Of the new ones, 139 turned out repealed or lapsed; of the 2173 in force, 1158 have a confirmed defect (683 a high one): 960 high and 865 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high). 71 findings still await adjudication.
+- **Law-grouped review, 2418 bylaws in 473 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 2388 were new. Of the new ones, 140 turned out repealed or lapsed; of the 2245 in force, 1185 have a confirmed defect (703 a high one): 987 high and 882 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high). 94 findings still await adjudication.
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -112,12 +112,12 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-16T01:48:14+00:00: **8,420,640,739 tokens** in 49,163 model requests: 8,137,809,645 read from the prompt cache, 225,214,956 new input, 57,616,138 output (of which 34,541,022 thinking). Main session 863,639,433; 863 sub-agents 7,557,001,306. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-16T02:00:36+00:00: **8,647,465,270 tokens** in 50,643 model requests: 8,356,472,427 read from the prompt cache, 231,834,289 new input, 59,158,554 output (of which 35,439,067 thinking). Main session 876,319,241; 896 sub-agents 7,771,146,029. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
-| Adjudicate law-group | 345 | 3,490,057,411 | 25,203,429 |
-| Law-group review | 362 | 1,899,400,836 | 14,600,454 |
+| Adjudicate law-group | 361 | 3,628,129,267 | 26,079,823 |
+| Law-group review | 379 | 1,975,473,703 | 15,207,541 |
 | Scale review | 36 | 660,745,308 | 3,988,123 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
