@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G436-00",
+  "bylaw": "2024/88/1547",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/88/1547",
+   "title": "Pravilnik o imenovanju rješavatelja sporova i formiranju Nacionalne liste rješavatelja sporova prema FIDIC Uvjetima Ugovora",
+   "id": "2024/88/1547#1",
+   "category": "procedure",
+   "bylaw_provision": "preambula; čl. 5.5, 5.6",
+   "bylaw_quote": "Upravni odbor Hrvatske gospodarske komore na 10. sjednici 24. srpnja 2024. godine donosi",
+   "law_provision": "Zakon o Hrvatskoj gospodarskoj komori, čl. 13. st. 4. i čl. 21. t. 1. (NN 144/2021, 2021/144/2461)",
+   "law_quote": "Statutom ili drugim općim aktom Komore koji se objavljuje u »Narodnim novinama« uređuju se nadležnost, sastav i organizacija Stalnog arbitražnog sudišta te pravila o postupku pred Sudištem",
+   "explanation": "The only delegation cited, čl. 13. st. 4., concerns the Stalno arbitražno sudište (nadležnost, sastav, organizacija, postupak) and is exercised by the Statut or another general act; čl. 21. t. 1. reserves the 'Pravilnik o Stalnom arbitražnom sudištu' to the Skupština. This Pravilnik is about FIDIC dispute adjudication boards (not arbitration), but čl. 5.5-5.6 bind the Sudište and its president as appointing authority to appoint 'isključivo' persons from the Nacionalna lista, i.e. it regulates the Sudište's organisation and procedure, yet it was adopted by the Upravni odbor, which is not the body empowered to adopt Sudište rules. I searched the whole law (Pravilnik, Sudište, naknad, članarin, čl. 21-22): there is no provision letting the Upravni odbor issue a published pravilnik on lists of adjudicators or on the Sudište acting as appointing authority.",
+   "defence": "Čl. 22. st. 2. t. 21. lets the Upravni odbor decide on matters belonging to it under the Statut and other general acts, and t. 16 gives it the arbitrator list; the Statut (čl. 42, 78, not in the cache) may give it general-act competence, and the Pravilnik may be a private-law self-regulation of a non-statutory list rather than Sudište rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G436-04",
+  "bylaw": "2026/48/586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/48/586",
+   "title": "Uredba o sadržaju, načinu prikupljanja i obrade, čuvanju i mjerama zaštite podataka u Registru zaposlenih i centraliziranom obračunu plaća u državnoj službi i javnim službama",
+   "id": "2026/48/586#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5.-6. (osobito čl. 6. st. 1.)",
+   "bylaw_quote": "Novi zaposlenici dužni su aktivirati Korisnički pretinac u roku od 15 dana od dana početka rada u državnom tijelu, odnosno javnoj službi.",
+   "law_provision": "Zakon o Registru zaposlenih i centraliziranom obračunu plaća u državnoj službi i javnim službama, čl. 9. st. 3. (NN 59/23, 2023/59/997)",
+   "law_quote": "Sadržaj podataka u Registru, način njihova prikupljanja i obrade, čuvanje podataka i mjere za zaštitu podataka propisuje uredbom Vlada Republike Hrvatske.",
+   "explanation": "Čl. 9. st. 3. authorises the Vlada to regulate the content of Registar data, the way it is collected and processed, retention and protection measures. Čl. 5-6 of the Uredba instead regulate the delivery of payslips (obračunska isprava) to employees' e-Građani Korisnički pretinac and impose a duty on every new employee to activate it within 15 days (and, via čl. 6. st. 3., a duty to file a request for a printout if a message cannot be received), and fix the NIAS credential level employees must use. Payslip delivery to the employee is an output of COP, not collection or processing of Registar data, and no duty on employees is stated anywhere in the Zakon. I searched the whole Zakon for 'pretinac', 'vjerodajnic' and 'isprav': no hit (the Zakon speaks of employees only as data subjects, čl. 8. st. 2.).",
+   "defence": "COP processing includes the payment of salaries and its documentation, so the way payslips are made available is a 'način obrade'; the duty is mild and has a paper fallback (čl. 6. st. 3.); employees are in service relationships where employer-side organisational rules bind them.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G436-05",
+  "bylaw": "2026/48/586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/48/586",
+   "title": "Uredba o sadržaju, načinu prikupljanja i obrade, čuvanju i mjerama zaštite podataka u Registru zaposlenih i centraliziranom obračunu plaća u državnoj službi i javnim službama",
+   "id": "2026/48/586#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 2.-4. i 6.",
+   "bylaw_quote": "Unos podataka provodi se na temelju isprava o zaposlenom ili izjave zaposlenog ako se unos ne može provesti na temelju isprava.",
+   "law_provision": "Zakon o Registru..., čl. 7. st. 8. (2023/59/997)",
+   "law_quote": "Unos podataka u Registar obavlja se na temelju podataka iz dokumenata sadržanih u osobnim dosjeima zaposlenika odnosno iz dokumenata vanjskih suradnika te korištenjem autentičnih izvora podataka dostupnih putem državne informacijske infrastrukture.",
+   "explanation": "The Zakon fixes the sources of Registar entries: documents in the personnel file, documents of external collaborators and authentic sources. The Uredba adds a third source, the employee's own statement (written, or an e-mail from the official address, or even an oral statement recorded in a zapisnik, čl. 4. st. 4. and 6.), whenever no document is available. The Zakon names no statement as a basis, and čl. 9. st. 3. delegates only the way data is collected, which is arguably wider than 'sources', but the closed list in čl. 7. st. 8. is the more specific rule.",
+   "defence": "Čl. 9. st. 3. expressly delegates 'način prikupljanja' of data, and a statement is a way of collecting data; čl. 7. st. 8. says on what 'basis' entry is made but does not say that no other basis is permitted.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G436-06",
+  "bylaw": "2026/48/586",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/48/586",
+   "title": "Uredba o sadržaju, načinu prikupljanja i obrade, čuvanju i mjerama zaštite podataka u Registru zaposlenih i centraliziranom obračunu plaća u državnoj službi i javnim službama",
+   "id": "2026/48/586#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10. st. 1.",
+   "bylaw_quote": "Podaci sadržani u Registru i COP-u čuvaju se trajno.",
+   "law_provision": "Zakon o Registru..., čl. 9. st. 3.; Ustav RH čl. 37. st. 1.",
+   "law_quote": "Sadržaj podataka u Registru, način njihova prikupljanja i obrade, čuvanje podataka i mjere za zaštitu podataka propisuje uredbom Vlada Republike Hrvatske.",
+   "explanation": "The Zakon sets no retention period and leaves 'čuvanje podataka' to the Vlada, but Ustav čl. 37. st. 1. allows personal data to be processed without consent only under conditions determined by law. Permanent retention of all personal data (including OIB, family data and payroll data) of every employee, also of persons who left decades ago, is a condition fixed by the Uredba alone, with no statutory criterion (storage limitation under the GDPR, Art. 5(1)(e), is relevant but I have not checked it against the cached text). The Uredba itself shows the tension: čl. 10. st. 2. makes the personal data of leavers unavailable for ordinary processing.",
+   "defence": "Čl. 9. st. 3. delegates retention expressly; permanent retention of employment records can be justified by archival and pension purposes (čl. 10. st. 6. refers to archive rules), and data are only stored, not processed, after service ends.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G436-08",
+  "bylaw": "2025/153/2278",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/153/2278",
+   "title": "Pravilnik o fiskalizaciji računa u krajnjoj potrošnji",
+   "id": "2025/153/2278#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 39.-42. (osobito čl. 42. st. 2.)",
+   "bylaw_quote": "Troškovi provođenja mjerenja iz članka 41. stavka 3. ovoga Pravilnika, naplatit će se od podnositelja zahtjeva prema propisu o plaćanju naknada za obavljanje poslova HAKOM-a , ako rezultati mjerenja pokažu da je njegov zahtjev za izdavanje potvrde bio neosnovan.",
+   "law_provision": "Zakon o fiskalizaciji, čl. 32. (8. alineja/postupak dokazivanja) i čl. 23. st. 2. (2025/89/1233)",
+   "law_quote": "postupak dokazivanja u slučajevima nemogućnosti uspostave veze za razmjenu podataka iz članka 23. ovoga Zakona",
+   "explanation": "Čl. 32 authorises the minister only to prescribe the 'postupak dokazivanja' of the impossibility of a connection; čl. 23. st. 2. says the proof is a HAKOM certificate valid one year. The Pravilnik makes HAKOM carry out on-site measurements (čl. 41. st. 3.) and charges the applicant the cost of them if the request proves unfounded. The Zakon provides no fee or cost-sharing, and the Pravilnik's reference to 'propis o plaćanju naknada' leads nowhere that I could find: the current HAKOM fee pravilnik (NN 154/2025, 2025/154/2310) contains no fee for measurements for fiscalisation certificates (only for radio-frequency measurements, čl. 24). I searched the Zakon for naknad/trošak and the HAKOM fee pravilnik for fiskaliz/potvrd: no hits. A financial burden and duties on an independent regulator are created by a ministerial pravilnik without a statutory basis.",
+   "defence": "Čl. 42. st. 2. only points to an existing regime of HAKOM fees (the Zakon o elektroničkim komunikacijama and HAKOM's own fee pravilnik) and creates no fee itself; the HAKOM cost-recovery rules may cover any measurement HAKOM performs at a person's request; and the same mechanism existed in the previous Pravilnik.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G436-13",
+  "bylaw": "2026/11/88",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/11/88",
+   "title": "Pravilnik o eRačunu",
+   "id": "2026/11/88#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11. st. 4.-5.",
+   "bylaw_quote": "Kod izdavanja odobrenja za naknadno odobrene popuste obveznik fiskalizacije eRačuna nije dužan dostaviti podatke o količini, vrsti isporučenih dobara odnosno količini ili opsegu obavljenih usluga, uključujući KPD.",
+   "law_provision": "Zakon o fiskalizaciji, čl. 48. st. 1. t. 6. i čl. 42. st. 2. (2025/89/1233)",
+   "law_quote": "količini, vrsti isporučenih dobara odnosno količini ili opsegu obavljenih usluga, uključujući KPD, osim u slučaju računa za predujam",
+   "explanation": "Čl. 48. st. 1. t. 6. makes quantity/type of supply and KPD mandatory fiscalisation data and recognises one exception only, the advance invoice. The Pravilnik adds a second exception for credit notes for subsequently granted discounts. Čl. 64 authorises the minister to prescribe only the 'način primjene klasifikacije iz članka 42.', not to waive a data item that the Zakon makes mandatory. Search of the Zakon's other articles (čl. 42-43, 48-53) found no rule on discount credit notes. The exemption favours taxpayers, but a bylaw cannot narrow a statutory duty, and PU could still sanction the omission under čl. 73.",
+   "defence": "Čl. 11 is about 'način primjene' of KPD, and for a pure discount note there is no supply whose quantity or KPD could be stated, so the Pravilnik only clarifies the law; čl. 43 also allows ispravci and the data model follows the EU norm.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G436-14",
+  "bylaw": "2026/11/88",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/11/88",
+   "title": "Pravilnik o eRačunu",
+   "id": "2026/11/88#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 2. st. 1. t. 18.; čl. 6. st. 2.; čl. 15. st. 3.; čl. 18. st. 2.",
+   "bylaw_quote": "Tehnička specifikacija je dokumentacija koja se objavljuje na Portalu Porezne uprave Fiskalizacija 2.0/eRačun, obvezna je za primjenu radi usklađenosti sa Zakonom",
+   "law_provision": "Ustav RH, čl. 90. st. 1.; Zakon o fiskalizaciji, čl. 2. st. 1. t. 9. i čl. 58. st. 5. (2025/89/1233)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The Pravilnik declares a document published only on the Porezna uprava's portal ('Tehnička specifikacija', 'obvezna za primjenu') binding, and relies on it for the conformity tests of information intermediaries (čl. 18. st. 2. 'prema Tehničkoj specifikaciji važeće verzije'), for exchange validation (čl. 6. st. 2.), for certificate use (čl. 10. st. 2.) and, in čl. 15. st. 3., obliges MIKROeRAČUN users to accept 'sve tehničke i sigurnosne uvjete objavljene na portalu'. These documents are issued by a body below the minister, are not published in NN, and may change without a new pravilnik. The Zakon makes the PU's 'Tehnička specifikacija osnovne uporabe eRačuna' part of the 'EU norma' (čl. 2. st. 1. t. 9.) and says the PU will publish the terms of MIKROeRAČUN (čl. 58. st. 5.), but it does not extend that to the rules for access-point testing or exchange.",
+   "defence": "The Zakon itself, in čl. 2. st. 1. t. 9., names the PU's Tehnička specifikacija as binding content of eRačun, and čl. 58. st. 5. has the PU publish MIKROeRAČUN terms; technical standards are usually incorporated by reference.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
