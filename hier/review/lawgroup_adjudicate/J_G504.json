@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G504-00",
+  "bylaw": "2012/97/2169",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/97/2169",
+   "title": "Uredba o tijelima u sustavu upravljanja i kontrole korištenja strukturnih instrumenata EU u RH",
+   "id": "2012/97/2169#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 i čl. 11 st. 1-5",
+   "bylaw_quote": "dužni su izraditi pojedinačne strategije organizacijskog razvoja",
+   "law_provision": "Zakon o uspostavi institucionalnog okvira ..., čl. 5 st. 4 (NN 78/12)",
+   "law_quote": "uredbom će propisati Vlada Republike Hrvatske",
+   "explanation": "The only delegation (čl. 5 st. 4 ZUIO, the sole basis cited in the preamble) lets the Vlada name by uredba the institutions that perform each body's function. Čl. 10-11 of the Uredba go further: they oblige every body (including separate legal persons such as Hrvatske vode, HZZ, the Agencija and the Nacionalna zaklada) to adapt internal organisation, draft 'strategije organizacijskog razvoja', deliver them to the Koordinacijsko tijelo by a deadline that body will fix later, and develop human resources accordingly. I searched the whole law (strateg-, organizacij-, ljudsk-, zapošlj-, ustrojstven-, dužn-) and found no such duty or any delegation to impose it; čl. 6 gives the Koordinacijsko tijelo functions on rules and guidelines but not power to set binding deadlines by unpublished act. Čl. 11 st. 3 also leaves the deadline to an individual act of a body, not published in NN (Ustav čl. 90).  Note: the Uredba is limited to the 2007-2013 period and no repeal was found in the cache (the 2014 and 2021 institutional-framework laws do not mention it), so it may be spent in practice.",
+   "defence": "Vlada may issue uredbe to implement laws (Ustav čl. 114) and the duties only organise the state administration's own internal work; Koordinacijsko tijelo has law-based functions on 'donošenje pravila' (čl. 6 st. 1) and guidelines, and the duties are inherent in the law's separation-of-functions requirement.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G504-01",
+  "bylaw": "2019/1/21",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/1/21",
+   "title": "Pravilnik o pretpostavkama i načinu izbora povjerenika metodom slučajnoga odabira",
+   "id": "2019/1/21#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2, čl. 3 al. 1, čl. 5, čl. 7 (selection per općinski sud)",
+   "bylaw_quote": "lista povjerenika za područje nadležnosti svakog općinskog suda",
+   "law_provision": "Zakon o stečaju potrošača, čl. 21 st. 1 and čl. 37.a st. 1, as amended by NN 69/2026 (from 1 Aug 2026)",
+   "law_quote": "U članku 21. stavku 1. riječ: »općinski« zamjenjuje se riječju: »trgovački«.",
+   "explanation": "NN 69/2026 (in force 1 August 2026) made the trgovački sud the exclusively competent court in consumer bankruptcy (čl. 21 st. 1), had povjerenici re-entered on lists 'za područje trgovačkog suda' (čl. 12 of the amending act) and rewrote čl. 37.a st. 1 and čl. 79.h st. 3 to refer to the list of stečajni upravitelji for the area of the trgovački sud, deleting 'na čijem području je sjedište općinskog suda'. The 2019 Pravilnik still builds the whole selection around lists and workloads 'za područje nadležnosti svakog općinskog suda', defines the rješavatelj as a judge or adviser of the 'nadležni općinski sud' and uses the deleted wording in čl. 3, 5, 7 and 8. Čl. 13 of NN 69/2026 orders the minister to align only the obrasci and liste pravilnici, not this one, and the index shows no amendment of this Pravilnik. As written the algorithm and lists it presupposes no longer match the court structure the law prescribes, so the pretpostavke and način of selection under čl. 37 st. 3 are inconsistent with the statute.",
+   "defence": "The Pravilnik can be read as referring to the area of the competent court and the eSpis lists are technical; the law's transitional rule (NN 69/2026 čl. 11) lets old cases finish under the old rules, and the minister may realign soon.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G504-03",
+  "bylaw": "2019/1/21",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/1/21",
+   "title": "Pravilnik o pretpostavkama i načinu izbora povjerenika metodom slučajnoga odabira",
+   "id": "2019/1/21#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 1-2",
+   "bylaw_quote": "ali uz izuzeće jedne ili više osoba s liste",
+   "law_provision": "Zakon o stečaju potrošača, čl. 37 st. 1-2 (NN 100/15; st. 2 added by NN 36/22)",
+   "law_quote": "Izbor povjerenika u postupku stečaja potrošača obavlja se metodom slučajnoga odabira s liste povjerenika za područje nadležnoga suda.",
+   "explanation": "Čl. 37 st. 1 requires random selection from the court's list, and st. 2 gives the only exclusion mechanism: a povjerenik may ask the ministry to be temporarily left out for three months to two years. Čl. 6 of the Pravilnik lets the rješavatelj (a judge or court adviser) press 'slučajni odabir uz iznimku' and remove one or more persons from the list case by case, with no statutory ground, no limit, no review and only a free-text reason entered in eSpis (published only as aggregate data). That is a power to steer appointments, which the law does not give; čl. 37 st. 3 authorises only 'pretpostavke i način' of random selection. I searched the law for other exclusion grounds: čl. 31 st. 2 bars the appointment of persons who would have to be excused as judges, which could justify a narrowly drawn exception, but the Pravilnik does not tie the exception to it.",
+   "defence": "Čl. 31 st. 2 excluded persons (conflicts) cannot be appointed anyway, so the court needs a technical way to skip them; this is a 'način' of selection and the reason is logged and published.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G504-05",
+  "bylaw": "1997/119/1771",
+  "kind": "single",
+  "a": {
+   "bylaw": "1997/119/1771",
+   "title": "Pravilnik o vrsti stručne spreme školskih nadzornika i viših školskih nadzornika i drugih stručnih osoba koje se ovlašćuju za stručno - pedagoški nadzor",
+   "id": "1997/119/1771#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 2-4",
+   "bylaw_quote": "smatra se srednja ili viša stručna sprema samo ako je to najviši stupanj naobrazbe",
+   "law_provision": "Zakon o stručno-pedagoškom nadzoru, čl. 5 st. 1 al. 1 i st. 3 (NN 73/97)",
+   "law_quote": "odgovarajuću visoku stručnu spremu i pedagoško-psihološku naobrazbu",
+   "explanation": "Čl. 5 st. 1 requires every školski nadzornik to have 'odgovarajuću visoku stručnu spremu', and st. 3 lets the minister define only what counts as the appropriate vrsta of stručna sprema. Čl. 9 st. 2-3 of the Pravilnik accepts srednja or viša stručna sprema for nadzor of stručni učitelji, and viša sprema (with mentor or savjetnik title) for nadzor of kindergarten teachers and class teachers, and st. 4 authorises them 'bez prijama u državnu službu'. That lowers the statutory level of education rather than defining the field of study. Čl. 4 st. 3 of the Zakon lets non-civil servants supervise only if they 'ispunjava uvjete za školskog nadzornika', so no other provision of the law opens the route. Caveat: the Zakon is not repealed by name in the cache, but since NN 85/06 (čl. 4-5) and the 2008 school law the Agencija za odgoj i obrazovanje conducts the nadzor, so the Pravilnik may be spent in practice.",
+   "defence": "'Odgovarajuća vrsta stručne spreme' (st. 3) can be read to cover level and field, and the minister may provide for the practical absence of university-educated supervisors in narrow fields; čl. 9 is an exception for a few specific posts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

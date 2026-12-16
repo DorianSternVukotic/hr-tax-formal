@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G504-00",
+  "bylaw": "2012/97/2169",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 10; čl. 11 st. 1-5",
+  "bylaw_quote": "Koordinacijsko tijelo, Tijelo za reviziju i Tijelo za ovjeravanje dužni su izraditi pojedinačne strategije organizacijskog razvoja sukladno funkcijama i odgovornostima koje su tim tijelima dodijeljene Zakonom i ovom Uredbom.",
+  "law_provision": "Ustav čl. 113 (2010/85/2422); ZUIO čl. 5 st. 4 and čl. 6 st. 2 t. 8 (2012/78/1834)",
+  "law_quote": "usmjerava i nadzire rad državne uprave",
+  "reason": "Čl. 10-11 bind only the public bodies the Uredba designates under ZUIO čl. 5 st. 4 (ministries, the audit agency, public agencies and funds) and concern how they organise and staff themselves to perform the functions ZUIO čl. 6-11 already gives them; they create no duty, fee or limit for private persons. Such internal organisational and planning instructions fall within the Vlada's constitutional powers to issue 'uredbe za izvršenje zakona', to 'usmjerava i nadzire rad državne uprave' and to 'usmjerava djelovanje i razvitak javnih službi' (Ustav čl. 113), alongside the Koordinacijsko tijelo's statutory task to 'uspostavlja, nadgleda i unapređuje Sustav' (ZUIO čl. 6 st. 2 t. 8); the deadline in čl. 11 st. 3 is an instruction between public bodies, not a propis that Ustav čl. 90 requires to be published. That the 2014 successor law later wrote a similar duty into the statute (2014/92/1838 čl. 8 st. 2) shows the point is arguable but does not make the 2012 instruction unlawful. In any case these were one-off set-up duties for the period 'u programskom razdoblju 2007. – 2013. godine' (čl. 1); those programmes are closed (the 2024 uredba on the environment ministry, 2024/71/1213, mentions only tasks 'koji se odnose na praćenje nakon zatvaranja'), so the provisions are spent.",
+  "one_line": "The government decree telling the 2007-2013 EU-funds bodies to reorganise and write staff-development plans is an internal instruction the government may give, and those one-off tasks are long finished."
+ },
+ {
+  "key": "G504-01",
+  "bylaw": "2019/1/21",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 2 al. 4-5, čl. 3, čl. 5, čl. 7, čl. 8 st. 1",
+  "bylaw_quote": "lista povjerenika za područje nadležnosti svakog općinskog suda",
+  "law_provision": "ZSP čl. 21 st. 1, čl. 37.a st. 1 and čl. 79.h st. 3 as amended by NN 69/2026 čl. 4, 5 and 10, in force 1 Aug 2026 (2026/69/834)",
+  "law_quote": "U članku 21. stavku 1. riječ: »općinski« zamjenjuje se riječju: »trgovački«.",
+  "reason": "Since 1 August 2026 the trgovački sud is exclusively competent in consumer bankruptcy (ZSP čl. 21 st. 1 as amended by 2026/69/834 čl. 4), the fallback in čl. 37.a st. 1 is the list of stečajni upravitelji 'za područje trgovačkog suda koji vodi postupak', čl. 79.h st. 3 lost the words 'na čijem području je sjedište općinskog suda', and the povjerenik lists themselves were moved to trgovački sud areas (2026/69/834 čl. 12; list Pravilnik 2016/12/303 čl. 2 st. 2 amended by 2026/84/1054). This selection Pravilnik was not amended: it still makes a list 'za područje nadležnosti svakog općinskog suda' a precondition (čl. 3), counts workload 'na području općinskog suda' (čl. 2), defines the rješavatelj as a judge of the 'nadležnog općinskog suda' and keeps the deleted fallback to lists A and B of the trgovački sud 'na čijem području je sjedište općinskog suda' (čl. 3, 5, 7, 8; lists A and B were already merged by NN 36/22). The transitional rule (2026/69/834 čl. 11) only lets pending cases finish under the old law, and no act in the cache up to NN 142/2026 realigns this Pravilnik. For new cases the selection rules as written presuppose lists and a court structure the law no longer has, so courts must set its text aside and apply the law directly: a real conflict in application, not a mere cross-reference slip.",
+  "one_line": "Since August 2026 consumer bankruptcies go to commercial courts, but the rulebook for randomly picking trustees still works with municipal-court lists that no longer exist."
+ },
+ {
+  "key": "G504-03",
+  "bylaw": "2019/1/21",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 6 st. 1-2",
+  "bylaw_quote": "Slučajni odabir uz iznimku je način izbora povjerenika u skladu s ovim Pravilnikom u kojem algoritam za izbor povjerenika bira jednog povjerenika na način iz članka 7. ovoga Pravilnika, ali uz izuzeće jedne ili više osoba s liste.",
+  "law_provision": "ZSP čl. 31 st. 2 (2015/100/1936); also čl. 37 st. 1 and 3, čl. 32 st. 5, čl. 38 st. 2, čl. 79.h st. 4 (2018/67/1364)",
+  "law_quote": "Za povjerenika ne može biti imenovana osoba koja bi morala biti izuzeta kao sudac u postupku stečaja potrošača",
+  "reason": "The law itself bars appointing anyone who 'bi morala biti izuzeta kao sudac' (ZSP čl. 31 st. 2, an open list, extended to attorneys in the simple procedure by čl. 79.h st. 4), and a random draw cannot apply that bar on its own, so a way to take such persons out of the pool before the draw is part of the 'način izbora' the minister must regulate under čl. 37 st. 3. The Pravilnik does not let the court choose a person: the algorithm still draws at random among the remaining least-loaded persons (čl. 7), the reason must be entered in eSpis and the decision-maker, the number of persons not excluded and the reasons are published (čl. 6 st. 2), in line with the statutory duty to publish 'način njihova izbora' (čl. 32 st. 5), and the appointment can be challenged by appeal (čl. 38 st. 2). An exclusion without a legal ground would be an unlawful use in the individual case, reviewable on appeal, not a defect of the rule; the missing list of grounds is a drafting weakness that can be read in conformity with čl. 31 st. 2. The reviewer's claims of 'no review' and 'no statutory ground' are therefore wrong.",
+  "one_line": "Letting the court skip people on the trustee list before the random draw is how the law's own ban on conflicted trustees gets applied, with reasons published and an appeal available, so the rule is not unlawful in itself."
+ },
+ {
+  "key": "G504-05",
+  "bylaw": "1997/119/1771",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 9 st. 2-4",
+  "bylaw_quote": "Odgovarajućom stručnom spremom za nadzor nad radom stručnih učitelja koji izvode teoretsku nastavu smatra se srednja ili viša stručna sprema samo ako je to najviši stupanj naobrazbe u tom stručnom ili umjetničkom području.",
+  "law_provision": "Zakon o stručno-pedagoškom nadzoru čl. 5 st. 1 al. 1 and st. 3, čl. 4 st. 3 (1997/73/1256)",
+  "law_quote": "odgovarajuću visoku stručnu spremu i pedagoško-psihološku naobrazbu",
+  "reason": "ZSPN čl. 5 st. 1 requires every školski nadzornik to have 'odgovarajuću visoku stručnu spremu', čl. 4 st. 3 lets a non-civil servant supervise only 'ako ispunjava uvjete za školskog nadzornika prema odredbama ovoga Zakona', and the minister's power in čl. 5 st. 3 covers only the appropriate 'vrstom' (field) of education, not its level. Čl. 9 st. 2-3 of the Pravilnik nevertheless accept srednja or viša stručna sprema for supervising stručni učitelji, kindergarten teachers and class teachers, and st. 4 authorises such persons 'bez prijama u državnu službu', which lowers the statutory level; neither the law nor the Pravilnik was ever amended or repealed. Status: the Pravilnik is formally in force and the civil-service job-title uredba still listed 'viši školski nadzornik' and 'školski nadzornik' posts in the education ministry in 2013 (2013/25/412, no later deletion found up to 2023; the 2024 uredba 2024/22/353 is not cached), but since 2006 the Agencija za odgoj i obrazovanje 'obavlja stručno-pedagoški nadzor' under conditions set by its own statute (2006/85/2020 čl. 4-5, 17) and the ministry's units now only have the task 'Sudjeluje u razvoju i praćenju sustava stručno-pedagoškog nadzora' (2024/72/1225), so the provision is probably little used. Medium, not high: it widens who may be authorised rather than imposing a duty, yet supervision findings can ground an inspector's ban on a teacher's work (2011/61/1351 čl. 23).",
+  "one_line": "A 1997 rulebook lets people with only secondary or two-year college education act as school supervisors although the law demands a university degree; it was never repealed, though the Education Agency now does most of this supervision."
+ }
+]
