@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G406-00",
+  "bylaw": "2019/80/1669",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "web_only",
+  "bylaw_provision": "čl. 9 (as replaced by 2023/119/1661 čl. 1); čl. 10; Prilog IV deleted by 2023/119/1661 čl. 2",
+  "bylaw_quote": "Granice područja ekološke mreže i njihov položaj u prostoru čuva Ministarstvo u digitalnom obliku kao sloj geografskog informacijskog sustava (GIS), a prikazuju se i javno su dostupne putem mrežnog portala Informacijskog sustava zaštite prirode (Bioportal) kojeg vodi Ministarstvo.",
+  "law_provision": "Zakon o zaštiti prirode čl. 9 st. 1 t. 30, 31, 33, 35 (as replaced by 2018/15/316 čl. 5) (2018/15/316); read with čl. 54 st. 9 (2018/15/316 čl. 35)",
+  "law_quote": "granice POP-a utvrđene su kao sloj geografskog informacijskog sustava (GIS) koji je dio Informacijskog sustava zaštite prirode",
+  "reason": "The ZZP itself decides that network boundaries are a GIS layer: the definitions of POP, POVS, vPOVS and PPOVS in čl. 9 st. 1 (replaced by 2018/15/316 čl. 5 and still in force; 2019/14/276 only moved the Information System from the Agency to the Ministry) each say that their boundaries are established as a GIS layer forming part of the Informacijski sustav zaštite prirode. Uredba čl. 9, which names that layer on the Ministry's Bioportal as the way boundaries are kept and shown, is therefore the 'način prikaza granica' that čl. 54 st. 9 asks the uredba to set, and the 2019 text already kept the authoritative boundaries and the zonation in that layer (old čl. 9 st. 2, čl. 10); the deleted Prilog IV was only a small-scale publication map. The list of areas with ID, name and target species remains in the NN-published Prilog III. An Ustav čl. 90 objection to boundaries held outside NN would have to target the statutory definitions, not the Uredba.",
+  "one_line": "The Nature Protection Act itself says the ecological-network boundaries are a layer in the Ministry's GIS, so the decree pointing to the online map does not conflict with the law."
+ },
+ {
+  "key": "G406-02",
+  "bylaw": "2020/81/1518",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 st. 1-2",
+  "bylaw_quote": "Za obilježavanje planinarskih putova u zaštićenom području na način propisan stavkom 1. ovoga članka potrebna je suglasnost mjesno nadležne javne ustanove koja upravlja zaštićenim područjem.",
+  "law_provision": "Zakon o zaštiti prirode čl. 202 st. 2 (2013/80/1658; not amended by 2018/15/316, 2019/14/276 or 2019/127/2559)",
+  "law_quote": "Vizualni identitet i knjigu standarda za njegovo korištenje propisuje ministar pravilnikom.",
+  "reason": "The Pravilnik rests only on čl. 202 st. 2 ZZP, which lets the minister prescribe a visual identity and a book of standards for its use; čl. 8 instead subjects the marking of mountain trails in every protected area to the consent of the managing public institution and assigns the marking to HPS and its member associations under HPS's own standards. The ZZP as amended (80/13, 15/18, 14/19, 127/19) gives public institutions no consent power over trail marking: where the legislature wanted one it said so (čl. 139 st. 1 as replaced by 2018/15/316: 'postavljati nove penjačke smjerove bez odobrenja javne ustanove'), dopuštenja for zahvati go to the Ministry or the county upravno tijelo (čl. 144, 145.a), and the cache holds no law on mountaineering giving HPS such a role. The same consent rule appears in park-specific pravilnici o zaštiti i očuvanju under čl. 142 (e.g. NP Plitvička jezera, 2021/80/1488 čl. 45), which is the proper vehicle, but those cover only some parks, while čl. 8 extends the duty to all protected areas, including those whose measures čl. 142 st. 3 leaves to county assemblies. A consent precondition imposed on private associations without a statutory basis is high on the scale.",
+  "one_line": "A ministerial rule on logos and signage requires mountaineering clubs to get the park authority's consent before marking trails in any protected area, a permit the Nature Protection Act never created."
+ },
+ {
+  "key": "G406-03",
+  "bylaw": "2020/81/1518",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 9",
+  "bylaw_quote": "Svaka neovlaštena izrada i/ili korištenje vizualnog identiteta propisanog ovim Pravilnikom smatra se povredom intelektualnog vlasništva sukladno posebnom propisu koji uređuje pitanja autorskih i drugih srodnih prava.",
+  "law_provision": "Zakon o zaštiti prirode čl. 202 st. 2 (2013/80/1658)",
+  "law_quote": "Vizualni identitet i knjigu standarda za njegovo korištenje propisuje ministar pravilnikom.",
+  "reason": "Čl. 202 st. 2 ZZP authorises the minister to prescribe the visual identity and the standards for its use, not to decide which acts of third parties infringe intellectual property; whether the signs are protected and which uses infringe is for the copyright law that čl. 9 itself invokes. That law arguably points the other way: the Knjige standarda are constituent parts of the Pravilnik published on the NN website (čl. 11), and the copyright act excludes official texts and works published to inform the public (2003/167/2399 čl. 8 st. 2 t. 1, in force when the Pravilnik was adopted; today 2021/111/1941 čl. 18 st. 3, under which such texts 'prestaju biti zaštićeni autorskim pravom'), while 'svaka' unauthorised use also ignores the statutory exceptions. The words 'sukladno posebnom propisu' do not cure this, since the provision's only content is the deeming ('smatra se') that the special law does not supply. It creates no sanction of its own, so it is medium, not high.",
+  "one_line": "A logo regulation declares every unauthorised use of the nature-protection logos an intellectual-property infringement, which only the copyright law can decide and which that law may not support."
+ },
+ {
+  "key": "G406-04",
+  "bylaw": "2020/81/1518",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 1 st. 1; čl. 7 st. 1-2",
+  "bylaw_quote": "Javne ustanove za upravljanje nacionalnim parkovima i parkovima prirode mogu izraditi i postaviti nove elemente signalizacije i interpretacije koji nisu propisani Knjigom standarda signalizacije i interpretacije uz dopuštenje Ministarstva.",
+  "law_provision": "Zakon o zaštiti prirode čl. 202 st. 1-2 (2013/80/1658)",
+  "law_quote": "Vizualni identitet i knjigu standarda za njegovo korištenje propisuje ministar pravilnikom.",
+  "reason": "Signs and interpretation boards are the main place where a protected area's visual identity is applied, so a book of standards for their design falls within the 'knjigu standarda za njegovo korištenje' of čl. 202 st. 2. Čl. 7 binds only the public institutions that manage protected areas, not private persons, and st. 1 is expressly soft ('prema vlastitoj procjeni uklapanja u krajobraz i kada to tehničke mogućnosti dopuštaju'). The Ministry permission in st. 2 concerns only national-park and nature-park institutions, which the State founds and the Ministry steers (consent to their management plans and annual programmes, čl. 134 st. 2; the minister appoints their boards and directors, čl. 133 st. 3, čl. 135 st. 1), so a permission to depart from the standard is a supervisory rule within the authorisation and limits no right.",
+  "one_line": "Requiring park authorities to follow a signage design manual and to ask the Ministry before using non-standard signs is part of the visual identity the law lets the minister set, and it binds only public bodies."
+ },
+ {
+  "key": "G406-05",
+  "bylaw": "2021/27/588",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "web_only",
+  "bylaw_provision": "čl. 3 st. 1",
+  "bylaw_quote": "opisani su u »Nacionalnoj klasifikaciji staništa«, koja se objavljuje, i po potrebi ažurira, na mrežnoj stranici Ministarstva",
+  "law_provision": "Zakon o zaštiti prirode čl. 52 st. 5 (as replaced by 2018/15/316 čl. 33) (2018/15/316)",
+  "law_quote": "Popis stanišnih tipova, kartu staništa te ugrožene i rijetke stanišne tipove, uključujući i prioritetne prirodne stanišne tipove propisuje ministar pravilnikom.",
+  "reason": "Čl. 52 st. 5 ZZP requires the pravilnik to prescribe the list of habitat types, the habitat map and the threatened and rare types; the list (NKS codes and names) is in Prilog I and the threatened/rare and EU types are in Prilozi II-III, all published in NN (Prilozi II-III replaced in NN by 2022/101/1494). Čl. 3 st. 1 only states that the listed types are described in the NKS document on the Ministry website; it does not make that document part of the Pravilnik, and a web update cannot add, remove or reclassify a type in the Prilozi. The ZZP attaches no direct duty or sanction to the descriptions: threatened and rare types matter through nature-protection conditions set case by case in administrative acts (e.g. čl. 48 st. 8 as replaced by 2018/15/316). The separate point that čl. 3 st. 2 keeps the habitat map as a Bioportal layer is not developed by the finding, and the map serves to document types (čl. 52 st. 4).",
+  "one_line": "The habitat-types list that the law requires is published in the Official Gazette; the regulation only points to the Ministry's website for descriptive notes, which add no binding obligations."
+ }
+]
