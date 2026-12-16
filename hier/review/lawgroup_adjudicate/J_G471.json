@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G471-00",
+  "bylaw": "2022/84/1281",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/84/1281",
+   "title": "Pravila o promjeni opskrbljivača i agregatora",
+   "id": "2022/84/1281#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16 st. 1 (with čl. 9 st. 6, čl. 14 st. 6)",
+   "bylaw_quote": "Datum početka primjene novoga ugovora o opskrbi ili novog ugovora o agregiranju je prvi dan u kalendarskom mjesecu.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 130 st. 4 and čl. 22 st. 1 (NN 111/21)",
+   "law_quote": "Iznimno od članka 22. stavka 1. ovoga Zakona, nakon 31. prosinca 2025. tehnički postupak promjene opskrbljivača trajat će najduže 24 sata i moći će se provesti tijekom bilo kojeg radnog dana.",
+   "explanation": "The Pravila let a new supply/aggregation contract start only on the 1st of a calendar month, and the operator has to deliver the confirmation and meter data only by the 15th (kućanstvo, čl. 9 st. 6) or 22nd (poduzetništvo, čl. 14 st. 6) of the preceding month. A switch therefore cannot be completed in less than about a month, and in practice takes up to six to seven weeks. Čl. 22 st. 1 of the Zakon caps the procedure at three weeks from the customer's request ('najviše u roku od tri tjedna od dana primitka zahtjeva korisnika mreže'), and čl. 130 st. 4 (in force today, after 31 Dec 2025) requires the technical switch to take at most 24 hours on any working day. The monthly-cycle rule contradicts both, and breach of čl. 22 st. 1 is itself a misdemeanour (čl. 126 t. 11 of the Zakon). I could not check Directive (EU) 2019/944 čl. 12 text locally, but the Zakon's own čl. 130 st. 4 is enough.",
+   "defence": "The Pravila date from 2022, when the 24-hour rule was still in the future, and čl. 28 st. 1 gave market actors 18 months to adapt. A court could say the Agency has not yet re-issued the Pravila. But čl. 22 st. 1 (three weeks) applied from the entry into force of the Pravila, and the monthly cycle never fitted inside it; as of today the 24-hour rule is also in force and the bylaw is not brought into line.",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G471-01",
+  "bylaw": "2022/84/1281",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/84/1281",
+   "title": "Pravila o promjeni opskrbljivača i agregatora",
+   "id": "2022/84/1281#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 al. 4 and 8, čl. 2 st. 4, čl. 21-26 (promjena sudjelovanja u energetskoj zajednici građana)",
+   "bylaw_quote": "Danom zaprimanja urednog zahtjeva za sklapanje novog ugovora o sudjelovanju u energetskoj zajednici građana započinje postupak promjene energetske zajednice građana.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 61 st. 1 (NN 111/21)",
+   "law_quote": "Agencija donosi pravila o promjeni opskrbljivača i agregatora kojima se uređuju uvjeti i postupak promjene opskrbljivača i/ili agregatora u pogledu opskrbe električnom energijom, otkupa električne energije i agregiranja, a koja sadrže:",
+   "explanation": "Čl. 61 st. 1 (and čl. 112 st. 1 t. 1 al. 14 cited in the preamble) authorise rules on switching supplier and aggregator only, with five listed contents (supplier procedure, aggregator procedure, duties of suppliers, aggregators and system operators). Čl. 21-26 of the Pravila create a third procedure, change of participation in an energy community, and impose duties on energy communities and on the operator (data-conformity check, deadlines, contract termination, reporting to the Agency). I searched čl. 26 and the rest of the Zakon for energy communities and found no delegation to the Agency for such a procedure (čl. 26 st. 13 delegates only sharing of energy, by pravilnik). Duties on energy communities and the termination of their membership contracts therefore have no basis in čl. 61.",
+   "defence": "Čl. 26 st. 12 lets energy communities act on markets 'u skladu s pravilima kojima se uređuju pojedina tržišta', and an energy community that aggregates is an aggregator in substance; the Agency could say the procedure is the same data exchange and is within the 'postupak promjene agregatora'. Čl. 112 st. 1 t. 1 al. 14 names only the pravila from čl. 61 st. 1.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G471-02",
+  "bylaw": "2022/84/1281",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/84/1281",
+   "title": "Pravila o promjeni opskrbljivača i agregatora",
+   "id": "2022/84/1281#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "korisnik mreže je dužan sve informacije vezane uz postupak promjene opskrbljivača, agregatora ili energetske zajednice građana zatražiti od novog opskrbljivača",
+   "law_provision": "Zakon o tržištu električne energije, čl. 61 st. 1 (NN 111/21)",
+   "law_quote": "Agencija donosi pravila o promjeni opskrbljivača i agregatora kojima se uređuju uvjeti i postupak promjene opskrbljivača i/ili agregatora u pogledu opskrbe električnom energijom, otkupa električne energije i agregiranja, a koja sadrže:",
+   "explanation": "Čl. 61 st. 1 lists the contents of the Pravila: the procedures and the duties of suppliers, aggregators and system operators. End users (korisnici mreže) are not among the addressees, yet čl. 5 st. 1 puts a duty on them ('dužan') to ask only the new supplier for information on switching. The duty has no sanction, but it is a binding duty on private persons created by a bylaw; Ustav čl. 16 and čl. 5 require such duties to rest on a law. I found nothing in čl. 20-22 or čl. 61 that lets the Agency burden customers.",
+   "defence": "The wording is a statement of purpose ('radi osiguranja razvidnosti i jednakog tretmana') and has no consequence for the customer; it can be read as an instruction for the information flow between the parties, which čl. 61 st. 1 t. 3 authorises.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G471-03",
+  "bylaw": "2022/84/1281",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/84/1281",
+   "title": "Pravila o promjeni opskrbljivača i agregatora",
+   "id": "2022/84/1281#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 18 st. 1-2",
+   "bylaw_quote": "a nije odabrao novog opskrbljivača koji nije u okviru javne usluge opskrbe električnom energijom, po automatizmu prelazi na univerzalnu opskrbu električnom energijom.",
+   "law_provision": "Zakon o tržištu električne energije, čl. 41 st. 6 and čl. 64 st. 1 (NN 111/21)",
+   "law_quote": "Kupac koji ima pravo na opskrbu u okviru univerzalne usluge će u slučaju postupaka iz članka 64. stavka 1. ovoga Zakona po automatizmu prijeći kod opskrbljivača kupaca u okviru univerzalne usluge.",
+   "explanation": "The Zakon moves a customer to universal supply 'po automatizmu' only in the situations of čl. 64 st. 1: the contract ends or the supplier leaves the market, and the customer 'ne može utjecati na nastale okolnosti'. Čl. 18 st. 1-2 of the Pravila apply the automatic transfer to every household whose contract with a market supplier has ended and who has not chosen a new one, including a customer who ended the contract himself, and to every business customer for guaranteed supply. That widens the cases in which a customer is placed under a regulated contract, with a contract deemed concluded (čl. 41 st. 7 / čl. 64 st. 8), beyond the law.",
+   "defence": "Čl. 64 st. 1 says 'kada prestane važiti ugovor o opskrbi' without limiting to particular grounds, and the clause 'ako krajnji kupac ne može utjecati' can be read as covering the customer who has not chosen anyone, since he cannot choose a supplier who does not offer; čl. 61 st. 1 t. 3 lets the Agency set supplier duties in switching.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G471-05",
+  "bylaw": "2021/88/1630",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/88/1630",
+   "title": "Pravilnik o resekuritizaciji, objavi informacija o privatnim sekuritizacijama i mrežnim stranicama te izdavanju odobrenja trećim stranama koje provjeravaju STS usklađenost",
+   "id": "2021/88/1630#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 2",
+   "bylaw_quote": "Hanfa može naložiti reviziju ispodgodišnjih financijskih izvještaja iz članka 7. stavka 2. točke b. ovog pravilnika.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2017/2402, čl. 5 st. 7 (NN 63/20)",
+   "law_quote": "Agencija će podzakonskim propisom za subjekte iz svoje nadležnosti detaljnije propisati sadržaj zahtjeva i dokumentaciju koja se dostavlja uz zahtjev.",
+   "explanation": "Čl. 5 st. 7 empowers Hanfa to prescribe only the content of the request and the documents filed with it. Čl. 8 st. 2 of the Pravilnik gives Hanfa a power to order an audit (revizija) of the applicant's interim financial statements, which creates a duty and a cost for the applicant that is neither a content element of the request nor a document to be filed. The Zakon's investigative powers (čl. 10 st. 1-2: access to documents, 'sve podatke i očitovanja') do not include ordering an audit by an external auditor. I searched čl. 5, 10, 16 and 19 of the Zakon for a power to order audits and found none.",
+   "defence": "Čl. 8 st. 1 and čl. 10 st. 2 allow Hanfa to ask for any additional documentation; the audit is a way to make the interim statements reliable for a request the applicant files voluntarily, so it is part of the documentation required for the derogation, not a sanction.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G471-06",
+  "bylaw": "2021/88/1630",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/88/1630",
+   "title": "Pravilnik o resekuritizaciji, objavi informacija o privatnim sekuritizacijama i mrežnim stranicama te izdavanju odobrenja trećim stranama koje provjeravaju STS usklađenost",
+   "id": "2021/88/1630#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 14 (and čl. 13)",
+   "bylaw_quote": "Subjekt nadzora Hanfe obvezan je imati i pravovremeno ažurirati interni akt o funkcioniranju objave podataka putem mrežne stranice",
+   "law_provision": "Zakon o provedbi Uredbe (EU) 2017/2402, čl. 16 st. 2 and st. 6 (NN 63/20)",
+   "law_quote": "Mrežne stranice iz stavka 1. ovoga članka moraju ispunjavati sljedeće zahtjeve:",
+   "explanation": "Čl. 16 st. 6 lets Hanfa regulate the way of publication, the requirements the websites must meet (the five in čl. 16 st. 2) and the content of exemption requests. Čl. 14 obliges every supervised entity to keep and update an internal act naming responsible persons and the way access rights are determined, and to hand it to Hanfa on request; čl. 13 obliges it to send user instructions to holders, potential investors and Hanfa before starting. These are organisational duties of the entity, not requirements the website must meet, and they are not among the five in čl. 16 st. 2. They are new duties on private entities in a bylaw without a statutory basis (Ustav čl. 16). Nearly the same duties in čl. 15 (a)-(e) repeat the five statutory requirements and are fine.",
+   "defence": "Čl. 16 st. 2 t. 2-4 require 'odgovarajuće standarde upravljanja' and 'sustave, kontrole i postupke'; an internal act naming responsible persons is a normal way to show them, and čl. 10 st. 1-2 lets Hanfa demand any document.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G471-09",
+  "bylaw": "2018/81/1633",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/81/1633",
+   "title": "Pravilnik o službenoj iskaznici upravnog inspektora",
+   "id": "2018/81/1633#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 2 (and čl. 8 st. 5, čl. 9 st. 2, čl. 10 st. 1)",
+   "bylaw_quote": "Upravnom inspektoru privremeno će se oduzeti službena iskaznica u slučaju privremenog premještaja, upućivanja na rad u drugo tijelo, udaljenja iz službe temeljem odredaba posebnog zakona, odnosno ako se protiv njega provodi istraga ili je podignuta optužnica",
+   "law_provision": "Zakon o upravnoj inspekciji, čl. 13 st. 3 (NN 15/18, as amended by 2019/98/1938)",
+   "law_quote": "Obrazac i sadržaj službene iskaznice i upisnika o izdanim službenim iskaznicama propisuje pravilnikom čelnik",
+   "explanation": "Čl. 13 st. 3 authorises the minister to prescribe the form and content of the iskaznica and of the upisnik. Čl. 10 st. 2 goes further: it provides for withdrawal of the card from an inspector because of an investigation or an indictment, a posting or a transfer, which in practice removes him from inspection work. Čl. 10 st. 1 adds a three-day duty to hand the card in, and čl. 8 st. 5 a five-year validity. Grounds for taking away an official's authority belong to the Zakon o državnim službenicima or the Zakon o upravnoj inspekciji; I found none in the Zakon o upravnoj inspekciji (čl. 12-13). Linking the measure to a mere indictment also sits uneasily with Ustav čl. 28 (presumption of innocence) when set by a bylaw.",
+   "defence": "Withdrawing an identity card is a technical corollary of issuing and recording it (čl. 13 st. 2-3); the card proves the 'službeno svojstvo' and ceases to be valid when the person no longer performs inspection duties. Where an inspector is removed from service, ZDS already provides the basis, so the bylaw only draws the consequence for the card.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
