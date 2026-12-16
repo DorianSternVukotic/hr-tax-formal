@@ -1,0 +1,72 @@
+[
+ {
+  "bylaw": "2021/142/2422",
+  "title": "Pravilnik o odnosu državne mreže i drugih meteoroloških i hidroloških mreža",
+  "id": "2021/142/2422#1",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 7. st. 2.",
+  "bylaw_quote": "Službeni podaci druge mreže se mogu davati na zahtjev vanjskim korisnicima, uz suglasnost vlasnika podataka.",
+  "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti, čl. 19. st. 1. (NN 66/19)",
+  "law_quote": "Podaci i informacije o vremenu, klimi, stanju tla i voda te fizičkim karakteristikama površinskog sloja mora, koje posjeduje Državni zavod, javni su te se mora omogućiti njihova dostupnost, sukladno propisima o pravu na pristup informacijama.",
+  "explanation": "Law čl. 19 st. 1 makes data held by the Državni zavod public and available under the access-to-information rules; čl. 13 st. 2 makes properly collected data of other networks official data. The Pravilnik (čl. 3 st. 6, čl. 7 st. 2) makes release of official other-network data stored in the Zavod's archive depend on the owner's consent, an extra condition on access that the law does not provide and that limits the right of access to information (Ustav čl. 38 st. 4, čl. 16). Searched the whole law for 'druge mreže', 'suglasnost vlasnika' and data ownership: no provision gives owners of other networks a veto; čl. 7 st. 6 authorises only 'opseg i dinamiku razmjene podataka'. ",
+  "defence": "The Zakon on access to information (ZPPI) itself lets a body refuse data protected by third-party intellectual property or commercial secrecy, and čl. 7 st. 6 lets the pravilnik regulate the scope of exchange with other systems; consent may be a consensual condition of the other network joining. Also the clause says only 'mogu se davati', so it may not be a binding bar.",
+  "confidence": "argument",
+  "severity": "medium"
+ },
+ {
+  "bylaw": "2021/142/2422",
+  "title": "Pravilnik o odnosu državne mreže i drugih meteoroloških i hidroloških mreža",
+  "id": "2021/142/2422#2",
+  "category": "internal",
+  "bylaw_provision": "čl. 3. st. 2.",
+  "bylaw_quote": "Status službenog podatka iz stavka 2. ovog članka potvrđuje Državni hidrometeorološki zavod",
+  "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti, čl. 13. st. 2. (NN 66/19)",
+  "law_quote": "Službeni podatak je svaki podatak i druge meteorološke i hidrološke mreže koji se prikupi, obradi, pohrani i objavi potpuno u skladu s propisima iz članka 2. ovoga Zakona.",
+  "explanation": "Čl. 3 st. 2 refers to 'stavka 2. ovog članka' within itself; the status of official data is dealt with in st. 1, so the reference should be to stavak 1. Reader resolves it. Note also that čl. 3 st. 1 ties status to 'kriterije propisane Zakonom', while law čl. 13 st. 2 refers to propisi iz čl. 2 only; no substantive conflict found.",
+  "defence": "Obvious drafting slip, meaning is clear.",
+  "confidence": "sigurno",
+  "severity": "low"
+ },
+ {
+  "bylaw": "2021/142/2423",
+  "title": "Pravilnik o arhivu podataka, produkata i informacija",
+  "id": "2021/142/2423#1",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 2.",
+  "bylaw_quote": "Gradivo iz članka 1. stavka 1. ovoga Pravilnika čuva se i pohranjuje u papirnatom i/ili u elektroničkom obliku.",
+  "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti, čl. 14. st. 2. (NN 66/19)",
+  "law_quote": "Državni zavod pohranjuje gradivo u strojno čitljivom obliku, a čuvanje gradiva vodi u elektroničkom obliku.",
+  "explanation": "The law requires the Zavod to store the gradivo in machine-readable form and to keep it in electronic form. The Pravilnik, issued under čl. 14 st. 3 (content and manner of keeping the archive), allows storage in paper form only ('i/ili'), and čl. 7 st. 2 and čl. 11 provide for paper originals and publications kept on paper. Čl. 13 st. 3 likewise allows delivery by inspection of paper records, whereas law čl. 19 st. 3 requires machine-readable publication. The 2022 amendment (NN 114/2022) changed only čl. 24, so čl. 14 st. 2 stands as originally enacted. Searched the law for 'papir', 'strojno čitljiv', 'elektroničkom': no exception for legacy paper records.",
+  "defence": "Paper may be a supplementary form for pre-digital historical records that cannot otherwise be kept; 'i/ili' can be read as allowing paper in addition to electronic, and čl. 14 st. 3 delegates the manner of keeping.",
+  "confidence": "argument",
+  "severity": "medium"
+ },
+ {
+  "bylaw": "2021/142/2423",
+  "title": "Pravilnik o arhivu podataka, produkata i informacija",
+  "id": "2021/142/2423#2",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 8. st. 1.",
+  "bylaw_quote": "Podaci operativnih numeričkih prognostičkih modela i podaci službenih prognoza i upozorenja čuvaju se i dostupni su tri godine.",
+  "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti, čl. 14. st. 1. (NN 66/19)",
+  "law_quote": "Državni zavod obavlja pohranu i čuvanje gradiva, službenih meteoroloških, hidroloških i vezanih zapisa, podataka, produkata i drugih informacija te održava njihov arhiv.",
+  "explanation": "The law sets no retention period for the archive and čl. 19 st. 1 makes the Zavod's data public. The Pravilnik limits the keeping and availability of official forecasts and warnings to three years, while čl. 3 and 4 of the Pravilnik themselves classify them as gradivo of the archive. Doubt: what text would settle it is a retention schedule or an approval under the archives act (Zakon o arhivskom gradivu i arhivima) for discarding such records, which I could not verify.",
+  "defence": "Čl. 14 st. 3 delegates 'sadržaj, način vođenja i održavanja' of the archive, which plausibly includes retention periods; the duty to keep may not mean permanent keeping.",
+  "confidence": "pitanje",
+  "severity": "low"
+ },
+ {
+  "bylaw": "2021/142/2423",
+  "title": "Pravilnik o arhivu podataka, produkata i informacija",
+  "id": "2021/142/2423#3",
+  "category": "internal",
+  "bylaw_provision": "čl. 9. st. 1.",
+  "bylaw_quote": "Pri izradi arhivske kopije podataka iz članka 8. ovog Pravilnika",
+  "law_provision": "Zakon o meteorološkoj i hidrološkoj djelatnosti, čl. 14. st. 3. (NN 66/19)",
+  "law_quote": "Sadržaj, način vođenja i održavanja arhive zapisa, podataka, produkata i informacija iz stavka 1. ovoga članka, kao i načini njihova objavljivanja i korištenja uređuju se pravilnikom koji donosi ravnatelj Državnog zavoda.",
+  "explanation": "Čl. 9 requires written determination of archive copies only for the data of čl. 8, not for the permanent original and official data of čl. 7, which are the core of the archive; and čl. 5 st. 2 refers to a 'posebna odluka' of the glavni ravnatelj, an internal delegation not covered by the law. Minor inconsistency in scope that a reader resolves.",
+  "defence": "Čl. 5 st. 3 already covers backups generally.",
+  "confidence": "pitanje",
+  "severity": "low"
+ }
+]
