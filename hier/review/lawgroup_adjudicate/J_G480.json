@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G480-00",
+  "bylaw": "2014/85/1707",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/85/1707",
+   "title": "Pravilnik o snimanju dokazne ili druge radnje u prethodnom i kaznenom postupku",
+   "id": "2014_85_1707#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 1 and čl. 16 st. 3",
+   "bylaw_quote": "Audio-video snimanje ispitivanja okrivljenika ili svjedoka obavlja se na neizbrisivi medij za pohranu podataka. U prethodnom postupku i tijekom istrage snimanje se istovremeno obavlja u tri istovjetna primjerka.",
+   "law_provision": "Zakon o kaznenom postupku, čl. 297 st. 5 (NN 152/08, unchanged since base)",
+   "law_quote": "Kad se ispitivanje zaštićenog svjedoka snima, o ispitivanju se izrađuju dvije snimke",
+   "explanation": "Pravilnik čl. 4 st. 2, čl. 5 st. 1 and čl. 16 apply one regime to every witness examined in the preliminary proceedings and the investigation: three identical copies, one sealed, one to the DO and one unsealed copy to the accused. ZKP čl. 297 st. 5 fixes two recordings for a protected witness (one sealed with the investigating judge, one to the DO, which then makes a transcript), and čl. 292 st. 1 and 6 (child and victim witnesses) provide only a sealed recording attached to the zapisnik. The Pravilnik has no carve-out, so applied literally it adds a third copy and a hand-over to the accused that the statute does not provide for the most sensitive witness categories. Authorisation in ZKP čl. 87 st. 8 covers technical conditions and manner of recording and protection of the recording, not distribution of copies to parties. Searched: ZKP čl. 87, 273, 275, 289-297, 330 and the amending acts 2013-2026 for any general copy rule for witnesses; none found.",
+   "defence": "The Pravilnik čl. 16 is framed around ordinary witnesses and says the copy goes to the accused only if present or on request when the Zakon allows file access, so it refers back to ZKP; ZKP čl. 297 is lex specialis and prevails, and the number of copies is a 'technical' matter within čl. 87 st. 8.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G480-07",
+  "bylaw": "2018/61/1271",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/61/1271",
+   "title": "Pravilnik o provedbi tehničkih aspekata uspostave i primjene sustava sljedivosti duhanskih proizvoda",
+   "id": "2018_61_1271#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 2.a (NN 110/18, 154/23) and čl. 2.b (NN 154/23)",
+   "bylaw_quote": "Sigurnosna obilježja kojima se označavaju jedinična pakiranja duhanskih proizvoda moraju sadržavati sljedeću kombinaciju elemenata:",
+   "law_provision": "Zakon o ograničavanju uporabe duhanskih i srodnih proizvoda, čl. 16 st. 13 and čl. 17 (NN 45/17)",
+   "law_quote": "propisati tehničke standarde za uspostavljanje i rad sustava za praćenje i pronalazak kako je određeno ovim člankom",
+   "explanation": "The 2023 amendment (NN 154/23) extended the Pravilnik from traceability to security features: čl. 2.a names the Agency as issuer of 'sigurnosnih obilježja' and čl. 2.b obliges all producers and importers to use a fixed combination of five elements (guilloche, UV-insensitive paper, fibres, microprint), a duty with market consequences. The only legal basis cited is čl. 16 st. 13, which authorises technical standards for the tracking-and-tracing system under čl. 16 only. The law's čl. 17 on the sigurnosni element has no authorisation for a pravilnik (the law's transitional provision on deadlines only lists čl. 16 st. 13 a) and b)). I searched the whole law for 'pravilnik' and 'sigurnosn'; no delegation for security features, and the 2025 amendment (NN 98/25) adds none. EU Implementing Decision 2018/576 art. 3 (not re-checked against EUR-Lex) lets Member States determine the elements, but the national instrument still needs a statutory basis.",
+   "defence": "Čl. 17 requires a security element and Directive 2014/40/EU art. 16 with Decision 2018/576 requires the Member State to determine the combination; the elements are 'tehnički standardi' near the traceability rules and fall under the broad wording of čl. 16 st. 13 a).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]

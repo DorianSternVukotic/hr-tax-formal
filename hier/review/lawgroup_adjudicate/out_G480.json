@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G480-00",
+  "bylaw": "2014/85/1707",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 16 st. 3 (with čl. 4 st. 2 and čl. 5 st. 1)",
+  "bylaw_quote": "Jednu nezapečaćenu snimku ispitivanja svjedoka zadržava državni odvjetnik, dok se druga nezapečaćena snimka predaje okrivljeniku ako je prisutan ispitivanju, a u protivnom se čuva u spisu predmeta i predaje okrivljeniku na njegov zahtjev i kada mu Zakon dozvoljava uvid u spis predmeta.",
+  "law_provision": "Zakon o kaznenom postupku čl. 297 st. 5 (2008/152/4149; 'zaštićeni' renamed 'ugroženi svjedok' by 2013/145/3090 čl. 144, quoted words unchanged; no later change found through 2026/13/114), read with čl. 237 st. 3, čl. 295 st. 9 and čl. 87 st. 8 (2008/152/4149)",
+  "law_quote": "o ispitivanju se izrađuju dvije snimke, od kojih će se jedna odmah zapečatiti i predati sucu istrage na čuvanje. Tu snimku potpisuju sudac istrage, ugroženi svjedok pseudonimom i stručna osoba koja je provela snimanje. Druga snimka se predaje državnom odvjetniku.",
+  "reason": "The Pravilnik is still in force: NN has no amendment or repeal of it through 2026. For every witness examined in the prethodni postupak and the investigation, it requires three identical recordings (čl. 4 st. 2, čl. 5 st. 1). Under čl. 16 st. 3, one unsealed copy goes to the DO and one to the accused, immediately if he is present. There is no exception for the endangered witness ('ugroženi svjedok'). That witness is examined by the sudac istrage at the dokazno ročište (ZKP čl. 237 st. 3, 295 st. 9), which is within the Pravilnik's scope. There ZKP čl. 297 st. 5 fixes two recordings: one sealed for the judge, one for the DO, who files a transcript. So the defence gets no copy of the recording. The delegation in ZKP čl. 87 st. 8 covers only technical conditions, manner of recording and protection from erasure. It cannot authorise a different number of copies or handing one to the accused. The reviewer's other strand is rejected. ZKP čl. 292 (child and victim witnesses) only requires that the recording be sealed and attached to the zapisnik. Čl. 16 st. 1 of the Pravilnik does exactly that, and the law sets no limit on extra copies. Medium: this is a real conflict about who receives the recording of a protected witness, but the Pravilnik imposes no duty, fee or sanction on individuals.",
+  "one_line": "The ministry's recording rules give the accused his own copy of every witness recording, including endangered witnesses, but the Criminal Procedure Act allows only two copies (judge and prosecutor) for those witnesses."
+ },
+ {
+  "key": "G480-07",
+  "bylaw": "2018/61/1271",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 2.b and čl. 2.a st. 1-2 (as amended by 2023/154/2316), with čl. 1 st. 1 and 3",
+  "bylaw_quote": "Sigurnosna obilježja kojima se označavaju jedinična pakiranja duhanskih proizvoda moraju sadržavati sljedeću kombinaciju elemenata:",
+  "law_provision": "Zakon o ograničavanju uporabe duhanskih i srodnih proizvoda čl. 16 st. 13 t. a) and čl. 17 (2017/45/1047; not amended by 2018/114/2200 or 2025/98/1359)",
+  "law_quote": "propisati tehničke standarde za uspostavljanje i rad sustava za praćenje i pronalazak kako je određeno ovim člankom",
+  "reason": "The Pravilnik is in force as amended by 2018/110/2129 and 2023/154/2316; no repeal was found. The 2023 amendment cites only law čl. 16 st. 13. Under that basis it makes the Agencija the competent issuer of security features, allowing another issuer only in airport and port duty-free shops (čl. 2.a st. 1-2). It also requires every unit packet's security feature to contain a fixed five-element combination (čl. 2.b). Čl. 16 st. 13 a) and b) delegate only technical standards for the tracking-and-tracing system 'kako je određeno ovim člankom' and the interoperability of unique identifiers. Čl. 44 st. 3 also ties this pravilnik to the traceability standards. The security feature is a separate article, čl. 17, and it has no delegation. Neither the 2018 nor the 2025 amendment adds one. ZSDU čl. 38 st. 1 (2019/66/1290) lets a minister issue a pravilnik only with express statutory authorisation. Zakon o trošarinama čl. 90 st. 12 (2018/106/2058) refers the security element to 'posebnim propisima', and its st. 13 covers only excise-stamp marking; the Pravilnik does not rely on it. Implementing Decision 2018/576 is not cached and was not checked. Even if it obliges the state to choose the combination, the state still needs a statutory basis to do so. High: the Pravilnik imposes a technical duty on all producers and importers and an exclusive issuer, without legal basis.",
+  "one_line": "The finance ministry's rulebook tells every tobacco producer and importer which five anti-counterfeit elements their packs must carry and that a single state-owned company issues them, but the tobacco law only lets the minister regulate the tracking system, not these security features."
+ }
+]
