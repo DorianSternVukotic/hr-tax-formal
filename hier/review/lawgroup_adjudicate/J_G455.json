@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G455-03",
+  "bylaw": "2017/76/1897",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/76/1897",
+   "title": "Naputak o načinu rada Agencije za pravni promet i posredovanje nekretninama u provedbi Zakona o subvencioniranju stambenih kredita",
+   "id": "2017/76/1897#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 1.",
+   "bylaw_quote": "APN u ime Republike Hrvatske prihvaća ponude svih kreditnih institucija za sklapanje ugovora o odobravanju subvencioniranih kredita",
+   "law_provision": "Zakon o subvencioniranju stambenih kredita, čl. 10. st. 1.-2. (NN 65/17)",
+   "law_quote": "pod najpovoljnijim uvjetima i odabrana je u skladu s ovim Zakonom",
+   "explanation": "Zakon čl. 10. st. 1. allows subsidised loans only from an institution that offers the loan 'pod najpovoljnijim uvjetima' and is 'odabrana', and st. 2. says APN 'odabire' institutions after public collection of offers. The Naputak čl. 3. st. 1. removes any selection: APN must accept the offers of all institutions (it adds only that terms may be as in the Zakon or more favourable for the borrower or the State). So the 'best terms' comparison and the choice that the Zakon assigns to APN never happens. I searched the whole Zakon for criteria of selection and found none (čl. 10 is the only provision), so the Naputak neither fills a gap in 'način rada' nor follows the law; it changes who qualifies as a lender. Today largely spent (the 2017 round of contracts), but the law's call window ran to 31 Dec 2023 (čl. 1. st. 2.) and the Naputak stays formally in force.",
+   "defence": "Čl. 5 authorises a Naputak on 'način rada APN-a'; the law sets no ranking criteria, and accepting every institution meeting the statutory terms (čl. 3 st. 1 'ili povoljnijim') arguably is the most favourable outcome for citizens; 'odabrana u skladu s ovim Zakonom' can mean 'selected by the call'. The 2017 acceptance round is spent.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G455-06",
+  "bylaw": "2026/115/1375",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/115/1375",
+   "title": "Pravilnik o sadržaju i obrascu primaljske liste",
+   "id": "2026/115/1375#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5.",
+   "bylaw_quote": "Hrvatska komora primalja obvezna je u roku od 30 dana od dana stupanja na snagu ovoga Pravilnika izraditi i objaviti na mrežnim stranicama upute za primjenu Primaljske liste",
+   "law_provision": "Zakon o primaljstvu, čl. 17. st. 3. (NN 120/08)",
+   "law_quote": "Sadržaj i obrazac primaljske liste na prijedlog Hrvatske komore primalja propisuje ministar nadležan za zdravstvo.",
+   "explanation": "Čl. 17. st. 3. authorises the minister to prescribe only the 'sadržaj i obrazac' of the primaljska lista. Čl. 5. creates a new duty with a 30-day deadline for the Komora (a body with javne ovlasti) to draft and publish instructions for applying the form on its website. I searched the whole Zakon (čl. 17, 26, 27 on the Komora's public powers and tasks): the Komora's tasks include only proposing the content of the lista (čl. 27. t. 7.) and nothing on issuing application instructions to be published for the form. The instructions are used by health institutions that must align their documentation (čl. 6.), so binding content may sit in a web-published document, which raises Ustav čl. 90 st. 1-2 issues; the Pravilnik does not say whether they bind.",
+   "defence": "Čl. 27. t. 21. lets the Komora do 'druge poslove' and it proposed the lista; 'upute za primjenu' are implementation help, not binding norms, and čl. 27. t. 3 lets it adopt protocols; Prilog 1 already contains Opće upute.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
