@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G365-00",
+  "bylaw": "2019/1/6",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/1/6",
+   "title": "Pravilnik o obavještavanju Ureda za sprječavanje pranja novca o sumnjivim transakcijama, sredstvima i osobama",
+   "id": "2019/1/6#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "dužan je dostaviti podatke na način i u skladu s Tehničkom uputom za korištenje aplikativnoga sustava Ureda",
+   "law_provision": "Zakon o sprječavanju pranja novca i financiranja terorizma (NN 108/17; 39/19; 151/22), čl. 59 st. 3 (2017/108/2488); Ustav čl. 90 st. 2",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "Čl. 5 st. 1 makes binding on every obveznik who files electronically a 'Tehnička uputa' for the Ured's application system. The Pravilnik is NN-published, but nothing in the cached act shows the Uputa is published in NN or in another way set by law. Čl. 59 st. 3 authorises the minister to prescribe 'način i opseg' by pravilnik, and Ustav čl. 90 st. 2 requires publication of rules of public bodies before they take effect; a binding duty defined in a separate unpublished instrument of the Ured (a part of the Ministry) is a delegation of rule-making to a document outside the pravilnik. Čl. 4 st. 1 makes electronic filing mandatory for banks, HBOR, HP and CCPs, so compliance depends on the Uputa.",
+   "defence": "Technical formatting detail (file formats, ports) is operational and may be set by the system owner; Obrazac and Uputa za popunjavanje are NN-published as integral parts.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G365-04",
+  "bylaw": "2019/1/8",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/1/8",
+   "title": "Pravilnik o načinu dostavljanja dodatnih podataka koje su obveznici dužni dostaviti na zahtjev Ureda za sprječavanje pranja novca",
+   "id": "2019/1/8#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1",
+   "bylaw_quote": "koje obveznici iz članka 9. stavka 2. točke 1. Zakona (dalje u tekstu: Obveznik) dostavljaju Uredu",
+   "law_provision": "Zakon o sprječavanju pranja novca i financiranja terorizma (NN 108/17; 39/19; 151/22), čl. 113 st. 1 i 7 (2017/108/2488)",
+   "law_quote": "svim obveznicima iz članka 9. ovoga Zakona naložiti dostavljanje svih dodatnih podataka, informacija i dokumentacije potrebne za sprječavanje i otkrivanje pranja novca i financiranja terorizma",
+   "explanation": "Čl. 113 st. 1 lets the Ured demand additional data from all obveznici under čl. 9 (credit and financial institutions, notaries, lawyers, gaming, crypto, etc.) and čl. 113 st. 7 obliges the minister to prescribe the manner of delivery by pravilnik. The bylaw prescribes it only for obveznici of čl. 9 st. 2 t. 1 (credit institutions). I searched the NN index for another pravilnik on čl. 113 st. 7 and found none, so for the other obveznici there is no prescribed manner (the electronic-only Obrazac, čl. 2 st. 3, applies only to banks). Whether the Ured then has to rely on čl. 113 st. 5 deadlines alone is unclear.",
+   "defence": "Čl. 113 st. 7 says 'način dostave' and the Ured may fix the manner individually in each request; non-banks may be small and use paper through the general ZUP rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G365-06",
+  "bylaw": "2019/1/10",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/1/10",
+   "title": "Pravilnik o načinu i rokovima dostavljanja podataka Uredu za sprječavanje pranja novca o kaznenom djelu pranja novca, povezanim predikatnim kaznenim djelima ili kaznenom djelu financiranja terorizma",
+   "id": "2019/1/10#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 1 i čl. 3 st. 1",
+   "bylaw_quote": "Nadležna tijela dužna su podatke o osobama protiv kojih su podnijeli kaznenu ili drugu prijavu za kaznena djela pranje novca ili financiranja terorizma, dostaviti Uredu na Obrascu",
+   "law_provision": "Zakon o sprječavanju pranja novca i financiranja terorizma (NN 108/17; 39/19; 151/22), čl. 148 st. 3 (2017/108/2488)",
+   "law_quote": "dužni su dvaput godišnje Uredu dostaviti podatke o: 1. pokretanju istrage 2. potvrđivanju optužnice 3. nepravomoćnim i pravomoćnim presudama",
+   "explanation": "Čl. 1 defines the data as persons against whom an investigation was opened, an indictment raised or a court decision made, to be delivered by state attorneys and courts (the bodies of čl. 148 st. 3). The operative čl. 3 st. 1 instead says the 'nadležna tijela' deliver data on persons against whom they 'podnijeli kaznenu ili drugu prijavu', which is the subject of čl. 148 st. 2 and of the sister Pravilnik NN 1/11; state attorneys and courts do not file criminal complaints. The Obrazac (UZSPN-O-148-3) for the actual data is not tied to the matter in čl. 148 st. 3 (istraga, optužnica, presude, međunarodna suradnja, oduzimanje imovinske koristi); items 4 and 5 of st. 3 are not covered by either article. It looks like text copied from the 1/11 Pravilnik.",
+   "defence": "The Obrazac, which is an integral part, probably carries the right fields, and čl. 1 sets the scope; čl. 3 is a drafting slip.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G365-08",
+  "bylaw": "2019/1/12",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/1/12",
+   "title": "Pravilnik o načinu i rokovima dostavljanja podataka Uredu za sprječavanje pranja novca o prekršajnim postupcima",
+   "id": "2019/1/12#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 (cjelina Pravilnika)",
+   "bylaw_quote": "dostavljanja podataka o predmetima u kojima je dovršen prekršajni postupak zbog prekršaja propisanih Zakonom, a koje podatke je Financijski inspektorat dužan dostavljati Uredu",
+   "law_provision": "Zakon o sprječavanju pranja novca i financiranja terorizma (NN 108/17; 39/19; 151/22), čl. 148 st. 4, 8 i 9 (2017/108/2488)",
+   "law_quote": "Ministar financija pravilnikom propisuje način i rokove dostavljanja relevantnih statističkih podataka Uredu propisanih ovim člankom te način objavljivanja objedinjenih statističkih podataka.",
+   "explanation": "Čl. 148 st. 9 obliges the minister to prescribe by pravilnik the manner and deadlines for all statistical data 'propisanih ovim člankom' and the manner of publishing the consolidated statistics (st. 8). The five 2019 pravilnici in this series cover st. 2, 3 and 6 only. Nothing in the NN index (searched titles for optužni prijedlozi, statistički podaci, objavljivanje) prescribes the manner and deadline for the data of st. 4 (HNB, Hanfa, Financijski inspektorat and Porezna uprava on optužni prijedlozi), for st. 5 requests, or the manner of publishing consolidated statistics (st. 8-9). Entered here since this bylaw and čl. 148 st. 4 and 6 are the nearest pair; for st. 4 this bylaw regulates only the Financijski inspektorat in respect of completed proceedings.",
+   "defence": "Neither duty needs a bylaw to operate (st. 4-5 set the data directly), and a pravilnik may exist that the title search misses.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G365-09",
+  "bylaw": "2023/76/1232",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/76/1232",
+   "title": "Pravilnik o nadzornim izvještajima i informacijama o pitanjima bitnim za obavljanje nadzora ili za praćenje usklađenosti obveznika u smislu Zakona o sprječavanju pranja novca i financiranja terorizma",
+   "id": "2023/76/1232#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 10; čl. 6 st. 7 i 8",
+   "bylaw_quote": "Mjesečni izvještaj o aktivnostima iz članka 4. stavka 7. ovoga Pravilnika, obveznici iz članka 9. stavka 2. točke 19. ZSPNFT-a dužni su dostaviti Hanfi u roku od pet radnih dana od proteka mjeseca",
+   "law_provision": "Zakon o sprječavanju pranja novca i financiranja terorizma (NN 108/17; 39/19; 151/22), čl. 67 st. 6 (2022/151/2335)",
+   "law_quote": "dužni su na zahtjev Hrvatske narodne banke odnosno Hrvatske agencije za nadzor financijskih usluga dostaviti izvješća i informacije o svim pitanjima i okolnostima bitnim za obavljanje nadzora",
+   "explanation": "Čl. 67 st. 6 obliges obveznici to deliver reports and information 'na zahtjev' of Hanfa on matters relevant to supervision, and st. 7 lets the Upravno vijeće regulate their content, manner and deadlines. Čl. 4 st. 10 and čl. 6 st. 7-8 impose on every PUVI (čl. 9 st. 2 t. 19) standing, request-free duties: a monthly activity report within 5 working days, and the annual (audited) financial statements within 4 or 6 months. Where the legislature wanted fixed-date reports it said so (čl. 67 st. 2: plan and report by 31 March), so the on-request wording does not support new periodic duties. This imposes a duty and the associated misdemeanour exposure without a clear legal basis. I searched the whole čl. 67 and čl. 82 st. 5 (Hanfa's supervisory powers, which refer to capital-market and ZHANFA rules) but found no basis for periodic reports from PUVI.",
+   "defence": "Čl. 67 st. 7 lets the Upravno vijeće set 'način i rokove izvještavanja'; a standing request is a legitimate way to exercise it and čl. 82 st. 5 applies the capital-market supervisory powers to PUVI.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G365-10",
+  "bylaw": "2023/76/1232",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/76/1232",
+   "title": "Pravilnik o nadzornim izvještajima i informacijama o pitanjima bitnim za obavljanje nadzora ili za praćenje usklađenosti obveznika u smislu Zakona o sprječavanju pranja novca i financiranja terorizma",
+   "id": "2023/76/1232#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 1 i čl. 6 st. 4",
+   "bylaw_quote": "Izvještaj iz stavka 1. ovog članka obveznici iz članka 9. stavka 2. točke 6., 7., 8., 9., 12., 13. i 19. ZSPNFT-a dužni su dostaviti Hanfi najkasnije do 31. ožujka tekuće godine.",
+   "law_provision": "Zakon o sprječavanju pranja novca i financiranja terorizma (NN 108/17; 39/19; 151/22), čl. 67 st. 6 i 7 (2022/151/2335)",
+   "law_quote": "Upravno vijeće Hrvatske agencije za nadzor financijskih usluga pravilnik kojima će detaljnije urediti sadržaj izvješća iz stavka 6. ovoga članka te način i rokove izvještavanja.",
+   "explanation": "The annual Upitnik za procjenu rizika (Prilog 1, with signed statements of compliance and accuracy) is due every year by 31 March without any request, while čl. 67 st. 6 provides for reports 'na zahtjev'. The bylaw even distinguishes on-request filing for t. 10 and 11 (čl. 4 st. 3), showing the other obveznici file without a request. Same defect as the PUVI monthly report but the annual risk questionnaire is closer to the 'sadržaj izvješća' that st. 7 lets Hanfa regulate, so medium.",
+   "defence": "Čl. 67 st. 7 expressly lets the Upravno vijeće regulate 'način i rokove izvještavanja', which implies regular reporting; the bylaw is in effect a general request.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G365-11",
+  "bylaw": "2023/76/1232",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/76/1232",
+   "title": "Pravilnik o nadzornim izvještajima i informacijama o pitanjima bitnim za obavljanje nadzora ili za praćenje usklađenosti obveznika u smislu Zakona o sprječavanju pranja novca i financiranja terorizma",
+   "id": "2023/76/1232#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 7 i 8",
+   "bylaw_quote": "Obveznik je dužan čuvati dokaz o ispunjenju ove obveze, kao i izvornik potpisane i datirane izjave o usklađenosti i pratećeg upitnika, najmanje za razdoblje od 10 godina",
+   "law_provision": "Zakon o sprječavanju pranja novca i financiranja terorizma (NN 108/17; 39/19; 151/22), čl. 67 st. 7 (2022/151/2335)",
+   "law_quote": "Upravno vijeće Hrvatske agencije za nadzor financijskih usluga pravilnik kojima će detaljnije urediti sadržaj izvješća iz stavka 6. ovoga članka te način i rokove izvještavanja.",
+   "explanation": "Čl. 67 st. 7 allows the pravilnik to regulate the content of the reports and the manner and deadlines of reporting to Hanfa. Čl. 4 st. 8 adds internal governance and record-keeping duties of the obveznik: the questionnaires and the compliance statement must be sent to the uprava and nadzorni odbor before filing, and proof plus originals kept for at least 10 years; čl. 4 st. 7 requires signature by a board member and the ovlaštena osoba. These are new duties, and a 10-year retention period, not in the law's reporting provisions. I searched čl. 67 and the retention rules in the law and found no 10-year retention for such documents.",
+   "defence": "Internal sign-off and retention are ancillary to the 'način izvještavanja' and the law elsewhere uses 10-year retention for AML records, and čl. 67 st. 1 t. 11 / st. 4 already make the board responsible.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
