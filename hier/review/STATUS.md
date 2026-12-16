@@ -834,3 +834,35 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   after U-I-3941/2015 and NN 156/23, Pomorski zakonik čl. 180); the adjudicators rebuilt the articles from the NN
   acts. G370 (izvanparnični postupak, round 41) had nothing to adjudicate.
 - Not checked: Directive 89/656, CJEU C-55/18, ILO conventions, Reg. 1224/2009, Reg. 909/2014, Directive 2012/34/EU.
+
+## Rounds 41 and 42 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated together (round 42 closed before the round-41 integrate started): G368-G391 (24 batches). Round 41:
+  željeznice, proračun, izvanparnični postupak, zaštita od požara, predškolski odgoj, sport, zarazne bolesti,
+  sjemenski materijal, radiološka i nuklearna sigurnost, Vlada, civilna zaštita, visoko obrazovanje. Round 42:
+  sigurnosno-obavještajni sustav, odvjetništvo, mjeriteljstvo, osiguranje, tržište kapitala, vatrogastvo,
+  poljoprivreda (hrana), sustav državne uprave, socijalna skrb, morsko ribarstvo, obrana, zračni promet. Round 43
+  (G392-G404) is in adjudication.
+- Results: 155 rows adjudicated: 82 confirmed (37 high, 36 medium, 5 low, and 4 status rows: 2 lapsed, 1 repealed,
+  1 still in force with its only legal basis deleted), 69 rejected, 4 unsure (G380-08: whether the Vlada gave the
+  ZSOS čl. 16 st. 2 consent; G381-04: Services Directive not cached; G386-00: whether the ZSDU čl. 38 st. 3
+  consent was given; G386-01: EU egg marketing rules not cached). G370 had nothing to adjudicate.
+- Report: law-group final 1798 (919 high / 803 medium / 76 low); 1086 of 1978 new bylaws in force have a confirmed
+  defect (647 a high one).
+- Strongest: municipalities sending vaccination providers the names, birth dates and addresses of everyone under 18
+  and over 60, and compulsory measures beyond the closed list of the infectious-diseases law (G374); the ZSIS card
+  claiming access to the premises of private persons (G380-09); Bar fees on foreign firms and extract requests that
+  are not members (G381-03); Hanfa extending issuers' and board members' liability to every duty of its rulebook
+  (G384-13) and a CCP rulebook whose only basis NN 123/26 deleted (G384-04); insurers made to publish the
+  independent actuary's opinion (G383-04); firefighters' blood group in the national database (G385-00); a 0.3 NM
+  zone around purse-seiners binding all vessels (G389-05); procedure design given to aerodrome operators at
+  controlled aerodromes (G391-09); EU-certified nuclear experts needing B2 Croatian before recognition (G376-10).
+  Officials paying for lost cards and uniforms regardless of fault, against ZDS čl. 129, recurs (G369-00, G371-13,
+  G380-01/04/10, G387-03).
+- Cost: 10.45M subagent tokens for the adjudicated batches (G368-G391) plus 0.10M for G370.
+- Notes: stale consolidations rebuilt from the NN acts by the adjudicators: Zakon o obrani (U-I abolition of čl. 23
+  of the 2015 amendment, 2017/110/2605, so čl. 91 st. 4 not st. 5), ZTK čl. 295, 2020/106/2001, ZSPC čl. 266. One
+  adjudicator (G376) made a small string fix with an inline heredoc instead of a script file; the output was
+  re-verified.
+- Not checked: Reg. 883/2013, Reg. 1308/2013 and 2023/2465, Directive 2006/123, Directive 2013/59/Euratom, EU
+  aviation regulations (139/2014, 2017/373, 2018/1139), EMIR art. 17; not cached: 2007/130/3730, 2012/61/1494,
+  2021/80/1495.
