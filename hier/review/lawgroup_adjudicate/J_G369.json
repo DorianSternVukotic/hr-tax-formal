@@ -1,0 +1,242 @@
+[
+ {
+  "key": "G369-00",
+  "bylaw": "2022/121/1867",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/121/1867",
+   "title": "Pravilnik o službenoj iskaznici inspektora financijskog i proračunskog nadzora",
+   "id": "2022/121/1867#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 3",
+   "bylaw_quote": "Troškove oglašavanja u »Narodnim novinama« i troškove izdavanja nove iskaznice snosi inspektor koji je iskaznicu izgubio ili na drugi način ostao bez nje.",
+   "law_provision": "Zakon o proračunu, čl. 153 st. 3 (NN 144/21; 2021/144/2457); isto čl. 40 st. 4 Zakona o financijskom poslovanju i računovodstvu neprofitnih organizacija (2014/121/2300)",
+   "law_quote": "Ministar financija pravilnikom propisuje izgled službene iskaznice inspektora proračunskog nadzora, vođenje očevidnika o službenim iskaznicama te način njihova izdavanja, uporabe i zamjene.",
+   "explanation": "Both authorisations cover the form of the card, the register and the 'način izdavanja, uporabe i zamjene'. Neither says who bears costs. Čl. 6 st. 3 puts the cost of the publication in NN and of a new card on the civil servant personally, a financial duty on an individual that no law sets. I searched ZoP (all articles on 'iskaznic'), ZFPRNPO and ZFPPN: no cost-allocation rule. Ustav čl. 16/ čl. 90 st. 4: duties of individuals need a legal basis.",
+   "defence": "A rule on 'zamjena' (replacement) of a lost card can reasonably say who pays; the loss is attributable to the inspector, and the amount is small. The employer-employee relation is also governed by the civil service rules (not in my inputs), which may already allow recovery.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-04",
+  "bylaw": "2023/59/1003",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/59/1003",
+   "title": "Naputak o okvirnom sadržaju, minimalnom skupu podataka te načinu javne objave informacija o trošenju sredstava ...",
+   "id": "2023/59/1003#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 i čl. 4 st. 1-3",
+   "bylaw_quote": "Ukupan iznos zbirne isplate po vrsti primanja u razdoblju izvještavanja u službenoj valuti Republike Hrvatske",
+   "law_provision": "Zakon o proračunu, čl. 144 st. 11 (2021/144/2457)",
+   "law_quote": "objavu isplata iz proračuna, odnosno financijskog plana tijekom proračunske godine, objavu podataka o isplatitelju i vrsti rashoda, odnosno izdatka te objavu podataka o primatelju sredstava, uključujući i njegov osobni identifikacijski broj",
+   "explanation": "Čl. 144 st. 11 sets the minimum content of publication: payments, payer, type of expense and data on the recipient, including OIB and the name of the legal person or the name and surname of the natural person; the only exceptions are classified data and data whose publication is contrary to special regulations. The Naputak (st. 12 only gives 'okvirni sadržaj, minimalni skup podataka') lets Category 2 (all other natural persons) be published only as an aggregate per type of income without name or OIB (čl. 4 st. 1: 'NE' for name, OIB, seat), and exempts from OIB publication sole traders, OPG and natural persons receiving grants or supplying goods (čl. 4 st. 3-4). That narrows a statutory minimum by a bylaw, and replaces payment-by-payment publication by an aggregate per recipient. Searched ZoP čl. 144 and the whole law for another exception rule; none found.",
+   "defence": "The law itself excludes information 'čija bi objava bila protivna posebnim propisima', and the GDPR (data minimisation) may require restraint for private individuals; st. 12 delegates 'minimalni skup podataka' to the minister, who thereby balances privacy.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-05",
+  "bylaw": "2023/59/1003",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/59/1003",
+   "title": "Naputak o okvirnom sadržaju, minimalnom skupu podataka te načinu javne objave informacija o trošenju sredstava ...",
+   "id": "2023/59/1003#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 st. 3",
+   "bylaw_quote": "Objavljene informacije o trošenju sredstava temeljem ovoga Naputka moraju biti raspoložive najmanje u razdoblju od 10 godina od dana objave.",
+   "law_provision": "Zakon o proračunu, čl. 144 st. 13 (2021/144/2457)",
+   "law_quote": "Naputkom iz stavka 12. ovoga članka utvrdit će se i učestalost objave informacija iz stavaka 10. i 11. ovoga članka, kao i način njihovog masovnog preuzimanja.",
+   "explanation": "The law authorises the Naputak to set content, minimum data set, manner of publication, frequency and the way of mass download. A 10-year minimum availability period on every website of every municipality, county, budget user and extra-budgetary user is a new duty, and it fixes a retention period for personal data (names and OIB of recipients) that the law does not set; Ustav čl. 37 requires conditions of personal data processing to be set by law. Searched ZoP čl. 144 and the law for 'rok'/'razdoblje' of availability: nothing.",
+   "defence": "'Način javne objave' (čl. 144 st. 12) arguably includes for how long information stays available; the Zakon o pravu na pristup informacijama may regulate re-use and archiving.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-06",
+  "bylaw": "2023/59/1003",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/59/1003",
+   "title": "Naputak o okvirnom sadržaju, minimalnom skupu podataka te načinu javne objave informacija o trošenju sredstava ...",
+   "id": "2023/59/1003#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 3-5",
+   "bylaw_quote": "U slučaju iz stavaka 3. i 4. ovoga članka smatra se da je proračunski i izvanproračunski korisnik ispunio obvezu objave informacija o trošenju sredstava.",
+   "law_provision": "Zakon o proračunu, čl. 144 st. 10 (2021/144/2457)",
+   "law_quote": "Jedinice lokalne i područne (regionalne) samouprave, proračunski i izvanproračunski korisnici dužni su javno objavljivati informacije o trošenju sredstava na svojim mrežnim stranicama",
+   "explanation": "The law places the duty to publish on each unit, budget user and extra-budgetary user 'na svojim mrežnim stranicama'. Čl. 6 st. 3-5 of the Naputak deems the duty fulfilled when the local unit, the parent state body or the Ministry of Finance publishes the user's data on its own site. That is a rule that discharges a statutory duty by a bylaw, and st. 2 likewise moves the place of publication for users without a site, which čl. 144 st. 10 does not provide for (čl. 144 st. 4 names the parent body's site only for financial plans).",
+   "defence": "Čl. 144 st. 12 allows the minister to set the 'način javne objave'; the information reaches the public either way, and the Ministry's single-account publication is a practical means of fulfilling the purpose.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-08",
+  "bylaw": "2024/10/189",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/10/189",
+   "title": "Uredba o uvjetima, načinu i postupku raspolaganja tražbinama Republike Hrvatske s naslova duga po kreditima i protestiranim državnim jamstvima u predstečajnim i stečajnim postupcima",
+   "id": "2024/10/189#1",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 4 st. 2 (i čl. 1)",
+   "bylaw_quote": "Na postupanja Savjetodavnog vijeća Ministarstva financija iz stavka 1. ovoga članka na odgovarajući način primjenjuju se odredbe Uredbe o uvjetima, načinu i postupku raspolaganja tražbinama s naslova poreznog duga u predstečajnom i stečajnom postupku.",
+   "law_provision": "Zakon o proračunu, čl. 96 st. 5 (2021/144/2457)",
+   "law_quote": "Vlada uredbom propisuje uvjete, način i postupak raspolaganja tražbinama Republike Hrvatske s naslova duga po kreditima i protestiranim državnim jamstvima u predstečajnim i stečajnim postupcima.",
+   "explanation": "The law requires the Vlada to set the conditions, manner and procedure by uredba. The Uredba (6 articles) contains only the definition of the debt, the scope and the competent decision-maker (the minister on the proposal of the Savjetodavno vijeće); conditions, criteria, membership and procedure are left to a 'corresponding' application of the 2015 Uredba on tax debt (2015/122/2312, as amended 2016/47/1212), which was made under tax rules and speaks of the tax body, a 10,000,000 kuna threshold, the head of the tax body and the Savjetodavno vijeće poreznog tijela. Which provisions apply 'na odgovarajući način' is left to the addressee. Not checked: whether another act of the Vlada settles this.",
+   "defence": "A reference technique is common in uredbe, and the tax-debt Uredba is a fully developed procedure that the Ministry has applied for years; 'uvjeti' may be the conditions in that Uredba.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-09",
+  "bylaw": "2023/158/2505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/158/2505",
+   "title": "Uredba o načinu ocjene i postupku odobravanja investicijskih projekata",
+   "id": "2023/158/2505#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16",
+   "bylaw_quote": "Odredbe ove Uredbe ne primjenjuju se na investicijske projekte čija je provedba u tijeku i na investicijske projekte financirane iz EU izvora, osim u dijelu praćenja provedbe propisanih člankom 15. ove Uredbe.",
+   "law_provision": "Zakon o proračunu, čl. 47 st. 1 (2021/144/2457)",
+   "law_quote": "Proračunski korisnici i jedinice lokalne i područne (regionalne) samouprave mogu preuzeti obveze po investicijskim projektima nakon provedenog stručnog vrednovanja i ocijenjenoj opravdanosti i učinkovitosti investicijskog projekta.",
+   "explanation": "Čl. 47 st. 1 makes valuation and assessment of justification a condition for taking on any obligation under an investment project, sanctioned as a misdemeanour (čl. 156 t. 26). Čl. 47 st. 3 authorises the Vlada to set the method of assessment and the procedure of approval, not to exempt whole classes of projects. The Uredba takes out of the assessment regime all EU-funded projects and all projects 'in progress' (undefined). Searched ZoP for another exemption of EU-financed projects (čl. 47-48, 156 t. 26): none; čl. 48 st. 6 exempts only certain contracts from čl. 48.",
+   "defence": "EU-funded projects go through the assessment of the managing authorities under EU rules, and a transitional exclusion of running projects is a normal intertemporal rule; the law gives the Vlada the power to set the 'način ocjene'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-10",
+  "bylaw": "2023/158/2505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/158/2505",
+   "title": "Uredba o načinu ocjene i postupku odobravanja investicijskih projekata",
+   "id": "2023/158/2505#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4",
+   "bylaw_quote": "Mikro investicijski projekti – projekti za koje su ukupni investicijski troškovi veći od 60.000 eura, ali manji ili jednaki 1.000.000 eura",
+   "law_provision": "Zakon o proračunu, čl. 47 st. 1 (2021/144/2457)",
+   "law_quote": "Proračunski korisnici i jedinice lokalne i područne (regionalne) samouprave mogu preuzeti obveze po investicijskim projektima nakon provedenog stručnog vrednovanja i ocijenjenoj opravdanosti i učinkovitosti investicijskog projekta.",
+   "explanation": "The law has no value threshold: every investment project needs valuation before obligations are taken. The Uredba defines 'investicijski projekti u smislu ove Uredbe' as projects above EUR 60,000 only; for smaller investments no valuation or assessment exists at all, so the statutory condition in čl. 47 st. 1 (and the misdemeanour in čl. 156 t. 26) is left without a procedure. The law does not define 'investicijski projekt' (searched čl. 4 definitions).",
+   "defence": "'Stručno vrednovanje' of very small investments can be done informally; a de minimis threshold is within the Vlada's power to set the method of assessment (proportionality).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-11",
+  "bylaw": "2023/158/2505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/158/2505",
+   "title": "Uredba o načinu ocjene i postupku odobravanja investicijskih projekata",
+   "id": "2023/158/2505#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15 st. 2-5 i 7",
+   "bylaw_quote": "nositelj investicijskog projekta dužan je o tome u roku od tri dana od dana kada je isto utvrđeno obavijestiti Ministarstvo financija odnosno upravno tijelo za financije nadležne jedinice lokalne i područne (regionalne) samouprave",
+   "law_provision": "Zakon o proračunu, čl. 47 st. 3 (2021/144/2457)",
+   "law_quote": "Vlada će uredbom propisati način ocjene i postupak odobravanja investicijskih projekata.",
+   "explanation": "The authorisation covers the method of assessment and the approval procedure, i.e. the stage before obligations are taken. Čl. 15 creates a continuing duty to monitor implementation, half-yearly reports within 30 days, three-day notification of deviations and notification within 30 days of selection by extra-budgetary users, owed to the Ministry of Finance, also by local units and their users (self-governing under Ustav čl. 137). Searched ZoP for 'investicijsk', 'izvještaj', 'praćenj' for another basis: only čl. 47 and the penal provision čl. 156 t. 26 deal with investment projects; the general reporting rules concern financial plans and budget execution.",
+   "defence": "Čl. 47 st. 2 extends the rules to extra-budgetary users, and monitoring after approval is the natural last phase of the 'postupak odobravanja'; the Ministry of Finance's general supervisory role over the budget supports reporting.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-12",
+  "bylaw": "2023/158/2505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/158/2505",
+   "title": "Uredba o načinu ocjene i postupku odobravanja investicijskih projekata",
+   "id": "2023/158/2505#4",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5 st. 4 i čl. 15 st. 6",
+   "bylaw_quote": "Izgled i sadržaj izvještaja o provedbi investicijskog projekta iz stavaka 2., 3., 4. i 5. ovoga članka sadržan je u priručniku kojega izrađuje Ministarstvo financija iz članka 5. stavka 4. ove Uredbe.",
+   "law_provision": "Ustav Republike Hrvatske, čl. 90 st. 2",
+   "law_quote": "Propisi tijela koja imaju javne ovlasti prije stupanja na snagu moraju biti objavljeni na dostupan način u skladu sa zakonom.",
+   "explanation": "The minimum content of the mandatory pre-investment studies (čl. 5 st. 1, 4) and the form and content of the mandatory reports (čl. 15 st. 6) are left to a manual (priručnik) that the Ministry of Finance writes and publishes on its website. The manual is not an act published in NN, and neither čl. 47 nor the Uredba authorises the minister to set binding content. The duty to prepare studies and reports is therefore defined by a document outside the hierarchy of norms.",
+   "defence": "The manual is technical guidance on what a study should contain; the Uredba itself sets the obligation, the obrazac (Prilog 1) and the evaluation table (Prilog 2).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-13",
+  "bylaw": "2023/158/2505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/158/2505",
+   "title": "Uredba o načinu ocjene i postupku odobravanja investicijskih projekata",
+   "id": "2023/158/2505#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13 st. 2-4 i čl. 7 st. 1",
+   "bylaw_quote": "Povjerenstvo iz stavka 1. ovoga članka u pravilu čine:",
+   "law_provision": "Ustav Republike Hrvatske, čl. 136",
+   "law_quote": "Jedinice lokalne i područne (regionalne) samouprave imaju pravo u okviru zakona, svojim statutima samostalno urediti unutarnje ustrojstvo i djelokrug svojih tijela te ih prilagoditi lokalnim potrebama i mogućnostima.",
+   "explanation": "The Uredba prescribes the composition of a body of every municipality, city and county (the mayor as chair, heads of the financial, economic, planning and traffic departments, or in a unified department the heads of internal units) and gives the mayor/župan the power to decide on micro and small projects (čl. 7). Čl. 47 st. 3 ZoP speaks only of the method of assessment and the procedure of approval, not of the organisation of local bodies, which under Ustav čl. 136 is for the statutes of the units within the law. The phrase 'u pravilu' and čl. 7 st. 2 ('u skladu s propisima i općim aktima kojima se određuju ovlasti') soften but do not remove it.",
+   "defence": "'U pravilu' makes the composition a default, the units remain free to deviate; čl. 47 st. 1 applies the law to local units, and the Vlada may organise the procedure it is empowered to regulate.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-14",
+  "bylaw": "2024/44/766",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/44/766",
+   "title": "Pravilnik o korištenju sredstava Europske unije",
+   "id": "2024/44/766#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 24 st. 8-9 i čl. 25 st. 6-7",
+   "bylaw_quote": "nedostatni dio sredstava iz stavka 6. ovoga članka će se tijekom godine osigurati preraspodjelama bez ograničenja iz izvora financiranja opći prihodi i primici unutar financijskog plana istog razdjela organizacijske klasifikacije na temelju Odluke Vlade",
+   "law_provision": "Zakon o proračunu, čl. 60 st. 1 i 3 (2021/144/2457)",
+   "law_quote": "Rashodi i izdaci državnog proračuna mogu se preraspodijeliti najviše do pet posto na razini skupine ekonomske klasifikacije koju donosi Sabor koja se umanjuje",
+   "explanation": "Čl. 60 sets a general cap of 5% for reallocations in the state budget, with enumerated exceptions (st. 2 up to 15%; st. 3 unlimited only for the national share of co-financed EU projects and for funds refunded from EU assistance; st. 5 debt service and EU own resources; čl. 58 crisis). Repayment of ineligible costs to the state budget or to the EU budget is not on that list. The Pravilnik creates a new exception, 'preraspodjela bez ograničenja', for these payments, extended to local units and extra-budgetary users, and puts the decision with the Vlada on the proposal of the head of the section, whereas čl. 60 st. 9 gives the approval of reallocations to the minister of finance. A pravilnik of the minister cannot widen a statutory limit or move the competence.",
+   "defence": "Funds for repayment of ineligible costs of EU-co-financed projects can be seen as 'sredstva za financiranje projekata koja se refundiraju iz pomoći Europske unije' (čl. 60 st. 3), and čl. 71 st. 2 and čl. 73 st. 3 expressly give the minister power over the manner of repayment and execution.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G369-15",
+  "bylaw": "2024/44/766",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/44/766",
+   "title": "Pravilnik o korištenju sredstava Europske unije",
+   "id": "2024/44/766#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 2, čl. 12 st. 4-6, čl. 13 st. 2 i 4",
+   "bylaw_quote": "potrebno je predvidjeti instrument osiguranja povrata za subjekte izvan općeg proračuna",
+   "law_provision": "Zakon o proračunu, čl. 71 st. 2 (2021/144/2457)",
+   "law_quote": "Ministar financija pravilnikom o korištenju sredstava Europske unije utvrđuje način planiranja, izvršavanja, evidentiranja i izvještavanja o sredstvima Europske unije.",
+   "explanation": "The authorisation is about budget planning, execution, bookkeeping and reporting (and, by čl. 73 st. 3, the manner of repayment). Čl. 12-13 go further and regulate the substantive rights of beneficiaries, including private companies, associations and family farms: a cap of 40% (up to 85% in special cases) on advances, an obligation to require security from every beneficiary outside the general budget, and a legal-status test under which budget users on the single account have 'no right' to an advance and beneficiaries using only the payment method have no right. These are conditions on private persons' claims and a new duty to provide security, set by a ministerial pravilnik and not by law (Ustav čl. 16, čl. 49). Searched ZoP čl. 71-73 and the law for 'predujam'/'osiguranje': no basis.",
+   "defence": "Payment of EU money to beneficiaries is 'izvršavanje' of EU funds in the budget, and a paying body must protect the budget; the rules are largely addressed to the programme bodies and apply only 'u pozivu/Ugovoru', and EU rules on prefinancing (not cached) govern for each programme.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
