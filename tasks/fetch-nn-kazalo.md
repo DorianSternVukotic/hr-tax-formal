@@ -1,10 +1,10 @@
 id: fetch-nn-kazalo
 title: Fetch the NN Kazalo (official yearly act lists 1990-2026) and cross-check our index
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-16T13:00Z
+heartbeat: 2026-12-16T13:00Z
+expires: 2026-12-17T13:00Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ Source: https://narodne-novine.nn.hr/get_index_file.aspx?year=<Y>&type=csv, one 
 
 ## Log
 - 2026-12-11T23:20Z dorian/claude-code: created
+- 2026-12-16T13:00Z dorian/claude-code: claimed
