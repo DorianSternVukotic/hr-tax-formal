@@ -1,0 +1,302 @@
+[
+ {
+  "key": "G401-00",
+  "bylaw": "2025/36/502",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/502",
+   "title": "Uredba o osnivanju Lučke uprave Rijeka",
+   "id": "2025/36/502#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 18. do 21. (točka b) svakog lučkog bazena/sidrišta; Prilozi uz Uredbu)",
+   "bylaw_quote": "koja se nalazi u Prilogu 1. ovoj Uredbi i njezin je sastavni dio, a ne objavljuje se u »Narodnim novinama«.",
+   "law_provision": "Ustav RH, čl. 90. st. 1.-2.; Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 1. (NN 83/23, 2023/83/1293)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The Uredba fixes the lučko područje (an area that becomes pomorsko dobro and is entered in the land registry under ZPDML čl. 87 st. 7-8) by coordinate tables and by the surface figure 'kako je prikazano na grafičkoj podlozi'. The graphic annex (Prilog) is declared 'sastavni dio' of the Uredba but 'ne objavljuje se u Narodnim novinama'. Ustav čl. 90 requires that regulations of state bodies be published in NN before they enter into force, so a part of the regulation that determines the extent of the port area, and which the text itself treats as binding, is not published. ZPDML čl. 87 st. 1 says the founder determines the obuhvat by uredba, and it gives no power to leave parts of that uredba unpublished. I could not check the Zakon o Narodnim novinama (not in the local index) for a rule allowing graphic annexes to be omitted.",
+   "defence": "The binding delimitation is the published list of HTRS96/TM coordinates; the graphic only illustrates it and the surface figure is derived. NN practice often omits large graphic annexes, and the annex can be consulted at the issuer. A court would likely treat the published coordinates as controlling.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-01",
+  "bylaw": "2025/36/502",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/502",
+   "title": "Uredba o osnivanju Lučke uprave Rijeka",
+   "id": "2025/36/502#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 17. (utvrđivanje lučkog područja); cijela Uredba",
+   "bylaw_quote": "Utvrđuje se da lučko područje luke Rijeka čine: Bazen Rijeka, Bazen Bakar, Bazen Raša i Bazen Omišalj.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 2. (NN 83/23, 2023/83/1293)",
+   "law_quote": "U odluci o osnivanju lučke uprave kojom se određuje lučko područje luke iz stavka 1. ovoga članka potrebno je utvrditi koje su nekretnine pomorsko dobro po samom zakonu, a koje to postaju zbog provedbe dokumenata prostornog uređenja radi izgradnje luke.",
+   "explanation": "ZPDML čl. 87 st. 2 requires that the decision/uredba founding the lučka uprava and determining the port area state which real property is pomorsko dobro by force of law and which becomes so through implementation of spatial-planning documents. I searched the whole text of this Uredba for 'pomorsko dobro', 'po samom zakonu' and 'prostornog': the only mentions are the legal basis, the duty to commission a geodetic study (čl. 20-24 depending on the Uredba) and the lučka uprava's records duty. The Uredba lists only coordinates and areas; it does not make the determination the law calls for. The consequence is that the legal status of the real property inside the port area (pomorsko dobro by law versus by planning documents) is left open, and čl. 87 st. 3 (prior determination of the pomorsko dobro boundary, or an express statement for a new basin) is likewise not mentioned.",
+   "defence": "'Potrebno je' is soft wording; the status of land is a matter of ZPDML čl. 6 itself, the boundary may have been determined in a separate procedure under čl. 87 st. 3, and the later geodetic elaborate and land-register entry settle the status. The Uredba's continuation of an existing port could be seen as needing no new determination.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-02",
+  "bylaw": "2025/36/502",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/502",
+   "title": "Uredba o osnivanju Lučke uprave Rijeka",
+   "id": "2025/36/502#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "Upravno vijeće Lučke uprave ne može bez suglasnosti Vlade Republike Hrvatske steći, opteretiti ili otuđiti nekretnine ili drugu imovinu niti ugovoriti drugi posao ako vrijednost pojedinačnog posla ili ugovora prelazi iznos od 2.000.000,00 eura.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 89. st. 4. i čl. 92. st. 2.-3. (NN 83/23, 2023/83/1293); Zakon o ustanovama, čl. 58.",
+   "law_quote": "Lučka uprava je javna ustanova čije je osnivanje, ustrojstvo i djelokrug propisano ovim Zakonom.",
+   "explanation": "ZPDML čl. 89 st. 4 says the ustrojstvo and djelokrug of a lučka uprava are 'propisano ovim Zakonom'; the only Government consent the law gives over the Upravno vijeće is for the statut (čl. 92 st. 3) and for development of linked infrastructure outside the port (čl. 91 st. 4). Čl. 8 of the Uredba adds a Government consent for any acquisition, encumbrance or disposal of property and, beyond that, for 'drugi posao' above 2,000,000 EUR. Zakon o ustanovama čl. 58 allows the founder's consent only for acquiring, encumbering or disposing of real property and other assets above a value set in the founding act or statute, not for every contract. I searched ZPDML for 'suglasnost' and found no general consent over contracts. The extra part ('niti ugovoriti drugi posao') curbs the Upravno vijeće's own competences, e.g. granting concessions (čl. 92 st. 2 t. 6), and includes the Upravno vijeće's powers over ordinary operations, without a statutory basis.",
+   "defence": "Zakon o ustanovama čl. 58 plus ZPDML čl. 89 st. 6 (laws on ustanove apply), and the ZoU rule that the founding act may regulate limits on acquiring, encumbering and disposing of property, let the founder fix a value threshold; 'drugi posao' can be read as another transaction in assets. The Government is the founder and exercises founder's rights (čl. 89 st. 2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-05",
+  "bylaw": "2025/36/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/503",
+   "title": "Uredba o osnivanju Lučke uprave Zadar",
+   "id": "2025/36/503#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 18. do 20. (točka b) svakog lučkog bazena/sidrišta; Prilozi uz Uredbu)",
+   "bylaw_quote": "koja se nalazi u Prilogu 1. ovoj Uredbi i njezin je sastavni dio, a ne objavljuje se u »Narodnim novinama«.",
+   "law_provision": "Ustav RH, čl. 90. st. 1.-2.; Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 1. (NN 83/23, 2023/83/1293)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The Uredba fixes the lučko područje (an area that becomes pomorsko dobro and is entered in the land registry under ZPDML čl. 87 st. 7-8) by coordinate tables and by the surface figure 'kako je prikazano na grafičkoj podlozi'. The graphic annex (Prilog) is declared 'sastavni dio' of the Uredba but 'ne objavljuje se u Narodnim novinama'. Ustav čl. 90 requires that regulations of state bodies be published in NN before they enter into force, so a part of the regulation that determines the extent of the port area, and which the text itself treats as binding, is not published. ZPDML čl. 87 st. 1 says the founder determines the obuhvat by uredba, and it gives no power to leave parts of that uredba unpublished. I could not check the Zakon o Narodnim novinama (not in the local index) for a rule allowing graphic annexes to be omitted.",
+   "defence": "The binding delimitation is the published list of HTRS96/TM coordinates; the graphic only illustrates it and the surface figure is derived. NN practice often omits large graphic annexes, and the annex can be consulted at the issuer. A court would likely treat the published coordinates as controlling.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-06",
+  "bylaw": "2025/36/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/503",
+   "title": "Uredba o osnivanju Lučke uprave Zadar",
+   "id": "2025/36/503#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 17. (utvrđivanje lučkog područja); cijela Uredba",
+   "bylaw_quote": "Utvrđuje se da lučko područje luke Zadar čine: Bazen Gaženica, Bazen Gradske luke i Bazen ribarska luka Kali – Vela Lamjana.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 2. (NN 83/23, 2023/83/1293)",
+   "law_quote": "U odluci o osnivanju lučke uprave kojom se određuje lučko područje luke iz stavka 1. ovoga članka potrebno je utvrditi koje su nekretnine pomorsko dobro po samom zakonu, a koje to postaju zbog provedbe dokumenata prostornog uređenja radi izgradnje luke.",
+   "explanation": "ZPDML čl. 87 st. 2 requires that the decision/uredba founding the lučka uprava and determining the port area state which real property is pomorsko dobro by force of law and which becomes so through implementation of spatial-planning documents. I searched the whole text of this Uredba for 'pomorsko dobro', 'po samom zakonu' and 'prostornog': the only mentions are the legal basis, the duty to commission a geodetic study (čl. 20-24 depending on the Uredba) and the lučka uprava's records duty. The Uredba lists only coordinates and areas; it does not make the determination the law calls for. The consequence is that the legal status of the real property inside the port area (pomorsko dobro by law versus by planning documents) is left open, and čl. 87 st. 3 (prior determination of the pomorsko dobro boundary, or an express statement for a new basin) is likewise not mentioned.",
+   "defence": "'Potrebno je' is soft wording; the status of land is a matter of ZPDML čl. 6 itself, the boundary may have been determined in a separate procedure under čl. 87 st. 3, and the later geodetic elaborate and land-register entry settle the status. The Uredba's continuation of an existing port could be seen as needing no new determination.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-07",
+  "bylaw": "2025/36/503",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/503",
+   "title": "Uredba o osnivanju Lučke uprave Zadar",
+   "id": "2025/36/503#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "Upravno vijeće Lučke uprave ne može bez suglasnosti Vlade Republike Hrvatske steći, opteretiti ili otuđiti nekretnine ili drugu imovinu niti ugovoriti drugi posao ako vrijednost pojedinačnog posla ili ugovora prelazi iznos od 2.000.000,00 eura.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 89. st. 4. i čl. 92. st. 2.-3. (NN 83/23, 2023/83/1293); Zakon o ustanovama, čl. 58.",
+   "law_quote": "Lučka uprava je javna ustanova čije je osnivanje, ustrojstvo i djelokrug propisano ovim Zakonom.",
+   "explanation": "ZPDML čl. 89 st. 4 says the ustrojstvo and djelokrug of a lučka uprava are 'propisano ovim Zakonom'; the only Government consent the law gives over the Upravno vijeće is for the statut (čl. 92 st. 3) and for development of linked infrastructure outside the port (čl. 91 st. 4). Čl. 8 of the Uredba adds a Government consent for any acquisition, encumbrance or disposal of property and, beyond that, for 'drugi posao' above 2,000,000 EUR. Zakon o ustanovama čl. 58 allows the founder's consent only for acquiring, encumbering or disposing of real property and other assets above a value set in the founding act or statute, not for every contract. I searched ZPDML for 'suglasnost' and found no general consent over contracts. The extra part ('niti ugovoriti drugi posao') curbs the Upravno vijeće's own competences, e.g. granting concessions (čl. 92 st. 2 t. 6), and includes the Upravno vijeće's powers over ordinary operations, without a statutory basis.",
+   "defence": "Zakon o ustanovama čl. 58 plus ZPDML čl. 89 st. 6 (laws on ustanove apply), and the ZoU rule that the founding act may regulate limits on acquiring, encumbering and disposing of property, let the founder fix a value threshold; 'drugi posao' can be read as another transaction in assets. The Government is the founder and exercises founder's rights (čl. 89 st. 2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-10",
+  "bylaw": "2025/36/504",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/504",
+   "title": "Uredba o osnivanju Lučke uprave Šibenik",
+   "id": "2025/36/504#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 18. do 21. (točka b) svakog lučkog bazena/sidrišta; Prilozi uz Uredbu)",
+   "bylaw_quote": "koja se nalazi u Prilogu 1. ovoj Uredbi i njezin je sastavni dio, a ne objavljuje se u »Narodnim novinama«.",
+   "law_provision": "Ustav RH, čl. 90. st. 1.-2.; Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 1. (NN 83/23, 2023/83/1293)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The Uredba fixes the lučko područje (an area that becomes pomorsko dobro and is entered in the land registry under ZPDML čl. 87 st. 7-8) by coordinate tables and by the surface figure 'kako je prikazano na grafičkoj podlozi'. The graphic annex (Prilog) is declared 'sastavni dio' of the Uredba but 'ne objavljuje se u Narodnim novinama'. Ustav čl. 90 requires that regulations of state bodies be published in NN before they enter into force, so a part of the regulation that determines the extent of the port area, and which the text itself treats as binding, is not published. ZPDML čl. 87 st. 1 says the founder determines the obuhvat by uredba, and it gives no power to leave parts of that uredba unpublished. I could not check the Zakon o Narodnim novinama (not in the local index) for a rule allowing graphic annexes to be omitted.",
+   "defence": "The binding delimitation is the published list of HTRS96/TM coordinates; the graphic only illustrates it and the surface figure is derived. NN practice often omits large graphic annexes, and the annex can be consulted at the issuer. A court would likely treat the published coordinates as controlling.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-11",
+  "bylaw": "2025/36/504",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/504",
+   "title": "Uredba o osnivanju Lučke uprave Šibenik",
+   "id": "2025/36/504#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 17. (utvrđivanje lučkog područja); cijela Uredba",
+   "bylaw_quote": "Utvrđuje se da lučko područje luke Šibenik čine: Luka Šibenik, Sidrište Grebaštica-Oštrica, Sidrište Šibenik-Martinska i Sidrište Zablaće.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 2. (NN 83/23, 2023/83/1293)",
+   "law_quote": "U odluci o osnivanju lučke uprave kojom se određuje lučko područje luke iz stavka 1. ovoga članka potrebno je utvrditi koje su nekretnine pomorsko dobro po samom zakonu, a koje to postaju zbog provedbe dokumenata prostornog uređenja radi izgradnje luke.",
+   "explanation": "ZPDML čl. 87 st. 2 requires that the decision/uredba founding the lučka uprava and determining the port area state which real property is pomorsko dobro by force of law and which becomes so through implementation of spatial-planning documents. I searched the whole text of this Uredba for 'pomorsko dobro', 'po samom zakonu' and 'prostornog': the only mentions are the legal basis, the duty to commission a geodetic study (čl. 20-24 depending on the Uredba) and the lučka uprava's records duty. The Uredba lists only coordinates and areas; it does not make the determination the law calls for. The consequence is that the legal status of the real property inside the port area (pomorsko dobro by law versus by planning documents) is left open, and čl. 87 st. 3 (prior determination of the pomorsko dobro boundary, or an express statement for a new basin) is likewise not mentioned.",
+   "defence": "'Potrebno je' is soft wording; the status of land is a matter of ZPDML čl. 6 itself, the boundary may have been determined in a separate procedure under čl. 87 st. 3, and the later geodetic elaborate and land-register entry settle the status. The Uredba's continuation of an existing port could be seen as needing no new determination.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-12",
+  "bylaw": "2025/36/504",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/504",
+   "title": "Uredba o osnivanju Lučke uprave Šibenik",
+   "id": "2025/36/504#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "Upravno vijeće Lučke uprave ne može bez suglasnosti Vlade Republike Hrvatske steći, opteretiti ili otuđiti nekretnine ili drugu imovinu niti ugovoriti drugi posao ako vrijednost pojedinačnog posla ili ugovora prelazi iznos od 2.000.000,00 eura.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 89. st. 4. i čl. 92. st. 2.-3. (NN 83/23, 2023/83/1293); Zakon o ustanovama, čl. 58.",
+   "law_quote": "Lučka uprava je javna ustanova čije je osnivanje, ustrojstvo i djelokrug propisano ovim Zakonom.",
+   "explanation": "ZPDML čl. 89 st. 4 says the ustrojstvo and djelokrug of a lučka uprava are 'propisano ovim Zakonom'; the only Government consent the law gives over the Upravno vijeće is for the statut (čl. 92 st. 3) and for development of linked infrastructure outside the port (čl. 91 st. 4). Čl. 8 of the Uredba adds a Government consent for any acquisition, encumbrance or disposal of property and, beyond that, for 'drugi posao' above 2,000,000 EUR. Zakon o ustanovama čl. 58 allows the founder's consent only for acquiring, encumbering or disposing of real property and other assets above a value set in the founding act or statute, not for every contract. I searched ZPDML for 'suglasnost' and found no general consent over contracts. The extra part ('niti ugovoriti drugi posao') curbs the Upravno vijeće's own competences, e.g. granting concessions (čl. 92 st. 2 t. 6), and includes the Upravno vijeće's powers over ordinary operations, without a statutory basis.",
+   "defence": "Zakon o ustanovama čl. 58 plus ZPDML čl. 89 st. 6 (laws on ustanove apply), and the ZoU rule that the founding act may regulate limits on acquiring, encumbering and disposing of property, let the founder fix a value threshold; 'drugi posao' can be read as another transaction in assets. The Government is the founder and exercises founder's rights (čl. 89 st. 2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-15",
+  "bylaw": "2025/36/505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/505",
+   "title": "Uredba o osnivanju Lučke uprave Split",
+   "id": "2025/36/505#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 18. do 23. (točka b) svakog lučkog bazena/sidrišta; Prilozi uz Uredbu)",
+   "bylaw_quote": "koja se nalazi u Prilogu 1. ovoj Uredbi i njezin je sastavni dio, a ne objavljuje se u »Narodnim novinama«.",
+   "law_provision": "Ustav RH, čl. 90. st. 1.-2.; Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 1. (NN 83/23, 2023/83/1293)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The Uredba fixes the lučko područje (an area that becomes pomorsko dobro and is entered in the land registry under ZPDML čl. 87 st. 7-8) by coordinate tables and by the surface figure 'kako je prikazano na grafičkoj podlozi'. The graphic annex (Prilog) is declared 'sastavni dio' of the Uredba but 'ne objavljuje se u Narodnim novinama'. Ustav čl. 90 requires that regulations of state bodies be published in NN before they enter into force, so a part of the regulation that determines the extent of the port area, and which the text itself treats as binding, is not published. ZPDML čl. 87 st. 1 says the founder determines the obuhvat by uredba, and it gives no power to leave parts of that uredba unpublished. I could not check the Zakon o Narodnim novinama (not in the local index) for a rule allowing graphic annexes to be omitted.",
+   "defence": "The binding delimitation is the published list of HTRS96/TM coordinates; the graphic only illustrates it and the surface figure is derived. NN practice often omits large graphic annexes, and the annex can be consulted at the issuer. A court would likely treat the published coordinates as controlling.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-16",
+  "bylaw": "2025/36/505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/505",
+   "title": "Uredba o osnivanju Lučke uprave Split",
+   "id": "2025/36/505#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 17. (utvrđivanje lučkog područja); cijela Uredba",
+   "bylaw_quote": "Utvrđuje se da lučko područje luke Split čine: Bazen Gradska luka, Vranjičko-solinski bazen, Kaštelanski bazen B, Kaštelanski bazen C, Kaštelanski bazen D i Komiški bazen.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 2. (NN 83/23, 2023/83/1293)",
+   "law_quote": "U odluci o osnivanju lučke uprave kojom se određuje lučko područje luke iz stavka 1. ovoga članka potrebno je utvrditi koje su nekretnine pomorsko dobro po samom zakonu, a koje to postaju zbog provedbe dokumenata prostornog uređenja radi izgradnje luke.",
+   "explanation": "ZPDML čl. 87 st. 2 requires that the decision/uredba founding the lučka uprava and determining the port area state which real property is pomorsko dobro by force of law and which becomes so through implementation of spatial-planning documents. I searched the whole text of this Uredba for 'pomorsko dobro', 'po samom zakonu' and 'prostornog': the only mentions are the legal basis, the duty to commission a geodetic study (čl. 20-24 depending on the Uredba) and the lučka uprava's records duty. The Uredba lists only coordinates and areas; it does not make the determination the law calls for. The consequence is that the legal status of the real property inside the port area (pomorsko dobro by law versus by planning documents) is left open, and čl. 87 st. 3 (prior determination of the pomorsko dobro boundary, or an express statement for a new basin) is likewise not mentioned.",
+   "defence": "'Potrebno je' is soft wording; the status of land is a matter of ZPDML čl. 6 itself, the boundary may have been determined in a separate procedure under čl. 87 st. 3, and the later geodetic elaborate and land-register entry settle the status. The Uredba's continuation of an existing port could be seen as needing no new determination.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-17",
+  "bylaw": "2025/36/505",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/505",
+   "title": "Uredba o osnivanju Lučke uprave Split",
+   "id": "2025/36/505#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "Upravno vijeće Lučke uprave ne može bez suglasnosti Vlade Republike Hrvatske steći, opteretiti ili otuđiti nekretnine ili drugu imovinu niti ugovoriti drugi posao ako vrijednost pojedinačnog posla ili ugovora prelazi iznos od 2.000.000,00 eura.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 89. st. 4. i čl. 92. st. 2.-3. (NN 83/23, 2023/83/1293); Zakon o ustanovama, čl. 58.",
+   "law_quote": "Lučka uprava je javna ustanova čije je osnivanje, ustrojstvo i djelokrug propisano ovim Zakonom.",
+   "explanation": "ZPDML čl. 89 st. 4 says the ustrojstvo and djelokrug of a lučka uprava are 'propisano ovim Zakonom'; the only Government consent the law gives over the Upravno vijeće is for the statut (čl. 92 st. 3) and for development of linked infrastructure outside the port (čl. 91 st. 4). Čl. 8 of the Uredba adds a Government consent for any acquisition, encumbrance or disposal of property and, beyond that, for 'drugi posao' above 2,000,000 EUR. Zakon o ustanovama čl. 58 allows the founder's consent only for acquiring, encumbering or disposing of real property and other assets above a value set in the founding act or statute, not for every contract. I searched ZPDML for 'suglasnost' and found no general consent over contracts. The extra part ('niti ugovoriti drugi posao') curbs the Upravno vijeće's own competences, e.g. granting concessions (čl. 92 st. 2 t. 6), and includes the Upravno vijeće's powers over ordinary operations, without a statutory basis.",
+   "defence": "Zakon o ustanovama čl. 58 plus ZPDML čl. 89 st. 6 (laws on ustanove apply), and the ZoU rule that the founding act may regulate limits on acquiring, encumbering and disposing of property, let the founder fix a value threshold; 'drugi posao' can be read as another transaction in assets. The Government is the founder and exercises founder's rights (čl. 89 st. 2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-20",
+  "bylaw": "2025/36/506",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/506",
+   "title": "Uredba o osnivanju Lučke uprave Ploče",
+   "id": "2025/36/506#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 18. i 19. (točka b) svakog lučkog bazena/sidrišta; Prilozi uz Uredbu)",
+   "bylaw_quote": "koja se nalazi u Prilogu 1. ovoj Uredbi i njezin je sastavni dio, a ne objavljuje se u »Narodnim novinama«.",
+   "law_provision": "Ustav RH, čl. 90. st. 1.-2.; Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 1. (NN 83/23, 2023/83/1293)",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The Uredba fixes the lučko područje (an area that becomes pomorsko dobro and is entered in the land registry under ZPDML čl. 87 st. 7-8) by coordinate tables and by the surface figure 'kako je prikazano na grafičkoj podlozi'. The graphic annex (Prilog) is declared 'sastavni dio' of the Uredba but 'ne objavljuje se u Narodnim novinama'. Ustav čl. 90 requires that regulations of state bodies be published in NN before they enter into force, so a part of the regulation that determines the extent of the port area, and which the text itself treats as binding, is not published. ZPDML čl. 87 st. 1 says the founder determines the obuhvat by uredba, and it gives no power to leave parts of that uredba unpublished. I could not check the Zakon o Narodnim novinama (not in the local index) for a rule allowing graphic annexes to be omitted.",
+   "defence": "The binding delimitation is the published list of HTRS96/TM coordinates; the graphic only illustrates it and the surface figure is derived. NN practice often omits large graphic annexes, and the annex can be consulted at the issuer. A court would likely treat the published coordinates as controlling.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-21",
+  "bylaw": "2025/36/506",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/506",
+   "title": "Uredba o osnivanju Lučke uprave Ploče",
+   "id": "2025/36/506#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 17. (utvrđivanje lučkog područja); cijela Uredba",
+   "bylaw_quote": "Utvrđuje se da lučko područje luke Ploče čine: Bazen Ploče i Bazen Metković.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 87. st. 2. (NN 83/23, 2023/83/1293)",
+   "law_quote": "U odluci o osnivanju lučke uprave kojom se određuje lučko područje luke iz stavka 1. ovoga članka potrebno je utvrditi koje su nekretnine pomorsko dobro po samom zakonu, a koje to postaju zbog provedbe dokumenata prostornog uređenja radi izgradnje luke.",
+   "explanation": "ZPDML čl. 87 st. 2 requires that the decision/uredba founding the lučka uprava and determining the port area state which real property is pomorsko dobro by force of law and which becomes so through implementation of spatial-planning documents. I searched the whole text of this Uredba for 'pomorsko dobro', 'po samom zakonu' and 'prostornog': the only mentions are the legal basis, the duty to commission a geodetic study (čl. 20-24 depending on the Uredba) and the lučka uprava's records duty. The Uredba lists only coordinates and areas; it does not make the determination the law calls for. The consequence is that the legal status of the real property inside the port area (pomorsko dobro by law versus by planning documents) is left open, and čl. 87 st. 3 (prior determination of the pomorsko dobro boundary, or an express statement for a new basin) is likewise not mentioned.",
+   "defence": "'Potrebno je' is soft wording; the status of land is a matter of ZPDML čl. 6 itself, the boundary may have been determined in a separate procedure under čl. 87 st. 3, and the later geodetic elaborate and land-register entry settle the status. The Uredba's continuation of an existing port could be seen as needing no new determination.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G401-22",
+  "bylaw": "2025/36/506",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/36/506",
+   "title": "Uredba o osnivanju Lučke uprave Ploče",
+   "id": "2025/36/506#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8.",
+   "bylaw_quote": "Upravno vijeće Lučke uprave ne može bez suglasnosti Vlade Republike Hrvatske steći, opteretiti ili otuđiti nekretnine ili drugu imovinu niti ugovoriti drugi posao ako vrijednost pojedinačnog posla ili ugovora prelazi iznos od 2.000.000,00 eura.",
+   "law_provision": "Zakon o pomorskom dobru i morskim lukama, čl. 89. st. 4. i čl. 92. st. 2.-3. (NN 83/23, 2023/83/1293); Zakon o ustanovama, čl. 58.",
+   "law_quote": "Lučka uprava je javna ustanova čije je osnivanje, ustrojstvo i djelokrug propisano ovim Zakonom.",
+   "explanation": "ZPDML čl. 89 st. 4 says the ustrojstvo and djelokrug of a lučka uprava are 'propisano ovim Zakonom'; the only Government consent the law gives over the Upravno vijeće is for the statut (čl. 92 st. 3) and for development of linked infrastructure outside the port (čl. 91 st. 4). Čl. 8 of the Uredba adds a Government consent for any acquisition, encumbrance or disposal of property and, beyond that, for 'drugi posao' above 2,000,000 EUR. Zakon o ustanovama čl. 58 allows the founder's consent only for acquiring, encumbering or disposing of real property and other assets above a value set in the founding act or statute, not for every contract. I searched ZPDML for 'suglasnost' and found no general consent over contracts. The extra part ('niti ugovoriti drugi posao') curbs the Upravno vijeće's own competences, e.g. granting concessions (čl. 92 st. 2 t. 6), and includes the Upravno vijeće's powers over ordinary operations, without a statutory basis.",
+   "defence": "Zakon o ustanovama čl. 58 plus ZPDML čl. 89 st. 6 (laws on ustanove apply), and the ZoU rule that the founding act may regulate limits on acquiring, encumbering and disposing of property, let the founder fix a value threshold; 'drugi posao' can be read as another transaction in assets. The Government is the founder and exercises founder's rights (čl. 89 st. 2).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
