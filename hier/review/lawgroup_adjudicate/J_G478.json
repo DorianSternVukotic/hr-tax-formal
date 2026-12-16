@@ -1,0 +1,122 @@
+[
+ {
+  "key": "G478-01",
+  "bylaw": "2022/8/81",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/8/81",
+   "title": "Pravilnik o imovinskoj kartici obveznika Zakona o sprječavanju sukoba interesa",
+   "id": "2022/8/81#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 24",
+   "bylaw_quote": "Podaci o novčanoj štednji i kriptovalutama sadrže podatke: o iznosu štednje, oznaku valute ili naziv kriptovalute",
+   "law_provision": "Zakon o sprječavanju sukoba interesa (NN 143/21, 36/24), čl. 11 st. 5 podst. 5 (2021/143/2435)",
+   "law_quote": "novčanoj štednji i kriptovalutama čiji je iznos veći ili jednak jednogodišnjem iznosu netoprimitka obveznika",
+   "explanation": "The law makes savings and cryptocurrency reportable only where the amount is at least the obveznik's annual net income. The Pravilnik, which under čl. 11 st. 10 only specifies which of the data from st. 3-9 are reported, lists savings and crypto in čl. 6 st. 24 with no threshold, and čl. 2 st. 2 and čl. 5 add that all assets acquired on any ground and further data are to be reported. The result is a duty to report (and, under čl. 6 st. 25, publish) every amount of savings, which the law does not impose. Searched: all of čl. 10-14 of the law and its 2024 amendment (2024/36/572), which only converts kuna to euro; no other basis for a lower threshold.",
+   "defence": "The threshold may appear in the electronic form (Prilog, not reproduced in the text) or be applied by the Povjerenstvo's published instructions, so the Pravilnik is not meant to widen the duty.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G478-02",
+  "bylaw": "2022/8/81",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/8/81",
+   "title": "Pravilnik o imovinskoj kartici obveznika Zakona o sprječavanju sukoba interesa",
+   "id": "2022/8/81#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 13",
+   "bylaw_quote": "Podaci o potraživanjima sadrže podatke o vrsti potraživanja, nositelju potraživanja, nazivu/imenu i OIB-u dužnika, neto iznosu potraživanja u kunama, vremenski raspon povrata.",
+   "law_provision": "Zakon o sprječavanju sukoba interesa (NN 143/21, 36/24), čl. 11 st. 5 podst. 8 (2021/143/2435)",
+   "law_quote": "dospjelim potraživanjima prema trećim osobama",
+   "explanation": "The law requires data on due claims (dospjela potraživanja) against third parties. The Pravilnik refers to claims generally and asks for the 'vremenski raspon povrata' (time range of repayment), which presupposes claims that are not yet due, and then publishes them (st. 14). This extends the reporting and publication duty, and the debtor's name and OIB, beyond what the law prescribes. The same paragraph still states amounts 'u kunama', although the law's amounts are now in euro (2024/36/572).",
+   "defence": "'Potraživanja' in the Pravilnik can be read in the light of the law as the dospjela ones, and the repayment range may be answered 'dospjelo'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G478-03",
+  "bylaw": "2022/8/81",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/8/81",
+   "title": "Pravilnik o imovinskoj kartici obveznika Zakona o sprječavanju sukoba interesa",
+   "id": "2022/8/81#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 9 st. 3",
+   "bylaw_quote": "Ako obveznik podnese imovinsku karticu s osobnim podacima navedenim u rubrikama za napomene, pristaje na njihovu objavu na mrežnim stranicama Povjerenstva.",
+   "law_provision": "Zakon o sprječavanju sukoba interesa (NN 143/21, 36/24), čl. 13 st. 5 (2021/143/2435)",
+   "law_quote": "Neće se objaviti podaci iz imovinske kartice koji se odnose na osobna imena maloljetnih i trećih osoba, adrese, brojeve i druge podatke za koje ne postoji javni interes za objavom",
+   "explanation": "Čl. 13 st. 5 of the law bars publication of names of minors and third persons, addresses and other data without public interest, and Ustav čl. 37 allows personal data to be processed without the data subject's consent only under conditions set by law. The Pravilnik provides that all text in the note fields is published in full and that the obveznik by submitting 'consents' to publication of personal data in them. That consent is the obveznik's only and cannot waive the protection of third persons (partner, children, debtors, heirs) whose data the notes may contain, and it replaces the law's public-interest filter with a deemed consent.",
+   "defence": "Notes are voluntary and the form warns the obveznik; data of third persons placed there by the obveznik is the obveznik's choice, and the Povjerenstvo can redact under the law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G478-07",
+  "bylaw": "2025/107/1535",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/107/1535",
+   "title": "Pravilnik o službenoj znački i službenoj iskaznici glavnih istražitelja i istražitelja Agencije za istraživanje nesreća u zračnom, pomorskom i željezničkom prometu",
+   "id": "2025/107/1535#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 6",
+   "bylaw_quote": "troškove oglašavanja u »Narodnim novinama« i troškove izdavanja nove značke i/ili nove iskaznice podmiruje nositelj istih",
+   "law_provision": "Zakon o osnivanju Agencije za istraživanje nesreća u zračnom, pomorskom i željezničkom prometu (NN 54/13, 96/18), čl. 10 st. 7 (added by 2018/96/1854)",
+   "law_quote": "kojim propisuje oblik i sadržaj službene značke i iskaznice te način i postupak izdavanja, vraćanja, oduzimanja i vođenja evidencije o službenoj znački i iskaznici istražitelja Agencije",
+   "explanation": "The delegation covers form, content and the procedure of issuing, returning, withdrawing and recording the badge and card. It does not authorise a financial burden on the employee. The Pravilnik makes the investigator pay for the NN notice and the replacement where the loss results from intent or gross negligence, a duty that is not set by the law (the law's own rule on employee liability for damage lies in the labour legislation, not in this delegation). Searched the whole law for 'trošk', 'naknad', 'šteta': nothing on this; čl. 11-12 refer the internal matters to the Statut, not to the minister.",
+   "defence": "It restates the employee's liability for damage caused intentionally or by gross negligence under Zakon o radu, and the cost is a damage item; the Pravilnik only fixes who bears the cost of its own procedure.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G478-08",
+  "bylaw": "2025/107/1535",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/107/1535",
+   "title": "Pravilnik o službenoj znački i službenoj iskaznici glavnih istražitelja i istražitelja Agencije za istraživanje nesreća u zračnom, pomorskom i željezničkom prometu",
+   "id": "2025/107/1535#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 1",
+   "bylaw_quote": "U slučaju teške povrede obveza iz radnog odnosa propisane općim aktima Agencije, glavnom istražitelju, odnosno istražitelju, oduzet će se službena značka i službena iskaznica odlukom ravnatelja Agencije.",
+   "law_provision": "Zakon o osnivanju Agencije za istraživanje nesreća u zračnom, pomorskom i željezničkom prometu (NN 54/13, 96/18), čl. 10 st. 4 i 5 (2013/54/1076)",
+   "law_quote": "Glavne istražitelje imenuje i razrješava ravnatelj Agencije uz suglasnost upravnog vijeća Agencije.",
+   "explanation": "Under čl. 10 st. 6 of the law investigators must hold a badge and card that prove their status, identity and powers, and a glavni istražitelj is removed only by the ravnatelj with the consent of the upravno vijeće, on conditions set in the Statut. The Pravilnik lets the ravnatelj alone, on a ground taken from the Agency's general acts, take the badge and card from a glavni istražitelj, with an immediate duty to return them (st. 2), which in practice ends his ability to act as investigator without the upravno vijeće's consent and without any remedy mentioned. The law delegated only the 'način i postupak oduzimanja', not the grounds or a body different from the one that removes the office-holder. Searched čl. 10-12 and the law's acts list for another rule: none.",
+   "defence": "Taking the badge is a disciplinary measure of the employer, not a removal from office (razrješenje), and the data-holding glavni istražitelj keeps the post; the grounds follow the labour-law rules and judicial protection remains.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G478-00",
+  "bylaw": "2019/31/626",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2019/31/626",
+   "title": "Pravilnik o pravilima izdavanja certifikata o sukladnosti s propisima o hrani",
+   "id": "2019/31/626#1",
+   "category": "none",
+   "bylaw_provision": "cijeli akt",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: the Zakon o službenim kontrolama (NN 81/13, 14/14, 56/15, 32/19) cited in the preamble was replaced by the Zakon o službenim kontrolama i drugim službenim aktivnostima (2021/52/1050). Its čl. 84 st. 1 kept this Pravilnik in force only 'Do stupanja na snagu propisa iz članka 83.'; čl. 83 st. 3 and čl. 63 st. 15 required the glavni državni inspektor to issue a pravilnik on official certification of consignments for export, and that was issued as 2022/101/1497 (in force 1 Oct 2022), whose čl. 10 treats exporters notified under this Pravilnik as notified under the new one. The new act has no explicit repeal clause in its last articles, but the čl. 84 sunset has run; the old issuer (ministar zdravstva) and the old ministry-based registry are no longer competent. Not reviewed further. (Had it been in force: the registry, notification certificate and 8-working-day deadline were set by the Pravilnik with only čl. 4 st. 3-4 of the 2013 law as basis, which covered certificates issued on request, not a registry.)",
+   "defence": "",
+   "confidence": "argument",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
