@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G404-00",
+  "bylaw": "2024/127/2099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/127/2099",
+   "title": "Uredba o postupku, kriterijima i načinu ocjenjivanja rada zaposlenih u javnim službama",
+   "id": "2024/127/2099#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16 st. 3",
+   "bylaw_quote": "Zaposlenici koji su u prethodnoj godini radili manje od šest mjeseci ne ocjenjuju se.",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 10 st. 1 (NN 155/23, 2023/155/2359)",
+   "law_quote": "Učinkovitost rada službenika i namještenika ocjenjuje se jednom godišnje za prethodnu kalendarsku godinu.",
+   "explanation": "Čl. 10 st. 1 Zakona orders that every službenik and namještenik is rated once a year, with no minimum-service exception, and čl. 19 st. 2-5 ties the points (6/4/2) that build the dodatak za učinkovitost rada (3 % per 12 points, st. 7) to the rating 'za prethodnu kalendarsku godinu'. Čl. 10 st. 9 authorises the Vlada to regulate 'postupak, kriterije i način' of rating, not to exclude a category of employees from rating. The Uredba excludes everyone with under six months of service in the year (new hires, fixed-term staff, short contracts), so they get no rating and no points for that year. The carve-out therefore removes an entitlement the Zakon gives (a rating and the points that follow) without a statutory basis (Ustav čl. 16 and čl. 90: bylaws only implement laws). Čl. 17 st. 1 mitigates only for listed leave types. No other provision of the Zakon (searched: 'šest mjeseci', 'ne ocjenjuj', transitional čl. 45-46) allows the exclusion.",
+   "defence": "A rating after a few months has no evidential basis, so excluding short service is a reasonable 'način' of rating under čl. 10 st. 9; čl. 16 st. 4 aggregates service across public bodies, and the employee simply earns points in the next year.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-01",
+  "bylaw": "2024/127/2099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/127/2099",
+   "title": "Uredba o postupku, kriterijima i načinu ocjenjivanja rada zaposlenih u javnim službama",
+   "id": "2024/127/2099#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15 st. 2-3 (and čl. 7 st. 3-4, čl. 22)",
+   "bylaw_quote": "Ukupni broj članova Odbora za svaku javnu službu propisuje se pravilnikom iz članka 20. ove Uredbe.",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 29 st. 4 (NN 155/23, 2023/155/2359)",
+   "law_quote": "Sastav i način rada Odbora propisuje Vlada uredbama iz članka 10. stavaka 8. i 9. ovoga Zakona.",
+   "explanation": "Čl. 29 st. 4 Zakona reserves the composition and manner of work of the Odbor za preispitivanje prijedloga ocjena to the Vlada's uredbe under čl. 10 st. 8 and 9. The Uredba itself fixes only a minimum (odd number, at least three, one works-council or union member) and leaves the total number of members and the rules for appointing the other members to a minister's pravilnik 'za svaku javnu službu' (čl. 15 st. 2-3; same for the Povjerenstvo in čl. 7 st. 3-4). The only ministerial power in the Zakon is čl. 10 st. 13 (posebni kriteriji), so the sub-delegation of 'sastav' to ministers has no statutory footing and conflicts with čl. 29 st. 4. Searched čl. 10, 29 and 47 of the Zakon for another delegation: none.",
+   "defence": "'Sastav' is regulated by the Uredba (odd number, at least three, union/works council member); fixing the exact number per institution is a technical detail ('način rada') that čl. 10 st. 13 'u vezi' allows ministers to settle, and the Zakon (čl. 47 st. 3) expects ministers' pravilnici in every public service.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-02",
+  "bylaw": "2024/127/2099",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/127/2099",
+   "title": "Uredba o postupku, kriterijima i načinu ocjenjivanja rada zaposlenih u javnim službama",
+   "id": "2024/127/2099#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 5, čl. 20, čl. 22",
+   "bylaw_quote": "Čelnik nadležnog tijela državne uprave propisuje oblik i sadržaj Izvješća iz stavka 4. ovoga članka pravilnikom iz članka 20. ove Uredbe.",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 10 st. 13 (NN 155/23, 2023/155/2359)",
+   "law_quote": "Zbog specifičnosti poslova pojedinih javnih službi ministar nadležan za pojedinu javnu službu, uz kriterije određene uredbom iz stavka 9. ovoga članka, pravilnikom utvrđuje posebne kriterije za ocjenjivanje učinkovitosti rada službenika i namještenika u tim javnim službama.",
+   "explanation": "The Zakon lets the competent minister set by pravilnik only 'posebne kriterije' for the public service concerned. Čl. 20 of the Uredba widens this to 'utjecaj i način ocjenjivanja' of the posebni kriteriji and of the general criteria (čl. 19 st. 2, 21, 22, 23), čl. 4 st. 5 adds the form and content of the Izvješće, and čl. 22 leaves the rules for rating heads of public services to the same pravilnik. Čl. 10 st. 3 says the procedure and criteria are those 'propisanim uredbama iz stavaka 8. i 9.', so the Vlada cannot hand the rest of the procedure to ministers. The pravilnici made on this basis (e.g. 2026/7/42 and 2026/85/1069) in fact regulate Izvješće form and committee size.",
+   "defence": "The Zakon's phrase 'način' of rating in čl. 10 st. 9 is for the Vlada, which may allocate technical details (a form) to the sector minister who knows the service; the minister's rules remain subordinate to the Uredba.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-04",
+  "bylaw": "2024/22/351",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/22/351",
+   "title": "Uredba o načinu primjene standardnih mjerila u postupku vrednovanja i klasifikacije radnih mjesta u državnoj službi i javnim službama",
+   "id": "2024/22/351#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 6",
+   "bylaw_quote": "a isti su utvrđeni Procjenom rizika",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 9 st. 2 t. f (NN 155/23, 2023/155/2359)",
+   "law_quote": "opasnost za vlastiti život i zdravlje u obavljanju poslova te nepovoljni radni uvjeti koji su stalno obilježje radnog mjesta",
+   "explanation": "The Zakon defines the standardno mjerilo 'posebni uvjeti rada' by the factual features of the job (danger to life and health, unfavourable conditions that are a permanent feature). The Uredba adds that the conditions must be 'utvrđeni Procjenom rizika', i.e. recorded in the employer's risk assessment. A job with a real permanent hazard that the employer failed to list in its Procjena rizika would score nothing on this criterion, which narrows the statutory definition and lowers the platni razred and coefficient. Čl. 9 st. 3 authorises only the 'način primjene' of the mjerila, not a documentary condition on their existence. Checked: no other Zakon provision on posebni uvjeti rada.",
+   "defence": "A risk assessment is the objective, mandatory record of hazards at work, so tying the criterion to it is a method of applying it (način primjene), and avoids unverifiable claims.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-05",
+  "bylaw": "2024/22/351",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/22/351",
+   "title": "Uredba o načinu primjene standardnih mjerila u postupku vrednovanja i klasifikacije radnih mjesta u državnoj službi i javnim službama",
+   "id": "2024/22/351#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 6",
+   "bylaw_quote": "Radna mjesta razvrstavaju se u platne razrede prema broju bodova utvrđenom u postupku vrednovanja, i to:",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 14 st. 3 (NN 155/23, 2023/155/2359)",
+   "law_quote": "Nazive radnih mjesta, uvjete za raspored, klasifikaciju radnih mjesta i pripadajući platni razred te koeficijente za obračun plaće u državnim tijelima utvrđuje Vlada uredbom na prijedlog tijela državne uprave nadležnog za službeničke odnose, uz prethodno mišljenje Vijeća",
+   "explanation": "The Uredba fixes the point bands that decide which of the 16 platni razredi a job falls into. Čl. 14 st. 3 and 4 and čl. 27 st. 2 and 3 assign the 'klasifikacija radnih mjesta i pripadajući platni razred' to the Vlada's uredbe under čl. 14, made with the prior opinion of the Vijeće za praćenje; the preamble cites only čl. 9 st. 3 (način primjene mjerila), which has no Vijeće opinion step. The mapping from points to platni razred is thus set under a different delegation and procedure from the one the Zakon prescribes for it. Defence is strong because čl. 9 st. 3 itself speaks of 'klasifikacije'.",
+   "defence": "Čl. 9 st. 3 covers 'postupak vrednovanja i klasifikacije', and čl. 27 st. 1 says razvrstavanje follows from vrednovanje; the points bands are the method of that application. The Vlada adopts both uredbe, so no body is bypassed apart from the Vijeće, whose opinion is not a validity condition.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-07",
+  "bylaw": "2026/7/42",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/7/42",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada zaposlenika Državne ergele Đakovo i Lipik",
+   "id": "2026/7/42#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1",
+   "bylaw_quote": "oblik i sadržaj Izvješća o učinkovitosti rada te ukupan broj članova Povjerenstva za predlaganje konačne ocjene",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 10 st. 13 (NN 155/23, 2023/155/2359)",
+   "law_quote": "Zbog specifičnosti poslova pojedinih javnih službi ministar nadležan za pojedinu javnu službu, uz kriterije određene uredbom iz stavka 9. ovoga članka, pravilnikom utvrđuje posebne kriterije za ocjenjivanje učinkovitosti rada službenika i namještenika u tim javnim službama.",
+   "explanation": "The preamble rests on čl. 10 st. 13, which authorises only 'posebne kriterije'. The Pravilnik also fixes the Izvješće form (čl. 4 st. 2 and the Obrazac), the size of the Povjerenstvo (čl. 5 st. 2) and of the Odbor (čl. 6 st. 2) and who may sit on them. These are procedure and composition, which čl. 10 st. 3 and čl. 29 st. 4 reserve to the Vlada's uredbe. The Pravilnik relies on the Uredba 127/24 (čl. 4 st. 5, čl. 7 st. 4, čl. 15 st. 3) delegating them to it, but that delegation itself exceeds the Zakon (see finding on 2024/127/2099), so the ministerial rule has no firm statutory basis; the preamble cites only the Zakon and the Uredba generally.",
+   "defence": "The Pravilnik is made 'u vezi' with the Uredba, which expressly assigns these matters to the pravilnik; a minister applying an express Vlada delegation is not acting on his own.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-08",
+  "bylaw": "2026/7/42",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/7/42",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada zaposlenika Državne ergele Đakovo i Lipik",
+   "id": "2026/7/42#2",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 and čl. 7-10 (no provision on utjecaj)",
+   "bylaw_quote": "kriteriji, utjecaj i način ocjenjivanja kriterija učinkovitosti rada zaposlenika Državne ergele Đakovo i Lipik",
+   "law_provision": "Uredba o postupku, kriterijima i načinu ocjenjivanja rada zaposlenih u javnim službama, čl. 20 (NN 127/24, 2024/127/2099)",
+   "law_quote": "utjecaj i način ocjenjivanja posebnih kriterija učinkovitosti",
+   "explanation": "Čl. 20 of the Uredba requires the pravilnik to prescribe the 'utjecaj i način ocjenjivanja' of the posebni and the general criteria, and the title and čl. 1 of the Pravilnik claim to do so. Čl. 7-10 only list the criteria, and the Obrazac has each criterion rated on the five-step scale with a free overall proposal by the supervisor (III), with no rule on how criteria rates combine, whether any criterion weighs more, or what a 'ne zadovoljava' on one criterion does. 'Utjecaj' is therefore left unregulated, so the Povjerenstvo has no rule to follow for a rating that can end in termination under čl. 10 st. 7 of the Zakon.",
+   "defence": "The 'utjecaj' may be read as covered by the form: the supervisor weighs each rated criterion, and the Povjerenstvo decides; the Uredba does not demand numeric weights.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-09",
+  "bylaw": "2026/7/42",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/7/42",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada zaposlenika Državne ergele Đakovo i Lipik",
+   "id": "2026/7/42#3",
+   "category": "contra_legem",
+   "bylaw_provision": "Obrazac Izvješća, II.3.a (čl. 4 st. 2)",
+   "bylaw_quote": "drugih poslova za potrebe Državne ergele izvan radnog vremena bez posebnog naloga",
+   "law_provision": "Zakon o radu, čl. 65 st. 1 (NN 93/14, 2014/93/1872; st. 1 not changed by NN 151/22)",
+   "law_quote": "radnik je na pisani zahtjev poslodavca dužan raditi duže od punog, odnosno nepunog radnog vremena (prekovremeni rad)",
+   "explanation": "The report form tells the supervisor to rate under 'odnos prema radnim obvezama' the employee's 'zainteresiranost' for doing other work for the Ergela 'izvan radnog vremena bez posebnog naloga' (outside working hours without a specific order). The Uredba (čl. 21 t. 1) names only 'odnos prema radnim obvezama'. Under Zakon o radu čl. 65 work beyond full time is overtime, owed only on the employer's written request (st. 1-2) and capped (st. 3-4). A criterion that scores willingness to work unrequested extra hours lowers the rating of an employee who does not, and a 'ne zadovoljava' ends service (Zakon o plaćama čl. 10 st. 7). The Zakon o radu also forbids overtime for some groups (st. 5) or needs consent (st. 6). Checked: the Zakon o plaćama and the Uredba contain no such criterion.",
+   "defence": "'Zainteresiranost' is a soft indicator of attitude, not a duty to work extra hours; a rating is a supervisor's assessment of engagement and nobody is obliged to work overtime.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-10",
+  "bylaw": "2026/85/1069",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/85/1069",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada radnika Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+   "id": "2026/85/1069#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1",
+   "bylaw_quote": "oblik i sadržaj Izvješća o učinkovitosti rada (u daljnjem tekstu: Izvješće) te ukupan broj članova Povjerenstva za predlaganje konačne ocjene",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 10 st. 13 (NN 155/23, 2023/155/2359)",
+   "law_quote": "Zbog specifičnosti poslova pojedinih javnih službi ministar nadležan za pojedinu javnu službu, uz kriterije određene uredbom iz stavka 9. ovoga članka, pravilnikom utvrđuje posebne kriterije za ocjenjivanje učinkovitosti rada službenika i namještenika u tim javnim službama.",
+   "explanation": "Same defect as in the Ergela Pravilnik 2026/7/42: the preamble rests on čl. 10 st. 13 (only 'posebni kriteriji'), while the Pravilnik fixes the form of the Izvješće (čl. 4 st. 8 and Obrazac), the size of the Povjerenstvo (čl. 5 st. 2) and the Odbor (čl. 6 st. 2). Composition of the Odbor is reserved to the Vlada's uredbe by čl. 29 st. 4 of the Zakon; the ministerial power exists only through the Uredba's own sub-delegation.",
+   "defence": "The Uredba (čl. 4 st. 5, 7 st. 4, 15 st. 3) expressly assigns these matters to the sector pravilnik, and the Pravilnik is made 'u vezi' with it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-11",
+  "bylaw": "2026/85/1069",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/85/1069",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada radnika Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+   "id": "2026/85/1069#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 2 and čl. 6 st. 2",
+   "bylaw_quote": "Povjerenstvo ima pet članova, od kojih je jedan predstavnik radničkog vijeća, a ostali se imenuju iz redova radnika.",
+   "law_provision": "Uredba o postupku, kriterijima i načinu ocjenjivanja rada zaposlenih u javnim službama, čl. 7 st. 3 (NN 127/24, 2024/127/2099)",
+   "law_quote": "najmanje jedan mora biti predstavnik radničkog vijeća ako je ono utemeljeno, odnosno predstavnik sindikata koji je preuzeo prava i obveze radničkog vijeća ukoliko radničko vijeće nije utemeljeno",
+   "explanation": "The Uredba requires a works-council representative only if a council exists, and otherwise a representative of the union that took over the council's rights. The Pravilnik (for both the Povjerenstvo and, in čl. 6 st. 2, the Odbor) requires a works-council representative unconditionally and omits the union fallback; the sister Pravilnik for the Ergela (2026/7/42, čl. 5 st. 2 and čl. 6 st. 2) keeps it. If the Agency has no radničko vijeće, the bodies cannot be lawfully constituted, and any rating decided without them is open to challenge; čl. 29 st. 4 of the Zakon also makes the Uredba the source of the composition rules.",
+   "defence": "The Pravilnik may assume the Agency has a works council; and the Uredba (higher act) applies directly through čl. 3 of the Pravilnik, filling the gap.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-12",
+  "bylaw": "2026/85/1069",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/85/1069",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada radnika Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+   "id": "2026/85/1069#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4 st. 2-3",
+   "bylaw_quote": "Neposredno nadređeni radnik i radnik polugodišnje i na kraju kalendarske godine obavljaju pregled onoga što je do tada ostvareno.",
+   "law_provision": "Zakon o plaćama u državnoj službi i javnim službama, čl. 10 st. 13 (NN 155/23, 2023/155/2359)",
+   "law_quote": "Zbog specifičnosti poslova pojedinih javnih službi ministar nadležan za pojedinu javnu službu, uz kriterije određene uredbom iz stavka 9. ovoga članka, pravilnikom utvrđuje posebne kriterije za ocjenjivanje učinkovitosti rada službenika i namještenika u tim javnim službama.",
+   "explanation": "The Pravilnik imposes new procedural duties on supervisor and employee (planning of key tasks for the year, half-yearly and year-end review) that appear neither in the Zakon nor in the Uredba, whose čl. 4 st. 2 only requires monitoring 'na prikladan način, sukladno prirodi posla'. Čl. 10 st. 13 allows the minister only 'posebne kriterije', and Uredba čl. 20 only 'utjecaj i način ocjenjivanja' of criteria. The sister Pravilnik for the Ergela has no such duties. Whether a failure to hold a review affects the validity of the rating is not stated.",
+   "defence": "These are implementation details of the Uredba's duty to monitor work (čl. 4 st. 2, čl. 6) and of the 'način ocjenjivanja' in čl. 20, and they benefit the employee.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-13",
+  "bylaw": "2026/85/1069",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/85/1069",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada radnika Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+   "id": "2026/85/1069#4",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 and čl. 7-11 (no provision on utjecaj)",
+   "bylaw_quote": "kriteriji, utjecaj i način ocjenjivanja kriterija učinkovitosti rada radnika Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+   "law_provision": "Uredba o postupku, kriterijima i načinu ocjenjivanja rada zaposlenih u javnim službama, čl. 20 (NN 127/24, 2024/127/2099)",
+   "law_quote": "utjecaj i način ocjenjivanja posebnih kriterija učinkovitosti",
+   "explanation": "As in the Ergela Pravilnik: the title and čl. 1 promise 'utjecaj i način ocjenjivanja', but čl. 7-10 only list criteria, and the Obrazac has the supervisor rate each criterion on the five-step scale and then freely propose an overall rating. No provision says how criteria combine or whether any weighs more. Čl. 11 st. 1 only describes the five ratings.",
+   "defence": "The 'utjecaj' can be read as satisfied by the form, with the Povjerenstvo deciding on the overall rating; the Uredba prescribes no numeric weights.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G404-14",
+  "bylaw": "2026/85/1069",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/85/1069",
+   "title": "Pravilnik o kriterijima, utjecaju i načinu ocjenjivanja kriterija učinkovitosti rada radnika Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+   "id": "2026/85/1069#5",
+   "category": "contra_legem",
+   "bylaw_provision": "Obrazac Izvješća, II.3.a (čl. 4 st. 8)",
+   "bylaw_quote": "drugih poslova za potrebe Agencije za plaćanja izvan radnog vremena bez posebnog naloga",
+   "law_provision": "Zakon o radu, čl. 65 st. 1 (NN 93/14, 2014/93/1872; st. 1 not changed by NN 151/22)",
+   "law_quote": "radnik je na pisani zahtjev poslodavca dužan raditi duže od punog, odnosno nepunog radnog vremena (prekovremeni rad)",
+   "explanation": "Same criterion as in the Ergela Pravilnik: the form rates the employee's 'zainteresiranost' for doing other work for the Agency outside working hours without a specific order, under 'odnos prema radnim obvezama'. Zakon o radu čl. 65 makes extra hours an overtime duty only on written request and with limits, and the Uredba čl. 21 t. 1 names only 'odnos prema radnim obvezama'. Rating willingness to work unrequested hours puts pressure on employees to give unpaid time, and a 'ne zadovoljava' ends service (čl. 11 st. 2 of the Pravilnik; Zakon o plaćama čl. 10 st. 7).",
+   "defence": "'Zainteresiranost' measures attitude, not a duty; nobody is rated down for refusing overtime.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
