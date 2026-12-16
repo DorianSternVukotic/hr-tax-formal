@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G396-00",
+  "bylaw": "2008/151/4119",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "medium",
+  "category": "ultra_vires (orphan: authorising provision deleted, bylaw never repealed)",
+  "bylaw_provision": "preambula (and čl. 1-4)",
+  "bylaw_quote": "Na temelju članka 216. stavka 5. Zakona o sigurnosti prometa na cestama",
+  "law_provision": "ZSPC čl. 216 st. 5 (2008/67/2224), deleted by 2013/80/1670 čl. 9 (in force on EU accession, 1.7.2013); čl. 211 st. 5-6 as rewritten by 2017/108/2491 čl. 19",
+  "law_quote": "Stavci 3., 4. i 5. brišu se.",
+  "reason": "The bylaw's only basis, čl. 216 st. 5 (minister, with the education minister, sets age limits for pupils' training and driving of C1/C), was deleted by 2013/80/1670 čl. 9 from 1 July 2013; that act has no transitional clause keeping the bylaw, and no later act in the cache (2017/108/2491 incl. its čl. 49 repeal list, 2017/132/3037, any other act citing it) repealed or replaced it, so it is formally in force but an orphan, not a lapsed act. The 2017 rewrite of čl. 211 put pupils' training from 16 (category C only) and the training sequence into the Zakon itself with no delegation, and no other ZSPC provision authorises pupils' age rules (čl. 217 st. 9 covers police vehicles only). The orphan still sets conditions: čl. 4 st. 2 makes the B/C1 licence depend on completing school and sets C at 19, contrary to čl. 217 (graded separately in G396-01); its čl. 2-3 are now largely restated by čl. 211 st. 5-6. A bylaw with no legal basis that is still published as in force and still states licence conditions is a real conflict in application: medium.",
+  "one_line": "The rulebook on pupil truck drivers lost the article of the road-safety law that authorised it in 2013, was never repealed, and still states licence rules of its own."
+ },
+ {
+  "key": "G396-01",
+  "bylaw": "2008/151/4119",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 4 st. 2",
+  "bylaw_quote": "a nakon navršenih 19 godina starosti, dobivaju vozačku dozvolu za upravljanje motornim vozilom C kategorije",
+  "law_provision": "ZSPC čl. 217 st. 1 t. 9 and st. 2 (2013/80/1670 čl. 10; 'minimalna' -> 'najniža' by 2019/70/1450 čl. 38); Zakon o prijevozu u cestovnom prometu čl. 7 (2018/41/784; 2021/30/646 čl. 5)",
+  "law_quote": "starosna dob za upravljanje vozilom C i CE kategorije je 18 godina, ukoliko vozač posjeduje početne kvalifikacije dobivene sukladno propisu kojim se uređuje prijevoz u cestovnom prometu",
+  "reason": "Age 19 for category C copies the 2008 Zakon (čl. 216 st. 2: 'navršenih 19 godina ... C kategorije'); since 1 July 2013 čl. 217 sets C at 21 (st. 1 t. 9) or at 18 for a holder of the initial qualification (st. 2), and the bylaw, which has no basis since then (G396-00), was never adjusted. The reviewer's direction is only half right: the road-transport law lets graduates of the 'vozač motornog vozila' school programme acquire the initial qualification through school (2018/41/784 čl. 7 st. 3; 2021/30/646 čl. 5: the SSO is issued with the school certificate), and čl. 211 st. 1 itself presumes these schools meet čl. 217 st. 2. For the pupils this bylaw addresses the statutory age is therefore 18, and its 19 delays a licence the Zakon grants by a year; for anyone lacking the qualification it undercuts the statutory 21. Either way čl. 4 st. 2 contradicts čl. 217; high because for its main addressees it restricts a statutory entitlement with no legal basis (whether a given school's programme yields the SSO is a fact outside the texts).",
+  "one_line": "The pupil-driver rulebook still says school-leavers get a truck licence at 19, while the law now says 18 for those with the professional qualification the school gives, and 21 otherwise."
+ },
+ {
+  "key": "G396-02",
+  "bylaw": "2008/151/4119",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 2",
+  "bylaw_quote": "mogu započeti s osposobljavanjem za vozače motornih vozila C1 i C kategorije i upravljati vozilima tih kategorija u sklopu procesa osposobljavanja",
+  "law_provision": "ZSPC čl. 211 st. 5 (2017/108/2491 čl. 19); čl. 217 st. 1 t. 9 as amended by 2015/64/1225 čl. 5; čl. 219 st. 2 t. f (2013/80/1670 čl. 11)",
+  "law_quote": "U točki 9. riječi: »veća od 7.500 kg« zamjenjuju se riječima: »veća od 3.500 kg«.",
+  "reason": "Since 2015/64/1225 čl. 5 the C category covers all motor vehicles over 3,500 kg other than D1, D and F, so every vehicle in the C1 range (3,500-7,500 kg) is also a C-category vehicle, and a C licence is valid for C1 vehicles (čl. 219 st. 2 t. f). The pupils sit only the C exam (bylaw čl. 4 st. 1), so training 'for C1 and C' and driving those vehicles during training from 16 gives them nothing beyond what čl. 211 st. 5 already allows (training for C and driving C vehicles from 16). The C1 wording is a leftover of the deleted čl. 216 st. 5 with no extra practical scope; the real defect is the missing legal basis (G396-00), not a wider age exception.",
+  "one_line": "Mentioning the lighter truck category next to the heavy one adds nothing, because the law's heavy-truck category already includes those vehicles."
+ },
+ {
+  "key": "G396-03",
+  "bylaw": "2008/139/3912",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 10 st. 2",
+  "bylaw_quote": "Ukoliko prometni redar tijekom obavljanja službe grubom nepažnjom ošteti ili potpuno uništi odoru, oštećena ili uništena odora zamijenit će se novom odorom, na trošak prometnog redara.",
+  "law_provision": "ZSPC čl. 5 st. 6 (2008/67/2224; 'središnjeg' deleted by 2022/85/1288 čl. 2); ZSN LPS čl. 71, 72, 76 (2008/86/2752; čl. 72 amended by 2011/61/1354 čl. 19)",
+  "law_quote": "propisat će uvjete za obavljanje poslova iz stavka 4. ovoga članka, program osposobljavanja, izgled odore i službene iskaznice",
+  "reason": "The bylaw is in force (amended by 2017/21/495 on the same basis) and its delegation, čl. 5 st. 6, covers working conditions, the training programme and the look of the uniform and ID card, not the financial liability of local officials. That liability is regulated by ZSN LPS: the official compensates damage caused intentionally or by 'krajnja nepažnja' (čl. 71), the head of department fixes the damage and its amount by rješenje, with instalments possible (čl. 72), and restoring a thing at the official's cost needs his request and a written agreement (čl. 76). The bylaw instead makes the warden pay for a whole new uniform whenever it is damaged or destroyed by gross negligence, automatically, which can exceed the actual damage (a merely damaged uniform) and bypasses the statutory procedure. Because the core duty to compensate gross-negligence damage does have a statutory basis (ZSN LPS čl. 71), this is a real conflict in measure and procedure rather than a duty created from nothing: medium, not high.",
+  "one_line": "A ministry rulebook on traffic wardens' uniforms makes a warden pay for a new uniform after damaging it, although the ministry had no power to set this and the law on local officials sets a different damage procedure."
+ },
+ {
+  "key": "G396-10",
+  "bylaw": "2009/78/1869",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 st. 3",
+  "bylaw_quote": "Troškove osposobljavanja i ispita snosi kandidat za predavača.",
+  "law_provision": "ZSPC čl. 235 t. 3 and čl. 203 st. 5 (2008/67/2224); Zakon o Hrvatskom crvenom križu 2001 čl. 9 t. 7-8, čl. 12 (2001/92/1565) and 2010 čl. 8 t. 9, čl. 29 (2010/71/2136)",
+  "law_quote": "a za koje sredstva ne ostvaruje iz prihoda jedinica lokalne i područne (regionalne) samouprave sukladno članku 30. ovoga Zakona i neposredno od korisnika usluga",
+  "reason": "It is true that ZSPC čl. 235 t. 3 (the preamble's 'stavka 3' means točka 3) does not mention costs and that the ZSPC states cost rules only for driver candidates (čl. 200 st. 5, čl. 202 st. 4, čl. 208). But the training and exam are run by the Hrvatski Crveni križ, and the Red Cross law makes training first-aid instructors its public task and lets users pay for it: in 2009 Zakon 2001/92/1565 čl. 9 t. 7 ('brine o obučavanju nastavnika za predavače prve pomoći') with čl. 12 listing income 'od djelatnosti iz članka 9. točke 7., 8. i 9.'; today 2010/71/2136 čl. 8 t. 9 (training of traffic first-aid predavači as a public authority) and čl. 29, under which the state budget funds such tasks only where the HCK does not obtain funds directly from service users. The clause sets no amount and only places the price of a voluntary professional qualification (ZSPC čl. 203 st. 5) on the doctor who seeks it, consistent with that statutory scheme, so it is not a fee without legal basis.",
+  "one_line": "Making doctors who want to teach first aid to learner drivers pay for their own instructor course fits the Red Cross law, which expects such courses to be paid by their users."
+ }
+]
