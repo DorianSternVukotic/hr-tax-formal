@@ -1,0 +1,58 @@
+[
+ {
+  "bylaw": "2014/122/2344",
+  "title": "Naputak o novčanim kaznama koje izriču građevinski inspektori u provedbi Zakona o građevinskoj inspekciji",
+  "id": "2014/122/2344#1",
+  "category": "none",
+  "bylaw_provision": "čl. 4",
+  "bylaw_quote": "a prestaje važiti danom objave podatka Državnog zavoda za statistiku o prosječnoj godišnjoj bruto plaći ostvarenoj u Republici Hrvatskoj u 2014. godini",
+  "law_provision": "",
+  "law_quote": "",
+  "explanation": "Lapsed: by its own čl. 4 it ceased on publication of the DZS 2014 average gross salary figure (early 2015), and the same ministry issued replacement Naputci (NN 40/2015 items 833-834, then NN 23/2018 items 445-446). Law amendments 145/2024 now put the komunalni redar amounts into the Zakon itself (čl. 61.a-61.d). Not reviewed further. Our consolidated law text lacks čl. 57.a-57.b, 61.a-61.f although the acts list shows 145/24 merged; the SHAKY note did not flag it.",
+  "defence": "",
+  "confidence": "sigurno",
+  "severity": "low"
+ },
+ {
+  "bylaw": "2014/122/2345",
+  "title": "Naputak o novčanim kaznama koje izriču komunalni redari u provedbi Zakona o građevinskoj inspekciji",
+  "id": "2014/122/2345#1",
+  "category": "none",
+  "bylaw_provision": "čl. 4",
+  "bylaw_quote": "a prestaje važiti danom objave podatka Državnog zavoda za statistiku o prosječnoj godišnjoj bruto plaći ostvarenoj u Republici Hrvatskoj u 2014. godini",
+  "law_provision": "",
+  "law_quote": "",
+  "explanation": "Lapsed: by its own čl. 4 it ceased on publication of the DZS 2014 average gross salary figure; replaced by NN 40/2015 item 834 and NN 23/2018 item 446, and the 2018 Naputak itself was repealed by čl. 8 of the Zakon o dopunama (NN 145/2024), which wrote the coercive fines into čl. 61.b-61.d of the Zakon. Not reviewed further.",
+  "defence": "",
+  "confidence": "sigurno",
+  "severity": "low"
+ },
+ {
+  "bylaw": "2025/58/785",
+  "title": "Pravilnik o načinu zatvaranja i označavanja zatvorenog gradilišta od strane komunalnog redara",
+  "id": "2025/58/785#1",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 3 st. 1-2",
+  "bylaw_quote": "Naredbu o zatvaranju gradilišta, odnosno dijela gradilišta komunalni redar utvrđuje zapisnikom",
+  "law_provision": "Zakon o građevinskoj inspekciji, čl. 57.a st. 1 i 2 (NN 145/2024, 2024/145/2375)",
+  "law_quote": "komunalni redar rješenjem naređuje investitoru, odnosno vlasniku i/ili izvođaču obustavu građenja zgrade",
+  "explanation": "The Zakon makes the obustava građenja zgrade a rješenje of the komunalni redar (appealable under the Zakon's appeal provisions), executed by closing the site with the sign (čl. 57.a st. 2). The Pravilnik instead says the 'naredba' is established by zapisnik, and in st. 2 the site is closed even when nobody is present, the zapisnik being delivered afterwards only 'na očitovanje'. Read literally, the order and its service are replaced by a record and an opportunity to comment, which does not match a rješenje with a legal remedy. Searched the Zakon (čl. 57.a, 57.b, 61.a-61.d, appeal article) and the authorisation in čl. 57.a st. 7, which covers only the manner of closing and marking, not the form of the order.",
+  "defence": "Čl. 2 st. 1 speaks of ordering on the spot, i.e. an oral rješenje recorded in a zapisnik as ZUP allows; čl. 57.b already presupposes a written 'rješenje o obustavi'; the sibling Pravilnik for inspectors (NN 42/2014-786) uses the same wording. So the zapisnik may only record the measure, not replace the rješenje.",
+  "confidence": "argument",
+  "severity": "medium"
+ },
+ {
+  "bylaw": "2025/58/785",
+  "title": "Pravilnik o načinu zatvaranja i označavanja zatvorenog gradilišta od strane komunalnog redara",
+  "id": "2025/58/785#2",
+  "category": "internal",
+  "bylaw_provision": "čl. 2 st. 1",
+  "bylaw_quote": "Komunalni redar naredit će zatvaranje gradilišta na licu mjesta postavljanjem službenog znaka i/ili trake",
+  "law_provision": "Zakon o građevinskoj inspekciji, čl. 57.a st. 2 (NN 145/2024)",
+  "law_quote": "Komunalni redar obustavu građenja zgrade provodi zatvaranjem gradilišta zgrade postavljanjem posebnog službenog znaka na gradilište, odnosno zgradu",
+  "explanation": "The Zakon provides for closure by posting 'posebnog službenog znaka'; the Pravilnik adds 'i/ili trake', so a tape alone could count as closure. Čl. 317 Kaznenog zakona (offence of removing or entering past a 'službeni pečat ili znak') is tied to a sign, so criminal consequences of entering past a tape alone are unclear; the sign wording in čl. 5 st. 2 also warns of a criminal offence. Doubt only; a legal text on the status of the tape would settle it.",
+  "defence": "Čl. 57.a delegates the 'način zatvaranja i označavanja', and a tape carrying the identical graphic is a manner of marking; the 2014 Pravilnik for inspectors used the same sign and tape.",
+  "confidence": "pitanje",
+  "severity": "low"
+ }
+]
