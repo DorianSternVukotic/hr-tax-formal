@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G453-00",
+  "bylaw": "2009/106/2701",
+  "kind": "single",
+  "a": {
+   "bylaw": "2009/106/2701",
+   "title": "Pravilnik o odlikovanjima i priznanjima",
+   "id": "2009/106/2701#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 4",
+   "bylaw_quote": "Nakon dobivanja pozitivnog mišljenja, provodi se postupak za dodjelu odlikovanja ili priznanja.",
+   "law_provision": "Zakon o odlikovanjima i priznanjima RH, čl. 29 (NN 20/95)",
+   "law_quote": "O prijedlozima za dodjelu odlikovanja ili priznanja stranom državljaninu pribavit će se mišljenje preko Ministarstva vanjskih poslova Republike Hrvatske s tijelom za dodjelu odlikovanja i priznanja u njegovoj državi",
+   "explanation": "Law čl. 29 only requires that the opinion of the foreign body be obtained; the decision stays with the President (čl. 2). The Pravilnik turns the opinion into a binding precondition: the procedure for the award continues only after a 'pozitivno' opinion, so a foreign body gets a veto the law does not give. Not a rights-limiting rule for individuals (the President awards at discretion), hence medium. Checked: amended by 2020/14/229, which rewrote st. 3 of the same article but left st. 4; no other article of the law or its 2006/2019 amendments mentions a binding foreign opinion.",
+   "defence": "Čl. 5 of the law authorises the Pravilnik to give 'dodatne upute za predlaganje' and 'druga pitanja'; a President who is free to refuse any award can bind himself to await a positive opinion as a matter of procedure and diplomatic courtesy.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-03",
+  "bylaw": "2019/32/676",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/32/676",
+   "title": "Pravilnik o tehničkim elementima, izdavanju i razmjeni elektroničkog računa i pratećih isprava u javnoj nabavi",
+   "id": "2019/32/676#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 9 st. 3 (with čl. 8 st. 3, čl. 9 st. 1-2, čl. 10 st. 6, čl. 14 st. 3, čl. 17 st. 3, čl. 21)",
+   "bylaw_quote": "Ministarstvo nadležno za poslove gospodarstva u suradnji s FINA-om izrađuje i objavljuje javno na svojim mrežnim stranicama Tehničku specifikaciju razmjene podataka, Specifikaciju osnovne upotrebe eRačuna i drugu dokumentaciju te sve njihove izmjene i dopune.",
+   "law_provision": "Zakon o elektroničkom izdavanju računa u javnoj nabavi, čl. 5 st. 3 (NN 94/18)",
+   "law_quote": "Čelnik središnjeg tijela državne uprave nadležnog za poslove gospodarstva, uz prethodnu suglasnost čelnika središnjeg tijela državne uprave nadležnog za poslove financija, pravilnikom propisuje tehničku specifikaciju, semantički podatkovni model, sintaksu i sintaktička pravila elemenata iz stavaka 1. i 2. ovoga članka.",
+   "explanation": "Čl. 5 st. 3 orders the minister to prescribe the technical specification by pravilnik. The Pravilnik instead leaves the specification, the 'Specifikacija osnovne upotrebe' (file size, attachments, link content) and the message formats to documents that the Ministry and FINA draw up and publish only on a website, with later changes at will, and then binds users to them (čl. 8 st. 3, čl. 9 st. 1-2, čl. 10 st. 6, čl. 14 st. 3, čl. 17 st. 3, čl. 21). Binding rules that are not published in Narodne novine conflict with Ustav čl. 90 st. 1-2 and with the delegation, which names the pravilnik itself as the instrument. I searched the whole law for another basis for such a document (čl. 3 st. 2 incorporates the EN 16931 norm by reference, which covers the semantic model and syntax lists but not the platform specification or the use specification).",
+   "defence": "The technical specification is a living IT interface description that cannot sensibly be republished in NN each time; the law itself (čl. 3 st. 2) incorporates a norm that is not published in NN either.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-04",
+  "bylaw": "2019/32/676",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/32/676",
+   "title": "Pravilnik o tehničkim elementima, izdavanju i razmjeni elektroničkog računa i pratećih isprava u javnoj nabavi",
+   "id": "2019/32/676#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 22 st. 2",
+   "bylaw_quote": "Izdavatelj eRačuna i/ili naručitelj i/ili informacijski posrednik je dužan u roku od dva dana, računajući od dana kada su nastupile tehničke poteškoće, otkloniti nastale tehničke poteškoće",
+   "law_provision": "Zakon o elektroničkom izdavanju računa u javnoj nabavi, čl. 6 st. 5 (NN 94/18)",
+   "law_quote": "Međusobni odnosi naručitelja ili izdavatelja elektroničkog računa s informacijskim posrednicima, koji nastanu pružanjem usluge zaprimanja i slanja elektroničkih računa i pratećih isprava, uređuju se ugovorom.",
+   "explanation": "The delegation in čl. 5 st. 3 covers the technical specification and data model of the invoice elements. The Pravilnik also imposes behavioural duties and a hard two-day deadline on issuers, purchasers and intermediaries to remove technical faults (čl. 22 st. 2), duties to notify FINA by e-mail or telephone (st. 1, 3, 4), registration and application duties (čl. 11, čl. 12) and certificate duties (čl. 10 st. 4). The law does not set these duties; čl. 6 st. 5 leaves relations between purchasers/issuers and intermediaries to contract, and čl. 14 sanctions only non-conformity with the norm and failure to issue. I searched the law for any provision on outage, registration or notification and found none. Duties imposed without a statutory basis are high under the severity scale.",
+   "defence": "Čl. 1 of the Pravilnik and the nature of a central platform justify operating rules; the duties bind only participants who choose to connect, and registration is only the technical way to entrust FINA under čl. 6 st. 2.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-05",
+  "bylaw": "2019/32/676",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/32/676",
+   "title": "Pravilnik o tehničkim elementima, izdavanju i razmjeni elektroničkog računa i pratećih isprava u javnoj nabavi",
+   "id": "2019/32/676#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 14 st. 1",
+   "bylaw_quote": "zaprimiti i slati eRačun putem centralne platforme",
+   "law_provision": "Zakon o elektroničkom izdavanju računa u javnoj nabavi, čl. 6 st. 3-4 (NN 94/18)",
+   "law_quote": "Sektorski naručitelji usluge informacijskog posredništva zaprimanja i slanja elektroničkih računa mogu povjeriti bilo kojem informacijskom posredniku registriranom na području Republike Hrvatske ili druge države članice.",
+   "explanation": "Čl. 14 st. 1 obliges public purchasers, sector purchasers and the public purchasers for whom FINA is not the mandatory intermediary to receive and send eRačun 'putem centralne platforme'. Čl. 6 st. 3-4 give sector purchasers and the local-government group a free choice of any intermediary registered in Croatia or another Member State. If 'putem centralne platforme' means that the purchaser itself must connect to the FINA platform (čl. 10 st. 1, 4 say users connect directly), the choice of intermediary is narrowed contrary to the law and to freedom to provide services for intermediaries in other Member States. The defence is that the law itself (čl. 3 t. 3) obliges other intermediaries to connect to the platform, so exchange necessarily runs through it.",
+   "defence": "Čl. 3 t. 3 requires other intermediaries to connect to FINA's platform, so the clause only describes the exchange route; 'ili njihov informacijski posrednik' keeps the choice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-06",
+  "bylaw": "2019/32/676",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/32/676",
+   "title": "Pravilnik o tehničkim elementima, izdavanju i razmjeni elektroničkog računa i pratećih isprava u javnoj nabavi",
+   "id": "2019/32/676#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16 st. 2",
+   "bylaw_quote": "FINA će takav eRačun smatrati računom koji je izdan u vezi s izvršenjem ugovora iz javne nabave i naplatiti naknadu",
+   "law_provision": "Zakon o elektroničkom izdavanju računa u javnoj nabavi, čl. 1 st. 1 (NN 94/18)",
+   "law_quote": "Ovaj se Zakon primjenjuje na elektroničke račune koji su izdani na temelju ugovora o javnoj nabavi ili okvirnih sporazuma sklopljenih sukladno posebnom zakonu kojim se uređuje javna nabava.",
+   "explanation": "The law applies only to invoices issued under public-procurement contracts, and čl. 6 st. 8 lets the minister set the fee for FINA's services for such invoices. Čl. 16 st. 2 creates a fiction: an invoice that was not issued in connection with a procurement contract is deemed one, and FINA charges the fee under the fee pravilnik. A fee on an invoice outside the law's scope, created by a deeming rule in a bylaw, has no statutory basis (Ustav čl. 16, 90). I searched the law for a provision that would extend the fee beyond procurement invoices (čl. 1 st. 2-4, čl. 6) and found none.",
+   "defence": "FINA cannot verify the legal basis of each invoice (st. 1) and the fee is paid by the public purchaser who chose to receive the invoice through FINA; the fiction is an administrative rule of convenience.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-08",
+  "bylaw": "2019/32/677",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/32/677",
+   "title": "Pravilnik o vrsti i visini naknada za usluge zaprimanja i slanja elektroničkih računa za javne naručitelje u javnoj nabavi",
+   "id": "2019/32/677#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1 and tarifna stavka 2 of the Cjenik",
+   "bylaw_quote": "Naknada za uslugu korištenja centralne platforme od strane javnih naručitelja propisanih Zakonom sadrži naknadu FINE za:",
+   "law_provision": "Zakon o elektroničkom izdavanju računa u javnoj nabavi, čl. 6 st. 8 (NN 94/18)",
+   "law_quote": "Visinu naknade za usluge zaprimanja i slanja elektroničkih računa za javne naručitelje, koji usluge informacijskog posredništva zaprimanja i slanja elektroničkih računa povjeravaju Financijskoj agenciji, pravilnikom propisuje čelnik središnjeg tijela državne uprave nadležnog za poslove gospodarstva.",
+   "explanation": "Čl. 6 st. 8 empowers the minister to set the amount of the fee for 'usluge zaprimanja i slanja elektroničkih računa'. The Pravilnik also creates a second, separate fee for 'korištenje centralne platforme' (10 kn per purchaser or organisational unit per month, covering registration, certificates, changes of data, storage and so on) and makes every organisational unit a payer (čl. 7 st. 2). The law names no fee for using the platform, registering or storing; čl. 6 st. 7 even excludes system integration from the intermediary's services. I searched the whole law (čl. 3 t. 3, čl. 6, čl. 8, čl. 10) for a basis. A fee payable by public bodies without a statutory basis is high.",
+   "defence": "FINA's central platform is the means of 'zaprimanje i slanje' under čl. 3 t. 3, so a platform charge is part of the fee for that service; the law delegates the amount of the fee wholesale.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-09",
+  "bylaw": "2019/32/677",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/32/677",
+   "title": "Pravilnik o vrsti i visini naknada za usluge zaprimanja i slanja elektroničkih računa za javne naručitelje u javnoj nabavi",
+   "id": "2019/32/677#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 1-4",
+   "bylaw_quote": "Nakade iz stavaka 1. i 2. ovog članka plaćaju se na račun FINE na temelju izdanog eRačuna.",
+   "law_provision": "Zakon o elektroničkom izdavanju računa u javnoj nabavi, čl. 6 st. 5 (NN 94/18)",
+   "law_quote": "Međusobni odnosi naručitelja ili izdavatelja elektroničkog računa s informacijskim posrednicima, koji nastanu pružanjem usluge zaprimanja i slanja elektroničkih računa i pratećih isprava, uređuju se ugovorom.",
+   "explanation": "The delegation is only for the amount ('visinu') of the fee, while the relationship with the intermediary is left to contract (čl. 6 st. 5). The Pravilnik also fixes the billing period, monthly payment, the invoice basis and default interest (st. 4: 'FINA zaračunava zakonske zatezne kamate'), and defines who is liable to pay (čl. 7). These are terms of the contractual relationship and a duty to pay interest, not 'visina'. Default interest follows from the general law of obligations in any case, which is the defence; the monthly billing and payer rules are not.",
+   "defence": "Statutory default interest and billing rules only restate general obligations law and are the natural complement to a fee tariff.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-11",
+  "bylaw": "2023/28/469",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/469",
+   "title": "Uredba o postupcima koji prethode sklapanju pravnih poslova u svrhu stjecanja prava vlasništva Agencije za pravni promet i posredovanje nekretninama",
+   "id": "2023/28/469#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 2 (applied to swaps by čl. 7 st. 3)",
+   "bylaw_quote": "Najviša cijena nekretnine koja se kupuje za privremeno ili trajno stambeno zbrinjavanje određuje se u iznosu do 2.000,00 eura",
+   "law_provision": "Zakon o obnovi zgrada oštećenih potresom ..., čl. 74 st. 4 (NN 21/23)",
+   "law_quote": "Za stjecanje i raspolaganje nekretninama u svrhu provedbe ovoga Zakona Vlada će Uredbom propisati postupak i procjenu utvrđivanja vrijednosti nekretnina.",
+   "explanation": "Čl. 74 st. 4 authorises the Government to prescribe the procedure and the method of valuation. Čl. 5 st. 2 sets a substantive absolute ceiling of 2,000 / 1,750 eur per m2 on what the Agency may pay, independent of the valuation, and čl. 5 st. 4 caps even the 20 percent uplift by that ceiling. A fixed price limit is a substantive condition on property transactions of owners (Ustav čl. 48-50), not a procedure or a valuation method. I searched the law for a price cap per m2 or a rule on purchase price (čl. 74-76, 89, 93) and found only the 20 percent equivalence for swaps (čl. 75 st. 3); the cap is not in the law.",
+   "defence": "Purchases are voluntary; a spending limit for the Agency is an element of how value is established and the funds are state funds, so the limit is within 'procjena utvrđivanja vrijednosti'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G453-12",
+  "bylaw": "2023/28/469",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/28/469",
+   "title": "Uredba o postupcima koji prethode sklapanju pravnih poslova u svrhu stjecanja prava vlasništva Agencije za pravni promet i posredovanje nekretninama",
+   "id": "2023/28/469#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 8 st. 2-3",
+   "bylaw_quote": "Građevinsko zemljište za potrebe izgradnje građevina temeljem odredbe članka 89. Zakona osigurat će se putem gradova, općina i županija na čijem se području planira izgradnja",
+   "law_provision": "Zakon o obnovi zgrada oštećenih potresom ..., čl. 89 st. 3-4 (NN 21/23)",
+   "law_quote": "Zemljište za gradnju zgrada iz stavka 1. ovoga članka osigurat će u svoje ime, a za račun Republike Hrvatske Agencija za pravni promet i posredovanje nekretninama.",
+   "explanation": "Čl. 89 st. 3 puts the duty to secure land for the Agency's buildings on the Agency itself (st. 5: by purchase), and places the duty on counties only for buildings that counties build (st. 4). The Uredba creates a ranking: first land through cities, municipalities and counties and from state property, and only if that fails an open call for purchase (čl. 8 st. 3). This imposes a duty on local units and subordinates the statutory purchase power to a condition that the law does not set. The Uredba is also only authorised for 'postupak i procjenu' (čl. 74 st. 4).",
+   "defence": "Čl. 74 st. 3 and 89 st. 5 are permissive ('ovlaštena'), and a priority for existing public land is a procedural order for using that power; 'osigurat će se putem' does not command local units.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
