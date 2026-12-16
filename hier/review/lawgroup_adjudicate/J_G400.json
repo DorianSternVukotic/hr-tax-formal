@@ -1,0 +1,142 @@
+[
+ {
+  "key": "G400-01",
+  "bylaw": "2016/69/1653",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/69/1653",
+   "title": "Pravilnik o postupku uzbunjivanja stanovništva",
+   "id": "2016/69/1653#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13. st. 1. i 2.",
+   "bylaw_quote": "Centri 112 i pravne osobe iz članka 3. ovog Pravilnika dužni su redovno provoditi ispitivanje ispravnosti sirena i sustava za uzbunjivanje svake prve subote u mjesecu u 12 sati",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 38. st. 1. i 3. (NN 82/15)",
+   "law_quote": "dužni su uspostaviti i održavati sustav uzbunjivanja u perimetru stvarnih rizika za građane",
+   "explanation": "Čl. 3 of the Pravilnik brings in, besides the operators of čl. 38 of the Zakon, fire brigades, 'ostali vlasnici i korisnici sirena', owners of public-address systems, electronic media and telecom providers. Čl. 13 then imposes a monthly test at a fixed hour and a reporting duty on all of them. The Zakon puts a duty to establish and maintain an alarm system only on the operators in čl. 38 st. 1 and sanctions only those (čl. 87). I searched the whole Zakon (uzbunjiv*, sirene, ispitivanj*, medij*): čl. 68 binds media only to give free use of their network and publish official announcements, and čl. 39 binds large buildings to an internal system; none provides a test or reporting duty for other holders of sirens, media or telecom providers. A duty on private persons without a legal basis (Ustav čl. 16, 50).",
+   "defence": "čl. 42 authorises a 'pravilnik o postupku uzbunjivanja stanovništva' and regular testing is part of the procedure and of 'održavati' in čl. 38; the Ministry runs the unified system (čl. 12).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G400-02",
+  "bylaw": "2016/69/1653",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/69/1653",
+   "title": "Pravilnik o postupku uzbunjivanja stanovništva",
+   "id": "2016/69/1653#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 13. st. 3.",
+   "bylaw_quote": "sirene se mogu uključivati i koristiti i u slučajevima izvanrednog ispitivanja za potrebe razvoja i rekonstrukcije sustava za uzbunjivanje, održavanja vježbi i obilježavanja događaja značajnih za Republiku Hrvatsku uz prethodno pribavljenu pisanu suglasnost Državne uprave",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 38. st. 4. (NN 82/15)",
+   "law_quote": "dužne su na idejni projekt sustava za uzbunjivanje prije instaliranja vlastitog sustava za uzbunjivanje ishoditi suglasnost",
+   "explanation": "The Zakon requires the authority's consent only for the design project of an alarm system before installation. The Pravilnik adds a second, permanent consent requirement for any use of sirens (of all holders in čl. 3, including owners who are not operators) for tests, exercises and commemorations. This limits the use of one's own property and creates an administrative permit without a basis in the Zakon (searched čl. 12, 38, 39, 42, 50 and the penal provisions for any consent connected with use of sirens: none).",
+   "defence": "The consent protects the single national signal (a false 'prestanak opasnosti' signal could cause panic) and fits the Ministry's role in čl. 12 as manager of the unified alarm system; it concerns sirens connected to that system.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G400-04",
+  "bylaw": "2016/61/1527",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/61/1527",
+   "title": "Uredba o jedinstvenim znakovima za uzbunjivanje",
+   "id": "2016/61/1527#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6. st. 4.",
+   "bylaw_quote": "Vlasnici i korisnici objekata u kojima se okuplja ili istodobno boravi više od 250 ljudi, kao što su odgojne, obrazovne, zdravstvene i druge ustanove, prometni terminali, sportske dvorane, stadioni, trgovački centri, hoteli, autokampovi, proizvodni prostori i slično, dužni su nabaviti službene plakate",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 41. st. 2. i čl. 46. st. 2. (NN 82/15)",
+   "law_quote": "Obavijest o jedinstvenom europskom broju za hitne službe 112 i znakovi za uzbunjivanje moraju biti istaknuti na vidljivom mjestu u svim javnim ustanovama i stambenim zgradama.",
+   "explanation": "Čl. 46 st. 2 authorises the Government to issue an uredba on 'jedinstveni znakovi za uzbunjivanje' (the signals). The duty to buy official posters and display them is set by the law in čl. 41 st. 2 only for public institutions and residential buildings, and sanctioned (čl. 87) only for čl. 41 st. 3. The Uredba extends the duty to private owners and users of hotels, shopping centres, stadiums, camps and production premises (borrowing the 250-person class of čl. 39, which concerns internal alarm systems, not posters). Searched čl. 39, 41, 80: čl. 80 st. 2 lists 'nabavu i postavljanje jedinstvenog plakata ... u objektima' among inspection measures but creates no duty for these owners.",
+   "defence": "Čl. 80 st. 2 shows the legislature assumed a poster duty in 'objekti' generally; čl. 39 uses the same class of buildings; posters are part of the alarm-sign regime.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G400-07",
+  "bylaw": "2017/27/593",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/27/593",
+   "title": "Uredba o sastavu i strukturi postrojbi civilne zaštite",
+   "id": "2017/27/593#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5. st. 1.",
+   "bylaw_quote": "na razini općina – postrojbe opće namjene",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 33. st. 1. (NN 82/15)",
+   "law_quote": "specijalističke postrojbe civilne zaštite osnivaju jedinice lokalne i područne (regionalne) samouprave za obavljanje specifičnih specijalističkih zadaća po svakoj pojedinoj mjeri civilne zaštite",
+   "explanation": "The Zakon lets 'jedinice lokalne i područne (regionalne) samouprave' found both general-purpose and specialist units. The Uredba allocates by level: općine only general-purpose units, counties ('na razini županija – specijalističke postrojbe') only specialist units, gradovi both. A municipality (općina) therefore cannot found a specialist unit and a county cannot found a general-purpose unit, although the law gives them the power. Čl. 33 st. 2 authorises rules on 'sastav i struktura', which is arguably not a restriction of who may found units.",
+   "defence": "'Sastav i struktura' includes the level at which each type of unit is organised; čl. 33 st. 1 says units 'mogu se osnovati' according to risk assessment, so allocating types to levels is a structural choice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G400-11",
+  "bylaw": "2021/48/967",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/48/967",
+   "title": "Pravilnik o izgledu i sadržaju službene iskaznice i značke inspektora civilne zaštite",
+   "id": "2021/48/967#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 3.",
+   "bylaw_quote": "Inspektor koji izgubi službenu iskaznicu ili službenu značku snosi troškove nabave nove.",
+   "law_provision": "Zakon o državnim službenicima, čl. 129. st. 1. (NN 155/23)",
+   "law_quote": "Državni službenik dužan je naknaditi štetu koju u službi ili u svezi sa službom namjerno ili iz krajnje nepažnje nanese državnom tijelu.",
+   "explanation": "The Pravilnik makes every inspector who loses the card or badge pay for the replacement, whatever the cause (theft, accident, slight negligence). A civil servant's duty to compensate the state is regulated by the Zakon o državnim službenicima čl. 129-134 and only for intent or gross negligence, with a procedure (čl. 130, 132); the authorisation in čl. 77 st. 2 of the Zakon o sustavu civilne zaštite covers only 'izgled i sadržaj' of the card and badge. A financial duty on an employee set by a ministerial rulebook, stricter than the statute, lacks a basis. Searched the Zakon o sustavu civilne zaštite for anything on cost of replacement: nothing.",
+   "defence": "The cost of a replacement card is an administrative fee tied to the official's own act of losing it, a normal internal service rule; it is not a 'naknada štete' under čl. 129.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G400-12",
+  "bylaw": "2021/48/967",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/48/967",
+   "title": "Pravilnik o izgledu i sadržaju službene iskaznice i značke inspektora civilne zaštite",
+   "id": "2021/48/967#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1., čl. 7.-10.",
+   "bylaw_quote": "kao i način izdavanja, zamjene i vođenja evidencije o izdanim iskaznicama i značkama",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 77. st. 2. (NN 82/15; 118/18)",
+   "law_quote": "pravilnik o izgledu i sadržaju službene iskaznice i značke inspektora civilne zaštite",
+   "explanation": "The authorisation is limited to 'izgled i sadržaj' of the card and badge. The Pravilnik also regulates issuing, replacement after loss (a duty to report, wait for invalidation in NN, return of the card on end of service) and a register of personal data of inspectors (name, workplace, unit). Compare the Zakon o Državnom inspektoratu čl. 53 st. 2, where the legislator explicitly authorises rules on 'način izdavanja, uporabe i vođenja upisnika': the omission in čl. 77 shows it was not delegated. Searched the Zakon for evidencija/izdavanje: nothing. Internal duties of a civil servant could rest on general service law.",
+   "defence": "Issuing and records are ancillary to the card and follow from the ministry's organisational powers (ZSDU, ZDS); no right of a third party is affected.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G400-13",
+  "bylaw": "2021/48/967",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/48/967",
+   "title": "Pravilnik o izgledu i sadržaju službene iskaznice i značke inspektora civilne zaštite",
+   "id": "2021/48/967#3",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1.",
+   "bylaw_quote": "Ovim Pravilnikom propisuje se izgled i sadržaj službene iskaznice te izgled i sadržaj službene značke inspektora civilne zaštite Ministarstva unutarnjih poslova",
+   "law_provision": "Zakon o sustavu civilne zaštite, čl. 77. st. 2. (NN 82/15; 118/18)",
+   "law_quote": "pravilnik o izgledu i sadržaju službene iskaznice i značke inspektora civilne zaštite i službenika",
+   "explanation": "The Zakon obliges the minister to prescribe the card and badge both of civil-protection inspectors and of 'službenika Ministarstva s posebnim ovlastima i odgovornostima'. The Pravilnik regulates only inspectors, and it repealed the 2006 Pravilnik (NN 18/06, čl. 13), which covered the officials with special powers as well. No other act for those officials was found in the NN index (title search for iskaznica/značka and civilne zaštite).",
+   "defence": "Officials with special powers may now be covered by another ministry rulebook (e.g. police cards) not found by title search; the preamble cites only st. 2 without distinguishing.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
