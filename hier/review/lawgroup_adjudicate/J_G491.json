@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G491-04",
+  "bylaw": "2024/81/1392",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/81/1392",
+   "title": "Pravilnik o razvrstavanju poslovnih subjekata prema NKD 2025",
+   "id": "2024/81/1392#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 19 st. 1 i 3",
+   "bylaw_quote": "Svi podaci iz Registra javni su podaci.",
+   "law_provision": "Zakon o službenoj statistici, čl. 57 st. 1 (NN 25/2020, 2020/25/598)",
+   "law_quote": "Podaci iz statističkih registara koriste se isključivo za statističke svrhe, odnosno radi pripremanja zbirnih (agregiranih) podataka.",
+   "explanation": "Čl. 19 declares all Register data public and (st. 3) obtains an 'izričito i neopozivo pravo za daljnje pojedinačno korištenje te objavu i diseminaciju svih podataka Registra' for 'statističke i druge svrhe'. The Register is a statistical register kept by DZS; ZSS 2020 (in force since 2020, after the Zakon o NKD) restricts use of register data to statistical purposes and aggregates, and čl. 56 st. 3 puts organisation and use of registers in a naputak of the glavni ravnatelj. The Zakon o NKD (čl. 8 st. 2) authorises only 'sadržaj, oblik i način vođenja registra', not a rule of publicity or non-statistical use. Searched ZSS 2020 and 2026/69/836 for a basis making the Register public: none found; čl. 57 st. 2 refers only to availability 'u obliku i na način utvrđen ovim Zakonom i drugim propisima'.",
+   "defence": "Register data are mostly of legal persons; the Zakon o NKD čl. 5 makes matični broj a mark used in data exchange with courts and bodies, and čl. 57 st. 2 ZSS allows other regulations to open access; the identical rule has long existed.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G491-05",
+  "bylaw": "2024/81/1392",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/81/1392",
+   "title": "Pravilnik o razvrstavanju poslovnih subjekata prema NKD 2025",
+   "id": "2024/81/1392#2",
+   "category": "eu",
+   "bylaw_provision": "čl. 19 st. 3",
+   "bylaw_quote": "izričito i neopozivo pravo za daljnje pojedinačno korištenje te objavu i diseminaciju svih podataka Registra",
+   "law_provision": "Ustav čl. 37; Uredba (EU) 2016/679 čl. 7 st. 3 (cited from memory, not checked by script); ZSS 2020 čl. 3 st. 6 (2020/25/598)",
+   "law_quote": "",
+   "explanation": "By signing RPS-1/RPS-2 the person filling in the form and the manager give DZS an irrevocable right to use and publish all Register data. These include personal data (names of responsible persons, OIB, of natural persons in the 'dijelovi'). An 'irrevocable' consent conflicts with the GDPR rule that consent may be withdrawn at any time and with Ustav čl. 37 (personal data only under conditions set by law); the Zakon o NKD gives no basis for any consent/waiver mechanism, and ZSS čl. 3 st. 6 says GDPR rules apply to personal data processed under it. Only the formulation (not the processing itself) is attacked; processing could rest on another legal basis.",
+   "defence": "The processing probably rests on a legal obligation or public task (GDPR 6(1)(c)/(e)) and the 'consent' is declaratory; data concern mainly legal entities.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G491-06",
+  "bylaw": "2024/81/1392",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/81/1392",
+   "title": "Pravilnik o razvrstavanju poslovnih subjekata prema NKD 2025",
+   "id": "2024/81/1392#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 1-4",
+   "bylaw_quote": "Osobe iz stavka 1. i 2. ovog članka ne vode se u Registru te im Državni zavod za statistiku ne dodjeljuje matični broj.",
+   "law_provision": "Zakon o nacionalnoj klasifikaciji djelatnosti, čl. 5 st. 2 i čl. 8 st. 1 (NN 98/94, 1994/98/1719)",
+   "law_quote": "Državni zvod za statistiku vodi registar subjekata iz članka 2. ovoga Zakona razvrstanih po djelatnostima sukladno Nacionalnoj klasifikaciji.",
+   "explanation": "Čl. 2 of the Zakon covers all pravne osobe and fizičke osobe koje obavljaju djelatnost; čl. 5 st. 2 gives every classified subject a matični broj and čl. 8 st. 1 requires DZS to keep a register of them. The Pravilnik excludes from the DZS Register and from DZS-assigned matični broj natural persons with a registered activity (incl. obrtnici) and, in st. 4, 'Poslovni subjekti koji nemaju sjedište u Republici Hrvatskoj' and foreign associations seated in Croatia ('Strane udruge koje imaju sjedište u Republici Hrvatskoj ne upisuju se u Registar'), narrowing the statutory circle by a bylaw. Čl. 10 and 13 elsewhere still treat classification as covering them.",
+   "defence": "The persons are still classified and receive a matični broj from DZS-allotted contingents through their own registers (Obrtni registar), so the Register content is only organised differently; the law's 'sadržaj, oblik i način vođenja' lets DZS define scope.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G491-00",
+  "bylaw": "1995/22/453",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "1995/22/453",
+   "title": "Pravilnik o razvrstavanju poslovnih subjekata prema Nacionalnoj klasifikaciji djelatnosti",
+   "id": "1995/22/453#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Repealed by 2003/52/678 (Pravilnik ... NKD 2002, čl. 15: 'Stupanjem na snagu ovog pravilnika prestaje primjena Pravilnika o razvrstavanju poslovnih subjekata prema Nacionalnoj klasifikaciji djelatnosti (NN 22/95)'); that was in turn replaced by 2007/80/2526, 2016/55/1435 and 2024/81/1392. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "G491-01",
+  "bylaw": "2009/131/3207",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2009/131/3207",
+   "title": "Pravilnik o posebnom porezu na primitke od samostalne djelatnosti i ostale primitke",
+   "id": "2009/131/3207#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: the authorising Zakon (NN 119/09, čl. 1 and 18) taxes primitke only until 28 Feb 2011 and 'ostaje na snazi do 28. veljače 2011.'; the annual reports it prescribes were due by 31 Dec 2010 at the latest. The Pravilnik (and its amendment 2010/91/2577) is spent; no later special-tax law found in the index. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
