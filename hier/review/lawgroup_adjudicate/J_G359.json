@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G359-01",
+  "bylaw": "2018/91/1774",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/91/1774",
+   "title": "Pravilnik o zaštiti radnika od izloženosti opasnim kemikalijama na radu, graničnim vrijednostima izloženosti i biološkim graničnim vrijednostima",
+   "id": "2018/91/1774#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 11. st. 1. (as amended by 2023/148/2098 čl. 6)",
+   "bylaw_quote": "iza riječi; »propisima« dodaju se riječi: »i zdravstveno stručnim smjernicama«",
+   "law_provision": "Ustav, čl. 90. st. 1.",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The amendment makes the employer's duty to ensure health surveillance of exposed workers depend on 'zdravstveno stručne smjernice' (the same words were added at the end of st. 3 for the content of the surveillance). No act in the pravilnik or the Zakon defines which guidelines are meant, who issues them or where they are published, so a binding duty (and, through ZZNR čl. 91-92 inspection orders, a sanctionable one) is delegated to unidentified documents not published in NN. ZZNR čl. 49. st. 5. authorises the minister to set 'pravila, mjere, postupke, rokove i aktivnosti', not to import external guidance as binding. The amending instruction also leaves unclear where in the sentence the words go (the consolidated text does not show them), which adds legal uncertainty.",
+   "defence": "Professional medical guidelines of the occupational-medicine profession are routinely referred to as the standard of care, and the clause may be read as a reference to the 'stručna doktrina' rather than a binding external norm; Directive 2004/37 art. 14 also refers to national practice.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G359-05",
+  "bylaw": "2020/129/2459",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/129/2459",
+   "title": "Pravilnik o zaštiti radnika od rizika zbog izloženosti biološkim štetnostima na radu",
+   "id": "2020/129/2459#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 18. st. 1. t. 4. i st. 3. t. 2.",
+   "bylaw_quote": "osim ako smjernice donesene od strane ustrojstvene jedinice medicine rada Hrvatskog zavoda za javno zdravstvo ukazuju da je u određenim slučajevima niži stupanj izolacije primjeren",
+   "law_provision": "Ustav, čl. 19. st. 1.",
+   "law_quote": "Pojedinačni akti državne uprave i tijela koja imaju javne ovlasti moraju biti utemeljeni na zakonu.",
+   "explanation": "The pravilnik lets 'smjernice' of an organisational unit of HZJZ lower the mandatory containment level (čl. 18. st. 1. t. 4), and lets that unit 'odlučiti o odgovarajućim mjerama' for industrial use of group 2-4 agents (st. 3. t. 2), i.e. it hands binding rule-making and decision-making to a public institute. ZZNR čl. 50. st. 6 and čl. 45. st. 5 authorise the minister to prescribe the rules, and I found no ZZNR provision giving HZJZ such normative or decision powers (ZZNR only mentions a 'zavod nadležan za zaštitu zdravlja na radu' in its cooperation and data provisions). The guidelines have no stated form of publication, so their binding effect meets Ustav čl. 90. A bylaw cannot confer public powers; that needs a law.",
+   "defence": "Directive 2000/54 itself leaves some containment choices to the competent authority, HZJZ is the de facto occupational-health authority, and the clause only permits a lower level on expert advice, so it protects rather than burdens workers; employers' duty remains set by the pravilnik.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G359-07",
+  "bylaw": "2021/5/111",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/5/111",
+   "title": "Pravilnik o uporabi osobne zaštitne opreme",
+   "id": "2021/5/111#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. t. 3.",
+   "bylaw_quote": "osobna zaštitna oprema za vojnike, policajce i službenike tijela državne uprave ili drugih tijela javne vlasti",
+   "law_provision": "Zakon o zaštiti na radu, čl. 4. st. 4. (NN 71/14)",
+   "law_quote": "Pri obavljanju pojedinih specifičnih poslova kod kojih se zbog njihovih posebnosti i neizbježne proturječnosti s ovim Zakonom ne mogu u cijelosti primijeniti opća načela prevencije, kao pri pojedinim poslovima Oružanih snaga Republike Hrvatske, policije, zaštite i spašavanja",
+   "explanation": "ZZNR čl. 4. st. 1 applies the Zakon to all activities where workers work for an employer, and the only carve-out (st. 4) is limited to specific tasks of the armed forces, police, rescue, protection and similar where the general principles of prevention cannot be applied. The pravilnik excludes from the whole instrument all PPE of 'službenici tijela državne uprave ili drugih tijela javne vlasti', i.e. every civil servant and public-body employee, with no test of incompatibility. That takes out the employer's duties (čl. 6-14: assessment, free provision, training, information) for a large group of workers, contrary to ZZNR čl. 4. st. 1 and 4, and, from memory of Directive 89/656 art. 2. st. 2 (not checked in the cache; to be verified), the directive excludes only military, police and law-and-order bodies. The same doubt applies to čl. 4. t. 4 (road transport workers 'po posebnim propisima').",
+   "defence": "Civil servants in ordinary offices use little PPE, ZZNR čl. 41. st. 5 and the Zakon's own PPE duties still bind their employers, and 'službenici ... javne vlasti' may be read narrowly as officials performing uniformed or enforcement tasks.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G359-08",
+  "bylaw": "2021/5/111",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/5/111",
+   "title": "Pravilnik o uporabi osobne zaštitne opreme",
+   "id": "2021/5/111#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "preambula; čl. 6.-14.",
+   "bylaw_quote": "Na temelju članka 42. stavka 2. Zakona o zaštiti na radu",
+   "law_provision": "Zakon o zaštiti na radu, čl. 42. st. 2. (NN 71/14)",
+   "law_quote": "Ministar pravilnikom propisuje mjere, pravila i rokove pregleda ili ispitivanja u vezi sa sredstvima rada, sigurnosnim znakovima, osobnom zaštitnom opremom te mjestima rada.",
+   "explanation": "The only basis cited is čl. 42. st. 2, which authorises rules and deadlines for inspections and testing (pregled ili ispitivanje) of work equipment, signs and PPE. The pravilnik is a general PPE-use rulebook: determining PPE on risk assessment, selection assessment (čl. 12), provision at employer's cost (čl. 10), training and information (čl. 11, 13), consultation (čl. 14); it contains no deadlines for inspection or testing. I searched all ministerial authorisations in the Zakon (čl. 8, 17, 18, 20, 36, 42, 45, 49, 50, 56 and others) and found none that covers PPE use generally; čl. 41. st. 5 states the duty to provide PPE but gives no power. The substance mostly implements Directive 89/656 and repeats ZZNR čl. 17. st. 6, 41. st. 3-5.",
+   "defence": "Čl. 42. st. 2 can be read as 'mjere i pravila ... u vezi s osobnom zaštitnom opremom', and the Zakon itself keeps the earlier Pravilnik o uporabi osobnih zaštitnih sredstava (NN 39/06) in force in čl. 105. st. 7. t. 10, showing the legislature expected such a pravilnik; most duties restate the Zakon and the directive.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
