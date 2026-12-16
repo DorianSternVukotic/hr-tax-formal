@@ -924,3 +924,32 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Not checked: Directive 2014/32 (MID), Directives 2003/96 and 92/83 (G416 excise minima stay open questions),
   EU type-approval regulations (2018/858, 167/2013, 168/2013), Reg. 2021/1060; not cached: NN Međunarodni
   ugovori, the 2025/123/1774 correction, the framework TPV pravilnici 2009/16/339-340 (stubs only).
+
+## Round 47 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G427-G440, the first 14 packed batches (`select_lawgroup.py pack 60 3 5`, 60 bylaws). Round 48
+  (G441-G454) and round 49 (G455-G469) are in progress; about 142 bylaws from 1995 remain unpicked after round 49.
+- Results: 135 rows adjudicated: 68 confirmed (28 high, 28 medium, 4 low, 8 lapse claims: 7 lapsed, 1 repealed),
+  66 rejected, 1 unsure (G431-13: residence certificate for natural-person bidders, turns on EU law not cached).
+- Report: law-group final 1921 (968 high / 870 medium / 83 low); 1124 of 2210 new bylaws reviewed (G16-G440) have
+  a confirmed defect.
+- Strongest: the special motor-vehicle tax pravilnik 2017/1/2 (G430: proportional tax on leased foreign cars cut to
+  leases of up to four years, price, power and five-year limits on the unconditional exemption for adapted vehicles,
+  invoice price as base against the notified price, paperwork breaches deemed "illegal use"); a police licence,
+  register and work ban for stewards with no basis in the sports-riots law (G428-01); sexual-violence victims'
+  check-ups and rehabilitation narrowed beyond the 2015 law (G429-04, -06, -07); a building-manager certificate the
+  law says "vrijedi neograničeno" made to lapse, and paid training forced on exam-only routes (G434-08, -09);
+  the State premises sale decree still imposing the resale ban and buy-back right removed in 2018 (G435-01) and
+  the associations funding decree declaring grants non-appealable (G435-09); licensed individual energy auditors
+  barred from working alone (G432-11, -12); displaced persons' and refugees' status and housing cut beyond the law
+  (G432-02, -04); a newcomer allowed to take a collecting society's approval and citizenship required for the
+  copyright council (G437-02, -07); surveyors barred over a pending criminal case (G433-14); destruction costs of
+  seized goods charged under the coffee-tax law (G438-08); new public employees obliged to activate an e-Građani
+  mailbox (G436-04); a won renewable-energy tender annulled on mere suspicion (G431-14).
+- Rejected after checking: the HAKOM measurement fee (ZUP costs, and a new tariff from 2027, G436-08); the emission
+  charge for small installations (the Environmental Fund Act čl. 13 creates it, G434-01); the HGK FIDIC rules
+  (G436-00); the 2010-2011 loan-guarantee decrees (spent, G427).
+- Process: an adjudicator's grep over hier/review/*.md also matched compiled findings under hier/review/scratch/
+  (G454; unrelated lines, not used). Prompts now exclude hier/review/scratch/ other than the agent's own folder.
+- Cost: 6.35M subagent tokens (G427-G440).
+- Not checked: Directive 2003/87 (ETS), Reg. 2018/1727 (Eurojust), GDPR, eIDAS, the 2023 HGK Statut amendment,
+  the NN 110/98 correction.
