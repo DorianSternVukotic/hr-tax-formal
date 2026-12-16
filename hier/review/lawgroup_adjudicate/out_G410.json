@@ -1,0 +1,44 @@
+[
+ {
+  "key": "G410-00",
+  "bylaw": "2022/96/1424",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 1 st. 2",
+  "bylaw_quote": "Sukladno članku 5. stavku 3. Zakona sve funkcije, zadaće i odgovornosti iz ove Uredbe Koordinacijsko tijelo obavlja uz suglasnost i u suradnji s Uredom predsjednika Vlade Republike Hrvatske.",
+  "law_provision": "Zakon o institucionalnom okviru za korištenje fondova EU u RH, čl. 5 st. 3 (2021/116/1985; not changed by 2025/31/324)",
+  "law_quote": "Koordinacijsko tijelo iz stavka 1. ovoga članka obavlja funkcije iz stavka 2. ovoga članka u suradnji s Uredom predsjednika Vlade Republike Hrvatske.",
+  "reason": "The Uredba is in force; its only amendment (2025/125/1783) rewrote čl. 16. Law čl. 5 st. 3 has the Koordinacijsko tijelo (a ministry) perform its functions only 'u suradnji s Uredom predsjednika Vlade'. Uredba čl. 1 st. 2 claims to apply that very provision, yet it adds that every function needs the Office's 'suglasnost', which is a veto, while the Uredba's own čl. 3 st. 3 repeats only 'u suradnji'. The authorisation in čl. 5 st. 4 covers only the 'način obavljanja funkcija' and only 'u skladu s ovim Zakonom'. Zakon o Vladi čl. 18 gives the Office only 'stručne i administrativne poslove za potrebe predsjednika Vlade', and no other law in the cache gives it a consent power. The Government's general power to direct the state administration (Ustav čl. 113) does not override a statute that sets this exact relationship (Ustav čl. 117: 'način njihovog obavljanja uređuju se zakonom'). The rule binds only state bodies and limits no private right, so it is medium, not high.",
+  "one_line": "The government decree makes the EU-funds coordinating ministry get the Prime Minister's Office's approval for everything it does, while the law only says the two should cooperate."
+ },
+ {
+  "key": "G410-01",
+  "bylaw": "2022/96/1424",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6 st. 5-6",
+  "bylaw_quote": "U slučaju odstupanja iz stavka 5. ovoga članka, nadležna upravljačka tijela dostavljaju Koordinacijskom tijelu prijedlog izmjena i/ili dopuna programskih dokumenata na prethodnu suglasnost.",
+  "law_provision": "Zakon o institucionalnom okviru za korištenje fondova EU u RH, čl. 6 st. 1 t. 1 and st. 3 t. 1 with čl. 5 st. 1; čl. 7 st. 3 (2021/116/1985)",
+  "law_quote": "tijelo državne uprave nadležno za poslove regionalnoga razvoja i fondova Europske unije kao Upravljačko tijelo",
+  "reason": "Čl. 6 st. 5-6 apply only to the programmes 'iz članka 3. stavka 2. točke 1. podotočki a) i c) Zakona', i.e. Konkurentnost i kohezija and the Integrirani teritorijalni program. For exactly these programmes the law itself (čl. 6 st. 1 t. 1 and st. 3 t. 1) names as Upravljačko tijelo the ministry for regional development and EU funds, the same body that čl. 5 st. 1 makes the Koordinacijsko tijelo. The 'prethodnu suglasnost' is therefore a step inside one ministry, not a veto over another programme body. The reviewer's example, the labour ministry's ESF+ programme (law čl. 3 st. 2 t. 1 b)), falls under Uredba čl. 6 st. 7, where the Koordinacijsko tijelo only 'sudjeluje'. In any case law čl. 7 st. 3 lets the Government settle the bodies' 'međusobne odnose' by uredba, and the rule binds only state bodies.",
+  "one_line": "The approval step covers only two programmes that the coordinating ministry runs itself, so it gives that ministry no veto over any other body."
+ },
+ {
+  "key": "G410-02",
+  "bylaw": "2022/96/1424",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 19 st. 4",
+  "bylaw_quote": "Temeljem zaključaka međuresorne radne skupine iz stavka 1. ovoga članka nadležna upravljačka tijela poduzimat će odgovarajuće aktivnosti.",
+  "law_provision": "Zakon o institucionalnom okviru za korištenje fondova EU u RH, čl. 10 st. 3 (also čl. 11, čl. 12 st. 1, čl. 5 st. 4, čl. 7 st. 3) (2021/116/1985)",
+  "law_quote": "Koordinacijsko tijelo u suradnji s nadležnim programskim tijelima poduzima mjere i aktivnosti za standardizaciju i usklađenost pravila za korištenje EU fondova na nacionalnoj razini.",
+  "reason": "Law čl. 10 st. 3, čl. 11 and čl. 12 st. 1 make standardisation, interoperability and digitalisation joint tasks of the Koordinacijsko tijelo 'u suradnji s nadležnim programskim tijelima'. Čl. 5 st. 4 lets the Uredba regulate the 'način obavljanja funkcija', and a working group made up of those same managing authorities (Uredba čl. 19 st. 3) is a way of organising that cooperation. Čl. 19 st. 4 only says the managing authorities will take 'odgovarajuće aktivnosti', which leaves the content to them, and it is addressed only to managing authorities, all of which are state administration bodies under law čl. 6. The Government directs the state administration (Ustav čl. 113; Zakon o sustavu državne uprave čl. 2 st. 2: 'Sustav državne uprave usmjerava i nadzire Vlada'), may settle the bodies' 'međusobne odnose' by uredba (law čl. 7 st. 3, even though the preamble does not cite it), and the bodies must cooperate in any case (ZSDU čl. 8 st. 1). No one outside the administration is bound and no right is limited, so there is no hierarchy defect.",
+  "one_line": "Telling ministries to act on the conclusions of a joint working group they sit in is ordinary coordination inside government, which the law allows."
+ }
+]
