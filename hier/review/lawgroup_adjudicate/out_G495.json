@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G495-00",
+  "bylaw": "2015/63/1213",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 9.a st. 6 (added by 2021/86/1595 čl. 8)",
+  "bylaw_quote": "Osoba može podnijeti najviše tri zahtjeva za udaljeni osobni kvalificirani potpisni certifikat s jednom osobnom iskaznicom.",
+  "law_provision": "Zakon o osobnoj iskaznici čl. 2 st. 8 (2015/62/1189 as replaced by 2020/144/2768 čl. 2); delegations used: čl. 7 st. 4, čl. 20 st. 2, čl. 23 st. 6 (2015/62/1189; 2020/144/2768 čl. 15)",
+  "law_quote": "Osoba koja je aktivirala programsko rješenje za pokretne uređaje iz stavka 6. ovoga članka i ima izdan potpisni certifikat na osobnoj iskaznici ostvaruje pravo na udaljeni osobni kvalificirani potpisni certifikat.",
+  "reason": "ZOI čl. 2 st. 8 gives anyone who has activated the mobile application and holds a signing certificate on the ID card a statutory right ('ostvaruje pravo') to a remote qualified signing certificate, with no numerical limit; later acts (2022/114/1693, 2024/18/298) did not touch it. The Pravilnik's delegations cover only the forms (čl. 7 st. 4), the content and keeping of records (čl. 20 st. 2) and measures 'u postupku izdavanja osobnih iskaznica' (čl. 23 st. 6), a procedure the Pravilnik itself (čl. 10) limits to receiving the application, technical production and delivery of the card, and ZSDU čl. 38 st. 1 (2019/66/1290) confines implementing rules 'u granicama dane ovlasti'; nothing authorises a quota. The cap in st. 6 therefore cuts off the statutory right after a third request for the rest of the card's validity (or makes it depend on obtaining a new card) without legal basis. Not confirmed for the rest of čl. 9.a: st. 5 (one remote certificate at a time) is technical, and the automatic revocations in st. 4, 7 and 8 follow statutory revocation grounds (ZOI čl. 15 st. 5 and čl. 17 st. 4; Zakon o provedbi Uredbe (EU) br. 910/2014 čl. 14 st. 1 t. 2 and 3, 2017/62/1430) or the loss of the right's own condition when the card's certificate ceases.",
+  "one_line": "A ministry rulebook allows at most three requests for a remote e-signature certificate per ID card, although the law grants the right to that certificate without any such limit."
+ },
+ {
+  "key": "G495-01",
+  "bylaw": "2015/63/1213",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 11 t. 5 (read with čl. 7 and čl. 13 t. 11 as added by 2021/86/1595 čl. 6 and 10)",
+  "bylaw_quote": "pohrana i arhiviranje svih relevantnih evidencija posebno u svrhu pružanja dokaza i provjere u sudskim, upravnim i drugim postupcima kroz razdoblje od barem 10 godina.",
+  "law_provision": "Zakon o provedbi Uredbe (EU) br. 910/2014 čl. 15 and čl. 13 t. 2 (2017/62/1430), applied to ID-card issuance by ZOI čl. 14 st. 6; ZOI čl. 23 st. 4 (2020/144/2768 čl. 15)",
+  "law_quote": "Pružatelj usluga povjerenja koji izdaje kvalificirane certifikate mora čuvati svu dokumentaciju o izdanim i opozvanim certifikatima kao sredstvo dokazivanja i verifikacije u sudskim, upravnim i drugim postupcima, u roku od najmanje deset godina od prestanka valjanosti certifikata",
+  "reason": "The 10-year archiving of relevant records 'u svrhu pružanja dokaza' reproduces the statutory duty of a qualified trust service provider to keep all documentation on issued and revoked certificates for at least ten years as evidence in court and administrative proceedings (Zakon o provedbi Uredbe (EU) br. 910/2014 čl. 15 and čl. 13 t. 2), and ZOI čl. 14 st. 6 makes ID-card issuance follow that law. The records the authorised legal person keeps (Pravilnik čl. 7: production data, certificate data, a log of timely deletion) contain no biometric identifiers, and the Pravilnik itself implements the 90-day deletion of personalisation data in čl. 13 t. 11 and čl. 7 t. 3, so there is no conflict with ZOI čl. 23 st. 4, which binds only the authorised legal person and not the Ministry's register under ZOI čl. 20. Whether the Ministry may keep fingerprints in its register without a time limit (čl. 6 st. 3 t. 1, added by 2018/70/1419) is a separate question of legal basis (ZOI čl. 20 st. 2, Ustav čl. 37), not decided here; Regulation (EU) 2019/1157 is not cached and was not checked.",
+  "one_line": "The 10-year archiving rule mirrors the law on qualified e-signature providers and does not cover the biometric data that must be deleted after 90 days, so there is no conflict."
+ },
+ {
+  "key": "G495-04",
+  "bylaw": "2019/95/1853",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 19 st. 1-3",
+  "bylaw_quote": "obvezni su za vrijeme mandata u kojem obnašaju dužnost čelnika, proći jednodnevnu izobrazbu iz područja fiskalne odgovornosti koju organizira Ministarstvo financija.",
+  "law_provision": "Zakon o sustavu unutarnjih kontrola u javnom sektoru čl. 19 (2015/78/1492, amended by 2019/102/2049 čl. 4), with čl. 4 t. 11 and 19 (2015 numbering; t. 14 and 21 after 2019/102/2049 and 2025/105/1475) and čl. 41 st. 2 t. d; Zakon o fiskalnoj odgovornosti čl. 32 and čl. 36 st. 3 (2018/111/2142, not changed by 2023/83/1299)",
+  "law_quote": "Rukovoditelji i osobe uključene u koordinaciju razvoja sustava unutarnjih kontrola obvezne su stručno se usavršavati u području razvoja sustava unutarnjih kontrola",
+  "reason": "ZFO indeed has no training duty, also after 2023/83/1299, which leaves čl. 32 and čl. 36 st. 3 unchanged. But another law already imposes one on the same persons: ZSUK čl. 19 obliges rukovoditelji to train in internal controls under a programme adopted by the finance minister. Its čl. 4 defines rukovoditelji to include the 'Odgovorna osoba institucije' (heads of state budget users such as ministries, općinski načelnik, gradonačelnik, župan), and čl. 41 st. 2 t. d makes the Ministry of Finance organise that training. The Izjava o fiskalnoj odgovornosti is the annual report on those internal controls (ZFO čl. 34 st. 3; ZSUK čl. 20). So čl. 19 st. 1 and 3 give concrete form, within 'druga bitna pitanja vezana uz davanje Izjave', to a duty that already rests on statute; they do not create a new one. St. 2, by which ministries and local units organise training for heads of the bodies that report to them, is an organisational task with no sanction. It is tied to their statutory role of receiving and checking those Izjave (ZFO čl. 35 and čl. 36 st. 1 as amended by 2023/83/1299), not a defect a court would likely accept.",
+  "one_line": "The training duty for ministers and mayors is not new: the law on internal controls already obliges these heads to train under a finance-minister programme, and the regulation only makes it concrete."
+ },
+ {
+  "key": "G495-07",
+  "bylaw": "2022/117/1798",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 7 st. 3 and čl. 20 st. 1",
+  "bylaw_quote": "Zgradama gospodarske namjene i podzemnim zgradama kućni broj određuje se u pravilu na zahtjev zainteresirane osobe.",
+  "law_provision": "Zakon o naseljima čl. 12 st. 1 with čl. 11 st. 1 (2022/39/476, never amended); Zakon o državnoj izmjeri i katastru nekretnina čl. 121 st. 1 (2018/112/2167); Zakon o gradnji čl. 3 t. 31 (2025/155/2316; same in čl. 3 t. 27 of 2013/153/3221)",
+  "law_quote": "Kućne brojeve, na zahtjev zainteresirane osobe ili po službenoj dužnosti, određuje mjesno nadležni katastarski ured u skladu s ovim Zakonom i propisom kojim se uređuje državna izmjera i katastar nekretnina.",
+  "reason": "ZON čl. 12 st. 1 (like ZDIKN čl. 121 st. 1) itself lets the cadastral office assign numbers either on request or ex officio and states no preference. Pravilnik čl. 7 st. 1 repeats the statutory duty that all commercial and underground buildings be numbered, and st. 3 only makes request the usual mode ('u pravilu'), which does not exclude ex officio assignment: a choice between the two modes the law allows, not a narrowing of čl. 11 st. 1. The law itself ties the owner's duty and the fine (čl. 13 and 16) to a numbering decision. The roof test in čl. 20 st. 1 is an alternative ('ima krov ili ako utvrdi da se može koristiti') check of whether a structure is a building at all, consistent with the statutory definition of a building as a 'zatvorena i/ili natkrivena građevina' (Zakon o gradnji čl. 3), not an extra legal condition. No amendment of ZON, in its own title or inside other laws, was found in the cache.",
+  "one_line": "Numbering commercial and underground buildings 'as a rule on request', and checking for a roof, stays within the law, which itself allows numbering on request or ex officio."
+ }
+]

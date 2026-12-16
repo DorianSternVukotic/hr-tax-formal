@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G495-00",
+  "bylaw": "2015/63/1213",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/63/1213",
+   "title": "Pravilnik o obrascima i evidenciji osobnih iskaznica te organizacijskim, tehničkim i sigurnosnim mjerama u postupku izdavanja osobnih iskaznica",
+   "id": "2015/63/1213#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9.a st. 6. (added by 2021/86/1595), with st. 4., 7. and 8.",
+   "bylaw_quote": "Osoba može podnijeti najviše tri zahtjeva za udaljeni osobni kvalificirani potpisni certifikat s jednom osobnom iskaznicom.",
+   "law_provision": "Zakon o osobnoj iskaznici, čl. 2. st. 8. (2020/144/2768); delegations only in čl. 7. st. 4., čl. 20. st. 2., čl. 21. st. 1., čl. 23. st. 6.",
+   "law_quote": "Osoba koja je aktivirala programsko rješenje za pokretne uređaje iz stavka 6. ovoga članka i ima izdan potpisni certifikat na osobnoj iskaznici ostvaruje pravo na udaljeni osobni kvalificirani potpisni certifikat.",
+   "explanation": "The law gives a person who has activated the mobile solution and holds a signing certificate a statutory right (ostvaruje pravo) to a remote qualified signing certificate, without a cap on requests. Čl. 9.a of the Pravilnik limits that right: at most three requests per ID card (st. 6.), a new request automatically revokes the previous certificate (st. 5.), and automatic revocation 15 days after delivery of a new card (st. 4.) or 45 days after the card ceases to be valid (st. 7.). The preamble cites only čl. 7. st. 4. (form of the card and application), čl. 20. st. 2. (content and keeping of the records) and čl. 23. st. 6. (organisational, technical and security measures in the issuing process). I searched the whole ZOI for pravilnik and for certificate rules (čl. 2., 4., 5., 14., 15., 17.-19.): none authorises the Minister to set a quota or extra revocation grounds for the remote certificate. Limiting a right set by law needs a law (Ustav čl. 16.); the cap is a limit, not a security measure of the issuing process. Whether the consolidated text of ZOI misses an amendment: acts list checked (2020/42, 2020/144, 2022/114, 2024/18 only), none touches čl. 2.",
+   "defence": "The Ministry will say a cap and revocation rules are 'tehničke i sigurnosne mjere' under čl. 23. st. 6. (anti-abuse), and that čl. 18. st. 3. and čl. 15. st. 5. of the law already provide for revocation of certificates, so st. 4., 7. and 8. only detail them. The cap in st. 6. is the weakest part of that defence.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G495-01",
+  "bylaw": "2015/63/1213",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/63/1213",
+   "title": "Pravilnik o obrascima i evidenciji osobnih iskaznica te organizacijskim, tehničkim i sigurnosnim mjerama u postupku izdavanja osobnih iskaznica",
+   "id": "2015/63/1213#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 11. t. 5. (with čl. 6. st. 3. t. 1., 'otiske prstiju')",
+   "bylaw_quote": "pohrana i arhiviranje svih relevantnih evidencija posebno u svrhu pružanja dokaza i provjere u sudskim, upravnim i drugim postupcima kroz razdoblje od barem 10 godina.",
+   "law_provision": "Zakon o osobnoj iskaznici, čl. 23. st. 4. (2020/144/2768, čl. 15.)",
+   "law_quote": "najdulje 90 dana od dana izdavanja osobne iskaznice, nakon čega ih je dužna izbrisati.",
+   "explanation": "Čl. 11. says that ALL procedures of issuing ID cards, including technical production by the authorised legal person, are carried out with a measure requiring storage and archiving of all relevant records for at least 10 years. The law (čl. 23. st. 4.) obliges the authorised legal person to keep personal data and biometric identifiers only until production and at most 90 days from issue, and then to delete them (the Pravilnik itself repeats this in čl. 13. t. 11. and čl. 7. t. 3.). The same Pravilnik čl. 6. st. 3. t. 1. (added by 2018/70/1419) puts fingerprints ('otiske prstiju') into the Ministry's permanent evidence of ID cards, with no deletion period; the original čl. 12. st. 5. of the 2015 law that presupposed reuse of stored fingerprints was dropped by 2020/144/2768. Čl. 11. t. 5. therefore contradicts čl. 13. t. 11. internally and, read literally, the statutory 90-day limit; the Ustav čl. 37. requires the limits of personal-data processing to be set by law. Not checked: Art. 10 of Regulation (EU) 2019/1157 on storage of fingerprints (EU text not in cache), which I recall limits storage for personalisation to 90 days; this should be verified.",
+   "defence": "Čl. 23. st. 4. binds only the authorised legal person, and čl. 20. st. 2. of the law lets the Minister prescribe the content of the evidence; 'relevantnih evidencija' can be read as excluding biometric data (which have their own deletion rule in čl. 13. t. 11.). The Ministry's own evidence (čl. 6.) is not covered by the 90-day rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G495-04",
+  "bylaw": "2019/95/1853",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/95/1853",
+   "title": "Uredba o sastavljanju i predaji Izjave o fiskalnoj odgovornosti i izvještaja o primjeni fiskalnih pravila",
+   "id": "2019/95/1853#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19. st. 1.-3.",
+   "bylaw_quote": "obvezni su za vrijeme mandata u kojem obnašaju dužnost čelnika, proći jednodnevnu izobrazbu iz područja fiskalne odgovornosti koju organizira Ministarstvo financija.",
+   "law_provision": "Zakon o fiskalnoj odgovornosti, čl. 36. st. 3. (2018/111/2142)",
+   "law_quote": "izgled i sadržaj Izjave i prateće dokumentacije iz članka 34. stavka 4. ovoga Zakona, postupak i rokove sastavljanja i predaje Izjave, način i rokove izvještavanja Ministarstva financija o uočenim nepravilnostima iz ovoga članka, kao i druga bitna pitanja vezana uz davanje Izjave.",
+   "explanation": "Čl. 19. imposes a new personal duty on ministers, heads of other state bodies, mayors and župani to attend a one-day training during their term (st. 1.), obliges ministries, municipalities, cities and counties to organise and carry out training for the heads of their obliged bodies (st. 2.), and lets the finance minister fix programmes and the certificate content by 'uputa' (st. 3.). The authorising čl. 32. and čl. 36. st. 3. of the law list the form and content of the Izjava, the register, the procedure and deadlines for drawing up and submitting it, reporting on irregularities and 'druga bitna pitanja vezana uz davanje Izjave'. I searched the whole law for izobraz-, edukac-, osposob-: no training duty exists anywhere (the only hit is the Povjerenstvo members' teaching activity, čl. 20. st. 4.). A duty on elected local officials and on units of local self-government (Ustav čl. 133.-136.: tasks of local bodies are regulated by law) cannot rest on the vague residual clause; a training duty is not 'giving the Izjava'. No sanction is attached in čl. 38. of the law, but the duty itself is binding on its face.",
+   "defence": "Čl. 36. st. 3. ends with 'druga bitna pitanja vezana uz davanje Izjave', and training is a means of ensuring that Izjave are given correctly; the duty is a soft instruction to state bodies and local units, with no penalty.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G495-07",
+  "bylaw": "2022/117/1798",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/117/1798",
+   "title": "Pravilnik o načinu označavanja imena naselja, ulica i trgova te načinu obilježavanja zgrada kućnim brojevima",
+   "id": "2022/117/1798#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7. st. 3. and čl. 20. st. 1.",
+   "bylaw_quote": "Zgradama gospodarske namjene i podzemnim zgradama kućni broj određuje se u pravilu na zahtjev zainteresirane osobe.",
+   "law_provision": "Zakon o naseljima, čl. 11. st. 1. i čl. 12. st. 1. (2022/39/476)",
+   "law_quote": "Kućnim brojevima moraju biti obilježene sve zgrade koje su stambene, mješovite, gospodarske, javne i društvene namjene, podzemne zgrade koje imaju zaseban ulaz",
+   "explanation": "The law says all buildings of the listed kinds, expressly including commercial buildings and underground buildings with a separate entrance, must carry a house number, and lets the cadastral office assign numbers on request or ex officio (čl. 12. st. 1.). The Pravilnik turns assignment for commercial and underground buildings into a request-driven matter ('u pravilu na zahtjev'), and čl. 20. st. 1. adds a precondition not in the law: the office assigns a number only after finding that the building 'ima krov' or can be used for living or business. A building without a number cannot be marked, so the owner's duty in čl. 13. of the law (and the fine in čl. 16.) never arises; the statutory duty is narrowed by a bylaw whose delegation (čl. 10. and 14.) covers only the manner of marking. Searched ZON and the Zakon o državnoj izmjeri i katastru nekretnina (čl. 121.: number determined on request or ex officio): no roof condition or request-only rule there.",
+   "defence": "Čl. 12. st. 1. of the law itself allows assignment 'na zahtjev', and 'u pravilu' leaves room for ex officio assignment; the roof test reflects when a structure becomes a 'zgrada'. The Pravilnik regulates the mode of numbering, which is within čl. 14. st. 1.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
