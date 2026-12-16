@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G405-03",
+  "bylaw": "2015/23/478",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/23/478",
+   "title": "Uredba o Hrvatskoj akademskoj i istraživačkoj mreži - CARNet",
+   "id": "2015/23/478#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 3",
+   "bylaw_quote": "Upravno vijeće ima pet članova, predsjednika i četiri člana, od kojih je jedan predstavnik zaposlenika imenovan ili izabran u skladu s propisima o radu, a imenuje ih ministar nadležan za znanost i obrazovanje.",
+   "law_provision": "Zakon o ustanovama, čl. 35 st. 3 (added by ZID 2019/127/2562 čl. 25, in force 1 Jan 2020)",
+   "law_quote": "Ako zakonom nije drukčije određeno, predstavnike osnivača u upravno vijeće imenuje:",
+   "explanation": "Since 1 Jan 2020 the ZoU says that, unless a LAW provides otherwise, the founder's representatives in the upravno vijeće of an institution founded by the Republic are appointed by Vlada RH (st. 3 t. 1). The Uredba, adopted in 2015 and never aligned, has the minister appoint all five members, including the founder's representatives. The derogation clause refers to 'zakonom', and a Vlada uredba is not a zakon. The Uredba contains no transitional rule and the 2019 amendment contains no alignment clause for founding acts. I searched the whole ZoU and the 2019 and 2022 amendments for a general rule letting the akt o osnivanju replace the Vlada as appointing body: only st. 2 (appointment 'zakonom, odnosno aktom o osnivanju i statutom') points that way.",
+   "defence": "Čl. 35 st. 2 expressly leaves the 'način imenovanja' of the members to the akt o osnivanju, which the Uredba is (čl. 12 st. 2 ZoU), and st. 3 is only a default for a founder representative; the founder's rights are exercised by the ministry (čl. 2 st. 1 Uredbe). Also the Uredba is the lex specialis in time-prior form; the ministerial appointment mirrors the ravnatelj rule that čl. 38 st. 2 ZoU allows.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G405-00",
+  "bylaw": "2003/168/2435",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2003/168/2435",
+   "title": "Uredba o pripajanju Veleučilišta u Splitu Sveučilištu u Splitu",
+   "id": "2003/168/2435#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: one-off merger executed on entry into force (čl. 2 'Danom stupanja na snagu ove Uredbe Veleučilište u Splitu pripaja se Sveučilištu u Splitu i prestaje s radom'); the transitional deadlines in čl. 4-6 (10, 20 days, 2 months) ran out in 2003-2004. Not reviewed further. Basis (ZoU čl. 69, statusne promjene decided by the founder) was in any case adequate.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "G405-01",
+  "bylaw": "2011/116/2253",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2011/116/2253",
+   "title": "Uredba o pripajanju Društvenog veleučilišta u Zagrebu Sveučilištu u Zagrebu",
+   "id": "2011/116/2253#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: one-off merger effective on registration in the court register (čl. 2), 90-day alignment deadline in čl. 5 long expired; the merged institution no longer exists. Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ },
+ {
+  "key": "G405-02",
+  "bylaw": "2010/11/227",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2010/11/227",
+   "title": "Uredba o izmjenama Uredbe o osnivanju Zavoda za telemedicinu",
+   "id": "2010/11/227#1",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Lapsed: Hrvatski zavod za telemedicinu was abolished by Zakon o zdravstvenoj zaštiti (NN 100/2018, eli 2018/100/1929) čl. 277 st. 1-3 (functions taken over by Hrvatski zavod za hitnu medicinu; the Zavod ceases on deletion from the court register), so the amended founding uredba and this amendment are spent. I did not find a separate repealing clause naming the uredba, only the abolition of the institution; not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]
