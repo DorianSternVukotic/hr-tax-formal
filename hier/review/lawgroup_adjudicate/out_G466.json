@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G466-00",
+  "bylaw": "2026/84/1042",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 8 st. 4; čl. 9 st. 1 and st. 4",
+  "bylaw_quote": "Rok za jednokratno plaćanje naknade, odnosno kod obročne otplate rok plaćanja prvog obroka, iznosi 30 dana od dana dostave rješenja.",
+  "law_provision": "Zakon o postupanju s nezakonito izgrađenim zgradama čl. 28 st. 1 (2012/86/1963; not amended by 2013/143/3070, 2017/65/1495, 2019/14/280 or 2026/48/583); ZUP čl. 109, čl. 112 st. 1, čl. 133 st. 2 (2009/47/1065, unchanged by 2021/110/1930)",
+  "law_quote": "Naknadu podnositelj zahtjeva, odnosno vlasnici zgrade plaćaju jednokratno u roku od 30 dana od dana izvršnosti rješenja o obračunu naknade ili obročno.",
+  "reason": "Law čl. 28 st. 1 runs the one-off payment period from izvršnost of the rješenje o obračunu naknade; the Uredba (čl. 8 st. 4, čl. 9 st. 1) runs it from dostava. Under ZUP čl. 133 st. 2 a first-instance rješenje becomes izvršno at the earliest when the 15-day appeal period (čl. 109) expires, and under ZUP čl. 112 st. 1 \"Žalba odgađa pravne učinke rješenja dok se stranci ne dostavi rješenje o žalbi\" (the Zakon's čl. 26 provides the žalba and excludes nothing), so the Uredba's deadline always ends at least 15 days before the statutory one and can expire while an appeal is pending. Čl. 9 st. 4 then attaches loss of the 25% discount and zatezna kamata to that earlier date, i.e. default interest for a period in which the debt is not yet due under the law and a cost for using the appeal. The authority for \"detaljnije uvjete plaćanja\" (čl. 27 st. 1) cannot displace an express statutory deadline, and the repealed Uredba 2012/98/2175 said \"od dana izvršnosti rješenja\", so \"dostava\" is a deliberate change, not shorthand.",
+  "one_line": "The decree makes owners pay the legalisation fee within 30 days of receiving the decision, while the law gives 30 days from when the decision becomes enforceable, so owners can lose a 25% discount and owe default interest earlier than the law allows, even while their appeal is pending."
+ },
+ {
+  "key": "G466-01",
+  "bylaw": "2026/84/1042",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 8 st. 2 and 3",
+  "bylaw_quote": "Podnositelj zahtjeva prilikom podnošenja zahtjeva za ozakonjenje zgrade treba navesti koji način plaćanja naknade odabire, odnosno izjasniti se da li naknadu namjerava platiti jednokratno ili obročno, s naznakom roka otplate.",
+  "law_provision": "Zakon o postupanju s nezakonito izgrađenim zgradama čl. 27 st. 1-2, čl. 25 st. 3-4, čl. 28 st. 2 (2012/86/1963; amount 500,00 eura per 2026/48/583 čl. 19); čl. 11 st. 4 podst. 9 as replaced by 2026/48/583 čl. 6",
+  "law_quote": "Visina naknade propisuje se ovisno o veličini, lokaciji (položaju u prostoru) i namjeni zgrade te načinu plaćanja naknade i drugim kriterijima.",
+  "reason": "The law grants instalments only \"na zahtjev\" (čl. 28 st. 2) and sets no time for that request, while the rješenje o naknadi is issued ex officio by a different body (čl. 25 st. 3) on data forwarded from the legalisation file (čl. 25 st. 4); fixing when the choice is declared is a procedural detail of payment covered by čl. 27 st. 1. The law itself ties the payment method to the computation (čl. 27 st. 2 lists \"načinu plaćanja naknade\" as a criterion), and since 2026/48/583 the snimka izvedenog stanja filed with the request must contain \"Podatke za obračun naknade za zadržavanje zgrade u prostoru prema kriterijima iz članka 27. ovoga Zakona\", so asking for the choice at filing follows the law's own design. St. 3 only states the default the law already implies (no request, no instalments) and its wording does not bar a declaration made later but before the rješenje o naknadi is issued; čl. 10 st. 1 repeats the law and does not conflict with čl. 8 st. 2. No preclusion of a statutory right is shown.",
+  "one_line": "Asking applicants to say when they file whether they want to pay in instalments is a procedural detail the government may set; the law gives instalments only on request and already expects payment data in the application."
+ },
+ {
+  "key": "G466-03",
+  "bylaw": "2019/118/2352",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6 st. 4 podst. 3 and st. 6; čl. 22 st. 4 podst. 3 and st. 9",
+  "bylaw_quote": "Troškove postupka iz stavka 4. podstavka 3. ovoga članka određuje ministar posebnom odlukom.",
+  "law_provision": "ZUP čl. 161 st. 1-4 (2009/47/1065, unchanged by 2021/110/1930); Zakon o građevnim proizvodima čl. 23 and 55 (2013/76/1523; 2014/30/514, 2017/130/2990, 2019/39/798, 2020/118/2296 and 2026/48/585 add no cost or fee rule)",
+  "law_quote": "Javnopravno tijelo snosi redovite troškove postupka, osim troškova upravnih pristojbi ili drugih troškova koje stranke plaćaju po posebnim propisima.",
+  "reason": "The Pravilnik makes \"dokaz o podmirenim troškovima postupka donošenja rješenja\" a mandatory attachment to every application for a notified or approved body, TAB or HTTO, and leaves the amount to a separate ministerial odluka. Neither čl. 23 nor čl. 55 of the Zakon, in any version up to 2026/48/585, authorises a fee or cost charge; the law's only cost rule is čl. 62 on inspection costs. Under ZUP čl. 161 st. 1 the authority bears the regular costs of the procedure unless a special regulation provides otherwise, and st. 3-4 allow only an advance for foreseeable special expenses ordered by zaključak in the individual case and a decision on actual costs in the rješenje, not a flat pre-payment set in advance by the minister as a condition of the application; a bylaw without statutory authority cannot serve as its own \"poseban propis\". No such odluka is in the NN index, so whether an amount was ever set or published (Ustav čl. 90) is unknown, but the defect in the Pravilnik exists either way.",
+  "one_line": "The rulebook makes companies prove they paid procedure costs, in an amount the minister sets by a separate decision, before they can apply to become certification bodies, but no law authorises such a charge."
+ },
+ {
+  "key": "G466-04",
+  "bylaw": "2019/118/2352",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 17 st. 3, čl. 18 st. 2, čl. 19 st. 1, čl. 33 st. 4, čl. 34 st. 2, čl. 35 st. 1",
+  "bylaw_quote": "Teže povrede radne obveze iz članka 17. stavka 3. i članka 18. stavka 2. ovoga Pravilnika i druge povrede radne obaveze, s odgovarajućim stegovnim mjerama moraju biti određene statutom ili drugim općim aktom prijavljenog odnosno odobrenog tijela.",
+  "law_provision": "Zakon o građevnim proizvodima čl. 55 (podst. 'zahtjeve za HTTO', 'zahtjeve za odobrena tijela'), čl. 46 st. 2, čl. 47 st. 3, čl. 12 st. 3 and čl. 13 st. 3 with čl. 23 (2013/76/1523; čl. 13 as replaced by 2017/130/2990)",
+  "law_quote": "Odobreno tijelo mora ispuniti zahtjeve propisane pravilnikom iz članka 55. ovoga Zakona.",
+  "reason": "The law expressly lets the minister prescribe the requirements approved bodies and HTTOs must meet (čl. 55: \"zahtjeve za HTTO\", \"zahtjeve za odobrena tijela\"; čl. 46 st. 2, čl. 47 st. 3) and refers to requirements for notified bodies \"propisanim pravilnikom iz članka 23.\" (čl. 12 st. 3, čl. 13 st. 3). The Pravilnik makes čl. 17-19 and 33-35 part of those requirements (čl. 7 st. 1, čl. 8 st. 1, čl. 23 st. 1, čl. 24 st. 1) and has them operate through the applicant's own statute, checked in accreditation (čl. 19 st. 4, čl. 35 st. 4): an organisational condition for approval aimed at the independence and accountability of responsible persons, not a state sanction on any employee. Calling the conduct \"težu povredu radne obveze\" has effect only through the body's own general act applied under labour law; the finding cites no provision of the Zakon o radu that it contradicts. Whether national add-on requirements for EU notified bodies and TABs fit Regulation 305/2011 is a separate EU-law question not raised here and not checkable (not cached).",
+  "one_line": "Requiring certification bodies to have internal rules that treat certain staff misconduct as a serious breach is a condition for approval that the law lets the minister set, not an unauthorised labour rule."
+ },
+ {
+  "key": "G466-05",
+  "bylaw": "2019/118/2352",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "missing_content",
+  "bylaw_provision": "whole Pravilnik (čl. 2 st. 1 t. 1; čl. 4-6, 20-22 cover only Regulation 305/2011 procedures)",
+  "bylaw_quote": "Uredba je Uredba (EU) br. 305/2011 Europskog parlamenta i Vijeća od 9. ožujka 2011.",
+  "law_provision": "Zakon o građevnim proizvodima čl. 23 podst. 4 (added by 2026/48/585 čl. 19), čl. 13.b, čl. 18.a; 2026/48/585 čl. 30",
+  "law_quote": "dokumentaciju koja se prilaže zahtjevima iz članka 13.b stavaka 1. i 3. i članka 18.a stavka 1. ovoga Zakona",
+  "reason": "Instructional deadline. Verified: 2026/48/585 čl. 19 added the duty to prescribe documentation for requests under čl. 13.b and 18.a, and its čl. 30 ordered the minister to align this Pravilnik within 90 days of entry into force (16 May 2026, so by about 14 August 2026); no amending Pravilnik is in the NN index up to NN 142/2026, so the Pravilnik is in force but not aligned. Nothing in the 2019 text conflicts with the new procedures, which it simply does not cover, and its 305/2011 procedures still have a statutory basis (čl. 12, 16). The finding does not show a legal gap that stops anyone applying: the law itself says the request is made \"u skladu s člankom 50. Uredbe (EU) 2024/3110\" and proven by accreditation \"i priloženom dokumentacijom\" (čl. 13.b), the Ministry checks Annex VIII of that Regulation (čl. 18.a), and ZUP lets it ask for evidence it needs; the Regulation's own text could not be checked (not cached). The Pravilnik still needs the overdue update.",
+  "one_line": "The rulebook has not been updated for the new EU construction-products regulation although the law set a 90-day deadline, but that is a late update rather than a rule that breaks the law."
+ }
+]
