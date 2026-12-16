@@ -1,0 +1,242 @@
+[
+ {
+  "key": "G451-00",
+  "bylaw": "2013/140/3002",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/140/3002",
+   "title": "Pravilnik o ustroju i organizaciji Središnjeg informacijskog sustava malog gospodarstva",
+   "id": "2013/140/3002#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12",
+   "bylaw_quote": "Podaci o potporama pojedinom subjektu malog gospodarstva koji se vode u SISMG bit će dostupni javnosti na internetskim stranicama ministarstva nadležnog za poduzetništvo unosom OIB-a subjekta malog gospodarstva.",
+   "law_provision": "Zakon o poticanju razvoja malog gospodarstva, čl. 19 Zakona o izmjenama i dopunama (ustroj i organizacija SISMG-a) (NN 2013/56/1144)",
+   "law_quote": "Ustroj i organizacija središnjeg informacijskog sustava malog gospodarstva iz članka 3. ovoga Zakona uredit će Pravilnikom ministar nadležan za poduzetništvo i obrt",
+   "explanation": "The only delegation is for the 'ustroj i organizacija' of the information system (čl. 19 of NN 56/13); the Zakon (čl. 6 st. 2, čl. 7 st. 3) says the system serves implementation and monitoring of measures and that carriers join it. Nothing in the Zakon provides for public disclosure of aid received by an individual beneficiary, searchable by OIB. Disclosing the aid history of sole traders/obrtnici (personal data) is a limit on the right to privacy/data protection (Ustav čl. 37, čl. 16) that must rest on a law. I searched the whole Zakon (all articles, keywords 'podatk', 'javno', 'objav') and the Zakon o državnim potporama (NN 47/14, čl. 12-16: only the programme is published by the grantor, the register is kept by the Ministry of Finance, content to be set by a finance-minister pravilnik); neither authorises this publication.",
+   "defence": "EU state-aid rules (Reg. 651/2014 čl. 9, Reg. 1407/2013) require transparency or registers for some aid, and the Ministry may treat publication as part of 'organizacija' of the system; but those duties cover only large aid / are met through the Ministry of Finance register, not publication of all de minimis aid per OIB.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-01",
+  "bylaw": "2013/140/3002",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/140/3002",
+   "title": "Pravilnik o ustroju i organizaciji Središnjeg informacijskog sustava malog gospodarstva",
+   "id": "2013/140/3002#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7 (obvezna polja 28-31, 33-35)",
+   "bylaw_quote": "Većinsko vlasništvo pripadnika nacionalne manjine i Roma (>50%)",
+   "law_provision": "Zakon o poticanju razvoja malog gospodarstva, čl. 19 Zakona o izmjenama i dopunama (ustroj i organizacija SISMG-a) (NN 2013/56/1144)",
+   "law_quote": "Ustroj i organizacija središnjeg informacijskog sustava malog gospodarstva iz članka 3. ovoga Zakona uredit će Pravilnikom ministar nadležan za poduzetništvo i obrt",
+   "explanation": "Čl. 7 makes it a duty of every 'korisnik sustava' (local self-government, chambers, HZZ, etc.) to enter 56 mandatory fields per applicant, including OIB, bank and giro account, sex of the responsible person, and whether the owner is a Roma/national minority member, a person with disability, a woman or a youth (fields 28-31, 33-35). Ethnic origin and disability are special categories of personal data (Ustav čl. 37; GDPR čl. 9, applicable since 2018, and the pravilnik was never aligned). The Zakon contains no data catalogue and no basis for processing such data; a ministerial pravilnik on 'ustroj i organizacija' cannot create it. I searched the Zakon for 'podatk' and 'zbirk' and found no such basis.",
+   "defence": "The Zakon (čl. 6 st. 2) calls for a 'cjelovit i obuhvatan sustav' for monitoring measures and their effects, and ownership by women/youth/minorities is a legitimate targeting criterion of aid programmes; the data may rest on programme rules or consent.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-02",
+  "bylaw": "2013/140/3002",
+  "kind": "single",
+  "a": {
+   "bylaw": "2013/140/3002",
+   "title": "Pravilnik o ustroju i organizaciji Središnjeg informacijskog sustava malog gospodarstva",
+   "id": "2013/140/3002#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 16",
+   "bylaw_quote": "Prava i obveze korisnika sustava, odgovornih osoba, administratora sustava i podsustava te krajnjih korisnika iz ovog Pravilnika, detaljno će odrediti Odlukom o ovlastima i odgovornostima osoba nadležnih za upravljanje i rad u SISMG ministar nadležan za poduzetništvo",
+   "law_provision": "Zakon o poticanju razvoja malog gospodarstva, čl. 19 Zakona o izmjenama i dopunama (ustroj i organizacija SISMG-a) (NN 2013/56/1144)",
+   "law_quote": "Ustroj i organizacija središnjeg informacijskog sustava malog gospodarstva iz članka 3. ovoga Zakona uredit će Pravilnikom ministar nadležan za poduzetništvo i obrt",
+   "explanation": "The 'rights and duties' of all system users (including chambers, local units, agencies) are left to a separate ministerial Odluka which, per the next paragraph of čl. 16, is published only 'na internetskim stranicama ministarstva' and not in Narodne novine. The Zakon delegates the whole matter to a pravilnik; a further sub-delegation of binding rules to a website-only act conflicts with Ustav čl. 90 (laws and regulations published in NN) and the law's own delegation.",
+   "defence": "The Odluka is an internal organisational act addressed to bodies inside the system and mostly implements the pravilnik's own rights catalogue (čl. 10); it may not be a 'propis' at all.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-05",
+  "bylaw": "2022/20/216",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/20/216",
+   "title": "Pravilnik o načinu postupanja policijskih službenika",
+   "id": "2022/20/216#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 164 st. 1 i 6",
+   "bylaw_quote": "policija može privremeno ograničiti slobodu kretanja, plovidbe i letenja uređajima na daljinsko upravljanje u zoni obavljanja policijskih poslova i primjene policijskih ovlasti.",
+   "law_provision": "Zakon o policijskim poslovima i ovlastima, čl. 97.a st. 1 (NN 70/19) (NN 2019/70/1449)",
+   "law_quote": "Uporaba sredstava prisile ili drugih sredstava za ometanje je dopuštena prema pokretnom uređaju koji je daljinski upravljan ili programiran i autonoman ako na drugi način nije moguće spriječiti kazneno djelo, prekršaj ili otkloniti opasnost.",
+   "explanation": "Čl. 97.a of the Zakon lets police use coercive or jamming means against a remote-controlled/autonomous device only if the crime/misdemeanour or danger cannot be prevented otherwise. Čl. 164 of the Pravilnik (st. 1) widens the ground to devices found 'u prostoru gdje je kretanje ograničeno ili zabranjeno' (no necessity condition) and (st. 6) creates a new power: police may 'privremeno ograničiti slobodu kretanja, plovidbe i letenja' of remote-controlled devices in a whole zone, which restricts the use of drones by their operators. The Zakon contains neither the wider ground nor a zone-restriction power; the Pravilnik is authorised only for the 'način postupanja' (čl. 103 st. 2). I searched the Zakon for 'daljinsk', 'letenj' and 'ograničenje kretanja' (čl. 51-52 allow restricting access/movement for persons in a space, not airspace).",
+   "defence": "Čl. 51-52 (privremeno ograničenje pristupa i kretanja) and čl. 102 (radnje iz sigurnosnih razloga) can cover a protective zone, and airspace rules are in separate aviation law; 'način postupanja' may include the practical ordering of measures.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-06",
+  "bylaw": "2022/20/216",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/20/216",
+   "title": "Pravilnik o načinu postupanja policijskih službenika",
+   "id": "2022/20/216#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 1",
+   "bylaw_quote": "O pruženoj pomoći izrađuje se troškovnik koji se dostavlja podnositelju zahtjeva radi naplate troškova pružanja pomoći.",
+   "law_provision": "Zakon o policijskim poslovima i ovlastima, čl. 7 st. 1 (NN 2014/92/1845)",
+   "law_quote": "Policija u skladu sa zakonom, na zahtjev suda, državnog odvjetnika, državnog tijela ili pravne osobe s javnim ovlastima, pruža pomoć ako se pri izvršenju njihovih akata opravdano očekuje pružanje otpora.",
+   "explanation": "The Pravilnik introduces a charge for police assistance (troškovnik, 'naplata troškova') to the requester. Čl. 7 of the Zakon provides assistance on request without mentioning any payment, and čl. 103 st. 2 authorises only the 'način pružanja pomoći'. A duty to pay costs (which may fall on a pravna osoba s javnim ovlastima that is not a state budget user, e.g. a bailiff-type body or a private-law holder of public powers) needs a legal basis (Ustav čl. 16, čl. 51). I searched the Zakon ('troškov', 'naknad') and the Zakon o policiji (NN 34/11) and found no provision on charging for assistance (only čl. 56-57 on compensation to owners of vehicles/devices used by police).",
+   "defence": "Reimbursement between public bodies for the cost of a service is an internal budget matter, the form of the troškovnik is part of 'način pružanja pomoći', and the rule may rest on the Zakon o proračunu / Ovršni zakon provisions I did not find in the cache.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-07",
+  "bylaw": "2022/20/216",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/20/216",
+   "title": "Pravilnik o načinu postupanja policijskih službenika",
+   "id": "2022/20/216#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 174 st. 1",
+   "bylaw_quote": "obvezu: – izbjegavanja izlaganja opasnim situacijama – izbjegavanja nezakonitog ponašanja – prekida kontakata s osobama od kojih dolazi prijetnja",
+   "law_provision": "Zakon o policijskim poslovima i ovlastima, čl. 99 (NN 2009/76/1835)",
+   "law_quote": "Ako drukčije nije propisano posebnim zakonom, dok za to postoje opravdani razlozi policija će na prikladan način zaštititi žrtvu i drugu osobu koja je dala ili može dati podatke važne za kazneni postupak",
+   "explanation": "The protection measure of čl. 99 of the Zakon is a duty of police; it imposes no obligations on the protected person. Čl. 174 of the Pravilnik makes the 'izjava o prihvaćanju' contain duties of the protected person, including 'ograničenja putovanja u zemlji i inozemstvu', 'izbjegavanja javnih skupova', 'pravovremenog najavljivanja napuštanja mjesta boravka' and 'druge obveze' (open-ended). These are limits on freedom of movement and assembly (Ustav čl. 32, 42, 16) introduced by a pravilnik; čl. 173 st. 3 even allows 'diskretne mjere zaštite' when the person refuses. The Zakon contains no basis (searched: 'žrtv', 'zaštit').",
+   "defence": "The duties are accepted voluntarily by written consent (čl. 173 st. 2) and are conditions of a protection programme, not sanctions; 'na prikladan način' in čl. 99 leaves the modalities to the implementing act.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-11",
+  "bylaw": "2024/135/2217",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/135/2217",
+   "title": "Uredba o kibernetičkoj sigurnosti",
+   "id": "2024/135/2217#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 19 st. 1",
+   "bylaw_quote": "bez odgode, a najkasnije u roku od osam dana od dana zaprimanja zahtjeva iz članka 20. stavka 1. i članka 23. stavka 2. Zakona, dostaviti podatke o imenovanoj",
+   "law_provision": "Zakon o kibernetičkoj sigurnosti, čl. 20 st. 2 i čl. 23 st. 2 (NN 2024/14/254)",
+   "law_quote": "ostavljeni rok ne može biti kraći od 15 dana niti duži od 45 dana od dana primitka zahtjeva za dostavu podataka.",
+   "explanation": "The Zakon sets the minimum deadline for replying to a data request under čl. 20 st. 1 at 15 days (max 45), and fixes it at 15 days for čl. 23 st. 2 requests to registry entities. Čl. 19 st. 1 of the Uredba makes entities deliver the contact-person data (and, through čl. 17-18, name a manager-level contact person and at least two further persons) within eight days of the same requests. A shorter deadline than the statutory minimum for the same request contradicts the Zakon; the Zakon delegates 'prikupljanje podataka' to the Uredba but not a deadline shorter than its own floor. Failure to deliver is sanctioned under the Zakon (čl. 24 of the Uredba warns of 'pravne posljedice').",
+   "defence": "The duty to name contact persons is a new duty of the Uredba (not 'podaci' of čl. 20 st. 1) with its own deadline; čl. 24 delegates 'prikupljanje podataka' and the Uredba may set related procedural deadlines.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-12",
+  "bylaw": "2024/135/2217",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/135/2217",
+   "title": "Uredba o kibernetičkoj sigurnosti",
+   "id": "2024/135/2217#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 40 st. 1-3",
+   "bylaw_quote": "Nacionalna procjena rizika i utvrđivanje obvezujuće razine mjera upravljanja kibernetičkim sigurnosnim rizicima za ključne i važne subjekte iz članka 38. ove Uredbe, provodi se sukladno smjernicama za provedbu nacionalne procjene kibernetičkih sigurnosnih rizika",
+   "law_provision": "Zakon o kibernetičkoj sigurnosti, čl. 30 st. 3 (NN 2024/14/254)",
+   "law_quote": "Mjere upravljanja kibernetičkim sigurnosnim rizicima i način njihove provedbe uredit će se uredbom iz članka 24. ovoga Zakona.",
+   "explanation": "Under čl. 38 of the Uredba the level of mandatory measures (basic, medium, advanced; Prilog II) that binds each entity is determined by a national risk assessment, which is done under 'smjernice' with a 'kalkulator' adopted by the central cyber-security body and merely 'published on its website' (čl. 40 st. 2-3). The inputs and the calculation that decide which duties an entity must carry are thus left to a non-NN act. The Zakon says the measures and their implementation are to be regulated by the Uredba; a binding duty-determining rule delegated to website guidelines conflicts with Ustav čl. 90 and with the Zakon's delegation.",
+   "defence": "The three levels and their content are in the Uredba itself (čl. 42, Prilog II) and the individual level is communicated to the entity in the categorisation notice (Zakon čl. 19), so the guidelines are only an internal calculation method.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-13",
+  "bylaw": "2024/135/2217",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/135/2217",
+   "title": "Uredba o kibernetičkoj sigurnosti",
+   "id": "2024/135/2217#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 72 st. 1-2 (i čl. 90, 22, 74)",
+   "bylaw_quote": "Obavijesti o značajnim incidentima dostavljaju se na obrascima koji se utvrđuju općim smjernicama za provedbu obveze obavještavanja o značajnim incidentima.",
+   "law_provision": "Zakon o kibernetičkoj sigurnosti, čl. 44 (NN 2024/14/254)",
+   "law_quote": "vrste i sadržaj obavijesti iz članaka 37. do 40. ovoga Zakona, rokovi za njihovu dostavu, postupanja s tim obavijestima",
+   "explanation": "Čl. 44 of the Zakon says that the types and content of incident notifications and their deadlines are to be prescribed by the Uredba. The Uredba gives deadlines and the content of each notification type (čl. 66-71) but leaves the mandatory forms, and by čl. 94 st. 2 the fallback communication channels, to 'smjernice' adopted by the CSIRTs and published on their websites (čl. 72, 90, 22, 73-74). The forms bind entities that face sanctions for non-compliance (čl. 75), yet they are not published in NN.",
+   "defence": "Forms and channels are technical details ('obrasci' are expressly allowed to be set by guidelines) and the content that matters is already in the Uredba.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-18",
+  "bylaw": "2025/121/1720",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/121/1720",
+   "title": "Uredba o odorama policijskih službenika Ministarstva unutarnjih poslova",
+   "id": "2025/121/1720#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 39 t. 1",
+   "bylaw_quote": "kao sudionik mirnog okupljanja i javnog prosvjeda, osim onih koje, sukladno propisima o radu, organiziraju sindikati koji zastupaju policijske službenike",
+   "law_provision": "Zakon o policiji, čl. 38 st. 2 (NN 34/11); Zakon o policijskim poslovima i ovlastima, čl. 103 st. 1 (NN 2011/34/762)",
+   "law_quote": "Policijski službenik ne smije u službenoj odori prisustvovati stranačkim i drugim političkim skupovima, osim ako je na tim skupovima prisutan radi obavljanja službenih obveza.",
+   "explanation": "Čl. 39 forbids an off-duty officer to wear the uniform or parts with police insignia 'kao sudionik mirnog okupljanja i javnog prosvjeda' (except union-organised events). The statute (Zakon o policiji čl. 38 st. 2) bans the uniform only at party and other political gatherings; the delegation in čl. 103 st. 1 ZPPO covers only 'izgled odore'. The Uredba thus restricts the exercise of freedom of peaceful assembly and expression of officers (Ustav čl. 38, 42, 16) beyond the statute, on the ground of a government decree. I did not find the Zakon o policiji's current wording after later amendments (NN 66/19 and others), so the quote is from the 2011 text.",
+   "defence": "The ban only concerns wearing the uniform (not attendance) off duty, protects the neutrality of the police and is a modality of 'način nošenja' that Zakon o policiji čl. 28 and čl. 95 (nepropisno nošenje odore) presuppose.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-19",
+  "bylaw": "2025/121/1720",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/121/1720",
+   "title": "Uredba o odorama policijskih službenika Ministarstva unutarnjih poslova",
+   "id": "2025/121/1720#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 i čl. 32-42",
+   "bylaw_quote": "vrijeme i način nošenja policijske odore, kao i osnovne i posebne policijske oznake.",
+   "law_provision": "Zakon o policijskim poslovima i ovlastima, čl. 103 st. 1 (NN 76/09) (NN 2009/76/1835)",
+   "law_quote": "Vlada Republike Hrvatske uredbom propisuje: – izgled odore policijskih službenika iz članka 15. ovog Zakona,",
+   "explanation": "The preamble cites čl. 103 st. 1 ZPPO, which authorises the Government to prescribe only the 'izgled odore' (and types of weapons/equipment). The Uredba also regulates zaduženje, zamjena and razduživanje of the uniform (including duties of ex-officers and transfers, čl. 34), the time and manner of wearing (čl. 36-42) and wearing prohibitions. Zakon o policiji čl. 28 refers to 'propisa o odorama' for trainees' zaduženje, which supports part of čl. 32-34 but gives no authority for the duties and prohibitions of čl. 36-42. A reader can resolve this only by treating the Zakon o policiji as an implied basis, which the preamble does not cite.",
+   "defence": "Zakon o policiji čl. 28 and čl. 95 t. 6 presuppose 'propisi o odorama' and a decree on 'izgled' naturally covers how the uniform is issued and worn.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G451-20",
+  "bylaw": "2025/121/1720",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/121/1720",
+   "title": "Uredba o odorama policijskih službenika Ministarstva unutarnjih poslova",
+   "id": "2025/121/1720#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 38 (i čl. 3, 60)",
+   "bylaw_quote": "Način nošenja dijelova policijskih odora detaljno će utvrditi glavni ravnatelj policije uputom o načinu nošenja dijelova policijske odore.",
+   "law_provision": "Zakon o policijskim poslovima i ovlastima, čl. 103 st. 1 (NN 76/09) (NN 2009/76/1835)",
+   "law_quote": "Vlada Republike Hrvatske uredbom propisuje: – izgled odore policijskih službenika iz članka 15. ovog Zakona,",
+   "explanation": "The Uredba delegates the detailed rules on wearing the uniform to an 'uputa' of the Director General of Police (čl. 38, čl. 60 sets the deadline) and the technical specifications of every uniform part to a 'Propisnik' prepared by an internal unit and approved by the Director General (čl. 3). Neither is published in Narodne novine. The Zakon delegated to the Government (not to a police official) and only for 'izgled'; sub-delegating binding rules to unpublished internal acts is contrary to Ustav čl. 90 (publication) and to the delegation. The rules apply to officers who are disciplinable for improper wearing (Zakon o policiji čl. 95 t. 6).",
+   "defence": "An 'uputa' is an internal service instruction binding only inside the hierarchy, not a propis.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
