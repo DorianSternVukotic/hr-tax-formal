@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G492-07",
+  "bylaw": "2015/31/630",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/31/630",
+   "title": "Pravilnik o službenoj iskaznici i znački službenika pravosudne policije",
+   "id": "2015/31/630#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 3",
+   "bylaw_quote": "Troškove oglašavanja iz stavka 2. ovog članka i troškove izdavanja nove iskaznice ili značke snosi nositelj iskaznice.",
+   "law_provision": "Zakon o sudovima, čl. 115. st. 12. (NN 28/13 as amended, today's numbering)",
+   "law_quote": "Ministar nadležan za poslove pravosuđa posebnim pravilnikom propisuje zvanja, znakovlje, odoru i službenu iskaznicu te obuku službenika pravosudne policije.",
+   "explanation": "The Pravilnik charges the officer for the announcement in Narodne novine and for a replacement card or badge after loss, theft or destruction, even where that is not the officer's fault (destruction, theft, 'otuđenje'). A financial duty of a civil servant needs a legal basis (Ustav čl. 16 and čl. 90); the delegation in čl. 115 covers the card and badge, not who pays for them. I searched the whole Zakon o sudovima for troškovi/naknada of the card and found nothing; the liability of civil servants for damage is for the law on state officials (not checked in this batch). Also, the Pravilnik requires the announcement in NN before a new card is issued, a step with a fee the Zakon never mentions.",
+   "defence": "The cost rule is an incidental part of the 'izdavanje' of the card (the Pravilnik also prescribes the issue procedure in čl. 9-10), and the employer may recover costs caused by the employee's own fault under general rules.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G492-10",
+  "bylaw": "2016/84/1852",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/84/1852",
+   "title": "Uredba o korištenju novčanih sredstava koja se vode na posebnom računu suda",
+   "id": "2016/84/1852#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 3 i čl. 4",
+   "bylaw_quote": "Novčana sredstva koja preostanu nakon poduzimanja svih radnji u sudskom postupku sukladno posebnim propisima namjenski su prihod državnog proračuna Republike Hrvatske i koriste se za potrebe pravosudnih tijela.",
+   "law_provision": "Zakon o sudovima, čl. 132. st. 5. (NN 28/13)",
+   "law_quote": "Kamate ostvarene od sredstava koja se vode na računima sudova su namjenski prihod državnog proračuna i koriste se za potrebe pravosudnih tijela.",
+   "explanation": "Čl. 132 st. 5 (added in 2018, after the Uredba) makes only the interest a budget revenue, and čl. 137.a lets the Government regulate 'način i svrhu korištenja' of the funds deposited for use in proceedings and the interest. The Uredba goes further: the principal itself that a party or other person paid in and that is left over after the proceedings (for example an unspent advance) becomes state revenue. That removes the payer's claim to a refund without any law doing so; the Zakon deals with unclaimed deposits separately in čl. 138 (a call to collect, a court decision and a five-year right to reclaim). Ustav čl. 50 allows limiting or taking property only by law and with compensation, and čl. 16. I searched the whole Zakon for namjenski, preostal, polog, posebni račun and found only čl. 132 st. 5, 137.a and 138.",
+   "defence": "'Svrhu korištenja' in čl. 137.a can be read to include the destination of what remains after use; the funds are held by the court as a trustee for the proceedings and what is not needed has no other owner.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G492-11",
+  "bylaw": "2016/84/1852",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/84/1852",
+   "title": "Uredba o korištenju novčanih sredstava koja se vode na posebnom računu suda",
+   "id": "2016/84/1852#2",
+   "category": "retroactive",
+   "bylaw_provision": "čl. 5",
+   "bylaw_quote": "Sredstva iz članka 3. stavaka 3. i 4. ove Uredbe koja se budu nalazila na posebnim računima sudova na dan stupanja na snagu ove Uredbe sudovi će uplatiti u korist državnog proračuna Republike Hrvatske, na račun iz članka 4. ove Uredbe, u roku od tri dana od dana stupanja na snagu ove Uredbe.",
+   "law_provision": "Ustav, čl. 90. st. 4.",
+   "law_quote": "Zakoni i drugi propisi državnih tijela i tijela koja imaju javne ovlasti ne mogu imati povratno djelovanje.",
+   "explanation": "Čl. 5 applies the new rule to balances already on the court accounts on the day the Uredba enters into force (one day after publication, čl. 6) and orders their transfer within three days. For the principal left over from earlier proceedings this takes existing deposits, paid in under the earlier legal situation, into the budget: a retroactive effect to the payers' detriment. Čl. 88 Ustav also says uredbe on legal authority cannot act retroactively. The interest part is covered by čl. 132 st. 5 Zakon and is not the issue.",
+   "defence": "The rule operates on the date of entry into force on funds still held, so it is an immediate effect on a continuing situation, not a retroactive one.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
