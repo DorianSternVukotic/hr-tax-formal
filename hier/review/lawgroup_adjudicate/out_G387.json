@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G387-00",
+  "bylaw": "2021/75/1415",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 1 st. 2 i 3",
+  "bylaw_quote": "Osim na obavljanje poslova državne uprave i provedbu zakona kojim se uređuje opći upravni postupak, odredbe ove Uredbe primjenjuju se i na druge poslove iz djelokruga javnopravnog tijela ako posebnim propisom nije drukčije propisano.",
+  "law_provision": "Zakon o upravnoj inspekciji čl. 4 st. 1 i 2 (2018/15/314; amendments 2019/98/1938 and 2024/14/257 do not touch čl. 4); ZUP čl. 164 (2009/47/1065); ZSDU čl. 15 st. 2 (2019/66/1290)",
+  "law_quote": "U tijelima državne uprave, drugim državnim tijelima, tijelima i upravnim tijelima jedinica lokalne i područne (regionalne) samouprave upravni inspektor obavlja sljedeće poslove:",
+  "reason": "ZSDU čl. 15 st. 2 ('Uredsko poslovanje uređuje Vlada uredbom') does not limit the addressees, and other laws presuppose one set of office rules for all public-law bodies: ZUP čl. 164 obliges all 'javnopravna tijela' (other state bodies, local units, legal persons with public powers) to apply 'propise o uredskom poslovanju', and Zakon o upravnoj inspekciji čl. 4 st. 1-2 has the administrative inspector supervise 'primjenu propisa o uredskom poslovanju' in other state bodies, in all bodies of local units (not only in delegated work) and in legal persons with public powers. Čl. 1 st. 3 is expressly subsidiary ('ako posebnim propisom nije drukčije propisano'), so bodies with their own office rules are not displaced. The 2009 Uredba (2009/7/171 čl. 2) already applied subsidiarily to the services of the Sabor, the Vlada and local units. Filing and registry rules do not touch the substance of local self-government (Ustav čl. 137), so there is no defect a court is likely to accept.",
+  "one_line": "The office-procedure decree may cover all public bodies, because other laws already make those bodies follow the office-procedure rules and let the administrative inspectorate check them."
+ },
+ {
+  "key": "G387-01",
+  "bylaw": "2021/75/1415",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "web_only",
+  "bylaw_provision": "čl. 64 st. 1 i 2 (uz čl. 64 st. 3 i čl. 67)",
+  "bylaw_quote": "kojom se utvrđuju osnovne funkcionalnosti koje treba imati informacijski sustav uredskog poslovanja prilog je ove Uredbe i objavljuje se na mrežnoj stranici tijela državne uprave nadležnog za državnu informacijsku infrastrukturu.",
+  "law_provision": "Ustav RH čl. 90 st. 1 (2010/85/2422); Zakon o Vladi RH čl. 32 st. 1 (2011/150/3084, not amended on this point); ZSDU čl. 15 st. 2 (2019/66/1290)",
+  "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+  "reason": "Čl. 64 st. 1 makes the technical specification, which fixes the functions that the office information system of every public-law body must have, an annex of the Uredba ('prilog je ove Uredbe'), but the NN text has no annex (it ends with čl. 69 and the signature). The specification is published only on a website, st. 2 lets the state-infrastructure body update it 'po potrebi', and it binds in effect: compliance is monitored ('usklađenost ... s tehničkom specifikacijom', st. 3) and conforming systems were due by 1 January 2023 (čl. 67). A part of a Vlada uredba must appear in NN before it takes effect (Ustav čl. 90 st. 1; Zakon o Vladi čl. 32 st. 1: 'Uredbe ... objavljuju se u »Narodnim novinama«'), and ZSDU čl. 15 st. 2 gives the power to regulate office business to the Vlada, not to one body; neither DII law (2014/92/1840, 2025/72/934) authorises such a specification. The defence that it is an internal technical document fails because it binds legally separate bodies (local units, legal persons with public powers) and the Uredba itself calls it its annex. Medium, not high: no citizen's right is limited, but the binding version of the rule is unpublished and can be changed outside the Vlada.",
+  "one_line": "The decree makes a technical specification part of itself but puts it only on a government website, where an agency can change it, instead of publishing it in the official gazette."
+ },
+ {
+  "key": "G387-03",
+  "bylaw": "2022/101/1498",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 7 st. 2",
+  "bylaw_quote": "U slučaju oštećenja ili uništenja službene odore do kojeg je došlo izvan obavljanja službenog zadatka ili grubom nepažnjom inspektora za vrijeme obavljanja inspekcijskih poslova, nova službena odora nabavit će se na trošak inspektora koji je prouzročio oštećenje ili uništenje službene odore.",
+  "law_provision": "Zakon o državnim službenicima čl. 129 st. 1 i 3 (2023/155/2358; the same rule was in čl. 116 of ZDS 2005/92/1831, in force in 2022); Zakon o Državnom inspektoratu čl. 31 st. 6, now st. 13 (2018/115/2243, renumbered by 2023/67/1102 čl. 17); ZOO čl. 1045 st. 1 i 4 (2005/35/707)",
+  "law_quote": "Propisima za pojedine službe mogu se propisati i posebni slučajevi odgovornosti za štetu nanesenu u službi ili u svezi sa službom, ali se odgovornost mora temeljiti na namjeri ili krajnjoj nepažnji.",
+  "reason": "The authorisation, ZoDI čl. 31 st. 6 (now st. 13), covers only 'izgled, vrstu, trajanje i način uporabe službene odore', not liability for damage, and a pravilnik may be issued only 'u granicama dane ovlasti' (ZSDU čl. 38 st. 1). Under ZDS a civil servant pays for damage caused 'u službi ili u svezi sa službom' only with intent or gross negligence (čl. 129 st. 1), and special liability rules for a service must also rest on intent or gross negligence (čl. 129 st. 3; same in ZDS 2005 čl. 116, in force in 2022). The second limb of čl. 7 st. 2 (gross negligence during inspections) fits the law, but the first limb charges the inspector for any damage 'izvan obavljanja službenog zadatka' with no fault element, deliberately so given the contrast with the second limb, and it covers damage at work or on the way to work, which is still 'u svezi sa službom'. Even for purely private time, ZOO čl. 1045 lets the person prove absence of fault, and no-fault liability needs a statute ('u drugim slučajevima predviđenim zakonom', st. 4); reading 'prouzročio' as implying fault does not save the text. Imposing a payment duty without a legal basis is high on the scale.",
+  "one_line": "The State Inspectorate's uniform rulebook makes an inspector pay for a new jacket damaged outside an official task even without fault, although the civil-service law allows such charges only for intent or gross negligence."
+ },
+ {
+  "key": "G387-05",
+  "bylaw": "2024/71/1212",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 122 st. 1 (identical in čl. 123; čl. 118 'provodi nadzor nad digitalnim tržištima')",
+  "bylaw_quote": "surađuje s inspekcijskim tijelima u području elektroničke trgovine i digitalnih tržišta te provodi inspekcijski nadzor u području razmjene eRačuna u javnoj nabavi; provodi inspekcijski nadzor nad digitalnim tržištima",
+  "law_provision": "ZSDU čl. 6 st. 1 i čl. 4 st. 3 (2019/66/1290); ZUDTDU čl. 9 as replaced by 2024/57/982 čl. 3; Zakon o provedbi Uredbe (EU) 2019/1150 čl. 4 st. 1 (2020/138/2624); Zakon o elektroničkoj trgovini čl. 22 st. 1 as replaced by 2019/32/646; Uredba 2023/131/1799 čl. 3 st. 1; Zakon 2025/67/857 čl. 4",
+  "law_quote": "Stvarna nadležnost za obavljanje poslova državne uprave utvrđuje se zakonom kojim se uređuje pojedino upravno područje.",
+  "reason": "Inspection is a state-administration task whose subject-matter competence must come from the sectoral law (ZSDU čl. 6 st. 1; djelokrug by law, čl. 4 st. 3), and an organisation uredba under ZSDU čl. 54 only distributes the statutory djelokrug of the ministry. ZUDTDU čl. 9 as rewritten in 2024 (no later amendment in the cache) gives the Ministry market, competition-policy and consumer tasks but no inspection of digital markets, while the laws on the subject put inspection elsewhere: P2B law čl. 4 st. 1 (Državni inspektorat, although the Ministry is the 'nadležno tijelo' for promotion tasks), ZET čl. 22 st. 1 (market inspectors of the central inspection body), the DMA uredba čl. 3 (competition agency) and since 2025 the DSA law (HAKOM as coordinator). The only statutory inspection of the Ministry here is e-invoice conformity (2018/94/1817 čl. 12 st. 2), which the same sentence lists separately, next to the statement that the unit 'surađuje s inspekcijskim tijelima' for digital markets. The defence that an organisation decree cannot itself create powers is accepted as to effect: the clause gives no inspection powers over businesses, which is why this is medium, not high. It still assigns a competence that the law gives to other bodies, contrary to ZSDU čl. 4 st. 3 and čl. 6 st. 1.",
+  "one_line": "The Economy Ministry's organisation decree tells one of its units to inspect digital markets, although no law gives the Ministry that power and the laws give it to the State Inspectorate, the competition agency and HAKOM."
+ },
+ {
+  "key": "G387-06",
+  "bylaw": "2024/71/1214",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 30 st. 1 (also čl. 31, 34, 35, 36: 'drugih skupina' useljenika)",
+  "bylaw_quote": "provedbu politike poticanja useljavanja darovitih i visokokvalificiranih osoba sukladno potrebama tržišta rada i željenome društvenom razvoju",
+  "law_provision": "ZUDTDU čl. 11.a st. 2 (added by 2024/57/982 čl. 7, not amended since); ZUDTDU čl. 15 and čl. 6 (2020/85/1593); ZSDU čl. 4 st. 3 and čl. 54 st. 1 (2019/66/1290)",
+  "law_quote": "Ministarstvo u suradnji s drugim nadležnim tijelima obavlja poslove koji se odnose na stvaranje uvjeta za povratak i useljavanje pripadnika hrvatskog iseljeništva (dijaspore) u Republiku Hrvatsku i njihovo uključivanje u gospodarski i društveni život u Republici Hrvatskoj",
+  "reason": "ZUDTDU čl. 11.a gives the Ministry immigration tasks only for 'pripadnika hrvatskog iseljeništva (dijaspore)'; its first paragraph allows monitoring migration and 'predlaže mjere', not running an immigration programme, while labour-market policy and the status of foreign workers belong to the labour ministry (čl. 15: 'radnopravni status stranih državljana') and the stay of foreigners to MUP (čl. 6). The uredba nevertheless tasks the Uprava with implementing a policy of attracting gifted and highly qualified persons 'sukladno potrebama tržišta rada' and with integration, status and language-scholarship work for 'drugih skupina' of immigrants (čl. 30, 31, 34-36). Later special laws do not widen the djelokrug: the 2025 amendment of the Croats-abroad law limits the language-scholarship programme to diaspora members (2025/98/1360, new čl. 56.h st. 2), and Zakon o strancima čl. 79.a (2025/40/545) ties the confirmations of the Ministry to a stay 'u svrhu useljavanja i povratka hrvatskog iseljeništva', its st. 2 ('korisnik mjera, programa i projekata') presupposing measures within the djelokrug rather than creating them. Because the uredba may only distribute the statutory djelokrug of the Ministry (ZSDU čl. 4 st. 3, čl. 54), these assignments exceed it. No private rights or duties are affected, so medium.",
+  "one_line": "The Demography Ministry's organisation decree tasks it with attracting skilled foreign workers and integrating non-diaspora immigrants, although the law limits its immigration role to members of the Croatian diaspora."
+ }
+]

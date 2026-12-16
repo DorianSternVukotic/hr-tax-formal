@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G387-00",
+  "bylaw": "2021/75/1415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/75/1415",
+   "title": "Uredba o uredskom poslovanju",
+   "id": "2021/75/1415#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1. st. 2. i 3.",
+   "bylaw_quote": "Osim na obavljanje poslova državne uprave i provedbu zakona kojim se uređuje opći upravni postupak, odredbe ove Uredbe primjenjuju se i na druge poslove iz djelokruga javnopravnog tijela ako posebnim propisom nije drukčije propisano.",
+   "law_provision": "Zakon o sustavu državne uprave, čl. 15. st. 1. i 2. (2019/66/1290)",
+   "law_quote": "U obavljanju poslova državne uprave primjenjuju se pravila i mjere uredskog poslovanja.",
+   "explanation": "The only statutory bases for the Uredba are ZSDU čl. 15 (office rules apply 'u obavljanju poslova državne uprave'; Vlada regulates them by uredba) and ZUP čl. 164 (public-law bodies applying ZUP follow the office-management rules). Čl. 1 st. 2 extends the Uredba to 'drugih državnih tijela', local and regional self-government units and legal persons with public powers, and st. 3 extends it to 'druge poslove iz djelokruga' of each such body, i.e. to functions that are neither state-administration business nor ZUP procedure. A Vlada uredba issued to implement ZSDU čl. 15 has no authorisation to bind, for their non-administrative functions, other branches or organs (Sabor, courts, Ustavni sud, independent bodies) or the self-governing units (Ustav čl. 137: their bodies are independent in their own djelokrug). I searched ZSDU (all articles), ZUP (čl. 164 and the e-submission rules in čl. 75) and the archive law (2018/61/1265) for another basis for such an extension and found none.",
+   "defence": "Čl. 1 st. 3 ends with 'ako posebnim propisom nije drukčije propisano', ZUP čl. 164 already binds all 'javnopravna tijela' applying ZUP, and the Uredba sets technical filing rules that are harmless; a court would likely read st. 3 as a default rule that bites only where an organ chooses to follow it.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G387-01",
+  "bylaw": "2021/75/1415",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/75/1415",
+   "title": "Uredba o uredskom poslovanju",
+   "id": "2021/75/1415#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 64. st. 1. i 2. (uz čl. 62. st. 1. i 3.)",
+   "bylaw_quote": "Tehnička specifikacija informacijskog elektroničkog sustava uredskog poslovanja kojom se utvrđuju osnovne funkcionalnosti koje treba imati informacijski sustav uredskog poslovanja prilog je ove Uredbe i objavljuje se na mrežnoj stranici tijela državne uprave nadležnog za državnu informacijsku infrastrukturu.",
+   "law_provision": "Ustav RH, čl. 90. st. 1. i 2.",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "Čl. 62 obliges every public-law body to run an office-management information system with the functionality set by the 'tehnička specifikacija' (čl. 62 st. 3 and čl. 64 st. 3 tie compliance to it), and čl. 64 st. 2 lets the ministry responsible for the state information infrastructure update the specification 'po potrebi' and publish new versions on its own website. The NN text of the Uredba contains no such annex (I searched the published text for 'Prilog'; only čl. 64 mentions it). A binding technical rule that is amendable by a ministry and published only on a website is not published in NN as Ustav čl. 90 st. 1 requires for regulations of state bodies (and, for bodies with public powers, 'na dostupan način u skladu sa zakonom').",
+   "defence": "The specification is called 'prilog ove Uredbe' and may have been published with it in NN as an annex not captured in our text; čl. 64 st. 2 could be read as merely letting the ministry re-publish a technical document, with the duty arising only from the Uredba itself.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G387-03",
+  "bylaw": "2022/101/1498",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/101/1498",
+   "title": "Pravilnik o službenoj odori, označavanju i korištenju označenih prijevoznih sredstava Državnog inspektorata",
+   "id": "2022/101/1498#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 7. st. 2.",
+   "bylaw_quote": "nova službena odora nabavit će se na trošak inspektora koji je prouzročio oštećenje ili uništenje službene odore.",
+   "law_provision": "Zakon o državnim službenicima, čl. 129. st. 3. (2023/155/2358)",
+   "law_quote": "Propisima za pojedine službe mogu se propisati i posebni slučajevi odgovornosti za štetu nanesenu u službi ili u svezi sa službom, ali se odgovornost mora temeljiti na namjeri ili krajnjoj nepažnji.",
+   "explanation": "Čl. 7 st. 2 makes the inspector bear the cost of replacing a uniform damaged or destroyed 'izvan obavljanja službenog zadatka' (no fault required) or by gross negligence while on duty, by the Pravilnik itself. The authorisation in Zakon o Državnom inspektoratu čl. 31 st. 6 (now st. 13) covers only 'izgled, vrstu, trajanje i način uporabe službene odore te uvjete i način korištenja označenih prijevoznih sredstava', not financial liability. Liability of a državni službenik for damage is regulated exhaustively by ZDS čl. 128-136 (damage to the employer caused 'namjerno ili iz krajnje nepažnje', established by the head of the body by decision, then agreement, then ordinary civil law), and čl. 129 st. 3 allows special liability cases only in the 'propisi za pojedine službe' and only if based on intent or gross negligence. The Pravilnik's first limb (any damage outside duty, 'prouzročio') is not tied to fault at all, and even the second limb bypasses the ZDS procedure (čl. 130-134). Imposing a pecuniary duty without a legal basis is high severity. I searched ZoDI (all articles on uniform, odor, 'trošak') and ZDS for another basis.",
+   "defence": "Damage outside duty is not 'u službi ili u svezi sa službom', so ZDS čl. 129 does not apply and the general law of obligations (ZOO, fault-based) governs; 'prouzročio' can be read as implying fault and 'grubom nepažnjom' as equal to 'krajnja nepažnja'; the clause then merely repeats the law.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G387-05",
+  "bylaw": "2024/71/1212",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/71/1212",
+   "title": "Uredba o unutarnjem ustrojstvu Ministarstva gospodarstva",
+   "id": "2024/71/1212#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 122. (Služba za tržište), ponovljeno u čl. 123.",
+   "bylaw_quote": "provodi inspekcijski nadzor nad digitalnim tržištima",
+   "law_provision": "Uredba o provedbi Uredbe (EU) 2022/1925 (Akt o digitalnim tržištima), čl. 3. st. 1. (2023/131/1799)",
+   "law_quote": "Nadležno tijelo za provedbu Uredbe (EU) 2022/1925 te ove Uredbe je Agencija za zaštitu tržišnog natjecanja (u daljnjem tekstu: nadležno tijelo).",
+   "explanation": "Čl. 122 gives the Služba za tržište (and čl. 123 the Odjel) the task of conducting 'inspekcijski nadzor nad digitalnim tržištima'. An inspection power over private operators is a power that affects rights and duties and must rest on a law (ZSDU čl. 6 st. 1: stvarna nadležnost is set by law; Ustav čl. 16). Zakon o ustrojstvu i djelokrugu (čl. 9, Ministarstvo gospodarstva) does not mention digital markets or inspection, and the national acts on digital markets/services designate other bodies: the DMA implementing Uredba names the Agencija za zaštitu tržišnog natjecanja, and the DSA implementing law (2025/67/857) names HAKOM as coordinator and Državni inspektorat, MUP etc. as competent bodies. The only inspection the Ministry has by law in this area is conformity of e-invoices with the European standard (Zakon o elektroničkom izdavanju računa u javnoj nabavi čl. 12 st. 2), which is a different subject. I searched ZUDTDU (all articles) and the three acts above.",
+   "defence": "'Digitalna tržišta' may be shorthand for the e-commerce/e-invoice supervision the Ministry does hold (Zakon o elektroničkoj trgovini, ZEIRJN čl. 12 st. 2); and an organisation decree only allocates tasks inside the ministry, the legal power being found in the sectoral law.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G387-06",
+  "bylaw": "2024/71/1214",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/71/1214",
+   "title": "Uredba o unutarnjem ustrojstvu Ministarstva demografije i useljeništva",
+   "id": "2024/71/1214#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 30. (Uprava za provedbu javnih politika za useljeništvo), uz čl. 34. i 36.",
+   "bylaw_quote": "provedbu politike poticanja useljavanja darovitih i visokokvalificiranih osoba sukladno potrebama tržišta rada i željenome društvenom razvoju",
+   "law_provision": "Zakon o ustrojstvu i djelokrugu tijela državne uprave, čl. 11.a st. 2. (2024/57/982)",
+   "law_quote": "Ministarstvo u suradnji s drugim nadležnim tijelima obavlja poslove koji se odnose na stvaranje uvjeta za povratak i useljavanje pripadnika hrvatskog iseljeništva (dijaspore) u Republiku Hrvatsku i njihovo uključivanje u gospodarski i društveni život u Republici Hrvatskoj",
+   "explanation": "The law limits the Ministry's immigration competence to 'povratak i useljavanje pripadnika hrvatskog iseljeništva'. Čl. 30 (and čl. 31, 34, 35, 36 with 'druge skupine useljenika') gives the Uprava and its Sektori the task of implementing a policy of attracting 'darovitih i visokokvalificiranih osoba' according to labour-market needs and of integrating and settling the status questions of 'drugih skupina' of immigrants. That is general labour/immigration policy of third-country nationals, not diaspora return; under ZSDU čl. 4 st. 3 djelokrug is set by law, and the uredba under ZSDU čl. 54 may only distribute the body's own djelokrug among its units. I searched čl. 11.a in full, the djelokrug of Ministarstvo unutarnjih poslova and the Zakon o strancima amendments (2025/40/545, čl. 79.a: privremeni boravak only for 'useljavanje i povratak hrvatskog iseljeništva') for another basis. The first paragraph of čl. 11.a ('migracijama', 'mjere za poticanje ostanka u Hrvatskoj') supports analysis of migration, not implementation of an immigration-attraction programme.",
+   "defence": "The first paragraph of čl. 11.a covers demographic revitalisation and 'migracije', and attracting skilled immigrants can be framed as a demographic measure; čl. 11.a st. 2 says 'u suradnji s drugim nadležnim tijelima' and the final clause lets a special law add tasks; the units mostly 'predlaže' and 'koordinira'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
