@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G435-00",
+  "bylaw": "2012/137/2898",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/137/2898",
+   "title": "Uredba o kupoprodaji poslovnoga prostora u vlasništvu Republike Hrvatske",
+   "id": "2012/137/2898#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 st. 1 al. 3 (as replaced by Uredba 2015/78/1503 čl. 4)",
+   "bylaw_quote": "izjavu podnositelja zahtjeva o prihvaćanju iznosa kupoprodajne cijene i o načinu plaćanja kupoprodajne cijene: odjednom ili u mjesečnim obrocima, uz naznaku roka otplate koji ne može biti dulji od 20 godina i uz kamatnu stopu od 4% godišnje",
+   "law_provision": "Zakon o zakupu i kupoprodaji poslovnoga prostora, čl. 36 st. 1-2 (as replaced by 2018/112/2169 čl. 9)",
+   "law_quote": "Plaćanje kupoprodajne cijene poslovnoga prostora u vlasništvu Republike Hrvatske i jedinica lokalne i područne (regionalne) samouprave obavlja se isključivo jednokratnom uplatom.",
+   "explanation": "The Uredba still lets the buyer choose instalment payment (up to 20 years, 4% interest). Since the 2018 amendment of the Zakon (čl. 36 st. 1-2) payment of the price of State-owned business premises is 'isključivo jednokratnom uplatom' within 30 days of the contract. The original čl. 36 (2011) allowed instalments, which is what the Uredba implemented; the Zakon removed that option and ordered the Government to harmonise the Uredba (2018/112/2169 čl. 14 st. 1, repeated in 2024/123/2051 čl. 13 st. 1), but no amendment of the Uredba after 137/12 and 78/15 exists in the cache. The Uredba therefore prescribes a payment model (instalments and a 4% interest charge on the buyer) that the Zakon now excludes.",
+   "defence": "The Uredba is simply not yet harmonised, the Zakon's own transitional clause admits this, and the instalment option benefits buyers; an authority would in practice apply the Zakon, which prevails (Ustav čl. 5, 115).",
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-01",
+  "bylaw": "2012/137/2898",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/137/2898",
+   "title": "Uredba o kupoprodaji poslovnoga prostora u vlasništvu Republike Hrvatske",
+   "id": "2012/137/2898#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 1-2",
+   "bylaw_quote": "Ugovor o kupoprodaji poslovnog prostora mora sadržavati i izjavu kupca kojom dopušta da se istovremeno s uknjižbom prava vlasništva zabilježi i zabrana otuđenja kupljenog poslovnoga prostora u zemljišnoj knjizi, na rok od 10 godina",
+   "law_provision": "Zakon o zakupu i kupoprodaji poslovnoga prostora, čl. 36 st. 3 (as replaced by 2018/112/2169 čl. 9); former čl. 36 st. 6 and čl. 2 st. 8 (2011/125/2500) deleted",
+   "law_quote": "Ugovor o kupoprodaji poslovnoga prostora mora biti sastavljen u pisanom obliku i mora ga potvrditi (solemnizirati) javni bilježnik.",
+   "explanation": "Čl. 9 requires every sale contract to contain a 10-year ban on alienation entered in the land register and a right of repurchase (nazadkupnja) for the seller, and refers to 'uglavke propisane člankom 36. stavkom 6. Zakona'. Those mandatory terms were in the 2011 Zakon (čl. 36 st. 6 b and the definition of nazadkupnja in čl. 2 st. 8), but the 2018 amendment replaced čl. 36 with three paragraphs (single payment, 30 days, notarised form) and deleted čl. 2 st. 8. I searched the whole current Zakon (2011 base, 2015, 2018, 2024 acts) for 'nazadkup' and 'zabran' and found nothing on a post-sale alienation ban or repurchase right. The Uredba therefore burdens the buyer's ownership (Ustav čl. 48, čl. 16: rights limited only by law) with a 10-year land-register ban and repurchase right that no law now provides, and cites a paragraph that no longer exists.",
+   "defence": "The Zakon čl. 33 st. 1 sends the 'uvjeti i postupak' to the Uredba, and the clause may be read as a contract term the State as seller can demand; the 2018 and 2024 Zakon expressly kept the Uredba in force pending harmonisation. Transitional čl. 14 st. 1 of 2024/123/2051 keeps old procedures under 'propisa donesenih na temelju toga Zakona'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-02",
+  "bylaw": "2012/137/2898",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/137/2898",
+   "title": "Uredba o kupoprodaji poslovnoga prostora u vlasništvu Republike Hrvatske",
+   "id": "2012/137/2898#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 1; čl. 5 st. 3 al. 2 (as amended)",
+   "bylaw_quote": "Poslovni prostor u vlasništvu Republike Hrvatske može se prodati sadašnjem zakupniku ili sadašnjem korisniku u smislu članka 33. stavaka 1. i 2. Zakona",
+   "law_provision": "Zakon o zakupu i kupoprodaji poslovnoga prostora, čl. 33 st. 1 (as replaced by 2018/112/2169 čl. 7)",
+   "law_quote": "može se prodati sadašnjem zakupniku iz članka 2. stavka 1. ovoga Zakona koji ima sklopljen ugovor o zakupu s Republikom Hrvatskom",
+   "explanation": "The 2011 Zakon allowed sale of State premises also to a 'sadašnji korisnik' without a lease (čl. 2 st. 2 and čl. 33 st. 2). The 2018 amendment deleted čl. 2 st. 2 ('Stavak 8 briše se' / 'U članku 2. stavak 2. briše se') and rewrote čl. 33 so that only a tenant with a concluded lease contract with the Republic may buy (st. 7 gives limited exceptions, also for tenants only). Čl. 33 st. 2 now concerns the exclusion of zone-0/1 street premises from the list. The Uredba still opens sale to users and refers to 'čl. 33 st. 2' as the user category (also čl. 5 st. 3 al. 2 of the 2015 text, documents for 'osobe iz članka 33. stavka 2. Zakona'), so it widens the circle of buyers of State property beyond the Zakon and its cross-reference now points to a different rule.",
+   "defence": "Čl. 33 st. 1 leaves 'uvjeti' to the Uredba; the Zakon (2018 čl. 15, 2024 čl. 6.a) gives some direct possessors a right to a lease, not to buy; the Uredba is simply stale.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-03",
+  "bylaw": "2012/137/2898",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/137/2898",
+   "title": "Uredba o kupoprodaji poslovnoga prostora u vlasništvu Republike Hrvatske",
+   "id": "2012/137/2898#4",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2 st. 2, čl. 3 st. 2, čl. 4, čl. 6, čl. 7, čl. 8, čl. 10 (as amended by 2015/78/1503)",
+   "bylaw_quote": "U članku 10. riječi: »nadležna je Agencija« zamjenjuju se riječima: »nadležan je Državni ured«.",
+   "law_provision": "Zakon o zakupu i kupoprodaji poslovnoga prostora, čl. 37 (as amended by 2024/123/2051 čl. 8); čl. 33 st. 1-3",
+   "law_quote": "U članku 37. riječi: »Ministarstvu državne imovine« zamjenjuju se riječima: »Državnim nekretninama d. o. o.«.",
+   "explanation": "The Uredba (as amended in 2015) makes the 'Državni ured za upravljanje državnom imovinom' compile the list, receive requests (Zagreb, Dežmanova 10), decide and sign the contract. The Zakon moved these functions to the Ministarstvo državne imovine in 2018 (čl. 10-12 of 2018/112/2169) and since 2024 to Državne nekretnine d. o. o. for the list and for requests (čl. 33 st. 1-3, čl. 37), with the decision by the body competent under the State property management law (čl. 38 st. 1). The Uredba thus names a competent body different from the one the Zakon names, and the Government's duty to harmonise it within 90 days (2024/123/2051 čl. 13 st. 1) has not been met in the cache.",
+   "defence": "A change of name of a body is resolved by the general rules on succession of competences, and the Zakon prevails; practical effect is nil.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-05",
+  "bylaw": "2021/96/1741",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/96/1741",
+   "title": "Pravilnik o Registru Hrvatskoga kvalifikacijskog okvira",
+   "id": "2021/96/1741#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 11 st. 3 and 8",
+   "bylaw_quote": "Ministarstvo nadležno za rad neće provesti vrednovanje zahtjeva za upis u Registar standarda zanimanja i skupova kompetencija uz koji je priloženo negativno mišljenje o prijedlogu za pokretanje postupka",
+   "law_provision": "Zakon o Hrvatskom kvalifikacijskom okviru, čl. 14 st. 1 and 5 (as in force, 2021/20/442)",
+   "law_quote": "Postupak upisa u Registar pokreće se na zahtjev pravne ili fizičke osobe te tijela državne uprave koji za to imaju opravdani interes.",
+   "explanation": "Čl. 14 st. 1 and 5 of the Zakon: the procedure starts on the request of any person with a justified interest, and the ministry, after the commission's expert opinion, 'utvrđuje ispunjenost formalnih i stručnih uvjeta' and decides on entry. Čl. 11 of the Pravilnik adds a preliminary 'prijedlog za pokretanje postupka' for standards of occupations and competence sets: the ministry may give a negative opinion if an identical standard exists or the proposal is 'neusklađen s potrebama tržišta rada' (after consulting experts), and then it will not evaluate the request at all (st. 8). A labour-market need test is not among the Zakon's conditions (formal and expert conditions assessed by the commission) and the refusal takes the form of an 'opinion' outside the decision on entry. The agencies' procedures for qualifications (čl. 17-35) have no comparable gate.",
+   "defence": "Čl. 14 st. 7 delegates 'postupke upisa' in detail to the Pravilnik, and čl. 11 st. 3 of the Zakon gives the ministry for labour the task of collecting labour-market data; a preliminary filter is procedural and avoids duplication (čl. 2 st. 5 forbids duplicate active standards).",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-06",
+  "bylaw": "2021/96/1741",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/96/1741",
+   "title": "Pravilnik o Registru Hrvatskoga kvalifikacijskog okvira",
+   "id": "2021/96/1741#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16 st. 7; čl. 24 st. 2; čl. 33 st. 2",
+   "bylaw_quote": "isti podnositelj zahtjeva može podnijeti novi zahtjev za isti standard zanimanja odnosno skup kompetencija po isteku 3 mjeseca od dana donošenja odluke.",
+   "law_provision": "Zakon o Hrvatskom kvalifikacijskom okviru, čl. 14 st. 1 (as in force, 2021/20/442)",
+   "law_quote": "Postupak upisa u Registar pokreće se na zahtjev pravne ili fizičke osobe te tijela državne uprave koji za to imaju opravdani interes.",
+   "explanation": "After a refusal of entry the same applicant may not file a new request for the same standard for three months. The Zakon lets any person with a justified interest start the procedure and sets no waiting period; I searched the Zakon for 'rok', 'ponov' and 'odbij' and found no basis for a bar after refusal. A time bar on the right to apply is a limitation of access to the procedure that the delegation of 'postupci upisa' arguably does not cover (Ustav čl. 16).",
+   "defence": "A short cooling-off period is a procedural rule within the broad delegation of čl. 14 st. 7, prevents repeated identical requests, and a materially changed request by another person can be filed at once.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-07",
+  "bylaw": "2021/96/1741",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/96/1741",
+   "title": "Pravilnik o Registru Hrvatskoga kvalifikacijskog okvira",
+   "id": "2021/96/1741#3",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1 st. 1; čl. 47",
+   "bylaw_quote": "Osiguravanje kvalitete programa iz članka 2. stavaka 3. i 4. uz primjenu standarda kvalifikacija i skupova ishoda učenja iz Registra, provodi se integrirano i komplementarno s postojećim sustavima unutarnjeg i vanjskog osiguravanja kvalitete",
+   "law_provision": "Zakon o Hrvatskom kvalifikacijskom okviru, čl. 14 st. 7 (2021/20/442 čl. 10)",
+   "law_quote": "Postupci upisa u Registar, unutarnji i vanjski sustav osiguravanja kvalitete i sadržaj i oblik obrazaca za podnošenje zahtjeva, kao i sadržaj podregistra detaljno se uređuju Pravilnikom o Registru HKO-a",
+   "explanation": "Čl. 14 st. 7 (and čl. 11 st. 2 al. 3, 'sukladno propisu iz članka 14.') requires the Pravilnik to regulate the internal and external quality-assurance system. The Pravilnik announces this in čl. 1 st. 1 but čl. 47 only says that quality assurance runs 'integrirano i komplementarno' with the existing sectoral systems and refers to other regulations; no internal or external system (bodies, criteria, procedure) is set out, and čl. 48 only orders later harmonisation of guidelines. The mandated content is therefore missing.",
+   "defence": "The Zakon čl. 15 st. 4 and the sectoral education laws already provide quality assurance; čl. 47 together with the commission rules (čl. 22-23, 31-32) is a sufficient 'system' and an integrated approach is the purpose of the HKO.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-09",
+  "bylaw": "2015/26/546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/26/546",
+   "title": "Uredba o kriterijima, mjerilima i postupcima financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge",
+   "id": "2015/26/546#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 32 st. 5",
+   "bylaw_quote": "Postupak dodjele financijskih sredstava udrugama je akt poslovanja i ne vodi se kao upravni postupak, te se na postupak prigovora ne primjenjuju odredbe o žalbi kao pravnom lijeku u upravnom postupku",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 2 st. 1-2 and čl. 3 st. 2 (2009/47/1065); Zakon o upravnim sporovima, čl. 3 st. 1 t. 1 (2024/36/564)",
+   "law_quote": "Upravnom stvari smatra se svaka stvar u kojoj javnopravno tijelo u upravnom postupku rješava o pravima, obvezama ili pravnim interesima fizičke ili pravne osobe",
+   "explanation": "The Uredba declares by itself that the allocation procedure is not an administrative procedure and that the appeal provisions of ZUP do not apply to the objection. Under ZUP čl. 2 a matter is 'upravna stvar' by its nature, or when a law so determines (čl. 2 st. 2); ZUP čl. 3 st. 2 also applies to other actions of public bodies with direct effect on rights. Zakon o udrugama čl. 33 st. 2 only empowers the Government to regulate 'kriterije, mjerila i postupke financiranja i ugovaranja' and says nothing on the legal nature of the decision or on excluding remedies. A Government decree cannot take a decision of a public body (ministry, local unit) on a person's access to public funds out of ZUP/ZUS; the clause removes the appeal and, if the decision is an upravni akt, narrows access to the administrative court (ZUS čl. 3 st. 1 t. 1, which requires that no regular remedy exists). I searched the ZoU (čl. 32-34) and found no such provision.",
+   "defence": "Grant allocation is traditionally treated as a non-administrative act of business/contracting (the call ends in a funding contract under čl. 33 and 49 of the Uredba), the Uredba provides its own objection (čl. 28 st. 8, čl. 32) and a court route remains for the contract; the clause only states the legal position.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-10",
+  "bylaw": "2015/26/546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/26/546",
+   "title": "Uredba o kriterijima, mjerilima i postupcima financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge",
+   "id": "2015/26/546#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 48 st. 8; čl. 5 st. 2",
+   "bylaw_quote": "Korisniku financiranja koji ne ispunjava obveze izvještavanja utvrđene ugovorom o financiranju programa ili projekta davatelj financijskih sredstava uskratit će financiranje iz javnih izvora u odnosu na taj ugovor, kao i prijavu na drugi javni natječaj u razdoblju od dvije godine",
+   "law_provision": "Zakon o udrugama, čl. 33 st. 2 and čl. 34 (2014/74/1390)",
+   "law_quote": "Vlada Republike Hrvatske, na prijedlog svoje stručne službe nadležne za udruge, uredbom uređuje kriterije, mjerila i postupke financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge.",
+   "explanation": "The Uredba bars an association from applying to any public tender for two years after a reporting default, and čl. 5 st. 2 makes every application of an association that has not 'uredno' fulfilled earlier contracts 'odbijena' by every funder. Zakon o udrugama čl. 33 st. 2 authorises 'kriterije, mjerila i postupke'; čl. 34 only obliges associations to report and to use funds for the approved purpose, and neither the ZoU nor the other provisions I searched (ZoU čl. 30-35, 46) attaches a debarment from public funding to a breach. A multi-year exclusion from all funders is a sanction on the association (and a limit on the equal access of associations to public funds, Ustav čl. 16, 43) created by a decree without a statutory sanction.",
+   "defence": "Eligibility criteria ('mjerila') may legitimately include reliability and past performance, and the measure follows from the contract with the funder; the State can choose with whom it contracts.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-11",
+  "bylaw": "2015/26/546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/26/546",
+   "title": "Uredba o kriterijima, mjerilima i postupcima financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge",
+   "id": "2015/26/546#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 48 st. 3",
+   "bylaw_quote": "mogu biti raskinuti svi ugovori koje je zaključio s davateljem financijskih sredstava u najdužem trajanju do pet godina od dana donošenja odluke o nefinanciranju. Ovo se razdoblje može produljiti na narednih pet godina u slučaju opetovanog kršenja",
+   "law_provision": "Zakon o udrugama, čl. 33 st. 2 (2014/74/1390)",
+   "law_quote": "uredbom uređuje kriterije, mjerila i postupke financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge.",
+   "explanation": "A false statement in one application, plus a breach found in one project, allows the funder to terminate all the association's contracts with it covering up to five years, extendable by another five on repeated breaches. This is a sanction (with a ten-year horizon) set by the Government decree. The Zakon o udrugama authorises 'postupke financiranja i ugovaranja' but contains no sanction or exclusion for associations in čl. 33-34, and no other law I searched (ZoU čl. 30-35, 46) provides one.",
+   "defence": "The provision is a contractual-termination power exercised by the funder in the funding contract (čl. 36 'opći uvjeti'), not an administrative sanction; false statements in an application are a ground for termination under general obligations law.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-12",
+  "bylaw": "2015/26/546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/26/546",
+   "title": "Uredba o kriterijima, mjerilima i postupcima financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge",
+   "id": "2015/26/546#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 3; čl. 19 st. 1 t. e",
+   "bylaw_quote": "protiv korisnika financiranja, odnosno osobe ovlaštene za zastupanje udruge i voditelja programa ili projekta ne vodi se kazneni postupak i nije pravomoćno osuđen",
+   "law_provision": "Ustav RH, čl. 16 (and čl. 28, presumption of innocence: not in the supplied excerpt); Zakon o udrugama, čl. 33 st. 2",
+   "law_quote": "Svako ograničenje slobode ili prava mora biti razmjerno naravi potrebe za ograničenjem u svakom pojedinom slučaju.",
+   "explanation": "Čl. 5 st. 3 excludes from public funding any association whose representative or project leader is merely the subject of a criminal proceeding ('ne vodi se kazneni postupak'), for any offence, and čl. 19 st. 1 t. e requires a court certificate to that effect. The second limb (final conviction) is limited in čl. 48 st. 2 to listed offences, so the first limb is wider than the conviction-based exclusion and attaches a disadvantage to a pending, unproven accusation. Zakon o udrugama čl. 33 st. 2 does not authorise personal-character conditions on the individuals acting for the association, and the exclusion also reaches the association for the status of a natural person (the project leader), even where the offence is unrelated to funds.",
+   "defence": "Reliability conditions for beneficiaries of public money are common (cf. exclusion grounds in public procurement); the Uredba only requires a certificate and the funder may set the details in the call.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-13",
+  "bylaw": "2015/26/546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/26/546",
+   "title": "Uredba o kriterijima, mjerilima i postupcima financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge",
+   "id": "2015/26/546#5",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 st. 2; čl. 55",
+   "bylaw_quote": "i druge pravne osobe kada iz javnih izvora financiraju programe i projekte udruga, te doniraju, odnosno sponzoriraju udruge",
+   "law_provision": "Zakon o udrugama, čl. 33 st. 1 (2014/74/1390)",
+   "law_quote": "Nadležna državna tijela, jedinice lokalne i područne (regionalne) samouprave i druge javne institucije financiraju i ugovaraju provedbu programa i projekata od interesa za opće dobro na temelju provedenog javnog poziva",
+   "explanation": "Čl. 33 of the Zakon covers State bodies, local and regional units and 'druge javne institucije', and čl. 33 st. 2 empowers the decree for the financing and contracting of programmes under that article. The Uredba extends its criteria to trade companies owned by the State or local units, 'druge pravne osobe' and other legal persons when they finance, donate or sponsor associations, and čl. 55 obliges the public companies to apply it to donations and sponsorships from their own revenue (tender, conditions for associations, contracts, reporting). Companies and donations from their own revenue are outside 'javne institucije' and 'javni izvori', so the duties on them are imposed without a statutory basis.",
+   "defence": "The extension is 'na odgovarajući način' and 'ako posebnim propisom nije drugačije uređeno'; public companies spend public-origin funds and the law's phrase 'druge javne institucije' can be read broadly.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G435-14",
+  "bylaw": "2015/26/546",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/26/546",
+   "title": "Uredba o kriterijima, mjerilima i postupcima financiranja i ugovaranja programa i projekata od interesa za opće dobro koje provode udruge",
+   "id": "2015/26/546#6",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 42 st. 3",
+   "bylaw_quote": "Sve publikacije udruge, u bilo kojem obliku i preko bilo kojeg medija, uključujući internet moraju sadržavati sljedeću izjavu",
+   "law_provision": "Zakon o udrugama, čl. 34 st. 1 (2014/74/1390); Ustav RH čl. 38",
+   "law_quote": "Udruga koja provodi programe i projekte od interesa za opće dobro financirane iz javnih izvora najmanje jedanput godišnje o svome radu, opsegu, načinu stjecanja i korištenja sredstava izvještava davatelja sredstava",
+   "explanation": "The Zakon limits the transparency duty of a funded association to annual reporting and informing the public about its work and funds (čl. 34 st. 1). Čl. 42 st. 3 of the Uredba obliges the association to put a funder disclaimer on all its publications 'u bilo kojem obliku i preko bilo kojeg medija', not only those about the funded project (the previous sentence covers those), and lets the funder require prior approval of the content of a publication by contract. Prior approval of content is close to the censorship that Ustav čl. 38 forbids and is a limit of expression and association made by decree.",
+   "defence": "The sentence is naturally read together with the preceding one, as covering publications arising from the funded programme; the funder's approval right is a contractual term freely accepted by the association.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
