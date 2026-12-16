@@ -15,6 +15,9 @@ Same task, rules and output format as `hier/review/PILOT_BRIEF.md` (read it firs
   `bylaw_consolidated_UNVERIFIED.txt`. Amending acts of the bylaw: search `data/nn_index.jsonl` by its title.
 - `ustav_excerpt.txt`.
 
+A packed batch (its law in `lawgroup_batches.json` reads `a+b+c`) joins two or three small groups: judge each
+bylaw against the law(s) its own preamble cites, not against the other groups' laws.
+
 Work efficiently: read the law once, then go bylaw by bylaw. Use scripts (grep, article extraction) rather
 than reading whole files when a file is long. Do not paste whole files into your context.
 

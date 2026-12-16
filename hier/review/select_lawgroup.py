@@ -13,10 +13,16 @@ New mode (`new TARGET PER_GROUP`): no calibration; groups of bylaws not reviewed
 earlier law-group batches), in order of their best score, up to PER_GROUP per group, until about TARGET bylaws.
 Only bylaws published from 1995, and only groups with at least MIN_GROUP of them.
 
+Pack mode (`pack TARGET MAX_LAWS MAX_BYLAWS`): for the tail that `new` leaves (groups with fewer than MIN_GROUP
+bylaws from 1995). Several small groups go into one batch, up to MAX_LAWS laws and MAX_BYLAWS bylaws, groups in
+order of their best score, until about TARGET bylaws. The batch's "law" is the slugs joined by "+"; the batch
+folder holds every law once, as for any batch whose bylaws cite more than one law.
+
 Output: hier/review/lawgroup_bylaws.json (rows as select_scale, plus "group", "calibration"),
         hier/review/lawgroup_batches.json ({batch id: {law, elis}}), appended, ids continue (G01, G02, ...)
 Usage:  NN_OFFLINE=1 python -I -X utf8 hier/review/select_lawgroup.py [TARGET=30] [CAL=3] [NEW=3]
         NN_OFFLINE=1 python -I -X utf8 hier/review/select_lawgroup.py new [TARGET=80] [PER_GROUP=6]
+        NN_OFFLINE=1 python -I -X utf8 hier/review/select_lawgroup.py pack [TARGET=60] [MAX_LAWS=3] [MAX_BYLAWS=5]
 """
 from __future__ import annotations
 
@@ -134,8 +140,63 @@ def main(target: int, cal: int, new: int, fresh: bool = False) -> None:
         print(bid, b["law"], " | ".join(f"{'*' if r['calibration'] else ''}{r['eli']} {r['score']}" for r in rs))
 
 
+def pack(target: int, max_laws: int, max_bylaws: int) -> None:
+    pilot = {b["eli"] for b in json.loads((HERE / "pilot_bylaws.json").read_text(encoding="utf-8"))}
+    scale = {b["eli"] for b in json.loads((HERE / "scale_bylaws.json").read_text(encoding="utf-8"))}
+    out_rows = HERE / "lawgroup_bylaws.json"
+    out_b = HERE / "lawgroup_batches.json"
+    prev_rows = json.loads(out_rows.read_text(encoding="utf-8")) if out_rows.exists() else []
+    prev_b = json.loads(out_b.read_text(encoding="utf-8")) if out_b.exists() else {}
+    done = {r["eli"] for r in prev_rows}
+    rows = [r for r in scored_rows()
+            if r["eli"] not in done and r["eli"] not in pilot | scale and int(r["eli"][:4]) >= 1995]
+    by = defaultdict(list)
+    for r in rows:
+        by[r["group"]].append(r)
+    groups = []
+    for law, rs in by.items():
+        rs.sort(key=lambda r: -r["score"])
+        groups.append((rs[0]["score"], law, rs[:max_bylaws]))
+    groups.sort(key=lambda g: (-g[0], g[1]))
+    batches, picked, cur = {}, [], []
+    k = len(prev_b)
+
+    def flush() -> None:
+        nonlocal k
+        if not cur:
+            return
+        k += 1
+        bid = f"G{k:02d}"
+        rs = [r for _, g in cur for r in g]
+        for r in rs:
+            r["calibration"] = False
+            r["batch"] = bid
+        batches[bid] = {"law": "+".join(law for law, _ in cur), "elis": [r["eli"] for r in rs]}
+        picked.extend(rs)
+        cur.clear()
+
+    for _, law, rs in groups:
+        n_cur = sum(len(g) for _, g in cur)
+        if len(picked) + n_cur >= target:
+            break
+        if cur and (len(cur) >= max_laws or n_cur + len(rs) > max_bylaws):
+            flush()
+        cur.append((law, rs))
+    flush()
+    out_rows.write_text(json.dumps(prev_rows + picked, ensure_ascii=False, indent=1), encoding="utf-8")
+    out_b.write_text(json.dumps({**prev_b, **batches}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(len(rows), "bylaws from 1995 not yet picked in", len(groups), "groups;", len(batches), "batches,",
+          len(picked), "bylaws")
+    for bid, b in batches.items():
+        rs = [r for r in picked if r["batch"] == bid]
+        print(bid, b["law"], " | ".join(f"{r['eli']} {r['score']}" for r in rs))
+
+
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["new"]:
+    if sys.argv[1:2] == ["pack"]:
+        a = [int(x) for x in sys.argv[2:]]
+        pack(*(a + [60, 3, 5][len(a):])[:3])
+    elif sys.argv[1:2] == ["new"]:
         a = [int(x) for x in sys.argv[2:]]
         t, per = (a + [80, 6][len(a):])[:2]
         main(t, 0, per, fresh=True)

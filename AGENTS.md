@@ -83,6 +83,8 @@ python -I -X utf8 tools/task.py new G44 G45 G46 --title "law-group batch" \
 
 If `new` reports a conflict, someone selected at the same time: run
 `git checkout -- hier/review/lawgroup_batches.json hier/review/lawgroup_bylaws.json`, then plan again.
+When `new` picks nothing more (every law left has fewer than 3 bylaws), plan with
+`select_lawgroup.py pack 60 3 5` instead: two or three small groups per batch, up to 5 bylaws.
 
 **Each batch `G<nn>` (one owner):**
 
