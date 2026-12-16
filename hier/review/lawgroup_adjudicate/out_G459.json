@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G459-01",
+  "bylaw": "2003/197/3146",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 10 (with čl. 8, 9, 27 st. 1)",
+  "bylaw_quote": "Škola civilne zaštite ili druga obrazovna ustanova izvođenje obuke započinje po izvršenoj uplati troškova obuke od strane naručitelja.",
+  "law_provision": "Zakon o unutarnjim poslovima čl. 24i st. 2, as inserted by 1994/76/1300 čl. 13 (see also čl. 24ž)",
+  "law_quote": "Predstavnička tijela jedinica lokalne samouprave i uprave osnivaju postrojbe civilne zaštite, osiguravaju sredstva za njihovo pripremanje, potrebnu opremu i djelovanje, a Ministarstvo za teritorij Republike.",
+  "reason": "Lapsed: the pravilnik is no longer operative law. Its basis, ZUP čl. 24nj (kept alive by Zakon o policiji 2000/129/2382 čl. 134), was displaced by Zakon o zaštiti i spašavanju 2004/174/3011 čl. 46, which gave the training rules to a different rule-maker, and the field is now governed by Zakon o sustavu civilne zaštite 2015/82/1567 čl. 64-66, whose čl. 93 keeps only listed bylaws made under the 2004 law, not this one. No act in the cache repeals it by name, so at most it is a formally unrepealed orphan with no current legal basis. The finding also fails on the merits: under čl. 6, 10 and 27 the payer is the naručitelj (a state body, local unit or legal person ordering training for its own unit), not the trainee, and ZUP čl. 24i st. 2 and čl. 24ž put the cost of preparing civil-protection units on their founders. A price charged to the ordering body is therefore the cost allocation the law provides, not a levy without legal basis.",
+  "one_line": "The 2003 civil-protection training rulebook no longer has a legal basis, and even when it applied, its training prices were paid by the bodies that ordered the training, which the law already required to fund it."
+ },
+ {
+  "key": "G459-03",
+  "bylaw": "2003/197/3146",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 32 st. 1",
+  "bylaw_quote": "Obuku interventnih specijalističkih postrojbi civilne zaštite Ministarstva unutarnjih poslova i obuku članova Kriznog stožera Vlade Republike Hrvatske, članova stožera i zapovjedništava civilne zaštite županija i gradova izvodi isključivo Škola civilne zaštite.",
+  "law_provision": "Zakon o unutarnjim poslovima čl. 24j st. 1, as inserted by 1994/76/1300 čl. 13 (with čl. 24nj st. 1-2 and čl. 24o)",
+  "law_quote": "Postrojbe civilne zaštite koje osniva, oprema i osposobljava Ministarstvo sudjeluju u zaštiti i spašavanju na cijelom teritoriju Republike, te pružaju međunarodnu pomoć u zaštiti i spašavanju.",
+  "reason": "Lapsed, for the same reason as G459-01: ZUP čl. 24nj was displaced by 2004/174/3011 čl. 46 and then 2015/82/1567 čl. 64-66, and 2015/82/1567 čl. 93 does not keep this pravilnik. On the merits there was no rule contrary to the law. ZUP čl. 24j itself has the Ministry train the units it founds, and čl. 24o gives the Ministry the leadership of civil protection. Čl. 24nj st. 1-2 makes every other provider depend on the Ministry's consent and on conditions set by the minister, so reserving training of the Ministry's own intervention units and of crisis staffs and command bodies to the Ministry's school is a choice within that power. The current law takes the same line: 2015/82/1567 čl. 25 has staff members trained by the state body itself.",
+  "one_line": "Reserving training of the ministry's own rescue units and crisis staffs to the ministry's school fitted the old law, and the rulebook has since been superseded anyway."
+ },
+ {
+  "key": "G459-04",
+  "bylaw": "2015/89/1744",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "medium",
+  "category": "missing_content",
+  "bylaw_provision": "čl. 1 st. 1 (whole pravilnik, as amended by 2017/52/1194)",
+  "bylaw_quote": "Ovim se Pravilnikom uređuje postupak provođenja izbora predstavnika radnika iz Republike Hrvatske u pregovaračkom odboru",
+  "law_provision": "Zakon o europskim radničkim vijećima čl. 12 st. 3 and čl. 23 st. 2 (2014/93/1874); čl. 29 st. 2",
+  "law_quote": "Ministar nadležan za rad pravilnikom propisuje izbor i opoziv predstavnika radnika iz Republike Hrvatske u pregovarački odbor.",
+  "reason": "ZERV čl. 12 st. 3 and čl. 23 st. 2 order the minister to prescribe, in this pravilnik, both the election and the recall (opoziv) of Croatian representatives in the special negotiating body and in the European works council, and čl. 29 st. 2 provides that a works council member may be recalled. The pravilnik regulates only elections. Its single 'opoziv' (čl. 3 st. 6) concerns the joint electoral committee, and its only amendment (2017/52/1194) rewrote čl. 10. ZERV does not refer to the Zakon o radu for recall (its only reference, čl. 36, covers pending procedures), and the 2013 pravilnik applied in the interim was repealed by the pravilnik's own čl. 18 st. 2. No text therefore says who may start a recall, by what vote, or with what effect. The 2017 law amendment (2017/127/2878) did not touch čl. 12, 23 or 29, so the statutory mandate and the gap both stand today.",
+  "one_line": "The rulebook on electing Croatian worker representatives to European works councils never says how they can be recalled, although the law requires it to."
+ },
+ {
+  "key": "G459-08",
+  "bylaw": "2017/1/6",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3 t. 7-8, čl. 4 st. 1",
+  "bylaw_quote": "pod VII. podatke o izvorima i iznosima sredstava za stjecanje nekretnine i to od – nesamostalnog rada, samostalne djelatnosti, imovine i imovinskih prava, kapitala, osiguranja, nasljedstva, darova, kredita, otuđenja nekretnina, rada u inozemstvu i ostalo",
+  "law_provision": "Opći porezni zakon čl. 79 st. 3 (2016/115/2519), with čl. 74 st. 1 and 5; ZPN čl. 19 st. 4 (2016/115/2523)",
+  "law_quote": "U vođenju poreznog postupka porezno tijelo ovlašteno je od poreznog obveznika tražiti obavijesti o njegovu poslovanju u tuzemstvu i inozemstvu, o njegovim pojedinim poslovima te o izvorima sredstava za nabavu poslovne i osobne imovine.",
+  "reason": "The finding overlooks the Opći porezni zakon, which applies to every tax (čl. 1). Its čl. 74 st. 1 leaves the form and content of a tax return to a pravilnik, čl. 74 st. 5 allows the form to include questions that supplement the bases for taxation or serve statistics, and čl. 79 st. 3-4 authorises the tax body to require information on the sources of funds for acquiring personal property and obliges the taxpayer to give it. None of these provisions has been amended since: the later amending acts change only čl. 74 st. 6 and čl. 79 st. 9-10, and add čl. 74.a. Items VII and VIII therefore rest on a statute, not only on ZPN čl. 19 st. 4. The reviewer also misreads ZPN čl. 23 st. 1, which lets the official ask for 'druge podatke' as well. The AML law (2017/108/2488 and amendments) says nothing about this return and is not needed as a basis. The pravilnik is still in force: no replacement is in the cache, and ZPN was amended only by 2018/106/2060.",
+  "one_line": "Asking buyers on the property-transfer tax form where the money came from is backed by the general tax code, which lets the tax office demand exactly that information."
+ }
+]
