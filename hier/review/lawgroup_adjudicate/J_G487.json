@@ -1,0 +1,182 @@
+[
+ {
+  "key": "G487-00",
+  "bylaw": "2015/105",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/105",
+   "title": "Uredba o kriterijima i načinu obračuna i plaćanja nagrade stečajnim upraviteljima",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 5",
+   "bylaw_quote": "Odluku o dodatnoj nagradi donosi sud uz prethodnu suglasnost odbora vjerovnika, ako je osnovan.",
+   "law_provision": "Stečajni zakon, čl. 94. st. 2. (NN 71/15)",
+   "law_quote": "Nagradu stečajnom upravitelju rješenjem određuje sud prema uredbi kojom Vlada Republike Hrvatske utvrđuje kriterije i način obračuna i plaćanja nagrade stečajnim upraviteljima.",
+   "explanation": "The law gives the court alone the power to fix the manager's remuneration (čl. 76. t. 6, čl. 94. st. 2) and authorises the Uredba only for criteria and method of calculation and payment. Art. 8(5) makes the court's decision on the additional award conditional on the prior consent of the creditors' committee, a participation right and a procedural hurdle the Stečajni zakon does not contain (searched the whole law for 'nagrad': čl. 76, 94, 102, 379, 384 - none gives the odbor vjerovnika a say on the manager's award). The preamble cites čl. 94. st. 2, 23. st. 3, 119. st. 6 and 360. st. 1, none of which provides it.",
+   "defence": "A Government decree on 'način obračuna' may fill procedural gaps, and the committee is a supervising organ of the proceedings (čl. 75) with a stake in the estate; the consent is only for the additional award, and only 'ako je osnovan'.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2015/105/2049#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-03",
+  "bylaw": "2020/3",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/3",
+   "title": "Uredba o Središnjem registru državne imovine",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9. st. 2",
+   "bylaw_quote": "dužni su na zahtjev tijela državne uprave nadležnog za razvoj digitalnog društva osigurati vezu i razmjenu podataka prema Središnjem registru, bez naknade.",
+   "law_provision": "Zakon o Središnjem registru državne imovine, čl. 7. st. 1. (NN 112/18)",
+   "law_quote": "Vlada Republike Hrvatske uredbom pobliže uređuje ustrojstvo i način vođenja, sadržaj Središnjeg registra i način prikupljanja podataka za Središnji registar te utvrđuje podatke koji se javno ne objavljuju.",
+   "explanation": "Art. 9(2) puts a new, free-of-charge duty on public-sector bodies and State-founded legal persons that are expressly 'not statutory obligors' of data exchange, to connect their registers and databases to the Središnji registar on the Office's demand. The Zakon (čl. 4. st. 2) lists the obligors' duties (keep records, submit data) and says nothing about opening other registers or about waiving a charge; čl. 7. st. 1 only allows the decree to detail organisation, content and 'način prikupljanja podataka'. I searched the whole Zakon (and the 2025 Zakon o državnoj informacijskoj infrastrukturi for 'bez naknade' and the Registry) and found no basis for a free-access duty on third parties. A duty and a waiver of fees without legal basis (Ustav čl. 16.).",
+   "defence": "'Način prikupljanja podataka' plausibly covers inter-registry data exchange, and the ZDII and the sector laws on each register may independently require interoperability; the duty is limited to data already held by public bodies.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2020/3/40#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-05",
+  "bylaw": "2020/3",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/3",
+   "title": "Uredba o Središnjem registru državne imovine",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 15. st. 5",
+   "bylaw_quote": "prostorni podaci su dostupni isključivo kao slika (raster) i nije moguće preuzimanje te vrste javno objavljenih podataka.",
+   "law_provision": "Zakon o Središnjem registru državne imovine, čl. 6. st. 1.-2. i čl. 7. st. 1. (NN 112/18)",
+   "law_quote": "Podaci Središnjeg registra objavljuju se na mrežnim stranicama sukladno odredbama uredbe iz članka 7. stavka 1. ovoga Zakona.",
+   "explanation": "The law lets the decree determine which data are not published (čl. 7. st. 1; čl. 6. st. 2 for classified data). Art. 15(5) does not withhold data but forbids download and re-use of published spatial data in any usable form (raster image only). That is a restriction of public access beyond the delegated 'podaci koji se javno ne objavljuju'. Re-use of public-sector information (Zakon o pravu na pristup informacijama, Directive (EU) 2019/1024, geospatial data) is not mentioned; I have not checked the EU text, only flagged it.",
+   "defence": "'Način vođenja' and 'sadržaj' arguably include the manner of publication; raster-only publication is a security and integrity choice, and the underlying data remain available to authorised bodies (čl. 6. st. 3).",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2020/3/40#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-06",
+  "bylaw": "2024/37",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/37",
+   "title": "Pravilnik o tehničkoj strukturi podataka i načinu upravljanja Središnjim registrom državne imovine",
+   "category": "web_only",
+   "bylaw_provision": "čl. 5. st. 7, čl. 7. st. 3, čl. 12. st. 4, čl. 13. st. 2",
+   "bylaw_quote": "Definicija i opis strukture za razmjenu podataka javno su dostupni u sklopu internog dijela registra namijenjenom obveznicima Središnjeg registra.",
+   "law_provision": "Uredba o Središnjem registru državne imovine, čl. 14. st. 2. (NN 3/20)",
+   "law_quote": "Specifikacija razmjenskog formata pobliže se propisuje Pravilnikom o tehničkoj strukturi podataka i načinu upravljanja Središnjim registrom državne imovine.",
+   "explanation": "Uredba čl. 14. st. 2 and čl. 7 require the Pravilnik itself to prescribe the exchange format and the elements of the records; the Zakon (čl. 4. st. 2) ties the obligors' duty to a procedure 'propisan Pravilnikom'. The Pravilnik instead says that the mandatory attributes (čl. 5. st. 7), the exchange structure (čl. 7. st. 3), the integrations (čl. 12. st. 4) and the API specification (čl. 13. st. 2) are 'specificirana' in the user interface or the internal part of the Registry, reachable only by obligors with credentials. Binding content that is not published in NN is contrary to Ustav čl. 90. st. 1-2 and to the delegation; the label 'javno dostupni' in čl. 7. st. 3 is also contradicted by 'internog dijela ... namijenjenom obveznicima'.",
+   "defence": "Purely technical specifications (field lists, API docs) change often and are routinely kept in technical documentation; the obligors are a closed group with access, and the Pravilnik does fix the main structure.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2024/37/591#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-07",
+  "bylaw": "2024/37",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/37",
+   "title": "Pravilnik o tehničkoj strukturi podataka i načinu upravljanja Središnjim registrom državne imovine",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 5. st. 2-6",
+   "bylaw_quote": "Pojedine evidencije Središnjeg registra definirane su elementima koje pripremaju, verificiraju, mijenjaju i dopunjavaju ovlaštene osobe tijela državne uprave nadležnog za razvoj digitalnog društva.",
+   "law_provision": "Uredba o Središnjem registru državne imovine, čl. 7. (NN 3/20)",
+   "law_quote": "Elementi evidencije državne imovine, koja se unosi u Središnji registar, određuju se Pravilnikom o tehničkoj strukturi podataka i načinu upravljanja Središnjim registrom iz članka 5. stavka 2. ove Uredbe.",
+   "explanation": "Uredba čl. 7 says the Pravilnik determines the elements of the records. Čl. 5. st. 3-6 lists software components and screens ('Kartice Dokumenti', 'Modula za komunikaciju s vanjskim servisima', 'Pretraživanja nekretnine', 'Osobe') rather than data elements, and st. 2 hands the definition, change and supplementing of the elements to officials of the Office without any amendment of the Pravilnik. The duty-bearing obligors therefore cannot learn from the published act what data they must enter (cf. Zakon čl. 4. st. 2: duty to submit data 'sukladno postupku koji će se propisati Pravilnikom').",
+   "defence": "The data model is regulated in the Pravilnik at the level of record types; detailed attributes are a matter of implementation, and the head of the Office is the delegated author.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2024/37/591#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-08",
+  "bylaw": "2024/37",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/37",
+   "title": "Pravilnik o tehničkoj strukturi podataka i načinu upravljanja Središnjim registrom državne imovine",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 16. st. 1 (i čl. 3. st. 2)",
+   "bylaw_quote": "Podaci iz Središnjeg registra koji nisu klasificirani bit će javno dostupni na javnom dijelu Središnjeg registra državne imovine.",
+   "law_provision": "Uredba o Središnjem registru državne imovine, čl. 15. st. 2. (NN 3/20)",
+   "law_quote": "podaci koji se dostavljaju za državnu imovinu koja se nalazi izvan područja Republike Hrvatske, neće se javno objavljivati.",
+   "explanation": "Pravilnik čl. 16. st. 1 says all unclassified data are publicly available, whereas the superior Uredba (čl. 15. st. 2-3) also withholds data on State property abroad and data not designated for publication, and the Pravilnik's own čl. 3. st. 2 limits the public part to 'osnovne informacije'. The Pravilnik thus contradicts the Uredba and is internally inconsistent about what is public; applied literally it would require publication of data the Uredba bars.",
+   "defence": "Čl. 16. st. 1 is read together with the Uredba (the Pravilnik cannot widen it) and čl. 3. st. 2 narrows the public part, so the conflict is only one of drafting.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2024/37/591#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-09",
+  "bylaw": "2024/37",
+  "kind": "single",
+  "a": {
+   "bylaw": "2024/37",
+   "title": "Pravilnik o tehničkoj strukturi podataka i načinu upravljanja Središnjim registrom državne imovine",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12. st. 3 (i čl. 2. st. 2)",
+   "bylaw_quote": "a u slučaju neusklađenosti, dužni su ispravne podatke unijeti kroz ručni unos i provesti potrebne promjene o navedenim podacima u temeljnom registru.",
+   "law_provision": "Uredba o Središnjem registru državne imovine, čl. 12. st. 2. (NN 3/20)",
+   "law_quote": "Za provedbu i točnost unosa podataka odgovorni su čelnici obveznika dostave i unosa podataka.",
+   "explanation": "Neither the Zakon nor the Uredba makes obligors responsible for the content of other (temeljni) registers; they are responsible for their own entry (Uredba čl. 12. st. 2). The Pravilnik imposes a duty to carry out changes in the foundational register itself, whose maintenance and correction procedure is set by the law of that register and by its keeper, and which the obligor may have no right to change. The authorisation (Zakon čl. 7. st. 2) covers technical structure and the manner of managing the Središnji registar only.",
+   "defence": "The sentence can be read as a duty to start the correction procedure in the source register, which any data holder can do; 'način upravljanja' covers data quality.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2024/37/591#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-11",
+  "bylaw": "2025/129",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/129",
+   "title": "Pravilnik o dostavi dokumenta s ključnim informacijama za PRIIP Hrvatskoj agenciji za nadzor financijskih usluga",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3. st. 1-2, čl. 4. st. 1",
+   "bylaw_quote": "dužna je o tome dostaviti obavijest Hanfi.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) br. 1286/2014, čl. 12. st. 1.-2. (NN 112/18, 123/23)",
+   "law_quote": "Izdavatelj PRIIP-a iz Republike Hrvatske ili osoba koja prodaje PRIIP u Republici Hrvatskoj dužna je dostaviti Agenciji dokument s ključnim informacijama za taj PRIIP.",
+   "explanation": "Čl. 12. st. 1 obliges the issuer or seller to deliver the key information document itself to the Agency and st. 2 delegates the deadlines and manner of that delivery. The Pravilnik, titled 'o dostavi dokumenta', regulates only an 'obavijest' (a form notice, Prilog) delivered before the product is offered, and does not say when or how the KID itself is to be delivered. The duty bearers also differ: the law covers an issuer 'iz Republike Hrvatske' or a seller in Croatia; the Pravilnik covers any issuer or seller under art. 4(5) of Regulation 1286/2014. Only čl. 18. st. 1. t. 4 of the Zakon (misdemeanour for not delivering 'obavijest iz članka 12') supports reading the law's duty as a notice, which is inconsistent with čl. 12. st. 1.",
+   "defence": "Čl. 18. st. 1. t. 4 of the Zakon itself calls the čl. 12 delivery an 'obavijest', so the Pravilnik follows the law's own wording; the notice carries the KID via the form.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2025/129/1885#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G487-12",
+  "bylaw": "2025/129",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/129",
+   "title": "Pravilnik o dostavi dokumenta s ključnim informacijama za PRIIP Hrvatskoj agenciji za nadzor financijskih usluga",
+   "category": "web_only",
+   "bylaw_provision": "čl. 4. st. 1",
+   "bylaw_quote": "u skladu s tehničkim uputama koje se objavljuju na internetskoj stranici Hanfe",
+   "law_provision": "Zakon o provedbi Uredbe (EU) br. 1286/2014, čl. 12. st. 2. (NN 112/18, 123/23)",
+   "law_quote": "Agencija pravilnikom propisuje rokove i način dostave dokumenta s ključnim informacijama.",
+   "explanation": "The law delegates the manner of delivery to the Pravilnik. Čl. 4. st. 1 makes the delivery conditional on technical instructions published only on Hanfa's website, not in NN, so the binding content of the 'način dostave' (formats, channel) is set outside the published act (Ustav čl. 90. st. 2: public-authority regulations must be published in an accessible manner as the law prescribes). The obligation is also sanctioned (Zakon čl. 18. st. 1. t. 4: misdemeanour for non-delivery in the prescribed way). The Prilog form is not in the text I could check.",
+   "defence": "Technical instructions on a regulator's website are a common practice, and the Pravilnik itself fixes the form, the language options and the timing; Hanfa's website is 'dostupan način'.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2025/129/1885#2"
+  },
+  "b": null
+ }
+]
