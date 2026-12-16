@@ -1013,3 +1013,34 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   accession date (G456), Odluka 2025/121/1725 on Regulation 2024/1183 (G470), the body of the 2016 noise amendment
   (2016/60/1516), the topography amendment 2018/46/866 (G477), and whether the Hrvatski zavod za norme made the
   required proposal (G474-15).
+
+## Rounds 51-52 (2026-12-16; dorian/claude-code, same instruction)
+
+- Integrated here together: G487-G509, 23 packed batches (`select_lawgroup.py pack 60 3 5`). Round 52 (G503-G509,
+  22 bylaws) took the last bylaws of the 1995 selection, so the law-group pass is complete: 509 batches,
+  2548 bylaws, 2364 new bylaws in force reviewed.
+- Results: 95 rows adjudicated: 51 confirmed (22 high, 23 medium, 2 low, 4 lapse claims: 3 lapsed, 1 repealed),
+  43 rejected, 1 unsure (G500-07). G507 had only low findings and went to no adjudication.
+- Report: law-group final 2091 (1057 high / 947 medium / 87 low); 1248 of 2473 new bylaws reviewed (G16-G509) have
+  a confirmed defect.
+- Strongest: an OIB request accepted only in person although the law applies ZUP (G493-00); two procedural deadlines
+  turned into conditions for the additional-profit-tax exemption, so missing one costs 33% tax (G493-06); leftover
+  court deposits turned into state revenue on a basis that probably lapsed under Ustav čl. 88 st. 3 (G492-10);
+  court security officers and other officials charged for lost cards regardless of fault (G492-07, G496); the
+  patients' information sheet tied to the consent of an agency abolished in 2018 (G501-00); a leasing pravilnik
+  creating misdemeanours and requiring an auditor title for internal auditors (G490-05, -06); the GMO register's
+  "Svatko" inspection right narrowed and trade secrets kept out against the law (G496); ID-card remote-signing
+  certificates capped at three requests (G495-00); "irrevocable" consent to publish NKD register data for "other
+  purposes" (G491-05); a 70 kn fee and a retail licensing regime for bill-of-exchange forms (G497-00, -01); a
+  chart-of-accounts rulebook applied from before its publication (G503-03) and the airport opening-hours rulebook
+  likewise (G508-00); stateless emigrants shut out of the residence certificate (G503-05); a forest-felling ban
+  issued three days after its statutory basis lapsed (G508-05); the 2026 diesel compensation decree paying money from
+  the budget with no law behind it, like its four predecessors (G509-03).
+- Rejected after checking: the representativeness-register notice (ZUP covers incomplete filings, G499-00); the
+  notary's reward charged to the applicant (ZN čl. 252, G499-02); the civil-protection radio rules (G505); the
+  compulsory medical exam for irregular migrants (Zakon o strancima, G488-11); DIP archiving rules binding local
+  bodies (G489-06).
+- Cost: 8.46M subagent tokens (G487-G509).
+- Not checked: EU texts (Regulations 650/2012, 1286/2014, 1303/2013, 2019/1157, 552/2004 and 2018/1139, GDPR,
+  TFEU), the corrections 2021/4/88, 2017/18/433, 2021/49/1017 and 2023/9/201, image-only forms, and whether the
+  EU-affairs minister consented to 2024/116/1920 (G500-07).

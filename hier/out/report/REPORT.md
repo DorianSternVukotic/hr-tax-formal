@@ -24,7 +24,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
   - older random stratum (bylaws published before 2015): 17/24 fully adjudicated bylaws have at least one confirmed defect (95% CI 51%–85%); 8/24 a medium or high one (18%–53%); 4/24 a high one (7%–36%).
     Of the 30 bylaws drawn, 6 turned out repealed or lapsed although the catalogue held them in force (share in force 80%, 95% CI 63%–90%). Projected to the 794 catalogued bylaws of this kind, of which about 635 are in force: about 450 with a defect (323–540), 212 with a medium or high one (114–338), 106 with a high one (43–228).
   - risk stratum: 92/116 fully adjudicated bylaws have at least one confirmed defect (95% CI 71%–86%); 77/116 a medium or high one (57%–74%); 31/116 a high one (20%–35%).
-- **Law-grouped review, 2534 bylaws in 505 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 2504 were new. Of the new ones, 145 turned out repealed or lapsed; of the 2352 in force, 1237 have a confirmed defect (733 a high one): 1028 high and 923 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high). 66 findings still await adjudication.
+- **Law-grouped review, 2548 bylaws in 509 groups** (bylaws grouped by parent law, read in risk order; one reviewer on a lighter model, an adjudicator for every medium or high finding and every claim that a bylaw is no longer in force). 30 had been reviewed before and served to calibrate; 2518 were new. Of the new ones, 147 turned out repealed or lapsed; of the 2364 in force, 1271 have a confirmed defect (752 a high one): 1049 high and 942 medium findings. On the calibration bylaws it confirmed 13 defects the earlier rounds had missed (8 high).
   - Against the earlier confirmed findings on the calibration bylaws it found again 9 of 10 high and 13 of 25 medium ones (its reviewer had spotted 9 and 17; the first filter left the medium ones it was unsure of unadjudicated, since changed). Both pipelines miss defects: neither count is a ceiling. Cost: about 3.9M tokens per bylaw against 5.9M for the scaled review.
   - Correction: 2 findings of the earlier rounds were dropped because the law-grouped review found their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when 2026/77/904 deleted their legal basis).
 - **H1: bylaws a law requires, never adopted after the deadline.** Of 60 verified candidates, 26 are still missing and 13 were adopted late (precision for 'still missing' 43%, 95% CI 32%–56%). The detector flags 438 law provisions with a passed deadline; about 190 bylaws would still be missing (138–245), an upper estimate because the sample took the strongest candidates first. With all older (pre-2015) bylaws catalogued, the detector now flags 392: some required bylaws turned up among the older acts, so the projection above leans higher still.
@@ -52,6 +52,7 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
 
 ## The most serious confirmed defects (one per bylaw)
 
+- **Pravilnik o obračunskim zavodima, naknadi za posredovanje i obrascu mjenice** (NN 1999/77/1387, čl. 4. st. 4a. alineja 3.): The Finance Ministry's rulebook makes anyone who wants to sell blank bill-of-exchange forms pay a 70-kuna administrative fee that no law sets, while the official fee schedule says no such fee is charged for applications to ministries.
 - **Naputak o ostvarivanju prava na povrat 50% uplaćenih doprinosa za mirovinsko i zdravstveno osiguranje (Vukovar, Ilok, Tovarnik, Lovas)** (NN 2002/49/969, čl. 3. st. 1.): A 2002 ministerial instruction pays Vukovar employers back half their pension and health contributions only for workers who live in the area, although the law grants the refund for all their insured workers.
 - **Pravilnik o obliku, sadržaju i načinu vođenja očevidnika obveznika plaćanja posebne naknade za okoliš na vozila na motorni pogon** (NN 2004/44/1052, čl. 6. st. 1.-2.): A ministry rulebook makes the Fund's register of vehicle-fee payers, with owners' names, personal ID numbers and home addresses, open to anyone who asks, although no law allows that disclosure.
 - **Pravilnik o osposobljavanju osoba koje obavljaju poslove redara na športskim natjecanjima** (NN 2004/54/1221, čl. 12 st. 1 i 3, čl. 13 st. 1, čl. 14): A rulebook that was only meant to regulate training for stadium stewards also created a police licence and lets the police ban people from working as stewards, which the law never allowed.
@@ -63,7 +64,6 @@ Bylaw catalogue: 21,853 bylaw acts parsed (13,718 base acts: 6,690 apparently in
 - **Pravilnik o načinu zaprimanja izjave o adresi radi dostave u sudskim postupcima** (NN 2009/55/1269, čl. 4 st. 2): A police rulebook lets people get a defendant's address only once a lawsuit is already running, although the Civil Procedure Act gives this route precisely to people who are about to sue.
 - **Pravilnik o minimalnim tehničkim i drugim uvjetima koji se odnose na prodajne objekte, opremu i sredstva u prodajnim objektima i uvjetima za prodaju robe izvan prodavaonica** (NN 2009/66/1534, čl. 41): The rulebook makes shop operators bring court- and trade-register decisions that, by law, the office must look up itself.
 - **Pravilnik o dobivanju odobrenja (licencije) za rad u casinu** (NN 2010/78/2246, čl. 12. st. 3.-5.): A ministry rulebook lets the state take away a casino worker's licence for workplace misconduct and bars the worker from re-qualifying for three years, although the law only allows rules on how the licence is obtained.
-- **Pravilnik o kućnom redu u zatvorima za izvršavanje istražnog zatvora** (NN 2010/8/174, čl. 29 st. 2): The remand-prison rulebook says a prisoner cannot challenge a decision moving him to another prison, although the law lets remand prisoners complain and go to court against any decision that unlawfully restricts their rights.
 
 ## Laws in force: what the detectors found and how precise they were
 
@@ -112,12 +112,12 @@ removed from the set of laws in force before the bylaw review (Appendix D1).
 
 ## Cost of this check (tokens)
 
-From 2026-12-04T13:36:25Z to 2026-12-16T02:24:37+00:00: **9,015,590,979 tokens** in 53,111 model requests: 8,711,161,422 read from the prompt cache, 242,464,594 new input, 61,964,963 output (of which 37,090,479 thinking). Main session 901,345,919; 952 sub-agents 8,114,245,060. Counted from the session logs, each request once.
+From 2026-12-04T13:36:25Z to 2026-12-16T02:39:59+00:00: **9,110,877,087 tokens** in 53,631 model requests: 8,804,112,972 read from the prompt cache, 244,112,948 new input, 62,651,167 output (of which 37,452,949 thinking). Main session 916,007,065; 957 sub-agents 8,194,870,022. Counted from the session logs, each request once.
 
 | Work | Agents | Total tokens | Output tokens |
 |---|---|---|---|
-| Adjudicate law-group | 394 | 3,881,731,123 | 27,979,173 |
-| Law-group review | 402 | 2,064,970,878 | 16,021,504 |
+| Adjudicate law-group | 399 | 3,957,900,569 | 28,581,371 |
+| Law-group review | 402 | 2,069,426,394 | 16,080,093 |
 | Scale review | 36 | 660,745,308 | 3,988,123 |
 | Adjudicate scale batch | 42 | 409,574,695 | 2,984,535 |
 | Pilot review | 16 | 305,857,824 | 2,289,674 |
