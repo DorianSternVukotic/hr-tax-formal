@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G392-00",
+  "bylaw": "2020/133/2544",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 6 st. 4",
+  "bylaw_quote": "Vlasnici mjerila obvezni su najkasnije 30 dana prije isteka ovjernog razdoblja podnijeti zahtjev za redovno ovjeravanje mjerila.",
+  "law_provision": "Zakon o mjeriteljstvu čl. 25 st. 7, čl. 23 st. 1 t. 3, čl. 28 st. 1-2 (2014/74/1391; not touched by 2018/111/2150 or 2022/114/1738)",
+  "law_quote": "ovjerna razdoblja za pojedina zakonita mjerila i način njihove primjene",
+  "reason": "No defect: čl. 25 st. 7 delegates the verification periods 'i način njihove primjene', and čl. 28 st. 1-2 require regular verification to be carried out within those periods on the owner's request, so a lead time for lodging that request (so that verification can happen before expiry) is a procedural detail of applying the period, not a new substantive duty. The law itself makes the owner's sanctioned duty (čl. 67 st. 1 t. 6) one to submit meters 'u skladu s ovim Zakonom i propisima donesenim za njegovu provedbu' (čl. 23 st. 1 t. 3), so submission rules in the implementing bylaw are expressly contemplated. The best counter-argument, that the same st. 7 says 'rokove' only for keeping test documentation, does not show that a filing lead time falls outside 'način primjene'. The bylaw is in force (no repeal or amendment in the cache up to NN 142/2026), and the same 30-day rule has stood since 2015/107/2095 čl. 6 st. 3.",
+  "one_line": "Requiring owners to ask for re-verification of a measuring instrument 30 days before its verification period runs out is an allowed detail of how the legally required periods are applied."
+ },
+ {
+  "key": "G392-01",
+  "bylaw": "2020/133/2544",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 6 st. 5-6",
+  "bylaw_quote": "Za obračunska komunalna mjerila temeljem kojih se utvrđuje cijena električne energije ili plina obveza iz stavka 4. ovoga članka odnosi se na operatora distribucijskog sustava.",
+  "law_provision": "Zakon o mjeriteljstvu čl. 28 st. 2-3 (2014/74/1391); Zakon o tržištu električne energije čl. 3 t. 87 and čl. 70 t. 18 (2021/111/1940; now čl. 3 t. 92 and čl. 70 t. 21 per 2026/114/1369), earlier čl. 3 t. 44, čl. 40 t. 24, čl. 76 st. 8-9 (2013/22/358); Zakon o tržištu plina čl. 3 st. 2 t. 6, čl. 47 t. 11 (2018/18/372); Zakon o tržištu toplinske energije čl. 3 t. 14 and 16, čl. 27 t. 16 (2013/80/1655), čl. 3 t. 16 and 18 (2025/67/858)",
+  "law_quote": "Zahtjev za redovno ovjeravanje zakonitog mjerila podnosi vlasnik mjerila.",
+  "reason": "Not contra legem: st. 4 is the owner's filing duty of čl. 28 st. 2, and the energy laws put billing meters with the operators the bylaw names. For electricity the connection 'obuhvaća mjernu opremu i obračunsko mjerno mjesto, a koji je sastavni dio mreže' and the ODS must 'održavati mjerne uređaje' 'u skladu s odredbama ovoga Zakona i posebnim propisima' (ZTEE 2021 čl. 3 t. 87, čl. 70; ZTEE 2013 likewise, and its čl. 76 st. 8-9 moved the metering equipment at billing points of the distribution network under the ODS); for gas the distribution system is equipment 'u vlasništvu i/ili kojima upravlja operator distribucijskog sustava' used for metering (ZTP čl. 3 st. 2 t. 6, čl. 47 t. 11). For heat the reviewer's premise is wrong: under ZTTE the end customer 'kupuje toplinsku energiju za vlastite potrebe od kupca' (2013 čl. 3 t. 14; 2025 t. 16), so the kupac toplinske energije is itself a seller under čl. 28 st. 3, and the distributer maintains heat meters (čl. 27 t. 16). The bylaw does not relieve sellers of the unsanctioned 'responsibility' in čl. 28 st. 3; it only names who must file, consistently with the owner rule and the sector laws.",
+  "one_line": "Making the grid operators that hold and maintain electricity and gas meters, and for heat the building's heat buyer that resells to residents, file for re-verification of billing meters fits the metrology law and the energy laws."
+ }
+]

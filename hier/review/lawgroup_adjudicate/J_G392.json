@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G392-00",
+  "bylaw": "2020/133/2544",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/133/2544",
+   "title": "Pravilnik o ovjernim razdobljima za pojedina zakonita mjerila i načinu njihove primjene i o umjernim razdobljima za etalone koji se upotrebljavaju za ovjeravanje zakonitih mjerila",
+   "id": "2020/133/2544#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 4",
+   "bylaw_quote": "Vlasnici mjerila obvezni su najkasnije 30 dana prije isteka ovjernog razdoblja podnijeti zahtjev za redovno ovjeravanje mjerila.",
+   "law_provision": "Zakon o mjeriteljstvu, čl. 28. st. 1. i 2. te čl. 25. st. 7. (NN 74/14)",
+   "law_quote": "Redovno ovjeravanje mjerila provodi se u propisanim ovjernim razdobljima za određenu vrstu mjerila.",
+   "explanation": "Art. 25(7) delegates the ovjerna razdoblja 'i način njihove primjene', and art. 28(1)-(2) only says regular verification takes place within the verification period and that the owner files the request; neither sets a filing deadline before the period ends. Art. 29(1) even treats a meter that was not verified in the period as a case for extraordinary verification, i.e. the law's sanction for lateness is that, not an advance deadline. The bylaw creates a new duty with a fixed term for every owner of a legal meter. Failure to submit for verification is a misdemeanour under art. 67(1) point 6 in conjunction with art. 23(1) point 3, so the bylaw-made 30-day deadline feeds a sanction the law itself did not tie to such a deadline (searched: whole law, arts. 23, 25-30, 65-67; no 30-day pre-expiry rule).",
+   "defence": "Art. 23(1)(3) obliges owners to submit meters 'u skladu s ovim Zakonom i propisima donesenim za njegovu provedbu', and 'način primjene' of the periods can be read to include when the request must be lodged so that verification is completed before expiry; the deadline is also practical, not a new substantive burden.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G392-01",
+  "bylaw": "2020/133/2544",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/133/2544",
+   "title": "Pravilnik o ovjernim razdobljima za pojedina zakonita mjerila i načinu njihove primjene i o umjernim razdobljima za etalone koji se upotrebljavaju za ovjeravanje zakonitih mjerila",
+   "id": "2020/133/2544#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 5. i 6.",
+   "bylaw_quote": "obveza iz stavka 4. ovoga članka odnosi se na operatora distribucijskog sustava.",
+   "law_provision": "Zakon o mjeriteljstvu, čl. 28. st. 3. (NN 74/14)",
+   "law_quote": "Za redovno ovjeravanje obračunskih komunalnih mjerila temeljem kojih se utvrđuje cijena toplinske energije, električne energije, vode ili plina odgovorne su pravne i fizičke osobe koje prodaju toplinsku energiju, električnu energiju, vodu ili plin.",
+   "explanation": "Art. 28(3) makes the persons who sell heat, electricity, water or gas responsible for regular verification of billing meters. The bylaw puts the (30-day) duty for electricity and gas on the distribution system operator, who does not sell the energy (the supplier does), and for heat on 'distributera toplinske energije ili kupca toplinske energije', adding the buyer, whom the law does not name at all. The bylaw therefore changes the competent obligor set by the law (art. 25(7) delegates periods and their application, not the allocation of responsibility). Searched art. 28 and 23 for an owner-based reallocation: art. 28(2) puts the request on the owner, but art. 28(3) is the specific rule for billing meters.",
+   "defence": "In practice the ODS owns and operates electricity and gas meters, so under art. 28(2) it is the owner who files the request; the bylaw only identifies the owner. For heat the Zakon o tržištu toplinske energije lets the buyer own the meter in some set-ups.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
