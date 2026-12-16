@@ -1,0 +1,82 @@
+[
+ {
+  "key": "G420-00",
+  "bylaw": "2023/154/2322",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/154/2322",
+   "title": "Pravilnik o obliku i sadržaju službene iskaznice ovlaštenog mjeritelja Državnog zavoda za mjeriteljstvo",
+   "id": "2023/154/2322#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 1",
+   "bylaw_quote": "Službena iskaznica važi od dana izdavanja do prestanka ovlaštenja za obavljanje poslova ovlaštenog mjeritelja odnosno prestanka službe korisnika službene iskaznice.",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 10. st. 1. (NN 30/2023)",
+   "law_quote": "Službena iskaznica važi tri godine od dana izdavanja ili do isteka roka trajanja odgovarajućeg certifikata, a najkasnije do prestanka dužnosti odnosno prestanka službe korisnika službene iskaznice.",
+   "explanation": "The Zakon o službenoj iskaznici (NN 30/2023, in force since spring 2023, so before this pravilnik of 21 Dec 2023) applies to all 'državna tijela' and to every 'državni službenik' (čl. 1-4). Zavod is a state body and the ovlašteni mjeritelj is its official. The law fixes validity at three years (or certificate expiry); the pravilnik makes the card valid indefinitely until the end of service or authorisation. These are two directly conflicting rules on the same point, and the pravilnik does not mention the later general law. I searched the Zakon o mjeriteljstvu (čl. 13) and found nothing that exempts the mjeritelj card from the general law. The pravilnik rests only on čl. 13. st. 4. ZM ('oblik i sadržaj').",
+   "defence": "Zakon o službenoj iskaznici čl. 5. st. 4. allows a different form or content of the card where a special law or a bylaw so provides, and čl. 15. st. 1. keeps old cards under special rules; DZM can argue that the mjeritelj card is a separate special card. But st. 4 speaks of the form (obrazac), not of validity, and čl. 15 covers only cards already issued before the law.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G420-01",
+  "bylaw": "2023/154/2322",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/154/2322",
+   "title": "Pravilnik o obliku i sadržaju službene iskaznice ovlaštenog mjeritelja Državnog zavoda za mjeriteljstvo",
+   "id": "2023/154/2322#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 7 st. 1. i 5.",
+   "bylaw_quote": "Nova iskaznica izdat će se nakon što se izgubljena ili na drugi način nestala iskaznica proglasi nevažećom u »Narodnim novinama«.",
+   "law_provision": "Zakon o službenoj iskaznici, čl. 11. st. 1. t. 1., st. 2. i st. 4. (NN 30/2023)",
+   "law_quote": "Registracijski ured dužan je bez odgode poništiti službenu iskaznicu i opozvati pripadajuće certifikate:",
+   "explanation": "The general law makes the registracijski ured cancel a lost card without delay and issue a new one (čl. 11. st. 1, 4), the holder reporting the loss to that office (st. 2, backed by a misdemeanour fine in čl. 12). The pravilnik instead requires a written report to the immediate superior (čl. 7. st. 1), an interim written authorisation (st. 3) and a new card only after a notice in Narodne novine (st. 5). The NN-publication precondition is found nowhere in the law and delays the holder's means of exercising official powers; the reporting duty is addressed to a different body than the law names.",
+   "defence": "Čl. 5. st. 4 of the Zakon o službenoj iskaznici lets a bylaw depart from the form of the card, and the NN publication protects against misuse of a lost card; a court might treat the pravilnik as supplementary internal procedure for a special card.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G420-03",
+  "bylaw": "2023/154/2322",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/154/2322",
+   "title": "Pravilnik o obliku i sadržaju službene iskaznice ovlaštenog mjeritelja Državnog zavoda za mjeriteljstvo",
+   "id": "2023/154/2322#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 st. 1; čl. 5; čl. 6 st. 2",
+   "bylaw_quote": "način njihova izdavanja, uporabe, vraćanja i zamjene te vođenja upisnika o izdanim službenim iskaznicama",
+   "law_provision": "Zakon o mjeriteljstvu, čl. 13. st. 4. (NN 74/14); Zakon o službenoj iskaznici čl. 7. st. 3.",
+   "law_quote": "Uvjete i način polaganja ispita za ovlaštenog mjeritelja te oblik i sadržaj službene iskaznice ovlaštenog mjeritelja propisat će pravilnikom ravnatelj Zavoda.",
+   "explanation": "ZM čl. 13. st. 4 authorises only the form and content of the card (plus exam rules, which have their own pravilnik). The pravilnik also regulates issuing, use, return and replacement, a register (čl. 5) and a duty of the official to hand the card back on termination or reassignment (čl. 6. st. 2) and to report a loss (čl. 7). Registers of issued cards are by Zakon o službenoj iskaznici čl. 7. st. 3 for a naputak of another body. I searched ZM (all articles, key words 'iskaznic') and the Zakon o službenoj iskaznici; neither authorises DZM to impose these duties on its staff.",
+   "defence": "Duties to return an official card and to keep a register are internal service organisation within the ravnatelj's own competence, and ZM čl. 13. st. 3 says the card is issued by Zavod. Several provisions only restate ZSI čl. 11.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G420-05",
+  "bylaw": "2016/82/1839",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/82/1839",
+   "title": "Pravilnik o nazivnim količinama pretpakiranih proizvoda",
+   "id": "2016/82/1839#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 2",
+   "bylaw_quote": "dozvoljeno je odstupanje od odredbe članka 5. stavka 1. točke (e) Pravilnika o aerosolnim raspršivačima",
+   "law_provision": "Pravilnik o aerosolnim raspršivačima, čl. 5. st. 1. t. e (NN 45/2014, 140/2014, 117/2017)",
+   "law_quote": "e. Korisni sadržaj izražen u masenim i volumnim jedinicama.",
+   "explanation": "A pravilnik of the ravnatelj of DZM, issued under ZM čl. 38. st. 3 (nominal quantities and marking of nominal quantities of pre-packages), switches off a labelling duty set by another bylaw of the Ministry of Economy, which transposes Directive 75/324/EEZ. Nothing in ZM gives the ravnatelj power to derogate from another authority's pravilnik, and the aerosol pravilnik was never amended to carry the exemption (amended 2014 and 2017 only). A subordinate norm of one issuer cannot amend that of another, so the aerosol rule and this exemption conflict for products inside aerosol dispensers.",
+   "defence": "ZM čl. 38. st. 3 covers 'označivanje nazivnih količina punjenja', so DZM can say what the quantity marking is; the exemption transposes Directive 2007/45 (art. 2 of the bylaw says so) and is the later rule. I did not verify the directive text against EUR-Lex.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "key": "G420-00",
+  "bylaw": "2023/154/2322",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 6 st. 1",
+  "bylaw_quote": "Službena iskaznica važi od dana izdavanja do prestanka ovlaštenja za obavljanje poslova ovlaštenog mjeritelja odnosno prestanka službe korisnika službene iskaznice.",
+  "law_provision": "Zakon o službenoj iskaznici čl. 15 st. 1, read with čl. 4 st. 2 and čl. 10 st. 1 (2023/30/510; no amending act in the cache); Zakon o mjeriteljstvu čl. 13 st. 2-4 (2014/74/1391, čl. 13 unchanged by 2018/111/2150 and 2022/114/1738)",
+  "law_quote": "Dosadašnje službene iskaznice zaposlenika državnih tijela koje se izdaju u skladu s posebnim propisima koristit će se i dalje u skladu s tim propisima.",
+  "reason": "The Zakon o službenoj iskaznici (ZSI) governs one generic card, an 'elektronička javna isprava' with chips and qualified certificates (čl. 4 st. 2, čl. 5), whose three-year validity in čl. 10 st. 1 is tied to the lifetime of those certificates. The mjeritelj card is a different document: a plastic authorisation card without chips, created by the special Zakon o mjeriteljstvu (čl. 13 st. 3-4) for ovlašteni mjeritelji, including private employees of ovlaštena tijela (čl. 13 st. 2), and already issued under the earlier DZM pravilnik (NN 80/2017). ZSI čl. 15 st. 1 lets cards issued under special regulations stay in use under those regulations, and a later general law does not displace the special ZM regime. The bylaw also keeps ZSI's own outer limit, the end of service, so it does not conflict with the law.",
+  "one_line": "The 2023 law on state employees' electronic ID cards does not govern the metrology officer's separate authorisation card, so the card's longer validity is lawful."
+ },
+ {
+  "key": "G420-01",
+  "bylaw": "2023/154/2322",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 7 st. 1 i 5",
+  "bylaw_quote": "Nova iskaznica izdat će se nakon što se izgubljena ili na drugi način nestala iskaznica proglasi nevažećom u »Narodnim novinama«.",
+  "law_provision": "Zakon o službenoj iskaznici čl. 11 st. 1, 2 i 4 and čl. 12, read with čl. 4 st. 2 and čl. 15 st. 1 (2023/30/510); Zakon o državnim službenicima čl. 129 (2023/155/2358; old ZDS čl. 116, 2012/49/1166)",
+  "law_quote": "Registracijski ured dužan je bez odgode poništiti službenu iskaznicu i opozvati pripadajuće certifikate:",
+  "reason": "ZSI čl. 11 (and the misdemeanour in čl. 12) governs cancelling the ZSI electronic card through the registracijski ured, including revoking its certificates ('opozvati pripadajuće certifikate'). The mjeritelj card has no certificates, is issued by the Zavod under the special Zakon o mjeriteljstvu čl. 13 st. 3, and ZSI čl. 15 st. 1 leaves such special cards to their own rules, so the bylaw's lost-card procedure (report to the superior, interim written authorisation, new card after an NN notice) does not collide with ZSI čl. 11. The NN notice is a safeguard against misuse that takes nothing from the official, since st. 3 gives an interim authorisation, and the cost rule in st. 6 is limited to intent or gross negligence, as in Zakon o državnim službenicima čl. 129. A drafting slip outside this finding: čl. 7 has no st. 2, yet st. 4 refers to 'stavka 2.'.",
+  "one_line": "The general law's procedure for lost electronic ID cards does not apply to the metrology officer's separate card, so the bylaw may set its own lost-card procedure."
+ },
+ {
+  "key": "G420-03",
+  "bylaw": "2023/154/2322",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 1 st. 1; čl. 5; čl. 6 st. 2; čl. 7",
+  "bylaw_quote": "način njihova izdavanja, uporabe, vraćanja i zamjene te vođenja upisnika o izdanim službenim iskaznicama",
+  "law_provision": "Zakon o mjeriteljstvu čl. 13 st. 3 i 4 (2014/74/1391; čl. 13 not amended by 2018/111/2150 or 2022/114/1738); Zakon o državnim službenicima čl. 129 (2023/155/2358)",
+  "law_quote": "Ovlašteni mjeritelj ima službenu iskaznicu koju izdaje Zavod.",
+  "reason": "Read literally, ZM čl. 13 st. 4 authorises only the form and content of the card, while the bylaw also covers issue, return, a register and loss; but ZM čl. 13 st. 3 itself makes the Zavod the issuer of the card to its own officials. The extra rules are the issuer's handling of its own document within the service relationship: a register of cards issued and returned (čl. 5), return of the card when it lapses at the end of authorisation or service (čl. 6 st. 1-2), and reporting a loss (čl. 7). They bind only Zavod officials and limit no right of any citizen or business, and the only financial burden (čl. 7 st. 6, costs when a loss is due to intent or gross negligence) matches the damage liability in Zakon o državnim službenicima čl. 129 (old čl. 116). The ZSI naputak on registers (ZSI čl. 7 st. 3) concerns the ZSI electronic card, not this card, so these are procedural details that go with the authorised card, not a hierarchy defect.",
+  "one_line": "The bylaw's extra rules on issuing, returning and recording the card are internal housekeeping for the metrology office's own staff, not an unlawful overreach."
+ },
+ {
+  "key": "G420-05",
+  "bylaw": "2016/82/1839",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 5 st. 2",
+  "bylaw_quote": "Za proizvode sadržane u aerosolnim raspršivačima dozvoljeno je odstupanje od odredbe članka 5. stavka 1. točke (e) Pravilnika o aerosolnim raspršivačima",
+  "law_provision": "Zakon o mjeriteljstvu čl. 38 st. 3 (2014/74/1391, not amended on this point); Pravilnik o aerosolnim raspršivačima čl. 5 st. 1 t. e (2014/45/839, amended by 2014/140/2649 and 2017/117/2710 without touching t. e, kept in force by 2021/126/2131)",
+  "law_quote": "nazivne količine punjenja, dopuštena odstupanja količine punjenja, označivanje nazivnih količina punjenja, veličinu oznaka za nazivnu količinu na pretpakovinama",
+  "reason": "ZM čl. 38 st. 3 expressly authorises the DZM ravnatelj to regulate how nominal quantities are marked on prepackages, and a product in an aerosol dispenser is a prepackage (ZM čl. 38 st. 1-2), so whether the nominal mass of the content must be marked falls within the bylaw's own authorisation; the bylaw does not amend the Ministry's act. The two pravilnici have equal rank, and the DZM rule is the later and more specific one on quantity marking and names the provision it departs from, so a reader can resolve the overlap; it also removes a duty rather than imposing one. The bylaw says it transposes Directive 2007/45/EC (čl. 2), the same derogation was already in its 2013 predecessor (2013/56/1158), and the aerosol pravilnik does not refer to metrology rules. The ZSDU in force in 2016-2017 (2011/150/3086) did not require the other ministry's consent; that rule came only with ZSDU 2019 čl. 38 st. 2. The EU texts (Directives 2007/45 and 75/324) were not checked against EUR-Lex.",
+  "one_line": "The metrology office could exempt aerosol cans from showing the weight of their contents, because the law lets it decide how quantities on packaged goods are marked."
+ }
+]
