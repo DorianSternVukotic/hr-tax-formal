@@ -1,0 +1,262 @@
+[
+ {
+  "key": "G441-00",
+  "bylaw": "2016/59/1500",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/59/1500",
+   "title": "Pravilnik o zdravstvenim uvjetima ... izvorima neionizirajućeg zračenja",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 2.; čl. 5-7.; čl. 3. st. 3.",
+   "bylaw_quote": "Poslodavci su obvezni osigurati ograničenu izloženost radnika elektromagnetskim poljima",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 13. st. 3. (NN 91/10)",
+   "law_quote": "Zdravstvene uvjete kojima moraju udovoljavati osobe iz stavka 1. i 2. ovoga članka, učestalost zdravstvenih pregleda te sadržaj, način i rokove čuvanja podataka o tim pregledima propisat će pravilnikom ministar nadležan za zdravstvo.",
+   "explanation": "The only basis cited in the preamble is čl. 13. st. 3. of the Zakon, which authorises the minister to set health conditions, frequency of medical examinations and the content, manner and retention of records. The Pravilnik instead transposes Directive 2013/35/EU as an employer-safety regime: employers must keep exposure below limit values, carry out risk assessment, draw up and implement an action plan, mark workplaces, inform and train workers, and workers must notify the employer of implants (čl. 3. st. 3., čl. 4.-7., 9.). These duties are not health conditions or record rules. I searched the whole Zakon (čl. 8, 13, 17, 32): čl. 17 puts duties on holders of a dozvola only (protective equipment, measurement, medical examinations), and čl. 32. st. 2. only lets the minister issue 'druge provedbene propise' for EU alignment. No provision of the Zakon authorises employer or worker duties of this kind, and the Zakon o zaštiti na radu (labour minister) is not cited.",
+   "defence": "Čl. 32. st. 2. of the Zakon allows further implementing rules 'radi usklađenja s propisima Europske unije', the same minister's 2008 Pravilnik (NN 38/08) did the same, and the Directive 2013/35/EU had to be transposed by 1 July 2016 (the Pravilnik's entry into force).",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/59/1500#1"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-01",
+  "bylaw": "2016/59/1500",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/59/1500",
+   "title": "Pravilnik o zdravstvenim uvjetima ... izvorima neionizirajućeg zračenja",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 1.",
+   "bylaw_quote": "Poslodavac je obvezan Hrvatskom zavodu za zaštitu zdravlja i sigurnost na radu dostaviti podatke o svim radnicima za čija je mjesta rada procijenjen velik rizik izloženosti elektromagnetskim poljima.",
+   "law_provision": "Ustav RH, čl. 37. st. 1.",
+   "law_quote": "Bez privole ispitanika, osobni se podaci mogu prikupljati, obrađivati i koristiti samo uz uvjete određene zakonom.",
+   "explanation": "Čl. 5. st. 1. obliges every employer to hand over data on individual workers (high-risk workplaces, hence health-relevant data) to a public institute. Nothing in the Zakon o zaštiti od neionizirajućeg zračenja provides for such a flow of personal data; čl. 13. st. 3. covers only the content, manner and retention of records of the medical examinations. Under Ustav čl. 37 processing without consent needs conditions set by law, and under the GDPR implementing act a legal obligation must have a basis in law, which a ministerial pravilnik without statutory authority does not supply. I searched the Zakon for a reporting duty to HZZZSR and found none.",
+   "defence": "The duty could be read as a transposed Directive 2013/35/EU requirement and as an administrative duty under the occupational-safety laws; the data may be anonymised or only workplace-level.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2016/59/1500#2"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-02",
+  "bylaw": "2016/59/1500",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/59/1500",
+   "title": "Pravilnik o zdravstvenim uvjetima ... izvorima neionizirajućeg zračenja",
+   "category": "procedure",
+   "bylaw_provision": "čl. 4. st. 1.; Prilozi II. i III.",
+   "bylaw_quote": "utvrđene su granične vrijednosti izloženosti za učinke na zdravlje, granične vrijednosti izloženosti za učinke na osjetila i vrijednosti upozorenja",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 8. st. 2. (NN 91/10)",
+   "law_quote": "uz prethodno pribavljeno mišljenje ministra nadležnog za elektroničke komunikacije, ministar nadležan za zdravstvo.",
+   "explanation": "The limit values for electromagnetic fields (ELVs and action levels, Prilozi II and III) are 'granične razine' that čl. 8. st. 2. of the Zakon assigns to a pravilnik issued after obtaining the opinion of the minister for electronic communications. The Pravilnik's preamble cites only čl. 13. st. 3., not čl. 8. st. 2., and mentions no such opinion. Čl. 13. st. 1. of the Zakon itself refers to the limits 'propisanim pravilnikom iz članka 8. stavka 2.', so that pravilnik is a separate act (the one NN 146/14, which this Pravilnik partly repeals in čl. 11. st. 2.). Either the Pravilnik sets limits outside its stated basis or it omitted the required opinion.",
+   "defence": "The limits are copied from Directive 2013/35/EU and concern workers, not the general public; the electronic-communications opinion is aimed at the public-exposure limits, and čl. 32. st. 2. gives a general EU-alignment basis.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/59/1500#3"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-03",
+  "bylaw": "2016/59/1500",
+  "kind": "single",
+  "a": {
+   "bylaw": "2016/59/1500",
+   "title": "Pravilnik o zdravstvenim uvjetima ... izvorima neionizirajućeg zračenja",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 1. st. 1.; čl. 9.",
+   "bylaw_quote": "Ovim se Pravilnikom utvrđuju zdravstveni uvjeti kojima moraju udovoljavati rukovatelji koji obavljaju poslove s izvorima neionizirajućeg zračenja, učestalost zdravstvenih pregleda te sadržaj, način i rokovi čuvanja podataka o tim pregledima.",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 13. st. 3. (NN 91/10)",
+   "law_quote": "Zdravstvene uvjete kojima moraju udovoljavati osobe iz stavka 1. i 2. ovoga članka, učestalost zdravstvenih pregleda te sadržaj, način i rokove čuvanja podataka o tim pregledima propisat će pravilnikom ministar nadležan za zdravstvo.",
+   "explanation": "Čl. 13. st. 3. obliges the minister to prescribe the health conditions, examination frequency, and record content, manner and retention periods. Čl. 1. st. 1. says the Pravilnik does this, but the operative text does not: čl. 9. only says that 'odgovarajući zdravstveni nadzor' is carried out 'sukladno odredbama posebnih propisa' and that records are kept 'sukladno posebnim propisima i dobroj praksi'. No health conditions for rukovatelji, no examination intervals, no retention period appear. I checked the index for another health-examination pravilnik of the health minister issued under this Zakon and found none (only the 2008 NN 38/08 and NN 146/14 EMF acts).",
+   "defence": "The matter may be covered by occupational-safety rules on health surveillance (Zakon o zaštiti na radu and its pravilnici) to which čl. 9 refers.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2016/59/1500#4"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-06",
+  "bylaw": "2017/74/1798",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/74/1798",
+   "title": "Uredba o Koordinaciji za sigurnost pri odobalnom istraživanju i eksploataciji ugljikovodika",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 14. i 15.; čl. 5. st. 3.",
+   "bylaw_quote": "ne može biti osoba koja je član uprave, nadzornog odbora te upravnog vijeća trgovačkih društava ili u članstvima bilo kojih drugih oblika udruživanja pravnih ili fizičkih osoba",
+   "law_provision": "Zakon o sigurnosti pri odobalnom istraživanju i eksploataciji ugljikovodika, čl. 10. st. 2. (NN 78/15, 50/20)",
+   "law_quote": "ne sudjeluje u poslovima Agencije, Hrvatskog registra brodova i/ili drugog javnopravnog tijela vezanim za ekonomski razvoj odobalnih ugljikovodičnih potencijala",
+   "explanation": "Čl. 10. st. 2. of the Zakon bars a representative of a public body from taking part in listed economic-development tasks of his own body. The Uredba turns this into eligibility bars for membership of the Coordination and for invited experts: anyone in a contract with an investor, operator, owner or contractor now or in the past year, or a board member or a member of 'bilo kojih drugih oblika udruživanja' that could cause a conflict of interest (čl. 5. st. 14.-15.). Čl. 5. st. 3. even calls čl. 10. st. 2. of the Zakon a condition for appointment, which it is not. The Zakon (čl. 10. st. 6.-7., 11.) lets the Uredba regulate organisation, rules and procedures, but not impose new disqualifications that limit access to public duty and association membership; Ustav čl. 16 requires limits on rights by law. I searched the Zakon for conflict-of-interest or incompatibility rules for members beyond čl. 10. st. 2. and čl. 11. st. 6. (the latter concerns 'prikladno tijelo', not members).",
+   "defence": "Čl. 10. st. 2. and 7. of the Zakon and the independence requirement of Directive 2013/30/EU art. 8 (impartial competent authority) justify conflict-of-interest rules in the organisational Uredba; Coordination members are appointed by the Government and may be bound by conditions.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2017/74/1798#7"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-09",
+  "bylaw": "2020/3/45",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/3/45",
+   "title": "Pravilnik o temeljnim zahtjevima za uređaje koji proizvode optičko zračenje ...",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 21.",
+   "bylaw_quote": "Zabranjuje se uporaba snažnih laserskih pokazivača u otvorenom i zatvorenom javnom prostoru, uključujući more i priobalje.",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 9. st. 2. (NN 91/10, 114/18)",
+   "law_quote": "Temeljne zahtjeve za izvore optičkog zračenja iz stavka 1. ovoga članka te granične razine optičkog zračenja, postupke njihova provjeravanja i uvjete za dobivanje ovlasti za obavljanje tih postupaka propisat će pravilnikom ministar nadležan za zdravstvo.",
+   "explanation": "The preamble cites čl. 9. st. 2., 14. st. 2. and 20. st. 2.-3. of the Zakon: fundamental requirements and limit levels of sources, verification procedures, permit-requiring sources and conditions, and conditions for authorised bodies. A general ban on using a product class (laser pointers of class 3R, 3B, 4, see čl. 3. t. 31.) in all public space is none of these: it is a prohibition of conduct, not a requirement for the source, and the Zakon's own test for use (čl. 9. st. 1.: allowed if requirements are met and limits are not exceeded) and its sanctions (čl. 30. t. 1.-2., tied to čl. 14) do not cover it. Under Ustav čl. 16 a limitation of freedoms (and of entrepreneurship, čl. 49) needs a statutory basis. I searched the Zakon (incl. 114/18 amendments) for pokazivač, zabran- and public-space rules: the only prohibitions are the inspector's measures in čl. 28 and the ban on ultrasound causing cavitation in čl. 10.",
+   "defence": "Čl. 9. st. 1. allows use of laser sources only if they do not expose people above the limits; a pointer that can exceed them does not meet the fundamental requirements, so the ban is a consequence of čl. 9, and čl. 32. st. 2. allows further implementing rules.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2020/3/45#10"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-10",
+  "bylaw": "2020/3/45",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/3/45",
+   "title": "Pravilnik o temeljnim zahtjevima za uređaje koji proizvode optičko zračenje ...",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 16.-18.",
+   "bylaw_quote": "mogu rukovati samo osobe koje imaju odgovarajuću stručnu spremu i posebno stručno obrazovanje o primjeni mjera zaštite od optičkog zračenja",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 12. st. 3. (NN 91/10)",
+   "law_quote": "Uvjete, program, rokove, način i troškove stjecanja posebnog stručnog obrazovanja iz stavka 1. ovoga članka te obnove znanja o primjeni mjera zaštite od neionizirajućeg zračenja propisat će pravilnikom ministar nadležan za zdravstvo.",
+   "explanation": "Čl. 16.-18. reserve work with class 3B/4 lasers and non-laser intense light sources to persons with a prescribed 'stručna sprema' and special training, and čl. 17. confines work in health facilities to doctors of medicine or dentistry and specialists, with persons of at least secondary medical education only under supervision. Čl. 11.-12. of the Zakon require only the 'posebno stručno obrazovanje' and send its conditions to a separate pravilnik (which čl. 16. st. 5. of this Pravilnik itself calls 'poseban pravilnik'); čl. 12. is not in the preamble. Qualification and occupational-access requirements restrict the choice of work (Ustav čl. 55 and 16) and need a statutory basis; none of čl. 9. st. 2., 14. st. 2. or 20. st. 2.-3. covers who may operate devices. I searched the Zakon for 'stručna sprema' and operator qualifications and found only čl. 11-12.",
+   "defence": "Čl. 7. t. 7-8 of the Zakon lists 'određivanje uvjeta za ... uporabu izvora' and training as protective measures, and čl. 9. st. 1. ties use to the fundamental requirements, which include safe operation; the rule is a safety condition of use.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2020/3/45#11"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-11",
+  "bylaw": "2020/3/45",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/3/45",
+   "title": "Pravilnik o temeljnim zahtjevima za uređaje koji proizvode optičko zračenje ...",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 19. st. 3.",
+   "bylaw_quote": "Uvoznik, proizvođač ili dobavljač izvora optičkog zračenja ili uređaja s ugrađenim izvorima optičkog zračenja obvezan je sanitarnom inspektoru nadležnom za izvore optičkih zračenja dostaviti podatke o tipu uvezenih izvora optičkog zračenja",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 17. st. 1. (NN 91/10)",
+   "law_quote": "Pravna, odnosno fizička osoba kojoj je dana dozvola za uporabu i stavljanje u promet izvora neionizirajućeg zračenja obvezna je izloženim osobama osigurati potrebna zaštitna sredstva",
+   "explanation": "The Zakon puts duties on holders of a dozvola (čl. 16-17) and on operators; čl. 19. st. 3. of the Pravilnik adds a reporting duty for every importer, producer or supplier, whether or not it holds a dozvola, to deliver data on imported source types to the sanitary inspector. Čl. 14. st. 2. authorises the pravilnik to say which sources need a dozvola and the conditions of the dozvola, not a separate notification duty on suppliers. (The Croatian-language instruction in čl. 19. st. 2. is covered by 'upute za uporabu' in the definition of fundamental requirements, čl. 2. of the Zakon, so I do not flag it.) Breach would also be unsanctioned by čl. 30-31 of the Zakon.",
+   "defence": "Čl. 13. of the Pravilnik/Zakon inspection powers (čl. 28-29) and the 'nadzor' measure in čl. 7. t. 13 of the Zakon support collecting such data; čl. 32. st. 2. gives a general implementing power.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2020/3/45#12"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-12",
+  "bylaw": "2020/3/45",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/3/45",
+   "title": "Pravilnik o temeljnim zahtjevima za uređaje koji proizvode optičko zračenje ...",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 35.-36.",
+   "bylaw_quote": "Rješenje o ovlaštenju iz članka 34. ovoga Pravilnika izdaje se do isteka potvrde o akreditaciji, a najduže na rok od pet godina.",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 22. st. 2. (NN 91/10)",
+   "law_quote": "ministar nadležan za zdravstvo oduzet će ovlaštenje.",
+   "explanation": "The Zakon sets no term for the ovlaštenje of a legal person (čl. 20-21) and names one ground of withdrawal: čl. 22. st. 2., where expert supervision finds that the body does not work per the norms of čl. 22. st. 1. The Pravilnik limits the ovlaštenje to at most five years and to the accreditation's validity (čl. 35.) and adds a wider ground of withdrawal: the body 'više ne udovoljava propisanim uvjetima' (čl. 36., also čl. 40. st. 3.). The authorisation in čl. 20. st. 2.-3. covers premises, equipment, staff and the manner of supervision, not duration or loss of the right. Duration and grounds for loss of a right are matters for law (Ustav čl. 16, 49).",
+   "defence": "Čl. 20. st. 1. of the Zakon itself requires registration, ovlaštenje and ISO 17025 accreditation, so the authorisation naturally lapses when the accreditation does; withdrawal when conditions fail follows from čl. 20 and čl. 27. st. 3. (supervision).",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2020/3/45#13"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-13",
+  "bylaw": "2020/3/45",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/3/45",
+   "title": "Pravilnik o temeljnim zahtjevima za uređaje koji proizvode optičko zračenje ...",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 26. st. 5.",
+   "bylaw_quote": "korisnici izvora optičkog zračenja obvezuju se izvršiti dodatna mjerenja te dostaviti rezultate tih mjerenja Ministarstvu.",
+   "law_provision": "Zakon o zaštiti od neionizirajućeg zračenja, čl. 17. st. 1. (NN 91/10)",
+   "law_quote": "mjerenje razina neionizirajućeg zračenja u propisanim rokovima.",
+   "explanation": "Čl. 17. st. 1. of the Zakon obliges dozvola holders to arrange measurement of radiation levels 'u propisanim rokovima', i.e. at the intervals the pravilnik fixes (čl. 23). Čl. 26. st. 5. adds an open-ended duty on all users to carry out additional measurements at their own cost whenever there is an 'iskazani interes javnosti i/ili Ministarstva' for a source or category, and čl. 26. st. 3. sets an 8-day deadline for written notice of every change of device status. The trigger is undefined and no provision of the Zakon authorises a duty outside the prescribed periods; čl. 16. puts costs on the dozvola holder only for measures the Zakon provides.",
+   "defence": "Čl. 26. of the Zakon (očevidnici) and čl. 29. st. 1. t. 1. (inspector may order measurement) show the legislature expected such requests; čl. 32. st. 2. allows implementing rules.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2020/3/45#14"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-18",
+  "bylaw": "2021/51/1034",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/51/1034",
+   "title": "Pravilnik o istragama velikih nesreća pri odobalnom istraživanju i eksploataciji ugljikovodika",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12. st. 3.-5.",
+   "bylaw_quote": "U slučaju povrede odredaba ovoga Pravilnika o obvezi čuvanja povjerljivih podataka članovi Povjerenstva odgovaraju za svu štetu nastalu takvom povredom.",
+   "law_provision": "Zakon o sigurnosti pri odobalnom istraživanju i eksploataciji ugljikovodika, čl. 28. st. 4. (NN 78/15)",
+   "law_quote": "Uvjeti, postupci, način i ovlasti za provedbu istrage propisuju se pravilnikom koji donosi ministar nadležan za energetiku.",
+   "explanation": "Čl. 28. st. 4. authorises the pravilnik to set conditions, procedures, manner and powers of the investigation. Čl. 12. st. 3.-5. instead creates a permanent secrecy duty, binding also 'ostale osobe koje sudjeluju' (outside experts, čl. 8), and a liability rule: members 'odgovaraju za svu štetu', without fault or any cap. Civil liability and its conditions are a matter of statute (Zakon o obveznim odnosima, and the rules on liability of state officials), and a sanction or liability for individuals cannot be created by a ministerial pravilnik. I searched Zakon čl. 28 and the whole Zakon for a basis for secrecy or liability of investigators and found none; čl. 28. st. 6. speaks only of 'povjerljivi' results.",
+   "defence": "The members sign a declaration undertaking confidentiality (čl. 6. st. 2.), so the duty is contractual; the sentence merely restates general damages law.",
+   "confidence": "argument",
+   "severity": "high",
+   "id": "2021/51/1034#19"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-19",
+  "bylaw": "2021/51/1034",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/51/1034",
+   "title": "Pravilnik o istragama velikih nesreća pri odobalnom istraživanju i eksploataciji ugljikovodika",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3. st. 1. t. 4. i čl. 13.",
+   "bylaw_quote": "O sadržaju podataka iz članka 3. stavka 1. točke 4. ovoga Pravilnika odlučuje povjerenstvo.",
+   "law_provision": "Zakon o sigurnosti pri odobalnom istraživanju i eksploataciji ugljikovodika, čl. 28. st. 6. (NN 78/15)",
+   "law_quote": "Na raspolaganje javnosti i zainteresirane javnosti Koordinacija je dužna dati rezultate istrage koji nisu povjerljivi.",
+   "explanation": "The Pravilnik defines 'povjerljivi podaci' (including 'izvješća, zapisnici i financijski podaci') broadly, lets the data supplier mark data as confidential (čl. 12. st. 1.) and gives the investigation commission, not a law or the information officer, the decision on what is confidential (čl. 13.). Čl. 28. st. 6. of the Zakon makes non-confidential results public, and čl. 3. st. 3. sends access-to-information questions to the information-access law. Ustav čl. 38 allows limits on access to information only by law, proportionate and subject to the public-interest test of that law. The Pravilnik thus creates a ground of exclusion that the law does not provide. I did not find a definition of 'povjerljiv' in the Zakon.",
+   "defence": "Čl. 28. st. 6. itself speaks of 'povjerljivi' results and gives the content to the implementing Pravilnik (uvjeti, postupci, način); the definition mirrors business-secret rules.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2021/51/1034#20"
+  },
+  "b": null
+ },
+ {
+  "key": "G441-21",
+  "bylaw": "2021/51/1034",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/51/1034",
+   "title": "Pravilnik o istragama velikih nesreća pri odobalnom istraživanju i eksploataciji ugljikovodika",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 2. st. 2.",
+   "bylaw_quote": "Ovaj Pravilnik se ne primjenjuje kada je velika nesreća posljedica radnji ili namjere da se počini šteta na odobalnom objektu",
+   "law_provision": "Zakon o sigurnosti pri odobalnom istraživanju i eksploataciji ugljikovodika, čl. 28. st. 1. (NN 78/15)",
+   "law_quote": "Ministarstvo je dužno pokrenuti temeljitu istragu velikih nesreća",
+   "explanation": "Čl. 28. st. 1. obliges the Ministry to open a thorough investigation of major accidents, and the definition of 'velika nesreća' (čl. 4. t. 41.) has no exception for deliberate acts. The Pravilnik removes from its scope accidents caused by acts or intent to damage the installation ('rat, terorizam, piratstvo i sl.'), so for those accidents the Zakon's duty has no implementing procedure and the Pravilnik narrows it. Whether this reflects Directive 2013/30/EU I could not check from the cache.",
+   "defence": "Such events are criminal or security matters handled by other authorities, and čl. 28. st. 3. a) already keeps the investigation independent of criminal ones.",
+   "confidence": "argument",
+   "severity": "medium",
+   "id": "2021/51/1034#22"
+  },
+  "b": null
+ }
+]
