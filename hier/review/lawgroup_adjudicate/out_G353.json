@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G353-00",
+  "bylaw": "2010/84/2396",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu",
+  "bylaw_provision": "čl. 1 (with čl. 3 and čl. 7)",
+  "bylaw_quote": "a u skladu s Aneksom III, Pododjeljkom C, odredbom 66.A.200 Pravilnika o kontinuiranoj plovidbenosti zrakoplova i aeronautičkih proizvoda, dijelova i uređaja",
+  "law_provision": "Zakon o zračnom prometu čl. 142 t. 5 as rewritten by čl. 62 of NN 127/13 (2013/127/2757); cf. Part-66 point 66.A.200 as published in NN 115/09 (2009/115/2868)",
+  "law_quote": "o projektiranju, prihvaćanju, gradnji, održavanju i plovidbenosti zrakoplova i zrakoplovnih komponenti i osoblju uključenom u te poslove",
+  "reason": "The bylaw is in force (no amendment or repeal found in the cache up to NN 142/2026), and today's čl. 142 t. 5 still authorises rules on maintenance of aircraft components and the staff involved, limited by the 2013 chapeau to 'područja koja nisu uređena EU propisima'. The reviewer's premise that component certifying staff are covered by directly applicable EU rules is unverified and contradicted by the only verifiable text: the very Part-66 point the bylaw implements, 66.A.200 as published in NN 115/09, says 'Do vremena kad se ovim Partom specificira zahtjev za davanje potvrde za komponente, vrijedit će propis relevantne države članice', i.e. EU law left this field to national rules (Reg. 1321/2014 is not in the cache, so no later change can be shown). The education, experience, age-21 and Agency-approval conditions are therefore national conditions within the delegation, and čl. 149 st. 2 as amended in 2013 also lets the Minister adopt rules ensuring application of EU regulations. Only the bylaw's references to the national continuing-airworthiness Pravilnik, repealed by 2015/6/118, are now stale, a low-level cross-reference point outside this finding.",
+  "one_line": "The qualification rules for aircraft-component technicians fill a gap that the EU rule itself leaves to national law, so the Minister still has power to keep them."
+ },
+ {
+  "key": "G353-03",
+  "bylaw": "2012/57/1434",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 10 st. 1 i 2",
+  "bylaw_quote": "inspekcijski nadzor nad radom hitne medicinske službe provodi ustanova iz zdravstvenog sustava koja ima ovlast za nadzor u djelatnosti hitne medicine sa kojima je Hrvatska agencija za civilno zrakoplovstvo sklopila sporazum",
+  "law_provision": "Zakon o zračnom prometu čl. 127 st. 4 (2009/69/1663; not changed by 2011/84/1799, 2013/127/2757 or 2014/92/1841)",
+  "law_quote": "Pojedine poslove vezane za nadzor iz stavka 2. ovog članka, za koje je potrebna posebna stručnost, mogu provoditi i druge stručne osobe koje im u okviru svojih ovlasti povjeri Agencija.",
+  "reason": "The reviewer missed čl. 127 st. 4, which expressly lets the Agency entrust individual supervision tasks that need special expertise to other expert persons; medical supervision of an airport's own emergency service (only the variant of čl. 3 st. 2 t. a) is such a task, and the bylaw ties it to an agreement concluded by the Agency, i.e. the Agency's act of entrustment. The institution described ('koja ima ovlast za nadzor u djelatnosti hitne medicine') already has a statutory supervisory role under health law, e.g. the Hrvatski zavod za hitnu medicinu, which under Zakon o zdravstvenoj zaštiti čl. 140 as amended by 2023/33/582 'prati, analizira i nadzire ujednačenu provedbu standarda kvalitete rada i opremljenosti u djelatnosti hitne medicine'. The bylaw gives that institution no power to issue decisions or measures, which stay with the zrakoplovni inspektor under čl. 134-136, and the operator's access duty in st. 2 is the čl. 128 duty to enable supervision applied to persons acting for the Agency under čl. 127 st. 4. The bylaw rests on čl. 143 as extended by 2011/84/1799 to emergency and first aid, and is still in force (2014/48/924 amended only čl. 1-3).",
+  "one_line": "The aviation law lets the Civil Aviation Agency hand specialised parts of its supervision to outside experts, so having a health institution check the airport's own emergency doctors under an Agency agreement has a legal basis."
+ },
+ {
+  "key": "G353-08",
+  "bylaw": "2022/119/1844",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 4 st. 1 (with čl. 1 st. 1 t. c)",
+  "bylaw_quote": "Predsjednik i članovi ispitnog povjerenstva za utvrđivanje stručne sposobnosti zrakoplovnog osoblja imaju pravo na naknadu za rad u povjerenstvu po ispitnom roku.",
+  "law_provision": "Zakon o zračnom prometu čl. 85 st. 2 as rewritten by čl. 42 of NN 84/11 (2011/84/1799); 2013/127/2757 changed only st. 1; authorisation čl. 142 t. 10 (2013/127/2757)",
+  "law_quote": "Kada utvrđivanje stručne sposobnosti provodi Agencija, osobe koje utvrđuju stručnu sposobnost imaju pravo na propisanu naknadu ukoliko nisu radnici Agencije.",
+  "reason": "Čl. 85 st. 2 grants the prescribed fee to the persons who determine competence in Agency-conducted examinations only if they are not Agency employees, and čl. 142 t. 10 authorises the Minister only to fix the amount of fees listed there, including 'članka 85. stavka 2.'. Čl. 4 st. 1 of the bylaw grants the right to the fee to every chair and member of the examination board without that exception, although the exclusion bites exactly in the Agency's own theoretical examinations, whose fees the bylaw makes payable to the Agency (čl. 2, čl. 7). Read as written, the bylaw entitles a group the law excludes; it does not restate the condition, no other provision of the law supports paying employees under it, and no later act amended it (none found up to NN 142/2026). It is a real conflict about who is paid from fee income rather than a duty imposed on private persons, hence medium.",
+  "one_line": "The fee rulebook says every member of an aviation examination board is paid per exam session, but the law allows this payment only to members who are not employees of the Civil Aviation Agency."
+ },
+ {
+  "key": "G353-09",
+  "bylaw": "2022/119/1844",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 3",
+  "bylaw_quote": "podnositelj zahtjeva osigurava sredstva na ime dnevnica, troškova prijevoza i noćenja sukladno propisu kojim se određuje visina dnevnice i naknade za službeno putovanje za korisnike koji se financiraju iz državnog proračuna",
+  "law_provision": "Zakon o zračnom prometu čl. 85 st. 2 as rewritten by NN 84/11 (2011/84/1799), with čl. 142 t. 10 as rewritten by NN 127/13 (2013/127/2757)",
+  "law_quote": "Za utvrđivanje stručne sposobnosti iz stavka 1. ovoga članka plaća se propisana naknada.",
+  "reason": "The applicant's duty to pay for the determination of competence is created by the law itself (čl. 85 st. 2), and čl. 142 t. 10 authorises the Minister to fix the amount of that fee ('propis o utvrđivanju visine naknada predviđenih odredbama članka 10. stavka 8.' ... 'članka 85. stavka 2.'). Charging the examiners' per diems, transport and lodging is a cost component of the same fee for the same service, not a separate obligation, and the bylaw makes it determinable by tying it to the state rules on per diems and official-travel allowances for budget users. That is a choice about how to set the amount, within the delegation; the reviewer looked for a separate statutory basis for travel costs and missed that the payment obligation already exists in the law. The bylaw is in force (no amendment or repeal found up to NN 142/2026).",
+  "one_line": "Making exam candidates also cover examiners' travel costs at official government rates is part of the exam fee that the law already lets the Minister set."
+ },
+ {
+  "key": "G353-11",
+  "bylaw": "2022/121/1872",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4 st. 1",
+  "bylaw_quote": "Podnositelj zahtjeva za pregled plovidbenosti zrakoplova osigurava sredstva na ime dnevnica i troškova putovanja osobama ovlaštenim za pregled plovidbenosti zrakoplova.",
+  "law_provision": "Zakon o zračnom prometu čl. 67 st. 5 (2009/69/1663, unchanged), with čl. 142 t. 10 as rewritten by NN 127/13 (2013/127/2757)",
+  "law_quote": "Za obavljanje pregleda i provjere plovidbenosti zrakoplova plaća se propisana naknada.",
+  "reason": "The obligation to pay for an airworthiness review is statutory (čl. 67 st. 5), and čl. 142 t. 10 as rewritten in 2013 lists 'članka 67. stavka 5.' among the fees whose amount the Minister sets, so the reviewers' per diems and travel costs are a cost component of a fee that has a legal basis, not a new duty without one; st. 2 even exempts organised group reviews. The reviewer's better point is that, unlike čl. 3 of 2022/119/1844, this clause names no rate, so that part of the amount follows the actual cost of official travel. Per diems and travel costs of official travel are objectively determinable and the clause gives the Agency no discretion over whether or how much to charge, so this is a legal-certainty weakness in drafting rather than a missing legal basis or a conflict with the law. The bylaw is in force (no amendment or repeal found up to NN 142/2026).",
+  "one_line": "Applicants for an airworthiness check paying the inspectors' travel costs is part of the review fee the law already requires; the rule should name the rates, but that is a drafting flaw, not a lack of legal basis."
+ }
+]

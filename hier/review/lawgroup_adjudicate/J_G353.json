@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G353-00",
+  "bylaw": "2010/84/2396",
+  "kind": "single",
+  "a": {
+   "bylaw": "2010/84/2396",
+   "title": "Pravilnik o stručnoj izobrazbi, stručnoj osposobljenosti i drugim uvjetima koje mora ispunjavati zrakoplovno tehničko osoblje ovlašteno za održavanje komponenti zrakoplova",
+   "id": "2010/84/2396#1",
+   "category": "eu",
+   "bylaw_provision": "čl. 1 i čl. 3",
+   "bylaw_quote": "a u skladu s Aneksom III, Pododjeljkom C, odredbom 66.A.200 Pravilnika o kontinuiranoj plovidbenosti zrakoplova i aeronautičkih proizvoda, dijelova i uređaja",
+   "law_provision": "Zakon o zračnom prometu, čl. 142. (as rewritten by čl. 62 of NN 127/13, 2013/127/2757)",
+   "law_quote": "Ministar donosi propise kojima se uređuju područja koja nisu uređena EU propisima:",
+   "explanation": "In force today (no repeal found; the Pravilnik was never amended). It was issued under the then wording of čl. 142 t. 5. Since NN 127/13 čl. 142 lets the Minister regulate only 'područja koja nisu uređena EU propisima', and the bylaw itself states that it implements an EU Part-66 style requirement (Annex III, Subpart C) on certifying staff for component maintenance. After accession that field (qualification, age, experience and authorisation of certifying staff) is regulated by directly applicable EU aviation-maintenance rules, so national additions such as the Croatian age floor of 21 years (čl. 3) and the Agency's approval of staff through the MOE (čl. 7) no longer have a delegation. I searched the whole law (čl. 63-64, 142, 149) and the acts listed in law_acts; I did not find another basis. The EU provision itself (Part-145/Part-66 of Reg. 1321/2014) could not be quoted from the local cache.",
+   "defence": "The Pravilnik was lawful when issued (2010, before accession and before the 2013 limit in čl. 142); čl. 142 t. 5 still names 'osoblju uključenom u te poslove' and the 2013 amendment did not repeal existing bylaws; Part-145 may not regulate component-only certifying staff in detail.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G353-03",
+  "bylaw": "2012/57/1434",
+  "kind": "single",
+  "a": {
+   "bylaw": "2012/57/1434",
+   "title": "Pravilnik o hitnoj medicinskoj službi na aerodromu",
+   "id": "2012/57/1434#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10.",
+   "bylaw_quote": "inspekcijski nadzor nad radom hitne medicinske službe provodi ustanova iz zdravstvenog sustava koja ima ovlast za nadzor u djelatnosti hitne medicine sa kojima je Hrvatska agencija za civilno zrakoplovstvo sklopila sporazum",
+   "law_provision": "Zakon o zračnom prometu, čl. 134. st. 1. (NN 69/09) i čl. 128.",
+   "law_quote": "Zrakoplovni inspektor vodi postupak, donosi rješenja i poduzima mjere",
+   "explanation": "The Pravilnik hands inspection of the airport emergency medical service to an outside health-system institution under an agreement with the Agency, and in st. 2 obliges the airport operator to give 'ovlaštenim osobama' access to all premises, equipment and documents. The law gives safety inspection (nadzor sigurnosti, incl. aerodrome services, čl. 130 st. 2) to the zrakoplovni inspektor, and čl. 128 obliges supervised persons to enable access to the zrakoplovni inspektori only; čl. 139 sends gaps to the general inspection law. I searched the whole law for povjer-, sporazum, ovlaštene osobe and found no power to transfer inspection to a third body, and čl. 142 t. 8 and čl. 143 authorise rules on the organisation of the service, not on who inspects. A public power (and a new duty of access) is created by bylaw only.",
+   "defence": "The Agency may use experts in support of its inspectors; the rule only describes cooperation, and the health minister consented to the Pravilnik. The Agency's own inspector remains responsible for decisions.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G353-08",
+  "bylaw": "2022/119/1844",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/119/1844",
+   "title": "Pravilnik o visini naknade za utvrđivanje stručne sposobnosti zrakoplovnog osoblja te utvrđivanje udovoljavanju uvjeta za izdavanje, produžavanje, obnavljanje i priznavanje dozvole, ovlaštenja i posebnih ovlasti zrakoplovnog osoblja",
+   "id": "2022/119/1844#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4. st. 1.",
+   "bylaw_quote": "Predsjednik i članovi ispitnog povjerenstva za utvrđivanje stručne sposobnosti zrakoplovnog osoblja imaju pravo na naknadu za rad u povjerenstvu po ispitnom roku.",
+   "law_provision": "Zakon o zračnom prometu, čl. 85. st. 2. (as rewritten by NN 84/11, 2011/84/1799)",
+   "law_quote": "osobe koje utvrđuju stručnu sposobnost imaju pravo na propisanu naknadu ukoliko nisu radnici Agencije",
+   "explanation": "Čl. 85 st. 2 gives the examiners a right to a prescribed fee only if they are not Agency employees. The bylaw (čl. 4) grants the right to every chair and member of the examination board without that condition, and charges it through the applicant fees (čl. 1 st. 1 t. c). Employees of the Agency, whom the law excludes, are therefore also entitled. Čl. 142 t. 10 authorises only the amount ('visina') of fees under čl. 85 st. 2, not widening the circle of entitled persons.",
+   "defence": "The bylaw sets amounts only; whether employees receive them can be settled by the Agency's internal rules, and the law does not forbid paying employees.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G353-09",
+  "bylaw": "2022/119/1844",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/119/1844",
+   "title": "Pravilnik o visini naknade za utvrđivanje stručne sposobnosti zrakoplovnog osoblja te utvrđivanje udovoljavanju uvjeta za izdavanje, produžavanje, obnavljanje i priznavanje dozvole, ovlaštenja i posebnih ovlasti zrakoplovnog osoblja",
+   "id": "2022/119/1844#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3.",
+   "bylaw_quote": "podnositelj zahtjeva osigurava sredstva na ime dnevnica, troškova prijevoza i noćenja",
+   "law_provision": "Zakon o zračnom prometu, čl. 142. t. 10.",
+   "law_quote": "propis o utvrđivanju visine naknada predviđenih odredbama članka 10. stavka 8.",
+   "explanation": "Besides the fees in the tables the applicant must pay the travel allowances, transport and lodging of the chair and members of the board in unlimited, actual amounts. The law (čl. 81 st. 4, 85 st. 2, 84 st. 3 read with čl. 142 t. 10) authorises the Minister to fix the 'visina' of a 'propisana naknada', not to create a further open-ended cost duty for applicants; no other article of the law (searched: dnevnic-, putni troš-, troškov-) provides for it. A duty to pay money without a legal basis (Ustav čl. 16, 51).",
+   "defence": "The costs are part of the cost recovery of the Agency's service under čl. 10 st. 8, and the amount is capped by the state travel-expense rules named in the clause.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G353-11",
+  "bylaw": "2022/121/1872",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/121/1872",
+   "title": "Pravilnik o visini naknade za izvršeni pregled i provjeru plovidbenosti zrakoplova",
+   "id": "2022/121/1872#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 1.",
+   "bylaw_quote": "Podnositelj zahtjeva za pregled plovidbenosti zrakoplova osigurava sredstva na ime dnevnica i troškova putovanja osobama ovlaštenim za pregled plovidbenosti zrakoplova.",
+   "law_provision": "Zakon o zračnom prometu, čl. 67. st. 5.",
+   "law_quote": "Za obavljanje pregleda i provjere plovidbenosti zrakoplova plaća se propisana naknada.",
+   "explanation": "Čl. 67 st. 5 provides for a 'propisana naknada' for the review and čl. 142 t. 10 authorises the Minister to determine its amount ('visina naknada'). The bylaw adds an open-ended duty on the applicant to fund the reviewers' per diems and travel costs on top of the tabled fee (2 to 740 EUR). No article of the law provides for reimbursement of reviewers' costs by the applicant (searched: dnevnic-, putni troš-, troškov-, čl. 67, 142), and the bylaw does not set an amount, so the 'visina' is not determined. A financial duty without a legal basis.",
+   "defence": "The expenses are a component of the cost-based fee, and st. 2 grants an exemption; the Agency needs to recover real costs of travelling reviewers.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
