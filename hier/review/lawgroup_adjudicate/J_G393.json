@@ -1,0 +1,62 @@
+[
+ {
+  "key": "G393-00",
+  "bylaw": "2014/43/806",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/43/806",
+   "title": "Pravilnik o kriterijima za klasificiranje podataka iz djelokruga Državnog zavoda za radiološku i nuklearnu sigurnost",
+   "id": "2014/43/806#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 al. 3 (i al. 4, 5)",
+   "bylaw_quote": "podaci o nuklearnim djelatnostima, nuklearnom materijalu i posebnoj opremi",
+   "law_provision": "Zakon o tajnosti podataka, čl. 8 (2007/79/2483)",
+   "law_quote": "Stupnjem tajnosti »POVJERLJIVO« klasificiraju se podaci čije bi neovlašteno otkrivanje naštetilo vrijednostima iz članka 6. ovoga Zakona.",
+   "explanation": "Čl. 3 sets a fixed level (POVJERLJIVO) for whole subject-matter categories ('podaci o nuklearnim djelatnostima, nuklearnom materijalu i posebnoj opremi'; likewise the IT/communications documentation in al. 5), without the harm test of ZTP čl. 8 (disclosure would harm the čl. 6 values) and without leaving the owner the duty of čl. 12 st. 1 ZTP to choose 'najniži stupanj tajnosti koji će osigurati zaštitu interesa'. Only the last indent keeps the statutory harm test. Čl. 10 ZTP lets the bylaw only 'pobliže razraditi kriterije', not replace the case-by-case classification by blanket classification of everything about nuclear activities. Blanket secrecy also sits badly with ZRNS (2013/141/3012 as amended by 2017/130/2988) čl. 7a al. 5, which obliges the Zavod to inform the public on radiological and nuclear safety, and with the public-interest test of ZTP čl. 16 and the access right of Ustav čl. 38. Not checked: EU transparency rules (Directive 2009/71/Euratom as amended), only identified, not read.",
+   "defence": "ZTP čl. 10 expressly lets the head of the body set the criteria by pravilnik, and criteria by category are the usual method (the Ured predsjednika bylaw does the same, with ranges). 'Do stupnja POVJERLJIVO' can be read as a ceiling, not a mandatory level, and nuclear security data plausibly meet the čl. 8 harm test as a class. Čl. 16 ZTP and ZPPI still allow later declassification on public interest.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G393-02",
+  "bylaw": "2023/26/434",
+  "kind": "single",
+  "a": {
+   "bylaw": "2023/26/434",
+   "title": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Državnog sudbenog vijeća",
+   "id": "2023/26/434#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 5 al. 1",
+   "bylaw_quote": "podaci Državnog sudbenog vijeća čije bi neovlašteno otkrivanje naštetilo djelovanju i izvršavanju poslova Državnog sudbenog vijeća",
+   "law_provision": "Zakon o tajnosti podataka, čl. 9 (2007/79/2483)",
+   "law_quote": "čije bi neovlašteno otkrivanje naštetilo djelovanju i izvršavanju zadaća državnih tijela u obavljanju poslova iz članka 5. ovoga Zakona",
+   "explanation": "ZTP čl. 9 allows OGRANIČENO only for data whose disclosure would harm a body in performing the tasks 'iz članka 5.' ZTP (defence, security-intelligence, foreign affairs, public security, criminal procedure, science/technology, public finance, economy, and only if of security interest for the Republic). The bylaw drops that qualifier and classifies every DSV datum whose disclosure would harm 'poslova Državnog sudbenog vijeća' (judicial appointments, discipline), which are not among the čl. 5 fields. Compare the DRNS bylaw (2014/43/806 čl. 5), which keeps 'iz članka 5.'. This widens the classification ground and narrows access to information (Ustav čl. 38; ZPPI). Searched: the whole ZTP and its 2012 amendment, ZIS (2007/79/2484), ZSP (2008/85/2729) and ZDSV art. 41-47 for another basis; none found. Authorisation in the ZDOV batch law is not relevant (that law concerns the Državnoodvjetničko vijeće).",
+   "defence": "The bylaw applies 'po zakonu' in practice: čl. 1 and čl. 5 al. 2 tie the data to security checks of judicial candidates (public security), and ZDSV after 2022 (2022/80/1172, čl. 62 st. 2 t. 9) knows security checks. The classifier must in any case apply ZTP čl. 5 directly, so the omission could be read as shorthand.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G393-01",
+  "bylaw": "2022/53/685",
+  "kind": "lapse_claim",
+  "a": {
+   "bylaw": "2022/53/685",
+   "title": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Ureda predsjednika Republike Hrvatske",
+   "id": "2022/53/685#0",
+   "category": "none",
+   "bylaw_provision": "",
+   "bylaw_quote": "",
+   "law_provision": "",
+   "law_quote": "",
+   "explanation": "Repealed by 2026/140/1768 (Pravilnik with the same title, NN 140/2026 of 4.12.2026): its čl. 11 says 'prestaje važiti Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Ureda predsjednika Republike Hrvatske (»Narodne novine« broj 53/22)', and it entered into force on the eighth day after publication (12.12.2026), before today (16.12.2026). Not reviewed further.",
+   "defence": "",
+   "confidence": "sigurno",
+   "severity": "low"
+  },
+  "b": null
+ }
+]

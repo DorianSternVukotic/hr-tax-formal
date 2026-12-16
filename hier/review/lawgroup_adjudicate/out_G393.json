@@ -1,0 +1,45 @@
+[
+ {
+  "key": "G393-00",
+  "bylaw": "2014/43/806",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 3 al. 3 (and al. 4, 5)",
+  "bylaw_quote": "Do stupnja tajnosti POVJERLJIVO klasificiraju se:",
+  "law_provision": "Zakon o tajnosti podataka čl. 10, čl. 8, čl. 12 st. 1 (2007/79/2483; only amendment 2012/86/1969 touches čl. 20); Zakon o radiološkoj i nuklearnoj sigurnosti čl. 66 st. 14 as replaced by 2022/21/226 čl. 8, and čl. 7.a t. 5 as added by 2017/130/2988",
+  "law_quote": "pravilnikom će pobliže razraditi kriterije za određivanje stupnjeva tajnosti za podatke iz svog djelokruga",
+  "reason": "Still formally in force: nothing in the cache repeals it, the Zavod stopped work on 1.1.2019 with MUP taking over its 'prava i obveze' (2018/116/2290 čl. 26-27), and no MUP pravilnik under ZRNS čl. 66 st. 14 exists in the cache (whether MUP applies it in practice is not in the texts). The finding misreads čl. 3: 'Do stupnja tajnosti POVJERLJIVO klasificiraju se' is a ceiling (OGRANIČENO or POVJERLJIVO), unlike čl. 4 which fixes OGRANIČENO, so the classifier's duty under ZTP čl. 12 st. 1 to pick the lowest adequate level is untouched. Criteria by kind of data are what ZTP čl. 10 asks for and what ZRNS čl. 66 st. 14 (2022/21/226) now expressly requires for nuclear data ('vrstu podataka iz ovoga Zakona koji podliježu klasifikaciji'); laws themselves fix levels by kind (Zakon o sigurnosnim provjerama čl. 31), while the marking uredba 2007/102/2985 sets no levels at all. The public-information duty in ZRNS čl. 7.a t. 5 is itself subject to security interests 'propisani u drugim odgovarajućim propisima', and the public-interest tests of ZTP čl. 16 and ZPPI čl. 16 remain, so the breadth of 'podaci o nuklearnim djelatnostima, nuklearnom materijalu i posebnoj opremi' is a policy choice within the authorisation, not a clear conflict.",
+  "one_line": "The nuclear-safety secrecy rules let officials classify nuclear data up to 'confidential' rather than fixing that level, which the secrecy law and the nuclear law allow."
+ },
+ {
+  "key": "G393-02",
+  "bylaw": "2023/26/434",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 5 al. 1",
+  "bylaw_quote": "podaci Državnog sudbenog vijeća čije bi neovlašteno otkrivanje naštetilo djelovanju i izvršavanju poslova Državnog sudbenog vijeća",
+  "law_provision": "Zakon o tajnosti podataka čl. 9 with čl. 5 (2007/79/2483; the only amendment, 2012/86/1969, changes čl. 20 only)",
+  "law_quote": "Stupnjem tajnosti »OGRANIČENO« klasificiraju se podaci čije bi neovlašteno otkrivanje naštetilo djelovanju i izvršavanju zadaća državnih tijela u obavljanju poslova iz članka 5. ovoga Zakona.",
+  "reason": "In force (no repeal in the cache). ZTP čl. 9 allows OGRANIČENO only for harm to tasks 'u obavljanju poslova iz članka 5.', and čl. 5 confines all classification to defence, the security-intelligence system, foreign affairs, public security, criminal procedure, science, technology, public finance and the economy 'ukoliko su podaci od sigurnosnog interesa'; the bylaw copies čl. 9 but swaps that qualifier for 'poslova Državnog sudbenog vijeća', whose remit (ZDSV čl. 42 as amended: appointing, transferring, disciplining, dismissing judges) lies in none of those fields, the security checks of candidates being covered separately by al. 2, so a reading confined to čl. 5 would leave al. 1 nearly empty. No other basis exists: ZTP was amended only in čl. 20 (2012/86/1969), and ZDSV (to 2026/77/902; the cited čl. 41 only lists the president's powers), the Zakon o sudovima, the ZIS and the Zakon o sigurnosnim provjerama give the Vijeće no wider power to classify. Classified data fall under the ZPPI čl. 15 st. 2 t. 1 restriction and bind members and staff to secrecy (ZTP čl. 26), so the clause limits the right of access to information without a legal basis. The Državnoodvjetničko vijeće bylaw (2023/4/70 čl. 5) uses the same wording.",
+  "one_line": "The Judicial Council's secrecy rules let it stamp any of its own data 'restricted' if disclosure would hurt its work, but the secrecy law allows this only for defence, security and similar fields, which judicial appointments and discipline are not."
+ },
+ {
+  "key": "G393-01",
+  "bylaw": "2022/53/685",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "repealed",
+  "bylaw_provision": "whole act",
+  "bylaw_quote": "PRAVILNIK O KRITERIJIMA ZA ODREĐIVANJE STUPNJEVA TAJNOSTI PODATAKA UREDA PREDSJEDNIKA REPUBLIKE HRVATSKE",
+  "law_provision": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Ureda predsjednika Republike Hrvatske čl. 11 and čl. 12 (2026/140/1768)",
+  "law_quote": "Danom stupanja na snagu ovoga Pravilnika prestaje važiti Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Ureda predsjednika Republike Hrvatske (»Narodne novine« broj 53/22).",
+  "status": "repealed",
+  "reason": "The new pravilnik with the same title (NN 140/2026, 'Datum tiskanog izdanja: 4.12.2026.') expressly repeals the NN 53/22 pravilnik in čl. 11, and its čl. 12 says it enters into force 'osmoga dana od dana objave', i.e. on 12.12.2026, before today (16.12.2026). The reviewer's claim is therefore correct and 2022/53/685 needs no review. The replacement 2026/140/1768 is a new bylaw that would need its own review.",
+  "one_line": "This 2022 secrecy rulebook of the President's Office was replaced by a new one that took effect on 12 December 2026."
+ }
+]
