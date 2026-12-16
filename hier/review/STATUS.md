@@ -789,3 +789,26 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   normalise it. The G336 adjudicator estimates the cache holds about a third of the 2024-2026 acts.
 - Not checked: Solvency II, EECC, Directive 2015/1535, the EU free-movement and transport texts, the Vienna
   Hallmarking Convention.
+
+## Round 39 (2026-12-16; dorian/claude-code, same instruction)
+- Integrated here: G344-G355 (12 batches): krv i krvni pripravci, državna potpora u poljoprivredi, sustav državne
+  uprave, sjeme i sadni materijal, ustanove, sigurnost prometa na cestama, prijevoz opasnih tvari, šumski
+  reprodukcijski materijal, HANFA, zračni promet, ovrha, služba u Oružanim snagama. Round 40 (G356-G367) is in
+  review and adjudication.
+- Results: 79 rows adjudicated: 38 confirmed (15 high, 9 medium, 4 low, 10 lapse claims: 8 lapsed, 2 repealed),
+  38 rejected, 3 unsure (G344-02/07: whether the medical chamber's opinion was obtained and whether unpublished
+  ministry instructions exist; G355-10: where the entry-test pass mark is set).
+- Report: law-group final 1683 (867 high / 747 medium / 69 low); 999 of 1790 new bylaws in force have a confirmed
+  defect (604 a high one).
+- Strongest: blood donation limited to Croatian citizens (G344-12); Ministry approval for third-country seed
+  production copied from the repealed 2005 law, fees and supervisor-approval withdrawal without a statutory basis
+  (G347-15/00/02); a private sports association certifying cars for registration, lost licences announced in NN at
+  the holder's cost (G349-08/13); B1 Croatian for non-citizen ADR drivers, a minimum age of 21 for safety advisers
+  (G350-00/09); forest owners made to surrender seed, owners billed for supervision at the body's own tariff
+  (G351-09/00); a 5 EUR register fee for promissory notes (G354-00); a seal with the state coat of arms for a school
+  without public powers (G348-03).
+- Cost: 5.05M subagent tokens (G344-G355).
+- Notes: G345 (agricultural state aid) and parts of G346, G348 and G352 were bylaws no longer in force; the
+  adjudicators distinguish "lapsed" (basis law gone, Ustavni sud U-II-4094/2005) from "orphan". The consolidated
+  Zakon o građevinskoj inspekciji lacks čl. 61.a-61.f added by 2024/145/2375 (not on the SHAKY list; G356).
+- Not checked: EU blood, seed and ADR directives, Reg. 1321/2014, Reg. 909/2014; NN Međunarodni ugovori.
