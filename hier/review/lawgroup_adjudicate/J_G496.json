@@ -1,0 +1,102 @@
+[
+ {
+  "key": "G496-00",
+  "bylaw": "2020/148/2906",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/148/2906",
+   "title": "Register excludes trade-secret data that the law says must be entered",
+   "id": "2020/148/2906#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 4",
+   "bylaw_quote": "U upisnik GMO-a se ne upisuju podatci koji su označeni kao poslovna tajna ili koji uživaju zaštitu na temelju posebnog propisa kojim se uređuje tajnost podataka.",
+   "law_provision": "Zakon o genetski modificiranim organizmima, čl. 74 st. 5 (NN 126/19, 2019/126/2524)",
+   "law_quote": "U upisnik se moraju upisivati i podaci koji su označeni kao poslovna tajna ili koji uživaju zaštitu na temelju posebnog propisa.",
+   "explanation": "The law says the opposite of the bylaw: trade-secret and otherwise protected data must be entered in the register (access to them is limited, not entry). The bylaw turns the registration duty into a prohibition, so the register will lack the data the law requires and which čl. 3 st. 3(b) of the same bylaw itself says is held for Member States, the Commission and EFSA. I searched čl. 74 and the rest of the law (čl. 4, 49-53, 70-76) and the list of acts: no amendment changes st. 5 (the older 2005 law amendments are superseded by NN 126/19). Contradiction of a law by a pravilnik whose delegation (čl. 74 st. 6) covers only form, manner of keeping and printout costs.",
+   "defence": "The drafter may mean only that such data are not shown to the public (čl. 6 st. 4 sits in the access article), and čl. 3 st. 3(b) provides a confidential data set, so the rule can be read down to non-disclosure.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G496-01",
+  "bylaw": "2020/148/2906",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/148/2906",
+   "title": "Right of access and printouts narrowed to 'zainteresirana javnost' with a reasoned written request",
+   "id": "2020/148/2906#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 1-2",
+   "bylaw_quote": "Zainteresirana javnost ima pravo uvida u podatke iz upisnika GMO-a te zahtijevati i dobiti ispise iz upisnika GMO-a uz plaćanje stvarnih troškova izdavanja ispisa.",
+   "law_provision": "Zakon o genetski modificiranim organizmima, čl. 74 st. 5 i 6 (2019/126/2524)",
+   "law_quote": "Svatko ima pravo uvida u podatke iz jedinstvenog upisnika GMO-a, osim u podatke koji su označeni kao poslovna tajna.",
+   "explanation": "The law gives 'svatko' a right of inspection; the bylaw gives it to the narrower 'zainteresirana javnost' and makes a printout conditional on a written request 's obrazloženjem' (čl. 6 st. 2) which the Ministry may accept or not (it 'sastavlja zabilješku' on acceptance). The delegation in čl. 74 st. 6 covers form, manner of keeping the register and the way printout costs are set, not who may inspect or a duty to justify a request. I searched the whole law for other access rules (e.g. the public-information provisions) and found none that narrows st. 5.",
+   "defence": "'Uvid' (inspection) is not literally restricted by čl. 6 st. 2, which concerns only printouts; 'zainteresirana javnost' may be read as the whole public as defined in the Zakon o zaštiti okoliša; requesting a printout is a procedure within 'način vođenja' and cost rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G496-04",
+  "bylaw": "2021/121/2086",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/121/2086",
+   "title": "Two-year retention duty for transfer documentation has no basis in the law",
+   "id": "2021/121/2086#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9",
+   "bylaw_quote": "Pravne osobe i obrti kojima je izdan dokument o transferu dužni su dokumentaciju o transferu iz članka 1. ovog Pravilnika čuvati najmanje dvije godine.",
+   "law_provision": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja, čl. 54 st. 10 (NN 70/17, 2017/70/1657)",
+   "law_quote": "Ministar pravilnikom propisuje izgled dokumenta iz stavka 8. ovoga članka, način njegova izdavanja te način razmjene informacija sa zemljama članicama Europske unije.",
+   "explanation": "The delegation covers three things: the look of the transfer document, how it is issued and how information is exchanged with Member States. A retention duty for the holder is none of them, and it is a new obligation on private persons (Ustav čl. 16, 49). The law itself sets retention only for the registers in čl. 55 st. 8 (10 and 20 years). I searched the law for 'čuvati' and 'transfer' and found no retention rule for transfer documents, and no misdemeanour provision for it in čl. 86-92 (amended only in amounts by NN 114/22). čl. 6, 7 and 5 of the bylaw also impose duties (notify sender, carry the document, file forms) but those are plausibly part of 'način izdavanja'.",
+   "defence": "Retention could be seen as part of how the document is handled after issue and as needed for the exchange of information with other Member States; the duty carries no sanction.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G496-06",
+  "bylaw": "2021/48/968",
+  "kind": "single",
+  "a": {
+   "bylaw": "2021/48/968",
+   "title": "Official bears the cost of a lost card and badge",
+   "id": "2021/48/968#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 3",
+   "bylaw_quote": "Službena osoba koja izgubi službenu iskaznicu ili službenu značku snosi troškove nabave nove.",
+   "law_provision": "Zakon o eksplozivnim tvarima ..., čl. 83 st. 4 (2017/70/1657)",
+   "law_quote": "Ministar će pravilnikom propisati obrazac službene iskaznice, oblik i izgled službene značke službenih osoba iz stavka 2. ovoga članka te način izdavanja, zamjene i vođenja evidencije o izdanim službenim iskaznicama i značkama.",
+   "explanation": "The delegation is for the form of the card and badge and the manner of issuing, replacing and recording them. The bylaw imposes a financial burden on the official automatically on loss, with no inquiry into fault, which is a liability rule (naknada štete) that belongs in the law on civil/public servants, not in a pravilnik of this kind. čl. 9 st. 2 additionally makes a new card depend on declaring the old one invalid in NN, a procedure with its own cost. Searched the explosives law for a cost or liability rule on cards: none.",
+   "defence": "'Način izdavanja, zamjene' naturally includes who pays for a replacement card; it is an internal service rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G496-08",
+  "bylaw": "2026/40/488",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/40/488",
+   "title": "Annexes 1-4, one of them an integral part of the rules, are not published",
+   "id": "2026/40/488#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 48 (and čl. 22 st. 5)",
+   "bylaw_quote": "Prilozi 1, 2, 3 i 4 ovoga Pravilnika neće se objaviti u »Narodnim novinama«.",
+   "law_provision": "Ustav RH, čl. 90 st. 1 and 2",
+   "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+   "explanation": "The bylaw declares forms (implementation plan, ratification form, final report) and the list of generic areas with NATO tasking bodies (Prilog 4, made an integral part by čl. 22 st. 5, which defines who the 'nositelji generičkih područja' are) to be integral parts of the pravilnik, but withholds them from NN. Ustav čl. 90 requires that regulations of state bodies be published before entering into force; čl. 17 of the Zakon o normizaciji authorises rules on the manner of publishing HRVN, not of the pravilnik's own annexes. The same device was used in NN 2/22 for Prilog 4 of the preceding pravilnik.",
+   "defence": "The annexes are internal forms and a list of organisational data of the ministry that bind only its own units; part may be classified; the text of the pravilnik itself is published.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

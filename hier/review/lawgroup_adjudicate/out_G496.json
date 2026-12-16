@@ -1,0 +1,72 @@
+[
+ {
+  "key": "G496-00",
+  "bylaw": "2020/148/2906",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 6 st. 4",
+  "bylaw_quote": "U upisnik GMO-a se ne upisuju podatci koji su označeni kao poslovna tajna ili koji uživaju zaštitu na temelju posebnog propisa kojim se uređuje tajnost podataka.",
+  "law_provision": "Zakon o genetski modificiranim organizmima, čl. 74 st. 5 (2019/126/2524)",
+  "law_quote": "U upisnik se moraju upisivati i podaci koji su označeni kao poslovna tajna ili koji uživaju zaštitu na temelju posebnog propisa.",
+  "reason": "Zakon o GMO čl. 74 st. 5 (2019/126/2524; no amending act, no amendment inside another law found in the cache) requires trade-secret and otherwise protected data to be entered in the register, while čl. 6 st. 4 of the pravilnik says they are not entered; the delegation in čl. 74 st. 6 covers only the form and manner of keeping the register and the way printout costs are set. The bylaw wording carries over the repealed 2005 law (2005/70/1372 čl. 62: 'U upisnik GMO-a ne smiju se upisivati podaci koji su označeni, sukladno ovom Zakonu, kao poslovna tajna') and the 2007 pravilnik, a rule the 2019 law reversed; it also clashes with the bylaw's own čl. 3 st. 3 b) (a confidential data set accessible only to Member States, the Commission and EFSA). Reading st. 4 down to 'not disclosed to the public' is possible but contrary to its words, so the Ministry may omit data the law requires. Caveat: the Ispravak NN 4/2021 (2021/4/88) is not in the cache and could not be checked; because the 2020 text deliberately reworded the old rule, a correction of publication errors is unlikely to have reversed it.",
+  "one_line": "The rules say confidential business data are not entered in the GMO register, while the law says they must be entered."
+ },
+ {
+  "key": "G496-01",
+  "bylaw": "2020/148/2906",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 6 st. 1-2",
+  "bylaw_quote": "Zainteresirana javnost ima pravo uvida u podatke iz upisnika GMO-a te zahtijevati i dobiti ispise iz upisnika GMO-a uz plaćanje stvarnih troškova izdavanja ispisa.",
+  "law_provision": "Zakon o genetski modificiranim organizmima, čl. 74 st. 5 (2019/126/2524)",
+  "law_quote": "Svatko ima pravo uvida u podatke iz jedinstvenog upisnika GMO-a, osim u podatke koji su označeni kao poslovna tajna.",
+  "reason": "The law gives the inspection right to 'Svatko' (except trade secrets) and čl. 74 st. 6 delegates only the form and manner of keeping the register and the way printout costs are set, not who may inspect or on what conditions. Čl. 6 st. 1 gives the right instead to 'Zainteresirana javnost', a narrower term defined in environmental law (Zakon o zaštiti okoliša čl. 4 st. 1 t. 87 as replaced by 2018/12/264: the public affected by or having an interest in environmental decision-making); the 2007 pravilnik (2007/125/3585) had used 'Svatko', so the narrowing was deliberate. St. 2 adds a written request 'u pisanom obliku s obrazloženjem' that the Ministry accepts, whereas ZPPI čl. 18 st. 4 (2013/25/403, not changed by 2015/85/1649 or 2022/69/1025) says 'Podnositelj zahtjeva nije obvezan navesti razloge zbog kojih traži pristup informaciji'. Reading 'zainteresirana javnost' as anyone who asks is possible but strained; the Ispravak NN 4/2021 (2021/4/88) is not cached and could not be checked.",
+  "one_line": "The law lets anyone inspect the GMO register, but the rules give that right only to the 'interested public' and require a written, reasoned request for printouts."
+ },
+ {
+  "key": "G496-04",
+  "bylaw": "2021/121/2086",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 9",
+  "bylaw_quote": "Pravne osobe i obrti kojima je izdan dokument o transferu dužni su dokumentaciju o transferu iz članka 1. ovog Pravilnika čuvati najmanje dvije godine.",
+  "law_provision": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja, čl. 54 st. 10 (2017/70/1657)",
+  "law_quote": "Ministar pravilnikom propisuje izgled dokumenta iz stavka 8. ovoga članka, način njegova izdavanja te način razmjene informacija sa zemljama članicama Europske unije.",
+  "reason": "Čl. 54 st. 10 (2017/70/1657; čl. 54 not changed by 2020/141/2726 or 2022/114/1699, and no amendment inside another law found) delegates only the look of the transfer document, the manner of its issuance and the manner of information exchange between authorities, and ZSDU čl. 38 st. 1 (2019/66/1290) allows implementing rules only 'kada su na to izrijekom zakonom ovlašteni, u granicama dane ovlasti'. A two-year duty on firms to keep the documentation after issuance is none of these; the law sets retention periods only for registers (čl. 81 st. 2, čl. 82 st. 8) and nowhere for transfer documents. The defence that retention serves information exchange stretches a clause about authorities to a new duty on private persons. Directive 2014/28/EU, which the bylaw says it transposes, is not cached and was not checked; even if it required retention, imposing that duty on firms needs a statutory basis.",
+  "one_line": "The rules require firms to keep explosives transfer documents for at least two years, a duty the law never set or authorised."
+ },
+ {
+  "key": "G496-06",
+  "bylaw": "2021/48/968",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "contra_legem",
+  "bylaw_provision": "čl. 9 st. 3",
+  "bylaw_quote": "Službena osoba koja izgubi službenu iskaznicu ili službenu značku snosi troškove nabave nove.",
+  "law_provision": "Zakon o državnim službenicima, čl. 129 st. 3 (2023/155/2358)",
+  "law_quote": "Propisima za pojedine službe mogu se propisati i posebni slučajevi odgovornosti za štetu nanesenu u službi ili u svezi sa službom, ali se odgovornost mora temeljiti na namjeri ili krajnjoj nepažnji.",
+  "reason": "The authorisation, čl. 83 st. 4 of the explosives law (2017/70/1657, unchanged), covers only the card form, the badge design and the manner of issuing, replacing and recording them; it says nothing about who pays. Čl. 9 st. 3 makes the official pay for a new card or badge whenever he loses it, with no fault test and no decision of the head of the body. The Zakon o državnim službenicima allows liability for damage only for intent or gross negligence and says special cases in regulations for individual services must rest on intent or gross negligence (čl. 116 st. 3 of the consolidated text 2012/49/1166 at the bylaw's date; čl. 129 st. 1 and 3 and čl. 130 of 2023/155/2358 today, not changed by 2024/85/1477). The defence that cost allocation is part of 'način izdavanja, zamjene' cannot override that express statutory limit.",
+  "one_line": "The rules make an inspector pay for a lost ID card or badge automatically, although the civil service law allows charging officials only for intentional or grossly negligent damage."
+ },
+ {
+  "key": "G496-08",
+  "bylaw": "2026/40/488",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "web_only",
+  "bylaw_provision": "čl. 48 (with čl. 14 st. 1, čl. 15 st. 2, čl. 19 st. 3, čl. 22 st. 5)",
+  "bylaw_quote": "Prilozi 1, 2, 3 i 4 ovoga Pravilnika neće se objaviti u »Narodnim novinama«.",
+  "law_provision": "Ustav Republike Hrvatske, čl. 90 st. 1 (2010/85/2422)",
+  "law_quote": "Prije nego što stupe na snagu zakoni i drugi propisi državnih tijela objavljuju se u »Narodnim novinama«, službenom listu Republike Hrvatske.",
+  "reason": "Ustav čl. 90 st. 1 requires regulations of state bodies to be published in NN before they enter into force. The pravilnik itself declares Prilozi 1-3 (implementation plan, ratification and final-report forms) and Prilog 4 (the overview of generic areas and NATO tasking authorities, which with čl. 22 identifies the units bound as 'čelnici generičkih područja') to be integral parts ('njegov je sastavni dio'), yet čl. 48 withholds them from NN; Prilozi 5-7 were published, Prilozi 1-4 were not. Neither čl. 17 of the Zakon o normizaciji (2013/80/1656), nor the Zakon o obrani, nor the Zakon o tajnosti podataka (searched in the cache) lets a minister leave parts of a regulation unpublished. The defence that the annexes bind only MORH and OSRH units goes to severity, not existence: parts of the rule cannot be known from the published text and are arguably not in force; no private right is limited, hence medium.",
+  "one_line": "The defence ministry declared four annexes to be part of its standardisation rules but did not publish them in the official gazette, as the Constitution requires."
+ }
+]
