@@ -1,0 +1,242 @@
+[
+ {
+  "key": "G363-00",
+  "bylaw": "2018/83/1660",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/83/1660",
+   "title": "Audit rules extended to credit institutions and UCITS management companies",
+   "id": "2018/83/1660#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 1 st. 4",
+   "bylaw_quote": "primjenjuju se na kreditne institucije i društva za upravljanje otvorenim investicijskim fondovima s javnom ponudom koja imaju odobrenje za pružanje investicijskih usluga",
+   "law_provision": "Zakon o tržištu kapitala, čl. 160. st. 3. i čl. 7. st. 4. (NN 65/18)",
+   "law_quote": "Agencija pravilnikom uređuje opseg i sadržaj revizije za potrebe Agencije.",
+   "explanation": "Both preamble authorisations (čl. 160 st. 3, čl. 165 st. 7) sit in the part of the law on investment firms (the audit of the investment firm's annual statements and 'revizija za potrebe Agencije'). Čl. 7 st. 3 and 4 of the law list exhaustively which provisions apply to management companies and credit institutions providing investment services: čl. 50-129, supervision, and provisions that expressly name them; čl. 160-166 are not among them, and I found no provision of the law (searched 'za potrebe Agencije', 'revizij*' with 'kreditn*', čl. 160-166, 7, 75, 80) that makes the audit regime apply to them. Čl. 1 st. 4 nonetheless imposes on them the Hanfa-purpose audit reports (čl. 6, 8), the rejection and re-audit regime (čl. 9) and the filing duty (čl. 11 st. 3). Not checked: whether sector laws (credit-institution law, ZOIFJP) supply a separate basis, as the preamble names only the ZTK.",
+   "defence": "Credit institutions and management companies that provide investment services are subject to Hanfa supervision for those services (čl. 7 st. 3-4 'odredbe o nadzoru Agencije') and Hanfa may argue that client-asset safeguarding audits are part of supervision.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-01",
+  "bylaw": "2018/83/1660",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/83/1660",
+   "title": "Rejection of Hanfa-purpose audit reports and ban on the auditor without legal basis",
+   "id": "2018/83/1660#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 9 st. 2.-5.",
+   "bylaw_quote": "Novu reviziju po zahtjevu Hanfe ne smije obaviti revizor čiji je revizorski izvještaj odbijen.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 165. st. 3. i st. 7. (NN 65/18)",
+   "law_quote": "Novu zakonsku reviziju ne smije obaviti revizor koji je izdao mišljenje o godišnjim financijskim izvještajima odnosno godišnjim konsolidiranim financijskim izvještajima koji su odbijeni odnosno odbačeni.",
+   "explanation": "Čl. 165 of the law gives Hanfa power to reject (odbiti/odbaciti) annual financial statements and bars the auditor of rejected statements from the re-audit. Čl. 160 st. 3 only lets Hanfa regulate 'opseg i sadržaj' of the audit for Hanfa's purposes. Čl. 9 of the bylaw creates a new power to reject the auditor's report on the Hanfa-purpose audit, a duty on the firm to commission a new audit within a deadline set by decision, and a bar on the auditor of the rejected report (čl. 9 st. 5), a restriction on the auditor's work (Ustav čl. 16, 54) that the law provides only for rejected annual statements. I searched the whole law for 'odbiti/odbaciti ... izvješće' for Hanfa-purpose audits and found nothing.",
+   "defence": "Čl. 160 st. 3 ('opseg i sadržaj revizije za potrebe Agencije') and čl. 162 st. 2 (same auditor for the Hanfa audits) show the legislature treats these audits as part of one regime; Hanfa may say that the power to demand corrected reports is implied in its supervisory powers and that st. 5 mirrors čl. 165 st. 3.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-02",
+  "bylaw": "2018/83/1660",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/83/1660",
+   "title": "Bylaw lets Hanfa reject the auditor's report; law lets it reject the financial statements",
+   "id": "2018/83/1660#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 10 st. 7.",
+   "bylaw_quote": "Hanfa može odbiti ili odbaciti revizorsko izvješće",
+   "law_provision": "Zakon o tržištu kapitala, čl. 165. st. 5. (NN 65/18)",
+   "law_quote": "Agencija može odbiti ili odbaciti godišnje financijske izvještaje odnosno godišnje konsolidirane financijske izvještaje investicijskog društva na koje se odnosi revizorsko izvješće.",
+   "explanation": "In the case where the audit-oversight body finds the auditor's report deficient, the law lets Hanfa reject the investment firm's annual statements. The bylaw changes the object of the rejection to the auditor's report itself, which is a different act with different consequences (čl. 10 st. 4 then requires a new statutory audit and čl. 10 st. 5 bars the auditor). The bylaw cannot change the object of a power the law defines.",
+   "defence": "The law's wording and the bylaw's both lead to the same practical result (new report and new statements); the bylaw may be read as a loose paraphrase.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-03",
+  "bylaw": "2018/83/1660",
+  "kind": "single",
+  "a": {
+   "bylaw": "2018/83/1660",
+   "title": "Additional grounds for rejecting annual statements",
+   "id": "2018/83/1660#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 10 st. 3.",
+   "bylaw_quote": "Hanfa može odbiti godišnje financijske izvještaje odnosno godišnje konsolidirane financijske izvještaje u slučajevima ako bi takvi financijski izvještaji mogli korisnika navesti na pogrešnu poslovnu odluku",
+   "law_provision": "Zakon o tržištu kapitala, čl. 165. st. 2. i st. 7. (NN 65/18)",
+   "law_quote": "Agencija pravilnikom pobliže uređuje razloge za odbijanje godišnjih financijskih izvještaja investicijskog društva odnosno godišnjih konsolidiranih financijskih izvještaja.",
+   "explanation": "Čl. 165 st. 2 sets the ground for rejection (statements drawn up contrary to regulations or not giving a true and fair view although the report is positive or qualified). Čl. 165 st. 7 authorises only a closer regulation of those reasons. Čl. 10 st. 3 adds two independent grounds (statements that might mislead a user into a wrong business decision; significant deviations from the state established by Hanfa's supervision), which carry the heavy consequences of čl. 10 st. 4-8 (new audit, publication ban, auditor ban). Those are new grounds, not a specification of the legal one.",
+   "defence": "Čl. 165 st. 7 speaks of 'razloge za odbijanje' in the plural, and 'pobliže' can be read as allowing the bylaw to spell out when statements do not give a true and fair view.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-05",
+  "bylaw": "2019/66/1313",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/66/1313",
+   "title": "Annual statements of the Fund due in four months; the law says two",
+   "id": "2019/66/1313#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 12 st. 2. (as amended by NN 132/20)",
+   "bylaw_quote": "najkasnije u roku od četiri mjeseca od zadnjeg dana poslovne godine",
+   "law_provision": "Zakon o tržištu kapitala, čl. 264. st. 3. (NN 17/20, čl. 20)",
+   "law_quote": "Godišnje financijske izvještaje Fonda Operater Fonda je dužan dostaviti Agenciji najkasnije u roku od dva mjeseca od zadnjeg dana poslovne godine.",
+   "explanation": "Since 2020-02-22 čl. 264 st. 3 of the law (as rewritten by NN 17/20) sets two months from the last day of the business year. The bylaw (čl. 12 st. 2, kept with the four-month wording when NN 132/20 deleted the '15 dana od zaprimanja revizorskog izvješća' part, i.e. after the law changed) still allows four months. The bylaw's deadline is a different, longer deadline and contradicts the statutory one, which the bylaw was issued to implement (preamble čl. 264. st. 9, now st. 7). In čl. 12 st. 1 the half-year deadline (two months) matches the law, which shows the annual one is not aligned.",
+   "defence": "A longer deadline burdens nobody and Hanfa will in practice apply the statutory two months; the bylaw's four months could be read as a maximum for the first filing.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-06",
+  "bylaw": "2019/66/1313",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/66/1313",
+   "title": "Form and manner of filing left to 'Upute Hanfe'",
+   "id": "2019/66/1313#2",
+   "category": "web_only",
+   "bylaw_provision": "čl. 12 st. 3. (as amended by NN 142/22)",
+   "bylaw_quote": "u obliku i na način propisan Uputama Hanfe",
+   "law_provision": "Zakon o tržištu kapitala, čl. 264. st. 7. i čl. 280. st. 8.",
+   "law_quote": "Agencija pravilnikom propisuje sadržaj i strukturu financijskih izvještaja Fonda te način njihova dostavljanja Agenciji.",
+   "explanation": "Čl. 264 st. 7 (and čl. 280 st. 8 for reports on the Fund's assets) require Hanfa to lay down the content, structure and the manner of delivery in the pravilnik. Since NN 142/22 the bylaw leaves the form and manner of filing the financial statements to 'Upute Hanfe' (also čl. 9 st. 2 for the FZU report), documents that are not published in NN. A binding rule is thereby moved out of the pravilnik to an act that Ustav čl. 90 requires to be published. I could not establish where the Upute are published.",
+   "defence": "Ustav čl. 90 st. 2 requires publication only 'na dostupan način'; technical filing instructions on Hanfa's website may satisfy this, and the earlier text of the bylaw already referred to the technical instruction.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-10",
+  "bylaw": "2019/91/1818",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/91/1818",
+   "title": "Form and manner of delivery left to 'Upute Hanfe'",
+   "id": "2019/91/1818#1",
+   "category": "web_only",
+   "bylaw_provision": "čl. 6. st. 3. (as amended by NN 155/22)",
+   "bylaw_quote": "u obliku i na način propisan Uputama Hanfe",
+   "law_provision": "Zakon o tržištu kapitala, čl. 581. st. 7. (NN 65/18; today st. 8)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje strukturu, sadržaj i način te rokove dostave izvještaja iz stavka 1. ovoga članka.",
+   "explanation": "Čl. 581 st. 8 requires the pravilnik itself to regulate structure, content, manner and deadlines of delivery. Since NN 155/22 the manner of delivery is left to 'Upute Hanfe', not published in NN (earlier text of čl. 6 st. 6-8 regulated signature and paper copy in the bylaw). Ustav čl. 90.",
+   "defence": "Ustav čl. 90 st. 2 accepts publication 'na dostupan način'; instructions on filing format are technical and the bylaw itself fixes the content and deadlines.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-12",
+  "bylaw": "2019/91/1819",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/91/1819",
+   "title": "Deadline for the 31 December capital report tied to the shareholders' meeting",
+   "id": "2019/91/1819#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 3. podstavak 2. (as amended by NN 142/26)",
+   "bylaw_quote": "izvještaj sa stanjem na 31. prosinca poslovne godine za koju se izvještaj podnosi, dostavlja se najkasnije prvi radni dan nakon isteka roka od jednog mjeseca nakon što Glavna skupština usvoji izvješće Nadzornog odbora",
+   "law_provision": "Zakon o tržištu kapitala, čl. 580. st. 4. (NN 65/18)",
+   "law_quote": "Agencija pravilnikom propisuje učestalost, rokove i način dostave podataka iz stavaka 1. i 3. ovoga članka",
+   "explanation": "Čl. 580 st. 4 requires Hanfa to set the deadlines in the pravilnik. The bylaw (since NN 142/26, applicable from the report as of 31 December 2026) ties the deadline for the year-end capital report to the date on which the CSD's own general meeting adopts the supervisory board's report, so the supervised entity's own decision determines when the duty falls due, and the bylaw fixes no calendar limit. The annual-statements bylaw (čl. 6 st. 1) fixes a hard four-month limit for the same financial statements.",
+   "defence": "The general meeting must be held within the statutory period under company law, and the event-based deadline is a practical way to align with adopted statements.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-13",
+  "bylaw": "2019/91/1819",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/91/1819",
+   "title": "Hanfa may require group-level audited statements from a CSD from another Member State",
+   "id": "2019/91/1819#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5. st. 3.",
+   "bylaw_quote": "uključujući one konsolidirane na razini grupe",
+   "law_provision": "Zakon o tržištu kapitala, čl. 560. st. 6. (NN 65/18)",
+   "law_quote": "Agencija od tog središnjeg depozitorija može tražiti dostavu redovitih (mjesečnih, kvartalnih, godišnjih) izvještaja o svojim aktivnostima u Republici Hrvatskoj.",
+   "explanation": "Čl. 560 st. 6 lets Hanfa demand regular reports from a foreign CSD about its activities in Croatia, and čl. 560 st. 8 authorises the pravilnik only for the content, format, manner and deadlines of those reports. Čl. 5 st. 3 of the bylaw adds the audited financial statements of the foreign CSD, including those consolidated at group level, which are not about its activities in Croatia. Whether Reg. 909/2014 art. 24 permits host-state requests of that breadth was not checked.",
+   "defence": "Čl. 5 st. 3 is framed as a request Hanfa 'može zatražiti' and the statements are among the data in art. 41 of Delegated Reg. 2017/392, which čl. 560 st. 7 and the bylaw use throughout.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-14",
+  "bylaw": "2019/91/1819",
+  "kind": "single",
+  "a": {
+   "bylaw": "2019/91/1819",
+   "title": "Manner of reporting left to 'Upute Hanfe'; reporting forms published only on the Hanfa website",
+   "id": "2019/91/1819#3",
+   "category": "web_only",
+   "bylaw_provision": "čl. 6. (as amended by NN 146/22); NN 117/25 čl. 3; NN 142/26 čl. 4. st. 2.",
+   "bylaw_quote": "Izvješća iz članaka 3., 4. i 5. ovoga Pravilnika dostavljaju se Hanfi na način propisan Uputama Hanfe.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 580. st. 4. i čl. 560. st. 8. (NN 65/18)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje sadržaj, format, način i rokove dostave izvještaja iz stavka 6. ovoga članka.",
+   "explanation": "Čl. 560 st. 8 and čl. 580 st. 4 require Hanfa to regulate format, manner and deadlines in the pravilnik. Čl. 6 (since NN 146/22) delegates the manner of delivery of all reports to 'Upute Hanfe', and the amending bylaws NN 117/25 (čl. 3) and NN 142/26 (čl. 4 st. 2) state that the replaced capital-adequacy forms (Prilog I, obrasci T_02.00, T_03.01, the minimum-capital form) are published on Hanfa's website and 'se iz tehničkih razloga ne objavljuju u Narodnim novinama'. The forms define what the CSD must report, so a binding element of the bylaw is outside NN (Ustav čl. 90 st. 1-2).",
+   "defence": "Ustav čl. 90 st. 2 allows publication of public-authority acts 'na dostupan način'; forms are conventionally annexes and a website is accessible.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-15",
+  "bylaw": "2025/155/2335",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/155/2335",
+   "title": "Reduced-scope recovery plan limited by an asset threshold of EUR 50 million",
+   "id": "2025/155/2335#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 14. st. 1. i 2.",
+   "bylaw_quote": "svako investicijsko društvo kojem prosječni iznos imovine na kraju prethodnih triju poslovnih godina iskazanih u revidiranim financijskim izvještajima ne prelazi iznos od 50.000.000 EUR",
+   "law_provision": "Zakon o tržištu kapitala, čl. 178. st. 5. i st. 10. (NN 65/18)",
+   "law_quote": "čiji prekid poslovanja ne bi imao negativan učinak na financijska tržišta, druga investicijska društva ili kreditne institucije ili na uvjete financiranja s obzirom na njegovu veličinu, model poslovanja i povezanost s drugim investicijskim društvima ili kreditnim institucijama ili financijskim sustavom u cjelini, plan oporavka može usvojiti i primjenjivati u manjem opsegu",
+   "explanation": "Čl. 178 st. 5 gives every firm whose failure would have no negative effect on markets, other firms or funding conditions (judged by size, business model and interconnectedness) the right to a reduced-scope plan, and čl. 178 st. 10 lets the pravilnik set 'kriterije za utvrđivanje manjeg opsega'. The bylaw replaces that multi-factor test by one size test and čl. 14 st. 1 states that every firm above EUR 50 million average assets 'dužno je primjenjivati sve odredbe', without the possibility of showing lack of systemic effect; a firm above the threshold with no systemic impact is denied what the law allows. The bylaw adds only an order power for Hanfa in the opposite direction (st. 3).",
+   "defence": "Čl. 178 st. 10 expressly authorises criteria for the reduced scope and size is one of the law's three named factors; a bright-line threshold is a criterion.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G363-16",
+  "bylaw": "2025/155/2335",
+  "kind": "single",
+  "a": {
+   "bylaw": "2025/155/2335",
+   "title": "Governance duties on internal audit and boards, with a five-working-day decision deadline",
+   "id": "2025/155/2335#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4. st. 5.-7.; čl. 7. st. 9.",
+   "bylaw_quote": "Unutarnja revizija investicijskog društva dužna je provesti ocjenu primjene i djelotvornosti postupaka izrade, donošenja i praćenja izvršenja plana oporavka.",
+   "law_provision": "Zakon o tržištu kapitala, čl. 178. st. 10. (NN 65/18)",
+   "law_quote": "Agencija pravilnikom detaljnije propisuje izradu, sadržaj i dostavu planova oporavka Agenciji, kao i kriterije za utvrđivanje manjeg opsega plana oporavka i manje učestalosti njegova ažuriranja.",
+   "explanation": "The only authorisation cited (čl. 178 st. 10) covers drawing up, content and delivery of the plans and the criteria for reduced scope and frequency. Čl. 4 st. 5-7 impose an internal act on the procedure and a duty on the internal audit function to assess the process, and čl. 7 st. 9 forces the management board to decide within five working days after an indicator reaches its level and to notify Hanfa and justify any decision to refrain. These are organisational duties after the plan exists, not rules on its drawing up, content or delivery. I searched čl. 178-190 and found no deadline or internal audit duty; the organisational-requirements regime (čl. 50-85) is not cited in the preamble.",
+   "defence": "'Izrada' can include the process of drawing up and updating the plan; the internal audit duty can be seen as a procedure for 'izrada', and the Delegated Reg. 2016/1075 art. 5 requires governance information in the plan.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
