@@ -981,3 +981,35 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Not checked: the 1984 occupational-health pravilnici (NN 5/84, 3/84), whether the telecoms minister's 2016 opinion
   was obtained (G441-02), the 2013 VAT-rulebook correction (NN 85/13), the 2023/81/1288 correction, GDPR and the
   EU directives cited.
+
+## Rounds 49-50 (2026-12-16; dorian/claude-code, same instruction)
+
+- Integrated here together: G455-G486, 32 packed batches (`select_lawgroup.py pack 60 3 5`). Round 51 (G487-G502,
+  16 batches) is in adjudication and round 52 (G503-G509, 7 batches, the last 22 unpicked bylaws) in review; after
+  round 52 no bylaw from the 1995 selection is left unpicked.
+- Results: 198 rows adjudicated: 99 confirmed (50 high, 43 medium, 2 low, 4 lapse claims: 2 repealed, 1 lapsed,
+  1 orphan), 97 rejected, 2 unsure (G472-06, G474-15).
+- Report: law-group final 2049 (1036 high / 928 medium / 85 low); 1212 of 2391 new bylaws reviewed (G16-G486) have
+  a confirmed defect.
+- Strongest: population-register rules recording skin colour, height, weight and health status outside the law's
+  closed data list, and EEA nationals allowed to register an address only with a deed, certified lease or owner's
+  consent (G460-08, -10); prior-learning validation limited by nationality and residence against "svaki pojedinac"
+  (G462-14); electricity supply contracts able to start only on the 1st of a month although the law has required
+  a switch within 24 hours since 1 Jan 2026 (G471-00); asset-declaration note fields published "u cijelosti",
+  including data on minors and third persons that the law bars from publication (G478-03); automatic bans and CCP
+  funds taken out of the bankruptcy estate by a Hanfa pravilnik (G482-08, -09); a public tender for international
+  accreditors imposed on private health providers (G472-04); tobacco classes A/B still tied to domestic tobacco
+  (G456-00); Red Cross payments recomputed by a rulebook allowed only to set "način i rokove plaćanja" (G456-06);
+  a filing "deemed not received" without a rješenje (G474-12) and an age ban on equipment the law does not set
+  (G474-05); EEA sport-trainer qualifications recognised only if Croatia runs the same programme (G476-06); the
+  asbestos pravilnik not updated for the cancers added to the law in 2026, past its six-month deadline (G473-00);
+  state-aid bonuses that the 2014 law removed, letting relief reach 110% of costs (G477-05, -06).
+- Rejected after checking: the HFP "Kolegij list" rule (upheld by the Ustavni sud in 2010, G472-00); suspension and
+  revocation of trust-service certificates (the 2017 law and its pravilnik provide for it, G470-05); a lapse claim on
+  the 2013 pre-bankruptcy settlement pravilnik (still applies to pending ZFPPN cases, G479-00); leaving an energy
+  community (ZTEE čl. 26 st. 6 points to the switching rules, G471-01).
+- Cost: 12.81M subagent tokens (G455-G486).
+- Not checked: EU texts (Directive 2019/944, Regulations 2017/2402, 1169/2011 and 2021/23, the TFEU), the WTO
+  accession date (G456), Odluka 2025/121/1725 on Regulation 2024/1183 (G470), the body of the 2016 noise amendment
+  (2016/60/1516), the topography amendment 2018/46/866 (G477), and whether the Hrvatski zavod za norme made the
+  required proposal (G474-15).
