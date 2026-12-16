@@ -1,0 +1,162 @@
+[
+ {
+  "key": "G458-00",
+  "bylaw": "2026/53/665",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/53/665",
+   "title": "Pravilnik o minimalnom globalnom porezu na dobit",
+   "id": "2026/53/665#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 1",
+   "bylaw_quote": "ukupna porezna obveza Podskupine RH smatra se jednim dugom u smislu općeg poreznog propisa i svi su sastavni subjekti solidarno odgovorni za plaćanje kvalificiranog domaćeg dopunskog poreza, dopunskog poreza utvrđenog na temelju pravila o uključivanju dobiti",
+   "law_provision": "Zakon o minimalnom globalnom porezu na dobit, čl. 48. st. 5. i čl. 49. st. 5. (2023/155/2362; čl. 48. st. 5. i čl. 49. st. 6. dopunjeni 2025/151/2260)",
+   "law_quote": "njihova ukupna porezna obveza smatra se jednim dugom u smislu općeg poreznog propisa i svi su sastavni subjekti solidarno odgovorni za plaćanje kvalificiranog domaćeg dopunskog poreza",
+   "explanation": "The Zakon creates two separate solidary debts: art. 49(5) covers only the qualified domestic top-up tax (QDMTT) of the constituent entities obliged to calculate and pay it; art. 48(5) (as amended by 2025/151/2260, which deleted the QDMTT words) covers the top-up tax under art. 48(1) (IIR/UTPR) of the entities obliged to pay it. The Pravilnik merges both into one debt of the whole 'Podskupina RH' and makes 'svi sastavni subjekti' solidarily liable for all three taxes. An entity that owes only QDMTT thus becomes liable for IIR/UTPR top-up tax of other entities and vice versa. Liability for another's tax debt is a duty that only a law may create (Ustav čl. 16, 51); art. 13(9) and 48(7)/49(6) authorise only 'sadržaj i podatke za Prijavu' and 'način plaćanja', not the scope of liability. Searched: whole Zakon for 'solidarn' (only čl. 48(5), 49(5)); OPZ čl. 23.",
+   "defence": "The Pravilnik only 'operationalises' the solidarity in čl. 48(5)/49(5), and the Podskupina RH consists of the same entities. The 2025 amendment text was enacted after the Pravilnik's draft, and art. 13(9) covers 'postupak ... naplate'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G458-01",
+  "bylaw": "2026/53/665",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/53/665",
+   "title": "Pravilnik o minimalnom globalnom porezu na dobit",
+   "id": "2026/53/665#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 3 st. 4-5",
+   "bylaw_quote": "Ovršni postupak provest će se najprije nad odgovornim subjektom, a ako poduzete mjere ovrhe ne daju rezultate u roku od tri mjeseca, naplata će se provesti protiv solidarno odgovornog sastavnog subjekta (jamca).",
+   "law_provision": "Opći porezni zakon, čl. 23. st. 2. (2016/115/2519)",
+   "law_quote": "Svaki solidarni dužnik obvezan je podmiriti cjelokupni porezni dug. Porezno tijelo odlučuje od kojeg će solidarnog dužnika naplatiti porezni dug i u kojoj visini.",
+   "explanation": "OPZ čl. 23(2) gives the tax authority free choice of which solidary debtor to collect from; the Zakon (čl. 3, 48(5), 49(5)) refers to OPZ for collection. The Pravilnik imposes a mandatory sequence (first the responsible entity, others only after three fruitless months), re-labels the other debtors 'jamac' (a surety, subsidiary liability that the Zakon does not create) and adds a selection criterion (čl. 3 st. 5: income of the previous year) that neither the Zakon nor OPZ contains. This is a rule on enforcement order that the Pravilnik's authorisations (calculation and collection procedure of QDMTT, content and payment of returns) do not reach, and it covers IIR/UTPR debts, for which art. 48(7) authorises only 'način plaćanja'. The effect favours the debtors, which reduces severity.",
+   "defence": "Art. 13(9) authorises 'postupak obračuna i naplate' of QDMTT; the rule limits the authority's discretion in the taxpayer's favour, and the last sentence of st. 4 still says 'Porezna uprava odlučuje'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G458-02",
+  "bylaw": "2026/53/665",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/53/665",
+   "title": "Pravilnik o minimalnom globalnom porezu na dobit",
+   "id": "2026/53/665#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 4 i 7 (i čl. 7 st. 4)",
+   "bylaw_quote": "odgovorni subjekt je dužan podnijeti ispravak prijave iz ovoga članka i članka 7. ovoga Pravilnika, te osigurati i ispravak prijave s informacijama",
+   "law_provision": "Opći porezni zakon, čl. 76. st. 1. i 3.; Zakon o minimalnom globalnom porezu na dobit, čl. 27. st. 1., čl. 31. st. 1., čl. 48. st. 3., čl. 49. st. 3.",
+   "law_quote": "Porezni obveznik može izvršiti ispravak prijave ako uoči da je porezna prijava koju je podnio ili koja je podnesena za njega netočna ili nepotpuna",
+   "explanation": "Zakon čl. 48(3) and 49(3) say that correction of the return follows OPZ 'uzimajući u obzir' the recalculation rule of čl. 31. Under OPZ čl. 76(1) a correction is a right ('može'); a duty exists only after a tax audit or court decision (čl. 76(7)-(8)). Under čl. 27(1) and 31(1) of the Zakon a later change of covered taxes is booked in the year it occurs, and a prior-year recalculation produces 'daljnji dopunski porez' of the current year, not an amended return for the old year. The Pravilnik instead makes an amended return mandatory whenever the tax on profit or other covered taxes change 'za isto fiskalno razdoblje' (st. 7) and whenever data in the information return change (st. 4; čl. 7 st. 4). A mandatory duty exposes the entity to the fine of čl. 52 (filing 'na propisani način') and is not found in the Zakon. Searched the Zakon for 'ispravak' and OPZ amendments (2018, 2019, 2024, 2025): čl. 76 unchanged.",
+   "defence": "Art. 48(3)/49(3) refer to correction and the Directive/OECD model require recalculation; the Pravilnik may specify how correction is made; 'dužan' could be read as 'when he corrects, he must correct all linked returns together'.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G458-03",
+  "bylaw": "2026/53/665",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/53/665",
+   "title": "Pravilnik o minimalnom globalnom porezu na dobit",
+   "id": "2026/53/665#4",
+   "category": "web_only",
+   "bylaw_provision": "čl. 9 st. 1-2 (i čl. 8)",
+   "bylaw_quote": "Odgovorni subjekt dužan je navedena pravila primijeniti za izračune koji se odnose na druge države i jurisdikcije.",
+   "law_provision": "Zakon o minimalnom globalnom porezu na dobit, čl. 50. st. 2. i 3. (2023/155/2362)",
+   "law_quote": "Prilikom utvrđivanja iznosa dopunske porezne obveze uzet će se u obzir usvojeni odgovarajući modeli i pravila OECD-a koji se odnose na primjenu pravila iz članka 5. ovoga Zakona u mjeri u kojoj je to u skladu s odredbama ovoga Zakona.",
+   "explanation": "Art. 50(2) of the Zakon says that 'usvojeni' OECD models and rules are to be 'taken into account' to the extent consistent with the Zakon, and st. 3 authorises a Pravilnik on their 'jedinstvena primjena'. Čl. 9 makes binding on the taxpayer ('dužan ... primijeniti') every 'administrativni vodič, komentar, odgovor na pitanja, mišljenje i druga relevantna pravila' that the OECD publishes on its website, i.e. open-ended, future, untranslated, unpublished-in-NN material that is not 'usvojeno' in any national procedure, and extends the duty to calculations 'koji se odnose na druge države'. Čl. 8 likewise says the data 'moraju biti utvrđeni u skladu s' the OECD Model Rules. Ustav čl. 90 requires that binding rules be published in NN; a dynamic reference to a website of an international body turns 'take into account' into a binding duty with fine exposure (čl. 52).",
+   "defence": "St. 1 only says what is used 'za tumačenje'; čl. 8 has the reservation 'u mjeri u kojoj isto nije suprotno s odredbama Zakona'; Directive 2022/2523 art. 3(2) lets Member States use OECD commentary as a source of interpretation.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G458-05",
+  "bylaw": "2020/50/1023",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1023",
+   "title": "Pravilnik o upisu u razred revidenata",
+   "id": "2020/50/1023#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 2 podst. 3-4, st. 3 i 4",
+   "bylaw_quote": "dokaz o stručnom ili znanstvenom radu u području statički složenih konstrukcija za koje se traži ovlaštenje",
+   "law_provision": "Zakon o komori arhitekata i komorama inženjera u graditeljstvu i prostornom uređenju, čl. 27.a st. 1. i 4. (dodan 2019/110/2216 čl. 14)",
+   "law_quote": "ima pravo na upis u razred revidenata ako ima najmanje deset godina radnog iskustva u projektiranju statički složenih konstrukcija u području kontrole projekata",
+   "explanation": "Čl. 27.a(1) fixes the substantive condition for entry into the razred revidenata: an authorised civil engineer with at least ten years of experience in designing statically complex structures. The delegation in st. 4 covers only 'dokumentaciju koja se predaje uz zahtjev' and the composition and work of the commission, and st. 1 speaks of 'podaci povezani s radnim iskustvom'. The Pravilnik adds new conditions for the right to practise: proof of at least one design or construction supervision in the field and a doctoral/master thesis, several scientific or professional articles or a book (čl. 3 st. 2-4), which are not evidence of work experience but independent qualifications. Conditions for exercising a regulated profession must be set by law (Ustav čl. 16, 54-55); the Zakon itself says the right to entry exists 'ako ima' ten years' experience. Searched whole Zakon (čl. 27, 27.a, 41-44) and 2018/2019 amendments for any other criterion.",
+   "defence": "Čl. 27.a(4) allows the minister to prescribe 'dokumentaciju' and the commission 'za stručnu provjeru ispunjavanja uvjeta'; publications can be seen as proof of competent design experience, and the previous Pravilnik (NN 32/14) had the same criteria.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G458-06",
+  "bylaw": "2020/50/1023",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1023",
+   "title": "Pravilnik o upisu u razred revidenata",
+   "id": "2020/50/1023#2",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 3 st. 5-6 (i čl. 3 st. 5 upućivanje na TP)",
+   "bylaw_quote": "dokaze o projektiranju najmanje deset statički složenih konstrukcija za koje se traži ovlaštenje, dan kronološkim redom, za koje je dobiveno pozitivno izvješće o kontroli projekata iz četiri različita tehnička područja navedena u članku 2. stavku 2. točkama TP 1., 2. i 3.",
+   "law_provision": "Zakon o komori arhitekata i komorama inženjera u graditeljstvu i prostornom uređenju, čl. 27.a st. 1. i 4. (dodan 2019/110/2216 čl. 14)",
+   "law_quote": "ima pravo na upis u razred revidenata ako ima najmanje deset godina radnog iskustva u projektiranju statički složenih konstrukcija u području kontrole projekata",
+   "explanation": "Besides being an extra condition not found in čl. 27.a (ten years of experience only), čl. 3 st. 5 is internally contradictory: it requires structures 'iz četiri različita tehnička područja' but names only TP 1, TP 2 and TP 3 (three areas; TP 4 is geotechnical and has its own st. 6). A candidate cannot satisfy a requirement of four different areas out of three, and the applicant for MK or DK is required to document structures 'za koje se traži ovlaštenje' and at the same time from all of TP 1-3. St. 6 additionally demands that four of ten geotechnical structures fall in specific sub-items 10 and 11 of TP 4. The text is therefore both beyond the delegation and unclear as to what must be proven.",
+   "defence": "'Dokumentacija' includes proof of the ten years' experience in design, and a count of ten structures is a way to prove it; the 'four' is an evident slip for 'tri'.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G458-07",
+  "bylaw": "2020/50/1023",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1023",
+   "title": "Pravilnik o upisu u razred revidenata",
+   "id": "2020/50/1023#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 5 st. 1",
+   "bylaw_quote": "Prije dobivanja ovlaštenja podnositelj zahtjeva potpisuje Izjavu da će savjesno i nepristrano obavljati kontrolu projekata i da će podatke iz projekata, koji su mu povjereni na kontrolu, čuvati kao službenu tajnu.",
+   "law_provision": "Zakon o komori arhitekata i komorama inženjera u graditeljstvu i prostornom uređenju, čl. 27.a st. 1. i 4. (dodan 2019/110/2216 čl. 14)",
+   "law_quote": "Rješenje o upisu u razred revidenata donosi Hrvatska komora inženjera građevinarstva.",
+   "explanation": "Čl. 27.a(1)-(2) makes entry a matter of right once the condition of ten years' experience is met and the Komora decides by rješenje. The Pravilnik makes the signing of a declaration (including an undertaking to treat project data as 'službena tajna') a precondition for 'dobivanje ovlaštenja'. A further formal condition and a secrecy duty are not provided for in the Zakon, and project data of private clients are not 'službena tajna' within the meaning of the law on secrecy of data. The Komora may refuse a right-holder who declines to sign.",
+   "defence": "A declaration of impartiality is a mere formality of the 'dokumentacija'; duties of confidentiality follow from professional rules anyway.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G458-08",
+  "bylaw": "2020/50/1023",
+  "kind": "single",
+  "a": {
+   "bylaw": "2020/50/1023",
+   "title": "Pravilnik o upisu u razred revidenata",
+   "id": "2020/50/1023#4",
+   "category": "missing_content",
+   "bylaw_provision": "čl. 4 st. 1-3",
+   "bylaw_quote": "Povjerenstvo ima četiri člana koji su revidenti za različita stručna područja iz članka 2. stavka 1. ovoga Pravilnika.",
+   "law_provision": "Zakon o komori arhitekata i komorama inženjera u graditeljstvu i prostornom uređenju, čl. 27.a st. 1. i 4. (dodan 2019/110/2216 čl. 14)",
+   "law_quote": "te sastav i način rada povjerenstva koje je zaduženo za stručnu provjeru ispunjavanja uvjeta za upis u razred revidenata",
+   "explanation": "The Zakon requires the Pravilnik to regulate the composition and the manner of work ('način rada') of the commission that checks whether the conditions for entry are met. The Pravilnik (čl. 1 announces 'sastav i način rada') only regulates the composition and the mandate of members (čl. 4); it says nothing on convening, quorum, voting, deadlines, recording, who appoints the members, or how the commission's opinion binds the Komora. It also confines the commission's task to classifying structures into technical areas, while the Zakon speaks of checking fulfilment of the conditions for entry.",
+   "defence": "The Komora's Statut and general acts may fill in the working rules, and the Pravilnik's čl. 4 sets out the substantial elements.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
