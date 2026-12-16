@@ -4,6 +4,11 @@ One listing request per gazette issue (search.aspx with godina/broj, rpp=200)
 returns every act in the issue with its title. Output: data/nn_index.jsonl
 with {"eli": "YYYY/issue/act", "title": ...}.
 
+Issues from 2015 on come from the NN API (nn.editions: live for the current year);
+before 2015 the issue numbers are probed until 6 empty listings in a row. An
+empty listing is not cached (the issue may not be indexed yet), so a live run
+asks for it again; with NN_OFFLINE=1 an uncached listing counts as empty.
+
 Usage: python -I -X utf8 ingest/index.py 2008 2026
 """
 from __future__ import annotations
@@ -25,7 +30,12 @@ LINK = re.compile(r'<a[^>]+href="[^"]*clanci/sluzbeni/(\d{4})_(\d+)_(\d+)_(\d+)\
 def issue_listing(year: int, issue: int) -> list[dict]:
     q = {"sortiraj": "4", "kategorija": "1", "godina": str(year), "broj": str(issue),
          "rpp": "200", "qtype": "1", "pretraga": "da"}
-    h = nn.get(nn.BASE + "/search.aspx?" + up.urlencode(q)).decode("utf-8", "replace")
+
+    def has_acts(body: bytes) -> bool:   # an empty listing is not cached
+        return any(int(y) == year and int(i) == issue
+                   for y, _m, i, _a, _l in LINK.findall(body.decode("utf-8", "replace")))
+
+    h = nn.get(nn.BASE + "/search.aspx?" + up.urlencode(q), ok=has_acts).decode("utf-8", "replace")
     seen, out = set(), []
     for y, _month, iss, act, label in LINK.findall(h):
         if int(y) != year or int(iss) != issue:
@@ -44,6 +54,10 @@ def issues_for(year: int) -> list[int]:
     if year >= 2015:
         try:
             return sorted(int(x) for x in nn.editions(year))
+        except Exception:
+            pass
+        try:
+            return list(range(1, nn.last_issue(year) + 1))
         except Exception:
             pass
     return list(range(1, MAX_ISSUE + 1))
@@ -65,7 +79,10 @@ def main(y0: int, y1: int) -> None:
             for issue in issues_for(year):
                 if (year, issue) in done_issues:
                     continue
-                rows = issue_listing(year, issue)
+                try:
+                    rows = issue_listing(year, issue)
+                except FileNotFoundError:   # NN_OFFLINE=1 and not cached (empty listings are not cached)
+                    rows = []
                 if not rows:
                     empty_run += 1
                     if year < 2015 and empty_run >= 6:

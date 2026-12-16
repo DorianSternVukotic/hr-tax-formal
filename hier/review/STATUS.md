@@ -1044,3 +1044,27 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Not checked: EU texts (Regulations 650/2012, 1286/2014, 1303/2013, 2019/1157, 552/2004 and 2018/1139, GDPR,
   TFEU), the corrections 2021/4/88, 2017/18/433, 2021/49/1017 and 2023/9/201, image-only forms, and whether the
   EU-affairs minister consented to 2024/116/1920 (G500-07).
+
+## infra-nn-fetcher (2026-12-16; dorian/claude-code)
+
+- `ingest/nn.py`: `editions(year)` is now fetched live for the current year and never cached. A past year is cached as `*.final.json`, which is written only after that year ends. Online, the old `*.json` lists are no longer trusted, because some were written while their year was still running: the cached 2026 list stopped at NN 139 and NN was at 146. Offline, they are still read. `last_issue(year)` (`/ajax/getEditionMaxNumber.aspx`) is a fallback for `index.py`; it has not been tested live.
+- Empty responses are no longer cached. `get()` and `post_json()` take an `ok` check and do not cache a response that fails it. This covers an act page without text (`has_text`: at least 20 letters in `sl-content`; 5 of the 32,402 cached pages fail, all "Greška u prikazu"), an issue listing with no acts from that issue, and an empty `acts()` list. JSON-LD 404 markers are now kept only for acts before 2015. Online, a cached empty response is fetched again.
+- `NN_OFFLINE=1` reads the cache exactly as before. The 0.4 s spacing is unchanged. New `nn.RETRIES` setting (default 3, so behaviour is unchanged) lets a fetch script stop at the first refusal. `index.py` treats an uncached listing as empty when offline.
+- Tests (offline, with a fake server): 40 of 40 checks pass. `index.main(1990, 2026)` with `NN_OFFLINE=1` on a copy of the index took 0.7 s and changed nothing. `NN_OFFLINE=1 ingest/index.py 2024 2026` left `data/nn_index.jsonl` byte-identical. The live `index.py 2026` run in fetch-nn-kazalo added NN 143-146 (47 acts) and did not write the 2026 list to the cache.
+- Not done: `last_issue()` has never been called live; the parser assumes the response's first integer is the issue number. The 5 cached "Greška u prikazu" pages are still in the cache; the next live run fetches them again.
+
+## fetch-nn-kazalo (2026-12-16; dorian/claude-code)
+
+- Kazalo fetched for 30 of 37 years into `data/raw/kazalo/kazalo_<Y>.tsv` (18 MB) with `ingest/kazalo.py fetch`. NN answers HTTP 404 "Nije pronađeno" for 1999, 2008, 2013 and 2023-2026; one retry of 2025 also got 404. No refusals and no rate limits. All requests came from one process, at least 0.4 s apart: 38 Kazalo requests and about 39 for acts and the index (about 77 in all).
+- `data/nn_kazalo.jsonl`: 79,238 ELIs with official type (`vrsta`), issuer (`donositelj`), status (cjeloviti akt / izmjene / dopune / izmjene i dopune / ukidanje / ispravak), title and issue. It is rebuilt offline with `kazalo.py build`. It is not yet used by `bylaw_catalog.py` and is not yet in the `make_data_bundle.py` list (`data/raw/kazalo/` is in the bundle).
+- Difference list for the 30 years (Kazalo 79,238 against our index 79,228; full list in `data/kazalo_diff.json`). Only in the Kazalo (11):
+  - 1993/118/1771/1: NN 404
+  - 2000/13/156a, 2000/40/902a, 902b, 903a, 903b: lettered act numbers
+  - 2004/54/1223, 2004/164/2882, 2005/96/1888
+  - 2016/85/2080
+  - 2020/25/604: NN 404
+
+  Only in our index (1): 2016/85/1863. NN gives 404 for it; the Kazalo lists the same pravilnik as 2016/85/2080, so 1863 looks like a bad ELI in the search listing.
+- Fetched 9 of the 11 Kazalo-only acts into the cache. 4 were added to `nn_index.jsonl` (2004/54/1223, 2004/164/2882, 2005/96/1888, 2016/85/2080). The 5 lettered ELIs are cached but not indexed, because readers of the index expect a numeric act number. The 2 that return 404 were not cached. Log: `data/kazalo_fill.json`.
+- No Kazalo exists for 2026, so the index was refreshed live with `ingest/index.py 2026 2026`. This added NN 143-146, 47 acts (the index went from 98,409 + 4 to 98,460 rows). 11 of the 12 new laws, bylaws and USRH decisions were fetched (HTML, plus JSON-LD for laws and bylaws). 2026/146/1838 (Pravilnik o elektroničkoj komunikaciji u prekršajnom postupku) gives HTML 404, probably because it is not out yet.
+- Not done: no cross-check for the 7 years without a Kazalo. 2016/85/1863 is left in the index. The per-ELI file is not used in the catalogue, which is a separate task.

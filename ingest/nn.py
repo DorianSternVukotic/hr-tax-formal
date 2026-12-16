@@ -1,10 +1,18 @@
 """Narodne novine (Croatian Official Gazette) client.
 
-Standard library only. Caches every response under data/raw/ and stays under
-the documented limit of 3 requests per second.
+Standard library only. Caches responses under data/raw/ and stays under the
+documented limit of 3 requests per second.
+
+Not cached, so that a later live run fetches them again:
+- an empty response: an issue listing with no acts, or an act page without
+  text (NN publishes the PDF before the HTML);
+- the current year's list of issues (it grows with every issue).
+With NN_OFFLINE=1 every call reads the cache as before (whatever is there, empty
+or stale) and raises FileNotFoundError for anything not cached.
 """
 from __future__ import annotations
 
+import datetime
 import hashlib
 import os
 import http.client
@@ -15,6 +23,7 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+from typing import Callable
 
 BASE = "https://narodne-novine.nn.hr"
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +43,7 @@ def _cache_path(key: str, suffix: str) -> Path:
 
 
 OFFLINE = os.environ.get("NN_OFFLINE") == "1"  # analysis runs: never touch the network
+RETRIES = 3   # retries after a 429/5xx or network error; a fetch script may set 0 to stop at the first refusal
 
 
 def _request(url: str, data: bytes | None = None, ctype: str | None = None) -> bytes:
@@ -43,7 +53,7 @@ def _request(url: str, data: bytes | None = None, ctype: str | None = None) -> b
     req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
     if ctype:
         req.add_header("Content-Type", ctype)
-    for attempt in range(4):
+    for attempt in range(RETRIES + 1):
         with _lock:   # reserve the next start slot: request starts are >= _MIN_INTERVAL apart across threads
             now = time.monotonic()
             slot = max(now, _last + _MIN_INTERVAL)
@@ -54,39 +64,82 @@ def _request(url: str, data: bytes | None = None, ctype: str | None = None) -> b
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504) and attempt < 3:
+            if e.code in (429, 500, 502, 503, 504) and attempt < RETRIES:
                 time.sleep(2 * (attempt + 1))
                 continue
             raise
         except (urllib.error.URLError, ConnectionError, TimeoutError, http.client.HTTPException):
-            if attempt < 3:
+            if attempt < RETRIES:
                 time.sleep(5 * (attempt + 1))
                 continue
             raise
     raise RuntimeError("unreachable")
 
 
-def get(url: str, suffix: str = ".html") -> bytes:
-    p = _cache_path(url, suffix)
-    if p.exists():
-        return p.read_bytes()
-    body = _request(url)
+def _write_cache(p: Path, body: bytes) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
     tmp = p.with_name(p.name + f".{threading.get_ident()}.part")
     tmp.write_bytes(body)
     os.replace(tmp, p)   # atomic: readers never see a half-written cache file
+
+
+Check = Callable[[bytes], bool]
+
+
+def get(url: str, suffix: str = ".html", ok: Check | None = None) -> bytes:
+    """Cached GET. `ok(body)` says whether a response is worth keeping: a body that
+    fails it is returned but not cached, and a cached body that fails it (written
+    before this check existed) is fetched again, unless NN_OFFLINE=1."""
+    p = _cache_path(url, suffix)
+    if p.exists():
+        body = p.read_bytes()
+        if OFFLINE or ok is None or ok(body):
+            return body
+    body = _request(url)
+    if ok is None or ok(body):
+        _write_cache(p, body)
     return body
 
 
-def post_json(path: str, payload: dict):
+def post_json(path: str, payload: dict, ok: Callable[[object], bool] | None = None):
+    """Cached POST of a JSON payload; `ok(parsed)` as in get()."""
     key = BASE + path + "?" + json.dumps(payload, sort_keys=True)
     p = _cache_path(key, ".json")
     if p.exists():
-        return json.loads(p.read_text(encoding="utf-8"))
+        out = json.loads(p.read_text(encoding="utf-8"))
+        if OFFLINE or ok is None or ok(out):
+            return out
     body = _request(BASE + path, json.dumps(payload).encode(), "application/json")
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_bytes(body)
-    return json.loads(body.decode("utf-8"))
+    out = json.loads(body.decode("utf-8"))
+    if ok is None or ok(out):
+        _write_cache(p, body)
+    return out
+
+
+def _nonempty_list(x) -> bool:
+    return isinstance(x, list) and len(x) > 0
+
+
+_SCRIPT_STYLE = re.compile(r"<(script|style)\b.*?</\1>|<!--.*?-->", re.S | re.I)
+_TAG = re.compile(r"<[^>]+>|&[a-z#0-9]+;", re.I)
+
+
+def has_text(body: bytes) -> bool:
+    """True if an act page carries the act's text (at least 20 letters in the
+    sl-content block). Pages without it, e.g. while only the PDF is out, have no
+    sl-content block (NN shows 'Greška u prikazu.': 5 of 32,402 cached pages in
+    Dec 2026) or an empty one."""
+    t = body.decode("utf-8", "replace")
+    i = t.find('class="sl-content"')
+    if i < 0:
+        return False
+    seg = t[i:]
+    for end_mark in ("Dio NN:", 'id="footer"'):   # metadata box, then footer, follow the text
+        j = seg.find(end_mark)
+        if j > 0:
+            seg = seg[:j]
+    seg = _TAG.sub(" ", _SCRIPT_STYLE.sub(" ", seg[seg.find(">") + 1:]))
+    return len(re.findall(r"\w", seg)) >= 20
 
 
 def norm_eli(uri: str) -> str:
@@ -105,7 +158,8 @@ def metadata(eid: str) -> dict:
     """Parsed ELI JSON-LD: title, dates, type and relation lists.
     Acts published before 2015 have no ELI metadata; fall back to the HTML."""
     neg = _cache_path(eli_url(eid) + "/json-ld", ".jsonld404")
-    if neg.exists():
+    old = int(eid.split("/", 1)[0]) < 2015
+    if neg.exists() and (OFFLINE or old):
         return metadata_from_html(eid)
     try:
         body = get(eli_url(eid) + "/json-ld", ".jsonld")
@@ -114,8 +168,9 @@ def metadata(eid: str) -> dict:
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise
-        neg.parent.mkdir(parents=True, exist_ok=True)
-        neg.write_bytes(b"")  # remember the 404: acts before 2015 have no ELI metadata
+        if old:   # remember the 404 only where it is final: acts before 2015 have no ELI metadata
+            neg.parent.mkdir(parents=True, exist_ok=True)
+            neg.write_bytes(b"")
         return metadata_from_html(eid)
     raw = json.loads(body.decode("utf-8"))
     nodes = raw if isinstance(raw, list) else raw.get("@graph", [raw])
@@ -183,15 +238,55 @@ _TITLES: dict | None = None
 
 
 def html(eid: str) -> str:
-    return get(eli_url(eid) + "/hrv/html", ".html").decode("utf-8")
+    """The act page. A page without the act's text yet is returned but not cached."""
+    return get(eli_url(eid) + "/hrv/html", ".html", ok=has_text).decode("utf-8")
+
+
+def _this_year() -> int:
+    return datetime.date.today().year
 
 
 def editions(year: int) -> list[int]:
-    return post_json("/api/editions", {"part": "SL", "year": year})
+    """Issue numbers of the official part (SL) for `year`, from the NN API (2015 on;
+    the list can have gaps).
+
+    The current year's list is always fetched live and never cached. A past year's
+    list is cached under its own name (.final.json), written only once the year is
+    over, so a list cached while its year was still running (the old .json file) is
+    not trusted online. NN_OFFLINE=1 reads the cache as before: the .final.json file,
+    else the old .json file (which may be stale), else FileNotFoundError."""
+    payload = {"part": "SL", "year": year}
+    key = BASE + "/api/editions?" + json.dumps(payload, sort_keys=True)
+    final, legacy = _cache_path(key, ".final.json"), _cache_path(key, ".json")
+    closed = year < _this_year()
+    if final.exists() and (closed or OFFLINE):
+        return json.loads(final.read_text(encoding="utf-8"))
+    if OFFLINE:
+        if legacy.exists():
+            return json.loads(legacy.read_text(encoding="utf-8"))
+        raise FileNotFoundError(f"NN_OFFLINE=1 and not cached: editions {year}")
+    body = _request(BASE + "/api/editions", json.dumps(payload).encode(), "application/json")
+    out = json.loads(body.decode("utf-8"))
+    if closed and _nonempty_list(out):
+        _write_cache(final, body)
+    return out
+
+
+def last_issue(year: int) -> int:
+    """Number of the last issue of the official part (category 1) in `year`, live from
+    /ajax/getEditionMaxNumber.aspx; never cached. Fallback when editions() fails."""
+    if OFFLINE:
+        raise FileNotFoundError(f"NN_OFFLINE=1: last_issue {year} is never cached")
+    body = _request(f"{BASE}/ajax/getEditionMaxNumber.aspx?category=1&year={int(year)}")
+    m = re.search(r"\d+", body.decode("utf-8", "replace"))
+    if not m:
+        raise ValueError(f"getEditionMaxNumber {year}: no number in {body[:80]!r}")
+    return int(m.group(0))
 
 
 def acts(year: int, number: int) -> list[str]:
-    return post_json("/api/acts", {"part": "SL", "year": year, "number": number})
+    """Act numbers in one issue (2015 on). An empty answer is not cached."""
+    return post_json("/api/acts", {"part": "SL", "year": year, "number": number}, ok=_nonempty_list)
 
 
 def find_in_issue(year: int, number: int, title_re: str) -> list[dict]:
