@@ -1,10 +1,10 @@
 id: infra-nn-fetcher
 title: ingest/nn.py: live issue lists and no caching of empty pages
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-16T13:00Z
+heartbeat: 2026-12-16T13:00Z
+expires: 2026-12-17T13:00Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ Two faults seen on 2026-12-11 with NN 143. (a) nn.editions(year) is cached and g
 
 ## Log
 - 2026-12-11T23:21Z dorian/claude-code: created
+- 2026-12-16T13:00Z dorian/claude-code: claimed
