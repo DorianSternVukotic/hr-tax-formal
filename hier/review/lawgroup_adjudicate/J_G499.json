@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G499-00",
+  "bylaw": "2014/146/2735",
+  "kind": "single",
+  "a": {
+   "bylaw": "2014/146/2735",
+   "title": "Pravilnik o načinu dostave obavijesti za upis u evidenciju reprezentativnih sindikata",
+   "id": "2014/146/2735#1",
+   "category": "procedure",
+   "bylaw_provision": "čl. 4. st. 5",
+   "bylaw_quote": "neće biti izvršen upis u evidenciju reprezentativnih sindikata",
+   "law_provision": "Zakon o reprezentativnosti udruga poslodavaca i sindikata, čl. 27. st. 3-4 (NN 2014/93/1875)",
+   "law_quote": "Ministar pravilnikom propisuje obveznike, postupak, sadržaj i rokove dostave obavijesti iz stavka 2. ovoga članka.",
+   "explanation": "Art. 27(4) authorises only obligors, procedure, content and deadlines for delivering the notice. The bylaw adds a consequence (refusal of entry if the union does not supplement within 8 days) and, in st. 7, a ministry duty to decide on 'odbijanje upisa' within 8 days, with no stated form of decision or remedy. Art. 27(3) says the ministry enters on the basis of the notice and decisions of the Povjerenstvo, with no refusal ground. Note the entry is declaratory for st. 1 and 2 (representativeness is not determined), so refusing it for formal gaps is an unlegislated sanction. I searched the whole law for 'evidencij' and 'upis'; no other basis found.",
+   "defence": "Content and procedure of delivery naturally includes completion of defective notices; the consequence only reflects that a defective notice cannot be entered.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G499-02",
+  "bylaw": "2015/99/1928",
+  "kind": "single",
+  "a": {
+   "bylaw": "2015/99/1928",
+   "title": "Pravilnik o visini nagrade i naknadi troškova javnog bilježnika kao povjerenika suda u postupku za izdavanje, ispravak, izmjenu, opoziv ili privremenu obustavu Europske potvrde o nasljeđivanju",
+   "id": "2015/99/1928#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 4",
+   "bylaw_quote": "Javni bilježnik neposredno od podnositelja zahtjeva, nakon izvršene službene radnje, naplaćuje pripadajuću mu nagradu i naknadu troškova.",
+   "law_provision": "Zakon o provedbi Uredbe (EU) br. 650/2012, čl. 12 (NN 2014/152/2856)",
+   "law_quote": "pravilnikom će propisati visinu nagrade i naknade troškova javnog bilježnika kao povjerenika suda",
+   "explanation": "Art. 12 authorises only the amount of the reward and costs. The bylaw (art. 1 also announces 'način obračuna i naplate') decides who pays and when: the applicant, directly, after the act. The law says nothing on who bears the costs; I searched art. 6-12 and 13 of the law and found no payer rule (rules of Zakon o nasljeđivanju apply by art. 11(2)-(3), which I could not check against here). Further, in proceedings for izmjena/opoziv/ispravak started by the court or notary ex officio (art. 9(1)) there is no applicant, so the rule leaves the payer undetermined. This imposes a payment duty on private persons.",
+   "defence": "Payment mechanics follow naturally from setting the fee; art. 11(3) points to the rules on notaries as court commissioners, which probably already provide for direct charging.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]

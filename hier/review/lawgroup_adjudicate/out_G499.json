@@ -1,0 +1,30 @@
+[
+ {
+  "key": "G499-00",
+  "bylaw": "2014/146/2735",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "procedure",
+  "bylaw_provision": "čl. 4 st. 5 (with st. 6-7)",
+  "bylaw_quote": "pozvat će sindikat koji je dostavio obavijest na dopunu, ispravak, odnosno dostavu nove obavijesti, uz upozorenje da u slučaju ne udovoljavanja tom pozivu, neće biti izvršen upis u evidenciju reprezentativnih sindikata.",
+  "law_provision": "Zakon o općem upravnom postupku čl. 73 st. 2 (2009/47/1065), applicable via čl. 3 st. 2; authorisation: Zakon o reprezentativnosti udruga poslodavaca i sindikata čl. 27 st. 4 (2014/93/1875)",
+  "law_quote": "Ako se nedostaci ne otklone u određenom roku, a po podnesku se ne može postupiti, službena osoba rješenjem će odbaciti podnesak.",
+  "reason": "Law čl. 27 st. 4 authorises the minister to set the 'postupak, sadržaj i rokove dostave' of the notice, and čl. 27 st. 3 makes the notice the basis of entry. The law itself fines a notice not delivered 'u sadržaju propisanom pravilnikom' (čl. 30 st. 1 t. 3), so dealing with a notice that lacks that content is part of the delivery procedure, and the 8-day period is a delivery deadline. The challenged consequence also restates general administrative law: ZUP čl. 71 st. 1 counts 'obavijesti' among submissions, čl. 73 st. 1 requires a call to remedy with a deadline and a warning of the legal consequences, and čl. 73 st. 2 has an uncorrected submission dismissed by rješenje. ZUP governs the ministry's registry procedure (čl. 3 st. 2), so the form of the refusal and the remedy follow from ZUP, which the bylaw's word 'izvijestiti' does not displace; non-entry also leaves untouched the representativeness that exists by law under čl. 7 st. 1-2 ('reprezentativnost tih sindikata ne utvrđuje'). The bylaw is still in force: no repeal was found in the cache to NN 142/2026, and the law was amended only by 2015/26/542 (čl. 13).",
+  "one_line": "Refusing to register a union whose incomplete notice is not corrected within 8 days only applies the general administrative rule on defective submissions, inside the procedure the law lets the minister set."
+ },
+ {
+  "key": "G499-02",
+  "bylaw": "2015/99/1928",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "ultra_vires",
+  "bylaw_provision": "čl. 4",
+  "bylaw_quote": "Javni bilježnik neposredno od podnositelja zahtjeva, nakon izvršene službene radnje, naplaćuje pripadajuću mu nagradu i naknadu troškova.",
+  "law_provision": "Zakon o nasljeđivanju čl. 252 st. 2 (2003/48/604), applied by Zakon o provedbi Uredbe (EU) br. 650/2012 čl. 11 st. 3 (2014/152/2856); also ZN čl. 191 st. 1 via čl. 11 st. 2",
+  "law_quote": "Javni bilježnik smije za službene radnje koje je proveo u ostavinskom postupku kao povjerenik suda računati i naplaćivati samo nagradu po propisanoj tarifi.",
+  "reason": "Law čl. 12 sets only the amount, but neither the collector nor the debtor comes from the bylaw: law čl. 11 st. 3 applies the Zakon o nasljeđivanju provisions on notaries as court commissioners (ZN Glava treća, čl. 240-252), and ZN čl. 252 st. 2 has the notary 'računati i naplaćivati' the tariff reward and bars 'pogodbe sa strankama o plaćanju nagrade'. ZN čl. 191 st. 1 (applied by law čl. 11 st. 2) puts on each party the costs it incurred in or because of the proceedings, here on the applicant who started them, and payment right after the act matches ZJB čl. 164. The one contrary text, ZJB čl. 166 as of 1993 (the commissioner may not 'sam naplatiti od stranaka svoju nagradu'; the appointing court collects), was displaced for inheritance matters by the later special ZN čl. 252, and 2022/57/807 čl. 73 replaced it with a reference to 'posebnim propisima'. For ex officio amendment or revocation (law čl. 9 st. 1), čl. 4 names no payer: that imposes no duty and is at most a low gap resolved by ZN čl. 191. The bylaw is in force (2024/136/2253 only changed the amount in čl. 5, though its instruction targets '250,00 kn' while čl. 5 reads '250,00 kuna'), and Regulation (EU) 650/2012 was not checked because it is not cached.",
+  "one_line": "Letting the notary charge the applicant directly for a European Certificate of Succession follows from Inheritance Act rules that the law makes applicable, so it is not an unauthorised payment duty."
+ }
+]
