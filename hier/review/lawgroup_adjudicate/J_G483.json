@@ -1,0 +1,42 @@
+[
+ {
+  "key": "G483-00",
+  "bylaw": "2017/35/761",
+  "kind": "single",
+  "a": {
+   "bylaw": "2017/35/761",
+   "title": "Pravilnik o izdavanju, raspačavanju, povlačenju iz upotrebe i zamjeni državnih biljega",
+   "id": "2017/35/761#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 8 st. 2 (as in force today, unchanged by 2022/140/2126)",
+   "bylaw_quote": "isplaćuje se vrijednost državnih biljega u gotovom novcu nakon odbitka provizije koja pripada prodavaču na malo",
+   "law_provision": "Zakon o upravnim pristojbama, čl. 24 st. 3 (NN 115/16)",
+   "law_quote": "visinu provizije koja pripada prodavatelju državnih biljega pravilnikom propisuje ministar financija",
+   "explanation": "Čl. 24 st. 3 ZUP authorises the minister to fix only the commission that belongs to the seller (prodavatelj) of stamps, and to regulate the manner of issue, distribution, withdrawal and exchange. Čl. 8 of the Pravilnik lets any person who did not use stamps exchange them for cash only at FINA and only after deduction of the retailer's commission, so a holder (possibly a citizen who bought from a retailer, but also one who never dealt with a retailer) bears a monetary loss on money already paid as pristojba. The law gives a right to refund only of pristojba paid in excess or for an act not performed (čl. 11) and says nothing on a deduction on exchange; the deduction is a financial burden on the holder not set by law (Ustav čl. 16, 50, 51: duties and public charges by law). I searched the whole ZUP for zamjen/povrat/provizij: only čl. 11 and čl. 24 st. 3.",
+   "defence": "Čl. 24 st. 3 expressly lets the pravilnik regulate 'zamjenu' and the 'proviziju'; a deduction of the retailer commission on cash-back is a natural way to regulate exchange so that the commission already paid to the seller is not lost to the state.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G483-03",
+  "bylaw": "2022/45/567",
+  "kind": "single",
+  "a": {
+   "bylaw": "2022/45/567",
+   "title": "Naputak o Jedinstvenom registru poduzetničke infrastrukture",
+   "id": "2022/45/567#1",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 12 st. 1 i 3",
+   "bylaw_quote": "Za vrijeme trajanja statusa mirovanja smatra se da subjekt poduzetničke infrastrukture nije prijavljen u Registar, a opći podaci o istome nisu javno vidljivi.",
+   "law_provision": "Zakon o unapređenju poduzetničke infrastrukture, čl. 12 st. 5-6 i čl. 13 st. 1",
+   "law_quote": "Prijavom u Jedinstveni registar poduzetničke infrastrukture i ispunjenjem uvjeta propisanih u članku 12. ovoga Zakona subjekti poduzetničke infrastrukture u Republici Hrvatskoj stječu pravo na prijavu za korištenje potpora",
+   "explanation": "Čl. 13 i 18 ZPI tie eligibility for the ministry's support schemes to registration. Čl. 12 st. 6 lets the Naputak regulate 'ovlasti i obveze korisnika', 'način obrade i verifikacije podataka' and 'rokove upisa i ažuriranja', but the law contains no sanction or suspension of a registered entity. The Naputak invents a 'status mirovanja' that the Ministry may impose (no rješenje, no stated procedure, no remedy) for missing a requested explanation/confirmation/document 'u određenom roku' or for not updating data for 5 years, and its effect is that the entity is deemed not registered, i.e. loses the right to apply for support (čl. 13 st. 1, čl. 18 st. 1 ZPI) and public visibility. This is a loss of a right and a sanction without basis in law (Ustav čl. 16, 18-19). I searched all of ZPI (čl. 1-30) for sanction, brisanje, mirovanje, prestanak: none; and ZPI čl. 12 st. 2 sets the annual deadline (end of April), not a 5-year one.",
+   "defence": "Čl. 12 st. 6 delegates 'ovlasti i obveze korisnika', 'način obrade i verifikacije' and 'rokove ažuriranja' broadly, and čl. 12 st. 1 demands 'točne i potpune podatke'; a suspension of an entry that is unverified is a technical consequence of verification, and čl. 10 st. 1 speaks only of 'upisanih i verificiranih' subjects.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ }
+]
