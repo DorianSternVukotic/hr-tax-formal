@@ -1,0 +1,202 @@
+[
+ {
+  "key": "G477-00",
+  "bylaw": "2004/72/1474",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/72/1474",
+   "title": "Pravilnik o zaštiti topografija poluvodičkih proizvoda",
+   "id": "2004/72/1474#1",
+   "category": "internal",
+   "bylaw_provision": "čl. 6",
+   "bylaw_quote": "Na vođenje registra topografija na odgovarajući način primjenjuju se odredbe Pravilnika o patentima.",
+   "law_provision": "Zakon o zaštiti topografija poluvodičkih proizvoda, čl. 25 (NN 173/03) and čl. 11 st. 4 deleted by NN 76/07 (2007/76/2412 čl. 3)",
+   "law_quote": "Pravilnik kojim se uređuju pitanja iz članka 7. stavka 5. i članka 11. stavka 4. ovoga Zakona donijet će ministar nadležan za rad Zavoda",
+   "explanation": "Čl. 6 sends the register to the 'Pravilnik o patentima' (NN 146/99, 32/02). That pravilnik was repealed by čl. 45 of the Pravilnik o patentu, published in the SAME NN issue 72/2004 (2004/72/1470: 'prestaje važiti Pravilnik o patentima'), so the reference was dead from the day of publication and today the successor (Pravilnik o patentu 2020/55/1106) is not named. In addition the only law basis for register rules, čl. 11 st. 4 (cited by čl. 25 for this pravilnik), was deleted by 2007/76/2412 čl. 3 ('U članku 11. stavak 4. briše se.'), while čl. 25 still points to it. Register content is set directly by čl. 11 of the Zakon; a bylaw rule on how the register is kept now has no delegation. Searched the whole Zakon (čl. 1-27) for other delegations: only čl. 7 st. 5 (form and filing of the application) remains.",
+   "defence": "Čl. 23 of the Zakon applies the patent-law provisions mutatis mutandis and a dynamic 'odgovarajuće' reference can be read as pointing to whatever patent pravilnik is current; the register content itself is fixed by the Zakon so no right is affected.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-01",
+  "bylaw": "2004/72/1474",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/72/1474",
+   "title": "Pravilnik o zaštiti topografija poluvodičkih proizvoda",
+   "id": "2004/72/1474#2",
+   "category": "procedure",
+   "bylaw_provision": "čl. 5.a st. 1-4 (added by Pravilnik NN 117/2007, 2007/117/3423)",
+   "bylaw_quote": "Žalba se u dva istovjetna primjerka predaje neposredno ili šalje poštom Zavodu, koji ju posredstvom Tajništva iz članka 91. stavka 5. Zakona o patentu",
+   "law_provision": "Zakon o izmjenama Zakona o patentu, čl. 5 (NN 46/18, 2018/46/862); Zakon o patentu NN 16/20 čl. 18 st. 2; Zakon o zaštiti topografija čl. 7 st. 5 / čl. 25",
+   "law_quote": "Naziv glave XI.: »Žalba«, podnaslovi i naslovi iznad članaka te članci 88. do 94. brišu se.",
+   "explanation": "The amended pravilnik (2007/117/3423) regulates the appeal procedure (content, two copies, fee proof, forwarding through the Tajništvo of the Žalbeno vijeće under 'članka 91. stavka 5. Zakona o patentu'). (a) The patent-law articles it relies on were deleted: the 2018 patent amendment removed čl. 88-94 (the Žalba chapter, including the Žalbeno vijeće secretariat) and the current Zakon o patentu 2020/16/328 čl. 18 st. 2 says 'Protiv rješenja Zavoda žalba nije dopuštena, ali se može pokrenuti upravni spor pred Upravnim sudom u Zagrebu.' Čl. 23 of the topografije Zakon applies patent-law rules on žalba, žalbena vijeća and upravni spor mutatis mutandis, so the topografije appeal body is probably gone as well. The companion act 'Zaklon o izmjenama Zakona o zaštiti topografija' (NN 46/18, 2018/46/866) is NOT in the local cache, so I could not read what it did to čl. 6 st. 2; this is the point that would settle it. (b) Independently, the delegation (čl. 25 -> čl. 7 st. 5 and the deleted čl. 11 st. 4) covers form and filing of the prijava, not appeal content or fee proof, so čl. 5.a had only thin cover even in 2007. The pravilnik was never brought into line.",
+   "defence": "If 2018/46/866 left čl. 6 st. 2 (appeal to Žalbeno vijeće) intact, čl. 5.a is still operative and only its cross-reference to čl. 91 st. 5 of the old patent law is stale.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-02",
+  "bylaw": "2004/72/1474",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/72/1474",
+   "title": "Pravilnik o zaštiti topografija poluvodičkih proizvoda",
+   "id": "2004/72/1474#3",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 4 st. 1 and 3",
+   "bylaw_quote": "Dijelovi u prijavi tako označena materijala u pravilu ne mogu obuhvaćati materijal u cijelosti, već samo određeni broj crteža i fotografija",
+   "law_provision": "Zakon o zaštiti topografija poluvodičkih proizvoda, čl. 8 st. 1 (NN 173/03)",
+   "law_quote": "Podnositelj prijave topografije ima pravo pojedini od potrebnih materijala ili bilo koji njegov dio označiti kao poslovnu tajnu",
+   "explanation": "The Zakon gives the applicant the right to mark 'pojedini od potrebnih materijala ili bilo koji njegov dio' as a trade secret. Čl. 4 st. 1 turns that into a rule that the secret parts may as a rule NOT cover the material as a whole but only 'određeni broj crteža i fotografija', and st. 3 caps the part that may be made unrecognisable at 90% of the area of each drawing or photograph. These are limits on a statutory right that the Zakon does not set; the delegation in čl. 7 st. 5 covers 'oblik prijave te način popunjavanja i podnošenja', not the scope of the čl. 8 right. Searched čl. 7, 8, 13 and 25 of the Zakon: nothing authorises narrowing. Effect: an applicant who wants to keep the whole identifying material secret cannot.",
+   "defence": "'U pravilu' leaves room for exceptions and a registry that must allow identification of the topography (čl. 13 st. 1 d) justifies not blanking the whole material; the 90% cap is a practical form rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-04",
+  "bylaw": "2004/72/1474",
+  "kind": "single",
+  "a": {
+   "bylaw": "2004/72/1474",
+   "title": "Pravilnik o zaštiti topografija poluvodičkih proizvoda",
+   "id": "2004/72/1474#5",
+   "category": "remedies",
+   "bylaw_provision": "čl. 2 st. 1",
+   "bylaw_quote": "Prijava topografije podnosi se u dva primjerka i to osobno ili poštom.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 71 st. 3 and čl. 75 st. 1 (NN 47/09)",
+   "law_quote": "Podnesci se javnopravnom tijelu mogu predati neposredno u pisanom obliku, poslati poštom, dostaviti u obliku elektroničke isprave izrađene sukladno zakonu ili usmeno izjaviti na zapisnik.",
+   "explanation": "The pravilnik (2004) allows only personal or postal filing in two copies. Since ZUP 2009 a party may also file an electronic document (čl. 71 st. 3; čl. 75 st. 1 'mogu komunicirati i u elektroničkom obliku') and the topografije Zakon deleted its own procedural reference to ZUP in 2011 but ZUP applies to the Zavod's administrative procedure anyway. The pravilnik was never brought into line, so the later general rule gives an option the bylaw still denies. Čl. 7 st. 2 c of the Zakon speaks of contact 'poštom' only for the contact data.",
+   "defence": "Čl. 7 st. 5 of the Zakon specifically delegates 'način podnošenja prijave' to the pravilnik, and a special delegation can prevail over the general ZUP channel list; the bylaw predates ZUP.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-05",
+  "bylaw": "2008/12/349",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/12/349",
+   "title": "Pravilnik o sadržaju evidencije državne potpore za obrazovanje i izobrazbu",
+   "id": "2008/12/349#1",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 4 (as amended by 2009/13/299) and čl. 2 točke 3 and 4",
+   "bylaw_quote": "uveća do 10 postotnih bodova sukladno članku 3. stavku 3. Zakona",
+   "law_provision": "Zakon o državnoj potpori za obrazovanje i izobrazbu, čl. 3 as rewritten by NN 14/2014 (2014/14/288 čl. 3)",
+   "law_quote": "Poduzetnik iz stavka 1. i 2. ovoga članka te članka 4. i 5. ovoga Zakona koji je po drugoj osnovi ostvario potporu za opće obrazovanje i izobrazbu radnika",
+   "explanation": "The pravilnik grants a regional supplement of up to 10 (Područje A / Jadranska i Središnja) or 5 percentage points to the tax-base reduction 'sukladno članku 3. stavku 3. Zakona'. In 2008 čl. 3 st. 3 was the regional-aid paragraph (2008/152/4152 čl. 1: 'Korisnik državne potpore, koji prema posebnim propisima ispunjava uvjete za dodjelu regionalne državne potpore'). NN 14/2014 replaced the whole of čl. 3 with a text in which st. 3 is a cumulation rule and st. 4 caps the total reduction at what st. 1, 2 and čl. 4 allow ('Ukupan iznos smanjenja osnovice ... niti s jedne osnove ne može biti veći od predviđenog stavcima 1. i 2. ovoga članka te članka 4.'). No regional supplement exists in the law today (searched čl. 1-12 of the consolidated text and the amending acts 2007/134/3843, 2008/152/4152, 2014/14/288). čl. 2 točke 3-4 and čl. 6 st. 4 therefore refer to a provision that now says something else and extend relief beyond the statutory ceiling. Our consolidation lists čl. 3 as 'failed' for 2008/152/4152 but the 2014 rewrite supersedes it, so the conclusion does not depend on that.",
+   "defence": "The pravilnik is still labelled as applying 'sukladno Zakonu'; a reader may say the regional supplement survives as an 'opravdani trošak' rule; beneficiaries of the relief are not harmed by a more generous reading.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-06",
+  "bylaw": "2008/12/349",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/12/349",
+   "title": "Pravilnik o sadržaju evidencije državne potpore za obrazovanje i izobrazbu",
+   "id": "2008/12/349#2",
+   "category": "contra_legem",
+   "bylaw_provision": "čl. 6 st. 6",
+   "bylaw_quote": "iz članka 4. Zakona uveća za 10 postotnih bodova sukladno članku 5. stavku 1. Zakona",
+   "law_provision": "Zakon o izmjenama i dopuni Zakona o državnoj potpori za obrazovanje i izobrazbu, čl. 4 (NN 14/2014): čl. 5 st. 1 Zakona",
+   "law_quote": "U članku 5. stavku 1. riječi: »i članka 4.« brišu se.",
+   "explanation": "Čl. 6 st. 6 lets the maritime-transport rate of čl. 4 (up to 100%) be increased by the 10 points for workers at a disadvantage. Since 2014 čl. 5 st. 1 of the Zakon applies the 10-point increase only to the reductions of 'članka 3. stavka 1. i 2.'; the words 'i članka 4.' were deleted, and čl. 3 st. 4 caps the total reduction under čl. 4 at the čl. 4 limit. The pravilnik thus allows a reduction above 100% of costs for maritime beneficiaries, which the law no longer permits.",
+   "defence": "The pravilnik only restates the percentage mechanics and čl. 6 st. 5 caps the maritime case 'najviše do 100%'; a reader can apply that cap to st. 6 too.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-07",
+  "bylaw": "2008/12/349",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/12/349",
+   "title": "Pravilnik o sadržaju evidencije državne potpore za obrazovanje i izobrazbu",
+   "id": "2008/12/349#3",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 7",
+   "bylaw_quote": "Poduzetnik može umanjiti poreznu osnovicu poreza na dobit i dohodak od samostalne djelatnosti sukladno članku 6. Zakona ako ima dozvolu (licencu) Hrvatske obrtničke komore za izvođenje praktičnog dijela naukovanja.",
+   "law_provision": "Zakon o državnoj potpori za obrazovanje i izobrazbu, čl. 6 st. 1 (NN 14/2014, 2014/14/288 čl. 5-6; čl. 2 st. 1 f)",
+   "law_quote": "Poduzetnik u čijim se pogonima ili radionicama izvodi praktična nastava i vježbe naukovanja za zanimanja u sustavu vezanih obrta može osnovicu za obračun poreza na dobit ili dohodak od samostalne djelatnosti umanjiti za iznos isplaćenih nagrada učenicima",
+   "explanation": "The Zakon gives the relief to every entrepreneur in whose workshop practical training/apprenticeship for tied crafts is carried out; it names no licence. Čl. 6 st. 7 makes the right conditional on a licence of the Hrvatska obrtnička komora, a condition on a tax relief (right) set by a ministerial pravilnik whose delegation (čl. 11 st. 1) is only 'sadržaj evidencija i dokumentaciju za izračun'. Searched the Zakon (all 13 articles) and its amending acts for licen*/dozvol*: no hit. Zakon o obrtu (not searched) may require such a licence for apprenticeship; čl. 2 st. 1 f defines naukovanje 'sukladno s propisom koji uređuje obrt'.",
+   "defence": "The Zakon's definition of naukovanje as lawful apprenticeship under the craft law imports the licence requirement of that law; the pravilnik only makes it explicit.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-08",
+  "bylaw": "2008/12/349",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/12/349",
+   "title": "Pravilnik o sadržaju evidencije državne potpore za obrazovanje i izobrazbu",
+   "id": "2008/12/349#4",
+   "category": "ultra_vires",
+   "bylaw_provision": "čl. 6 st. 10",
+   "bylaw_quote": "Ako je ostvaren gubitak, poduzetnik ne može koristiti državnu potporu iz članka 6. stavaka 2. i 3. Zakona.",
+   "law_provision": "Zakon o državnoj potpori za obrazovanje i izobrazbu, čl. 6 st. 3 (NN 14/2014)",
+   "law_quote": "Poduzetnik kod kojega su na praktičnoj nastavi i vježbama naukovanja jedan do tri učenika može poreznu osnovicu ili dohodak od samostalne djelatnosti iz stavka 1. ovoga članka umanjiti za 5%.",
+   "explanation": "Čl. 6 st. 10 makes the 5-15% relief for apprenticeship conditional on the entrepreneur having made a profit ('pod uvjetom da je poduzetnik ostvario dobit ... dohodak') and excludes it in a loss year. The Zakon sets no profit condition; it simply allows the base to be reduced. This is an extra condition that removes the relief (and the effect on a loss carried forward) without a statutory basis; čl. 11 st. 1 delegates only the content of evidence and documentation.",
+   "defence": "A reduction 'of the base' is arithmetically meaningless when the base is a loss, so the rule only states what follows from the percentage mechanics.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-10",
+  "bylaw": "2008/12/349",
+  "kind": "single",
+  "a": {
+   "bylaw": "2008/12/349",
+   "title": "Pravilnik o sadržaju evidencije državne potpore za obrazovanje i izobrazbu",
+   "id": "2008/12/349#6",
+   "category": "missing_content",
+   "bylaw_provision": "cijeli Pravilnik (nije mijenjan nakon 2009)",
+   "bylaw_quote": "Ovim Pravilnikom propisuje se sadržaj evidencije i dokumentacije za izračun državne potpore za obrazovanje i izobrazbu sukladno Zakonu",
+   "law_provision": "Zakon o izmjenama i dopuni Zakona o državnoj potpori za obrazovanje i izobrazbu, čl. 6 st. 1 (NN 14/2014)",
+   "law_quote": "propisat će pravilnikom ministar financija u roku od tri mjeseca od stupanja na snagu ovoga Zakona",
+   "explanation": "Čl. 6 st. 1 of the 2014 amending act ordered the finance minister to issue, within three months, a pravilnik on the content of evidence for the aid under čl. 2 st. 1 a, b and f, 'zatim pitanja kojima se utvrđuju područja primjene kategorija potpora, pragovi pojedinačne potpore, zbrajanje ove potpore s drugim potporama, učinci poticaja i transparentnost' and the conditions for de minimis aid under čl. 5. The only pravilnik in the cache is this 2008 one (amended once, 2009/13/299); no later amendment or new pravilnik appears in data/nn_index.jsonl by title. The 2008 text still speaks of a-d points of a 2007 law structure, regions A/B, and says nothing on thresholds, cumulation, incentive effect, transparency or de minimis conditions. Caveat: I could not confirm that nothing was issued under another title.",
+   "defence": "The matters may have been regulated by a differently titled act (Uredba/Pravilnik on de minimis or the Zakon o državnim potporama 2014/47/873) which I could not match.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ },
+ {
+  "key": "G477-13",
+  "bylaw": "2026/1/4",
+  "kind": "single",
+  "a": {
+   "bylaw": "2026/1/4",
+   "title": "Pravilnik o zaštiti oznaka zemljopisnog podrijetla za obrtničke i industrijske proizvode",
+   "id": "2026/1/4#1",
+   "category": "remedies",
+   "bylaw_provision": "čl. 8 st. 6; čl. 9 st. 1 and 3; čl. 10 st. 7; čl. 11 st. 3; čl. 12 st. 1",
+   "bylaw_quote": "Prigovor iz stavaka 2., 3. i 4. ovoga članka i njegovi prilozi podnose se Zavodu u pisanom obliku neposredno ili poštom, u dva istovjetna primjerka.",
+   "law_provision": "Zakon o općem upravnom postupku, čl. 71 st. 3 and čl. 75 st. 1 (NN 47/09, 110/21)",
+   "law_quote": "Podnesci se javnopravnom tijelu mogu predati neposredno u pisanom obliku, poslati poštom, dostaviti u obliku elektroničke isprave izrađene sukladno zakonu ili usmeno izjaviti na zapisnik.",
+   "explanation": "The pravilnik lets the registration request be filed electronically (čl. 3, čl. 15) but limits objections (čl. 8 st. 6), requests for extension and notices on consultation outcome (čl. 9), requests for amendment of specification (čl. 10 st. 7), requests for annulment (čl. 11 st. 3) and the personal declaration (čl. 12 st. 1) to direct or postal paper filing, the larger ones in two copies. These are 'podnesci' in an administrative procedure of the Zavod (čl. 5 st. 1 of the Zakon), and ZUP čl. 71 st. 3 and čl. 75 st. 1 give the party an electronic channel; the objection has a two-month statutory deadline (čl. 13 st. 1 Zakona), so a paper-only channel and two copies narrow the practical use of it. The Zakon delegates 'način podnošenja prigovora' (čl. 13 st. 4, čl. 15 st. 4, čl. 25 st. 9, čl. 26 st. 11, čl. 27 st. 18, čl. 29 st. 11), which is the strongest reply.",
+   "defence": "Specific delegation of 'način podnošenja' to the pravilnik is lex specialis over the general ZUP channels, and ZUP čl. 75 only says parties 'mogu' communicate electronically.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "b": null
+ }
+]
