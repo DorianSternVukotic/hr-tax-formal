@@ -6,6 +6,7 @@
   "agreed:argument": 76,
   "agreed:pitanje": 43,
   "agreed:sigurno": 29,
+  "dropped_court_annulled:": 0,
   "dropped_not_in_force:": 0,
   "merged_duplicates:": 12,
   "single_not_adjudicated:pitanje": 69,
@@ -33,6 +34,7 @@
   "adjudicated:CONFIRMED": 312,
   "adjudicated:REJECTED": 99,
   "adjudicated:UNSURE": 19,
+  "dropped_court_annulled:": 0,
   "dropped_not_in_force:": 2,
   "merged_duplicates:": 4,
   "not_adjudicated:pitanje": 273,
@@ -176,6 +178,7 @@
   "adjudicated:CONFIRMED": 2151,
   "adjudicated:REJECTED": 1994,
   "adjudicated:UNSURE": 167,
+  "dropped_court_annulled:": 1,
   "merged_duplicates:": 42,
   "not_adjudicated:argument": 965,
   "not_adjudicated:pitanje": 2383,
@@ -187,16 +190,16 @@
   "new": 2518,
   "new_not_in_force": 147,
   "new_in_force_reviewed": 2364,
-  "final": 2091,
+  "final": 2090,
   "final_by_severity": {
-   "high": 1057,
+   "high": 1056,
    "medium": 947,
    "low": 87
   },
   "new_bylaws_with_finding": 1271,
-  "new_bylaws_with_high": 752,
+  "new_bylaws_with_high": 751,
   "new_bylaws_final_by_severity": {
-   "high": 1049,
+   "high": 1048,
    "medium": 942,
    "low": 87
   },
@@ -229,6 +232,16 @@
    "old_adjudication": 2275415
   }
  },
+ "court_annulled": [
+  {
+   "key": "G207-01",
+   "bylaw": "2008/134/3789",
+   "provision": "čl. 6 st. 1",
+   "case": "U-II-5696/2012",
+   "decided": "2018-10-09",
+   "decision": "2018/98/1909"
+  }
+ ],
  "not_in_force_found_later": {
   "2014/114/2182": "repealed: Repealed by 2022/152/2373: čl. 115 st. 2 toč. 4 of the Zakon o zdravlju životinja names this Pravilnik (NN 114/14) among the bylaws under the Zakon o veterinarstvu that cease to be valid on that Act's",
   "2021/28/608": "repealed: The Naredba (based on čl. 11 st. 8 ZOV) survived the repeal of that article only through čl. 115 st. 7 of the Zakon o zdravlju životinja, which kept it in force until a naredba under čl. 7 st. 6 of th",

@@ -54,6 +54,15 @@ def drop_not_in_force(final: list[dict], c: Counter) -> list[dict]:
     gone = not_in_force_now()
     keep = [f for f in final if f["bylaw"] not in gone]
     c[("dropped_not_in_force", "")] = len(final) - len(keep)
+    return drop_court_annulled(keep, c)
+
+
+def drop_court_annulled(final: list[dict], c: Counter) -> list[dict]:
+    """Findings whose provision the Constitutional Court had already annulled (hier/review/court_annulled.json,
+    read against the USRH decisions in the NN cache). The adjudicators' records stay as they were."""
+    gone = {x["key"] for x in load(REV / "court_annulled.json")}
+    keep = [f for f in final if f.get("key") not in gone]
+    c[("dropped_court_annulled", "")] = len(final) - len(keep)
     return keep
 
 
@@ -181,7 +190,7 @@ def lawgroup_findings(stats: dict, T: dict, earlier: list[dict]) -> list[dict]:
             c[("pending_adjudication", x.get("confidence"))] += 1
         else:
             c[("not_adjudicated", x.get("confidence"))] += 1
-    final = dedupe(final, c)
+    final = drop_court_annulled(dedupe(final, c), c)
 
     def akey(f):
         return {re.sub(r"\s+", "", m).lower() for m in re.findall(r"čl\.\s*(\d+\.?\s?[a-z]?)", f.get("bylaw_provision") or "")}
@@ -476,6 +485,8 @@ def main() -> None:
     final = bylaw_findings(stats, T)
     scale = scale_findings(stats, T)
     lawgroup = lawgroup_findings(stats, T, final + scale)
+    stats["court_annulled"] = [{k: x[k] for k in ("key", "bylaw", "provision", "case", "decided", "decision")}
+                               for x in load(REV / "court_annulled.json")]
     stats["not_in_force_found_later"] = not_in_force_now()
     (OUT / "appendix_A_bylaws.md").write_text(appendix_a(final, scale, lawgroup), encoding="utf-8")
     (OUT / "final_lawgroup_findings.json").write_text(json.dumps(lawgroup, ensure_ascii=False, indent=1), encoding="utf-8")

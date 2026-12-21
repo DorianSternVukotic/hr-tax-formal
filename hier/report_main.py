@@ -222,6 +222,13 @@ def main() -> None:
         w(f"  - Correction: {dropped} findings of the earlier rounds were dropped because the law-grouped review found "
           f"their bylaw no longer in force (e.g. the Judicial Academy rules, 2023/81/1285, lapsed on 1.9.2026 when "
           f"2026/77/904 deleted their legal basis).")
+    ca = s.get("court_annulled") or []
+    if ca:
+        w(f"  - Correction: {len(ca)} confirmed finding{'s' if len(ca) != 1 else ''} dropped because the Constitutional "
+          f"Court had already annulled the provision relied on ("
+          + "; ".join(f"{x['key']}, {x['provision']} of {x['bylaw']}, {x['case']} of {x['decided']}" for x in ca)
+          + "). The decisions had been missing from the NN cache; after they were fetched, every finding's bylaw was "
+          f"matched against all cached Court decisions and the matches were read.")
     for key, label, checks in (("H1", "bylaws a law requires, never adopted after the deadline", ("H1_deadline_missed", "H1_no_bylaw_at_all")),
                                ("H2", "bylaws resting on a repealed law (orphans, or kept by a transitional clause past its deadline)", ("H2_orphan",)),
                                ("H6", "bylaws citing a repealed law as their basis", ("H6_stale_law",)),
