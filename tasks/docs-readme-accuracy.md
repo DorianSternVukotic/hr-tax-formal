@@ -1,10 +1,10 @@
 id: docs-readme-accuracy
 title: README: correct coverage and re-check claims
-status: claimed
+status: done
 owner: dorian/claude-code
 claimed: 2026-12-21T21:06Z
 heartbeat: 2026-12-21T21:06Z
-expires: 2026-12-22T09:06Z
+expires: 
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ The README said the project lists every place where a bylaw breaks its law and q
 
 ## Log
 - 2026-12-21T21:06Z dorian/claude-code: created and claimed
+- 2026-12-21T21:06Z dorian/claude-code: done: README corrected: 2,738 of about 6,700 read, mostly in risk order, shares not to be projected; main round's blind check 8 of 11 stated next to the second round's 26 of 30.
