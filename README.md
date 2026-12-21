@@ -1,9 +1,9 @@
 # Croatian bylaws against their laws
 
 Croatian ministries, the Government and public bodies issue thousands of bylaws (pravilnici, uredbe, odluke,
-naredbe) under the authority of a law. A bylaw may only flesh out what its law allows. This project read the
-bylaws published in Narodne novine against the laws that authorise them, the Ustav and EU law, and lists every
-place where a bylaw goes further than its law, contradicts it, or was left behind when the law changed.
+naredbe) under the authority of a law. A bylaw may only flesh out what its law allows. This project read 2,738 of
+the bylaws published in Narodne novine against the laws that authorise them, the Ustav and EU law, and lists the
+places it found where a bylaw goes further than its law, contradicts it, or was left behind when the law changed.
 
 *Ukratko na hrvatskom: [niže](#ukratko).*
 
@@ -19,6 +19,10 @@ place where a bylaw goes further than its law, contradicts it, or was left behin
 | The bylaw contradicts the law (contra legem) | 885 |
 | The bylaw leaves binding rules to documents published only on a website (the Ustav, čl. 90, requires publication) | 150 |
 | Other (missing required content, procedure, remedies, sub-delegation, EU law, retroactivity...) | 466 |
+
+**These shares do not describe all Croatian bylaws.** About 6,700 base bylaws appear to be in force; the ones read
+were mostly taken in order of risk, so "half of the bylaws read have a defect" must not be turned into "half of all
+bylaws". The list is not complete either: the reviewers miss defects, also in the bylaws they read.
 
 **High severity** means the bylaw limits a right, imposes a duty, fee or sanction, or removes a legal remedy
 without a basis in law, or applies retroactively to someone's detriment.
@@ -57,8 +61,9 @@ The reading was done by language models (Anthropic's Claude) working from the of
   repealed, and matched findings against the Constitutional Court decisions published in Narodne novine.
 - **Checks of the checks:** 30 confirmed findings of the second round, drawn at random, went to a fresh
   adjudicator who did not see the first verdict; 26 were confirmed again (87%, including all 5 high-severity
-  ones). The step-by-step history, including
-  what was tried and dropped, is in [`hier/review/STATUS.md`](hier/review/STATUS.md); the instructions given to
+  ones). The third and main round, which gave 2,090 of the 2,588 findings, has had only a small blind check: 11
+  verdicts, of which 8 came out the same, and two confirmed findings were rejected the second time. Expect some of
+  the findings listed here to be wrong. The step-by-step history, including what was tried and dropped, is in [`hier/review/STATUS.md`](hier/review/STATUS.md); the instructions given to
   reviewers and adjudicators are the `*_BRIEF.md` files in [`hier/review/`](hier/review/).
 
 ## Read this before relying on anything here
@@ -86,7 +91,8 @@ report is checked against the published texts and the outcome is recorded here. 
 
 Projekt provjerava podzakonske propise (pravilnike, uredbe, odluke, naredbe) objavljene u Narodnim novinama:
 imaju li uporište u zakonu na temelju kojeg su doneseni, jesu li u skladu s njim, s Ustavom i s pravom
-Europske unije. Pročitano je 2.738 propisa. U 1.439 njih potvrđen je barem jedan nedostatak, ukupno 2.588
+Europske unije. Pročitano je 2.738 propisa, od oko 6.700 koji su prema našem popisu na snazi, i to uglavnom
+redom prema riziku, pa se udjeli ne smiju prenositi na sve propise. U 1.439 pročitanih potvrđen je barem jedan nedostatak, ukupno 2.588
 nalaza, od toga 1.126 ozbiljnih: propis bez zakonske osnove ograničava pravo, nameće obvezu, naknadu ili
 sankciju, uskraćuje pravni lijek ili djeluje unatrag na štetu građana.
 
