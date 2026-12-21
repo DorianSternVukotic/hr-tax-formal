@@ -135,8 +135,8 @@ User asked: implement the cheaper pipeline, run another batch, report back.
   3 low on 23 bylaws (lawgroup_eval_G16_G31.json). Law-grouped totals (rounds 3-4): 104 final (66/35/3), new 91 on 46 bylaws.
 - All bylaw findings: 602 (136 high / 280 medium / 186 low) in 214 bylaws. Laws: 87 confirmed, 78 distinct.
 - Tokens: 2.78 billion, 15,389 requests, as of 2026-12-05 10:14 UTC (token_usage.json).
-- Doc (private doc) now: main tab b3c3e39c-55fb has "Top 20 findings, ranked" and "Attorney's test case:
-  Zakon o medijaciji" (34 findings from the private mediation review) at the top; results/cost/method/limits/appendix
+- Doc (private doc) now: main tab b3c3e39c-55fb has "Top 20 findings, ranked" and "Test case:
+  Zakon o medijaciji" (34 findings from a separate review of that Act) at the top; results/cost/method/limits/appendix
   updated; old 16-item list removed. New tab "All findings" (file 1f44fe27-d2af, node 11843fd7-ae63) holds every confirmed
   finding, built from scratch/allf/*.md by scratch/build_all_findings.py.
 - Corpus pipeline found all ten part-A mediation findings again (R281-R288, R271-R274, by provision).

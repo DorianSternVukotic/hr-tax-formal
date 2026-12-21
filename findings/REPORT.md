@@ -1,6 +1,6 @@
 # Croatian tax law, formalised: drafting faults, model validation, cliffs and regime arbitrage
 
-*hr-tax-formal, report of 3 December 2026. Private working document: nothing here has been sent to, filed with or published for any authority.*
+*hr-tax-formal, report of 3 December 2026. Research document, not legal advice: nothing here has been sent to or filed with any authority.*
 
 ## 1. Summary
 

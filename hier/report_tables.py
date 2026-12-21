@@ -307,7 +307,7 @@ def findings_md(final: list[dict]) -> list[str]:
         fs = sorted(by[b], key=lambda f: (SEV.get(f.get("severity"), 3), CONF.get(f.get("confidence"), 3)))
         out.append(f"\n### {fs[0]['title']} (NN {b})\n")
         for f in fs:
-            out.append(f"- **{f.get('severity')}, {f.get('confidence')}, {f.get('category')}** ({f['basis']}). "
+            out.append(f"- `{f.get('key')}` **{f.get('severity')}, {f.get('confidence')}, {f.get('category')}** ({f['basis']}). "
                        f"{md_escape(f.get('bylaw_provision'))} vs {md_escape(f.get('law_provision'))}.  ")
             if f.get("one_line"):
                 out.append(f"  {md_escape(f['one_line'])}  ")
@@ -478,6 +478,41 @@ def appendix_d(stats: dict) -> str:
     return "\n".join(out) + "\n"
 
 
+def summary(f: dict) -> str:
+    s = (f.get("one_line") or "").strip()
+    if not s:
+        s = re.split(r"(?<=[.;])\s", (f.get("reason") or "").strip(), maxsplit=1)[0]
+    return s[:400]
+
+
+def write_lists(rows: list[dict], T: dict) -> None:
+    """high_findings.md (one line per high-severity finding) and all_findings.csv (every confirmed bylaw finding,
+    for spreadsheets), both linking each bylaw to its page in Narodne novine."""
+    import csv
+    nn = "https://narodne-novine.nn.hr/eli/sluzbeni/"
+    rows = sorted(rows, key=lambda f: ([int(p) for p in f["bylaw"].split("/")], f["key"]))
+    hi = [f for f in rows if f.get("severity") == "high"]
+    L = ["# High-severity confirmed bylaw findings", "",
+         f"{len(hi):,} findings in {len({f['bylaw'] for f in hi}):,} bylaws, oldest bylaw first. Quotes and full reasons: "
+         "[appendix_A_bylaws.md](appendix_A_bylaws.md) (search for the key); every finding in one table: "
+         "[all_findings.csv](all_findings.csv). Confidence: sigurno = the text shows it; argument = a serious legal "
+         "argument; pitanje = an open question.", "",
+         "| Key | NN | Bylaw | Provision | Confidence | Finding |", "|---|---|---|---|---|---|"]
+    for f in hi:
+        cells = [f["key"], f"[{f['bylaw']}]({nn}{f['bylaw']})", f.get("title") or T.get(f["bylaw"], ""),
+                 (f.get("bylaw_provision") or "").split(" (")[0], f.get("confidence") or "", summary(f)]
+        L.append("| " + " | ".join(md_escape(c) for c in cells) + " |")
+    (OUT / "high_findings.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    with (OUT / "all_findings.csv").open("w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["key", "severity", "confidence", "category", "bylaw_eli", "bylaw_url", "bylaw_title",
+                    "bylaw_provision", "law_provision", "summary", "basis"])
+        for f in rows:
+            w.writerow([f["key"], f.get("severity"), f.get("confidence"), f.get("category"), f["bylaw"],
+                        nn + f["bylaw"], f.get("title") or T.get(f["bylaw"], ""), f.get("bylaw_provision"),
+                        f.get("law_provision"), summary(f), f.get("basis")])
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     T = titles()
@@ -488,6 +523,7 @@ def main() -> None:
     stats["court_annulled"] = [{k: x[k] for k in ("key", "bylaw", "provision", "case", "decided", "decision")}
                                for x in load(REV / "court_annulled.json")]
     stats["not_in_force_found_later"] = not_in_force_now()
+    write_lists(final + scale + lawgroup, T)
     (OUT / "appendix_A_bylaws.md").write_text(appendix_a(final, scale, lawgroup), encoding="utf-8")
     (OUT / "final_lawgroup_findings.json").write_text(json.dumps(lawgroup, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "final_bylaw_findings.json").write_text(json.dumps(final, ensure_ascii=False, indent=1), encoding="utf-8")
