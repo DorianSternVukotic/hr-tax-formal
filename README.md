@@ -97,7 +97,6 @@ objavljenim tekstovima, a ishod se bilježi ovdje. Dosadašnji ispravci:
 | `tools/` | Preuzimanje podataka, pretraživanje cijelog teksta, ploča zadataka |
 | `tasks/` | Ploča zadataka: tko je na čemu radio |
 | `sweep/`, `audit/`, `crosscheck/` | Raniji pregled zakona na snazi: greške u izradi teksta (pogrešna upućivanja, neprovedive izmjene) i njihova provjera |
-| [`ranija-istrazivanja/`](ranija-istrazivanja/) | Prvi dio projekta: formalni model poreza na dohodak i doprinosa u jeziku Lean, njegovo izvješće i pregled literature |
 
 ## Podaci
 

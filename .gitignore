@@ -17,7 +17,6 @@
 !/ingest/
 !/audit/
 !/crosscheck/
-!/ranija-istrazivanja/
 
 # svugdje
 __pycache__/
@@ -37,7 +36,6 @@ __pycache__/
 /sweep/corpus/
 /sweep/corpus_stale/
 /sweep/page/
-/ranija-istrazivanja/lean/.lake/
 /audit/out/
 
 # tekstovi po paketu koje make_*_texts.py izrađuje iz predmemorije

@@ -1,4 +1,4 @@
-"""Turn reviewed candidates into sweep/findings.json (input of gen_certs.py).
+"""Turn reviewed candidates into sweep/findings.json.
 
   python -I -X utf8 sweep/make_findings.py
 
@@ -6,7 +6,7 @@ Reads sweep/out/candidates.json, sweep/review/verdicts/*.json and the
 hand-verified lists in sweep/manual_findings.json.  Every candidate a reviewer
 judged a fault becomes a finding; its reviewer quotes are checked against the
 published act text (quote_ok).  A certificate spec is attached when the fault
-fits one of gen_certs.py's generic claim types and the claim's ingredients
+fits one of the generic claim types (the Lean certificates are in the git history) and the claim's ingredients
 can be located mechanically; otherwise the finding is reported without one.
 Also writes sweep/out/review_stats.json (verdict counts per review category,
 for the precision estimates).
@@ -175,7 +175,7 @@ _AM: dict = {}
 
 
 def instruction_texts(eli: str, art: str | None, match: str) -> list[str] | None:
-    """Sentence and payload of the instruction (as gen_certs embeds it)."""
+    """Sentence and payload of the instruction (as the certificates embed it)."""
     if eli not in _AM:
         _AM[eli] = parse.parse_amending(nn.html(eli), eli)
     for a in _AM[eli]["articles"]:
