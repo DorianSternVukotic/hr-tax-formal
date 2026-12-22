@@ -1,27 +1,27 @@
-"""Build the full-text search index (SQLite FTS5) over the local Narodne novine cache.
+"""Izrađuje kazalo za pretragu cijelog teksta (SQLite FTS5) nad lokalnom predmemorijom Narodnih novina.
 
-    NN_OFFLINE=1 python -I -X utf8 tools/nn_fts_build.py               # build or resume; then optimise
-    NN_OFFLINE=1 python -I -X utf8 tools/nn_fts_build.py --max-seconds 500   # stop cleanly, rerun to resume
-    NN_OFFLINE=1 python -I -X utf8 tools/nn_fts_build.py --rebuild     # start from scratch
+    NN_OFFLINE=1 python -I -X utf8 tools/nn_fts_build.py               # izrada ili nastavak, zatim optimizacija
+    NN_OFFLINE=1 python -I -X utf8 tools/nn_fts_build.py --max-seconds 500   # uredno stane; ponovno pokretanje nastavlja
+    NN_OFFLINE=1 python -I -X utf8 tools/nn_fts_build.py --rebuild     # ispočetka
 
-Reads only local files (no network): every cached act HTML in data/raw/ (read as nn.html(eli) would) and our
-consolidated laws in sweep/corpus/<slug>/versions/ (the version in force today; UNVERIFIED, machine-built).
-Writes data/nn_fts.sqlite (git ignores data/; never commit it). Search it with tools/nn_search.py.
+Čita samo lokalne datoteke (bez mreže): HTML svakog spremljenog akta u data/raw/ (kako bi ga pročitao nn.html(eli)) i naše
+pročišćene zakone u sweep/corpus/<slug>/versions/ (inačicu na snazi danas; UNVERIFIED, izrađenu strojno).
+Piše data/nn_fts.sqlite (git zanemaruje data/; nikad je ne spremajte u git). Pretražuje se s tools/nn_search.py.
 
-One FTS5 row per article:
-  kind 'nn'  : an NN act as published. Every act has a 'preamble' row: all text before its first article (issuer,
-               the "Na temelju članka ..." legal basis, for laws the promulgation decision). Ordinary acts: one row
-               per članak (parse.parse_act) and 'appendix' rows (final provisions of amending acts printed after a
-               pročišćeni tekst). Amending acts (title with izmjen/dopun): one row per article of the amending act,
-               holding its instructions and the quoted new text (parse.parse_amending), so 'čl. 12' is the
-               amending act's own article. Acts without articles (most odluke): one row per Roman-numeral point
-               (art 'I', 'II', ...) or per ~3000-character chunk (art 'p1', 'p2', ...).
-  kind 'law' : our consolidated law text in force today, one row per article, eli = the law's base act.
-Tables beside the index: acts (one row per indexed act), laws (all laws of sweep/laws.json, with or without a
-consolidated text) and family (law slug -> the NN acts of that law: base, amendments, pročišćeni tekstovi,
-corrections), which tools/nn_search.py --law uses.
-Tokenizer: unicode61 with remove_diacritics 2, so 'ovlast*' also matches 'ovlašt...'. Standard library only.
-Full build: about 2 minutes with 12 worker processes, about 1.2 GB.
+Jedan redak FTS5 po članku:
+  kind 'nn'  : akt NN-a kako je objavljen. Svaki akt ima redak 'preamble': sav tekst prije prvog članka (donositelj,
+               pravna osnova "Na temelju članka ...", kod zakona odluka o proglašenju). Obični akti: jedan redak po
+               članku (parse.parse_act) i retci 'appendix' (završne odredbe izmjena otisnute iza pročišćenog teksta).
+               Izmjene (naslov s izmjen/dopun): jedan redak po članku izmjene, s njezinim uputama i novim tekstom u
+               navodnicima (parse.parse_amending), pa je 'čl. 12' vlastiti članak izmjene. Akti bez članaka (većina
+               odluka): jedan redak po točki s rimskim brojem (art 'I', 'II', ...) ili po odsječku od ~3000 znakova
+               (art 'p1', 'p2', ...).
+  kind 'law' : naš pročišćeni tekst zakona na snazi danas, jedan redak po članku, eli = osnovni akt zakona.
+Tablice uz kazalo: acts (jedan redak po aktu), laws (svi zakoni iz sweep/laws.json, s pročišćenim tekstom ili bez njega) i
+family (slug zakona -> akti NN-a tog zakona: osnovni, izmjene, pročišćeni tekstovi, ispravci), koju koristi
+tools/nn_search.py --law.
+Tokenizer: unicode61 s remove_diacritics 2, pa 'ovlast*' pogađa i 'ovlašt...'. Samo standardna biblioteka.
+Puna izrada: oko 2 minute s 12 radnih procesa, oko 1,2 GB.
 """
 from __future__ import annotations
 

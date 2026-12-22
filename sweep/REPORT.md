@@ -1,10 +1,10 @@
 # All Croatian laws in force: a drafting-fault sweep
 
-*hr-tax-formal, sweep report of 3 December 2026. This is a private working document. Nothing here has been sent to, filed with or published for any authority.*
+*Pregled hrvatskog zakonodavstva, sweep report of 3 December 2026. Research document, not legal advice.*
 
 ## 1. Summary
 
-The tax study (`findings/REPORT.md`) is here extended from six tax instruments to **every Croatian law in force**. Each law's history was rebuilt from Narodne novine (NN). Mechanical detectors flagged places where the text cannot be right. A reviewer read every flagged place that could be a real fault against the published NN text. Each verified fault that can be stated as a claim about the text received a Lean 4 certificate checked by the kernel.
+The tax study ([`ranija-istrazivanja/findings/REPORT.md`](../ranija-istrazivanja/findings/REPORT.md)) is here extended from six tax instruments to **every Croatian law in force**. Each law's history was rebuilt from Narodne novine (NN). Mechanical detectors flagged places where the text cannot be right. A reviewer read every flagged place that could be a real fault against the published NN text. Each verified fault that can be stated as a claim about the text received a Lean 4 certificate checked by the kernel.
 
 1. **Corpus.** The catalogue lists 1,762 laws published in NN from 1990 to 2026; 989 of them were in force at the time of the sweep. The history of each was rebuilt from the official ELI data: 1,012 builds, with no build errors, including 23 laws that a first repeal scan then set aside. The consolidator handled 39,662 amending instructions:
    - 28,193 applied;
@@ -36,7 +36,7 @@ The tax study (`findings/REPORT.md`) is here extended from six tax instruments t
    - 12 misspelt register titles from a separate check.
 
    **261 are live**: the faulty text, link or title is part of the law as in force today (the text in force on 3 December 2026), in 148 laws. Most are clerical (401). **9 are substantive**: the text as written does not work, or points to the wrong rule.
-5. **Certificates.** **336 findings carry a Lean certificate** (`lean/HrTax/Sweep/Part01–14.lean`). All 336 theorems are proved by `decide +kernel` over text copied verbatim from NN. They depend on no axiom except `propext`, and there is no `sorry` or `native_decide`.
+5. **Certificates.** **336 findings carry a Lean certificate** (`ranija-istrazivanja/lean/HrTax/Sweep/Part01–14.lean`). All 336 theorems are proved by `decide +kernel` over text copied verbatim from NN. They depend on no axiom except `propext`, and there is no `sorry` or `native_decide`.
 6. **Estimate for the whole candidate pool.** The categories were reviewed fully or by sample. Projecting from them gives about **1,150 drafting faults** of these kinds in the laws in force, with a 95 % lower bound of about **700** (§3).
 7. **Independent cross-check.** zakon.hr, a free private consolidation, carries 222 of the 236 live findings it can be compared on. It prints the same faulty words in 216 of them and agrees about the target in 156 of 166. Where it differs, it showed four of our findings to be wrong (withdrawn); it is itself stale in two cases; and in four it silently repaired the NN text, once by dropping three stavci no act deleted. Regulators' own texts (HANFA, Hrvatska revizorska komora, Porezna uprava) and the official pročišćeni tekstovi in NN repeat the faults they contain. The Sabor's drafting rules contain no duty to update references after an amendment, and no Croatian study has counted such faults before (§8).
 
@@ -173,7 +173,7 @@ CIT candidates whose issue holds no act naming the law at all were promoted to "
   - Two descriptions corrected, the verdict kept: *Zakon o strancima* čl. 210 st. 5 (the cited čl. 209 st. 5 lists grounds for refusal, not costs, so the reference is meaningless, not off by one) and *Obiteljski zakon* čl. 478 (a procedural list, not a transitional point).
 - **The pre-2000 rule.** NN's web text of acts before 2000 is a later transcription. It is hard-wrapped, has OCR slips ("č" for "ć"), and often merges printed paragraphs into one. A pre-2000 fault that rests only on paragraph structure ("article 10 has one stavak, so 'stavak 3' does not exist") or on quote and parenthesis typography was therefore set to "unclear" (36 cases). Faults resting on words, numbers or labels stand.
 
-### 2.6 Certificates (`sweep/make_findings.py` → `sweep/gen_certs.py` → `lean/HrTax/Sweep/`)
+### 2.6 Certificates (`sweep/make_findings.py` → `sweep/gen_certs.py` → `ranija-istrazivanja/lean/HrTax/Sweep/`)
 
 Each verified finding becomes a conjunction of Boolean claims about text constants embedded in Lean. The kernel proves the conjunction by evaluation (`decide +kernel`). For example, for *Zakon o gospodarenju otpadom*:
 
@@ -389,8 +389,8 @@ python -I -X utf8 sweep/range_delete_check.py     # sweep/out/range_delete_check
 python -I -X utf8 sweep/pt_numbering_check.py     # laws built on a pročišćeni tekst the amendments ignore
 python -I -X utf8 sweep/lapsed_check.py           # findings resting on an article the law itself ended
 python -I -X utf8 sweep/make_findings.py      # sweep/findings.json, sweep/out/verdicts_final.json
-python -I -X utf8 sweep/gen_certs.py          # lean/HrTax/Sweep/*.lean
-cd lean && lake build HrTax.Sweep
+python -I -X utf8 sweep/gen_certs.py          # ranija-istrazivanja/lean/HrTax/Sweep/*.lean
+cd ranija-istrazivanja/lean && lake build HrTax.Sweep
 python -I -X utf8 sweep/report_tables.py > sweep/out/report_tables.md
 python -I -X utf8 crosscheck/zh_all.py [--offline]   # crosscheck/ZAKONHR_ALL.md (§8)
 python -I -X utf8 sweep/rank_findings.py      # every finding ranked: sweep/FINDINGS.md, FINDINGS.csv, page/findings.json
@@ -476,7 +476,7 @@ For the top findings, the bodies that administer each law were checked for a con
 
 Only four laws with live findings have an official pročišćeni tekst published in NN. One of these repeats our faults in the official consolidation itself: the *Zakon o trgovačkim društvima* (NN 152/11), where čl. 406.a still cites čl. 222 st. 5, and čl. 550.k still cites čl. 550.i st. 7. The pročišćeni tekst of the *Zakon o posebnom porezu na luksuzne proizvode* (NN 136/02), repealed from 2013, repeated the fault of its čl. 8 as well.
 
-### 8.4 Drafting rules, literature and case law (`literature/LITERATURE.md`)
+### 8.4 Drafting rules, literature and case law (`ranija-istrazivanja/literature/LITERATURE.md`)
 
 - **The drafting rules have no duty to update references.** The Jedinstvena metodološko-nomotehnička pravila (NN 74/15) require renumbering after a stavak is inserted or deleted (čl. 55 st. 2) and after a točka is inserted (čl. 55 st. 4). For a deleted točka they allow either a gap or express renumbering (čl. 66 st. 4). No rule requires an amending act to update references elsewhere in the law to the units it moves or deletes. The EU Joint Practical Guide (18.8) and the German Handbuch der Rechtsförmlichkeit (Rn. 528–529) do. That gap is where the largest group of our findings comes from.
 - **Rules the findings break.** Dangling references and references to units that never existed break čl. 39 st. 1 and čl. 43, and in penal provisions čl. 18 st. 2. Near-miss amending instructions break čl. 52; under čl. 61 st. 2 and čl. 65 st. 2 neither an ispravak nor a pročišćeni tekst may cure them. Duplicate labels break čl. 29–30 and čl. 54–55. Quotes closed early break čl. 54 st. 3. Wrong or omitted gazette issues break čl. 51 st. 3. ELI metadata and register titles are governed by no drafting rule.

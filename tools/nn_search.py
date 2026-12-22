@@ -1,28 +1,28 @@
-"""Full-text search over the cached Narodne novine acts (article level), for reviewers and adjudicators.
+"""Pretraga cijelog teksta spremljenih akata Narodnih novina (po članku), za recenzente i arbitre.
 
     NN_OFFLINE=1 python -I -X utf8 tools/nn_search.py "ovlašt* pravilnik*" --eli-prefix 2019/ --limit 20
     NN_OFFLINE=1 python -I -X utf8 tools/nn_search.py "evidencij* ljekarn*" --laws-only
     NN_OFFLINE=1 python -I -X utf8 tools/nn_search.py "prodaj* daljin* ministar* propis*" --law "Zakon o lijekovima"
     NN_OFFLINE=1 python -I -X utf8 tools/nn_search.py "\"na temelju članka 136\" lijekovima" --type pravilnik
 
-Needs data/nn_fts.sqlite (build it once with tools/nn_fts_build.py). Reads nothing else; never goes online.
+Traži data/nn_fts.sqlite (izradite je jedanput s tools/nn_fts_build.py). Ništa drugo ne čita i nikad ne ide na mrežu.
 
-Query: words are ANDed (--any to OR them). End a word with * to match any ending: Croatian inflects, so write
-stems, e.g. "ovlašt*" (ovlašten, ovlaštenje, ovlašćuje needs "ovlašć*" too), "pravilnik*", "propis*".
---stem does that for you (each word of 5+ letters loses up to 2 final letters and gets *). Diacritics are
-ignored ("ovlast*" = "ovlašt*"). Full SQLite FTS5 syntax also works: "a b" phrases, OR, NOT, NEAR(a b, 10),
-column filters (heading: naknad*). Ranking is BM25.
+Upit: riječi se povezuju s I (--any ih povezuje s ILI). Riječ sa * na kraju pogađa svaki nastavak: hrvatski ima padeže,
+zato pišite osnove, npr. "ovlašt*" (ovlašten, ovlaštenje; za ovlašćuje dodajte i "ovlašć*"), "pravilnik*", "propis*".
+--stem to radi umjesto vas (svaka riječ od 5 i više slova gubi do 2 zadnja slova i dobiva *). Dijakritički znakovi se
+zanemaruju ("ovlast*" = "ovlašt*"). Radi i puna sintaksa SQLite FTS5: izrazi "a b", OR, NOT, NEAR(a b, 10), filtri
+stupaca (heading: naknad*). Poredak je prema BM25.
 
-Results: one line per article: ELI, article, [kind type year], act title, then the matching passage.
-kind 'nn' is the act as published in NN (for an amending act, 'čl. N' is the amending act's own article, its text
-holds the instructions and the quoted new wording); kind 'law' is OUR consolidated law in force today
-(UNVERIFIED, machine-built: confirm every quote against nn.html(eli) before relying on it). Article 'preamble'
-is the "Na temelju ..." legal basis; acts without articles have rows 'I', 'II', ... or 'p1', 'p2', ...
+Rezultati: jedan redak po članku: ELI, članak, [kind vrsta godina], naslov akta, zatim odlomak koji odgovara upitu.
+kind 'nn' je akt kako je objavljen u NN-u (kod izmjene je 'čl. N' njezin vlastiti članak, a tekst sadrži upute i nove
+riječi u navodnicima); kind 'law' je NAŠ pročišćeni tekst zakona na snazi danas (UNVERIFIED, izrađen strojno: svaki citat
+prije oslanjanja potvrdite u nn.html(eli)). Članak 'preamble' je pravna osnova "Na temelju ..."; akti bez članaka imaju
+retke 'I', 'II', ... ili 'p1', 'p2', ...
 
-Filters: --law NAME|SLUG|ELI (that law: our consolidated text plus every NN act we applied to it; repeatable),
---laws-only (laws and the Ustav), --kind nn|law, --type pravilnik (first word of the title; repeatable),
---eli E, --eli-prefix 2019/, --exclude-eli E, --year-from/--year-to, --per-act N (at most N rows per act).
-Output: --limit N (default 20), --full (whole article text), --json (one JSON object per line), --count.
+Filtri: --law NAZIV|SLUG|ELI (taj zakon: naš pročišćeni tekst i svaki akt NN-a koji smo na nj primijenili; smije se
+ponoviti), --laws-only (zakoni i Ustav), --kind nn|law, --type pravilnik (prva riječ naslova; smije se ponoviti),
+--eli E, --eli-prefix 2019/, --exclude-eli E, --year-from/--year-to, --per-act N (najviše N redaka po aktu).
+Ispis: --limit N (zadano 20), --full (cijeli tekst članka), --json (jedan JSON objekt po retku), --count.
 """
 from __future__ import annotations
 

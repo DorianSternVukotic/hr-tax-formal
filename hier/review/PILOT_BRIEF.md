@@ -1,75 +1,69 @@
-# Semantic review: does the bylaw stay within its law, the Ustav and EU law?
+# Sadržajna recenzija: ostaje li podzakonski propis u granicama zakona, Ustava i prava EU-a?
 
-Private research project. Do not contact anyone, post anything, or send any text to any
-service. **No live requests to narodne-novine.nn.hr**: work from the local cache only. See
-`hier/review/BRIEF.md` "Setup" for cache access (`NN_OFFLINE=1`, `nn.html(eli)`,
-`data/nn_index.jsonl`).
+Istraživački projekt. Ne obraćajte se nikome, ništa ne objavljujte i nijednoj usluzi ne šaljite nikakav tekst.
+**Bez živih zahtjeva prema narodne-novine.nn.hr**: radite samo iz lokalne predmemorije. Pristup predmemoriji opisuje
+odjeljak »Priprema« u `hier/review/BRIEF.md` (`NN_OFFLINE=1`, `nn.html(eli)`, `data/nn_index.jsonl`).
 
-## Inputs for each bylaw: `hier/review/pilot/<yyyy_n_m>/`
+## Ulazi za svaki propis: `hier/review/pilot/<yyyy_n_m>/`
 
-- `bylaw_as_published.txt`: the bylaw as published in NN, with its preamble (the legal basis,
-  "Na temelju članka ...").
-- `bylaw_consolidated_UNVERIFIED.txt` (only if it was amended): our automatic consolidation.
-  It may be wrong. Quote from NN acts, not from it.
-- `law_<slug>_at_bylaw_date_UNVERIFIED.txt` and `law_<slug>_today_UNVERIFIED.txt`: our
-  consolidated text of each authorising law. It may miss amendments.
-- `law_<slug>_acts.txt` lists every NN act naming the law: base, amendments, corrections and
-  Constitutional Court decisions. **Before you claim the law lacks something, check the
-  amending acts there** with `nn.html(eli)`.
-- `hier/review/pilot/ustav_excerpt.txt`: the relevant articles of the Ustav.
+- `bylaw_as_published.txt`: propis kako je objavljen u NN-u, s preambulom (pravna osnova, "Na temelju članka ...").
+- `bylaw_consolidated_UNVERIFIED.txt` (samo ako je mijenjan): naš strojno pročišćeni tekst. Može biti pogrešan. Citirajte
+  akte NN-a, a ne njega.
+- `law_<slug>_at_bylaw_date_UNVERIFIED.txt` i `law_<slug>_today_UNVERIFIED.txt`: naš pročišćeni tekst svakog zakona koji
+  daje ovlast. Mogu mu nedostajati izmjene.
+- `law_<slug>_acts.txt` navodi svaki akt NN-a koji spominje zakon: osnovni tekst, izmjene, ispravke i odluke Ustavnog
+  suda. **Prije nego što ustvrdite da u zakonu nečega nema, ondje navedene izmjene provjerite** s `nn.html(eli)`.
+- `hier/review/pilot/ustav_excerpt.txt`: mjerodavni članci Ustava.
 
-## What to look for (hierarchy defects only, not policy disagreement)
+## Što tražiti (samo nedostatke u hijerarhiji propisa, a ne neslaganje s politikom)
 
-1. **Ultra vires.** The bylaw sets conditions, duties, deadlines, fees, sanctions, grounds
-   for loss of a right, or limits on rights that the law neither sets nor authorises the
-   bylaw to set. Read the authorisation clause precisely: "način", "sadržaj", "oblik",
-   "uvjete", "postupak". Ustav čl. 16: rights may be limited only by law. čl. 54–55: work
-   and the choice of profession. čl. 37: personal data processing only under conditions set
-   by law. čl. 48–50: property. čl. 49: entrepreneurship.
-2. **Contra legem.** The bylaw contradicts the law: a different deadline, a different
-   condition, a different competent body, or a definition that narrows or widens the law's.
-3. **Missing mandatory content.** The law says the bylaw shall regulate X, and it does not.
-4. **Procedure and form.**
-   - Wrong issuer, or a missing required consent or opinion ("uz suglasnost", "na prijedlog",
-     "uz prethodno mišljenje") that the preamble does not mention.
-   - Legal basis pointing to an article that does not authorise this act.
-   - Retroactive effect (Ustav čl. 90 st. 4: absolutely prohibited for bylaws).
-   - Delegation of binding rules to documents published only on a website (Ustav čl. 90
-     st. 1–2).
-5. **Legal remedies.** The bylaw excludes or narrows an appeal or judicial review that the
-   law (or ZUP/ZUS) gives (Ustav čl. 18–19).
-6. **EU law.** Only if obvious from the text, e.g. the bylaw implements a repealed directive
-   or contradicts a directly applicable regulation it cites.
-7. **Internal defects that change meaning**: cross-references to the wrong stavak or
-   article, duplicated or contradictory provisions.
+1. **Ultra vires (prekoračenje ovlasti).** Propis određuje uvjete, dužnosti, rokove, naknade, sankcije, razloge za gubitak
+   prava ili ograničenja prava koje zakon niti određuje niti ovlašćuje propis da ih odredi. Odredbu o ovlasti čitajte
+   točno: "način", "sadržaj", "oblik", "uvjete", "postupak". Ustav čl. 16: prava se mogu ograničiti samo zakonom. čl.
+   54–55: rad i izbor zanimanja. čl. 37: obrada osobnih podataka samo pod uvjetima određenima zakonom. čl. 48–50:
+   vlasništvo. čl. 49: poduzetništvo.
+2. **Contra legem (protivno zakonu).** Propis proturječi zakonu: drugi rok, drugi uvjet, drugo nadležno tijelo ili
+   definicija koja sužava ili širi zakonsku.
+3. **Nedostaje obvezni sadržaj.** Zakon kaže da propis mora urediti X, a propis to ne čini.
+4. **Postupak i oblik.**
+   - Pogrešan donositelj ili nedostaje tražena suglasnost ili mišljenje ("uz suglasnost", "na prijedlog", "uz prethodno
+     mišljenje") koje preambula ne spominje.
+   - Pravna osnova upućuje na članak koji ne daje ovlast za taj akt.
+   - Povratno djelovanje (Ustav čl. 90 st. 4: podzakonskim propisima apsolutno zabranjeno).
+   - Prepuštanje obvezujućih pravila dokumentima objavljenima samo na mrežnoj stranici (Ustav čl. 90 st. 1–2).
+5. **Pravni lijekovi.** Propis isključuje ili sužava žalbu ili sudski nadzor koji daje zakon (ili ZUP/ZUS) (Ustav čl.
+   18–19).
+6. **Pravo EU-a.** Samo ako je očito iz teksta, npr. propis provodi direktivu stavljenu izvan snage ili proturječi izravno
+   primjenjivoj uredbi na koju se poziva.
+7. **Unutarnji nedostaci koji mijenjaju značenje**: upućivanje na pogrešan stavak ili članak, udvostručene ili proturječne
+   odredbe.
 
-Do **not** report:
-- style;
-- policy choices within the authorisation;
-- anything you cannot tie to a specific provision of the law, Ustav or EU act.
+**Ne** prijavljujte:
+- stil;
+- izbore unutar ovlasti;
+- ništa što ne možete vezati uz određenu odredbu zakona, Ustava ili akta EU-a.
 
-Be adversarial with yourself. For each finding, state the strongest defence of the bylaw
-and still conclude.
+Budite sami sebi protivnik. Za svaki nalaz navedite najjaču obranu propisa i ipak zaključite.
 
-## Output
+## Izlaz
 
-One JSON file per batch, at the path in your task: a list of findings.
+Jedna JSON datoteka po paketu, na putanji iz zadatka: popis nalaza.
 
 ```
 {"bylaw": "yyyy/n/m", "title": "...", "id": "<eli>#<k>",
  "category": "ultra_vires|contra_legem|missing_content|procedure|retroactive|web_only|remedies|eu|internal",
- "bylaw_provision": "čl. X st. Y", "bylaw_quote": "<exact, max 300 chars>",
- "law_provision": "Zakon o ..., čl. A st. B (NN eli of the act that set it)", "law_quote": "<exact, max 300 chars>",
- "explanation": "<3-6 sentences, English; Croatian legal terms fine>",
- "defence": "<strongest argument the bylaw is fine>",
+ "bylaw_provision": "čl. X st. Y", "bylaw_quote": "<točno, najviše 300 znakova>",
+ "law_provision": "Zakon o ..., čl. A st. B (NN eli akta koji ju je uveo)", "law_quote": "<točno, najviše 300 znakova>",
+ "explanation": "<3-6 rečenica na engleskom; hrvatski pravni pojmovi su u redu>",
+ "defence": "<najjači argument da je propis u redu, na engleskom>",
  "confidence": "sigurno|argument|pitanje",
  "severity": "high|medium|low"}
 ```
 
-Meaning of `confidence`:
-- `sigurno`: the text plainly shows the defect.
-- `argument`: a serious argument that a court or the Constitutional Court could accept.
-- `pitanje`: open, depends on interpretation.
+Značenje polja `confidence`:
+- `sigurno`: tekst jasno pokazuje nedostatak.
+- `argument`: ozbiljan argument koji bi sud ili Ustavni sud mogao prihvatiti.
+- `pitanje`: otvoreno, ovisi o tumačenju.
 
-Also include one entry per bylaw with `"category": "none"` if you found nothing, and say
-briefly what you checked. Quotes must be exact text from NN HTML.
+Ako kod nekog propisa niste našli ništa, za njega upišite jedan unos s `"category": "none"` i ukratko navedite što ste
+provjerili. Citati moraju biti točan tekst iz HTML-a NN-a.

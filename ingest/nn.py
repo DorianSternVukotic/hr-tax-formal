@@ -28,7 +28,7 @@ from typing import Callable
 BASE = "https://narodne-novine.nn.hr"
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
-UA = "hr-tax-formal research crawler (python-urllib)"
+UA = "Croatian legislation research crawler (python-urllib)"
 _MIN_INTERVAL = 0.4  # seconds between live requests (< 3/s)
 _last = 0.0
 _lock = threading.Lock()  # one shared slot clock for all fetch threads

@@ -1,56 +1,53 @@
-# Reviewer brief: verify mechanical candidates (Croatian legislation audit)
+# Upute recenzentu: provjera strojno pronađenih kandidata (pregled hrvatskih propisa)
 
-Private research project. Do not contact anyone, post anything, or send any text to any
-service. **No live requests to narodne-novine.nn.hr**: work from the local cache only.
+Istraživački projekt. Ne obraćajte se nikome, ništa ne objavljujte i nijednoj usluzi ne šaljite nikakav tekst.
+**Bez živih zahtjeva prema narodne-novine.nn.hr**: radite samo iz lokalne predmemorije.
 
-## Setup
+## Priprema
 
-Run Python as `NN_OFFLINE=1 python -I -X utf8 script.py` from the repository root (`python3` where `python` is
-Python 2; on Windows use Git Bash). The texts come from `tools/get_data.py` (see AGENTS.md section 5).
-In scripts: `sys.path[:0] = ["ingest", "hier", "sweep", "audit"]`, then:
+Python pokrećite kao `NN_OFFLINE=1 python -I -X utf8 script.py` iz korijenske mape repozitorija (`python3` ondje gdje je
+`python` Python 2; na Windowsima koristite Git Bash). Tekstovi dolaze iz `tools/get_data.py` (vidi AGENTS.md, odjeljak 5).
+U skriptama: `sys.path[:0] = ["ingest", "hier", "sweep", "audit"]`, zatim:
 
 - `import nn, parse`
-- `nn.html(eli)`: the NN HTML of an act, e.g. `nn.html("2026/87/1100")`. Raises
-  FileNotFoundError if the act is not cached.
-- `parse.parse_act(html, eli)` returns `{title, articles: [{num, heading, paras}]}`.
-- `parse.parse_amending(html, eli)` returns amending instructions.
-- `data/nn_index.jsonl`: every NN act as `{eli, title}`, 1990–2026. Find all amendments of a law by
-  title (e.g. titles containing "Zakona o proračunu").
-- `sweep/corpus/<slug>/versions/<date>.json`: **our** consolidated law text, and
-  `sources.json` lists the acts we applied. **Do not trust it.** It misses amendments of
-  renamed laws and some failed amending instructions. Always confirm against NN acts.
-- `hier/common.py` has helpers: `law_text(slug)`, `sources(slug)`, `labelled(paras)`.
-- EU acts: `hier/eurlex.py` has `lookup([celex, ...])`, which queries the EU Publications
-  Office with CELEX numbers only. It is cached and rate-limited. Use it sparingly, only to
-  identify an intended act.
+- `nn.html(eli)`: HTML akta iz NN-a, npr. `nn.html("2026/87/1100")`. Ako akt nije u predmemoriji, javlja
+  FileNotFoundError.
+- `parse.parse_act(html, eli)` vraća `{title, articles: [{num, heading, paras}]}`.
+- `parse.parse_amending(html, eli)` vraća upute iz izmjena i dopuna.
+- `data/nn_index.jsonl`: svaki akt NN-a kao `{eli, title}`, 1990.–2026. Sve izmjene zakona tražite po naslovu (npr.
+  naslovi koji sadrže "Zakona o proračunu").
+- `sweep/corpus/<slug>/versions/<date>.json`: **naš** pročišćeni tekst zakona, a `sources.json` navodi akte koje smo
+  primijenili. **Ne vjerujte mu.** Nedostaju mu izmjene preimenovanih zakona i neke neuspjele upute. Uvijek potvrdite u
+  aktima NN-a.
+- `hier/common.py` ima pomoćne funkcije: `law_text(slug)`, `sources(slug)`, `labelled(paras)`.
+- Akti EU-a: `hier/eurlex.py` ima `lookup([celex, ...])`, koji Uredu za publikacije EU-a šalje samo brojeve CELEX.
+  Rezultati se spremaju, a broj upita je ograničen. Koristite ga štedljivo, samo da utvrdite na koji se akt misli.
 
-## For every candidate in your pack
+## Za svakog kandidata u vašem paketu
 
-1. **Find the text in NN as published.** Identify the act (base law or amendment) that
-   introduced the quoted wording. Give its ELI and article.
-2. **Check it is still law today** (2026-12-04). Look at every later amending act of that law
-   in `nn_index.jsonl`, including ones our corpus missed. Look also at Constitutional Court
-   decisions on it if cached. If a later act corrected it, the verdict is FIXED_LATER, with
-   that ELI.
-3. **Try to disprove it.** Assume the detector is wrong until the text proves otherwise.
-   Legitimate repetition, an intended word, a reference that the law resolves elsewhere:
-   all of these make it FALSE_POSITIVE.
-4. **Judge severity.**
-   - high: changes rights, duties, sanctions or legal certainty, e.g. a fine provision
-     pointing at the wrong EU act, or a retroactive whole law.
-   - medium: a real defect that a reader can resolve with effort.
-   - low: cosmetic, e.g. a typo, or a stale name the law resolves by a general clause.
+1. **Pronađite tekst u NN-u kako je objavljen.** Utvrdite koji je akt (osnovni zakon ili izmjena) uveo navedene riječi.
+   Navedite njegov ELI i članak.
+2. **Provjerite vrijedi li i danas** (2026-12-04). Pregledajte svaku kasniju izmjenu tog zakona u `nn_index.jsonl`,
+   uključujući one koje naš korpus nema. Pogledajte i odluke Ustavnog suda o njemu ako su u predmemoriji. Ako ga je
+   kasniji akt ispravio, odluka je FIXED_LATER, uz taj ELI.
+3. **Pokušajte ga opovrgnuti.** Pretpostavite da detektor griješi dok tekst ne dokaže suprotno. Opravdano ponavljanje,
+   namjerna riječ, upućivanje koje zakon rješava na drugom mjestu: sve je to FALSE_POSITIVE.
+4. **Procijenite ozbiljnost.**
+   - high: mijenja prava, dužnosti, sankcije ili pravnu sigurnost, npr. kaznena odredba koja upućuje na pogrešan akt
+     EU-a ili cijeli zakon s povratnim djelovanjem.
+   - medium: stvaran nedostatak koji čitatelj uz trud može razriješiti.
+   - low: površinska greška, npr. tipfeler ili zastario naziv koji zakon rješava općom odredbom.
 
-## Output
+## Izlaz
 
-Write a JSON list to the path given in your task. One object per candidate:
+JSON popis upišite na putanju navedenu u zadatku. Jedan objekt po kandidatu:
 
 ```
 {"id": "...", "verdict": "CONFIRMED|FIXED_LATER|FALSE_POSITIVE|UNSURE", "severity": "high|medium|low|null",
- "eli_source": "yyyy/n/m", "article": "čl. X st. Y", "quote": "<exact NN text, max 300 chars>",
- "fixed_by": "eli or null", "explanation": "<2-4 sentences, English; Croatian legal terms fine>",
- "fix_suggestion": "<short>"}
+ "eli_source": "yyyy/n/m", "article": "čl. X st. Y", "quote": "<točan tekst iz NN-a, najviše 300 znakova>",
+ "fixed_by": "eli or null", "explanation": "<2-4 rečenice na engleskom; hrvatski pravni pojmovi su u redu>",
+ "fix_suggestion": "<kratko>"}
 ```
 
-Quotes must be copied exactly from NN HTML text, not from our corpus. Finish with a short
-summary of the counts per verdict, and anything systematic you noticed.
+Citate prepišite točno iz HTML-a NN-a, a ne iz našeg korpusa. Završite kratkim sažetkom: broj po vrsti odluke i sve
+sustavno što ste primijetili.

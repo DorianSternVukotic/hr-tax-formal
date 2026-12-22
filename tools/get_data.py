@@ -1,13 +1,12 @@
-"""Download and unpack the data bundles listed in tools/data_manifest.json (the NN cache and the corpora built from
-it), so the pipeline can run. Standard library only.
+"""Preuzima i raspakira podatkovne pakete iz tools/data_manifest.json (predmemoriju NN-a i korpuse izrađene iz nje), da
+se obrada može pokrenuti. Samo standardna biblioteka.
 
-    python -I -X utf8 tools/get_data.py                 both bundles (0.75 GB download, 6.4 GB unpacked)
-    python -I -X utf8 tools/get_data.py nn-cache.zip    only the Narodne novine cache
-    python -I -X utf8 tools/get_data.py --force ...     overwrite files that already exist
+    python -I -X utf8 tools/get_data.py                 oba paketa (preuzima 0,75 GB, raspakirano 6,4 GB)
+    python -I -X utf8 tools/get_data.py nn-cache.zip    samo predmemorija Narodnih novina
+    python -I -X utf8 tools/get_data.py --force ...     prepisuje datoteke koje već postoje
 
-Each zip is checked against its SHA-256 before anything is unpacked, and only paths under the folders the manifest
-names are written. Existing files are kept unless --force. The zips are stored in .data_download/ (ignored by git);
-delete that folder afterwards if you like.
+Svakom se zipu prije raspakiravanja provjerava SHA-256, a pišu se samo putanje u mapama navedenima u manifestu. Postojeće
+datoteke ostaju, osim uz --force. Zipovi se spremaju u .data_download/ (git je zanemaruje); poslije je smijete obrisati.
 """
 import hashlib
 import json

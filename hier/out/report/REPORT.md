@@ -1,6 +1,6 @@
 # Hierarchy of norms in Croatian legislation: a corpus-wide check
 
-Research report, not legal advice. The findings are a reading of the texts published in Narodne novine by language models, checked as described under Method and Limits; they can be wrong. Nothing here has been sent to any authority. To report an error, open an issue with the form 'Report an error in a finding'.
+Research report, not legal advice. The findings are a reading of the texts published in Narodne novine by language models, checked as described under Method and Limits; they can be wrong. Nothing here has been sent to any authority. To report an error, open an issue with the form 'Prijava greške u nalazu' (English is welcome).
 
 ## What was checked
 

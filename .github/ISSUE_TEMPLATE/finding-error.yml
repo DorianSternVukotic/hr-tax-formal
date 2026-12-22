@@ -1,45 +1,43 @@
-name: Report an error in a finding
-description: A finding is wrong, outdated or overstated (Prijavi grešku u nalazu)
-title: "Error in finding "
-labels: ["correction"]
+name: Prijava greške u nalazu
+description: Nalaz je pogrešan, zastario ili pretjeran (report an error in a finding; English is welcome)
+title: "Greška u nalazu "
+labels: ["ispravak"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you. Every report is checked against the texts published in Narodne novine, and the result is
-        recorded in the repository. Please do not include personal data (names, OIB, addresses, case files).
-        Hvala. Svaka prijava provjerava se prema tekstovima objavljenima u Narodnim novinama. Ne upisujte osobne
-        podatke.
+        Hvala. Svaka prijava provjerava se prema tekstovima objavljenima u Narodnim novinama, a ishod se bilježi u
+        repozitoriju. Prijava je javna: ne upisujte osobne podatke (imena, OIB, adrese, sudske spise).
   - type: input
     id: key
     attributes:
-      label: Finding key (oznaka nalaza)
-      description: The key in the first column of the lists, e.g. G207-01 or S21-15.
+      label: Oznaka nalaza
+      description: Oznaka iz prvog stupca popisa, npr. G207-01 ili S21-15.
       placeholder: G207-01
     validations:
       required: true
   - type: dropdown
     id: kind
     attributes:
-      label: What is wrong? (Što nije točno?)
+      label: Što nije točno?
       options:
-        - The provision was repealed, amended or annulled (odredba je ukinuta, izmijenjena ili poništena)
-        - The law does authorise it, elsewhere (zakon to ipak dopušta, u drugoj odredbi)
-        - A quote or provision number is wrong (citat ili broj odredbe nije točan)
-        - A court decision settles it (sudska odluka to rješava)
-        - The finding is overstated or the severity is wrong (nalaz je pretjeran ili ozbiljnost nije točna)
-        - Something else (nešto drugo)
+        - Odredba je stavljena izvan snage, izmijenjena ili ukinuta
+        - Zakon to ipak dopušta, u drugoj odredbi
+        - Citat ili broj odredbe nije točan
+        - Sudska odluka to rješava
+        - Nalaz je pretjeran ili ozbiljnost nije točna
+        - Nešto drugo
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
-      label: Explanation (obrazloženje)
-      description: What is wrong and why. Cite the provision (članak, stavak).
+      label: Obrazloženje
+      description: Što nije točno i zašto. Navedite odredbu (članak, stavak).
     validations:
       required: true
   - type: input
     id: source
     attributes:
-      label: Source (izvor)
-      description: Narodne novine issue or link (e.g. NN 98/2018, or a narodne-novine.nn.hr address), or a court case number.
+      label: Izvor
+      description: Broj Narodnih novina ili poveznica (npr. NN 98/2018 ili adresa na narodne-novine.nn.hr) ili broj sudskog predmeta.

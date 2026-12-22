@@ -1,5 +1,5 @@
-# This repository is public. Everything is ignored unless it is listed below; to publish a new top-level folder,
-# add it here on purpose. Bulk data (the NN cache and the corpora built from it) is shared separately: see AGENTS.md.
+# Ovaj je repozitorij javan. Zanemaruje se sve što nije navedeno niže; novu mapu u korijenu objavljujete tako da je ovdje
+# namjerno dodate. Veliki podaci (predmemorija NN-a i korpusi izrađeni iz nje) dijele se zasebno: vidi AGENTS.md.
 /*
 !/.gitignore
 !/.gitattributes
@@ -16,14 +16,10 @@
 !/sweep/
 !/ingest/
 !/audit/
-!/lean/
-!/model/
-!/oracles/
-!/findings/
-!/literature/
 !/crosscheck/
+!/ranija-istrazivanja/
 
-# everywhere
+# svugdje
 __pycache__/
 *.pyc
 *.log
@@ -33,7 +29,7 @@ __pycache__/
 .env
 *.secret
 
-# bulk or derived data (rebuilt from the NN cache, or in the data bundle)
+# veliki ili izvedeni podaci (izrađuju se iz predmemorije NN-a ili su u podatkovnom paketu)
 /hier/bylaw_corpus/
 /hier/out/*
 !/hier/out/report/
@@ -41,20 +37,31 @@ __pycache__/
 /sweep/corpus/
 /sweep/corpus_stale/
 /sweep/page/
-/lean/.lake/
+/ranija-istrazivanja/lean/.lake/
 /audit/out/
 
-# per-batch text bundles built by make_*_texts.py from the cache
+# tekstovi po paketu koje make_*_texts.py izrađuje iz predmemorije
 /hier/review/lawgroup/
 /hier/review/pilot/
 /hier/review/scale/
 
-# agents' working files; only the shared top-level helper scripts are kept
+# radne datoteke agenata; u gitu su samo pomoćne skripte koje drugi koriste
 /hier/review/scratch/*
-!/hier/review/scratch/*.py
-/hier/review/scratch/bak_*/
+!/hier/review/scratch/art_diff.py
+!/hier/review/scratch/build_all_findings.py
+!/hier/review/scratch/check_adj_quotes.py
+!/hier/review/scratch/corpus_diff.py
+!/hier/review/scratch/fetch_missing.py
+!/hier/review/scratch/fts5_measure.py
+!/hier/review/scratch/gen_ops.py
+!/hier/review/scratch/ids_lookup.py
+!/hier/review/scratch/log_diff.py
+!/hier/review/scratch/method_review.py
+!/hier/review/scratch/shaky_counts.py
+!/hier/review/scratch/show_art.py
+!/hier/review/scratch/usage_window.py
 
-# not ours to publish: third-party consolidated texts and fetched web pages, test material from others
+# nije naše za objavu: tuđi pročišćeni tekstovi, preuzete mrežne stranice i tuđi ispitni materijal
 /crosscheck/*
 !/crosscheck/*.py
 !/crosscheck/CROSSCHECK.md

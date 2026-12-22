@@ -1,20 +1,20 @@
-# How the data flows
+# Kako podaci teku
 
-This page shows, in diagrams, how a Narodne novine act becomes a finding in `hier/out/report/`. The diagrams use
-the same colours throughout:
+Ova stranica u dijagramima pokazuje kako akt iz Narodnih novina postaje nalaz u `hier/out/report/`. Dijagrami svugdje
+koriste iste boje:
 
-| Colour | Meaning |
+| Boja | Značenje |
 |---|---|
-| 🟥 red | outside sources (Narodne novine, EUR-Lex): only a designated `fetch-*` task touches them |
-| 🟧 orange | the local cache (`data/`): read-only for everyone else, `NN_OFFLINE=1` |
-| 🟦 blue | deterministic Python (stdlib only) in `ingest/`, `sweep/`, `hier/` |
-| 🟨 yellow | built data: large, not in git, shipped in `corpora.zip` |
-| 🟪 purple | LLM work: reviewer (Sonnet) and adjudicator (Opus) subagents |
-| 🟩 green | what is committed to git: task board, review outputs, report |
+| 🟥 crvena | vanjski izvori (Narodne novine, EUR-Lex): dira ih samo određeni zadatak `fetch-*` |
+| 🟧 narančasta | lokalna predmemorija (`data/`): svima ostalima samo za čitanje, `NN_OFFLINE=1` |
+| 🟦 plava | deterministički Python (samo standardna biblioteka) u `ingest/`, `sweep/`, `hier/` |
+| 🟨 žuta | izrađeni podaci: veliki, nisu u gitu, dolaze u `corpora.zip` |
+| 🟪 ljubičasta | rad jezičnih modela: podagenti recenzent (Sonnet) i arbitar (Opus) |
+| 🟩 zelena | ono što se sprema u git: ploča zadataka, rezultati recenzija, izvješće |
 
-Counts are from the 2026-12-11 snapshot (`tools/data_manifest.json` names the bundle tag).
+Brojke su iz snimke od 11. prosinca 2026. (oznaku paketa navodi `tools/data_manifest.json`).
 
-## 1. End to end
+## 1. Od početka do kraja
 
 ```mermaid
 flowchart TD
@@ -26,18 +26,18 @@ flowchart TD
     classDef git fill:#d5f5e3,stroke:#229954,color:#145a32,stroke-width:2px
 
     NN["Narodne novine<br/>narodne-novine.nn.hr"]:::ext
-    EU["EUR-Lex SPARQL<br/>by CELEX only"]:::ext
+    EU["EUR-Lex SPARQL<br/>samo prema broju CELEX"]:::ext
 
-    subgraph FETCH["fetch-* task (one process, 2-3 req/s)"]
-        IDX["ingest/index.py<br/>issue listings"]:::code
-        FB["ingest/fetch_bylaws.py<br/>bylaws, laws, USRH"]:::code
-        NNPY["ingest/nn.py<br/>cached client"]:::code
+    subgraph FETCH["zadatak fetch-* (jedan proces, 2-3 zahtjeva u sekundi)"]
+        IDX["ingest/index.py<br/>popisi po brojevima NN-a"]:::code
+        FB["ingest/fetch_bylaws.py<br/>podzakonski propisi, zakoni, USRH"]:::code
+        NNPY["ingest/nn.py<br/>klijent s predmemorijom"]:::code
         EUPY["hier/eurlex.py"]:::code
     end
 
     subgraph CACHE["nn-cache.zip  ->  data/"]
-        RAW["data/raw/<br/>~47k responses: HTML + ELI JSON-LD"]:::cache
-        INDEX["data/nn_index.jsonl<br/>~98k acts: eli + title"]:::cache
+        RAW["data/raw/<br/>~47 tisuća odgovora: HTML + ELI JSON-LD"]:::cache
+        INDEX["data/nn_index.jsonl<br/>~98 tisuća akata: eli + title"]:::cache
         EUC["data/eurlex/"]:::cache
     end
 
@@ -46,19 +46,19 @@ flowchart TD
     INDEX --> FB
     EU --> EUPY --> EUC
 
-    subgraph BUILD["consolidation and catalogues"]
+    subgraph BUILD["pročišćeni tekstovi i katalozi"]
         BA["sweep/build_all.py<br/>+ ingest/consolidate.py"]:::code
         CAT["hier/bylaw_catalog.py"]:::code
         BB["hier/bylaw_build.py"]:::code
         AUTH["hier/authorisations.py<br/>usrh.py, eu_refs.py, ..."]:::code
-        CHK["hier/bylaw_checks.py<br/>H1-H6 mechanical checks"]:::code
+        CHK["hier/bylaw_checks.py<br/>strojne provjere H1-H6"]:::code
     end
 
     subgraph CORP["corpora.zip"]
-        LAWS["sweep/corpus/&lt;law&gt;/<br/>~990 consolidated laws"]:::built
-        BYL["hier/out/bylaws.json<br/>~21.9k bylaw-type acts"]:::built
-        BYC["hier/bylaw_corpus/&lt;eli&gt;/<br/>~2.9k consolidated bylaws"]:::built
-        HOUT["hier/out/*.json<br/>authorisations, deadlines,<br/>candidates, USRH, EU refs"]:::built
+        LAWS["sweep/corpus/&lt;zakon&gt;/<br/>~990 pročišćenih zakona"]:::built
+        BYL["hier/out/bylaws.json<br/>~21,9 tisuća podzakonskih akata"]:::built
+        BYC["hier/bylaw_corpus/&lt;eli&gt;/<br/>~2,9 tisuća pročišćenih propisa"]:::built
+        HOUT["hier/out/*.json<br/>ovlasti, rokovi,<br/>kandidati, USRH, upućivanja na EU"]:::built
     end
 
     RAW --> BA --> LAWS
@@ -70,28 +70,27 @@ flowchart TD
     BYL --> CHK --> HOUT
     LAWS --> CHK
 
-    REV["Batch review pipeline<br/>(section 3)"]:::llm
+    REV["Recenzija po paketima<br/>(odjeljak 3)"]:::llm
     LAWS --> REV
     BYC --> REV
     BYL --> REV
     HOUT --> REV
 
-    subgraph GIT["in git"]
+    subgraph GIT["u gitu"]
         OUT["hier/review/lawgroup_out/<br/>lawgroup_adjudicate/"]:::git
-        REP["hier/out/report/<br/>REPORT.md + appendices"]:::git
+        REP["hier/out/report/<br/>REPORT.md + dodaci"]:::git
         ST["hier/review/STATUS.md"]:::git
     end
     REV --> OUT --> REP
     REP --> ST
 ```
 
-Everything above the "in git" box can be rebuilt from `data/raw/`. Nothing reaches Narodne novine except the
-`fetch-*` box.
+Sve iznad okvira »u gitu« može se ponovno izraditi iz `data/raw/`. Do Narodnih novina dolazi samo okvir `fetch-*`.
 
-## 2. Consolidating one law
+## 2. Izrada pročišćenog teksta jednog zakona
 
-A law is its base text (or the latest official pročišćeni tekst) plus every later amending act, applied as
-instructions in the order they take effect. The result is a dated series of versions; every instruction is logged.
+Zakon je njegov osnovni tekst (ili zadnji službeni pročišćeni tekst) i svaka kasnija izmjena, primijenjena kao niz uputa
+redom kojim stupaju na snagu. Rezultat je niz datiranih inačica, a svaka se uputa bilježi.
 
 ```mermaid
 flowchart LR
@@ -102,12 +101,12 @@ flowchart LR
     classDef warn fill:#fdebd0,stroke:#ca6f1e,color:#784212
     classDef bad fill:#fadbd8,stroke:#c0392b,color:#78281f
 
-    BASE["base act or pročišćeni tekst<br/>data/raw"]:::cache
-    AM["amending acts<br/>title index + ELI 'changed_by'"]:::cache
-    PARSE["ingest/parse.py<br/>blocks, articles, instructions"]:::code
-    EIF["entry_into_force()<br/>date per instruction,<br/>incl. 'osim članka N ...' exceptions"]:::code
-    PATCH["patch_amending_acts()<br/>instructions that amend an<br/>amending act, not the law"]:::code
-    APPLY["Consolidator.apply_one()<br/>OPS regex table:<br/>replace, insert, delete, renumber"]:::code
+    BASE["osnovni akt ili pročišćeni tekst<br/>data/raw"]:::cache
+    AM["izmjene i dopune<br/>kazalo naslova + ELI 'changed_by'"]:::cache
+    PARSE["ingest/parse.py<br/>blokovi, članci, upute"]:::code
+    EIF["entry_into_force()<br/>datum za svaku uputu,<br/>uklj. iznimke 'osim članka N ...'"]:::code
+    PATCH["patch_amending_acts()<br/>upute koje mijenjaju<br/>izmjenu, a ne zakon"]:::code
+    APPLY["Consolidator.apply_one()<br/>tablica izraza OPS:<br/>zamjena, umetanje, brisanje, prenumeriranje"]:::code
 
     BASE --> PARSE
     AM --> PARSE --> EIF --> PATCH --> APPLY
@@ -116,18 +115,18 @@ flowchart LR
     APPLY --> S2["own / amending-act / ignored"]:::warn
     APPLY --> S3["failed / unparsed"]:::bad
 
-    S1 --> VER["versions/&lt;date&gt;.json<br/>articles: num, heading,<br/>part, chapter, paras"]:::built
-    S2 --> LOG["log.json<br/>one row per instruction"]:::built
+    S1 --> VER["versions/&lt;datum&gt;.json<br/>članci: num, heading,<br/>part, chapter, paras"]:::built
+    S2 --> LOG["log.json<br/>jedan redak po uputi"]:::built
     S3 --> LOG
     S3 --> SHAKY["hier/review/make_shaky.py<br/>law_&lt;slug&gt;_SHAKY.txt"]:::bad
     APPLY --> LOG
     VER --> SRC["sources.json, excluded.json"]:::built
 ```
 
-Reviewers get the SHAKY list with every law and must rebuild those articles from the NN acts themselves. The
-regression check is `NN_OFFLINE=1 python -I -X utf8 sweep/check_consolidation.py`.
+Recenzenti uz svaki zakon dobivaju popis SHAKY i te članke moraju sami rekonstruirati iz akata NN-a. Regresijska provjera:
+`NN_OFFLINE=1 python -I -X utf8 sweep/check_consolidation.py`.
 
-## 3. One round of law-group batches
+## 3. Jedan krug paketa po zakonu
 
 ```mermaid
 flowchart TD
@@ -137,20 +136,20 @@ flowchart TD
     classDef git fill:#d5f5e3,stroke:#229954,color:#145a32,stroke-width:2px
     classDef board fill:#eaeded,stroke:#566573,color:#1c2833
 
-    P["plan-r&lt;n&gt;<br/>select_lawgroup.py new TARGET 6"]:::code
+    P["plan-r&lt;n&gt;<br/>select_lawgroup.py new CILJ 6"]:::code
     PB["lawgroup_batches.json<br/>lawgroup_bylaws.json"]:::git
     T["tasks/G&lt;nn&gt;.md<br/>open"]:::board
     P --> PB --> T
 
-    subgraph BATCH["each batch G&lt;nn&gt; (one owner)"]
+    subgraph BATCH["svaki paket G&lt;nn&gt; (jedan vlasnik)"]
         C["task.py claim"]:::board
-        MT["make_group_texts.py<br/>law once + its bylaws + SHAKY<br/>+ Ustav excerpt"]:::code
-        LG["hier/review/lawgroup/G&lt;nn&gt;/<br/>(local only)"]:::built
-        R["Reviewer, Sonnet<br/>LAWGROUP_BRIEF.md"]:::llm
-        RO["lawgroup_out/G&lt;nn&gt;.json<br/>findings with verbatim quotes"]:::git
-        MA["make_group_adjudication.py<br/>high + medium + lapse claims"]:::code
+        MT["make_group_texts.py<br/>zakon jednom + njegovi propisi + SHAKY<br/>+ izvadak iz Ustava"]:::code
+        LG["hier/review/lawgroup/G&lt;nn&gt;/<br/>(samo lokalno)"]:::built
+        R["Recenzent, Sonnet<br/>LAWGROUP_BRIEF.md"]:::llm
+        RO["lawgroup_out/G&lt;nn&gt;.json<br/>nalazi s doslovnim citatima"]:::git
+        MA["make_group_adjudication.py<br/>high + medium + tvrdnje o prestanku"]:::code
         J["J_G&lt;nn&gt;.json"]:::git
-        A["Adjudicator, Opus<br/>ADJ_BRIEF.md, tries to refute"]:::llm
+        A["Arbitar, Opus<br/>ADJ_BRIEF.md, nastoji opovrgnuti"]:::llm
         AO["out_G&lt;nn&gt;.json<br/>confirmed / rejected / unsure"]:::git
         D["task.py done --tokens"]:::board
         C --> MT --> LG --> R --> RO
@@ -158,19 +157,19 @@ flowchart TD
     end
     T --> C
 
-    subgraph INT["integrate-r&lt;n&gt; (one owner)"]
+    subgraph INT["integrate-r&lt;n&gt; (jedan vlasnik)"]
         EV["eval_lawgroup.py<br/>token_usage.py"]:::code
         RT["report_tables.py<br/>report_main.py"]:::code
-        REP["hier/out/report/<br/>STATUS.md round section"]:::git
+        REP["hier/out/report/<br/>odjeljak kruga u STATUS.md"]:::git
         EV --> RT --> REP
     end
     D --> EV
 ```
 
-The reviewer and the adjudicator are separate sessions and never see each other's notes (blind review, AGENTS.md
-rule 8). Every quote in either output is checked by script against `nn.html(eli)` before it is written.
+Recenzent i arbitar zasebne su sesije i nikad ne vide bilješke onog drugog (slijepa recenzija, pravilo 8 u AGENTS.md).
+Svaki citat u oba rezultata prije upisivanja skripta provjerava prema `nn.html(eli)`.
 
-## 4. The task board
+## 4. Ploča zadataka
 
 ```mermaid
 stateDiagram-v2
@@ -180,12 +179,12 @@ stateDiagram-v2
     classDef sBlocked fill:#fadbd8,stroke:#c0392b
 
     [*] --> open: task.py new
-    open --> claimed: claim (first push wins)
-    claimed --> claimed: beat --add (push partial results)
+    open --> claimed: claim (dobiva prvi push)
+    claimed --> claimed: beat --add (šalje djelomične rezultate)
     claimed --> open: release
-    claimed --> blocked: block with a question
+    claimed --> blocked: block uz pitanje
     blocked --> claimed: claim
-    claimed --> claimed: expired after 12 h, claim --takeover
+    claimed --> claimed: isteklo nakon 12 h, claim --takeover
     claimed --> done: done --tokens
     done --> [*]
 
@@ -195,10 +194,10 @@ stateDiagram-v2
     class blocked sBlocked
 ```
 
-Every `task.py` command pulls with `--rebase --autostash` and pushes at once, so a claim is visible within seconds.
-Only the session that claimed a task runs git; subagents only write files.
+Svaka naredba `task.py` povlači s `--rebase --autostash` i odmah šalje, pa je preuzimanje vidljivo za nekoliko sekundi.
+Git pokreće samo sesija koja je preuzela zadatak; podagenti samo pišu datoteke.
 
-## 5. What lives where
+## 5. Što gdje stoji
 
 ```mermaid
 flowchart LR
@@ -207,26 +206,26 @@ flowchart LR
     classDef git fill:#d5f5e3,stroke:#229954,color:#145a32,stroke-width:2px
     classDef local fill:#f2f3f4,stroke:#909497,color:#424949,stroke-dasharray: 4 3
 
-    subgraph G["git (public repo)"]
-        G1["code: ingest/ sweep/ hier/ tools/"]:::git
-        G2["briefs, tasks/, review + adjudication JSON"]:::git
+    subgraph G["git (javni repozitorij)"]
+        G1["kod: ingest/ sweep/ hier/ tools/"]:::git
+        G2["upute, tasks/, JSON recenzenata i arbitara"]:::git
         G3["hier/out/report/, STATUS.md"]:::git
     end
-    subgraph R["GitHub release (tools/get_data.py, SHA-256 checked)"]
-        Z1["nn-cache.zip, ~0.75 GB together<br/>data/raw, nn_index.jsonl, data/eurlex"]:::cache
+    subgraph R["izdanje na GitHubu (tools/get_data.py, provjera SHA-256)"]
+        Z1["nn-cache.zip, zajedno ~0,75 GB<br/>data/raw, nn_index.jsonl, data/eurlex"]:::cache
         Z2["corpora.zip<br/>sweep/corpus, hier/bylaw_corpus,<br/>corpus/, hier/out/*.json"]:::built
     end
-    subgraph L["local only, never committed"]
+    subgraph L["samo lokalno, nikad u gitu"]
         L1["hier/review/lawgroup/G&lt;nn&gt;/"]:::local
-        L2["hier/review/scratch/&lt;batch&gt;/ helpers"]:::local
-        L3["data/zakonhr/, fetch logs"]:::local
+        L2["hier/review/scratch/&lt;paket&gt;/ pomoćne skripte"]:::local
+        L3["data/zakonhr/, zapisi preuzimanja"]:::local
     end
-    CL["your clone: data/, sweep/corpus/,<br/>hier/bylaw_corpus/, hier/out/*.json"]:::built
-    G1 -->|"maintainer: make_data_bundle.py"| Z2
+    CL["vaš klon: data/, sweep/corpus/,<br/>hier/bylaw_corpus/, hier/out/*.json"]:::built
+    G1 -->|"voditelj: make_data_bundle.py"| Z2
     Z1 -->|"get_data.py"| CL
     Z2 -->|"get_data.py"| CL
     CL --> L1
 ```
 
-A change to the consolidation code (`ingest/consolidate.py`) only reaches other people's texts once the maintainer
-rebuilds `corpora.zip`; until then everyone else reviews against the previous build.
+Izmjena koda za pročišćavanje (`ingest/consolidate.py`) do tuđih tekstova dolazi tek kad voditelj projekta ponovno izradi
+`corpora.zip`; dotad svi ostali recenziraju prema prethodnoj izradi.

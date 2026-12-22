@@ -138,7 +138,7 @@ def main() -> None:
     w("# Hierarchy of norms in Croatian legislation: a corpus-wide check\n")
     w("Research report, not legal advice. The findings are a reading of the texts published in Narodne novine by "
       "language models, checked as described under Method and Limits; they can be wrong. Nothing here has been sent "
-      "to any authority. To report an error, open an issue with the form 'Report an error in a finding'.\n")
+      "to any authority. To report an error, open an issue with the form 'Prijava greške u nalazu' (English is welcome).\n")
     w("## What was checked\n")
     w("The order Ustav > international treaties and EU law > zakoni > podzakonski propisi, over the whole "
       f"Narodne novine corpus in our cache ({n(cp['index'])} acts indexed). Five questions:\n")

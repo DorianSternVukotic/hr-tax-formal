@@ -1,16 +1,16 @@
-"""Build the public data bundles (maintainer only) and record them in tools/data_manifest.json.
+"""Izrađuje javne podatkovne pakete (samo voditelj projekta) i upisuje ih u tools/data_manifest.json.
 
-    python -I -X utf8 tools/make_data_bundle.py TAG [OUT_DIR]      e.g. data-2026-12-10 dist
+    python -I -X utf8 tools/make_data_bundle.py TAG [OUT_DIR]      npr. data-2026-12-10 dist
 
-nn-cache.zip  data/raw/ (Narodne novine acts and metadata as fetched, including the yearly Kazalo files in
-              data/raw/kazalo/), data/nn_index.jsonl, data/nn_kazalo.jsonl (official type, issuer and status per
-              ELI, built by ingest/kazalo.py), data/eurlex/
-corpora.zip   texts and catalogues built from the cache: sweep/corpus/, hier/bylaw_corpus/, corpus/, hier/out/*.json
+nn-cache.zip  data/raw/ (akti i metapodaci Narodnih novina kako su preuzeti, uključujući godišnja kazala u
+              data/raw/kazalo/), data/nn_index.jsonl, data/nn_kazalo.jsonl (službena vrsta, donositelj i status po
+              ELI-ju, izrađuje ingest/kazalo.py), data/eurlex/
+corpora.zip   tekstovi i katalozi izrađeni iz predmemorije: sweep/corpus/, hier/bylaw_corpus/, corpus/, hier/out/*.json
 
-Left out on purpose: data/zakonhr/ and other third-party copies, fetch logs, backups. Paths inside the zips are
-relative to the repository root, so tools/get_data.py unpacks them in place. Then publish with
+Namjerno izostavljeno: data/zakonhr/ i druge tuđe kopije, zapisi preuzimanja, sigurnosne kopije. Putanje u zipovima
+polaze od korijena repozitorija, pa ih tools/get_data.py raspakira na mjesto. Zatim objavite s
     gh release create TAG OUT_DIR/nn-cache.zip OUT_DIR/corpora.zip --title ... --notes ...
-and commit tools/data_manifest.json.
+i spremite tools/data_manifest.json u git.
 """
 import hashlib
 import json
@@ -49,7 +49,7 @@ def main():
     tag = sys.argv[1]
     out = Path(sys.argv[2] if len(sys.argv) > 2 else ROOT / "dist")
     out.mkdir(parents=True, exist_ok=True)
-    manifest = {"tag": tag, "repo": "DorianSternVukotic/hr-tax-formal",
+    manifest = {"tag": tag, "repo": "DorianSternVukotic/pregled-hrvatskog-zakonodavstva",
                 "created_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                 "source": "Narodne novine (narodne-novine.nn.hr), official texts; EUR-Lex SPARQL results (c) European Union",
                 "bundles": {}}

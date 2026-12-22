@@ -1,137 +1,131 @@
-# Croatian bylaws against their laws
+# Pregled hrvatskog zakonodavstva
 
-Croatian ministries, the Government and public bodies issue thousands of bylaws (pravilnici, uredbe, odluke,
-naredbe) under the authority of a law. A bylaw may only flesh out what its law allows. This project read 2,738 of
-the bylaws published in Narodne novine against the laws that authorise them, the Ustav and EU law, and lists the
-places it found where a bylaw goes further than its law, contradicts it, or was left behind when the law changed.
+Ministarstva, Vlada i javna tijela na temelju zakona donose tisuće podzakonskih propisa: pravilnika, uredbi, odluka i
+naredbi. Takav propis smije samo razraditi ono što zakon dopušta. Ovaj projekt pročitao je 2.738 podzakonskih propisa
+objavljenih u Narodnim novinama, usporedio ih sa zakonima na kojima počivaju, s Ustavom i s pravom Europske unije te
+popisao mjesta na kojima propis ide dalje od zakona, proturječi mu ili je zaostao kad se zakon promijenio.
 
-*Ukratko na hrvatskom: [niže](#ukratko).*
+*In English: [below](#in-english).*
 
-## Results in numbers
+## Rezultati u brojkama
 
 | | |
 |---|---|
-| Bylaws read | 2,738 |
-| Bylaws with at least one confirmed defect | 1,439 |
-| Confirmed defects (findings) | 2,588 |
-| of which high severity | 1,126, in 806 bylaws |
-| The bylaw goes beyond what the law authorises (ultra vires) | 1,087 |
-| The bylaw contradicts the law (contra legem) | 885 |
-| The bylaw leaves binding rules to documents published only on a website (the Ustav, čl. 90, requires publication) | 150 |
-| Other (missing required content, procedure, remedies, sub-delegation, EU law, retroactivity...) | 466 |
+| Pročitani podzakonski propisi | 2.738 |
+| Propisi s barem jednim potvrđenim nedostatkom | 1.439 |
+| Potvrđeni nedostaci (nalazi) | 2.588 |
+| od toga visoke ozbiljnosti | 1.126, u 806 propisa |
+| Propis izlazi izvan ovlasti koju daje zakon (ultra vires) | 1.087 |
+| Propis proturječi zakonu (contra legem) | 885 |
+| Obvezna pravila prepuštena dokumentima objavljenima samo na mrežnoj stranici (Ustav, čl. 90., traži objavu) | 150 |
+| Ostalo (nedostaje propisani sadržaj, postupak donošenja, pravni lijekovi, prijenos ovlasti, pravo EU-a, povratno djelovanje…) | 466 |
 
-**These shares do not describe all Croatian bylaws.** About 6,700 base bylaws appear to be in force; the ones read
-were mostly taken in order of risk, so "half of the bylaws read have a defect" must not be turned into "half of all
-bylaws". The list is not complete either: the reviewers miss defects, also in the bylaws they read.
+**Ovi udjeli ne opisuju sve hrvatske podzakonske propise.** Prema našem popisu na snazi je oko 6.700 osnovnih
+podzakonskih propisa, a pročitani su birani uglavnom redom prema riziku. Zato se »polovica pročitanih propisa ima
+nedostatak« ne smije pretvoriti u »polovica svih propisa«. Popis nije ni potpun: recenzenti propuštaju nedostatke i u
+propisima koje su pročitali.
 
-**High severity** means the bylaw limits a right, imposes a duty, fee or sanction, or removes a legal remedy
-without a basis in law, or applies retroactively to someone's detriment.
+**Visoka ozbiljnost** znači da propis bez zakonske osnove ograničava pravo, nameće obvezu, naknadu ili sankciju, ukida
+pravni lijek ili djeluje unatrag na nečiju štetu.
 
-## Where to look
+## Gdje što pronaći
 
-- [`hier/out/report/high_findings.md`](hier/out/report/high_findings.md): every high-severity finding, one line
-  each, with a link to the bylaw in Narodne novine.
-- [`hier/out/report/all_findings.csv`](hier/out/report/all_findings.csv): all 2,588 findings in one table, for
-  a spreadsheet.
-- [`hier/out/report/appendix_A_bylaws.md`](hier/out/report/appendix_A_bylaws.md): each finding in full: the
-  provision, the exact words of the bylaw and of the law, and the reasoning.
-- [`hier/out/report/REPORT.md`](hier/out/report/REPORT.md): the report: what was checked, the main results,
-  Constitutional Court cases, method, limits and cost.
+- [`hier/out/report/high_findings.md`](hier/out/report/high_findings.md): svi nalazi visoke ozbiljnosti, svaki u jednom
+  retku, s poveznicom na propis u Narodnim novinama.
+- [`hier/out/report/all_findings.csv`](hier/out/report/all_findings.csv): svih 2.588 nalaza u jednoj tablici.
+- [`hier/out/report/appendix_A_bylaws.md`](hier/out/report/appendix_A_bylaws.md): svaki nalaz u cijelosti: odredba,
+  točne riječi propisa i zakona te obrazloženje.
+- [`hier/out/report/REPORT.md`](hier/out/report/REPORT.md): izvješće: što je provjereno, glavni rezultati, predmeti
+  Ustavnog suda, metoda, ograničenja i trošak.
 
-## How to check a finding yourself
+Izvješće i obrazloženja nalaza napisani su na engleskom, a citati propisa na hrvatskom.
 
-1. Take its key (e.g. `G102-09`) from either list and search for it in `appendix_A_bylaws.md`.
-2. There you find the bylaw's provision and its words (»...«), the law's provision and its words, and why they
-   conflict. Every quote was compared by script with the text published in Narodne novine.
-3. Open the bylaw through its link (`https://narodne-novine.nn.hr/eli/sluzbeni/<year>/<issue>/<number>`) and the
-   law it rests on, and read the provisions side by side. The reasoning names the amending acts that were
-   checked.
+## Kako sami provjeriti nalaz
 
-## How the findings were made
+1. Uzmite oznaku nalaza (npr. `G102-09`) s bilo kojeg popisa i potražite je u `appendix_A_bylaws.md`.
+2. Ondje su odredba podzakonskog propisa i njezine riječi (»...«), odredba zakona i njezine riječi te zašto su u sukobu.
+   Svaki citat skripta je usporedila s tekstom objavljenim u Narodnim novinama.
+3. Otvorite propis preko poveznice (`https://narodne-novine.nn.hr/eli/sluzbeni/<godina>/<broj>/<akt>`) i zakon na kojem
+   počiva pa pročitajte odredbe usporedno. U obrazloženju piše koje su izmjene i dopune provjerene.
 
-The reading was done by language models (Anthropic's Claude) working from the official texts in Narodne novine:
+## Kako su nalazi nastali
 
-- A **reviewer** read each bylaw together with the articles of its law (and every act amending them), the Ustav
-  and, where relevant, EU law, and reported each conflict with verbatim quotes, a category, a severity and a
-  confidence.
-- A separate **adjudicator**, on a stronger model and told to refute the finding, re-read the texts and
-  confirmed, rejected or left it unsure. Only confirmed findings are counted. (In the first 40-bylaw pilot,
-  findings below high severity that two independent reviewers both reported were counted without adjudication.)
-- **Scripts** checked every quote against the published text, dropped findings on bylaws later found to be
-  repealed, and matched findings against the Constitutional Court decisions published in Narodne novine.
-- **Checks of the checks:** 30 confirmed findings of the second round, drawn at random, went to a fresh
-  adjudicator who did not see the first verdict; 26 were confirmed again (87%, including all 5 high-severity
-  ones). The third and main round, which gave 2,090 of the 2,588 findings, has had only a small blind check: 11
-  verdicts, of which 8 came out the same, and two confirmed findings were rejected the second time. Expect some of
-  the findings listed here to be wrong. The step-by-step history, including what was tried and dropped, is in [`hier/review/STATUS.md`](hier/review/STATUS.md); the instructions given to
-  reviewers and adjudicators are the `*_BRIEF.md` files in [`hier/review/`](hier/review/).
+Čitali su jezični modeli (Claude, tvrtka Anthropic), i to službene tekstove iz Narodnih novina:
 
-## Read this before relying on anything here
+- **Recenzent** je svaki propis pročitao zajedno s člancima njegova zakona (i svim izmjenama), s Ustavom i, gdje je
+  trebalo, s pravom EU-a te prijavio svaki sukob uz doslovne citate, vrstu, ozbiljnost i sigurnost.
+- Zaseban **arbitar**, jači model sa zadatkom da nalaz opovrgne, ponovno je pročitao tekstove i nalaz potvrdio, odbio
+  ili ostavio otvorenim. Broje se samo potvrđeni nalazi. (U početnom pilotu od 40 propisa bez arbitra su se brojili
+  nalazi niže ozbiljnosti koje su neovisno prijavila oba recenzenta.)
+- **Skripte** su provjerile svaki citat prema objavljenom tekstu, izbacile nalaze o propisima za koje se pokazalo da
+  više ne vrijede i usporedile nalaze s odlukama Ustavnog suda objavljenima u Narodnim novinama.
+- **Provjera provjere:** 30 nasumce izabranih potvrđenih nalaza drugog kruga dobio je novi arbitar koji nije vidio prvu
+  odluku; ponovno je potvrdio 26 (87 %, među njima svih 5 visoke ozbiljnosti). Treći i glavni krug, iz kojeg je 2.090
+  od 2.588 nalaza, imao je samo malu takvu provjeru: od 11 odluka 8 je bilo isto, a dva potvrđena nalaza drugi su put
+  odbijena. Očekujte da su neki od ovdje popisanih nalaza pogrešni. Povijest rada korak po korak, uključujući ono što
+  je isprobano i odbačeno, u [`hier/review/STATUS.md`](hier/review/STATUS.md) je (na engleskom); upute dane
+  recenzentima i arbitrima datoteke su `*_BRIEF.md` u [`hier/review/`](hier/review/). Recenzenti su radili prema
+  engleskim izvornicima tih uputa, koji su sačuvani u povijesti repozitorija (prevedene su 22. prosinca 2026.).
 
-- This is research, not legal advice. A confirmed finding is a well-founded legal argument with exact quotes,
-  not a court ruling, and no finding has been reviewed by a court or by the body that issued the bylaw.
-- The models worked from the published texts only: no legislative history, no ministry practice, no
-  unpublished acts. They can miss an amendment or an authorisation elsewhere in the law. Confidence is marked
-  on each finding: *sigurno* (the text shows it), *argument* (a serious legal argument), *pitanje* (an open
-  question).
-- Not covered: acts published outside Narodne novine (municipal acts, many agency rules), and court practice
-  other than the Constitutional Court.
-- The full list of limits is in the report's [Limits](hier/out/report/REPORT.md#limits) section.
+## Pročitajte prije nego što se oslonite na išta odavde
 
-## Corrections
+- Ovo je istraživanje, a ne pravni savjet. Potvrđeni nalaz utemeljen je pravni argument s točnim citatima, a ne sudska
+  odluka. Nijedan nalaz nije pregledao sud ni tijelo koje je propis donijelo.
+- Modeli su radili samo prema objavljenim tekstovima: bez povijesti donošenja zakona, prakse ministarstava i
+  neobjavljenih akata. Mogu previdjeti izmjenu ili ovlast na drugom mjestu u zakonu. Uz svaki nalaz stoji koliko je
+  siguran: *sigurno* (vidi se iz teksta), *argument* (ozbiljan pravni argument), *pitanje* (otvoreno pitanje).
+- Nije obuhvaćeno: akti objavljeni izvan Narodnih novina (općinski akti, mnoga pravila agencija) i sudska praksa osim
+  prakse Ustavnog suda.
+- Potpun popis ograničenja nalazi se u odjeljku [Limits](hier/out/report/REPORT.md#limits) izvješća.
 
-To report an error, open an issue with the form **Report an error in a finding** (*Issues → New issue*). Each
-report is checked against the published texts and the outcome is recorded here. Corrections so far:
+## Ispravci
 
-- [`hier/review/court_annulled.json`](hier/review/court_annulled.json): findings dropped because the
-  Constitutional Court had already annulled the provision (1 so far).
-- Findings on bylaws that turned out to be repealed or lapsed are dropped automatically (see `REPORT.md`).
+Grešku prijavite obrascem **Prijava greške u nalazu** (*Issues → New issue*). Svaka prijava provjerava se prema
+objavljenim tekstovima, a ishod se bilježi ovdje. Dosadašnji ispravci:
 
-## Ukratko
+- [`hier/review/court_annulled.json`](hier/review/court_annulled.json): nalazi izbačeni jer je Ustavni sud odredbu već
+  ukinuo (dosad 1).
+- Nalazi o propisima za koje se pokazalo da su stavljeni izvan snage ili su prestali vrijediti izbacuju se automatski
+  (vidi `REPORT.md`).
 
-Projekt provjerava podzakonske propise (pravilnike, uredbe, odluke, naredbe) objavljene u Narodnim novinama:
-imaju li uporište u zakonu na temelju kojeg su doneseni, jesu li u skladu s njim, s Ustavom i s pravom
-Europske unije. Pročitano je 2.738 propisa, od oko 6.700 koji su prema našem popisu na snazi, i to uglavnom
-redom prema riziku, pa se udjeli ne smiju prenositi na sve propise. U 1.439 pročitanih potvrđen je barem jedan nedostatak, ukupno 2.588
-nalaza, od toga 1.126 ozbiljnih: propis bez zakonske osnove ograničava pravo, nameće obvezu, naknadu ili
-sankciju, uskraćuje pravni lijek ili djeluje unatrag na štetu građana.
+## Što je još u repozitoriju
 
-Nalaze su izradili jezični modeli (Claude) čitajući službene tekstove. Svaki nalaz zasebno je provjerio drugi
-model kojem je zadatak bio nalaz opovrgnuti (osim dijela manje ozbiljnih nalaza iz početnog pilota, koje su
-neovisno prijavila dva modela), a svaki citat skripta je usporedila s tekstom objavljenim u Narodnim novinama. Ovo nije pravni savjet ni sudska odluka: nalaz je utemeljen pravni argument s doslovnim
-citatima i može biti pogrešan.
-
-- Svi ozbiljni nalazi: [`high_findings.md`](hier/out/report/high_findings.md); svi nalazi u tablici:
-  [`all_findings.csv`](hier/out/report/all_findings.csv); obrazloženja i citati:
-  [`appendix_A_bylaws.md`](hier/out/report/appendix_A_bylaws.md) (potražite oznaku nalaza, npr. `G102-09`).
-- Grešku možete prijaviti obrascem **Report an error in a finding** (*Issues → New issue*); obrazac je
-  dvojezičan.
-
-## What else is in this repository
-
-| Folder | Contents |
+| Mapa | Sadržaj |
 |---|---|
-| `hier/` | This review: code, catalogue of bylaws, review and adjudication records (`hier/review/`), results (`hier/out/report/`) |
-| `ingest/` | Download of Narodne novine and consolidation of laws from the base act and its amendments |
-| `tools/` | Data download, full-text search of the cached texts, the task board |
-| `tasks/` | The task board: who worked on what |
-| `sweep/` | An earlier sweep of the laws for drafting faults |
-| `lean/`, `model/`, `oracles/`, `findings/` | An earlier part of the project: a formal model of Croatian personal taxation and contributions, and its report |
+| `hier/` | Ovaj pregled: kod, katalog podzakonskih propisa, zapisi recenzenata i arbitara (`hier/review/`), rezultati (`hier/out/report/`). Tijek obrade u dijagramima: [`hier/PIPELINE.md`](hier/PIPELINE.md) |
+| `ingest/` | Preuzimanje Narodnih novina i izrada pročišćenih tekstova iz osnovnog zakona i izmjena |
+| `tools/` | Preuzimanje podataka, pretraživanje cijelog teksta, ploča zadataka |
+| `tasks/` | Ploča zadataka: tko je na čemu radio |
+| `sweep/`, `audit/`, `crosscheck/` | Raniji pregled zakona na snazi: greške u izradi teksta (pogrešna upućivanja, neprovedive izmjene) i njihova provjera |
+| [`ranija-istrazivanja/`](ranija-istrazivanja/) | Prvi dio projekta: formalni model poreza na dohodak i doprinosa u jeziku Lean, njegovo izvješće i pregled literature |
 
-## Data
+## Podaci
 
-The laws and bylaws under review are a separate public download (0.75 GB, 6.4 GB unpacked): run
-`python -I -X utf8 tools/get_data.py` in the repository root. It fetches the Narodne novine cache and the
-consolidated texts built from it from this repository's release, checks them and unpacks them in place. Source:
-Narodne novine (narodne-novine.nn.hr), official texts; EUR-Lex data (© European Union).
+Tekstovi zakona i podzakonskih propisa preuzimaju se zasebno (0,75 GB, raspakirano 6,4 GB): u korijenskoj mapi
+repozitorija pokrenite `python -I -X utf8 tools/get_data.py`. Skripta preuzima predmemoriju Narodnih novina i iz nje
+izrađene pročišćene tekstove, provjerava ih i raspakira na njihova mjesta. Izvor: Narodne novine
+(narodne-novine.nn.hr), službeni tekstovi; podaci EUR-Lexa (© Europska unija).
 
-## Contributing
+## Kako sudjelovati
 
-Read [`AGENTS.md`](AGENTS.md) first: it has the rules (no outreach to authorities, cache-only access to Narodne
-novine, standard-library Python) and the task board in `tasks/`, where work is claimed before it starts. It
-applies to people and to AI agents alike.
+Najprije pročitajte [`AGENTS.md`](AGENTS.md): ondje su pravila (bez obraćanja tijelima vlasti, Narodne novine samo iz
+predmemorije, samo standardna biblioteka Pythona) i opis ploče zadataka u mapi `tasks/`, na kojoj se posao preuzima
+prije početka. Vrijedi jednako za ljude i za AI agente.
 
-## License
+## Licenca
 
-Code: MIT ([`LICENSE`](LICENSE)). Reports, findings and data: CC BY 4.0 ([`LICENSE-CONTENT.md`](LICENSE-CONTENT.md)).
-The texts of Narodne novine and EUR-Lex keep their own terms.
+Kod: MIT ([`LICENSE`](LICENSE)). Izvješća, nalazi i podaci: CC BY 4.0 ([`LICENSE-CONTENT.md`](LICENSE-CONTENT.md)).
+Tekstovi Narodnih novina i EUR-Lexa zadržavaju vlastite uvjete.
+
+## In English
+
+This project (*Review of Croatian Legislation*, formerly `hr-tax-formal`) checks Croatian bylaws published in Narodne
+novine against the laws that authorise them, the Constitution and EU law. Language models read 2,738 bylaws, mostly in
+order of risk, out of about 6,700 apparently in force, and 1,439 of them have at least one confirmed defect: 2,588
+findings, 1,126 of high severity. A separate model tried to refute each finding (except some lower-severity findings of
+the first pilot, which two models reported independently), and a script checked every quote. This is
+research, not legal advice, and some findings will be wrong. The shares must not be read as shares of all bylaws.
+
+The [report](hier/out/report/REPORT.md) and the reasoning of every finding
+([`appendix_A_bylaws.md`](hier/out/report/appendix_A_bylaws.md)) are in English; the instructions are in Croatian. Error
+reports in English are welcome.

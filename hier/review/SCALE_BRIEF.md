@@ -1,19 +1,16 @@
-# Scaled semantic review: one reviewer per bylaw
+# Proširena sadržajna recenzija: jedan recenzent po propisu
 
-Same task, rules and output format as `hier/review/PILOT_BRIEF.md` (read it first). The
-differences:
+Isti zadatak, pravila i oblik izlaza kao u `hier/review/PILOT_BRIEF.md` (najprije pročitajte tu datoteku). Razlike:
 
-- Inputs are in `hier/review/scale/<yyyy_n_m>/` (same files as the pilot folders), plus
+- Ulazi su u `hier/review/scale/<yyyy_n_m>/` (iste datoteke kao u mapama pilota), a uz njih je
   `hier/review/scale/ustav_excerpt.txt`.
-- You are the only reviewer of these bylaws. Everything you rate `sigurno` or `argument`
-  with severity `medium` or `high` goes to an adjudicator, who will try to refute it. So:
-  - check the amending acts of the law (`law_<slug>_acts.txt`, then `nn.html(eli)`) before
-    you claim the law lacks something;
-  - check whether another law gives the authorisation (ZUP, ZUS, the GDPR implementation
-    act, sector laws named in the preamble);
-  - check quotes with a script against `nn.html(eli)` text before writing them.
-- Do not open `hier/gold/` or other reviewers' output folders.
-- Use your own scratch folder `hier/review/scratch/<your batch id>/` for any helper
-  scripts; do not write anywhere else except your output file.
-- Write the output JSON to the path in your task. Finish with counts by severity and
-  confidence, and the strongest 3 findings in one line each.
+- Vi ste jedini recenzent ovih propisa. Sve što ocijenite kao `sigurno` ili `argument` uz ozbiljnost `medium` ili `high`
+  ide arbitru, koji će to nastojati opovrgnuti. Zato:
+  - prije tvrdnje da u zakonu nečega nema provjerite njegove izmjene (`law_<slug>_acts.txt`, zatim `nn.html(eli)`);
+  - provjerite daje li ovlast drugi zakon (ZUP, ZUS, zakon o provedbi GDPR-a, posebni zakoni navedeni u preambuli);
+  - citate prije upisivanja skriptom provjerite prema tekstu `nn.html(eli)`.
+- Ne otvarajte `hier/gold/` ni izlazne mape drugih recenzenata.
+- Za pomoćne skripte koristite vlastitu mapu `hier/review/scratch/<your batch id>/`; osim u izlaznu datoteku nigdje
+  drugdje ne pišite.
+- Izlazni JSON upišite na putanju iz zadatka. Završite brojem po ozbiljnosti i sigurnosti te s 3 najjača nalaza, svaki u
+  jednom retku.

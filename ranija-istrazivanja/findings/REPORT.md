@@ -1,6 +1,6 @@
 # Croatian tax law, formalised: drafting faults, model validation, cliffs and regime arbitrage
 
-*hr-tax-formal, report of 3 December 2026. Research document, not legal advice: nothing here has been sent to or filed with any authority.*
+*Pregled hrvatskog zakonodavstva, report of 3 December 2026. Research document, not legal advice. Paths starting with `lean/`, `model/`, `oracles/` or `findings/` are inside `ranija-istrazivanja/`; all others start at the repository root.*
 
 ## 1. Summary
 
@@ -297,15 +297,15 @@ Zakon o porezu na dobit čl. 28 sets the rate by **revenue**, 10 % up to 1.000.0
 ## 8. Reproduce
 
 ```
-cd hr-tax-formal
+cd pregled-hrvatskog-zakonodavstva
 # corpus (needs network on first run; cached afterwards)
 python -I -X utf8 ingest/build.py zpd 2016/115/2525 2020/32/692        # likewise opz, zlp, doprinosi, pravilnik-pd
 python -I -X utf8 audit/refs.py; python -I -X utf8 audit/group_refs.py; python -I -X utf8 audit/detect.py
 # certificates and model parameters
 python -I -X utf8 audit/gen_lean_faults.py
 python -I -X utf8 ingest/build.py pausal 2020/1/1 2021/1/6 2022/156/2543 2023/15/282 2024/1/4 2025/16/149
-python -I -X utf8 model/gen_params.py; python -I -X utf8 model/gen_se_params.py
-cd lean && ~/.elan/bin/lake build                                     # about 1 minute; checks all 175 theorems
+python -I -X utf8 ranija-istrazivanja/model/gen_params.py; python -I -X utf8 ranija-istrazivanja/model/gen_se_params.py
+cd ranija-istrazivanja/lean && ~/.elan/bin/lake build                                     # about 1 minute; checks all 175 theorems
 ~/.elan/bin/lake env ~/.elan/bin/lean --run scripts/Scan.lean ../findings   # wage scans, about 30 s
 ~/.elan/bin/lake env ~/.elan/bin/lean --run scripts/ScanSE.lean ../findings # regime scan, seconds
 ```

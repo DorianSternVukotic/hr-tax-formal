@@ -1,22 +1,22 @@
-"""Task board in git: claim work before starting it, push progress as you go.
+"""Ploča zadataka u gitu: preuzmite zadatak prije početka i šaljite napredak u hodu.
 
-One file per task in tasks/<ID>.md. Every command pulls first and pushes at once, so the remote is the single source of
-truth and a claim is visible to everyone within seconds. Two people claiming the same task both edit the same header
-lines, so the second push is rejected and its rebase conflicts: that claimant loses cleanly and is told who won.
+Jedna datoteka po zadatku, tasks/<ID>.md. Svaka naredba najprije povuče promjene i odmah pošalje svoje, pa je udaljeni
+repozitorij jedini izvor istine, a preuzimanje svi vide za nekoliko sekundi. Kad dvoje preuzima isti zadatak, mijenjaju
+iste retke zaglavlja, pa se drugi push odbija i njegov rebase javlja sukob: taj čisto gubi i dozna tko je bio brži.
 
-    python -I -X utf8 tools/task.py list [--all]          open and claimed tasks (pulls first)
+    python -I -X utf8 tools/task.py list [--all]          otvoreni i preuzeti zadaci (najprije povuče promjene)
     python -I -X utf8 tools/task.py show ID
     python -I -X utf8 tools/task.py new ID [ID ...] --title T [--body B] [--depends X,Y] [--claim] [--add PATH ...]
     python -I -X utf8 tools/task.py claim ID [--takeover] [--hours 12]
-    python -I -X utf8 tools/task.py beat ID "progress note" [--add PATH ...] [--hours 12]
-    python -I -X utf8 tools/task.py done ID "result note" [--add PATH ...] [--tokens N]
-    python -I -X utf8 tools/task.py release ID "why"
-    python -I -X utf8 tools/task.py block ID "what is needed"
-    python -I -X utf8 tools/task.py note ID "text"        anyone: question or remark on any task
+    python -I -X utf8 tools/task.py beat ID "napredak" [--add PATH ...] [--hours 12]
+    python -I -X utf8 tools/task.py done ID "rezultat" [--add PATH ...] [--tokens N]
+    python -I -X utf8 tools/task.py release ID "zašto"
+    python -I -X utf8 tools/task.py block ID "što je potrebno"
+    python -I -X utf8 tools/task.py note ID "tekst"       bilo tko: pitanje ili napomena uz bilo koji zadatak
 
-Who you are: --as OWNER, or `git config task.owner "<person>/<agent>"` (e.g. alice/claude-code, bob/codex).
---add PATH stages and commits those files in the same push as the board update (results, partial outputs).
-Stdlib only. Never force-pushes. Run from anywhere inside the repository.
+Tko ste: --as VLASNIK ili `git config task.owner "<osoba>/<agent>"` (npr. alice/claude-code, bob/codex).
+--add PATH te datoteke (rezultate, djelomične izlaze) sprema i šalje u istom pushu s izmjenom ploče.
+Samo standardna biblioteka. Nikad force-push. Pokrećite odakle god unutar repozitorija.
 """
 import argparse
 import datetime as dt

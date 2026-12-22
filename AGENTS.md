@@ -1,79 +1,90 @@
-# Working in this repository (people and AI agents)
+# Rad u ovom repozitoriju (ljudi i AI agenti)
 
-This file is the single set of instructions for everyone who works here: people, Claude Code, Codex, Gemini CLI,
-Cursor and any other agent. `CLAUDE.md` and `GEMINI.md` only point here. Read all of it before your first change.
+Ova je datoteka jedini skup uputa za sve koji ovdje rade: ljude, Claude Code, Codex, Gemini CLI, Cursor i svakog drugog
+agenta. `CLAUDE.md` i `GEMINI.md` samo upućuju ovamo. Pročitajte je cijelu prije prve izmjene.
 
-The project checks Croatian bylaws (pravilnici, uredbe, odluke) against the laws that authorise them, the Ustav
-and EU law. Results are in `hier/out/report/`; the history of each round is in `hier/review/STATUS.md`.
-It is research, not legal advice: consolidated texts marked `UNVERIFIED` are machine-built and can be wrong.
+Projekt **Pregled hrvatskog zakonodavstva** provjerava podzakonske propise (pravilnike, uredbe, odluke) prema zakonima
+na temelju kojih su doneseni, prema Ustavu i prema pravu EU-a. Rezultati su u `hier/out/report/`, a povijest svakog
+kruga u `hier/review/STATUS.md`. Ovo je istraživanje, a ne pravni savjet: pročišćeni tekstovi s oznakom `UNVERIFIED`
+izrađeni su strojno i mogu biti pogrešni.
 
-## 1. Rules (binding for every person and agent)
+**Jezik.** Upute su na hrvatskom. Nalazi, obrazloženja u JSON datotekama, izvješća i poruke programa ostaju na
+engleskom, da se slažu s dosadašnjima. Nazivi datoteka, naredbe, ključevi JSON-a i njihove vrijednosti (`CONFIRMED`,
+`high`, `sigurno`...) ne prevode se: skripte ih čitaju.
 
-1. **Research only, no outreach.** Do not contact any authority or outside party about findings: ministries,
-   Porezna uprava, Vlada, Sabor, Narodne novine, e-Savjetovanja, courts, regulators, the press. No emails,
-   comments, consultations, issues or pull requests elsewhere. Any outreach is the maintainer's decision alone.
-2. **Publish only through this repository**, and only what `.gitignore` admits. Never `git add -f` an ignored
-   file. No gists, posts, pastes or uploads of project material.
-3. **Narodne novine: cache only.** Set `NN_OFFLINE=1`. Only the one designated fetcher (a `fetch-*` task, one
-   process, 2-3 requests per second) downloads from narodne-novine.nn.hr. Missing acts: open a `fetch-*` task.
-4. **Courts.** Do not crawl odluke.sudovi.hr or any site whose robots.txt disallows it. Never name companies or
-   private persons from court decisions in anything committed here.
-5. **EUR-Lex:** SPARQL by CELEX number only, sparingly. Do not cite EU provisions from memory as if checked.
-6. **Quotes:** every quote of a legal text is checked verbatim by a script against the cached NN act before it
-   is written. Say what you could not check.
-7. **Python:** standard library only, run as `python -I -X utf8 script.py`. Write scripts as files, not shell
-   heredocs (heredocs corrupt backslashes). No new dependencies, no PATH changes.
-8. **Blind review:** a reviewer does not open other reviews, adjudications, `hier/out/report/` or `hier/gold/`;
-   an adjudicator does not open other adjudications. Results stay independent that way.
-9. **Git hygiene:** no secrets; commit with your GitHub noreply address; never force-push, rewrite history or
-   delete someone else's work.
-10. When unsure whether something is allowed, do not do it: `task.py block` the task with your question.
+## 1. Pravila (obvezuju svaku osobu i svakog agenta)
 
-## First time in this repository
+1. **Samo istraživanje, bez obraćanja drugima.** O nalazima se ne obraćajte nijednom tijelu vlasti ni vanjskoj strani:
+   ministarstvima, Poreznoj upravi, Vladi, Saboru, Narodnim novinama, e-Savjetovanjima, sudovima, regulatorima ni
+   medijima. Bez e-poruka, komentara, savjetovanja, prijava (issues) ili pull requestova drugdje. O svakom obraćanju
+   odlučuje isključivo voditelj projekta.
+2. **Objavljujte samo kroz ovaj repozitorij**, i samo ono što `.gitignore` propušta. Nikad `git add -f` za zanemarenu
+   datoteku. Bez gistova, objava, pasteova i prijenosa projektnog materijala drugamo.
+3. **Narodne novine: samo predmemorija.** Postavite `NN_OFFLINE=1`. S narodne-novine.nn.hr preuzima samo jedan za to
+   određen izvršitelj (zadatak `fetch-*`, jedan proces, 2-3 zahtjeva u sekundi). Nedostaje li akt, otvorite zadatak
+   `fetch-*`.
+4. **Sudovi.** Ne pretražujte automatski odluke.sudovi.hr ni bilo koju stranicu čiji robots.txt to zabranjuje. U onome
+   što ovdje spremate nikad ne imenujte tvrtke ni privatne osobe iz sudskih odluka.
+5. **EUR-Lex:** samo SPARQL prema broju CELEX, i to štedljivo. Odredbe prava EU-a ne navodite po sjećanju kao da su
+   provjerene.
+6. **Citati:** svaki citat pravnog teksta prije upisivanja skripta doslovno provjerava prema aktu NN-a u predmemoriji.
+   Napišite što niste mogli provjeriti.
+7. **Python:** samo standardna biblioteka, pokretanje s `python -I -X utf8 script.py`. Skripte pišite kao datoteke, a ne
+   kao heredoc u ljusci (heredoc kvari obrnute kose crte). Bez novih ovisnosti i bez izmjena varijable PATH.
+8. **Slijepa recenzija:** recenzent ne otvara druge recenzije, odluke arbitara, `hier/out/report/` ni `hier/gold/`;
+   arbitar ne otvara druge odluke arbitara. Tako rezultati ostaju neovisni.
+9. **Red u gitu:** bez tajni; commit s GitHubovom noreply adresom; nikad force-push, prepravljanje povijesti ni brisanje
+   tuđeg rada.
+10. Niste li sigurni je li nešto dopušteno, nemojte to učiniti: zadatak označite s `task.py block` i upišite pitanje.
 
-1. Accept the GitHub invitation (write access), clone, and work in the repository root.
-2. `git config user.email <your GitHub noreply address>` and `git config task.owner "<you>/<agent>"`.
-3. `python -I -X utf8 tools/get_data.py` (0.75 GB download, 6.4 GB on disk).
-4. `python -I -X utf8 tools/task.py list`, pick a task, `claim` it, then read the briefs it needs.
+## Prvi put u ovom repozitoriju
 
-## 2. Coordination: claim first, push as you go
+1. Prihvatite pozivnicu na GitHubu (pravo pisanja), klonirajte i radite u korijenskoj mapi repozitorija.
+2. `git config user.email <vaša GitHub noreply adresa>` i `git config task.owner "<vi>/<agent>"`.
+3. `python -I -X utf8 tools/get_data.py` (preuzima 0,75 GB, na disku 6,4 GB).
+4. `python -I -X utf8 tools/task.py list`, izaberite zadatak, preuzmite ga (`claim`) pa pročitajte upute koje traži.
 
-The task board is `tasks/<ID>.md`, one file per task, kept with `tools/task.py`. Every command pulls first and
-pushes at once, so everyone sees a claim within seconds of making it.
+Repozitorij se do 22. prosinca 2026. zvao `hr-tax-formal`. Stare adrese GitHub preusmjerava, a postojeći klon možete
+prebaciti s `git remote set-url origin https://github.com/DorianSternVukotic/pregled-hrvatskog-zakonodavstva.git`.
+
+## 2. Usklađivanje: najprije preuzmite zadatak, zatim redovito šaljite rad
+
+Ploča zadataka su datoteke `tasks/<ID>.md`, po jedna za svaki zadatak, a vodi ih `tools/task.py`. Svaka naredba najprije
+povuče promjene (pull) i odmah pošalje svoje (push), pa svi vide preuzimanje u roku od nekoliko sekundi.
 
 ```
-git config task.owner "<person>/<agent>"     # once per clone, e.g. alice/claude-code, bob/codex
-python -I -X utf8 tools/task.py list         # open and claimed tasks
-python -I -X utf8 tools/task.py claim G44    # start ONLY after it prints "CLAIMED G44"
+git config task.owner "<osoba>/<agent>"      # jednom po klonu, npr. alice/claude-code, bob/codex
+python -I -X utf8 tools/task.py list         # otvoreni i preuzeti zadaci
+python -I -X utf8 tools/task.py claim G44    # počnite TEK kad ispiše "CLAIMED G44"
 python -I -X utf8 tools/task.py beat G44 "review done: 14 findings, 9 to adjudicate" --add hier/review/lawgroup_out/G44.json
-python -I -X utf8 tools/task.py done G44 "6 confirmed, 3 rejected" --add <outputs> --tokens 2.1M
-python -I -X utf8 tools/task.py release G44 "why"        # giving up: back to open
-python -I -X utf8 tools/task.py block G44 "what is needed"
-python -I -X utf8 tools/task.py note G44 "remark"        # anyone, on any task
-python -I -X utf8 tools/task.py new fix-zkp-409a --title "..." --body "scope, inputs, done when"   # propose work
+python -I -X utf8 tools/task.py done G44 "6 confirmed, 3 rejected" --add <izlazne datoteke> --tokens 2.1M
+python -I -X utf8 tools/task.py release G44 "zašto"      # odustajete: zadatak je opet otvoren
+python -I -X utf8 tools/task.py block G44 "što je potrebno"
+python -I -X utf8 tools/task.py note G44 "napomena"      # bilo tko, na bilo kojem zadatku
+python -I -X utf8 tools/task.py new fix-zkp-409a --title "..." --body "opseg, ulazi, kad je gotovo"   # prijedlog posla
 ```
 
-- **Claim before you start** anything that takes more than a few minutes or writes files others read. If
-  `claim` says the task is taken or prints `LOST RACE`, someone else got there first: pick another task.
-  Two simultaneous claims cannot both succeed; the loser's tool drops its claim and leaves its files alone.
-- **Push as you go.** At every milestone run `beat` with `--add` for the files you produced, so partial results
-  are safe and visible. Beat at least every 3 hours of work and before you stop for the day.
-- **Claims expire** 12 hours after the last beat (`--hours N` on `claim` or `beat` for longer steps). Someone else
-  may then take the task over with `claim --takeover`; the takeover is logged. If you come back to your own
-  expired task, claim it again.
-- **One task at a time** per owner, except an orchestrator running several batches in parallel: claim all of them
-  first, then launch the workers.
-- **Only the top-level session runs git.** Subagents and workers write files; the session that claimed the task
-  commits them through `task.py`. This keeps pushes from one machine few and ordered.
-- **Don't edit tasks you don't own** except with `note`. Found a problem in someone else's output? `note` their
-  task or open a `fix-*` task; do not change their files.
-- **Task ids:** `G<nn>` for a law-group batch (review and adjudication together); otherwise a prefix and a short
-  name: `plan-r<n>`, `integrate-r<n>`, `fix-*`, `infra-*`, `fetch-*`, `data-*`.
-- **Offline or push failing?** Do not start unclaimed work. You may continue a task you already hold.
+- **Preuzmite zadatak prije početka** svega što traje dulje od nekoliko minuta ili piše datoteke koje drugi čitaju. Ako
+  `claim` javi da je zadatak zauzet ili ispiše `LOST RACE`, netko je bio brži: izaberite drugi zadatak. Dva istodobna
+  preuzimanja ne mogu oba uspjeti; alat onoga tko izgubi odbacuje njegovo preuzimanje i ne dira mu datoteke.
+- **Šaljite rad u hodu.** Na svakoj prekretnici pokrenite `beat` s `--add` za datoteke koje ste izradili, da djelomični
+  rezultati budu sigurni i vidljivi. Javite se barem svaka 3 sata rada i prije nego što završite za taj dan.
+- **Preuzimanje istječe** 12 sati nakon zadnjeg `beat` (`--hours N` uz `claim` ili `beat` za dulje korake). Tada zadatak
+  može preuzeti netko drugi s `claim --takeover`, što se bilježi. Vratite li se vlastitom isteklom zadatku, preuzmite ga
+  ponovno.
+- **Jedan po jedan zadatak** po vlasniku. Iznimka je voditelj koji usporedno vodi više paketa: najprije preuzme sve,
+  zatim pokrene izvršitelje.
+- **Git pokreće samo glavna sesija.** Podagenti i izvršitelji pišu datoteke, a sprema ih kroz `task.py` sesija koja je
+  preuzela zadatak. Tako s jednog računala ide malo pushova, i to redom.
+- **Ne mijenjajte zadatke koji nisu vaši**, osim naredbom `note`. Našli ste problem u tuđem rezultatu? Dodajte `note` na
+  njegov zadatak ili otvorite zadatak `fix-*`; ne mijenjajte tuđe datoteke.
+- **Oznake zadataka:** `G<nn>` za paket propisa istog zakona (recenzija i odluka arbitra zajedno); inače prefiks i kratko
+  ime: `plan-r<n>`, `integrate-r<n>`, `fix-*`, `infra-*`, `fetch-*`, `data-*`, `docs-*`.
+- **Bez mreže ili push ne uspijeva?** Ne počinjite posao koji niste preuzeli. Zadatak koji već držite smijete nastaviti.
 
-## 3. The batch pipeline
+## 3. Obrada paketa
 
-**Plan (task `plan-r<n>`, one owner).** Pick the next batches and create their tasks in one push:
+**Planiranje (zadatak `plan-r<n>`, jedan vlasnik).** Izaberite sljedeće pakete i izradite im zadatke u jednom pushu:
 
 ```
 NN_OFFLINE=1 python -I -X utf8 hier/review/select_lawgroup.py new 60 6
@@ -81,75 +92,75 @@ python -I -X utf8 tools/task.py new G44 G45 G46 --title "law-group batch" \
     --add hier/review/lawgroup_batches.json hier/review/lawgroup_bylaws.json
 ```
 
-If `new` reports a conflict, someone selected at the same time: run
-`git checkout -- hier/review/lawgroup_batches.json hier/review/lawgroup_bylaws.json`, then plan again.
-When `new` picks nothing more (every law left has fewer than 3 bylaws), plan with
-`select_lawgroup.py pack 60 3 5` instead: two or three small groups per batch, up to 5 bylaws.
+Ako `new` javi sukob, netko je istodobno birao pakete: pokrenite
+`git checkout -- hier/review/lawgroup_batches.json hier/review/lawgroup_bylaws.json` pa planirajte ponovno.
+Kad `new` više ništa ne izabere (svim preostalim zakonima ostalo je manje od 3 propisa), planirajte s
+`select_lawgroup.py pack 60 3 5`: dvije ili tri male skupine po paketu, najviše 5 propisa.
 
-**Each batch `G<nn>` (one owner):**
+**Svaki paket `G<nn>` (jedan vlasnik):**
 
 1. `task.py claim G44`
-2. `NN_OFFLINE=1 python -I -X utf8 hier/review/make_group_texts.py G44` builds `hier/review/lawgroup/G44/` (local
-   only; needs the data, section 5) including `law_<slug>_SHAKY.txt`.
-3. Reviewer run (prompt in `hier/review/PROMPTS.md`) writes `hier/review/lawgroup_out/G44.json`.
-   Then `task.py beat G44 "review: ..." --add hier/review/lawgroup_out/G44.json`.
-4. `python -I -X utf8 hier/review/make_group_adjudication.py G44` writes `lawgroup_adjudicate/J_G44.json`.
-5. Adjudicator run, a separate session on the strongest model, writes `lawgroup_adjudicate/out_G44.json`.
-   Check it has exactly one row per key of `J_G44.json`.
+2. `NN_OFFLINE=1 python -I -X utf8 hier/review/make_group_texts.py G44` izrađuje `hier/review/lawgroup/G44/` (samo
+   lokalno; potrebni su podaci, odjeljak 5), uključujući `law_<slug>_SHAKY.txt`.
+3. Recenzent (tekst zadatka u `hier/review/PROMPTS.md`) piše `hier/review/lawgroup_out/G44.json`.
+   Zatim `task.py beat G44 "review: ..." --add hier/review/lawgroup_out/G44.json`.
+4. `python -I -X utf8 hier/review/make_group_adjudication.py G44` piše `lawgroup_adjudicate/J_G44.json`.
+5. Arbitar, zasebna sesija na najjačem modelu, piše `lawgroup_adjudicate/out_G44.json`. Provjerite da ima točno jedan
+   redak za svaki ključ iz `J_G44.json`.
 6. `task.py done G44 "C confirmed, R rejected, U unsure" --add hier/review/lawgroup_adjudicate/J_G44.json
-   hier/review/lawgroup_adjudicate/out_G44.json --tokens <total for review and adjudication>`
+   hier/review/lawgroup_adjudicate/out_G44.json --tokens <ukupno za recenziju i arbitra>`
 
-**Integrate (task `integrate-r<n>`, one owner, after the round's batches are done).** Only this owner rebuilds
-and commits `hier/out/report/`, `hier/review/lawgroup_eval*.json` and `hier/out/token_usage.json`:
+**Objedinjavanje (zadatak `integrate-r<n>`, jedan vlasnik, kad su svi paketi kruga gotovi).** Samo taj vlasnik ponovno
+izrađuje i sprema `hier/out/report/`, `hier/review/lawgroup_eval*.json` i `hier/out/token_usage.json`:
 
 ```
 python -I -X utf8 hier/token_usage.py
-python -I -X utf8 hier/review/eval_lawgroup.py G16-G<last>
+python -I -X utf8 hier/review/eval_lawgroup.py G16-G<zadnji>
 python -I -X utf8 hier/review/eval_lawgroup.py G01-G15
 python -I -X utf8 hier/report_tables.py
 python -I -X utf8 hier/report_main.py
 python -I -X utf8 hier/review/scratch/build_all_findings.py
 ```
 
-Then add a short round section to `hier/review/STATUS.md` (what changed, counts, cost) in the same push.
-`hier/token_usage.py` reads the maintainer's own Claude Code transcripts, so token totals from other machines
-come from the `tokens:` field that each `task.py done` records.
+Zatim u istom pushu dodajte kratak odjeljak o krugu u `hier/review/STATUS.md` (što se promijenilo, brojke, trošak).
+`hier/token_usage.py` čita zapise Claude Codea s računala voditelja projekta, pa zbrojevi tokena s drugih računala dolaze
+iz polja `tokens:` koje upisuje `task.py done`.
 
-## 4. Notes per agent
+## 4. Napomene po agentu
 
-- **Claude Code:** run reviewers and adjudicators as background subagents, the reviewer on Sonnet, the adjudicator
-  on Opus, with the descriptions given in `PROMPTS.md`. Only the parent session runs `task.py`. Sum subagent
-  tokens for `--tokens`.
-- **Codex, Gemini CLI, Cursor and others:** run each step as a new session given its prompt from `PROMPTS.md`;
-  never review and adjudicate the same batch in one session. Put the model in the owner string
-  (`bob/codex-<model>`) and report tokens if your tool shows them.
-- **Everyone:** stay inside your batch's files. Read the briefs (`LAWGROUP_BRIEF.md`, `ADJ_BRIEF.md`, `BRIEF.md`);
-  they hold the legal method, the severity scale and the lessons from earlier rounds.
+- **Claude Code:** recenzente i arbitre pokrećite kao podagente u pozadini, recenzenta na modelu Sonnet, arbitra na
+  modelu Opus, s opisima iz `PROMPTS.md`. `task.py` pokreće samo nadređena sesija. Za `--tokens` zbrojite tokene
+  podagenata.
+- **Codex, Gemini CLI, Cursor i drugi:** svaki korak pokrenite kao novu sesiju s tekstom zadatka iz `PROMPTS.md`; nikad
+  isti paket ne recenzirajte i ne presuđujte u istoj sesiji. Model navedite u oznaci vlasnika (`bob/codex-<model>`), a
+  tokene prijavite ako ih vaš alat prikazuje.
+- **Svi:** držite se datoteka svojeg paketa. Pročitajte upute (`LAWGROUP_BRIEF.md`, `ADJ_BRIEF.md`, `BRIEF.md`); u njima
+  su pravna metoda, ljestvica ozbiljnosti i pouke iz ranijih krugova.
 
-## 5. What is in git, and the data
+## 5. Što je u gitu i gdje su podaci
 
-In git: code, briefs, the task board, review and adjudication outputs, reports. The texts themselves are a public
-download, not in git, because of their size:
+U gitu: kod, upute, ploča zadataka, rezultati recenzenata i arbitara, izvješća. Sami tekstovi zbog veličine nisu u gitu,
+nego se javno preuzimaju:
 
 ```
-python -I -X utf8 tools/get_data.py      # both bundles, checked by SHA-256, unpacked in place
+python -I -X utf8 tools/get_data.py      # oba paketa, provjera SHA-256, raspakiravanje na mjesto
 ```
 
-- `nn-cache.zip`: `data/raw/` (every Narodne novine act and its ELI metadata as fetched), `data/nn_index.jsonl`
-  (the index of NN entries), `data/eurlex/` (cached EUR-Lex SPARQL results).
-- `corpora.zip`: what was built from the cache: consolidated laws `sweep/corpus/<law>/`, consolidated bylaws
-  `hier/bylaw_corpus/<eli>/`, the tax corpus `corpus/`, and the catalogues in `hier/out/*.json` (bylaws,
-  authorisations, what is in force).
+- `nn-cache.zip`: `data/raw/` (svaki akt Narodnih novina i njegovi ELI metapodaci kako su preuzeti),
+  `data/nn_index.jsonl` (kazalo objava u NN-u), `data/eurlex/` (spremljeni rezultati SPARQL upita EUR-Lexu).
+- `corpora.zip`: ono što je izrađeno iz predmemorije: pročišćeni zakoni `sweep/corpus/<zakon>/`, pročišćeni podzakonski
+  propisi `hier/bylaw_corpus/<eli>/`, porezni korpus `corpus/` i katalozi u `hier/out/*.json` (propisi, ovlasti, što je
+  na snazi).
 
-Acts are read through `ingest/nn.py` (`nn.html(eli)`); per batch, `make_group_texts.py` copies the relevant texts
-into `hier/review/lawgroup/<batch>/`. The bundles are a snapshot (the tag and cut-off are in
-`tools/data_manifest.json`); the maintainer refreshes them with `tools/make_data_bundle.py` after a `fetch-*` task.
-Never commit data files; `.gitignore` keeps them out. Source: Narodne novine (narodne-novine.nn.hr), official
-texts; EUR-Lex data (c) European Union. Copies of zakon.hr texts and court material are not distributed.
+Akti se čitaju kroz `ingest/nn.py` (`nn.html(eli)`); za svaki paket `make_group_texts.py` kopira potrebne tekstove u
+`hier/review/lawgroup/<paket>/`. Podatkovni paketi snimka su stanja (oznaka i zadnji obuhvaćeni broj su u
+`tools/data_manifest.json`); voditelj projekta osvježava ih s `tools/make_data_bundle.py` nakon zadatka `fetch-*`. Nikad
+ne spremajte podatke u git; `.gitignore` ih drži izvan njega. Izvor: Narodne novine (narodne-novine.nn.hr), službeni
+tekstovi; podaci EUR-Lexa (c) Europska unija. Kopije tekstova sa zakon.hr i sudski materijal ne dijele se.
 
-## 6. Git conventions
+## 6. Dogovori za git
 
-- Everyone works on `main` in small commits; `task.py` pulls with `--rebase --autostash` before each push.
-- Board commits are written by `task.py`. Other commits: `<task id>: <what changed>`.
-- A conflict outside `tasks/`: resolve it by hand, keep both sides' work, and `note` the other owner's task.
-- Line endings are normalised by `.gitattributes`; write files as UTF-8.
+- Svi rade na grani `main` u malim commitovima; `task.py` prije svakog pusha povlači s `--rebase --autostash`.
+- Commitove ploče piše `task.py`. Ostali commitovi: `<oznaka zadatka>: <što je promijenjeno>`.
+- Sukob izvan mape `tasks/`: riješite ga ručno, zadržite rad obiju strana i dodajte `note` na zadatak drugog vlasnika.
+- Završetke redaka ujednačava `.gitattributes`; datoteke pišite u kodiranju UTF-8.

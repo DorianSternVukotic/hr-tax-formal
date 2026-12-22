@@ -1,4 +1,4 @@
-"""Generate lean/HrTax/Sweep/*.lean: one decide-checked certificate per
+"""Generate ranija-istrazivanja/lean/HrTax/Sweep/*.lean: one decide-checked certificate per
 verified finding of the all-laws sweep (sweep/findings.json).
 
 Same method as audit/gen_lean_faults.py: every certificate is a conjunction
@@ -52,7 +52,7 @@ import gen_lean_faults as G  # noqa: E402  (helpers: lit, slit, doc, ident, lst,
 from build_all import plan  # noqa: E402
 
 FINDINGS = ROOT / "sweep" / "findings.json"
-OUTDIR = ROOT / "lean" / "HrTax" / "Sweep"
+OUTDIR = ROOT / "ranija-istrazivanja" / "lean" / "HrTax" / "Sweep"
 LAWS = {l["slug"]: l for l in json.loads((ROOT / "sweep" / "laws.json").read_text(encoding="utf-8"))["laws"]}
 INDEX: dict = {}
 PER_FILE = 25
@@ -298,9 +298,9 @@ def main() -> None:
         (OUTDIR / f"{mod}.lean").write_text(head + data + "\n" + "\n".join(thms)
                                             + f"\nend HrTax.Sweep.{mod}\n", encoding="utf-8")
         mods.append(mod)
-    (ROOT / "lean" / "HrTax" / "Sweep.lean").write_text(
+    (ROOT / "ranija-istrazivanja" / "lean" / "HrTax" / "Sweep.lean").write_text(
         "".join(f"import HrTax.Sweep.{m}\n" for m in mods), encoding="utf-8")
-    print(f"{len(findings)} certificates in {len(mods)} modules -> lean/HrTax/Sweep/")
+    print(f"{len(findings)} certificates in {len(mods)} modules -> ranija-istrazivanja/lean/HrTax/Sweep/")
 
 
 if __name__ == "__main__":

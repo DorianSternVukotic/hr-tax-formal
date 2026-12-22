@@ -1,4 +1,4 @@
-All instructions for this repository are in AGENTS.md; they bind you fully, including the task board (claim
-before work, push as you go) and the rules on outreach and publishing.
+Sve upute za ovaj repozitorij nalaze se u AGENTS.md i u cijelosti vas obvezuju, uključujući ploču zadataka (najprije
+preuzmite zadatak, zatim redovito šaljite rad) i pravila o obraćanju drugima i objavljivanju.
 
 @AGENTS.md

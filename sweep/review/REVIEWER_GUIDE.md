@@ -1,153 +1,119 @@
-# Reviewer guide: drafting-fault candidates in Croatian laws
+# Vodič za recenzente: kandidati za greške u izradi hrvatskih zakona
 
-You review candidates produced by automatic detectors that ran over every
-Croatian law in force (texts from Narodne novine, NN).  For each candidate
-decide whether it is a **real drafting fault in the published text** or an
-**artefact of our pipeline** (parsing / consolidation / detector logic).
+Recenzirate kandidate koje su izdvojili automatski detektori pokrenuti nad svakim hrvatskim zakonom na snazi (tekstovi iz
+Narodnih novina, NN). Za svakog kandidata odlučite je li to **stvarna greška u objavljenom tekstu** ili **artefakt našeg
+postupka** (raščlanjivanje / pročišćavanje / logika detektora).
 
-Working directory: the repository root.  Run Python as
-`python -I -X utf8 …` (Git Bash).  **No network access**: use only the tools
-below, which read the local cache.  Do not edit any file except your own
-verdict file(s).
+Radna mapa: korijen repozitorija. Python pokrećite kao `python -I -X utf8 …` (Git Bash). **Bez pristupa mreži**: koristite
+samo niže navedene alate, koji čitaju lokalnu predmemoriju. Ne mijenjajte nijednu datoteku osim vlastite datoteke (ili
+datoteka) s odlukama.
 
-## Inputs
+## Ulazi
 
-`sweep/review/batch_NNN.json` — a list of packets.  Common fields: `cid`,
-`kind`, `review_category`, `law` (title), `slug`, `notes`.
+`sweep/review/batch_NNN.json` je popis stavki. Zajednička polja: `cid`, `kind`, `review_category`, `law` (naslov), `slug`,
+`notes`.
 
-* **REF** (cross-reference to a unit that does not exist):
-  `reference` (the cited words), `problem`, `status` (dangling = unit absent;
-  deleted = unit exists as "Brisan."; misplaced = level word wrong),
-  `citing_paragraph`, `published_in` (ELI of the NN act whose text contains the
-  reference verbatim), `target_law`, `target_article_then` (the target article
-  in our consolidated version on the last date checked), `dates`
-  [first, last date the problem holds], `unit_last_existed` (last version date
-  in which the cited unit existed; null = never in our data),
-  `target_article_change_log` (every amending instruction we applied to that
-  article, with status), `target_law_sources` (ELIs of the base act and its
-  amendments), `citing_text_in_force_today`.
-* **F3** (amending instruction that cannot be applied): `instruction`,
-  `why`, `locator`, `article_before` (the article as we had it just before),
-  `article_change_log`, `law_sources`, `target_in_published_acts`.
-* **CIT** (gazette citation "(»Narodne novine«, br. …)"): `type`, `cited`,
-  `context`, `issues`, `issue_titles` (titles of all acts in that NN issue),
-  `cited_law_publications` (ELIs of the cited law's acts).
-* **F4 / F5 / META / STALE**: `evidence` / `context` fields.
+* **REF** (upućivanje na jedinicu koja ne postoji): `reference` (navedene riječi), `problem`, `status` (dangling =
+  jedinice nema; deleted = jedinica postoji kao "Brisan."; misplaced = pogrešna riječ za razinu), `citing_paragraph`,
+  `published_in` (ELI akta NN-a čiji tekst doslovno sadrži upućivanje), `target_law`, `target_article_then` (ciljni članak
+  u našoj pročišćenoj inačici na zadnji provjereni datum), `dates` [prvi, zadnji datum na koji problem postoji],
+  `unit_last_existed` (datum zadnje inačice u kojoj je navedena jedinica postojala; null = nikad u našim podacima),
+  `target_article_change_log` (svaka uputa iz izmjena koju smo primijenili na taj članak, sa statusom),
+  `target_law_sources` (ELI osnovnog akta i njegovih izmjena), `citing_text_in_force_today`.
+* **F3** (uputa iz izmjene koja se ne može provesti): `instruction`, `why`, `locator`, `article_before` (članak kakav smo
+  imali neposredno prije), `article_change_log`, `law_sources`, `target_in_published_acts`.
+* **CIT** (navod službenog lista "(»Narodne novine«, br. …)"): `type`, `cited`, `context`, `issues`, `issue_titles`
+  (naslovi svih akata u tom broju NN-a), `cited_law_publications` (ELI akata navedenog zakona).
+* **F4 / F5 / META / STALE**: polja `evidence` / `context`.
 
-## Tools (cache only)
+## Alati (samo predmemorija)
 
 ```
-python -I -X utf8 sweep/show.py <eli> --grep "text" [--context 2]   # blocks of an act containing text
-python -I -X utf8 sweep/show.py <eli> --art 19                       # one article of an act as published
-python -I -X utf8 sweep/show.py <eli>                                # whole act, numbered blocks
-python -I -X utf8 sweep/show.py --law <slug> --date 2026-12-03 --art 19   # our consolidated article on a date
-grep '"eli": "2013/' data/nn_index.jsonl | grep '"2013/168/' # titles in an issue (index: one JSON per act)
+python -I -X utf8 sweep/show.py <eli> --grep "text" [--context 2]   # blokovi akta koji sadrže tekst
+python -I -X utf8 sweep/show.py <eli> --art 19                       # jedan članak akta kako je objavljen
+python -I -X utf8 sweep/show.py <eli>                                # cijeli akt, numerirani blokovi
+python -I -X utf8 sweep/show.py --law <slug> --date 2026-12-03 --art 19   # naš pročišćeni članak na određeni datum
+grep '"eli": "2013/' data/nn_index.jsonl | grep '"2013/168/' # naslovi u jednom broju (kazalo: jedan JSON po aktu)
 ```
-ELI = year/issue/act-number, e.g. `2016/115/2525` = NN 115/2016, act 2525.
-Base laws and amendments are in `target_law_sources` / `law_sources`.
+ELI = godina/broj/redni broj akta, npr. `2016/115/2525` = NN 115/2016, akt 2525. Osnovni zakoni i izmjene su u
+`target_law_sources` / `law_sources`.
 
-## How to judge
+## Kako prosuditi
 
-Judge against the **published NN text**, not our consolidation; use our
-consolidation only as a guide.  Typical artefacts:
-* the parser missed a unit: stavci not labelled "(1)", "(2)" but written as
-  plain paragraphs; points labelled "a)" instead of "1."; podstavci with "–";
-  an article whose number is printed oddly;
-* the reference is to **another law** (e.g. "članka 5. Zakona o X" where the
-  detector took it as "ovoga Zakona", or an older law with the same name,
-  identifiable by the NN citation that follows);
-* the unit was inserted by an amendment that our consolidator failed to apply
-  (look at `target_article_change_log` / the amending acts);
-* the amending instruction is fine but our consolidator located it wrongly.
+Prosuđujte prema **objavljenom tekstu NN-a**, a ne prema našem pročišćenom tekstu; on vam je samo putokaz. Tipični
+artefakti:
+* raščlanjivanje je propustilo jedinicu: stavci koji nisu označeni s "(1)", "(2)", nego su pisani kao obični odlomci;
+  točke označene s "a)" umjesto "1."; podstavci s "–"; članak čiji je broj neobično otisnut;
+* upućivanje je na **drugi zakon** (npr. "članka 5. Zakona o X" ondje gdje ga je detektor shvatio kao "ovoga Zakona", ili
+  stariji zakon istog naziva, prepoznatljiv po navodu NN-a koji slijedi);
+* jedinicu je umetnula izmjena koju naš postupak nije uspio primijeniti (pogledajte `target_article_change_log` / izmjene);
+* uputa iz izmjene je u redu, ali ju je naš postupak smjestio na pogrešno mjesto.
 
-It **is a fault** when, reading the published texts, a careful lawyer would
-find that the cited unit does not exist (or was deleted / renumbered by an
-amendment without the reference being updated), that an instruction cannot
-be carried out as worded (quoted words not in the stated unit, unit missing),
-that a gazette citation is impossible or wrong, that labels are duplicated or
-skipped, or that quotation marks / parentheses are unbalanced in the printed
-text.  A reference that is merely imprecise but unambiguous is still a fault
-if the cited unit does not exist; mark such cases `"severity": "clerical"`.
+**Greška jest** kad bi pažljiv pravnik čitajući objavljene tekstove utvrdio da navedena jedinica ne postoji (ili ju je
+izmjena brisala / prenumerirala, a upućivanje nije usklađeno), da se uputa ne može provesti kako je napisana (navedene
+riječi nisu u navedenoj jedinici, jedinica nedostaje), da je navod službenog lista nemoguć ili pogrešan, da su oznake
+udvostručene ili preskočene ili da navodnici / zagrade u otisnutom tekstu nisu upareni. Upućivanje koje je samo neprecizno,
+ali nedvosmisleno, i dalje je greška ako navedena jedinica ne postoji; takve slučajeve označite s
+`"severity": "clerical"`.
 
-Decisions for recurring cases (apply consistently):
-* **Near-miss quotes** in an amending instruction (another word form,
-  "ili" for "i", a word left out or added): the instruction cannot be applied
-  as worded → `fault`, `unappliable-text-not-in-unit`, `clerical`.
-* **Unit exists at another level** (cited "točka" is a podtočka, "stavak"
-  is a točka, "podstavak 10." where točke 1–10 exist): `fault`,
-  `wrong-unit-level`, `clerical`.
-* **Dash items cited by position** as "podtočka N" / "podstavak N" / "alineja
-  N" where the N-th dash item exists: **not** a fault (common practice) →
-  `artefact`, cause "detector: positional dash item".
-* **A single-stavak article cited as "stavak N"** with N > 1 where the
-  article has N sentences: `fault`, `reference-to-nonexistent-unit`,
-  `clerical` (say which sentence was probably meant) — **but only for acts
-  published from 2000 on.**  The NN web text of older acts is a later
-  transcription (hard-wrapped lines, OCR slips such as "č" for "ć") that often
-  merges the printed paragraphs into one; there the case is `unclear`, cause
-  "digitisation: paragraph breaks possibly lost".  The same holds for any
-  pre-2000 fault that rests only on paragraph or line structure (unlabelled
-  stavci, alineje); faults resting on words, numbers or labels stand.
-* **Same amending act renumbered first**: if an earlier instruction of the
-  same act deleted/inserted/renumbered units and the failing instruction
-  is worded consistently with that (old or new numbering as the act says),
-  it is our `artefact`.  If the act is internally inconsistent (uses the
-  new number where it says "dosadašnji", or vice versa), it is a `fault`.
-* **Earlier failure in our pipeline**: if an earlier amendment was not
-  applied by us and the published texts show the targeted words/unit did
-  exist when the instruction took effect → `artefact` ("consolidation:
-  earlier amendment not applied").
-* Print the batch completely (in parts if needed); never judge a packet you
-  did not see.
+Odluke za slučajeve koji se ponavljaju (primjenjujte ih dosljedno):
+* **Citati koji se zamalo podudaraju** u uputi iz izmjene (drugi oblik riječi, "ili" umjesto "i", izostavljena ili dodana
+  riječ): uputa se ne može provesti kako je napisana → `fault`, `unappliable-text-not-in-unit`, `clerical`.
+* **Jedinica postoji na drugoj razini** (navedena "točka" je podtočka, "stavak" je točka, "podstavak 10." ondje gdje
+  postoje točke 1–10): `fault`, `wrong-unit-level`, `clerical`.
+* **Stavke s crticom navedene po redoslijedu** kao "podtočka N" / "podstavak N" / "alineja N", a N-ta stavka s crticom
+  postoji: **nije** greška (uobičajena praksa) → `artefact`, uzrok "detector: positional dash item".
+* **Članak s jednim stavkom naveden kao "stavak N"** uz N > 1, a članak ima N rečenica: `fault`,
+  `reference-to-nonexistent-unit`, `clerical` (napišite na koju se rečenicu vjerojatno mislilo), **ali samo za akte
+  objavljene od 2000. nadalje.** Mrežni tekst starijih akata u NN-u kasniji je prijepis (prelomljeni retci, greške
+  prepoznavanja poput "č" umjesto "ć") koji otisnute odlomke često spaja u jedan; ondje je odluka `unclear`, uzrok
+  "digitisation: paragraph breaks possibly lost". Isto vrijedi za svaku grešku prije 2000. koja počiva samo na strukturi
+  odlomaka ili redaka (neoznačeni stavci, alineje); greške koje počivaju na riječima, brojevima ili oznakama ostaju.
+* **Ista izmjena najprije prenumerira**: ako je ranija uputa istog akta brisala/umetnula/prenumerirala jedinice, a uputa
+  koja ne uspijeva s time je usklađena (staro ili novo numeriranje, kako akt kaže), to je naš `artefact`. Ako je akt sam u
+  sebi nedosljedan (koristi novi broj ondje gdje kaže "dosadašnji", ili obrnuto), to je `fault`.
+* **Raniji neuspjeh u našem postupku**: ako raniju izmjenu nismo primijenili, a objavljeni tekstovi pokazuju da su ciljne
+  riječi/jedinica postojale kad je uputa stupila na snagu → `artefact` ("consolidation: earlier amendment not applied").
+* Paket ispišite cijeli (po potrebi u dijelovima); nikad ne prosuđujte stavku koju niste vidjeli.
 
-For **CIT issue-without-act** (category "B+ CIT …"): the law cites "Zakon o X
-(»Narodne novine«, br. …, N/YY …)" but no act in issue N/YY (see
-`issue_titles`) is an act of Zakon o X, and a text search of that issue found
-no act naming it.  Check `cited_law_publications` (the law's real issues):
-* a digit slip or wrong issue (e.g. 11/03 for 111/03; an issue of another law
-  copied over) → `fault`, `wrong-gazette-issue`, `clerical`; say what was meant;
-* the issue holds a Constitutional Court decision, a correction (ispravak) or
-  an authentic interpretation concerning the law, or an act that amends the law
-  under a different title → `artefact` ("catalogue: act not in law family");
-* the name refers to another law (older law of the same name, a different
-  "Zakon o X i Y") → `artefact` ("scope: another law").
-Use `grep '"eli": "YYYY/N/' data/nn_index.jsonl` and `show.py <eli> --grep` to
-read the acts in the issue.
+Za **CIT issue-without-act** (kategorija "B+ CIT …"): zakon navodi "Zakon o X (»Narodne novine«, br. …, N/YY …)", ali
+nijedan akt u broju N/YY (vidi `issue_titles`) nije akt Zakona o X, a pretraga teksta tog broja nije našla akt koji ga
+spominje. Provjerite `cited_law_publications` (stvarne brojeve tog zakona):
+* zamijenjena znamenka ili pogrešan broj (npr. 11/03 umjesto 111/03; prepisan broj drugog zakona) → `fault`,
+  `wrong-gazette-issue`, `clerical`; napišite na što se mislilo;
+* u broju je odluka Ustavnog suda, ispravak ili vjerodostojno tumačenje koje se odnosi na zakon, ili akt koji zakon mijenja
+  pod drugim naslovom → `artefact` ("catalogue: act not in law family");
+* naziv se odnosi na drugi zakon (stariji zakon istog naziva, drugi "Zakon o X i Y") → `artefact` ("scope: another law").
+Akte u tom broju čitajte s `grep '"eli": "YYYY/N/' data/nn_index.jsonl` i `show.py <eli> --grep`.
 
-For **F5 quote-closed-mid-insertion**: an instruction inserts several articles
-("članci 126.a i 126.b koji glase:") but the published text closes the »…«
-quotation (« or «.) at the end of an earlier inserted article, prints the next
-one outside the quotation, and closes again at the end.  Confirm with
-`show.py <eli> --art <article of the amending act>`; if so → `fault`,
-`unbalanced-quote`, `clerical`, citing_quote = the block that closes early.
+Za **F5 quote-closed-mid-insertion**: uputa umeće više članaka ("članci 126.a i 126.b koji glase:"), ali objavljeni tekst
+navodnike »…« zatvara (« ili «.) na kraju ranijeg umetnutog članka, sljedeći otiskuje izvan navodnika i na kraju ih ponovno
+zatvara. Potvrdite s `show.py <eli> --art <članak izmjene>`; ako je tako → `fault`, `unbalanced-quote`, `clerical`,
+citing_quote = blok koji se prerano zatvara.
 
-For REF with `unit_last_existed` set, check which amendment removed or
-renumbered the unit and whether that amendment (or a later one) updated the
-citing text; if not, it is a fault of type `dangling-after-amendment`.
+Za REF s popunjenim `unit_last_existed` provjerite koja je izmjena jedinicu uklonila ili prenumerirala i je li ona (ili
+koja kasnija) uskladila tekst koji na nju upućuje; ako nije, to je greška vrste `dangling-after-amendment`.
 
-## Output
+## Izlaz
 
-Write **one JSON file per batch**: `sweep/review/verdicts/batch_NNN.json`,
-a list with one object per packet, same order:
+Upišite **jednu JSON datoteku po paketu**: `sweep/review/verdicts/batch_NNN.json`, popis s jednim objektom po stavci, istim
+redom:
 
 ```json
 {"cid": "C01234",
  "verdict": "fault" | "artefact" | "unclear",
  "fault_type": "dangling-after-amendment | reference-to-nonexistent-unit | reference-to-deleted-unit | wrong-unit-level | wrong-article-number | unappliable-text-not-in-unit | unappliable-unit-missing | unappliable-wrong-locator | nonexistent-gazette-issue | wrong-gazette-issue | omitted-gazette-issue | misnamed-law | duplicate-label | skipped-label | unbalanced-quote | unbalanced-paren | stale-reference | metadata | other",
- "artefact_cause": "short phrase, only for artefacts (e.g. 'parser: unlabelled stavci', 'scope: another law', 'consolidation: insert not applied')",
+ "artefact_cause": "kratak izraz na engleskom, samo za artefakte (npr. 'parser: unlabelled stavci', 'scope: another law', 'consolidation: insert not applied')",
  "severity": "substantive | clerical",
- "explanation": "1–3 sentences in English: what is wrong, and what was probably meant",
- "evidence": {"citing_eli": "…", "citing_quote": "verbatim words from that act",
-              "target_eli": "…", "target_quote": "verbatim words showing the actual numbering/content"}}
+ "explanation": "1–3 rečenice na engleskom: što nije u redu i na što se vjerojatno mislilo",
+ "evidence": {"citing_eli": "…", "citing_quote": "doslovne riječi iz tog akta",
+              "target_eli": "…", "target_quote": "doslovne riječi koje pokazuju stvarno numeriranje/sadržaj"}}
 ```
-* `citing_quote` / `target_quote` must be **exact substrings** of the act text as
-  `show.py` prints it (one block, no ellipsis, 5–40 words), so a machine can
-  check them.  For F3 put the amending act in `citing_eli` and the instruction
-  words in `citing_quote`; put the act that last set the target text in
-  `target_eli` with the text actually there in `target_quote`.
-* Omit `evidence` fields you cannot fill; omit `fault_type`/`severity` for
-  artefacts.  Be decisive; use "unclear" only when the published texts
-  genuinely do not settle it.
-* Work efficiently: many packets can be judged from the packet alone; use
-  `show.py` when the packet leaves doubt, and always to obtain verbatim quotes
-  for faults.
+* `citing_quote` / `target_quote` moraju biti **točni podnizovi** teksta akta kako ga ispisuje `show.py` (jedan blok, bez
+  izostavljanja, 5–40 riječi), da ih stroj može provjeriti. Za F3 izmjenu upišite u `citing_eli`, a riječi upute u
+  `citing_quote`; akt koji je zadnji odredio ciljni tekst upišite u `target_eli`, a tekst koji ondje stvarno stoji u
+  `target_quote`.
+* Izostavite polja `evidence` koja ne možete popuniti; kod artefakata izostavite `fault_type`/`severity`. Budite odlučni;
+  "unclear" koristite samo kad objavljeni tekstovi to doista ne rješavaju.
+* Radite učinkovito: mnoge se stavke mogu prosuditi iz same stavke; `show.py` koristite kad stavka ostavlja dvojbu, a za
+  greške uvijek, da dobijete doslovne citate.

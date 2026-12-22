@@ -7,7 +7,7 @@ comes from, and tied to it by a kernel-checked provenance theorem:
 
 So a parameter cannot drift from the text it cites without the build failing.
 
-Usage: python -I -X utf8 model/gen_params.py
+Usage: python -I -X utf8 ranija-istrazivanja/model/gen_params.py
 """
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "lean" / "HrTax" / "Model" / "Params.lean"
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "ranija-istrazivanja" / "lean" / "HrTax" / "Model" / "Params.lean"
 ACT = {"zpd": ("Zakon o porezu na dohodak", "2016/115/2525"),
        "doprinosi": ("Zakon o doprinosima", "2008/84/2716")}
 CHILD = ["Prvo", "Drugo", "Treće", "Četvrto", "Peto", "Šesto", "Sedmo", "Osmo", "Deveto"]

@@ -10,7 +10,7 @@ paušalnom oporezivanju), the yearly Naredba on contribution bases, and — for
 acts not consolidated here (Zakon o porezu na dobit, Zakon o PDV-u) — the text
 of the amending provision that last set the value.
 
-Usage: python -I -X utf8 model/gen_se_params.py
+Usage: python -I -X utf8 ranija-istrazivanja/model/gen_se_params.py
 """
 from __future__ import annotations
 
@@ -19,12 +19,12 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "ingest"))
 import nn  # noqa: E402
 import parse  # noqa: E402
 
-OUT = ROOT / "lean" / "HrTax" / "Model" / "ParamsSE.lean"
+OUT = ROOT / "ranija-istrazivanja" / "lean" / "HrTax" / "Model" / "ParamsSE.lean"
 ACT = {"zpd": ("Zakon o porezu na dohodak", "2016/115/2525", "2025-01-01"),
        "doprinosi": ("Zakon o doprinosima", "2008/84/2716", "2025-01-01"),
        "pausal": ("Pravilnik o paušalnom oporezivanju samostalnih djelatnosti", "2020/1/1", "2025-01-31")}

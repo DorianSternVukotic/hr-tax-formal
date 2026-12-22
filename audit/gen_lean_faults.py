@@ -1,4 +1,4 @@
-"""Generate lean/HrTax/Faults.lean: one decide-checked certificate per verified
+"""Generate ranija-istrazivanja/lean/HrTax/Faults.lean: one decide-checked certificate per verified
 finding in audit/findings.json.
 
 Every certificate is a conjunction of Bool claims evaluated by the Lean kernel
@@ -21,7 +21,7 @@ import nn  # noqa: E402
 import parse  # noqa: E402
 
 FINDINGS = json.loads((ROOT / "audit" / "findings.json").read_text(encoding="utf-8"))
-OUT = ROOT / "lean" / "HrTax" / "Faults.lean"
+OUT = ROOT / "ranija-istrazivanja" / "lean" / "HrTax" / "Faults.lean"
 ACT_NAME = {"zpd": "Zakon o porezu na dohodak", "opz": "Opći porezni zakon",
             "zlp": "Zakon o lokalnim porezima", "doprinosi": "Zakon o doprinosima",
             "pausal": "Pravilnik o paušalnom oporezivanju samostalnih djelatnosti"}
