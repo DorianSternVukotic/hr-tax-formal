@@ -3,8 +3,8 @@ title: Preuzimanje tekstova EU-a na koje se pozivaju hrvatski propisi (Ured za p
 status: claimed
 owner: dorian/claude-code
 claimed: 2026-12-22T23:31Z
-heartbeat: 2026-12-22T23:31Z
-expires: 2026-12-23T11:31Z
+heartbeat: 2026-12-22T23:41Z
+expires: 2026-12-23T11:41Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ Hrvatska inačica, zadnji pročišćeni tekst ako postoji. Jedan proces, najviš
 
 ## Log
 - 2026-12-22T23:31Z dorian/claude-code: created and claimed
+- 2026-12-22T23:41Z dorian/claude-code: beat: EU-citati izvučeni iz 6.690 propisa (1.251 ih se poziva na EU, 2.587 različitih akata ukupno sa zakonima); metapodaci se preuzimaju; upute za recenziju EU-a napisane

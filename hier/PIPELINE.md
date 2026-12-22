@@ -26,7 +26,7 @@ flowchart TD
     classDef git fill:#d5f5e3,stroke:#229954,color:#145a32,stroke-width:2px
 
     NN["Narodne novine<br/>narodne-novine.nn.hr"]:::ext
-    EU["EUR-Lex SPARQL<br/>samo prema broju CELEX"]:::ext
+    EU["Ured za publikacije EU-a<br/>samo prema broju CELEX"]:::ext
 
     subgraph FETCH["zadatak fetch-* (jedan proces, 2-3 zahtjeva u sekundi)"]
         IDX["ingest/index.py<br/>popisi po brojevima NN-a"]:::code

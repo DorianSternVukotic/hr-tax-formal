@@ -25,8 +25,9 @@ engleskom, da se slažu s dosadašnjima. Nazivi datoteka, naredbe, ključevi JSO
    `fetch-*`.
 4. **Sudovi.** Ne pretražujte automatski odluke.sudovi.hr ni bilo koju stranicu čiji robots.txt to zabranjuje. U onome
    što ovdje spremate nikad ne imenujte tvrtke ni privatne osobe iz sudskih odluka.
-5. **EUR-Lex:** samo SPARQL prema broju CELEX, i to štedljivo. Odredbe prava EU-a ne navodite po sjećanju kao da su
-   provjerene.
+5. **Pravo EU-a: samo predmemorija.** Metapodatke i tekstove preuzima samo zadatak `fetch-eu-*` skriptom `hier/eu_fetch.py`
+   (Ured za publikacije EU-a, samo prema broju CELEX, jedan proces, najviše jedan akt u sekundi). Svi ostali čitaju
+   `hier/eu_text.py`. Odredbe prava EU-a ne navodite po sjećanju kao da su provjerene.
 6. **Citati:** svaki citat pravnog teksta prije upisivanja skripta doslovno provjerava prema aktu NN-a u predmemoriji.
    Napišite što niste mogli provjeriti.
 7. **Python:** samo standardna biblioteka, pokretanje s `python -I -X utf8 script.py`. Skripte pišite kao datoteke, a ne
@@ -147,7 +148,8 @@ python -I -X utf8 tools/get_data.py      # oba paketa, provjera SHA-256, raspaki
 ```
 
 - `nn-cache.zip`: `data/raw/` (svaki akt Narodnih novina i njegovi ELI metapodaci kako su preuzeti),
-  `data/nn_index.jsonl` (kazalo objava u NN-u), `data/eurlex/` (spremljeni rezultati SPARQL upita EUR-Lexu).
+  `data/nn_index.jsonl` (kazalo objava u NN-u), `data/eurlex/` (metapodaci i hrvatski tekstovi akata EU-a na
+  koje se pozivaju hrvatski propisi).
 - `corpora.zip`: ono što je izrađeno iz predmemorije: pročišćeni zakoni `sweep/corpus/<zakon>/`, pročišćeni podzakonski
   propisi `hier/bylaw_corpus/<eli>/`, porezni korpus `corpus/` i katalozi u `hier/out/*.json` (propisi, ovlasti, što je
   na snazi).
