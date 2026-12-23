@@ -1,0 +1,149 @@
+[
+ {
+  "key": "E42-13",
+  "bylaw": "2011/84/1790",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_missing",
+  "bylaw_provision": "Zakon o cestama čl. 72.c st. 2 (2021/144/2462, čl. 35), with čl. 72, 72.a and 72.b (2021/144/2462, 2013/54/1083)",
+  "bylaw_quote": "ako smatra da je uvođenje aplikacije ili usluge, koja je predmet odgovarajuće specifikacije, svrsishodno u Republici Hrvatskoj",
+  "eu_celex": "32010L0040",
+  "eu_version": "02010L0040-20231220",
+  "law_provision": "Direktiva 2010/40/EU čl. 6.a st. 1 podst. 2 i 6, čl. 5 st. 1, Prilog III. (inserted by Direktiva (EU) 2023/2661, transposition deadline in its čl. 2 st. 1)",
+  "law_quote": "Države članice osiguravaju da se bez odgode stave na raspolaganje podaci koji odgovaraju osnovnim informacijama izrađenima ili ažuriranima na datum ili nakon datuma navedenog u trećem stupcu Priloga III.",
+  "strongest_defence": "The strongest defence is that directly applicable Commission regulations already impose the same duty: Regulation (EU) 2022/670 (applied from 1.1.2025 to public roads, with a transition until 31.12.2027 for some data on lesser roads, čl. 14) makes each state set up a national access point (čl. 3) and makes road authorities supply speed limits, closures and roadworks through it (čl. 4-7), and Regulation 886/2013 čl. 7 does so for safety events. It does not hold in full. Those regulations cover data the authorities already collect in machine-readable form and apply only 'in accordance with čl. 5' of the Directive, and recital 16 of Directive 2023/2661 says that until now there was never any obligation to create such data or make it available in that format. That new obligation is what čl. 6.a adds, and it is addressed to the states with a deadline for passing laws. The Ministry could meet it in practice through state road companies, but čl. 72.c st. 2 tells it to act only if it considers deployment useful, which čl. 5 st. 1 no longer allows for čl. 6.a data.",
+  "reason": "The deadline that was unknown in the first round is 21.12.2025 (Directive 2023/2661 čl. 2 st. 1), so it has passed, and the first Annex III dates (31.12.2025) have passed too: traffic rules, closures and roadworks on the core trans-European road network, static data on safe lorry parking there, and safety events on the whole trans-European network and other motorways. No Croatian act mentions Directive 2023/2661 or Regulations 2022/670, 2015/962 or 886/2013, and the Zakon o cestama has had no ITS amendment since 2021 (the 2022 amendment only converts fines to euro; the 2025 toll act 2025/156/2346 does not touch čl. 72-72.d). The 2020 act on multimodal travel information (2020/62/1232 čl. 5-6) sets up a national access point only for static and historical travel data under Regulation 2017/1926. Queries: '2023/2661', '2022/670', '2015/962', '886/2013', '2010/40/EU', 'inteligentn* transportn* sustav*', 'nacionaln* pristupn* točk* promet*', 'podac* promet* cest* stvarn* vremen*', 'strojno čitljiv* promet*', 'podac* cest* DATEX'. The reviewer's wording that there is no access-point duty at all is too wide.",
+  "one_line": "Since 31 December 2025 EU law requires Croatia to make new or updated road data (speed limits, closures, roadworks) for its main trans-European roads available in digital form through a national access point; Croatian law has not been updated and still lets the Ministry decide whether such services are useful, although a directly applicable EU regulation already covers data that road operators collect.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "32023L2661 čl. 2, 3; recitals 8, 16-19, 37",
+   "02010L0040-20231220 čl. 4 (21-23), 5, 6.a, 18, Prilog III., Prilog IV.",
+   "32022R0670 čl. 1, 3-14, 15, 16, Prilog",
+   "32013R0886 čl. 1, 3-5, 7-9, 11",
+   "32015R0962: repealed from 1.1.2025 by 32022R0670 čl. 15, not relied on"
+  ]
+ },
+ {
+  "key": "E44-11",
+  "bylaw": "2021/121/2086",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "low",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 7 (2021/121/2086)",
+  "bylaw_quote": "Dokument o transferu, koji je Ministarstvo izdalo pošiljatelju eksploziva ili streljiva iz Republike Hrvatske, za vrijeme prijevoza mora se nalaziti u prijevoznom sredstvu",
+  "eu_celex": "32014L0028",
+  "eu_version": "32014L0028",
+  "law_provision": "Direktiva 2014/28/EU čl. 11 st. 4",
+  "law_quote": "Taj se dokument uvijek nalazi uz pošiljku eksploziva sve do dolaska na navedenu odredišnu točku.",
+  "strongest_defence": "Two defences. (1) The form in Prilog 1 is part of the rulebook (čl. 3 st. 1) and may itself say that it must accompany the explosives; Decision 2004/388/EC čl. 1 st. 1 says the EU model comes with explanatory notes, but the pages of both annexes are pictures and could not be read. (2) Another act already requires the Ministry's own transport permit to travel with inbound explosives: under the dangerous goods transport act (2007/79/2480) every international transport of explosives needs the interior ministry's permit (čl. 22 st. 2), it must be handed to the driver (čl. 12), the carrier must hold it (čl. 18) and breaches are fined (čl. 59 st. 1 toč. 9 and 12). The application for that permit contains nearly the same data as čl. 11 st. 5 of the Directive (2017/70/1657 čl. 55 st. 1). This weakens the finding to a gap about one document, but the permit is not the EU transfer document, so it does not fully answer it.",
+  "reason": "The two Commission decisions are now cached and confirm the EU side: the model form is accepted as the document that accompanies explosives between member states until they reach their destination (2004/388/EC čl. 1 st. 2; 2010/347/EU only adds an electronic approval procedure). They do not decide the row, because their annex, like Prilog 1 of the rulebook, is stored only as images. On the articles, čl. 7 still covers only a document issued to a sender from Croatia, and čl. 6 only makes the recipient notify the sender. If the Croatian form carries the instruction, the finding falls; if it does not, what remains is a low-level gap, since the national permit must be handed to the driver anyway. The finding also overreaches on ammunition: Decision 2004/388/EC čl. 1 st. 3 excludes it.",
+  "one_line": "The rulebook's articles require the EU transfer document to travel with explosives only when they are sent from Croatia; for explosives arriving in Croatia the ministry's transport permit must be handed to the driver, but whether the EU document itself must travel with them depends on a form that is available only as a picture we could not read.",
+  "needs": [
+   "NN 121/2021, 2086, Prilog 1: images /files/_web/sluzbeni-dio/2021/132194/images/3373.jpg and 3365.jpg (does the form or its notes say that it accompanies the consignment to its destination?)",
+   "Annex of Decision 2004/388/EC: images L_2004120HR.01004502, 01004601 and 01004701 (explanatory notes of the EU model form), only for comparison"
+  ],
+  "news": false,
+  "read": [
+   "32004D0388 čl. 1-5, recitals 1-3 (annex: images only)",
+   "32010D0347 čl. 1-3, recitals 1-7",
+   "32014L0028 čl. 1, 11, 53"
+  ]
+ },
+ {
+  "key": "E51-01",
+  "bylaw": "2013/80/1659",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 167 st. 2 podst. 2 (2013/80/1659), with čl. 168 st. 2 (2015/78/1498)",
+  "bylaw_quote": "te ako dokaže da je u tom razdoblju aktivno sudjelovala u aktivnostima vezanim za zaštitu okoliša na području grada ili općine gdje ima registrirano sjedište",
+  "eu_celex": "32011L0092",
+  "eu_version": "02011L0092-20140515",
+  "law_provision": "Direktiva 2011/92/EU čl. 11 st. 3 u vezi s čl. 1 st. 2 toč. (e), as interpreted in C-263/08 pts 45-51 and C-115/09 pts 42-47 (on the identical earlier text, čl. 10a of Directive 85/337)",
+  "law_quote": "Države članice utvrđuju dovoljan interes i povredu prava u skladu s ciljem da se zainteresiranoj javnosti omogući pristup pravosuđu.",
+  "strongest_defence": "Art. 1(2)(e) leaves the conditions for environmental NGOs to national law, and the Court accepts conditions that show an NGO really exists and is active, such as its statutory aim or a minimum number of members (C-263/08 pts 46-47); it struck down only an extreme threshold that two associations met, and most NGOs can show some activity where they are based. This does not hold for the test as written. The Court limits national conditions: they must ensure wide access to justice and must not nullify the right (pt 45), and a condition is acceptable as proof of existence and activity, not beyond that (pt 47). The Croatian test does not ask whether the NGO is active but where: an NGO with years of proven work in the area of the project fails if it cannot prove activity in the town of its registered seat, a place that has nothing to do with the project.",
+  "reason": "The judgments missing in the first round give the standard: national rules decide the conditions, but only within 'wide access to justice' and effectiveness (C-263/08 pt 45; C-826/18 pt 58 for the parallel Aarhus rule), and qualifying NGOs must be deemed to have standing by a precise and unconditional rule (C-115/09 pts 56-57). A place-of-seat activity test goes further than checking that the NGO exists and is active. Čl. 167 st. 1 does not repair this: it requires proof of an impaired right because of the project's location or effects, which is the kind of condition the Court says cannot be demanded of NGOs (C-115/09 pt 47). Later amendments (2015/78/1498, 2018/12/264, 2018/118/2345) left čl. 167 st. 2 unchanged and no other Croatian rule gives such an NGO deemed standing. The rating stays 'argument' because none of the three judgments concerns a local-activity condition, and a Croatian court could treat any activity at the seat as enough.",
+  "one_line": "An environmental NGO gets automatic standing in Croatian environmental permit cases only if it proves two years of activity in the town where it is registered, so one that works only elsewhere can be refused even for a project in its own area of work; EU case law allows checks that an NGO is genuine and active but requires wide access to court, and the Court has not yet ruled on a test like this.",
+  "needs": [],
+  "news": true,
+  "read": [
+   "62008CJ0263 pts 44-52",
+   "62009CJ0115 pts 35-50, 55-59",
+   "62018CJ0826 pts 35-37, 55-59",
+   "02011L0092-20140515 čl. 1 st. 2 toč. (e), čl. 11"
+  ]
+ },
+ {
+  "key": "E63-03",
+  "bylaw": "1993/111/2133",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 272.r st. 6. (2019/40/816)",
+  "bylaw_quote": "Izvješće o primicima ne treba sadržavati podatke koji, prema prosudbi razumnoga gospodarstvenika, mogu nanijeti društvu štetu koja nije beznačajna.",
+  "eu_celex": "32007L0036",
+  "eu_version": "02007L0036-20240109",
+  "law_provision": "Direktiva 2007/36/EZ čl. 9.b st. 1, read with recital 45 of Direktiva (EU) 2017/828",
+  "law_quote": "Ako je to primjenjivo, izvješće o primitcima sadržava sljedeće informacije o primitcima svakog pojedinog direktora:",
+  "strongest_defence": "Recital 45 of Directive 2017/828, which inserted čl. 9.b, says the Directive's transparency requirements are not meant to force companies to disclose specific pieces of information whose disclosure would seriously harm their business position, as long as the aims of disclosure are not undermined. The defence holds: the EU legislator itself foresaw a business-harm exception, so its presence in Croatian law is not a conflict. The Croatian rule is also tied to the judgment of a reasonable businessperson, concerns only the harmful data and requires them to be added in the next report once the reason falls away.",
+  "reason": "The finding rested on the claim that the Directive knows no business-harm exception; recital 45 of the amending Directive shows that it does. What remains is a difference in wording: the recital speaks of serious harm to the business position, the Croatian text of harm that is 'not insignificant', and recital 34 stresses that all elements and the total amount should be disclosed. A recital does not bind like an article, but čl. 272.r st. 6 can reasonably be applied in line with it, by omitting only specific sensitive details such as undisclosed targets and never the amounts paid. That is a question of application, not a conflict of texts. Later amendments (2023/130/1794, 2024/136/2248, 2026/142/1784) did not change st. 6.",
+  "one_line": "Croatian listed companies may leave details out of the directors' pay report if publishing them could cause more than insignificant harm; the EU directive's own recital 45 accepts such an exception for serious harm, so this is at most a question of how strictly the Croatian wording is applied.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "32017L0828 recitals 28-41, 45, 49",
+   "02007L0036-20240109 čl. 9.b"
+  ]
+ },
+ {
+  "key": "E63-10",
+  "bylaw": "1993/111/2133",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 532. st. 1. and čl. 547. st. 1. (2023/130/1794), applied to cross-border mergers by čl. 549.a st. 5. (2007/107/3136) and čl. 549.g st. 4. (2023/130/1794)",
+  "bylaw_quote": "sud može na temelju zahtjeva odrediti da se doplate iznosi koji ne mogu prelaziti deseti dio ukupnoga nominalnog iznosa danih dionica",
+  "eu_celex": "32017L1132",
+  "eu_version": "02017L1132-20220812",
+  "law_provision": "Direktiva (EU) 2017/1132 čl. 126.a st. 6. (inserted by Direktiva (EU) 2019/2121)",
+  "law_quote": "mogu osporiti taj omjer i potraživati isplatu u gotovini",
+  "strongest_defence": "The strongest defence is that the Directive itself defines a merger as an exchange in which the cash part does not exceed 10% of the nominal value of the shares issued (čl. 119 st. 2 toč. (a) and (b)), and going above it is left to national law (čl. 120 st. 1). It does not hold. That limit describes the cash agreed in the draft terms. Recital 21 of Directive 2019/2121 treats that agreed cash as one factor the court takes into account when it judges whether the ratio is fair, so the cash claimed afterwards is something else. Čl. 126.a also gives members who leave full cash compensation without fitting it into the 10%, and čl. 126.a st. 6 leaves to national law only the authority, the time limit and whether the decision binds all members. The words 'na odgovarajući način' in čl. 549.a and 549.g do not remove an express limit on the court's power.",
+  "reason": "Čl. 126.a st. 6 gives members who stayed in the company a claim for cash when the exchange ratio is inadequate, with no ceiling, and čl. 126.a st. 7 allows only one variation, shares or other compensation instead of cash. The recitals of Directive 2019/2121 (14, 18-21), missing in the first round, mention no ceiling and separate the agreed cash from the claim. Croatian law has its own 10% limit for the agreed cash (čl. 520 st. 4) and then repeats it as a limit on what the court may award; since the base is nominal and not market value, a larger loss stays uncompensated. The 2023 amendment that transposed Directive 2019/2121 rewrote čl. 532 st. 1 and kept the limit. The rating is 'argument' because the Directive does not say in words that compensation must be full, and no judgment on this point was found in the cache.",
+  "one_line": "When a Croatian company merges across a border on an unfair share exchange ratio, a member who stayed in can get from the court a cash top-up of at most one tenth of the nominal value of the new shares, while the EU directive gives a claim for cash without any limit; members who voted against and objected can still leave for fair cash compensation, and the court may allow extra shares instead only if the acquiring company asks for it.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "32019L2121 recitals 14, 18-21, čl. 3",
+   "02017L1132-20220812 čl. 119, 120, 126.a"
+  ]
+ },
+ {
+  "key": "E65-03",
+  "bylaw": "1994/9/157",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 36e st. 4 (2021/126/2133)",
+  "bylaw_quote": "kojem je prije u Republici Hrvatskoj odbijen upis u odgovarajući imenik odvjetnika zbog neispunjavanja uvjeta iz članka 48. točke 10. ovoga Zakona, ne može u Republici Hrvatskoj obavljati radnje",
+  "eu_celex": "31977L0249",
+  "eu_version": "01977L0249-20130701",
+  "law_provision": "Direktiva 77/249/EEZ čl. 2, with čl. 4 and čl. 7 st. 2, as interpreted in case 292/86 (Gullung) pts 14-22",
+  "law_quote": "Svaka država članica radi obavljanja djelatnosti utvrđenih u članku 1. stavku 1. priznaje kao odvjetnika, sve osobe iz stavka 2. navedenog članka.",
+  "strongest_defence": "The Court of Justice decided this exact case in 292/86 (Gullung): a lawyer established in one member state cannot rely on Directive 77/249 to provide services in another where he was refused access to the profession for reasons of dignity, good repute and integrity (pt 22 and operative part 2). It rejected the argument that only breaches committed while providing services count (pts 20-21), which is the argument of this finding. The defence holds for court work and for other services alike.",
+  "reason": "Čl. 36e st. 4 bars only a lawyer whose Croatian registration was refused because he was not worthy of the profession (čl. 48 toč. 10), which matches the ground in Gullung. The judgment draws no line between representation and legal advice and sets no time limit for the bar. The remaining point, that čl. 36e st. 4 names no end date while čl. 49 st. 3 allows a new application three years after a refusal under čl. 49 st. 2, can be read consistently: a later successful registration removes the obstacle. The 2025 and 2026 amendments of the act (2025/98/1358, 2026/59/730) did not change čl. 36e.",
+  "one_line": "Croatia may bar an EU lawyer from occasional legal services after refusing to register that lawyer as unworthy of the profession: the EU Court of Justice accepted exactly this in 1988 (case 292/86, Gullung).",
+  "needs": [],
+  "news": false,
+  "read": [
+   "61986CJ0292 pts 1-6, 14-23, operative part 2",
+   "01977L0249-20130701 čl. 1, 2, 4, 5, 7"
+  ]
+ }
+]

@@ -1,0 +1,153 @@
+[
+ {
+  "key": "E117-03",
+  "bylaw": "2019/14/272",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 64 st. 1 (2019/14/272)",
+  "bylaw_quote": "i žig se može proglasiti ništavim samo ako takvi razlozi ništavosti postoje u vrijeme donošenja rješenja o proglašenju žiga ništavim",
+  "eu_celex": "32015L2436",
+  "eu_version": "02015L2436-20151223",
+  "law_provision": "Direktiva (EU) 2015/2436 čl. 45 st. 3 t. (a), u vezi s čl. 4 st. 1 i 4, čl. 20 i čl. 47 st. 2",
+  "law_quote": "žig se nije smio registrirati jer ne ispunjava uvjete iz članka 4.",
+  "strongest_defence": "The Directive nowhere names the date on which an absolute ground must exist, Art 4(1) is written in the present tense, and recital 9 leaves detailed procedure to the Member States. This does not hold up well enough: (1) Art 45(3)(a) obliges Member States to provide for invalidity 'at least' where the mark should not have been registered, which looks back to registration; čl. 64 st. 1 refuses invalidity in exactly that case if the ground has since gone. (2) Art 4(4), second sentence, would be superfluous if every ground had to survive until the decision: it lets a later change cure the defect only for points (b)-(d), only through use and only before the invalidity application. (3) Events after registration belong to revocation (Art 20), while invalidity works from the outset (Art 47(2)). (4) The condition is one of substance, not procedure; recital 12 wants the conditions for keeping a registration to be the same in all Member States and recital 14 calls the grounds exhaustive. The Croatian wording ('samo ako ... u vrijeme donošenja rješenja') leaves no room for a conforming reading.",
+  "reason": "Decided on the Directive read as a whole, not on the newly cached order. The cached text of C-332/09 P (FLUGBÖRSE) is only the published summary: it shows that the 'material date for the examination of an absolute ground for invalidity' is a question of EU trade mark law and that the Office lost its appeal, but it refers to paras 41 and 47 without reproducing them, so the date itself could not be read and is not relied on. For lack of distinctiveness čl. 64 st. 3 repeats the Directive's own cure with the correct date, so the conflict matters mainly for the other grounds (deceptive marks, public policy, protected designations, functional shapes). It stays an argument because no provision states the date in so many words; the practical reach is limited, since such grounds rarely disappear.",
+  "one_line": "Croatian law allows a wrongly registered trade mark to be cancelled on absolute grounds only if the reason against it still exists on the day of the decision, although the EU Directive ties cancellation to whether the mark should have been registered; this matters only in the rare cases where the reason has since disappeared.",
+  "needs": [
+   "62009CO0332 (full text of the order, paras 41 and 47; only the published summary is cached, the full text may exist only in German or French)"
+  ],
+  "news": false,
+  "read": [
+   "62009CO0332 (summary and operative part only; paras 41 and 47 not reproduced there)",
+   "02015L2436-20151223 čl. 4, 20, 45, 46, 47, 54; 32015L2436 recitals 9, 12, 14",
+   "2019/14/272 čl. 9, 61-70"
+  ]
+ },
+ {
+  "key": "E117-08",
+  "bylaw": "2019/14/272",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 123 st. 1 (2019/14/272)",
+  "bylaw_quote": "Fizičke ili pravne osobe koje nemaju prebivalište ili stvarno i djelatno industrijsko ili trgovačko sjedište u Republici Hrvatskoj mogu ostvarivati prava iz ovoga Zakona u postupcima pred Zavodom samo preko ovlaštenih opunomoćenika.",
+  "eu_celex": "32015L2436",
+  "eu_version": "02015L2436-20151223; 12016E018, 12016E049, 12016E054, 12016E056",
+  "law_provision": "UFEU čl. 18 st. 1, čl. 49, 54 i 56, u vezi s Direktivom (EU) 2015/2436 čl. 50 (citat je iz čl. 50)",
+  "law_quote": "Države članice imaju pravo zahtijevati da se takva službena adresa nalazi u Europskom gospodarskom prostoru.",
+  "strongest_defence": "Art 50 only concerns the address for correspondence and does not harmonise representation; the representative may himself be based in another EEA state (2025/17/162 čl. 1); and čl. 2 of the representation act (2005/54/1033) makes an exception where international treaties binding Croatia provide otherwise, which could be read to include the EU Treaties. The first two points do not remove the difference: a resident may act alone, a person or firm from another Member State may not. The third is not enough: no treaty article mentions representation, čl. 123 st. 1 itself says 'samo' without any exception, and C-478/01 para 20 requires rules in areas covered by EU law to be worded unequivocally so that people know their rights. A need for reliable service of documents does not justify it either: Art 50 shows that an address in the EEA is sufficient, and Croatia's general procedure act (2009/47/1065 čl. 37 st. 2) asks a person abroad only for an agent for receiving documents.",
+  "reason": "Art 18 TFEU prohibits discrimination on grounds of nationality within the scope of the Treaties, and trade mark registration is within it because Directive 2015/2436 regulates it. A distinction by residence works mainly against nationals of other Member States and is indirect discrimination unless objectively justified and proportionate (C-350/96 Clean Car, paras 27-31; a service-of-documents aim failed there because milder means existed, paras 33-37); for companies the seat plays the same role (Arts 49 and 54 TFEU). C-478/01 paras 18-19 held a comparable requirement (electing domicile with an approved local agent) contrary to the freedom to provide services. It stays an argument because C-478/01 concerned patent agents, not applicants, and was conceded by Luxembourg, and Clean Car concerned workers; no judgment read deals with trade mark applicants. Severity follows the scale literally: a paid duty is imposed on persons from other Member States. The EU trade mark itself requires a representative only from persons outside the EEA (Regulation 2017/1001 Art 119(2)).",
+  "one_line": "People and firms from other EU countries without a home or seat in Croatia must hire an authorised representative for every procedure before the Croatian trade mark office, while residents may act alone; there is a serious argument that this is prohibited indirect discrimination, though the representative may come from another EEA country and an EU-wide trade mark remains available without one.",
+  "needs": [],
+  "news": true,
+  "read": [
+   "62001CJ0478 paras 4-5, 15-21, 27",
+   "61996CJ0350 paras 26-38",
+   "61997CJ0114 paras 44-47",
+   "12016E018, 12016E049, 12016E054, 12016E056",
+   "02015L2436-20151223 čl. 50",
+   "02017R1001-20251201 čl. 119",
+   "2005/54/1033 čl. 2-5; 2011/49/1099; 2013/54/1090 čl. 1-3; 2025/17/162 čl. 1-9; 2009/47/1065 čl. 37"
+  ]
+ },
+ {
+  "key": "E13-01",
+  "bylaw": "2018/65/1329",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_penalties",
+  "bylaw_provision": "čl. 700.a st. 1. (2026/123/1465, čl. 92.)",
+  "bylaw_quote": "kaznit će se pravna osoba novčanom kaznom u iznosu od 3000,00 do 70.000,00 eura ako:",
+  "eu_celex": "32014L0065",
+  "eu_version": "02014L0065-20260606",
+  "law_provision": "Direktiva 2014/65/EU čl. 70. st. 6. t. (f) (u vezi s čl. 70. st. 3. i čl. 72. st. 2.)",
+  "law_quote": "maksimalnu administrativnu novčanu sankciju u iznosu od najmanje 5 000 000 EUR",
+  "strongest_defence": "Every breach listed in čl. 700.a is also listed in čl. 700, where the ceiling is 10 % of revenue as soon as one of eight broad circumstances is met, so the system as a whole offers the required maximum and the lower tier only expresses proportionality. This is a real defence but it leaves a gap: for a breach without such a circumstance the authority has no power above EUR 70 000 (or twice the gain), whereas Art 70(6) requires that power 'in cases of infringements' listed in para 3, with no threshold. The Directive makes seriousness a condition where it wants to (point (d): a permanent ban 'for repeated serious infringements') and does not do so in point (f); Art 72(2) leaves gravity, duration, losses and financial strength to the authority's decision on the amount. Financial strength is not among the eight circumstances, so a very large firm faces the same EUR 70 000 cap, against recital 142 (fines that deter even larger institutions). The option in Art 70(1) to rely on criminal penalties does not help: Croatia treats these misdemeanours as separate from criminal penalties (čl. 698 st. 4 t. 10, added by 2026/123/1465 čl. 89).",
+  "reason": "The figures are certain: čl. 700 st. 3 and čl. 700.a st. 1 contain 233 numbered breaches each (222 word for word the same, the rest differing only in small wording), among them breaches of the organisational duties of Art 16 MiFID II, which Art 70(3) lists. The newly cached Commission communication COM(2010) 716 is not binding and predates the Directive, but it points the same way: minimum levels for the maximum were considered for each category of fines so as to deter 'all types of infringements', and aggravating or mitigating circumstances were seen as factors for the authority when setting the amount within the range (section 4.2). It remains an argument, because no text says expressly that a Member State may not reserve the maximum for aggravated cases and no Court ruling on this was found in the cache. Until the 2026 amendment čl. 700 had no such lower tier (2018/65/1329 čl. 700 st. 1: 5 to 10 % of revenue).",
+  "one_line": "Since the 2026 amendment (NN 123/2026) a company that breaks EU investment-services rules without any listed aggravating circumstance faces at most EUR 70 000 or twice its gain, although the EU directive requires that the possible maximum for such breaches be at least EUR 5 million or 10 % of turnover; for aggravated breaches Croatia does provide 10 %.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "52010DC0716 sections 3 and 4.1-4.2 (types and level of fines, criteria)",
+   "02014L0065-20260606 čl. 16, 70, 72; 32014L0065 recitals 141-150",
+   "2026/123/1465 čl. 89, 91, 92 (700.a), 95 (702.a), 123; 2018/65/1329 čl. 695, 698, 700"
+  ]
+ },
+ {
+  "key": "E15-04",
+  "bylaw": "2026/86/1072",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 72 st. 2 (2026/86/1072)",
+  "bylaw_quote": "O zahtjevu iz stavka 1. ovoga članka bez prethodnog ispitivanja osobe odlučuje izvanraspravno vijeće nadležnog suda",
+  "eu_celex": "32002F0584",
+  "eu_version": "02002F0584-20090328",
+  "law_provision": "Okvirna odluka 2002/584/PUP čl. 1 st. 3, čl. 27 st. 4, čl. 28 st. 3 (kako ih tumači C-428/21 PPU i C-429/21 PPU)",
+  "law_quote": "Ova Okvirna odluka ne mijenja obvezu poštovanja temeljnih prava i temeljnih pravnih načela sadržanih u članku 6. Ugovora o Europskoj uniji.",
+  "strongest_defence": "The defence stands. The Court held that the person has a right to be heard by the executing authority (paras 52, 56), but that this does not include a right to appear before it (para 63), that the hearing may take place in the issuing state without the executing authority taking part (paras 67-68, 73), and that Member States set the details (para 60). Čl. 72 st. 2 excludes only questioning by the Croatian court, which is compatible with that. What the judgment does demand, namely that the court knows the person's position and asks the issuing authority for it if it is missing (paras 70-73), can be done under the Act: čl. 72 st. 2 applies the provisions of the same chapter, where čl. 59 st. 2 lets the court request additional data or documents from the issuing authority, and čl. 6 st. 2 requires respect for Charter rights.",
+  "reason": "With C-428/21 PPU read, the words 'bez prethodnog ispitivanja osobe' do not by themselves conflict with EU law and can reasonably be read in line with it; the Act itself follows the same model when Croatia is the issuing state (čl. 69 st. 3-4: the person is questioned there and the record is sent with the request). What remains is a question, not a conflict: the Act does not expressly tell the Croatian court to check that the person's position is on file, so a court that decided without it would breach the judgment, but the provision does not require that. Consent to extradition to a third state (čl. 72 st. 1 t. c) was not covered by the judgment.",
+  "one_line": "Croatian courts may decide without questioning the person themselves whether another EU state can prosecute an already surrendered person for further offences; the EU Court accepts this as long as the person was heard in the other state and the Croatian court knows their position, which the Croatian Act allows but does not spell out.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "62021CJ0428 (C-428/21 PPU and C-429/21 PPU) paras 35, 45-73 and operative part",
+   "02002F0584-20090328 čl. 14, 15, 27, 28",
+   "2026/86/1072 čl. 3, 6, 52, 58, 59, 69, 72, 165; 2010/91/2569 čl. 41"
+  ]
+ },
+ {
+  "key": "E17-02",
+  "bylaw": "2026/86/1072",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 97 st. 5 t. b) (2026/86/1072)",
+  "bylaw_quote": "poziva osumnjičenika ili okrivljenika na ispitivanje u skladu s domaćim pravom te uz poziv dostavlja i pouku o pravima koja toj osobi pripadaju prema pravu države izdavanja.",
+  "eu_celex": "32014L0041",
+  "eu_version": "02014L0041-20220313; 32014L0041 (hrv)",
+  "law_provision": "Direktiva 2014/41/EU čl. 24 st. 3 t. (b)",
+  "law_quote": "uputiti poziv osumnjičeniku ili okrivljeniku za dolazak na saslušanje u skladu s detaljnim pravilima utvrđenima u pravu države izdavateljice i obavijestiti te osobe o pravima koja im pripadaju prema pravu države izdavateljice, u roku koji im omogućuje djelotvorno korištenje prava na obranu",
+  "strongest_defence": "The Croatian version of Art 24(3)(b) may be mistranslated: as I recall the English text, the summons follows the law of the EXECUTING state and only the information on rights follows the law of the issuing state, which is exactly what čl. 97 st. 5 t. b) says. This is from memory and not checked. Even on the Croatian wording the conflict would be narrow: the details are agreed with the issuing authority (čl. 97 st. 5) and its special requirements must be followed (čl. 81 st. 2).",
+  "reason": "The text fetched for this second look does not decide the row: 32014L0041 was cached only in Croatian, as published in 2014, and Art 24(3)(b) reads word for word the same as in the consolidated version the first adjudicator used. The question is whether that wording is a translation error, and only another language version can answer it. Signs inside the Directive point to an error (Art 9(1): execution as in a domestic case; Art 9(2): the issuing state's formalities only when expressly requested) but do not prove it. If another version says 'executing State', the finding is to be rejected; if it says 'issuing State', a narrow conflict about the form of the summons remains.",
+  "one_line": "Croatia summons a suspect to a video hearing for another EU country under Croatian rules; the Croatian version of the directive points to the other country's rules, but that may be a translation error, which only another language version can show.",
+  "needs": [
+   "32014L0041 in English (or French or German), Art 24(3)(b); only the Croatian version is cached, and the fetch script takes Croatian first, so the language must be forced"
+  ],
+  "news": false,
+  "read": [
+   "32014L0041 (hrv, as published) čl. 24; 02014L0041-20220313 čl. 9, 24, 25",
+   "2026/86/1072 čl. 3, 81, 97, 98"
+  ]
+ },
+ {
+  "key": "E19-02",
+  "bylaw": "2021/111/1941",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 185 st. 2 (2021/111/1941)",
+  "bylaw_quote": "Programski signali organizacija za emitiranje mogu se umnožavati za privatno korištenje u skladu s člankom 183. stavkom 1. ovoga Zakona, bez plaćanja odgovarajuće naknade iz članka 183. stavka 2. ovoga Zakona.",
+  "eu_celex": "32001L0029",
+  "eu_version": "02001L0029-20190606",
+  "law_provision": "Direktiva 2001/29/EZ čl. 5 st. 2 t. (b), u vezi s čl. 2 t. (e) (kako ih tumači C-260/22)",
+  "law_quote": "u odnosu na reproduciranje na bilo koji medij koje je učinila fizička osoba za privatnu uporabu i u svrhu koja nije ni izravno ni neizravno komercijalna, uz uvjet da nositelji prava dobiju pravičnu naknadu",
+  "strongest_defence": "Broadcasters' harm may be 'minimal' (recital 35), and Member States have a margin in setting that threshold (C-260/22 paras 38-39, 48). This does not save a blanket exclusion as it stands: the Court accepts it only under a double condition, to be checked on objective criteria, that broadcasters as a category suffer no more than minimal harm and that all of them are in a comparable situation (paras 49-50). Nothing in the Act refers to such an assessment; čl. 240 st. 14 makes likely harm a criterion only for those who do get compensation. The other argument, that broadcasters are already paid as film producers (čl. 150 st. 2 and čl. 185 st. 1), was expressly rejected as irrelevant (paras 41-43).",
+  "reason": "C-260/22 (Seven.One) concerned a German rule with the same effect. It holds that broadcasters must in principle get fair compensation where private copying is allowed (paras 25, 34) and that Art 5(2)(b) precludes a rule excluding them if their potential harm cannot be classed as minimal (para 53 and operative part). Čl. 158 st. 1 gives broadcasters the exclusive right to reproduce their fixed signals, čl. 185 st. 2 allows private copying of them and removes compensation for all broadcasters without any test. It is an argument, not certain, because the size of the harm is a question of fact for the national court (para 52) and no Croatian assessment was found; that is also why the severity stays medium. The Act dates from 2021, before the judgment of 23 November 2023, and no later amendment was found.",
+  "one_line": "Croatian law lets people copy broadcasts for private use and denies all broadcasters compensation for their own right in the signal, which the EU Court allows only if their harm is shown to be minimal; Croatian law contains no such assessment, and broadcasters keep compensation only as producers of their own programmes.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "62022CJ0260 paras 21-53 and operative part",
+   "02001L0029-20190606 čl. 2, 5; recitals 31, 35, 38 (as quoted in 62022CJ0260 para 3)",
+   "2021/111/1941 čl. 150, 156, 158, 183-185, 240"
+  ]
+ }
+]

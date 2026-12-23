@@ -26,7 +26,7 @@
   "severity": "medium",
   "category": "eu_contra",
   "bylaw_provision": "čl. 14 st. 3 (2026/142/1782), in force from 1 January 2027 (čl. 92)",
-  "bylaw_quote": "ne mogu biti na udaljenosti manjoj od 100 m od postojećega ugostiteljskog objekta […] te ako ugostiteljsku djelatnost u ugostiteljskim objektima iz stavaka 1. i 2. ovoga članka obavlja ugostitelj i s njim povezana društva, koji posluje u postojećem ugostiteljskom objektu",
+  "bylaw_quote": "ne mogu biti na udaljenosti manjoj od 100 m od postojećega ugostiteljskog objekta […] osim kada se radi o održavanju sajmova, prigodnih priredbi i drugih manifestacija te ako ugostiteljsku djelatnost […] obavlja ugostitelj i s njim povezana društva, koji posluje u postojećem ugostiteljskom objektu",
   "eu_celex": "32006L0123",
   "eu_version": "32006L0123",
   "law_provision": "Direktiva 2006/123/EZ čl. 15 st. 2 t. (a) i st. 3 t. (b) i (c), u vezi sa st. 1 i 6",
@@ -34,7 +34,11 @@
   "strongest_defence": "Art. 15 does not ban distance rules outright: they may stay if justified by an overriding reason and proportionate, and art. 4(8) and recital 40 accept the urban environment, public health and even the prevention of unfair competition. This does not hold for the rule as written. The same kiosk on the same spot is allowed when the neighbouring operator or its affiliates run it, so crowding, noise, waste, appearance or traffic cannot be what the 100 m protects against. A competitor who holds the same approval and meets the same minimum conditions is not competing unfairly merely by being near. Appearance and location are already controlled separately (čl. 14 st. 1, 2 and 4).",
   "reason": "A minimum distance between providers is named in art. 15(2)(a), and art. 15(3) allows it only if it is necessary and proportionate. The 2026 Act keeps the 100 m rule, known since at least the 2006 Act (čl. 13), and adds an exemption for the operator of the existing establishment and its affiliates, so that within 100 m it now shuts out only that operator's competitors. The rule is specific to hospitality, so the planning-law carve-out in recital 9 does not apply. The Services Act does not cure it, because its čl. 3 st. 3 gives way to special laws, and no other Croatian rule or stated justification was found. It stays an argument: the State may have given reasons in its notification (čl. 2 st. 3), which is not in the cache, and the case law on consistency, minimum distances and purely internal situations was not checked.",
   "one_line": "From 1 January 2027 a food or drink kiosk, van, tent or stall may not stand within 100 m of an existing hospitality establishment unless that establishment's own operator or its affiliates run it, which is hard to justify under the EU Services Directive; fairs and events, hotel and campsite grounds, and places further away are not affected.",
-  "needs": ["62007CJ0169", "62014CJ0168", "62016CJ0031"],
+  "needs": [
+   "62007CJ0169",
+   "62014CJ0168",
+   "62016CJ0031"
+  ],
   "news": true
  }
 ]
