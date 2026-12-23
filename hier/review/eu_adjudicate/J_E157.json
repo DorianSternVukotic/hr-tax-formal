@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E157-00",
+  "a": {
+   "id": "E157-1",
+   "bylaw": "2012/143/3030",
+   "title": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 29 st. 4 (2012/143/3030)",
+   "bylaw_quote": "Fizička osoba koja je državljanin države članice EU može zahtijevati od Ministarstva da uputi središnjem tijelu države članice njezina državljanstva zahtjev za podacima i povezanim informacijama iz kaznene evidencije koji se odnose na nju.",
+   "eu_celex": "32009F0315",
+   "law_provision": "Okvirna odluka 2009/315/PUP čl. 6 st. 3",
+   "law_quote": "to središnje tijelo podnosi središnjem tijelu države članice čiji je osoba državljanin zahtjev za podacima i povezanim informacijama iz kaznene evidencije te uključuje te podatke i povezane informacije u izvadak koji treba izdati dotičnoj osobi.",
+   "searched": "Read čl. 10-14, 14a-14e, 29, 33 of the Act and Pravilnik 2021/37/762 (text only; its forms are images and were not read). nn_search: \"kaznene evidencije\" \"države članice\" izvadak* (only čl. 29 st. 8, which covers third-country nationals, and unrelated licensing rules); \"kaznenoj evidenciji\" (no other implementing act).",
+   "explanation": "Art. 6(3) requires that when a national of another Member State asks the Croatian central authority for his own record, the authority itself requests the data from the state of nationality and includes them in the extract. Čl. 29 st. 4 only lets the person demand that a request be sent, and no provision says the reply goes into the extract or certificate issued to him; čl. 29 st. 5 speaks only of inspecting it. The same Act states both duties for third-country nationals in čl. 29 st. 8 (added by 2022/53/682), so EU citizens are treated differently. The gap concerns only non-Croatian EU nationals asking for their own record.",
+   "defence": "The person can trigger the request under st. 4, the Framework Decision leaves the form of the extract to national law, the Act gives the person only inspection (čl. 12) or a certificate for use abroad (čl. 14 st. 3), and the Ministry can apply the Framework Decision's inclusion rule in practice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E157-01",
+  "a": {
+   "id": "E157-2",
+   "bylaw": "2012/143/3030",
+   "title": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 3 (2012/143/3030)",
+   "bylaw_quote": "mogu se koristiti i izvan svrhe navedene u zahtjevu za dostavom podataka iz kaznene evidencije radi sprječavanja neposredne ugroženosti ustavnog poretka i javne sigurnosti.",
+   "eu_celex": "32009F0315",
+   "law_provision": "Okvirna odluka 2009/315/PUP čl. 9 st. 3",
+   "law_quote": "država članica koja podnosi zahtjev može koristiti za sprečavanje neposredne i ozbiljne opasnosti za javnu sigurnost.",
+   "searched": "nn_search: \"kaznene evidencije\" \"neposredne\" opasnosti (no hits); \"kaznene evidencije\" \"javne sigurnosti\" (only čl. 34 itself). Čl. 10 st. 4 of the Act (purpose limitation) does not add a seriousness condition.",
+   "explanation": "The exception to purpose limitation in Art. 9(3) requires an immediate and serious threat to public security. Čl. 34 st. 3 drops the word 'serious', so any immediate endangerment allows criminal-record data received from another Member State to be used for another purpose. It also names the constitutional order, which the Framework Decision does not.",
+   "defence": "'Ustavnog poretka i javne sigurnosti' can be read cumulatively, which is narrower than the EU rule, and any immediate endangerment of the constitutional order is by nature serious; the clause can be read in conformity with Art. 9(3).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E157-02",
+  "a": {
+   "id": "E157-3",
+   "bylaw": "2012/143/3030",
+   "title": "Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 29 st. 10 (2022/53/682)",
+   "bylaw_quote": "Ako se podaci iz stavaka 7. do 9. ovog članka traže u bilo koju drugu svrhu osim u svrhu kaznenog postupka, na odgovarajući način primjenjuje se stavak 2. ovog članka.",
+   "eu_celex": "32009F0315",
+   "law_provision": "Okvirna odluka 2009/315/PUP čl. 7 st. 4.a (drugi podstavak) i st. 2",
+   "law_quote": "Ako se takvi podaci traže u bilo koju drugu svrhu osim u svrhu kaznenog postupka, na odgovarajući način primjenjuje se stavak 2. ovog članka.",
+   "searched": "Read čl. 29-33 of the Act and the acts 2015/105/2039, 2017/32/708, 2022/53/682; no later amendment of čl. 29 found by title in nn_index.jsonl.",
+   "explanation": "The sentence was copied from Art. 7(4a) of the Framework Decision, where 'paragraph 2' is the rule on how to answer non-criminal requests under national law. In the Act, čl. 29 st. 2 is a different rule: the Ministry, on receiving a request for a certificate, sends a request to the Member State of the person's nationality. That cannot answer a foreign authority's non-criminal request about a third-country national; the Croatian counterpart of Art. 7(2) is čl. 31.",
+   "defence": "Čl. 32 st. 2 already says what is sent on any request about a person who is not a national of the requesting state, without regard to purpose, so replies can still be given; the wrong cross-reference is a drafting slip.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

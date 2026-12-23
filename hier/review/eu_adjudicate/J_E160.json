@@ -1,0 +1,22 @@
+[
+ {
+  "key": "E160-00",
+  "a": {
+   "id": "E160-1",
+   "bylaw": "2015/78/1494",
+   "title": "Zakon o sigurnosti pri odobalnom istraživanju i eksploataciji ugljikovodika",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17 st. 7 (2015/78/1494)",
+   "bylaw_quote": "Operator ili vlasnik je dužan ažurirati izvješća o velikim opasnostima ili obavijesti koje se dostavljaju u skladu s člankom 13. ovoga Zakona, kod svake bitne promjene Plana intervencija odobalnog objekta.",
+   "eu_celex": "32013L0030",
+   "law_provision": "Direktiva 2013/30/EU čl. 28 st. 3",
+   "law_quote": "i ažurira se kod svake bitne promjene izvješća o velikim opasnostima ili obavijesti koje se dostavljaju u skladu s člankom 11.",
+   "searched": "whole law read for 'Plan intervencija'; nn_search 'plan* intervencij* odobaln* objekt*'",
+   "explanation": "The Directive requires the internal emergency response plan to be updated whenever the major hazard report or a notification changes materially. The Law reverses the trigger: the report and notifications are updated when the plan changes, and nothing in čl. 17 requires the plan to follow a change in them. Fine 37(1)24 and the inspector therefore police the reverse duty. The duty in Art. 28(3) to inform the authorities responsible for the external plan of such changes is also absent (st. 8 sends them only to Koordinacija).",
+   "defence": "For modified safety reports čl. 15(8)(c) and 16(7)(c) require full updating of the linked internal plan; the plan is part of the report (čl. 13(2)); čl. 17(6)(n) and 19(3)(g) cover mobile-rig well work and combined operations. The remaining gap is changes to notifications and well operations outside those cases.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

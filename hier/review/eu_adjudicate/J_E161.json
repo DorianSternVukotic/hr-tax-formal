@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E161-00",
+  "a": {
+   "id": "E161-1",
+   "bylaw": "2017/70/1659",
+   "title": "Zakon o usporedivosti naknada, prebacivanju računa za plaćanje i pristupu osnovnom računu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 20 i čl. 21 st. 1 (2017/70/1659)",
+   "bylaw_quote": "Odredbe ovoga poglavlja primjenjuju se samo na kreditne institucije osnovane u Republici Hrvatskoj, podružnice kreditnih institucija osnovanih u drugim državama članicama sa sjedištem u Republici Hrvatskoj i podružnice kreditnih institucija iz trećih država sa sjedištem u Republici Hrvatskoj koje nude osnovni račun.",
+   "eu_celex": "32014L0092",
+   "law_provision": "Direktiva 2014/92/EU čl. 15; čl. 1 st. 4",
+   "law_quote": "Države članice osiguravaju da kreditne institucije ne diskriminiraju potrošače koji imaju zakonito boravište u Uniji na temelju njihovog državljanstva ili mjesta boravka",
+   "searched": "tools/nn_search.py (with and without --laws-only): 'diskrimin* državljanstv* bank*', 'račun* plaćanje državljanstv*', 'kreditn* institucij* diskrimin* potrošač*', 'državljanstv* mjest* boravk* kreditn* institucij*', 'diskrimin* platn* uslug*'; also searched Zakon o kreditnim institucijama 2026, Zakon o platnom prometu, Zakon o zaštiti potrošača, Zakon o suzbijanju diskriminacije čl. 1. Only hit on point: this law's čl. 21 (and the geo-blocking implementing act, a different subject).",
+   "explanation": "Art. 15 forbids all credit institutions to discriminate, by nationality, residence or a Charter Art. 21 ground, against consumers legally resident in the Union who apply for or use any payment account. Art. 20 limits the whole chapter, including the ban in Art. 21, to institutions that offer the basic account. Under Art. 22(3) institutions with assets of EUR 1.99 billion or less need not offer it, so if they do not, this law lets them refuse or treat differently an ordinary account applicant because of nationality or residence. The general anti-discrimination act does not list nationality or residence among its grounds; it still covers several other Charter grounds.",
+   "defence": "'koje nude osnovni račun' could be read as qualifying only the third-country branches, so that all Croatian institutions and EU branches are caught; the grammar permits this, although it would sit oddly with Art. 22(3)-(4), and Art. 21 could then be read in conformity with the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E161-01",
+  "a": {
+   "id": "E161-2",
+   "bylaw": "2017/70/1659",
+   "title": "Zakon o usporedivosti naknada, prebacivanju računa za plaćanje i pristupu osnovnom računu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 22 st. 5 (2017/70/1659)",
+   "bylaw_quote": "Kreditna institucija koja nudi osnovni račun može odbiti zahtjev potrošača za otvaranje tog računa ako potrošač na području Republike Hrvatske već ima otvoren račun za plaćanje koji mu omogućuje korištenje usluga iz članka 23. stavka 1. ovoga Zakona.",
+   "eu_celex": "32014L0092",
+   "law_provision": "Direktiva 2014/92/EU čl. 16 st. 5",
+   "law_quote": "osim ako potrošač izjavi da je primio obavijest o zatvaranju računa za plaćanje.",
+   "searched": "",
+   "explanation": "The Directive lets a bank refuse because of an existing account only if the consumer has not declared that he has received notice that the account will be closed. The Croatian ground for refusal has no such exception. Čl. 22 st. 6 only allows ('može') the bank to accept a statement that the existing account will be closed, so a consumer under a closure notice can lawfully be refused until the old account is actually closed.",
+   "defence": "Čl. 22 st. 6 expressly mentions a statement that the account 'will be closed', and can be read in conformity with the Directive as obliging the bank not to refuse once such a statement is given.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E161-02",
+  "a": {
+   "id": "E161-3",
+   "bylaw": "2017/70/1659",
+   "title": "Zakon o usporedivosti naknada, prebacivanju računa za plaćanje i pristupu osnovnom računu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 24 st. 3 t. 2 (2025/105/1476)",
+   "bylaw_quote": "prosječnu naknadu koju kreditna institucija naplaćuje potrošačima za tu uslugu u vezi s računom za plaćanje.",
+   "eu_celex": "32014L0092",
+   "law_provision": "Direktiva 2014/92/EU čl. 18 st. 3 t. (b)",
+   "law_quote": "prosječne naknade koje kreditne institucije u dotičnoj državi članici naplaćuju za usluge pružene u okviru računa za plaćanje.",
+   "searched": "",
+   "explanation": "What counts as a 'reasonable' fee for basic account services must take into account the average fees charged by credit institutions in the Member State, a market benchmark. The Croatian law replaces it with the average fee that the charging bank itself charges. A bank that is more expensive than the market therefore measures reasonableness against its own prices, and the market average never enters the test.",
+   "defence": "The criteria are a minimum list ('najmanje') for Member States, the national income criterion is kept, and a court could read 'kreditna institucija' generically as the average of credit institutions.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E161-04",
+  "a": {
+   "id": "E161-5",
+   "bylaw": "2017/70/1659",
+   "title": "Zakon o usporedivosti naknada, prebacivanju računa za plaćanje i pristupu osnovnom računu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 26 st. 2 t. 1 (2017/70/1659)",
+   "bylaw_quote": "se potrošač koristi osnovnim računom u nezakonite svrhe",
+   "eu_celex": "32014L0092",
+   "law_provision": "Direktiva 2014/92/EU čl. 19 st. 2 t. (a)",
+   "law_quote": "potrošač je namjerno koristio račun za plaćanje u nezakonite svrhe;",
+   "searched": "",
+   "explanation": "The Directive permits unilateral termination for unlawful use only where the consumer used the account deliberately for unlawful purposes. The Croatian ground omits 'deliberately', and under čl. 26 st. 4 termination on this ground takes effect on delivery of the notice, without the two-month period. A consumer whose account is misused without intent (for example a deceived money mule) falls within the wording. Duties under anti-money-laundering law remain unaffected.",
+   "defence": "'Koristiti se u nezakonite svrhe' refers to purposes and therefore already implies intent; it can be interpreted in conformity with the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E161-06",
+  "a": {
+   "id": "E161-7",
+   "bylaw": "2017/70/1659",
+   "title": "Zakon o usporedivosti naknada, prebacivanju računa za plaćanje i pristupu osnovnom računu",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 31 st. 1 i čl. 32 st. 1 u vezi s čl. 21 st. 1 i čl. 23 st. 1 (2017/70/1659)",
+   "bylaw_quote": "Kreditna institucija ne smije diskriminirati potrošača koji podnosi zahtjev za otvaranje računa za plaćanje i/ili se koristi računom za plaćanje na osnovi njegova državljanstva ili mjesta boravka",
+   "eu_celex": "32014L0092",
+   "law_provision": "Direktiva 2014/92/EU čl. 26 st. 1",
+   "law_quote": "Države članice utvrđuju pravila o sankcijama primjenjivima u slučaju kršenja nacionalnih propisa kojim se prenosi ova Direktiva te poduzimaju sve potrebne mjere kako bi osigurale da se ona primjenjuju.",
+   "searched": "Read all points of čl. 31 st. 1 (1-67, 43.a) and čl. 32 st. 1; nn_search queries on discrimination listed under E161-1; Zakon o suzbijanju diskriminacije čl. 1 does not list nationality or residence.",
+   "explanation": "Neither penalty list (čl. 31, čl. 32) contains any offence for breaching the non-discrimination ban of čl. 21. Nor is there an offence for leaving a required service of čl. 23 st. 1 (for example direct debits or card payments) out of the basic account; points 34-38 cover only st. 2-6, and point 28 only a large bank's failure to offer the account at all. HNB and Financial Inspectorate supervision and civil remedies remain.",
+   "defence": "HNB supervisory measures and general liability rules give effective enforcement, and an account lacking a listed service could be treated as not being a basic account (point 28) or as a breach of st. 4 (point 36).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

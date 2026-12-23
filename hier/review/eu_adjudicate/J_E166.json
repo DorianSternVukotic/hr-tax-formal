@@ -1,0 +1,86 @@
+[
+ {
+  "key": "E166-00",
+  "a": {
+   "id": "E166-1",
+   "bylaw": "2025/17/160",
+   "title": "Zakon o razmjeni podataka između tijela za provedbu zakona država članica Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 1 toč. 3 (2025/17/160)",
+   "bylaw_quote": "su zahtjevom zatraženi podaci za čije je pribavljanje u Republici Hrvatskoj potreban nalog pravosudnog tijela",
+   "eu_celex": "32023L0977",
+   "law_provision": "Direktiva (EU) 2023/977 čl. 6 st. 1 toč. (c) i čl. 9 st. 2",
+   "law_quote": "odbijeno je izdavanje pravosudnog odobrenja koje je potrebno na temelju nacionalnog prava države članice kojoj je podnesen zahtjev za informacije u skladu s člankom 9.;",
+   "searched": "nn_search (--laws-only): \"pravosudn* odobrenj*\", \"jedinstven* kontaktn* točk* kazn*\", \"razmjen* podataka tijel* provedb*\"; nn_search (all acts): \"sudac istrage dežurstv*\" (no hits). No provision found that lets the SPOC apply for the judicial order for another Member State's request; čl. 7 of 2015/56/1093 was repealed by čl. 20.",
+   "explanation": "The Directive permits refusal only where the judicial authorisation has been refused, and čl. 9(2) requires the SPOC to take all necessary steps to obtain it as soon as possible. The Croatian SPOC must instead refuse any request for data that needs a judicial order, without ever applying for one. Through čl. 10(3) the same ground also removes the duty to send such information about serious offences spontaneously, although čl. 7(2) of the Directive refers to refused authorisation. No rule implementing the on-call availability of judicial authorities (čl. 14(3)(b)) was seen in this Act.",
+   "defence": "The Directive does not oblige Member States to obtain information by coercive measures (čl. 1(3)(a)), and data requiring a court order are often obtainable only that way; other requests can go through a European Investigation Order. That does not cover orders for non-coercive access, and čl. 9(2) is unconditional.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E166-01",
+  "a": {
+   "id": "E166-2",
+   "bylaw": "2025/17/160",
+   "title": "Zakon o razmjeni podataka između tijela za provedbu zakona država članica Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3 st. 1 toč. 6 i Prilog I. (2025/17/160)",
+   "bylaw_quote": "teška kaznena djela su kaznena djela navedena u Prilogu I. ovoga Zakona",
+   "eu_celex": "32023L0977",
+   "law_provision": "Direktiva (EU) 2023/977 čl. 2 toč. 3(b) i čl. 7 st. 2, u vezi s Uredbom (EU) 2016/794 čl. 3 st. 1 i Prilogom I. (izmjena Uredbom (EU) 2025/2611)",
+   "law_quote": "(b) kazneno djelo iz članka 3. stavka 1. ili stavka 2. Uredbe (EU) 2016/794;",
+   "searched": "Compared Prilog I. of the Act item by item with Annex I of 02016R0794-20260111. The last Europol item, \"kršenje Unijinih mjera ograničavanja\" (marked M3 = Regulation (EU) 2025/2611, OJ 22.12.2025), is absent from the Croatian list. The acts list for this law shows no amendment of 2025/17/160.",
+   "explanation": "The Directive defines serious offences by reference to the offences in Annex I to the Europol Regulation, which in the current consolidation includes violation of Union restrictive measures. Croatia's closed list of 41 items was copied before that addition and omits it. So the mandatory own-initiative provision of information under čl. 10(2) does not apply to sanctions-violation offences. Voluntary provision under čl. 10(1) remains possible, and the gap exists only from the date the amendment applies (the consolidation is dated 11 January 2026).",
+   "defence": "The reference in the Directive could be read as static, to Annex I as it stood in 2023, and many sanctions breaches also fall under listed categories (fraud, money laundering, arms trafficking). The Directive contains no wording freezing the reference, and čl. 10(1) only allows, not requires, sharing.",
+   "needs": [
+    "32025R2611"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E166-02",
+  "a": {
+   "id": "E166-3",
+   "bylaw": "2025/17/160",
+   "title": "Zakon o razmjeni podataka između tijela za provedbu zakona država članica Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 1 toč. 6 (2025/17/160)",
+   "bylaw_quote": "se utvrdi da su traženi podaci netočni, nepotpuni ili više nisu ažurni",
+   "eu_celex": "32023L0977",
+   "law_provision": "Direktiva (EU) 2023/977 čl. 6 st. 1 toč. (e)",
+   "law_quote": "utvrđeno je da su tražene informacije netočne, nepotpune ili da više nisu ažurne i ne mogu se dostaviti u skladu s člankom 7. stavkom 2. Direktive (EU) 2016/680;",
+   "searched": "Read čl. 4 toč. 5, čl. 9 and čl. 12 of the Act: none limits the ground to data that cannot be transmitted under Article 7(2) of Directive 2016/680; čl. 12(1) only refers generally to the personal data protection act.",
+   "explanation": "The Directive allows refusal only if the data are inaccurate, incomplete or outdated and additionally cannot be provided in accordance with Article 7(2) of Directive 2016/680. The Croatian ground drops the second condition, so the SPOC must refuse even where the data could be sent with the information needed to assess their quality. It also applies to information that is not personal data.",
+   "defence": "Čl. 4 toč. 5 and čl. 12(2) speak of correcting and qualifying data, so the SPOC could correct or supplement before deciding; and Article 7(2) of Directive 2016/680 itself says outdated data should not be made available. The wording of čl. 9(1) is mandatory (neće udovoljiti).",
+   "needs": [
+    "32016L0680"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E166-03",
+  "a": {
+   "id": "E166-4",
+   "bylaw": "2025/17/160",
+   "title": "Zakon o razmjeni podataka između tijela za provedbu zakona država članica Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 5, čl. 5 st. 4 i 6 (2025/17/160)",
+   "bylaw_quote": "ako se radi o kriminalističkom istraživanju ili istrazi koja je u tijeku i pri kojoj obrada podatka zahtijeva odgovarajuću razinu povjerljivosti, u žurnim slučajevima kada je ugrožena sigurnost određene osobe ili u slučajevima povezanim s terorizmom.",
+   "eu_celex": "32023L0977",
+   "law_provision": "Direktiva (EU) 2023/977 čl. 4 st. 2, čl. 5 st. 3 i čl. 7 st. 4",
+   "law_quote": "(a) vrlo osjetljiva istraga koja je u tijeku i pri kojoj obrada informacija zahtijeva odgovarajuću razinu povjerljivosti;",
+   "searched": "Read čl. 5 and čl. 10 of the Act and compared with čl. 4(2), 5(3), 7(4) and 8(3) of the Directive; no other article narrows the exceptions.",
+   "explanation": "The exceptions from informing the single points of contact are wider than the Directive allows: any ongoing investigation needing confidentiality instead of a highly sensitive one, and all terrorism cases, including those involving emergency or crisis management. The requirement that sending the copy would jeopardise the listed interest is also dropped, and čl. 5(4) orders (neće) that no copy be sent where the Directive only lets Member States permit this case by case. The safety-of-a-person exception is, by contrast, narrowed to urgent cases. The effect is that the Croatian or the other State's SPOC may not learn of direct exchanges it should see.",
+   "defence": "\"Odgovarajuću razinu povjerljivosti\" can be read as implying high sensitivity, and authorities can apply the exceptions narrowly in conformity with the Directive. The unrestricted terrorism exception cannot easily be read that way.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

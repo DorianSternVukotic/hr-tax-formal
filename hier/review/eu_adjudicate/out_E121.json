@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E121-00",
+  "bylaw": "2009/153/3745",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "low",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 3.a st. 9 (2017/127/2879)",
+  "bylaw_quote": "Odredbe stavaka 3. i 4. ovoga članka neće se primijeniti na određenu vodnu aktivnost ako je to u skladu s ustaljenom praksom i u mjeri u kojoj se time ne dovode u pitanje svrha i postizanje ciljeva upravljanja vodama",
+  "eu_celex": "32000L0060",
+  "eu_version": "02000L0060-20260510",
+  "law_provision": "Direktiva 2000/60/EZ čl. 9 st. 4",
+  "law_quote": "ne primjenjuju odredbe stavka l. druge rečenice i za tu svrhu odgovarajuće odredbe stavka 2., za neku djelatnost korištenja vode",
+  "strongest_defence": "The strongest defence is that this is an evident numbering slip that any reader can correct with the directive in hand. The references in the article are shifted by one: st. 2 cites 'stavka 6.' for the water-services rule that stands in st. 7, st. 10 cites 'stavku 8.' for the derogation that stands in st. 9, and 'stavaka 3. i 4.' would be the incentive and contribution rules (st. 4 and 5) under the same shift. This defence is good enough to lower the severity but not to remove the conflict. St. 3 and 4 both exist and the sentence makes sense as printed, so a conforming result needs a correction of the numbers, not just a reading of them.",
+  "reason": "Art. 9(4) lets a Member State set aside only the second sentence of Art. 9(1), that is the incentive and contribution rules, with the matching parts of Art. 9(2). As printed, st. 9 sets aside st. 3 (economic analysis and polluter pays) and st. 4 (incentive), and leaves out st. 5 (contribution). The paragraph count is certain: 2019/66/1292 čl. 1 amended 'stavcima 4., 8. i 9.' of čl. 3.a and that matches the wording, yet it left the references uncorrected; 2024/36/577 did not touch the article. The practical effect is small. The polluter-pays principle and economic analysis also apply independently under the Water Act (2019/66/1285 čl. 6 st. 4 and 5, čl. 69), and st. 9 applies only as far as the water objectives are not compromised. It is therefore a wrong number that the reader can resolve, which is 'low' on the scale.",
+  "one_line": "A 2017 numbering slip in the water financing act makes its exception, read literally, switch off the polluter-pays and economic-analysis rule instead of the user-contribution rule that the EU Water Framework Directive allows to be set aside; the Water Act still applies polluter-pays separately.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E121-01",
+  "bylaw": "2009/153/3745",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 3.a st. 10 (2017/127/2879)",
+  "bylaw_quote": "izvještaj o neprimjeni odredbi navedenih u stavku 8. ovoga članka i razloge te neprimjene.",
+  "eu_celex": "32000L0060",
+  "eu_version": "02000L0060-20260510",
+  "law_provision": "Direktiva 2000/60/EZ čl. 9 st. 4",
+  "law_quote": "Države članice dužne su navesti razloge neprimjenjivanja stavka l., druge rečenice, u planovima upravljanja riječnim slivovima.",
+  "strongest_defence": "The defence holds on both points. St. 10 asks for a report on non-application and the reasons for it, and the only paragraph that allows non-application is st. 9; st. 8 disapplies nothing, so the reference can sensibly be read only as st. 9. The document is also the right one: the Water Act (2019/66/1285 čl. 39 st. 9) says the report on carrying out the plan 'je sastavni dio Plana upravljanja vodnim područjima', and čl. 39 st. 5 puts the cost-recovery report 'kako je uređeno zakonom kojim se uređuje financiranje vodnoga gospodarstva' into the plan itself.",
+  "reason": "The finding claims that no reasons are ever required for using the derogation and that they would stand in the wrong document. The wrong paragraph number is real, but the sentence has no meaning unless it refers to st. 9, so a reading in line with the directive is the natural one. The reviewer read čl. 39 st. 5 of the Water Act but not the effect of st. 9, which makes the implementation report part of the river basin management plan. What remains is a slip in a number without legal consequence. Whether the 2023 plan (2023/84/1335) in fact uses the derogation or gives reasons was not checked, as it is not in the cache, but that would concern the plan and not this provision.",
+  "one_line": "The Croatian act does require reasons for not applying the cost-recovery rules, in a report that is part of the river basin plan; only the paragraph number it cites is off by one.",
+  "needs": [],
+  "news": false
+ }
+]

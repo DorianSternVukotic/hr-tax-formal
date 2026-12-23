@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E107-00",
+  "bylaw": "2018/64/1304",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 56 st. 2 t. 11 (2018/64/1304)",
+  "bylaw_quote": "o promjeni mjera koje je poduzela radi zaštite novčanih sredstava korisnika platnih usluga i priložiti dokaz da mjere ispunjavaju uvjete iz članka 35. ovoga Zakona",
+  "eu_celex": "32009L0110",
+  "eu_version": "02009L0110-20180113",
+  "law_provision": "Direktiva 2009/110/EZ čl. 3 st. 2",
+  "law_quote": "Institucije za elektronički novac unaprijed izvješćuju nadležna tijela o svakoj bitnoj promjeni u mjerama poduzetima za sigurno čuvanje sredstava koja su primljena u zamjenu za izdani elektronički novac.",
+  "strongest_defence": "The strongest defence is that 'bez odgađanja' can be read as notice as soon as the change is decided, that the reference to čl. 35 and the catch-all in point 14 bring e-money funds in, and that the central bank decision NN 13/2025 may ask for advance notice. The coverage half of this holds: funds of e-money holders are reachable through čl. 35 and point 14, so that part of the finding is dropped. The timing half fails. The same paragraph says 'planiranoj promjeni' or 'namjeri' where it wants notice beforehand (points 2, 4, 7), while point 11 speaks of a change of measures 'koje je poduzela'. The 2010 Act (2010/139/3531) did require notice of 'svim namjeravanim i izvršenim promjenama' in safeguarding for both groups; the 2018 Act dropped the intended changes. The powers behind the central bank decision (čl. 35 st. 12 of this Act, inserted by 2024/136/2244, and st. 7 of the parallel article of the payment services act as worded by 2024/136/2243) cover the scope and calculation method of protected funds and the features of assets, insurance and guarantees, not the timing of notices.",
+  "reason": "Art. 3(2) of the directive requires e-money institutions to inform the authority in advance of any material change in safeguarding, and Art. 16(1) does not list it among the provisions from which Member States may depart. Čl. 56 st. 2 requires notice only 'bez odgađanja'. That is the standard of Art. 16 of Directive 2015/2366 for changes in authorisation data generally, not the special advance duty for e-money. No amendment (2022/114/1684, 2024/136/2244) touched čl. 56, and searches found no other advance-notice rule. The text of the central bank decision NN 13/2025 is not in the cache, so the confidence is 'argument', not 'sigurno'.",
+  "one_line": "Since 2018 a licensed Croatian e-money institution must tell the central bank 'without delay' about a change in how it protects customers' money, while the EU directive requires notice before a material change; the duty to protect the money itself is unaffected.",
+  "needs": ["Odluka HNB-a NN 13/2025 (2025/13/124), not in cache; could only matter if it sets an advance-notice duty"],
+  "news": false
+ },
+ {
+  "key": "E107-01",
+  "bylaw": "2018/64/1304",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 27 st. 18 i 20 (2018/64/1304)",
+  "bylaw_quote": "Institucija za elektronički novac koja namjerava obavljati distribuciju i/ili iskup elektroničkog novca preko distributera dužna je o tome prethodno obavijestiti Hrvatsku narodnu banku.",
+  "eu_celex": "32009L0110",
+  "eu_version": "02009L0110-20180113",
+  "law_provision": "Direktiva 2009/110/EZ čl. 3 st. 4, u vezi s čl. 16 st. 1",
+  "law_quote": "Države članice dopuštaju institucijama za elektronički novac distribuiranje i iskup elektroničkog novca posredstvom fizičkih ili pravnih osoba koje djeluju u njihovo ime.",
+  "strongest_defence": "The defence holds. Art. 16(1) bars different national rules only 'u onoj mjeri u kojoj ova Direktiva predviđa usklađivanje', and the directive sets no procedure at all for distributors inside the home state: Art. 3(4) only obliges Member States to allow distribution, which čl. 27 st. 2 does. Nothing in the directive forbids a prior notice or a supervisory objection.",
+  "reason": "The finding rests on an argument from silence: because Art. 3(4) applies the passport rules to cross-border distributors and Art. 3(5) applies the agent rules to payment agents, domestic distributors must be free of any check. The directive does not say so. It applies the supervision, authorisation and change-notification rules of Directive 2015/2366 (Arts. 5, 16, 23) to e-money institutions, and Art. 5 of Directive 2015/849 lets Member States keep stricter rules against money laundering, which is one of the grounds on which the central bank may object (čl. 27 st. 9 t. 1 through st. 20). The Croatian rule is a notice with a possible reasoned ban, not a licence for each distributor. The test of knowledge and experience for payment services applies to distributors only 'na odgovarajući način' (st. 21), so it can be read as fitted to distribution.",
+  "one_line": "Croatia's rule that an e-money institution must notify the central bank before using a domestic distributor is not shown to breach the directive, which is silent on domestic distributors.",
+  "needs": [],
+  "news": false
+ }
+]

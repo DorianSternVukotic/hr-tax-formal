@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E168-00",
+  "a": {
+   "id": "E168-1",
+   "bylaw": "2013/80/1665",
+   "title": "Zakon o nadzoru prometa robe vojne namjene i nevojnih ubojnih sredstava",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 50. st. 2. (2013/80/1665); also čl. 3. t. 22., čl. 53. st. 2., čl. 56. st. 2.",
+   "bylaw_quote": "Ministarstvo izdaje opću dozvolu za prijenos kojom primateljima sa sjedištem na teritoriju Republike Hrvatske, koji zadovoljavaju uvjete navedene u dozvoli, odobrava prijenos obrambenih proizvoda",
+   "eu_celex": "32009L0043",
+   "law_provision": "Direktiva 2009/43/EZ čl. 4. st. 1.",
+   "law_quote": "Za provoz obrambenih proizvoda preko država članica ili ulazak na državno područje države članice u kojoj je smješten primatelj nije potrebna druga dozvola",
+   "searched": "Read čl. 3, 42-63, 82, 83 of the Act and čl. 22-31 of Pravilnik 2013/104/2338 (čl. 27-28 speak of a transfer licence held by \"primatelj/dobavljač\").",
+   "explanation": "The Act creates transfer licences for Croatian recipients of goods coming from another Member State (general, global and individual), and čl. 3 t. 22 defines the transfer licence to include them; reporting and record duties in čl. 59-62 also apply to recipients. The Directive knows only a licence issued to the supplier and says no other authorisation is needed for entry into the recipient's Member State. The Act itself states the correct rule in čl. 46, so this is an internal contradiction: a recipient cannot tell whether an incoming transfer needs a Croatian licence, while čl. 83. st. 3. punishes transferring without one.",
+   "defence": "Čl. 46 expressly exempts the entry of defence products into Croatia from the licence requirement; the recipient licences in čl. 53. st. 2. and 56. st. 2. are issued only \"on request\" and can be read as optional. Public security grounds are reserved by art. 4(1).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E168-01",
+  "a": {
+   "id": "E168-2",
+   "bylaw": "2013/80/1665",
+   "title": "Zakon o nadzoru prometa robe vojne namjene i nevojnih ubojnih sredstava",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 65. st. 2. al. 4. i 5. (2013/80/1665)",
+   "bylaw_quote": "pisanom potvrdom tvrtke potpisanom od strane osobe na upravnoj funkciji iz podstavka 3. ovoga stavka da je tvrtka nadležnom tijelu dostavila detaljnu informaciju kao odgovor na zahtjeve i pitanja u vezi s krajnjim korisnicima",
+   "eu_celex": "32009L0043",
+   "law_provision": "Direktiva 2009/43/EZ čl. 9. st. 2. toč. (d) i (e)",
+   "law_quote": "pisana izjava poduzeća potpisana od strane osobe na upravnoj funkciji iz točke (c) kojom se poduzeće obvezuje nadležnom tijelu dostaviti detaljne informacije kao odgovor na zahtjeve i pitanja u vezi krajnjih korisnika",
+   "searched": "Read čl. 64-71; Pravilnik čl. 32 refers to forms MG-ZCERT and MG-CERT, which are published only as images and were not read.",
+   "explanation": "The Directive requires forward-looking written commitments: the undertaking will take all necessary steps and will supply information when asked. The Act instead requires a statement that the firm HAS taken the steps and HAS supplied the information. An applicant that never received such requests cannot truthfully give the second statement, and neither wording binds the certified firm for the future, although other Member States must recognise the certificate and ship under general licences in reliance on it.",
+   "defence": "A conforming reading treats the statements as covering ongoing conduct, and the application form MG-ZCERT (not read) may contain the commitments in the Directive wording; čl. 67 allows extra conditions on the certificate.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E168-02",
+  "a": {
+   "id": "E168-3",
+   "bylaw": "2013/104/2338",
+   "title": "Pravilnik o prometu robe vojne namjene, obrambenih proizvoda i nevojnih ubojnih sredstava",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 32. st. 2. (2013/104/2338)",
+   "bylaw_quote": "Ministarstvo gospodarstva izdaje certifikat za pravne ili fizičke osobe – obrtnike koje se bave proizvodnjom obrambenih proizvoda",
+   "eu_celex": "32009L0043",
+   "law_provision": "Direktiva 2009/43/EZ čl. 9. st. 1. i st. 2. toč. (b)",
+   "law_quote": "Države članice imenuju nadležna tijela za izdavanje certifikata primateljima koji imaju poslovni nastan na njihovom državnom području, a koji su primili obrambene proizvode na temelju dozvole za transfer",
+   "searched": "Read čl. 64-65 of the Act and čl. 32 of the Pravilnik; checked 2018/53/1061 (does not amend čl. 32); nn_index shows no later Pravilnik.",
+   "explanation": "The Pravilnik provides the certificate only for legal persons and craftsmen who produce defence products (the heading of the section says the same), although the Act (čl. 64. st. 1.) and the Directive cover any established recipient. Čl. 65. st. 2. al. 2. of the Act likewise speaks of industrial activity \"of production\", where the Directive speaks of relevant industrial activity in defence products, in particular system integration. An integrator or maintenance firm that does not itself produce would be left without a certificate and so without access to other Member States general licences under art. 5(2)(b).",
+   "defence": "Integration and maintenance can be read as part of \"production\", and art. 9(2)(b) does require relevant industrial activity, so pure traders may be refused. The Act, which ranks higher, names no producer limitation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E168-03",
+  "a": {
+   "id": "E168-4",
+   "bylaw": "2013/80/1665",
+   "title": "Zakon o nadzoru prometa robe vojne namjene i nevojnih ubojnih sredstava",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 81. st. 1. al. 8. i čl. 82. (2013/80/1665)",
+   "bylaw_quote": "ne poštuje uvjete iz dozvole i odredbe ovoga Zakona (članak 26. podstavak 4.)",
+   "eu_celex": "32009L0043",
+   "law_provision": "Direktiva 2009/43/EZ čl. 16.",
+   "law_quote": "Države članice određuju pravila za sankcije koje se koriste za kršenje odredbi donesenih radi provedbe ove Direktive",
+   "searched": "Read čl. 3 t. 6 and 8, čl. 24, 26, 81-84 of the Act; tools/nn_search.py \"obrambenih proizvoda\" with and without --laws-only (first 20 hits: only this Act, the Pravilnik and the list Uredbe).",
+   "explanation": "The only offence for breaching licence conditions refers to čl. 26, which binds persons carrying on export or import, and čl. 3 t. 6 and 8 say intra-EU transfers are neither. Čl. 82, the list of transfer offences, contains no offence for breaching the terms of a transfer licence (for example end-use or re-export limits imposed under art. 4(6)), and čl. 24 on revocation covers only the licences of čl. 17. Čl. 83. st. 3. reaches only transfer without a licence or with a forged end-user certificate.",
+   "defence": "Exceeding a licence may amount to transfer without a licence (čl. 83. st. 3.), breach of export limitations is caught by the last indent of čl. 82. st. 1., and art. 4(9) on withdrawal of licences is only optional.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

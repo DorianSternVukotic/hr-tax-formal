@@ -1,0 +1,21 @@
+[
+ {
+  "key": "E120-00",
+  "bylaw": "2009/30/648",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 1 st. 8 (2013/55/1118)",
+  "bylaw_quote": "Odredbe ovog Zakona ne odnose se na buku koja potječe iz objekata u kojima se obavlja neregistrirana djelatnost, odnosno obavlja djelatnost bez odobrenja nadležnog tijela državne uprave.",
+  "eu_celex": "32002L0049",
+  "eu_version": "02002L0049-20210729",
+  "law_provision": "Direktiva 2002/49/EZ čl. 2 st. 2 (u vezi s čl. 3 t. (a), čl. 7 i Prilogom IV. t. 3 i 8)",
+  "law_quote": "Ova Direktiva ne primjenjuje se na buku koju izaziva sama izložena osoba, buku od svakodnevnih kućanskih aktivnosti, buku iz stambenih prostora, buku na radnome mjestu, buku unutar prijevoznih sredstava ili buku od vojnih aktivnosti u vojnim područjima.",
+  "strongest_defence": "Annex IV(8) requires separate agglomeration maps only for road, rail, aircraft and industrial noise and says maps for other sources 'may' be added. This defence STANDS for three of the four exclusions in the finding: sporting equipment and vehicles (st. 7), bells and loudspeakers of religious buildings, and objects that are cultural goods (st. 5). It FAILS for st. 8, because an industrial site working without registration or approval is still an industrial source, which Annex IV(3) and (8) and Annex VI(1.5) make compulsory for agglomerations. The implementing rulebook (2009/75/1811 čl. 18 as replaced by 2018/117/2330 čl. 11) requires at least the plants for which an environmental permit or EIA decision is obtained, but a rulebook made under the Act cannot restore what the Act removes from its own scope, and the wording of st. 8 leaves no room for a conforming reading.",
+  "reason": "Art 2(2) is a closed list and contains no exception for unregistered or unapproved activities, while Art 3(a) expressly counts noise from sites of industrial activity as environmental noise. Čl. 1 st. 8, added in 2013 and untouched by the 2013, 2016, 2018 and 2021 amendments (the 2016 act deleted only the aircraft exclusion in st. 9), takes such premises out of the whole Act, including the mapping and action-plan duties in čl. 7. The conflict is confirmed only to that extent: industrial sites operating without registration or approval inside agglomerations of more than 100,000 people. The parts of the finding on sport, bells and cultural goods are not confirmed. No evidence was available that any actual noise map omitted such a site; searches of other Croatian acts (nn_search 'buk* neregistriran*', 'buk* bez odobrenj* djelatnost*', 'strateš* kart* buk*') found no rule that closes the gap.",
+  "one_line": "Since 16 May 2013 Croatia's Noise Act has not applied to noise from premises where an activity is run unregistered or without state approval, so an industrial site working without approval in an urban area of over 100,000 people can legally be left out of the noise map and action plan, an exception the EU noise directive does not contain; approved industry, roads, railways and airports remain covered.",
+  "needs": [],
+  "news": false
+ }
+]

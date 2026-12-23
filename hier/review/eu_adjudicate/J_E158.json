@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E158-00",
+  "a": {
+   "id": "E158-1",
+   "bylaw": "2012/144/3069",
+   "title": "Zakon o poštanskim uslugama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 37 st. 3 (2012/144/3069)",
+   "bylaw_quote": "Davatelj univerzalne usluge, u skladu s pravilnikom iz članka 15. stavka 6. ovoga Zakona, određuje područje na kojem ne obavlja uručenje paketa na adresi primatelja.",
+   "eu_celex": "31997L0067",
+   "law_provision": "Direktiva 97/67/EZ čl. 3 st. 3",
+   "law_quote": "jednu dostavu na kućnu adresu ili u prostore svake fizičke ili pravne osobe, ili iznimno, pod uvjetima, koje je odredilo nacionalno regulatorno tijelo, jedna dostava na određeno mjesto.",
+   "searched": "Pravilnik o obavljanju univerzalne usluge 2013/41/781 (čl. 34-36, searched for 'paket') and its amendments 2021/103/1843 and 2024/94/1736; nn_search 'univerzaln* uslug* paket* adres* primatelj* područj*'. The only rule found on the areas is čl. 34 st. 2 al. 4 ('za pakete u mjestima gdje nije organizirana dostava paketa'), with no criteria or cap; the 10 % cap in čl. 35 st. 2-3 concerns delivery frequency.",
+   "explanation": "The Act lets the universal service provider itself decide in which areas it will not deliver parcels to the recipient's address; recipients there only get an arrival notice and must collect. Art 3(3) allows departure from home or premises delivery only exceptionally and under conditions determined by the national regulator. The HAKOM bylaw referred to sets no criteria for choosing those areas, and čl. 15 st. 7 reporting of exceptions covers only čl. 15 st. 5. The point concerns parcels in the universal service (domestic up to 10 kg, inbound up to 20 kg); letter delivery is unaffected.",
+   "defence": "The areas must be fixed 'in accordance with' the regulator's bylaw, so HAKOM's framework applies and HAKOM supervises the provider; Art 3(3) can be read as requiring one daily delivery to each address in general, not that every parcel be carried to the door, and čl. 34 st. 2 of the bylaw treats a notice in the home mailbox as delivery to the address.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E158-01",
+  "a": {
+   "id": "E158-2",
+   "bylaw": "2012/144/3069",
+   "title": "Zakon o poštanskim uslugama",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 47 st. 8 (2012/144/3069)",
+   "bylaw_quote": null,
+   "eu_celex": "31997L0067",
+   "law_provision": "Direktiva 97/67/EZ čl. 14 st. 5",
+   "law_quote": "Nacionalna regulatorna tijela osiguravaju da usklađenost s jednim od sustava praćenja troškova opisanih u stavcima 3. ili 4. potvrdi mjerodavno tijelo neovisno o pružatelju univerzalnih usluga. Države članice osiguravaju da se periodički objavljuje izjava o usklađenosti.",
+   "searched": "Read čl. 9, 41, 47-50 of the Act; nn_search 'revizor* poštansk* troškovn*' (no hits), 'izjav* usklađenost* računovodstv* poštansk*' and 'univerzaln* poštansk* revizor*' (only electronic communications act 2022/76/1116 čl. 166 and 170, not postal, and a Constitutional Court ruling); Pravilnik 2013/41/781 with amendments. The HAKOM decision under čl. 47 st. 7 is not in the cache (not checked).",
+   "explanation": "No provision found requires an independent body to confirm the universal service provider's compliance with the cost accounting system, or the periodic publication of a compliance statement. The only statutory audit by an independent body (čl. 47 st. 8) is tied to a reasonable suspicion of breach. Art 14(8) allows the regulator to disapply Art 14 only on conditions, and no such decision was found.",
+   "defence": "HAKOM's decision on accounting separation (čl. 47 st. 7) may require an annual independent audit and publication; in practice the 2024 bylaw amendment refers to an audited regulatory financial report. Čl. 47 st. 8 does not forbid routine audits.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

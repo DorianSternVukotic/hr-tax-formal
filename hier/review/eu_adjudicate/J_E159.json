@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E159-00",
+  "a": {
+   "id": "E159-1",
+   "bylaw": "2013/80/1666",
+   "title": "Zakon o obveznom zdravstvenom osiguranju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 27. st. 2. i čl. 30. st. 1. (2013/80/1666)",
+   "bylaw_quote": "planiranu specijalističko-konzilijarnu zdravstvenu zaštitu za koju nije potrebno pribaviti prethodno odobrenje Zavoda i neodgodivu zdravstvenu zaštitu",
+   "eu_celex": "32011L0024",
+   "law_provision": "Direktiva 2011/24/EU čl. 7. st. 1. (uz čl. 3. točku (a) i čl. 7. st. 8.)",
+   "law_quote": "država članica čijem sustavu osigurana osoba pripada osigurava nadoknadu troškova nastalih osiguranoj osobi koja je dobila prekograničnu zdravstvenu zaštitu ako je dotična zdravstvena zaštita uvrštena u povlastice na koje osigurana osoba ima pravo",
+   "searched": "Checked čl. 26-31 of the law; Pravilnik o prekograničnoj zdravstvenoj zaštiti 2026/50/634 (čl. 7, 45: reimbursement only under čl. 27, 28 and 30 of the law); Pravilnik 2026/37/449 (čl. 5(4), 37, 39 refer back to the cross-border act); nn_search 'primarn* zdravstven* zaštit* drug* država* članic* naknad* troškov*' and 'lijek* recept* drug* država* članic* naknad* troškov* osiguran* osob*' found no other reimbursement rule.",
+   "explanation": "The law defines Directive-type cross-border care as three things only: care needing prior authorisation, planned specialist-consultative care without it, and care that cannot wait. Planned care outside those (primary care, primary dental care, dispensing of prescribed medicines and medical devices, other non-hospital non-specialist services in the benefits basket) has no reimbursement route, and Pravilnik 2026/50/634 čl. 45(1) repeats the limit by referring to čl. 27, 28 and 30. The Directive requires reimbursement of any healthcare in the insured person's benefits, and allows prior authorisation only for the čl. 8 categories. The person can still obtain such care at home, or abroad when it becomes necessary during a stay.",
+   "defence": "Čl. 26(2) refers generally to rights under Direktiva 2011/24/EU and čl. 3(2) makes it a source of rights, so čl. 27(2) could be read as illustrative; čl. 45(3) of the Pravilnik mentions a prescription, which may show that some medicine costs are refunded. The word 'podrazumijeva' and the reimbursement rule's closed list of articles count against that reading.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E159-01",
+  "a": {
+   "id": "E159-2",
+   "bylaw": "2013/80/1666",
+   "title": "Zakon o obveznom zdravstvenom osiguranju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 56. st. 1. (2023/33/583)",
+   "bylaw_quote": "ima ostvaren staž osiguranja u Zavodu na temelju radnog odnosa",
+   "eu_celex": "32004R0883",
+   "law_provision": "Uredba (EZ) br. 883/2004 čl. 6.",
+   "law_quote": "uzima u obzir razdoblja osiguranja, zaposlenja, samozaposlenja ili boravišta navršena prema zakonodavstvu bilo koje druge države članice kao da se radi o razdobljima navršenim prema zakonodavstvu koje primjenjuje",
+   "searched": "Read čl. 56 st. 1-4 as amended by 2023/33/583 and 2025/105/1474; čl. 3(2); Pravilnici 2014/49/949 and 2026/37/449 searched for 'prethodno osiguranje', 'staž osiguranja' and EU references: no aggregation rule; nn_search 'prethodn* osiguranj* razdoblj* države članic*'.",
+   "explanation": "Full sickness wage compensation from HZZO funds requires 9 continuous (or 12 interrupted) months of prior insurance 'at HZZO'. Para 2 adds only periods as MEP or in EU institutions, so periods insured in another Member State are not counted by the text. A worker arriving from another Member State who falls ill in the first months would get only the flat 80% of the budget base (čl. 56(4)) instead of compensation calculated from salary. Occupational injury and disease are exempt, and the Regulation itself can be invoked directly.",
+   "defence": "Čl. 3(2) grants rights under the conditions of Regulation 883/2004, and the Regulation is directly applicable and prevails, so HZZO must aggregate anyway. The express, narrow addition for EU institution periods only, without any reservation for EU rules (which the law uses elsewhere, e.g. čl. 10(2)), points the other way.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E159-02",
+  "a": {
+   "id": "E159-3",
+   "bylaw": "2013/80/1666",
+   "title": "Zakon o obveznom zdravstvenom osiguranju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 24. st. 1. i 3. (2013/80/1666; st. 3. 2023/33/583)",
+   "bylaw_quote": "uvjet prethodnoga obveznoga zdravstvenog osiguranja u Zavodu u trajanju od najmanje devet mjeseci neprekidno",
+   "eu_celex": "32004R0883",
+   "law_provision": "Uredba (EZ) br. 883/2004 čl. 6.",
+   "law_quote": "stjecanje, zadržavanje, trajanje ili ponovnu uspostavu prava na davanja",
+   "searched": "Read čl. 24 st. 1-3 as amended by 2023/33/583; čl. 3(2); Pravilnik 2026/37/449 and 2014/49/949 searched for 'prethodno osiguranje' and 'staž osiguranja': no aggregation rule.",
+   "explanation": "Orthopaedic and dental aids require 9 continuous or 12 interrupted months of prior insurance 'at HZZO', and st. 3 adds only MEP and EU institution periods. Periods completed under another Member State's legislation are not counted by the text, contrary to aggregation. Children, persons with total and permanent incapacity and work-injury cases are exempt.",
+   "defence": "Čl. 3(2) subjects the rights to Regulation 883/2004, which applies directly and prevails; HZZO may aggregate in practice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
