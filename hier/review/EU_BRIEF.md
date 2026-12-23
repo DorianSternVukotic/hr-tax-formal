@@ -57,6 +57,8 @@ vezati uz dva točna citata (kod `eu_missing`: citat EU-a i upiti kojima ste tra
   iz 2026. rupu već popunio.
 - **Isti zakon to rješava u drugom članku.** Popis u jednom članku nije iscrpan ako drugi članak daje isto pravo. Pročitajte
   članke na koje se odredba poziva i one koji se pozivaju na nju, te cijeli stavak, a ne samo citiranu rečenicu.
+- **Prilozi i obrasci.** Uvjet koji u članku nedostaje često stoji u prilogu ili obrascu koji je sastavni dio propisa
+  (tri su nalaza tako pala u jednom paketu): prije `eu_missing` pretražite i priloge.
 - **Krivo pročitana točka direktive.** Pročišćeni tekstovi imaju umetnute točke (ea), (la), (ma): prije upisivanja pročitajte
   točku na koju članak EU-a doista upućuje.
 - **Razumno čitanje u skladu s direktivom.** »Može se odobriti«, »odgovarajući«, »zamjenski« i sl. redovito se mogu čitati u

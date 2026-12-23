@@ -1,0 +1,148 @@
+[
+ {
+  "key": "E25-00",
+  "a": {
+   "id": "E25-1",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 29. st. 1. (2021/110/1926)",
+   "bylaw_quote": "Trgovinom sjemena može se baviti pravna osoba sa sjedištem ili fizička osoba s prebivalištem u Republici Hrvatskoj registrirana za tu djelatnost.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 14. toč. 1. (i čl. 16. st. 2. toč. (a))",
+   "law_quote": "zahtjev da pružatelj usluge, njegovo osoblje, imatelji poslovnog udjela ili članovi uprave ili nadzornih tijela imaju boravište na njihovom državnom području",
+   "searched": "Read art 29, 79 and 84 of the law. Art 15(2) recognises EU registration for producers only; no equivalent recognition for seed traders was found.",
+   "explanation": "Seed trading is reserved to legal persons with a seat, or natural persons with residence, in Croatia. This is a directly discriminatory condition on access to a distribution service, which art 14(1) of the Services Directive prohibits outright. For cross-border supply without establishment it also conflicts with art 16(2)(a). A seed trader established in another Member State is excluded on the face of the text.",
+   "defence": "The provision could be read as regulating only traders established in Croatia, leaving cross-border sales by EU suppliers to general free-movement law; the wording, however, is exclusive. TFEU arts 49 and 56 were not checked (not cached).",
+   "needs": [
+    "12016E049",
+    "12016E056"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E25-01",
+  "a": {
+   "id": "E25-2",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 32. st. 3. (2021/110/1926)",
+   "bylaw_quote": "U slučaju nedovoljnih količina sjemena Ministarstvo može rješenjem odobriti stavljanje na tržište Republike Hrvatske na određeno razdoblje:",
+   "eu_celex": "31966L0402",
+   "law_provision": "Direktiva 66/402/EEZ čl. 17. st. 1. (isto Direktiva 66/401/EEZ čl. 17. st. 1.)",
+   "law_quote": "može se odlučiti, sukladno postupku utvrđenom člankom 21., da države članice u određenom razdoblju dopuste na cijelom području Zajednice stavljanje na tržište sjemena kategorija na koje se primjenjuju manje strogi zahtjevi",
+   "searched": "Read art 32 of the law, art 31(4)-(5) of 2022/28/360 and art 29(4)-(5) of 2022/33/396: none requires a prior Commission or Committee decision.",
+   "explanation": "The Ministry may on its own authorise marketing of seed that fails the certification requirements, or of unlisted varieties, when supply is short. For cereal and fodder seed the directives allow such a relaxation only after a decision taken at Community level under the committee procedure. The same national power is repeated in art 31(4)-(5) of the cereal Pravilnik and art 29(4)-(5) of the forage Pravilnik.",
+   "defence": "The provision is permissive and could be applied only after a Commission authorisation, which would be consistent; nothing in the text says so. It also covers species outside 66/401 and 66/402, for which the rules may differ.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E25-02",
+  "a": {
+   "id": "E25-3",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 46. st. 1. (2021/110/1926)",
+   "bylaw_quote": "kao i utvrđenih uvjeta stavljanja na tržište iz članka 47. ovoga Zakona.",
+   "eu_celex": "31998L0056",
+   "law_provision": "Direktiva 98/56/EZ čl. 6. st. 2.",
+   "law_quote": "Međutim, i ti dobavljači moraju ispunjavati zahtjeve ove Direktive.",
+   "searched": "Read arts 39, 46, 47 of the law and arts 5, 10, 19 of 2023/72/1188. Art 19(3) of the Pravilnik asks small producers only for basic labelling; no provision was found that re-imposes the art 10 quality requirements on them.",
+   "explanation": "Small producers selling to non-professional buyers are exempted not only from registration checks and official supervision but also from the marketing conditions of art 47, which include the quality requirements. Directive 98/56 lets Member States exempt such suppliers from registration only and says they must still meet the Directive's requirements. This concerns ornamental material of small producers selling locally.",
+   "defence": "Art 8(4) of the Directive lifts certain labelling duties for non-professional buyers, and art 10(1) of the Pravilnik states quality requirements in general terms that could still be read to bind small producers. The law's express exemption from art 47 points the other way. For fruit and vine material, governed by other directives, this was not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E25-03",
+  "a": {
+   "id": "E25-4",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 65. st. 1. (2021/110/1926)",
+   "bylaw_quote": null,
+   "eu_celex": "32002L0053",
+   "law_provision": "Direktiva 2002/53/EZ čl. 14. st. 1. toč. (a)",
+   "law_quote": "se dokaže, prilikom ispitivanja, da sorta više nije prepoznatljiva, postojana ili dovoljno ujednačena",
+   "searched": "Read arts 61-67 of the law and 2023/48/825. nn_search 'sort* više nije različit* ujednačen* postojan*' returned only recognition conditions (2023/48/825 čl. 11, 13) and older DUS rules/forms (2001/63/1031, 2016/118/2593); regex search of 2024/7/133, 2023/154/2320 and 2023/154/2319 found nothing on revocation.",
+   "explanation": "The Directive requires Member States to revoke acceptance when examination shows that a variety is no longer distinct, stable or sufficiently uniform. Art 65(1) lists only expiry, lack of maintenance and unpaid fees as ex officio grounds for removal. Art 67(1) annuls the listing decision for lack of distinctness at the time of acceptance or for non-compliance, but names no ground for later loss of stability or uniformity.",
+   "defence": "The second indent of art 67(1) (provisions of the law not complied with) or the maintenance ground of art 65(1) could be read to cover a variety that has lost uniformity or stability.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E25-04",
+  "a": {
+   "id": "E25-5",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 67. st. 2. (2021/110/1926)",
+   "bylaw_quote": "U slučaju poništavanja rješenja o upisu sorte sorta se briše iz Sortne liste s datumom priznavanja, a time se poništavaju i sve pravne i administrativne radnje koje su slijedom takvog upisa proizašle.",
+   "eu_celex": "32002L0053",
+   "law_provision": "Direktiva 2002/53/EZ čl. 13. st. 2. i čl. 14. st. 2.",
+   "law_quote": "Države članice mogu opozvati priznavanje sorte: (a) ako ona ne udovoljava zakonima i drugim propisima usvojenim sukladno ovoj Direktivi",
+   "searched": "Read arts 65-67 of the law; no separate prospective revocation for later non-compliance was found.",
+   "explanation": "Annulment under art 67 removes the variety retroactively from the date of acceptance and voids all acts based on the listing, also where the ground is any later failure to comply with the law. The Directive gives retroactive effect only to a finding that distinctness was missing at the time of acceptance (art 13(2)). Failure to comply with national rules is a ground for revocation, which operates going forward.",
+   "defence": "The Directive does not expressly forbid national retroactive annulment for defects, and general administrative law distinguishes annulment of an originally unlawful decision from revocation; the second indent of art 67(1) may be applied only to original defects.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E25-11",
+  "a": {
+   "id": "E25-12",
+   "bylaw": "2023/48/825",
+   "title": "Pravilnik o postupku upisa sorti u Sortnu listu Republike Hrvatske",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9. st. 2. i čl. 14. st. 3. (2023/48/825)",
+   "bylaw_quote": "Agencija provodi ispitivanje u polju u trajanju od jedne vegetacijske sezone i provjerava sukladnost dostavljenoj dokumentaciji.",
+   "eu_celex": "32002L0053",
+   "law_provision": "Direktiva 2002/53/EZ čl. 4. st. 1. i st. 6.",
+   "law_quote": "Države članice osiguravaju da se sorta prizna samo ako je prepoznatljiva, postojana i dovoljno ujednačena. Sorta mora biti zadovoljavajuće vrijednosti za uzgoj i uporabu.",
+   "searched": "Read arts 1, 9, 10 and 14 of the Pravilnik and arts 53, 61 and 63 of the law.",
+   "explanation": "Vegetables and potatoes may be entered on the National variety list after a one-season field check against submitted documentation, with no distinctness, uniformity and stability test and no value test. Potatoes fall under Directive 2002/53, which permits acceptance only with those tests and allows departures for genetic resources only under conditions set by the committee procedure. Law art 61(3) exempts vegetables, not potatoes, from the value test.",
+   "defence": "The list may be intended for traditional varieties marketed only in Croatia, like conservation varieties, and potato seed from it is limited to the lowest category. Vegetables are governed by 2002/55, which was not reviewed.",
+   "needs": [
+    "32002L0055",
+    "32008L0062"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E25-14",
+  "a": {
+   "id": "E25-15",
+   "bylaw": "2023/72/1188",
+   "title": "Pravilnik o stavljanju na tržište reprodukcijskog materijala ukrasnog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10. st. 3. (2023/72/1188)",
+   "bylaw_quote": "Iznimno od stavka 1. ovoga članka, u slučaju privremenih poteškoća u opskrbi reprodukcijskim materijalom ukrasnog bilja tijekom prirodnih katastrofa ili nepredvidivih događaja na tržište se može staviti reprodukcijski materijal ukrasnog bilja koji zadovoljava manje stroge zahtjeve kvalitete.",
+   "eu_celex": "31998L0056",
+   "law_provision": "Direktiva 98/56/EZ čl. 10.",
+   "law_quote": "mogu se donijeti pravila u skladu s postupkom utvrđenim u članku 17. koja se odnose na stavljanje na tržište poljoprivrednog reprodukcijskog materijala koji ispunjava manje stroge zahtjeve",
+   "searched": "Read art 10 of the Pravilnik and art 39(2) of the law (which requires ministerial approval but no EU decision).",
+   "explanation": "Lower-quality ornamental material may be marketed in temporary supply difficulties without any EU rule, and in the Pravilnik without even a national approval. The Directive allows lower requirements only through rules adopted by the committee procedure, and only where the shortage cannot be solved within the Community. Art 39(2) of the law has the same defect with ministerial approval.",
+   "defence": "Read with law art 39(2) the Minister must approve each case, and the Minister could approve only where EU rules exist.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

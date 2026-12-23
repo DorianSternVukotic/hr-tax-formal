@@ -1,0 +1,104 @@
+[
+ {
+  "key": "E40-00",
+  "a": {
+   "id": "E40-1",
+   "bylaw": "2022/156/2521",
+   "title": "Uredba o visini trošarine na energente i električnu energiju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3 (2026/106/1279)",
+   "bylaw_quote": "Dizelsko gorivo 230,00 EUR/1000 l",
+   "eu_celex": "32003L0096",
+   "law_provision": "Direktiva 2003/96/EZ čl. 4 st. 1, čl. 7 st. 1, Prilog I. tablica A (330 EUR/1000 l)",
+   "law_quote": "ne smiju biti ispod najniže razine oporezivanja propisane ovom Direktivom",
+   "searched": "All 'Uredba o izmjeni Uredbe o visini trošarine na energente' acts 2023-2026 in the NN index (scratch/E40/v.py); Zakon o cestama čl. 91 as amended by 2022/114/1736.",
+   "explanation": "The minimum for gas oil used as motor fuel has been 330 EUR/1000 l since 2010, but the Government set diesel at 260 (2026/99/1192, in force 8 September 2026), 230 (2026/106/1279), 250, 270, 290 and 310 (2026/135/1609) EUR, so it stayed below the minimum until 2026/138/1722 restored 330 on 1 December 2026. The road charge on fuel is paid out of the collected excise (Zakon o cestama čl. 91), so it does not add to the level of taxation. The breach is not current: on 2026-12-23 no rate in the cached acts is below the minimum.",
+   "defence": "Art. 4(2) counts all indirect taxes except VAT levied per quantity, so other per-litre levies (for example the compulsory oil stocks fee; amount not checked) might be added, although they are unlikely to close a gap of up to 100 EUR. A Council authorisation under Art. 19 or an emergency EU measure for 2026 might exist (not checked). The reductions were temporary and favoured taxpayers.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E40-01",
+  "a": {
+   "id": "E40-2",
+   "bylaw": "2018/106/2058",
+   "title": "Zakon o trošarinama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 37 st. 2 (2018/106/2058)",
+   "bylaw_quote": "prijevoza pogonskog goriva u standardnim spremnicima motornih vozila ili u prikladnim prenosivim kanistrima za rezervno gorivo zapremnine do 10 litara",
+   "eu_celex": "32020L0262",
+   "law_provision": "Direktiva (EU) 2020/262 čl. 32 st. 4",
+   "law_quote": "koji nije prijevoz u spremnicima motornih vozila ili u odgovarajućim kanistrima za rezervno gorivo",
+   "searched": "",
+   "explanation": "For a private person bringing fuel from another Member State, excise may be charged in Croatia only for atypical transport; the Directive excludes vehicle tanks and an 'appropriate reserve fuel canister' without a volume limit. Croatia adds a 10-litre ceiling, so fuel carried for own use in an ordinary 20-litre reserve canister is taxed again. The provision also omits the Directive's separate treatment of liquid heating fuel carried in tankers on behalf of traders.",
+   "defence": "'Appropriate' leaves Member States room to say what size is appropriate, and Croatia borrowed the 10-litre figure used for travellers from third countries. The Court has not been checked on this point.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E40-02",
+  "a": {
+   "id": "E40-3",
+   "bylaw": "2018/106/2058",
+   "title": "Zakon o trošarinama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 26 st. 2 t. 1 (2018/106/2058)",
+   "bylaw_quote": "i ima sjedište odnosno prebivalište u Republici Hrvatskoj",
+   "eu_celex": "31992L0083",
+   "law_provision": "Direktiva 92/83/EEZ čl. 27 st. 1; Direktiva 2003/96/EZ čl. 14 st. 1 (i sloboda poslovnog nastana iz UFEU, not checked)",
+   "law_quote": "Države članice oslobađaju proizvode koji su obuhvaćeni ovom Direktivom od plaćanja usklađenih trošarina pod uvjetima koje predvide s ciljem osiguranja pravilne i dosljedne primjene takvih oslobađanja",
+   "searched": "Zakon čl. 9, 17, 22, 26, 27, 39; Pravilnik grep for 'oslobođenog korisnika' with foreign persons.",
+   "explanation": "The mandatory end-use exemptions (industrial alcohol, fuel under čl. 105) are reached through authorisation as an exempt user (čl. 68 st. 2), which requires a seat or residence in Croatia. A company of another Member State operating in Croatia through a branch cannot qualify, although čl. 17 and čl. 22 accept a branch for warehouse keepers and registered consignees. The condition is not needed to ensure correct application of the exemption.",
+   "defence": "Member States set the conditions of the exemption, and 'sjedište' might be read to include a branch; some users (airlines, shipping) can obtain a refund under separate rulebooks instead.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E40-03",
+  "a": {
+   "id": "E40-4",
+   "bylaw": "2018/106/2058",
+   "title": "Zakon o trošarinama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 68 st. 1 t. 10 (2018/106/2058)",
+   "bylaw_quote": "za konzerviranje preparata i pulpiranje voća",
+   "eu_celex": "31992L0083",
+   "law_provision": "Direktiva 92/83/EEZ čl. 27 st. 1 t. (f) i st. 2",
+   "law_quote": "pod uvjetom da je u svakom slučaju sadržaj alkohola najviše 8,5 litara čistoga alkohola na 100 kg proizvoda za čokoladu, te 5 litara čistoga alkohola na 100 kg proizvoda za druge proizvode",
+   "searched": "",
+   "explanation": "Excise on alcohol is harmonised and Art. 27 lists the exemptions a Member State must or may grant. Croatia exempts alcohol used to preserve preparations and to pulp fruit as a separate head with no alcohol-content limit. No head of Art. 27 as published covers it, and for food it would bypass the 8.5 and 5 litre ceilings of point (f), which čl. 68 st. 1 t. 7 reproduces.",
+   "defence": "It can be read as a form of use in a production process whose final product contains no alcohol (Art. 27(2)(d)), or within point (f) if read with t. 7. Directive (EU) 2020/1151 amended Art. 27 and its text is not in the cache (not checked).",
+   "needs": [
+    "32020L1151"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E40-04",
+  "a": {
+   "id": "E40-5",
+   "bylaw": "2018/106/2058",
+   "title": "Zakon o trošarinama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 105 st. 1 t. 3 (2018/106/2058)",
+   "bylaw_quote": "energente koje proizvođač energenata i električne energije koristi u svojim proizvodnim prostorijama za daljnju preradu odnosno proizvodnju drugih energenata i električne energije",
+   "eu_celex": "32003L0096",
+   "law_provision": "Direktiva 2003/96/EZ čl. 14 st. 1 t. (a)",
+   "law_quote": "energente i električnu energiju, koji se koriste za proizvodnju električne energije te električnu energiju koja se koristi za održavanje sposobnosti proizvodnje električne energije",
+   "searched": "Zakon čl. 105 st. 1 and st. 8 (t. 6 covers only electricity used to produce electricity), čl. 96; Pravilnik čl. 41.",
+   "explanation": "The Directive requires exemption of all energy products used to produce electricity. Croatia exempts them (outside CHP) only when the user is itself a producer and uses them in its own production premises, and Pravilnik čl. 41 st. 4 further speaks of an electricity producer acquiring them within its registered activity. A business generating electricity for its own needs without being a registered producer pays excise on that fuel.",
+   "defence": "'Proizvođač ... električne energije' can be read to cover anyone who in fact produces electricity, and Member States may set conditions and may tax these products for environmental reasons, which Croatia has not expressly done.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

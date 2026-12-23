@@ -1,0 +1,44 @@
+[
+ {
+  "key": "E48-00",
+  "a": {
+   "id": "E48-1",
+   "bylaw": "2014/19/362",
+   "title": "Zakon o dobrovoljnim mirovinskim fondovima",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 135 st. 2 i 3 (2014/19/362)",
+   "bylaw_quote": "Pravo na državna poticajna sredstva iz stavka 1. ovoga članka ima i svaki član fonda koji nije državljanin Republike Hrvatske, pod uvjetom da ima prebivalište u nekoj od država članica",
+   "eu_celex": "32011R0492",
+   "law_provision": "Uredba (EU) br. 492/2011 čl. 7 st. 2",
+   "law_quote": "Takav radnik uživa jednake socijalne i porezne povlastice kao domaći radnici.",
+   "searched": "Read all five amending acts (2018/29/587, 2018/115/2238, 2023/156/2393, 2025/52/670, 2026/13/117): only st. 4 of čl. 135 changed (amount in euro). Regulation 492/2011 is not listed in the batch but is in the cache.",
+   "explanation": "A Croatian national gets the 15 % state incentive wherever he or she lives and without any further condition (st. 2). A non-Croatian living in another member state gets it only while mandatory second-pillar contributions are paid for him or her in Croatia (st. 3). This is a difference based directly on nationality. It hits, for example, a frontier worker employed in Croatia who is not insured in the second pillar, or a former worker who has moved home. Non-nationals residing in Croatia are not affected.",
+   "defence": "The incentive is a budget subsidy for private savings that a state may tie to a link with its society, not a social or tax advantage of a worker; st. 3 gives non-resident foreigners who do work and contribute in Croatia the same amount. Persons who are not workers fall outside Regulation 492/2011.",
+   "needs": [
+    "62007CJ0269"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E48-01",
+  "a": {
+   "id": "E48-2",
+   "bylaw": "2014/19/362",
+   "title": "Zakon o dobrovoljnim mirovinskim fondovima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 121 (2014/19/362)",
+   "bylaw_quote": "Mirovinsko društvo dužno je za članove zatvorenih fondova koji su državljani drugih država članica osigurati isplate mirovina u drugim državama članicama u neto iznosima",
+   "eu_celex": "31998L0049",
+   "law_provision": "Direktiva 98/49/EZ čl. 5",
+   "law_quote": "Države članice osiguravaju da za članove dopunskog mirovinskog sustava, kao i druge ovlaštenike u okviru tih sustava, dopunski mirovinski sustavi obavljaju isplate svih davanja iz tih sustava u drugim državama članicama",
+   "searched": "nn_search 'dopunsk* mirovin* drug* državi članici isplat*' (laws), 'državljani* drugih država članica isplat* mirovin*' (laws): the only rule for voluntary funds is čl. 121; the hits in the Zakon o mirovinskim osiguravajućim društvima concern another payer.",
+   "explanation": "The Directive requires cross-border payment of all benefits for every scheme member and every other entitled person. The Act imposes the duty only for closed-fund members who are nationals of other member states. Croatian nationals (and third-country nationals) who have moved to another member state, and entitled persons who are not such members, get no statutory guarantee; the second sentence of čl. 121 extends it only to property rights under this Act, not clearly to other persons.",
+   "defence": "Nothing forbids paying abroad, the contract or prospectus will normally allow a foreign account, and the second sentence of čl. 121 can be read as covering heirs; a court could also apply Article 5 by consistent interpretation against the fund manager's duty of equal treatment.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

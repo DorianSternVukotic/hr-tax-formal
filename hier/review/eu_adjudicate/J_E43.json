@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E43-00",
+  "a": {
+   "id": "E43-1",
+   "bylaw": "2011/84/1790",
+   "title": "Cross-border exchange of data on unpaid tolls and the notification safeguards have no statutory basis until 1 March 2027",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 15 Zakona o cestama, repealed by čl. 66 st. 1 (2025/156/2346); replacement čl. 39 st. 1-6, čl. 40 and čl. 42 st. 1-6 in force only from 1 March 2027 (čl. 67)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0520",
+   "law_provision": "Direktiva (EU) 2019/520 čl. 23 st. 1 (and čl. 24)",
+   "law_quote": "svaka država članica odobrava isključivo nacionalnim kontaktnim točkama drugih država članica pristup sljedećim nacionalnim podacima iz registra vozila",
+   "searched": "nn_search (--laws-only and all): 'neplaćanj* cestarin* kontaktn*', 'automatiziran* pretraživanj* cestarin*'; all NN acts from 2025/150 to 2026/146 scanned for amendments of either law: none found. Hits are only the repealed čl. 15, the deferred čl. 39-40 and Pravilnik 2026/109/1305, which lists search data 'iz članka 39. stavka 1.' (not yet in force) but grants no access.",
+   "explanation": "Zakon o naplati cestarine (2025/156/2346, published 24.12.2025) čl. 66 st. 1 repealed these provisions on its entry into force, while čl. 67 postpones the replacements to 1 March 2027. Between 1 January 2026 and 28 February 2027 no Croatian statute grants other Member States' contact points access to the vehicle register for unpaid tolls, lets toll chargers obtain such data from abroad, or carries the old notice and data-deletion safeguards of čl. 15 st. 6-7. The Directive's transposition deadline (19 October 2021) has passed; čl. 115 of the old Act and toll liability under čl. 9 st. 19-21 continue to apply meanwhile.",
+   "defence": "The gap is temporary and tied to the launch of the new electronic toll system; EUCARIS access may continue in administrative practice, and Pravilnik 2022/28/364 or its successor 2026/109/1305 still defines the data. A court might also read the pending-proceedings rule of čl. 58 generously, although it covers only proceedings already started.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E43-01",
+  "a": {
+   "id": "E43-2",
+   "bylaw": "2011/84/1790",
+   "title": "EETS conciliation body, duties of toll chargers and of EETS providers repealed a year before their replacements apply",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 11, 11.a, 12, 12.a, 13.a, 14, 14.a repealed by čl. 66 st. 1 (2025/156/2346); replacements čl. 28 st. 1-15, 29-31, 33, 35-37 apply from 1 March 2027 (čl. 67)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0520",
+   "law_provision": "Direktiva (EU) 2019/520 čl. 11 st. 1 (also čl. 5, čl. 6 st. 2-3, čl. 9, čl. 12); Provedbena uredba (EU) 2020/204 čl. 3 presupposes the čl. 6 st. 2 statement",
+   "law_quote": "Svaka država članica s najmanje jednim područjem EENC-a imenuje ili uspostavlja tijelo za mirenje",
+   "searched": "nn_search: 'povjerenstvo mirenje cestarin*', 'EENC*', 'izjav* području EENC*', 'vozila* klasifikacij* cestarin*'; only the repealed articles, the deferred čl. 28-37 and Pravilnici 2026/109/1306 and 1307 (registration documents and remuneration method, not conciliation or the toll charger's statement and non-discrimination duties) were found.",
+   "explanation": "Zakon o naplati cestarine (2025/156/2346, published 24.12.2025) čl. 66 st. 1 repealed these provisions on its entry into force, while čl. 67 postpones the replacements to 1 March 2027. For 14 months there is no conciliation body, no national duty on toll chargers to keep a toll domain statement or to accept EETS providers without discrimination, no accounting-separation or cross-subsidy rule, and no duty to announce new classification parameters in time for the State to give the six months' notice required by Delegated Regulation 2020/203 čl. 2 st. 2. EETS is operating meanwhile: čl. 61 of the new Act, already in force, orders providers and toll chargers to conclude contracts within six months.",
+   "defence": "Regulations 2020/203 and 2020/204 apply directly, the gap is transitional, and Pravilnici 2026/109/1306 and 1307 keep part of the registration and remuneration regime. EETS providers could invoke the Directive's clear provisions against the state-owned toll charger.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E43-02",
+  "a": {
+   "id": "E43-3",
+   "bylaw": "2011/84/1790",
+   "title": "EETS user's discharge by paying the provider and free choice of provider dropped until 1 March 2027 while toll liability provisions stay",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 13 (and čl. 9 st. 18 and 22) repealed by čl. 66 st. 1 (2025/156/2346); replacement čl. 34 applies from 1 March 2027; čl. 9 st. 19-21 remain (čl. 66 st. 2)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0520",
+   "law_provision": "Direktiva (EU) 2019/520 čl. 10 st. 2 (and st. 1)",
+   "law_quote": "Smatra se da je korisnik EENC-a plaćanjem cestarine svojem pružatelju usluge EENC-a ispunio obvezu plaćanja korisnika usluge prema nadležnom subjektu za naplatu cestarine.",
+   "searched": "nn_search 'EENC*' (all acts): only the repealed čl. 13, the deferred čl. 34 and the two 2026 Pravilnici; neither contains a discharge rule. Zakon o obveznim odnosima was not re-read for payment to an authorised recipient (not checked).",
+   "explanation": "Zakon o naplati cestarine (2025/156/2346, published 24.12.2025) čl. 66 st. 1 repealed these provisions on its entry into force, while čl. 67 postpones the replacements to 1 March 2027. The surviving čl. 9 st. 19 keeps those liable for toll bound to pay Hrvatske autoceste or the concessionaire and jointly liable, but the rule that an EETS user who has paid the provider has discharged that obligation is gone, as is st. 22 making the provider the debtor. A user whose provider fails to pass the money on could be pursued a second time.",
+   "defence": "The EETS contracts between toll charger and provider normally make the provider the debtor or authorised collector, so general contract law would treat payment to it as discharge; the Directive can also be invoked against a state-owned toll charger and čl. 9 can be read in conformity with it.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

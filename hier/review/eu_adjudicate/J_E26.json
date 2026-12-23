@@ -1,0 +1,142 @@
+[
+ {
+  "key": "E26-00",
+  "a": {
+   "id": "E26-1",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 29 st. 1 (2021/110/1926)",
+   "bylaw_quote": "(1) Trgovinom sjemena može se baviti pravna osoba sa sjedištem ili fizička osoba s prebivalištem u Republici Hrvatskoj registrirana za tu djelatnost.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 14 t. 1",
+   "law_quote": "diskriminirajućih zahtjeva koji se izravno ili neizravno temelje na državljanstvu ili, u slučaju poduzeća, mjestu registriranog sjedišta",
+   "searched": "",
+   "explanation": "Seed trade is reserved to legal persons with a registered seat, and natural persons with residence, in Croatia. That is a directly discriminatory establishment requirement listed in Art 14(1) of the Services Directive, which admits no justification; for cross-border providers Art 16(2)(a) also prohibits requiring establishment. A trader established in another Member State cannot lawfully sell seed in Croatia through a branch or across the border on the face of this text. The parallel rule for planting material (čl. 48 st. 1) has no seat requirement.",
+   "defence": "Sale of goods might be argued to fall under the free movement of goods rather than services, or 'sjedište/prebivalište' might be read to include EU establishment; the wording 'u Republici Hrvatskoj' does not allow the second reading. TFEU Art 34/49 text is not cached and was not checked.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E26-01",
+  "a": {
+   "id": "E26-2",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 32 st. 3 (2021/110/1926)",
+   "bylaw_quote": "(3) U slučaju nedovoljnih količina sjemena Ministarstvo može rješenjem odobriti stavljanje na tržište Republike Hrvatske na određeno razdoblje:",
+   "eu_celex": "32002L0055",
+   "law_provision": "Direktiva 2002/55/EZ čl. 38 st. 1 (isto: 2002/54 čl. 24, 2002/56 čl. 22, 2002/57 čl. 21)",
+   "law_quote": "Kako bi se riješile bilo kakve privremene poteškoće u općoj opskrbi osnovnim ili certificiranim sjemenom koje se pojave u Zajednici, a ne mogu se riješiti ni na kakav drugi način, može se u skladu sa postupkom iz članka 46. stavka 2. odlučiti",
+   "searched": "",
+   "explanation": "The Ministry may on its own authorise marketing of seed that does not meet the certification conditions, or of unlisted varieties, whenever quantities are insufficient. The seed directives allow this derogation only by a decision taken in the Union committee procedure, for Union-wide supply difficulties that cannot be solved otherwise. The oil, vegetable and beet bylaws build on it (oil čl. 28 st. 4-5, čl. 27; veg čl. 27-28; beet čl. 27 and čl. 28 st. 3), providing a one-year period, with no reference to a Commission decision.",
+   "defence": "The Ministry could in practice issue a rješenje only to implement a Commission decision; nothing in the text requires it. Derogations outside the cached directives (e.g. an implementing act delegating to Member States) were not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E26-02",
+  "a": {
+   "id": "E26-3",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 39 st. 2 (2021/110/1926)",
+   "bylaw_quote": "(2) Iznimno od odredbe stavka 1. ovoga članka, u slučaju privremenih poteškoća u opskrbi reprodukcijskim sadnim materijalom i sadnicama zbog prirodnih katastrofa ili nepredvidljivih okolnosti ministar može odobriti stavljanje na tržište sadnog materijala koji zadovoljava manje stroge uvjete kvalitete.",
+   "eu_celex": "32008L0090",
+   "law_provision": "Direktiva 2008/90/EZ čl. 11 (isto: 2008/72/EZ čl. 13)",
+   "law_quote": "u skladu s postupkom iz članka 19. stavka 2. mogu se usvojiti mjere koje se odnose na stavljanje na tržište reprodukcijskog sadnog materijala i sadnica koje udovoljavaju manje strogim zahtjevima",
+   "searched": "",
+   "explanation": "The law gives the minister a national power to authorise planting material of lower quality in supply shortages. Both planting-material directives leave such measures to the Union committee procedure. The fruit planting-material bylaw (2023/73/1199 čl. 8 st. 2, outside this batch) goes further and permits it without any authorisation.",
+   "defence": "The minister may be expected to act only after a Union measure has been adopted; the text does not say so.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E26-03",
+  "a": {
+   "id": "E26-4",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 46 st. 1 (2021/110/1926)",
+   "bylaw_quote": "izuzet će se od primjene odredbi članka 35. stavaka 1. i 3. ovoga Zakona u pogledu nadzora dobavljača, članka 41. ovoga Zakona u pogledu provođenja službenog nadzora, kao i utvrđenih uvjeta stavljanja na tržište iz članka 47. ovoga Zakona.",
+   "eu_celex": "32008L0090",
+   "law_provision": "Direktiva 2008/90/EZ čl. 10 st. 1 (isto: 2008/72/EZ čl. 12 st. 1)",
+   "law_quote": "od primjene članka 9. stavka 1., male proizvođače čija je proizvodnja i prodaja reprodukcijskog sadnog materijala i sadnica namijenjena krajnjoj uporabi osoba na lokalnom tržištu koje nisu profesionalno uključene u proizvodnju bilja",
+   "searched": "",
+   "explanation": "Small local producers are exempted from all marketing conditions of čl. 47, which include the quality requirements, certificates and variety-list condition, and from supplier supervision and official control. Art 10(1) of Directive 2008/90 permits exemption only from the labelling and lot rules of Art 9(1) and from the inspections of Art 13; Directive 2008/72 Art 12(1) likewise only from Art 11 and the controls of Art 18. Quality, identity and variety requirements are meant to keep applying to their material.",
+   "defence": "Art 5(2) of the directives lets Member States waive registration for some small suppliers, and čl. 46 st. 2 leaves the manner of production and marketing to a bylaw, which may restore conditions.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E26-05",
+  "a": {
+   "id": "E26-6",
+   "bylaw": "2022/106/1555",
+   "title": "Pravilnik o stavljanju na tržište sjemena uljarica i predivog bilja",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 5 st. 2 (2022/106/1555)",
+   "bylaw_quote": "(2) Sjeme maka, smeđe gorušice i gorušice bijele može se staviti na tržište samo kao osnovno sjeme ili certificirano sjeme, a sjeme soje i lana može se staviti na tržište samo ako osnovno sjemen, certificirano sjeme prve generacije ili certificirano sjeme druge generacije.",
+   "eu_celex": "32002L0057",
+   "law_provision": "Direktiva 2002/57/EZ čl. 3 st. 2",
+   "law_quote": "Države članice osiguravaju da se sjeme vrsta uljarica i predivog bilja, osim onih koje su navedene u stavku 1. ne može stavljati na tržište ako nije službeno certificirano kao „osnovno sjeme” ili „certificirano sjeme” ili se radi o komercijalnom sjemenu.",
+   "searched": "",
+   "explanation": "Poppy, brown mustard, white mustard and soya are not in the certified-only list of Art 3(1), so under Art 3(2) they may also be marketed as commercial seed. The bylaw bans commercial seed of these species. Removing commercial seed for them is reserved to a Union decision under Art 3(3), and Art 17 forbids further marketing restrictions on seed marketed under the Directive.",
+   "defence": "A Commission measure under Art 3(3) may already have ended commercial seed for some of these species; none was checked. Stricter conditions for domestic production are allowed (Art 7 concerns certification conditions, not this ban).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E26-06",
+  "a": {
+   "id": "E26-7",
+   "bylaw": "2022/115/1766",
+   "title": "Pravilnik o stavljanju na tržište sjemena povrća",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 19 st. 3 (2022/115/1766)",
+   "bylaw_quote": "– smeđa za sjeme sorte koja nije na Sortnoj listi Republike Hrvatske",
+   "eu_celex": "32002L0055",
+   "law_provision": "Direktiva 2002/55/EZ čl. 38 st. 2",
+   "law_quote": "za sjeme onih sorata koje nisu uvrštene u gore navedene kataloge, boja službene oznake je smeđa",
+   "searched": "",
+   "explanation": "The brown label is prescribed for every variety not on the Croatian variety list, including varieties in the Common Catalogue or on another Member State's list, which čl. 28 of the law allows to be marketed. The Directive uses brown only for varieties absent from the common and national catalogues, and only in the shortage derogation; listed varieties keep the category colour (white, blue). Čl. 27 st. 3 repeats the Croatian-list test.",
+   "defence": "The colour list is meant for the shortage lots of čl. 27, or 'Sortna lista RH' may be read as including the Common Catalogue; the general wording of čl. 19 st. 3 supports neither.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E26-10",
+  "a": {
+   "id": "E26-11",
+   "bylaw": "2022/8/77",
+   "title": "Pravilnik o protokolima za ispitivanje različitosti, ujednačenosti i postojanosti sorti u svrhu priznavanja",
+   "category": "eu_missing",
+   "bylaw_provision": "Dodatak II. (2026/48/593, čl. 2)",
+   "bylaw_quote": null,
+   "eu_celex": "32003L0091",
+   "law_provision": "Direktiva 2003/91/EZ čl. 1 st. 2 t. b i Prilog II.",
+   "law_quote": "vrste navedene u Prilogu II. moraju zadovoljiti smjernice za ispitivanje za provedbu ispitivanja prepoznatljivosti, ujednačenosti i postojanosti Međunarodne unije za zaštitu novih biljnih sorata (UPOV), navedene u tom prilogu.",
+   "searched": "Script comparison of every TP/TG row in 2026/48/593 with both directive annexes; 'TG/37' and 'Postrna repa' absent from 2026/48/593; nn_search '\"postrna repa\"' (2022+) shows no later amendment restoring it (hits: 2025/82/1076, 2025/149/2210 older annexes; seed, fee and subsidy rules).",
+   "explanation": "Annex II of Directive 2003/91 (consolidated 1.7.2026) lists turnip (Brassica rapa L., 'postrna repa') with UPOV guideline TG/37/11. The new annexes introduced by 2026/48/593 from 1.7.2026 omit it, although the previous versions (2025/82/1076, 2025/149/2210) had it. All other 122 species rows and protocol dates matched. Variety examination for turnip has therefore no prescribed guideline, although turnip seed is within the vegetable seed rules.",
+   "defence": "The omission is probably a drafting slip, and the Agency may still apply TG/37/11 by virtue of the Directive; čl. 6 binds only species listed in the annexes.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

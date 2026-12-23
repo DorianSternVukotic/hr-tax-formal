@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E37-00",
+  "a": {
+   "id": "E37-1",
+   "bylaw": "2017/132/3038",
+   "title": "Pravilnik o tehničkim pregledima vozila na cesti",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 18 st. 1 (2017/132/3038)",
+   "bylaw_quote": "kontaktna točka Republike Hrvatske može obavijestiti kontaktnu točku države članice Europske unije u kojoj je vozilo registrirano o rezultatima pregleda vozila.",
+   "eu_celex": "32014L0047",
+   "law_provision": "Direktiva 2014/47/EU čl. 18 st. 1",
+   "law_quote": "kontaktna točka obavještava kontaktnu točku države članice u kojoj je vozilo registrirano o rezultatima pregleda vozila.",
+   "searched": "Read Zakon čl. 255 st. 10-12 and the 2020, 2022 and 2025 amendments of the Pravilnik.",
+   "explanation": "The Directive makes notification of major or dangerous deficiencies (or of a restriction or ban) found on a foreign-registered vehicle mandatory. The Pravilnik makes it optional ('may notify'). The Zakon čl. 255 st. 11 (2017/108/2491) states the rule correctly ('će obavijestiti'), so the Pravilnik also contradicts the law it implements. The optional wording in st. 2 (follow-up request) is correct and is not challenged.",
+   "defence": "The Zakon is higher ranking and already imposes the duty, so the Ministry is bound to notify whatever the Pravilnik says.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E37-01",
+  "a": {
+   "id": "E37-2",
+   "bylaw": "2017/132/3038",
+   "title": "Pravilnik o tehničkim pregledima vozila na cesti",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 2 (2017/132/3038)",
+   "bylaw_quote": "za vozila registrirana u Republici Hrvatskoj, nadležno tijelo može koristiti i podatke koje je primilo od druge države.",
+   "eu_celex": "32014L0047",
+   "law_provision": "Direktiva 2014/47/EU čl. 6 drugi podstavak",
+   "law_quote": "država članica u kojoj je vozilo registrirano koristi informacije koje je primila od druge države članice na temelju članka 18. stavka 1.",
+   "searched": "Read Pravilnik čl. 6 and Zakon čl. 255 st. 8-12; neither contains a duty to use the information received from other Member States.",
+   "explanation": "The Directive requires the Member State of registration to use the findings other Member States report when it applies the risk rating system to undertakings. The Pravilnik turns this into a discretion. Findings made abroad on Croatian operators' vehicles may therefore be left out of the risk profile.",
+   "defence": "'Može koristiti i podatke' could be read as merely confirming the power, to be exercised in line with the Directive; risk rating is administrative and confers no individual right.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

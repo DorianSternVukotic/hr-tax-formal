@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E14-00",
+  "bylaw": "2018/65/1329",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 346 st. 1 t. 4 (2018/65/1329)",
+  "bylaw_quote": "Operater MTP-a dužan je propisati i primjenjivati transparentna i nediskriminirajuća pravila i postupke kojima se omogućuje korektno i uredno trgovanje",
+  "eu_celex": "32024L2810",
+  "eu_version": "32024L2810",
+  "law_provision": "Direktiva (EU) 2024/2810 čl. 3 st. 4",
+  "law_quote": "Države članice osiguravaju da investicijska društva i tržišni operateri koji upravljaju MTP-om ne sprečavaju uvrštenje dionica društva za trgovanje na temelju toga što je društvo uvelo strukturu dionica s višestrukim pravom glasa",
+  "strongest_defence": "Art. 346(1) ZTK already obliges every MTP operator to adopt and apply transparent and non-discriminatory rules, expressly including the rules on admitting financial instruments to trading (point 4). It stands: a rule refusing a company only because it uses a share structure that the Companies Act and the Directive allow can be read as discriminatory, and national law must be read in line with Art. 3(4). The duty is backed by a misdemeanour and the operator files its rules with HANFA. An explicit ban would be clearer, but a general rule that yields the same result is not a missing rule.",
+  "reason": "No explicit ban on refusing admission because of multiple-vote shares was found in NN 123/2026, NN 142/2026 or elsewhere, as the reviewer says. The reviewer overlooked Art. 346(1) ZTK, unchanged since 2018, which covers MTP admission rules and can be applied in conformity with the Directive. Arts. 354.a ZTK and 292.a of the Companies Act also presuppose that such companies are admitted to MTPs. No actual MTP rule excluding them was found or checked.",
+  "one_line": "Croatian law has no explicit ban on trading venues refusing companies with multiple-vote shares, but the existing duty of non-discriminatory admission rules can be read to give the result the EU directive requires.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E14-01",
+  "bylaw": "2018/65/1329",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 94 st. 6 uvodna rečenica (2026/123/1465 čl. 17)",
+  "bylaw_quote": "smatra se da su u odnosu na te poticaje ispunjeni uvjeti iz stavaka 3. do 5. ovoga članka ako su kumulativno ispunjeni svi sljedeći uvjeti",
+  "eu_celex": "32024L2811",
+  "eu_version": "32024L2811; 02014L0065-20260606",
+  "law_provision": "Direktiva (EU) 2024/2811 čl. 1 t. 2 (b) (Direktiva 2014/65/EU čl. 24 st. 9.a)",
+  "law_quote": "Pružanje istraživanja od strane trećih strana investicijskom društvu koje klijentima pruža usluge upravljanja portfeljem ili druge investicijske ili pomoćne usluge smatra se ispunjavanjem obveza iz stavka 1. ako",
+  "strongest_defence": "Art. 94(6) stands in the article on research-related inducements, speaks of conditions met 'in relation to those inducements' and lists the same four conditions as the Directive, so it can be read as the same safe harbour. It stands: under Art. 91(5) ZTK a firm breaches its conflict-of-interest and best-interest duties if it gives or receives inducements contrary to Arts. 91-94, so research that satisfies Art. 94 does not breach them. Art. 91(6) point 5 also still refers to research that is not treated as an additional inducement. The wrong internal reference ('paragraphs 3 to 5') does not prevent that reading.",
+  "reason": "The drafting defect is real: after NN 123/2026 paragraphs 3 to 5 of Art. 94 contain research-account rules, client information and a definition, so the cross-reference in paragraph 6 no longer fits, and paragraph 4 keeps a stale reference too. But the substantive conditions match the Directive's points (a) to (d), and Art. 94 read with Art. 91(5) leads to the result the Directive requires. Nothing in the text imposes an extra condition on firms or takes the safe harbour away. What remains is at most a low-level drafting error, not a contradiction with EU law. The reconstruction of Art. 94 was made from the NN acts, not from the consolidated text.",
+  "one_line": "The new rule on paying for investment research contains a mistaken cross-reference, but its conditions match the EU directive and it can be read to give the same result.",
+  "needs": [],
+  "news": false
+ }
+]

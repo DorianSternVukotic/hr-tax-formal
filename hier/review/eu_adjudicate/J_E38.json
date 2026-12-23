@@ -1,0 +1,105 @@
+[
+ {
+  "key": "E38-00",
+  "a": {
+   "id": "E38-1",
+   "bylaw": "2004/181/3142",
+   "title": "Pomorski zakonik",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 747c (2013/56/1141)",
+   "bylaw_quote": "Lučka kapetanija može zabraniti uplovljavanje broda ili izdati nalog za isplovljenje broda.",
+   "eu_celex": "32009L0020",
+   "law_provision": "Direktiva 2009/20/EZ čl. 5 st. 2",
+   "law_quote": "svaka država članica mora tom brodu odbiti uplovljavanje u bilo koju od njenih luka dok brodovlasnik ne prijavi potvrdu iz članka 6.",
+   "searched": "nn_search: 'protjerivanj* brod* osiguranj*'; 'brodovlasnik* osiguranj* pomorsk* tražbin* odbi* uplovljavanj*'; 'nalog* isplovljenj* potvrd* osiguranj* odbit* pristup*' (no hits); law text grep 'protjer|odbiti uplovljavanje'.",
+   "explanation": "Once any Member State has issued an expulsion order to a ship without the insurance certificate, the Directive obliges every Member State to refuse that ship entry until the certificate is notified. Article 747c only says the harbour master 'may' ban entry or order departure, also where the information comes from another Member State. No Croatian provision was found that makes refusal mandatory after another State's expulsion order.",
+   "defence": "'Može' can be read as a power that must be exercised in conformity with the Directive; arts. 747b and 62(9) still require the ship to hold insurance. A port-state-control rule not found by the search might impose the refusal.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E38-01",
+  "a": {
+   "id": "E38-2",
+   "bylaw": "2004/181/3142",
+   "title": "Pomorski zakonik",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 139 st. 2 (2004/181/3142)",
+   "bylaw_quote": "ili koji se iskrcao s broda zbog ozljede ili oboljenja koje je sebi prouzročio namjerno ili grubom nepažnjom.",
+   "eu_celex": "32009L0013",
+   "law_provision": "Direktiva 2009/13/EZ, Prilog, Standard A2.5.1 st. 3 (i Pravilo 2.5 st. 1)",
+   "law_quote": "da naplaćuju troškove repatrijacije iz plaća pomoraca ili drugih prava, osim ako se utvrdi, u skladu s nacionalnim zakonima i propisima ili drugim mjerama ili primjenjivim kolektivnim ugovorima, da pomorac ozbiljno krši svoje radne obveze.",
+   "searched": "Read arts. 138-141 and 1016c; art. 139 as amended by 2011/61/1352 only changes st. 3.",
+   "explanation": "Seafarers are entitled to repatriation at no cost; the only ground in Standard A2.5.1(3) for charging it back is an established serious breach of work obligations. Art. 139(2) also gives the shipowner recourse for all repatriation costs where the seafarer disembarks because of an injury or illness caused intentionally or by gross negligence, which need not be any breach of work duties. The same rule covers foreign crew on Croatian ships (art. 141).",
+   "defence": "Standard A2.5.1(2)(c) lets national law define the precise repatriation entitlements, and A4.2.1(5)(b) allows excluding liability for injury or illness due to wilful misconduct; self-inflicted harm may be treated as serious misconduct. Art. 138(2) limits deductions from wages to serious breaches.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E38-02",
+  "a": {
+   "id": "E38-3",
+   "bylaw": "2004/181/3142",
+   "title": "Pomorski zakonik",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 125 st. 7 (2013/56/1141) u vezi sa Zakonom o radu čl. 77 st. 1 (2014/93/1872); vidi i čl. 125 st. 5 (2011/61/1352)",
+   "bylaw_quote": null,
+   "eu_celex": "32009L0013",
+   "law_provision": "Direktiva 2009/13/EZ čl. 2 t. 5 (klauzula 16. Priloga Direktivi 1999/63/EZ)",
+   "law_quote": "Plaćeni godišnji odmor izračunava se na temelju najmanje 2,5 kalendarska dana po mjesecu zaposlenja i razmjerno za nepotpune mjesece.",
+   "searched": "nn_search: '2,5 kalendarsk* dan* mjesec*', 'dva i pol dana* mjesec* pomor*', 'godišnj* odmor* 30 kalendarsk* dan* brod*', 'pomorac* godišnj* odmor*' (only contract-registration and income-tax rules, no seafarer entitlement); law text grep 'godišnj* odmor' (none in Pomorski zakonik).",
+   "explanation": "The Directive sets 2.5 calendar days per month, i.e. 30 calendar days a year. Neither the Maritime Code nor any regulation found sets this; the Code leaves conditions to collective agreements (st. 5) and the Labour Act applies otherwise, whose floor is four weeks. A seafarer not covered by a collective agreement therefore has a statutory floor below the Directive's (28 calendar days for adults).",
+   "defence": "Art. 5 of the Directive allows implementation through social-partner agreements, and the national seafarers' collective agreements (not in the cache, not checked) probably grant at least 30 days; MLC 2006 is also a ratified treaty.",
+   "needs": [
+    "NN 2025/24/219",
+    "NN 2025/24/220"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E38-04",
+  "a": {
+   "id": "E38-5",
+   "bylaw": "2004/181/3142",
+   "title": "Pomorski zakonik",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 139a st. 1 (2011/61/1352); Pravilnik 2016/122/2678 čl. 3-4 i 7; kaznena odredba čl. 1016c (2011/61/1352)",
+   "bylaw_quote": "Brodar će održavati na snazi osiguranje ili drugo financijsko jamstvo radi pokrića troškova povratnog putovanja članova posade broda.",
+   "eu_celex": "32009L0013",
+   "law_provision": "Direktiva 2009/13/EZ čl. 4",
+   "law_quote": "Države članice određuju koje će se sankcije primjenjivati za kršenje nacionalnih odredbi usvojenih u skladu s ovom Direktivom.",
+   "searched": "Law text grep over penalty arts. 990-1017e for '139a', '125', financial security, crew duties and catch-all clauses; only 1016c (charging repatriation costs), 1016a (placement agencies) and 1016e (insurance under art. 62) are relevant.",
+   "explanation": "A shipowner who fails to hold the financial security for repatriation, abandonment or death and disability claims, or who simply does not pay for repatriation, commits no offence: no penalty provision refers to art. 139a or to the Pravilnik. The only repatriation offence is charging the seafarer contrary to art. 138(2).",
+   "defence": "Inspectors can act on MLC breaches, ships can be detained in flag and port state control, and art. 177a protects abandoned seafarers; a general inspection offence outside the Code was not searched exhaustively.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E38-07",
+  "a": {
+   "id": "E38-8",
+   "bylaw": "2015/122/2310",
+   "title": "Uredba o načinu i uvjetima za obavljanje sigurnosnih istraga pomorskih nesreća i nezgoda",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 13 st. 1 i 3, čl. 29 (2015/122/2310)",
+   "bylaw_quote": "Ministar nadležan za pomorstvo pravilnikom će propisati kriterije za određivanje stupnjeva tajnosti za podatke prikupljene tijekom sigurnosne istrage pomorske nesreće ili nezgode",
+   "eu_celex": "32009L0018",
+   "law_provision": "Direktiva 2009/18/EZ čl. 9",
+   "law_quote": "osigurava da se sljedeća evidencija ne stavlja na raspolaganje u svrhu koja nije sigurnosna istraga",
+   "searched": "nn_index titles and nn_search 'stupnjev* tajnost* istraživ* pomorsk* nesreć*' (no pravilnik found), 'sigurnosn* istrag* pomorsk* iskaz* svjedok* kaznen*'; agency acts 2013/54/1076 and 2018/96/1854 grep for witness/record/secrecy (only staff professional secrecy); Pomorski zakonik arts. 49j-49m.",
+   "explanation": "Witness statements and other investigation records must not be made available for other purposes unless the competent authority finds an overriding public interest (the original 2011 text already said so). The Uredba only defers classification criteria to a ministerial pravilnik that was not found in the NN, and exempts classified material from the Agency's publications; nothing bars disclosure to prosecutors, courts or parties.",
+   "defence": "Staff are bound by professional secrecy (agency act), art. 5 of the Uredba makes investigations independent of other proceedings, and courts could apply art. 9 directly or by conforming interpretation; a pravilnik or classification decision may exist unpublished.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

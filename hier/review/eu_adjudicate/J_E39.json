@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E39-00",
+  "a": {
+   "id": "E39-1",
+   "bylaw": "2021/72/1358",
+   "title": "Pravilnik o uvjetima i načinu održavanja reda u lukama i na ostalim dijelovima unutarnjih morskih voda i teritorijalnog mora Republike Hrvatske",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 61 st. 10 (2021/72/1358)",
+   "bylaw_quote": "Luka otvorena za javni promet od lokalnog značaja i luka posebne namjene – luka nautičkog turizma – privezište mogu se izuzeti se od obveza iz stavaka 1. – 9. ovoga članka",
+   "eu_celex": "32019L0883",
+   "law_provision": "Direktiva (EU) 2019/883 čl. 5 st. 5",
+   "law_quote": "Male nekomercijalne luke koje obilježava rijedak ili slab promet isključivo rekreativnih plovila mogu biti izuzete iz stavaka od 1. do 4.",
+   "searched": "",
+   "explanation": "The Directive allows the waste reception and handling plan to be dispensed with only for small non-commercial ports with rare or low traffic of exclusively recreational craft. The Pravilnik extends the exemption to any public port of local significance, whatever its size, commercial use or traffic (fishing and passenger vessels included), provided its reception facilities are in the municipal system. Such ports may then have no plan, no user consultation and no approval. Čl. 56.a st. 2 of the Zakonik itself requires port authorities to adopt a plan without this exception.",
+   "defence": "Ports of local significance are in practice small, the exemption is optional and requires integration into the municipal waste system, and information for users must still be provided; the authority could grant it only to ports that meet art. 5(5).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E39-01",
+  "a": {
+   "id": "E39-2",
+   "bylaw": "2021/72/1358",
+   "title": "Pravilnik o uvjetima i načinu održavanja reda u lukama i na ostalim dijelovima unutarnjih morskih voda i teritorijalnog mora Republike Hrvatske",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 66 st. 5 (2021/72/1358)",
+   "bylaw_quote": "odredbe stavka 2., 3. i 4. ovoga članka ne primjenjuje se u lukama u kojima lokalni sustav gospodarenja otpadom ne osigurava prikupljanje i zbrinjavanje drugoga otpada, osim komunalnog otpada",
+   "eu_celex": "32019L0883",
+   "law_provision": "Direktiva (EU) 2019/883 čl. 7 st. 2",
+   "law_quote": "ne primjenjuje se u malim lukama s uređajima bez osoblja ili udaljenim lukama",
+   "searched": "",
+   "explanation": "The waste delivery receipt and its electronic reporting may be omitted only in small ports with unmanned facilities or remote ports, which must be notified. The Pravilnik instead disapplies them in any port where the local waste system handles only municipal waste, a criterion unrelated to size, staffing or remoteness. Ships calling there get no receipt and nothing is entered in the reporting system, so enforcement and the ship's proof of delivery are lost. St. 6 provides for notification of these ports but does not restore the Directive's condition.",
+   "defence": "A port whose area can only take municipal waste will in practice be a small or remote port, and the provision can be applied only to those.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E39-02",
+  "a": {
+   "id": "E39-3",
+   "bylaw": "2021/72/1358",
+   "title": "Pravilnik o uvjetima i načinu održavanja reda u lukama i na ostalim dijelovima unutarnjih morskih voda i teritorijalnog mora Republike Hrvatske",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 73 (2021/72/1358)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0883",
+   "law_provision": "Direktiva (EU) 2019/883 čl. 8 st. 5 t. (a)",
+   "law_quote": "vrste prometa kojim se brod bavi, osobito u slučaju pomorskog prometa na kratkim relacijama",
+   "searched": "nn_search 'umanj* naknad* otpad* kratk*', 'naknad* otpad* brod* plovidb* kratk* relacij*', 'isporuk* otpad* brod* umanj*', 'isporuk* brodsk* otpad*' --laws-only (2023/83/1293 only defines terms); grep of 2021/72/1358 for 'kratk' and 'obalnoj' (no reduction); Zakonik čl. 56.a, 56.b read in full. Hits unrelated.",
+   "explanation": "Art. 8(5) says fees shall be reduced on the basis of the type of trade the ship is engaged in, in particular short sea shipping, as well as the ship's green design and operation. Čl. 73 of the Pravilnik grants reductions of the indirect fee only for on-board pollution prevention equipment (MARPOL Annexes I, IV and V), and čl. 56.b st. 6 of the Zakonik only for environmentally sound waste management on board. No Croatian provision found gives a reduction for short sea shipping, so such ships pay the unreduced indirect fee. Applicable since 28 June 2021 (art. 24).",
+   "defence": "Liner ships with frequent calls can be exempted altogether (čl. 67), and čl. 70-71 take ship category and time in port into account, which favours short sea traffic indirectly.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E39-04",
+  "a": {
+   "id": "E39-5",
+   "bylaw": "2004/181/3142",
+   "title": "Pomorski zakonik",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 49.d st. 2 (2013/56/1141)",
+   "bylaw_quote": "na planiranom putovanju do luke u kojem će biti predan",
+   "eu_celex": "32019L0883",
+   "law_provision": "Direktiva (EU) 2019/883 čl. 7 st. 4 t. (a)",
+   "law_quote": "postoji dostatni namjenski skladišni kapacitet za cjelokupni otpad koji se stvorio i koji će se stvoriti tijekom planiranog putovanja do sljedeće luke pristajanja",
+   "searched": "",
+   "explanation": "The Directive lets a ship leave without delivering only if it has storage capacity up to the next port of call, and art. 7(5) requires delivery where adequate facilities there cannot be established or the next port is unknown. The Zakonik measures capacity up to whatever port the waste is meant to be delivered in, which may be several calls later, and st. 3 orders delivery only if the captaincy finds a risk of discharge at sea. Čl. 66 st. 9 and 12 of the Pravilnik state the Directive's rule, so the law and the bylaw contradict each other and the law ranks higher.",
+   "defence": "'The port where it will be delivered' can be read as the next port of call, and čl. 66 st. 9 and 12 of the Pravilnik apply the correct test in practice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

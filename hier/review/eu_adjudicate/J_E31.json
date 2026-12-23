@@ -1,0 +1,175 @@
+[
+ {
+  "key": "E31-00",
+  "a": {
+   "id": "E31-1",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 122 st. 1 (2020/133/2520)",
+   "bylaw_quote": "Osobe premještene unutar društva imaju jednaka prava kao i hrvatski državljani u odnosu na:",
+   "eu_celex": "32014L0066",
+   "law_provision": "Direktiva 2014/66/EU čl. 18 st. 2 toč. (c) i st. 3",
+   "law_quote": "odredbe nacionalnog prava koje se odnose na grane socijalne sigurnosti određene u članku 3. Uredbe (EZ) br. 883/2004",
+   "searched": "doplatak* djecu* državljan* tre* zeml* boravak*; premještaj* unutar društva* doplatak*; čl. 117(7), 117(11), 122, 138, 159; Zakon o doplatku za djecu čl. 6-8 and later amendments in nn_index; Zakon o rodiljnim i roditeljskim potporama čl. 8 (čl. 8(6) also refers to foreigners with permanent residence; not relied on)",
+   "explanation": "The list in čl. 122(1) has three items (union rights, recognition of diplomas, goods and services) and omits social security and export of pensions, which čl. 18(2)(c)-(d) require. Čl. 138(1) grants social-security equality only to persons with a contract with a Croatian employer, so not to intra-corporate transferees. Zakon o doplatku za djecu čl. 7(2) (version 2024-03-01) admits a foreigner only after three years of uninterrupted permanent residence, so a transferee admitted for more than nine months (managers and specialists up to three years) cannot get child benefit, which čl. 18(3) allows only for stays up to nine months.",
+   "defence": "Insured status in health and pension insurance may follow from general insurance legislation, pensions are generally paid abroad, and a bilateral social security agreement may apply the home-country law (čl. 18(2)(c) last clause). That does not cover family benefits for nationals of states without such an agreement.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E31-01",
+  "a": {
+   "id": "E31-2",
+   "bylaw": "2021/136/2244",
+   "title": "Pravilnik o postupanju prema državljanima trećih zemalja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 toč. 6 (2021/136/2244)",
+   "bylaw_quote": "nije podmirio dospjelu novčanu kaznu, porezno davanje ili drugu financijsku obvezu prema Republici Hrvatskoj",
+   "eu_celex": "32016R0399",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1 toč. (c) i (e), čl. 14 st. 1",
+   "law_quote": "da opravdavaju svrhu i uvjete namjeravanog boravka te imaju dovoljno sredstava za uzdržavanje",
+   "searched": "",
+   "explanation": "The bylaw deems any unpaid fine, tax or other debt to Croatia to mean that the traveller has not justified the purpose and conditions of the stay, which leads to refusal of entry at the external border (čl. 7(1) confirms this). Čl. 6(1) of the Schengen Borders Code lists the entry conditions and an unpaid debt is not among them; a debt says nothing about the purpose of the visit. The rule applies to third-country nationals seeking entry, not to holders of a residence permit for the purpose test (čl. 5).",
+   "defence": "A Member State may treat some unpaid penalties as a public-policy threat under čl. 6(1)(e), and national-interest entry remains possible under čl. 6(5)(c). The bylaw, however, applies automatically and with no threat assessment.",
+   "needs": [
+    "62012CJ0084"
+   ],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E31-02",
+  "a": {
+   "id": "E31-3",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 56 st. 1 toč. 4 (2020/133/2520)",
+   "bylaw_quote": "ne podmiri dospjele financijske obveze prema Republici Hrvatskoj",
+   "eu_celex": "32016R0399",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1",
+   "law_quote": "Za planirani boravak na državnom području država članica u trajanju od ne više od 90 dana u bilo kojem razdoblju od 180 dana",
+   "searched": "",
+   "explanation": "A short stay, which čl. 55(1) defines by čl. 6 of the Schengen Borders Code, is cancelled mandatorily for any unpaid due financial obligation to Croatia, and čl. 56(2) adds an entry ban of one to three months. Čl. 6(1) makes no solvency-to-the-state condition of a short stay. The provision covers only short-stay third-country nationals.",
+   "defence": "The Borders Code governs entry conditions, while cancellation of an ongoing stay is left partly to national law and the Schengen Implementing Convention, neither of which is in this package (not checked).",
+   "needs": [
+    "42000A0922(02)",
+    "32008L0115"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E31-03",
+  "a": {
+   "id": "E31-4",
+   "bylaw": "2021/136/2244",
+   "title": "Pravilnik o postupanju prema državljanima trećih zemalja",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 4 st. 1 toč. 8 (2021/136/2244)",
+   "bylaw_quote": "nema mjesta za utiskivanje ulaznog štambilja",
+   "eu_celex": "32016R0399",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1 toč. (a)",
+   "law_quote": "imaju valjanu putnu ispravu koja nositelju omogućuje prelazak granice i zadovoljava sljedeće uvjete:",
+   "searched": "",
+   "explanation": "A passport with no free space for an entry stamp is deemed not a valid travel document, so entry is refused. The Code sets the validity conditions (three months beyond departure, issued within ten years) and no blank-page condition; čl. 11 of the version read provides stamping only for special categories, short stays being recorded in the Entry/Exit System. For most short-stay travellers no stamp is now due.",
+   "defence": "Stamping still applies to some categories under čl. 11 (e.g. FTD/FRTD holders) and during a transitional EES period (end date not checked); for those a full passport can be a practical obstacle.",
+   "needs": [
+    "32017R2226",
+    "32025R1534"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E31-04",
+  "a": {
+   "id": "E31-5",
+   "bylaw": "2021/136/2244",
+   "title": "Pravilnik o postupanju prema državljanima trećih zemalja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 1 toč. 2 (2021/136/2244)",
+   "bylaw_quote": "je prekršio propis, ili iz njegove izjave ili ponašanja proizlazi, ili postoje saznanja da bi mogao prekršiti propis",
+   "eu_celex": "32016R0399",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1 toč. (e)",
+   "law_quote": "da ne predstavljaju prijetnju za javni poredak, unutarnju sigurnost, javno zdravlje ili međunarodne odnose bilo koje od država članica",
+   "searched": "",
+   "explanation": "Breach, or mere possibility of breach, of any regulation whatever is deemed a danger to public order. A public-policy refusal under the Code requires a threat, which a minor or hypothetical infringement is not. Residence permit holders are excepted (čl. 10(2)).",
+   "defence": "Member States have a wide margin in assessing public-policy threats at entry, and the refusing officer can apply the clause narrowly in line with the Code.",
+   "needs": [
+    "62012CJ0084",
+    "62019CJ0193"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E31-05",
+  "a": {
+   "id": "E31-6",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe; Zakon o suzbijanju neprijavljenoga rada čl. 18-19 (2022/151/2329) pokriva samo izravnog podugovaratelja i samo plaću",
+   "bylaw_quote": null,
+   "eu_celex": "32009L0052",
+   "law_provision": "Direktiva 2009/52/EZ čl. 8 st. 1 toč. (a) i st. 2",
+   "law_quote": "Ako je poslodavac podugovaratelj, države članice osiguravaju da glavni ugovaratelj i svaki međupodugovaratelj, kada su znali da je podugovaratelj zaposlio državljane trećih zemalja s nezakonitim boravkom",
+   "searched": "podugovaratelj* izravn* odgovara* plać* radnik*; ugovaratelj* podugovaratelj* solidarno odgovara* neisplaćen* plać*; podugovaratelj* državljan* tre* zeml*; nalogodav* odgovara* plać* radnik* podizvođač*. Hits read: ZSNR čl. 18-19 (direct contractor, wages), Zakon o upućivanju radnika čl. 31 (posted workers in construction only)",
+   "explanation": "Čl. 18 of the undeclared-work act makes only the direct contractor jointly liable, only for unpaid wages, with a three-month claim window. No provision found makes the contractor liable for the financial penalties (čl. 8(1)(a)), or the main contractor and intermediate subcontractors liable when they knew (čl. 8(2)). An illegally employed worker therefore cannot claim against the main contractor higher up the chain.",
+   "defence": "Čl. 247(1) of the Foreigners Act also fines anyone who uses the work of an illegally staying national, which can reach a contractor directly using the workers, and general tort law may apply to a knowing main contractor. Neither is the chain liability the Directive requires.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E31-09",
+  "a": {
+   "id": "E31-10",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 107 st. 7 (2020/133/2520)",
+   "bylaw_quote": "Ako je dozvola za boravak i rad za sezonski rad ukinuta na temelju stavka 2. ovoga članka, poslodavac je odgovoran sezonskom radniku isplatiti naknade",
+   "eu_celex": "32014L0036",
+   "law_provision": "Direktiva 2014/36/EU čl. 17 st. 2 (u vezi s čl. 9 st. 2 i 3)",
+   "law_quote": "Ako je odobrenje za potrebe sezonskog rada oduzeto na temelju članka 9. stavka 2. i članka 9. stavka 3. točaka (b), (c) i (d), države članice osiguravaju da je poslodavac odgovoran platiti naknadu sezonskom radniku",
+   "searched": "",
+   "explanation": "Compensation is owed only when the permit is revoked under čl. 107(2) (non-fulfilment of obligations, insolvency, no activity). It is not provided when the revocation follows because the employer was sanctioned for illegal employment (čl. 94(1)9) or because of non-payment or breach of labour rules (čl. 94(1)6-7), grounds matching Directive čl. 9(2)(a), (c) and 9(3)(c). The worker loses the statutory claim exactly in cases of employer fault.",
+   "defence": "Some employer breaches fall within čl. 107(2)1, and wages already earned and damages can be claimed under labour and obligations law. That does not give all the obligations the employer would have had to honour had the permit continued.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E31-11",
+  "a": {
+   "id": "E31-12",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 99 st. 1 toč. 7 (2026/55/692), u vezi s čl. 104 st. 1 i čl. 97 st. 1",
+   "bylaw_quote": "u posljednjih 12 mjeseci ima priljev po transakcijskom računu:",
+   "eu_celex": "32014L0036",
+   "law_provision": "Direktiva 2014/36/EU čl. 8 st. 1-4",
+   "law_quote": "poslodavac nije ispunio svoje pravne obveze koje se odnose na socijalnu sigurnost, oporezivanje, prava radnika, radne uvjete ili uvjete zapošljavanja",
+   "searched": "",
+   "explanation": "For seasonal permits over 90 days (and seasonal stays outside the listed sectors) čl. 104(1) requires čl. 97, and hence the čl. 99 conditions: minimum bank inflows of EUR 100,000 or 40,000, no account blockage, a continuously employed EEA worker and a minimum share of EEA staff. The Directive's refusal grounds cover employer breaches, sanctions, insolvency, inactivity and the labour market test, not employer turnover. The same employer conditions do not apply to seasonal work up to 90 days (čl. 104(2)).",
+   "defence": "Čl. 7 lets Member States set volumes of admission and čl. 8(3) allows a labour market test, under which staffing ratios and employer capacity checks can be defended.",
+   "needs": [
+    "62014CJ0540"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
