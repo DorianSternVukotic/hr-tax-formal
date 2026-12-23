@@ -3,8 +3,8 @@ title: Recenzija zakona koji prenose direktive EU-a (E09 i dalje)
 status: claimed
 owner: dorian/claude-code
 claimed: 2026-12-23T00:29Z
-heartbeat: 2026-12-23T00:57Z
-expires: 2026-12-23T12:57Z
+heartbeat: 2026-12-23T01:01Z
+expires: 2026-12-23T13:01Z
 depends: 
 tokens: 
 ---
@@ -17,3 +17,4 @@ tokens:
 - 2026-12-23T00:52Z dorian/claude-code: beat: recenzirano 37 od 181 paketa, presudeno 17
 - 2026-12-23T00:57Z dorian/claude-code: beat: recenzirano 56 od 181 paketa, presudeno 22
 - 2026-12-23T00:57Z dorian/claude-code: beat: ispravak prethodne poruke: recenzirano 52 od 181 paketa, presudeno 23
+- 2026-12-23T01:01Z dorian/claude-code: beat: recenzirano 62 od 181 paketa, presudeno 26

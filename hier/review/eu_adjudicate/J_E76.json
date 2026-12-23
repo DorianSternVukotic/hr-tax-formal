@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E76-00",
+  "a": {
+   "id": "E76-1",
+   "bylaw": "2019/91/1814",
+   "title": "Pravilnik o osiguranju kvalitete krvi i krvnih pripravaka u zdravstvenim ustanovama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 16 st. 5 (2019/91/1814)",
+   "bylaw_quote": "Darovati krv mogu punoljetne osobe – državljani Republike Hrvatske.",
+   "eu_celex": "32002L0098",
+   "law_provision": "Direktiva 2002/98/EZ čl. 4 st. 2",
+   "law_quote": "Ova Direktiva ne sprečava države članice da održavaju ili uvedu strože zaštitne mjere na svojem području koje su u skladu s odredbama Ugovora.",
+   "searched": "nn_search \"davatelj* krvi\", \"darivati krv\", \"krvi i krvnih pripravaka\" \"državljan*\"; no other provision opens donation to non-nationals. Zakon čl. 27 st. 1 requires only majority and medical fitness; the pravilnik on special technical requirements (2007/80/2516, 2013/79/1649, 2016/13/316) has no nationality condition.",
+   "explanation": "Only Croatian citizens may give blood, so citizens of other Member States, including permanent residents, are excluded outright. A stricter protective measure is allowed only if it complies with the Treaty, and nationality says nothing about a donor's health; st. 6 of the same article already applies medical criteria and a residence test. The statute the pravilnik implements (čl. 27) has no such condition, so the rule is also an added condition without a statutory basis.",
+   "defence": "Donation is a voluntary, unpaid act and could be argued to fall outside the Treaty's non-discrimination rules; health protection and traceability could be invoked. Neither explains a nationality test when residence is checked separately. Application of Article 18 TFEU and case law was not checked (not in the inputs).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E76-01",
+  "a": {
+   "id": "E76-2",
+   "bylaw": "2019/91/1814",
+   "title": "Pravilnik o osiguranju kvalitete krvi i krvnih pripravaka u zdravstvenim ustanovama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 16 st. 6 (2019/91/1814)",
+   "bylaw_quote": "te prema mjerilu reguliranog prebivališta, odnosno kontinuiteta boravišta davatelja krvi u trajanju ne kraćem od godine dana",
+   "eu_celex": "32002L0098",
+   "law_provision": "Direktiva 2002/98/EZ čl. 4 st. 2",
+   "law_quote": "Ova Direktiva ne sprečava države članice da održavaju ili uvedu strože zaštitne mjere na svojem području koje su u skladu s odredbama Ugovora.",
+   "searched": "grep of 2007/80/2516, 2013/79/1649, 2016/13/316 (eligibility and deferral criteria) for prebival*/boravi*: no residence criterion there, only travel-based deferrals.",
+   "explanation": "A donor must also have had registered residence or stay in Croatia for at least one year. This is easier for Croatian nationals to meet than for people who recently moved from another Member State, and it applies whatever the person's medical history. Individual risk from travel or residence is already covered by the deferral criteria under Directive 2004/33/EC.",
+   "defence": "Continuity of residence may help epidemiological risk assessment, follow-up of donors and traceability; a stricter measure is allowed under Article 4(2). Proportionality depends on facts not in the texts.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E76-02",
+  "a": {
+   "id": "E76-3",
+   "bylaw": "2019/91/1814",
+   "title": "Pravilnik o osiguranju kvalitete krvi i krvnih pripravaka u zdravstvenim ustanovama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 3 (2019/91/1814)",
+   "bylaw_quote": "Postupak povlačenja mora uključivati i obavješćivanje nadležnih tijela, ako je to potrebno.",
+   "eu_celex": "32005L0062",
+   "law_provision": "Direktiva 2005/62/EZ, Prilog, točka 9.3.2.",
+   "law_quote": "Ovaj postupak mora uključivati i obavješćivanje nadležnih tijela.",
+   "searched": "Zakon čl. 20 st. 3-4; pravilnik čl. 32 st. 3; 2007/63/1975 čl. 7-10 (reporting of serious reactions and events).",
+   "explanation": "The Directive requires every recall procedure to include notification of the competent authorities. The pravilnik adds 'if necessary', which leaves it to the establishment whether a recall is notified. Serious adverse events and reactions must be reported anyway, but a recall for a quality defect that is not such an event need not be.",
+   "defence": "'If necessary' can be read in line with the Directive as covering all cases where rules require notification, and Zakon čl. 20 st. 3 and the traceability pravilnik require reporting of serious events and reactions.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E76-03",
+  "a": {
+   "id": "E76-4",
+   "bylaw": "2019/91/1814",
+   "title": "Pravilnik o osiguranju kvalitete krvi i krvnih pripravaka u zdravstvenim ustanovama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 4 (2019/91/1814)",
+   "bylaw_quote": "a tamo gdje se to ocijeni nužnim, moraju uključivati postupak praćenja (»trace-back«)",
+   "eu_celex": "32005L0062",
+   "law_provision": "Direktiva 2005/62/EZ, Prilog, točka 9.3.3.",
+   "law_quote": "Potrebne akcije moraju se poduzeti unutar unaprijed određenog vremenskog razdoblja te moraju uključivati ulaženje u trag svim relevantnim sastojcima krvi, a tamo gdje je to moguće, moraju uključivati postupak praćenja („trace-back”).",
+   "searched": "Pravilnik čl. 32 and 34 read in full; 2007/63/1975 for any recall time limit: none.",
+   "explanation": "Trace-back must be done wherever it is possible; the pravilnik requires it only where it is judged necessary. The Directive also requires recall actions within a predetermined period, while the same paragraph says only 'as soon as possible' ('što prije'). Both changes weaken the recall standard.",
+   "defence": "Čl. 34 st. 5 still states that the aim is to identify every donor who may have contributed and to inform exposed recipients, so trace-back would normally be judged necessary; internal procedures may set time limits.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E76-05",
+  "a": {
+   "id": "E76-6",
+   "bylaw": "2006/79/1916",
+   "title": "Zakon o krvi i krvnim pripravcima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 17 st. 3 (2006/79/1916)",
+   "bylaw_quote": null,
+   "eu_celex": "32002L0098",
+   "law_provision": "Direktiva 2002/98/EZ čl. 13 st. 1",
+   "law_quote": "Države članice poduzimaju sve potrebne mjere kako bi osigurale da krvne ustanove vode očevidnike s informacijama koje se zahtijevaju u prilozima II. i IV. i na temelju članka 29. točaka (b), (c) i (d). Očevidnici se čuvaju najmanje 15 godina.",
+   "searched": "nn_search \"krvi\" \"čuva*\" \"15 godina\", \"transfuzijsk*\" \"čuva*\" \"godina\", \"krvi\" \"očevid*\" \"15 godina\": no hits. Read 2007/63/1975 (30 years, traceability data only), pravilnik 2019/91/1814 čl. 14 st. 3 (reagents 3 years) and čl. 15 (no retention period), Zakon o liječništvu (10 years, outpatient treatment data), Zakon o podacima i informacijama u zdravstvu.",
+   "explanation": "The Directive requires blood establishments to keep for at least 15 years the records on their activity report, donor testing and donor information and suitability. The act sets 15 years only for the Croatian Institute of Transfusion Medicine as holder of submitted data; other authorised establishments have no such duty for their own records, except traceability data (30 years).",
+   "defence": "Data submitted to the Institute under čl. 17 st. 2 are kept there for 15 years, and traceability records kept for 30 years include donor and unit identification. A pravilnik under čl. 17 st. 1 could set retention, but none was found.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E76-06",
+  "a": {
+   "id": "E76-7",
+   "bylaw": "2006/79/1916",
+   "title": "Zakon o krvi i krvnim pripravcima",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 41-45 (2006/79/1916)",
+   "bylaw_quote": "Novčanom kaznom u iznosu od 70.000,00 do 100.000,00 kuna kaznit će se za prekršaj ovlaštena zdravstvena ustanova ako:",
+   "eu_celex": "32002L0098",
+   "law_provision": "Direktiva 2002/98/EZ čl. 27",
+   "law_quote": "Države članice utvrđuju pravila o kaznama koje se primjenjuju na povrede nacionalnih odredaba usvojenih u skladu s ovom Direktivom i poduzimaju sve potrebne mjere kako bi osigurale njihovo provođenje.",
+   "searched": "Read Zakon čl. 41-45; Zakon o zaštiti pučanstva od zaraznih bolesti čl. 13 and 75 (sanctions failure to test, not traceability or recall); Zakon o kvaliteti zdravstvene zaštite čl. 24 (sanctions a missing quality system); nn_search \"sljedivost*\" \"krv*\" \"novčan* kazn*\": no hits.",
+   "explanation": "No fine was found for breaching the duty to apply traceability and labelling (čl. 19 st. 3), to run a recall system (čl. 20 st. 4), or for a transfusing institution or hospital transfusion unit failing to report a serious adverse event or reaction (čl. 21 st. 2; čl. 42 fines only the authorised establishment for čl. 20 st. 3). Directive Article 6 applies Articles 14 and 15 to hospital blood banks too.",
+   "defence": "Inspectors may order irregularities removed and ban activities (čl. 40), and general health and inspection laws may sanction some conduct; testing and quality systems are sanctioned elsewhere. Member States choose the form of penalties.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

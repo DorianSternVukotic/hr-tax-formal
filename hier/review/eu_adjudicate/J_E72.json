@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E72-00",
+  "a": {
+   "id": "E72-1",
+   "bylaw": "2013/18/294",
+   "title": "Retail sale ban on every CMR 1A/1B chemical and every chemical listed in REACH Annex XVII",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 23 st. 1 (2020/37/780)",
+   "bylaw_quote": "Zabranjeno je stavljanje u prodaju na malo kemikalija razvrstanih sukladno Uredbi (EZ) br. 1272/2008 kao kancerogenih 1.A i 1.B kategorija, mutagenih 1.A i 1.B kategorija i reprotoksičnih 1.A i 1.B kategorija te svih ostalih kemikalija navedenih u prilogu XVII. Uredbe (EZ) br. 1907/2006.",
+   "eu_celex": "32006R1907",
+   "law_provision": "Uredba (EZ) br. 1907/2006 čl. 128 st. 1; Prilog XVII unosi 28-30 st. 2",
+   "law_quote": "države članice neće zabraniti, ograničiti niti ometati proizvodnju, uvoz, stavljanje na tržište ili uporabu tvari pojedinačno, u smjesi ili proizvodu koja potpada pod područje primjene ove Uredbe ako ta tvar ispunjava zahtjeve ove Uredbe",
+   "searched": "Read art 4 (no exclusion for fuels or artists' paints; art 4(2) excludes only medicines, veterinary medicines, cosmetics, medical devices, food and feed), art 8(7), art 26, art 28 (no fine for art 23(1)); REACH Annex XVII entries 28-30 para 2 and entry 5 para 4 read in eu_32006R1907.",
+   "explanation": "Annex XVII does not ban the listed substances outright: each entry restricts particular uses, concentrations or articles, and compliant supply remains free under art 128(1). Entries 28-30 para 2 expressly allow consumer supply of CMR substances in motor fuels (Directive 98/70), mineral-oil fuels, fuels sold in closed systems such as LPG cylinders, artists' paints and Appendix 11 uses; entry 5 para 4 does the same for benzene in motor fuels. The Croatian text bans retail sale of all CMR 1A/1B chemicals and of 'all other chemicals listed in Annex XVII', with none of these limits or derogations, so on its wording it covers e.g. petrol. No notification under the safeguard clause of art 129 is indicated (not checked).",
+   "defence": "REACH is directly applicable and prevails; art 8(7) of the same law says banned or restricted chemicals are governed by REACH, so art 23(1) can be read as repeating the Annex XVII restrictions only; fuels are treated as governed by fuel legislation; art 28 attaches no fine to art 23(1).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E72-01",
+  "a": {
+   "id": "E72-2",
+   "bylaw": "2013/18/294",
+   "title": "All chemical testing must use REACH test methods and GLP, without the equivalents REACH allows; fined",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 8 st. 5 (2013/18/294); sankcija čl. 28 st. 1 t. 6 (2020/37/780)",
+   "bylaw_quote": "U postupcima ispitivanja kemikalije moraju se koristiti ispitne metode propisane Uredbom (EZ) br. 1907/2006 te načela dobre laboratorijske prakse.",
+   "eu_celex": "32006R1907",
+   "law_provision": "Uredba (EZ) br. 1907/2006 čl. 13 st. 4 (i st. 1 i 3)",
+   "law_quote": "Ekotoksikološka i toksikološka ispitivanja i analize obavljaju se u skladu s načelima dobre laboratorijske prakse predviđenim u Direktivi 2004/10/EZ ili drugim međunarodnim normama koje Komisija odnosno Agencija prizna kao istovjetne",
+   "searched": "REACH art 13(1), 13(3), 13(4); CLP art 8(3)-(5); Directive 2004/10 art 1; law art 4(5) (GLP provisions apply to all chemicals).",
+   "explanation": "REACH requires GLP only for ecotoxicological and toxicological tests and accepts other international standards recognised as equivalent; art 13(3) also accepts other recognised international methods and Annex XI approaches, and CLP art 8(3)(b) and 8(5) accept validated international methods and recognised quality systems for classification testing. Art 8(5) of the law requires GLP for any testing of any chemical, including physico-chemical tests, and names no equivalent standard. Failure to use the prescribed methods is fined (art 28(1)(6), legal persons 50,000-100,000 kn).",
+   "defence": "'Methods prescribed by Regulation 1907/2006' incorporates art 13(3) and Annex XI as a whole, so the fined limb conforms; the GLP limb can be read as applying only where EU law requires GLP, and it carries no express fine.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E65-00",
+  "a": {
+   "id": "E65-1",
+   "bylaw": "1994/9/157",
+   "title": "Zakon o odvjetništvu: Croatian nationality still listed as a cumulative registration condition",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 48 st. 1 toč. 1 (1994/9/157), read with toč. 2 (2008/117/3374) and čl. 61 st. 2 (1994/9/157)",
+   "bylaw_quote": "1. da je hrvatski državljanin,",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 14 toč. 1(a)",
+   "law_quote": "zahtjeve vezane uz državljanstvo pružatelja usluge, njegovog osoblja, imatelja poslovnog udjela ili članova uprave ili nadzornih tijela",
+   "searched": "nn_search 'državljan* odvjetni* imenik*' (--laws-only) and 'Ustavn* sud* odvjetništv* državljan*'; amending acts 2008/117/3374, 2009/75/1786, 2011/18/313, 2021/126/2133, 2025/98/1358, 2026/59/730: none deletes or qualifies point 1 (2008 čl. 15 only inserts a new point 2). Statut HOK 2022/151/2366 and 2009/74/1778 searched for 'državljan': no rule reading points 1 and 2 as alternatives. Zakon 2015/82/1569 čl. 15 (equal conditions for recognised qualifications) does not repeal the lex specialis.",
+   "explanation": "The 2008 amendment added point 2 (EU/EEA nationality) without deleting or joining point 1 (Croatian nationality), and the chapeau requires a person to meet 'ove uvjete', so as written both are required for entry in the Imenik odvjetnika. This affects nationals of other member states who seek the direct route (for example with a Croatian law degree and bar exam) and, through čl. 61 st. 2, those who want to register as trainees. Lawyers already qualified in another member state have the separate routes of čl. 36a, 36b and 36d, and čl. 36a st. 1 does not require point 1. čl. 56 st. 1 toč. 2 and čl. 57 st. 1 toč. 1 keep matching loss-of-Croatian-citizenship rules.",
+   "defence": "Points 1 and 2 are obviously meant as alternatives: the legislator added point 2 to open the list to EU/EEA nationals (and in 2025 to OECD code states), and a court or the Chamber would read them so under the direct effect of Arts 45 and 49 TFEU (not checked here) and Directive 2006/123. The defect would then be drafting only. Actual Chamber practice is not known.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E65-01",
+  "a": {
+   "id": "E65-2",
+   "bylaw": "1994/9/157",
+   "title": "Traineeship abroad counted only after the bar exam and only with a lawyer entered in the Croatian Imenik",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 61 st. 4 (2026/59/730)",
+   "bylaw_quote": "Dio odvjetničke vježbe nakon položenog pravosudnog ispita može se obaviti kod odvjetnika s poslovnim nastanom u drugoj državi članici Europske unije koji je upisan u Imenik odvjetnika Hrvatske odvjetničke komore",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 55.a st. 1",
+   "law_quote": "priznaje stručni pripravnički staž obavljen u drugoj državi članici pod uvjetom da je pripravnički staž u skladu s objavljenim smjernicama iz stavka 2.",
+   "searched": "nn_search 'odvjetni* držav* članic* vježb*'; grep 'pripravničk staž' in 2015/82/1569, 2019/70/1452, 2020/47/948, 2023/123/1698; Statut HOK 2022/151/2366 for traineeship abroad. Hit: Zakon o reguliranim profesijama 2015/82/1569 čl. 73 transposes čl. 55.a generally.",
+   "explanation": "The Directive makes compliance with published guidelines the condition for recognising a traineeship done in another member state and allows only a reasonable limit on the length of the part done abroad. čl. 61 st. 4 lets only the part after the bar exam be done abroad, and only with a lawyer who is also entered in the Croatian Imenik odvjetnika (and on matters of Croatian law). A trainee who spent part of the pre-exam traineeship with a lawyer in another member state, or with a lawyer there not registered in Croatia, gets no recognition under this Act.",
+   "defence": "čl. 61 st. 4 is permissive ('može se obaviti') and does not expressly exclude other foreign traineeship, which can still be recognised under čl. 73 of Zakon 2015/82/1569; the supervision and Croatian-law requirements can also be seen as content that guidelines may set, and the Croatian route also allows other legal work in place of traineeship (čl. 48 toč. 6).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E65-03",
+  "a": {
+   "id": "E65-4",
+   "bylaw": "1994/9/157",
+   "title": "EU lawyer once refused registration as unworthy is barred from providing services",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 36e st. 4 (2021/126/2133)",
+   "bylaw_quote": "kojem je prije u Republici Hrvatskoj odbijen upis u odgovarajući imenik odvjetnika zbog neispunjavanja uvjeta iz članka 48. točke 10. ovoga Zakona, ne može u Republici Hrvatskoj obavljati radnje",
+   "eu_celex": "31977L0249",
+   "law_provision": "Direktiva 77/249/EEZ čl. 2",
+   "law_quote": "Svaka država članica radi obavljanja djelatnosti utvrđenih u članku 1. stavku 1. priznaje kao odvjetnika, sve osobe iz stavka 2. navedenog članka.",
+   "searched": "Directive 77/249 is not in the batch list; read from the local EU cache (01977L0249-20130701) because čl. 1a of the Act says it is transposed. Arts 4, 5 and 7 contain no power to exclude a service provider because of an earlier refused registration.",
+   "explanation": "Under the services Directive every person entitled to practise as a lawyer in a member state is to be recognised as a lawyer for providing services; consequences follow only from breaches of the host rules while providing them (Arts 4 and 7 st. 2). čl. 36e st. 4 imposes a standing ban, with no time limit or new assessment, on an EU lawyer whose Croatian registration was once refused under the worthiness condition. The lawyer may still practise at home.",
+   "defence": "A person found unworthy under Croatian law may be excluded on public-interest grounds, and the refusal was itself reasoned and open to appeal; the ban can be read as limited while the grounds for unworthiness last (čl. 49 sets time limits for re-applying).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

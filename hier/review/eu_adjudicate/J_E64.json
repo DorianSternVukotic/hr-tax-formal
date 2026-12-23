@@ -1,0 +1,162 @@
+[
+ {
+  "key": "E64-00",
+  "a": {
+   "id": "E64-1",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17 st. 1 (2026/114/1367)",
+   "bylaw_quote": "Investitor koji ima važeću dozvolu izdanu na temelju ovoga Zakona može podnijeti zahtjev za izdavanje dozvole za istraživanje i eksploataciju ili sklapanje ugovora o eksploataciji drugog energetskoga georesursa na postojećem istražnom prostoru",
+   "eu_celex": "31994L0022",
+   "law_provision": "Direktiva 94/22/EZ čl. 3 st. 1",
+   "law_quote": "Države članice će poduzeti potrebne mjere kako bi osigurale da su odobrenja izdana u skladu s postupkom u kojem svi zainteresirani poduzetnici mogu podnijeti prijave",
+   "searched": "",
+   "explanation": "The holder of any licence under this Act (for example for geothermal water or gas storage) may obtain a hydrocarbon authorisation on the same area on request: no tender, no notice in the Official Journal and no chance for others to apply (Art. 17(3): the Ministry simply issues the licence). Art. 3 allows a departure only for the cases in Art. 3(3) (areas permanently available, unsuccessfully tendered or abandoned), Art. 3(4) (a neighbouring area, for geological or production reasons, with other neighbours invited) and Art. 3(5) (no new authorisation at all), none of which covers this.",
+   "defence": "Art. 3(5)(b) excludes the grant to a holder of another authorisation where that authorisation already includes a right to the new one; a Croatian licence does not include such a right, but one could argue that overlapping operations justify priority for the incumbent by analogy with Art. 3(4).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E64-01",
+  "a": {
+   "id": "E64-2",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 76 st. 2 (2026/114/1367)",
+   "bylaw_quote": "Geološko skladištenje ugljikova dioksida u ležištima pitke vode nije dozvoljeno.",
+   "eu_celex": "32009L0031",
+   "law_provision": "Direktiva 2009/31/EZ čl. 2 st. 4",
+   "law_quote": "Skladištenje CO2 u stupcima vode nije dozvoljeno.",
+   "searched": "nn_search 'vodn* stup* ugljikov*', 'stup* vode skladišten* ugljikov*', 'stupc* vode ugljikov*': only the repealed 2013/2018 Acts and the 2013 rulebook (definition only); no hit in the 2019 Water Act for CO2 or injection.",
+   "explanation": "The directive bans storage of CO2 in the water column. The 2026 Act replaced that ban with a ban on storage in drinking-water reservoirs, although Art. 6 point 76 still defines 'stupac vode', a term used nowhere else; the repealed 2018 Act (2018/52/1024 Art. 79(2)) had the ban. No provision of the Act now says that water-column storage is forbidden.",
+   "defence": "Art. 75(2) defines geological storage as disposal in underground geological formations, so no permit under this Act could cover the water column, and dumping CO2 at sea may be caught by maritime and waste law.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E64-02",
+  "a": {
+   "id": "E64-3",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 91 st. 8 (2026/114/1367)",
+   "bylaw_quote": "Ako nakon prijenosa odgovornosti Ministarstvo utvrdi da su troškovi nastali zbog postupanja prethodnog investitora, uključujući slučajeve nepotpunih ili netočnih podataka",
+   "eu_celex": "32009L0031",
+   "law_provision": "Direktiva 2009/31/EZ čl. 18 st. 7",
+   "law_quote": "nakon prijenosa odgovornosti nema naknadnog zaračunavanja troškova.",
+   "searched": "",
+   "explanation": "After transfer of responsibility the directive allows recovery from the former operator only where there was fault on its part, and otherwise (apart from the Art. 20 contribution) bars any further recovery. The Act speaks of costs caused by the investor's conduct ('postupanja'), of which the fault cases are only examples ('uključujući'), and omits the bar on further recovery.",
+   "defence": "Every listed example is a form of fault or bad data, so 'postupanje' can be read ejusdem generis as faulty conduct, and a court would read the provision in line with the directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E64-03",
+  "a": {
+   "id": "E64-4",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 75 st. 7 (2026/114/1367)",
+   "bylaw_quote": "dozvola za istraživanje u svrhu geološkog skladištenja uz korištenje ugljikova dioksida, kada je geološko skladištenje povezano s naftno-rudarskim radovima na utvrđenom eksploatacijskom polju ugljikovodika, dodjeljuje se ovlašteniku eksploatacijskog polja ugljikovodika, na temelju zahtjeva.",
+   "eu_celex": "32009L0031",
+   "law_provision": "Direktiva 2009/31/EZ čl. 5 st. 2",
+   "law_quote": "Države članice osiguravaju da postupci za izdavanje dozvola za istraživanje budu otvoreni za sve subjekte koji posjeduju potrebne kapacitete",
+   "searched": "",
+   "explanation": "For storage with CO2 use linked to a producing hydrocarbon field, the exploration permit is awarded to the field holder on request, so no other capable entity can apply and no published criteria are applied. Art. 77(1) similarly lets the storage-permit procedure be started by the investor who determined the exploitation field, against the openness required by Art. 6(2).",
+   "defence": "Art. 5(4) and 6(1) forbid conflicting uses of a storage complex, and a complex inside a producing field can in practice only be explored by the field operator.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E64-04",
+  "a": {
+   "id": "E64-5",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 1 (2026/114/1367)",
+   "bylaw_quote": "Ako na nadmetanju za izdavanje dozvole u skladu s odredbama ovoga Zakona nije izdana dozvola, ministar nadležan za energetiku može odlukom povjeriti Agenciji ili trgovačkom društvu Republike Hrvatske provedbu istražnih radova.",
+   "eu_celex": "31994L0022",
+   "law_provision": "Direktiva 94/22/EZ čl. 3 st. 3",
+   "law_quote": "nijedna prijava za odobrenje na temelju ovog stavka se ne može razmatrati prije objave odgovarajuće obavijesti iz ovog stavka.",
+   "searched": "",
+   "explanation": "After an unsuccessful tender the Minister may give exploration (Art. 10(1)) and, under Art. 10(5), production directly to the Agency or the state company. Art. 3(3) allows authorisation outside the notice procedure only after a notice in the Official Journal that the area is available to all; here there is no notice and a state entity is preferred (cf. Art. 2(2)). Scope: hydrocarbons only.",
+   "defence": "Art. 3(3)(b) does allow direct grants for unsuccessfully tendered areas, and Art. 10 can be applied together with the open-door notice of Art. 25(3).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E64-05",
+  "a": {
+   "id": "E64-6",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 7 (2026/114/1367)",
+   "bylaw_quote": "U slučaju iz stavka 6. ovoga članka investitor je dužan u roku određenom odlukom Ministarstva sklopiti ugovor o zajedničkom ulaganju ili drugi ugovor s Agencijom ili trgovačkim društvom Republike Hrvatske",
+   "eu_celex": "31994L0022",
+   "law_provision": "Direktiva 94/22/EZ čl. 6 st. 1",
+   "law_quote": "opravdaju isključivo potrebom osiguravanja pravilne provedbe aktivnosti na području za koje se traži odobrenje",
+   "searched": "",
+   "explanation": "Under Art. 9(6)-(7) the Minister may, on an already licensed field, put the Agency or state company in as operator, permanently, and oblige the investor to contract with it on operator role, costs and revenue sharing, e.g. merely because a project is 'of interest' to the Republic. These conditions were not fixed when applications were invited (Art. 5(2)) and go beyond the grounds in Art. 6(1)-(2).",
+   "defence": "The listed grounds include safety, continuity and planned resource management, which Art. 6(2) permits, and Art. 6(3) leaves state participation to Member States.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E64-07",
+  "a": {
+   "id": "E64-8",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 76 st. 5 (2026/114/1367)",
+   "bylaw_quote": null,
+   "eu_celex": "32009L0031",
+   "law_provision": "Direktiva 2009/31/EZ čl. 4 st. 3 (Prilog I.) i čl. 13 st. 2 (Prilog II.)",
+   "law_quote": "određuje se karakterizacijom i procjenom potencijalnog skladišnog kompleksa i okolnoga područja u skladu s kriterijem navedenim u Prilogu I.",
+   "searched": "nn_search 'karakterizacij* skladišn* kompleks*': 2018/95/1847, repealed Acts and Art. 75-78 of this Act only; Art. 194-196 read.",
+   "explanation": "The criteria of Annexes I and II are left to a future rulebook (due within 18 months, Art. 194(2)). The 2018 Act that supported the existing rulebook (2018/95/1847) is repealed (Art. 196) and Art. 195 keeps only a 1991 technical rulebook, so since entry into force no Croatian text in force contains the site-characterisation and monitoring criteria.",
+   "defence": "The 2018 rulebook may still be applied in practice until replaced, and no storage permit is likely to be decided within the 18 months.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E64-08",
+  "a": {
+   "id": "E64-9",
+   "bylaw": "2026/114/1367",
+   "title": "Zakon o istraživanju i eksploataciji energetskih georesursa",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 95 st. 1 (2026/114/1367)",
+   "bylaw_quote": "Sporovi u vezi s pristupom transportnim mrežama i podzemnim skladištima rješavaju se sukladno propisima kojima se uređuju transportne mreže i podzemna skladišta.",
+   "eu_celex": "32009L0031",
+   "law_provision": "Direktiva 2009/31/EZ čl. 22 st. 1",
+   "law_quote": "obuhvaća tijelo koje je neovisno od stranaka i koje ima pristup svim relevantnim informacijama",
+   "searched": "nn_search 'rješavan* spor* transportn* mrež* ugljikov*', 'transport* ugljikova dioksida spor*', 'cjevovod* ugljikov* dioksid* pristup*': only the repealed 2018 Act and the gas market law (gas pipelines only).",
+   "explanation": "The directive requires a dispute-settlement arrangement with a body independent of the parties and with access to information, for CO2 transport and storage access. Art. 95(1) only refers to unnamed rules on transport networks and storage; no Croatian rule found designates a body or procedure for CO2.",
+   "defence": "Disputes can go to the ordinary or commercial courts, which are independent, and the Ministry secures access under Art. 94(1).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

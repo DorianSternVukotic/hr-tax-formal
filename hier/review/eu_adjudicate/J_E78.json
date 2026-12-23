@@ -1,0 +1,124 @@
+[
+ {
+  "key": "E78-00",
+  "a": {
+   "id": "E78-1",
+   "bylaw": "2013/83/1804",
+   "title": "Pravilnik o uvjetima za uvrštavanje u program monitoringa (monitoring of food supplements, fortified food and claims)",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 5 st. 1 (2018/59/1234)",
+   "bylaw_quote": "kao i za dodatke prehrani namijenjene dojenčadi i maloj djeci subjekt u poslovanju s hranom obvezan je prije stavljanja na tržište Republike Hrvatske podnijeti Ministarstvu zahtjev za ishođenje rješenja",
+   "eu_celex": "32002L0046",
+   "law_provision": "Direktiva 2002/46/EZ čl. 11 st. 1 (and čl. 10)",
+   "law_quote": "države članice ne smiju, zbog razloga povezanih sa sastavom, proizvodnim specifikacijama, prikazom ili označivanjem, zabraniti ili ograničiti trgovinu proizvodima iz članka 1. koji su u skladu s ovom Direktivom",
+   "searched": "Implementing rulebook outside the batch inputs, reached from the law čl. 6 st. 1 and 10 st. 2 and Pravilnik o dodacima prehrani čl. 9; checked 2018/59/1234 (only later amendment found by title in data/nn_index.jsonl).",
+   "explanation": "Every food supplement intended for infants and young children needs a prior ministerial decision before it may be marketed, even if it is composed and labelled entirely as Directive 2002/46/EC requires. The Directive covers supplements for all consumers, allows at most a notification with a label specimen (čl. 10) and forbids restricting trade in compliant products (čl. 11(1)). Supplements already listed before the 2018 amendment stay on the market (čl. 6 of 2018/59/1234), so the burden falls on new and materially changed products.",
+   "defence": "EU maximum amounts of vitamins and minerals have not been set (čl. 5), so national limits for vulnerable groups are allowed subject to the Treaty (čl. 11(2)), and prior assessment for infants could be a proportionate health measure.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E78-01",
+  "a": {
+   "id": "E78-2",
+   "bylaw": "2013/83/1804",
+   "title": "Pravilnik o uvjetima za uvrštavanje u program monitoringa (monitoring of food supplements, fortified food and claims)",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 8 st. 1 (2013/83/1804)",
+   "bylaw_quote": "mogu koristiti zdravstvene tvrdnje za koje još nije dovršena procjena Europske agencije za sigurnost hrane i/ili razmatranje Europske komisije, ako prije stavljanja na tržište Republike Hrvatske [...] rješenje Ministarstva o uvrštavanju u program monitoringa",
+   "eu_celex": "32006R1924",
+   "law_provision": "Uredba (EZ) br. 1924/2006 čl. 28 st. 5",
+   "law_quote": "mogu se stavljati na hranu od datuma stupanja ove Uredbe na snagu sve do datuma donošenja popisa iz članka 13. stavka 3. pod odgovornošću subjekata u poslovanju s hranom",
+   "searched": "Read the law čl. 13 st. 1-2 and monitoring rulebook čl. 3, 7 (deleted in 2018), 8; Uredba 1924/2006 čl. 13, 26, 28.",
+   "explanation": "Croatia makes the use of pending ('on hold') health claims conditional on a prior ministerial decision, with a dossier and a fee, after a national expert opinion. For claims under čl. 13(1)(a) the Regulation says they may be used under the food business operator's responsibility, subject to compliance with the Regulation; čl. 26 allows only notification of the label. The law čl. 13 st. 1 lets the minister prescribe conditions of use, which does not clearly extend to prior authorisation.",
+   "defence": "Čl. 28(5) keeps 'existing national provisions applicable to them', and a national approval scheme for claims not yet assessed could count as such a provision. 'Existing' may however mean provisions existing when the Regulation entered into force, and Croatia's scheme of 2013 is later. For čl. 13(1)(b)-(c) claims, čl. 28(6) is different.",
+   "needs": [
+    "62019CJ0363"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E78-02",
+  "a": {
+   "id": "E78-3",
+   "bylaw": "2013/126/2740",
+   "title": "Pravilnik o dodacima prehrani",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 9 st. 2 (2013/126/2740)",
+   "bylaw_quote": "Na tržište se mogu stavljati samo dodaci prehrani koji su uvršteni u monitoring program.",
+   "eu_celex": "32002L0046",
+   "law_provision": "Direktiva 2002/46/EZ čl. 10 (with čl. 11 st. 1)",
+   "law_quote": "države članice mogu zatražiti od proizvođača ili od osobe koja stavlja proizvod na tržište na svojem državnom području da obavijesti nadležnu vlast o stavljanju na tržište slanjem uzorka naljepnice koja se koristi za proizvod",
+   "searched": "Monitoring rulebook 2013/83/1804 čl. 4 (as amended by 2018/59/1234) and 10; law čl. 6 st. 4, 10 st. 2, 12 st. 1 t. 9.",
+   "explanation": "Listing in the national monitoring programme is a condition for marketing any supplement. Under the monitoring rulebook čl. 4 it requires not only the label but also packaging design, proof of the chemical forms, a herbal-quantity statement where relevant and proof of payment of a monitoring fee, and marketing without notification is punishable (law čl. 12 st. 1 t. 9). The Directive allows notification with a label specimen, not extra documents and payment as conditions of market access.",
+   "defence": "For products with only permitted substances, listing is automatic once a notification is filed (čl. 4 as amended), so it is a notification rather than an authorisation; the Directive does not expressly forbid a cost-recovery fee or a Croatian label draft.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E78-03",
+  "a": {
+   "id": "E78-4",
+   "bylaw": "2013/126/2740",
+   "title": "Pravilnik o dodacima prehrani",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 2 i čl. 5 st. 1 (2022/78/1139)",
+   "bylaw_quote": "kako je posljednji puta izmijenjena Uredbom Komisije (EU) 2021/418",
+   "eu_celex": "32002L0046",
+   "law_provision": "Direktiva 2002/46/EZ čl. 4 st. 1 i Prilog II., as amended by Reg. 2024/248, 2024/1821, 2025/352, 2025/2224, 2025/2225",
+   "law_quote": "Samo vitamini i minerali navedeni u Prilogu I., u oblicima navedenim u Prilogu II., smiju biti korišteni za proizvodnju dodataka prehrani",
+   "searched": "Title search of data/nn_index.jsonl for later amendments of the rulebook (none after 2022/78/1139); amendment markers M9-M13 of the consolidated text 02002L0046-20251126.",
+   "explanation": "The rulebook defines the Directive statically as last amended by Regulation 2021/418 and čl. 5 st. 1 permits only the forms in that version's Annex II. Five later Commission regulations added forms (iron hydroxide adipate tartrate (nano), iron caseinate, calcidiol monohydrate, monosodium L-5-methyltetrahydrofolate, magnesium L-threonate). On its wording čl. 10 st. 2 bans supplements using them, although EU law permits them (some also subject to novel-food conditions).",
+   "defence": "The amending acts are Commission Regulations, directly applicable and prevailing over the rulebook, and the reference can be read as dynamic (čl. 11(1) of the Directive binds authorities).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E78-04",
+  "a": {
+   "id": "E78-5",
+   "bylaw": "2013/126/2740",
+   "title": "Pravilnik o dodacima prehrani",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 7 st. 1 (2013/126/2740)",
+   "bylaw_quote": null,
+   "eu_celex": "32002L0046",
+   "law_provision": "Direktiva 2002/46/EZ čl. 6 st. 3 t. (b) (also t. (a))",
+   "law_quote": "(b) udio proizvoda preporučen za dnevnu konzumaciju;",
+   "searched": "nn_search '\"preporučen* za dnevnu konzumacij*\"', 'dnevn* konzumacij* dodat*', 'dodat* prehrani* preporučen* dnevn*' (with and without --laws-only): only repealed rulebooks, the current čl. 7 and unrelated acts. Annex-free rulebook; 2022/78/1139 does not add the item.",
+   "explanation": "The list of mandatory label particulars omits the recommended daily portion (and, as a separate item, the names of the categories of nutrients or substances characterising the product). It only requires a warning not to exceed the recommended daily doses (t. 2) and the amount of substances in the quantity recommended for daily use (t. 7), neither of which expressly obliges the label to say what that portion is.",
+   "defence": "Items 2 and 7 presuppose a stated daily portion, so they can be read in conformity with the Directive; item 7 also identifies the nutrients. General food-information rules may require instructions for use.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E78-05",
+  "a": {
+   "id": "E78-6",
+   "bylaw": "2013/126/2740",
+   "title": "Pravilnik o dodacima prehrani",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 11 st. 1 (2013/126/2740)",
+   "bylaw_quote": "posumnja ili utvrdi da ugrožavaju zdravlje ljudi, iako su u skladu s odgovarajućim posebnim propisom, ministar nadležan za zdravlje može rješenjem odlučiti o privremenoj obustaviti ili ograničiti stavljanje na tržište",
+   "eu_celex": "32002L0046",
+   "law_provision": "Direktiva 2002/46/EZ čl. 12 st. 1",
+   "law_quote": "ima detaljne razloge da ustanovi da proizvod iz članka 1. ugrožava zdravlje ljudi iako je u skladu s navedenom Direktivom ili navedenim aktima",
+   "searched": "Zakon o prehrambenim i zdravstvenim tvrdnjama čl. 5 t. b (Commission only, refers to measures 'iz članka 6'); Zakon o hrani 2023/18/302 čl. 10 and safeguard provisions under Reg. 178/2002 čl. 54; original 2013/39/722 čl. 7, replaced by 2018/114/2207; nn_search for a duty to inform other Member States.",
+   "explanation": "The safeguard may be used on mere suspicion, while the Directive requires detailed grounds based on new information or reassessment. The provision also omits the duty to inform the Commission and the other Member States at once, with reasons. The law's čl. 5 t. b mentions only the Commission.",
+   "defence": "The precautionary principle (Reg. 178/2002 čl. 7) permits provisional measures under uncertainty; 'on the basis of new or reassessed data' limits the suspicion; the notification duty binds the state directly and can be met in practice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

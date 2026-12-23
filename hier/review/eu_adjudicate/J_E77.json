@@ -1,0 +1,22 @@
+[
+ {
+  "key": "E77-00",
+  "a": {
+   "id": "E77-1",
+   "bylaw": "2008/85/2728",
+   "title": "Zakon o suzbijanju diskriminacije",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 21 st. 1 (2008/85/2728)",
+   "bylaw_quote": null,
+   "eu_celex": "32000L0078",
+   "law_provision": "Direktiva 2000/78/EZ čl. 9 st. 2 (also 2000/43/EZ art 7(2), 2004/113/EZ art 8(3), 2006/54/EZ art 17(2))",
+   "law_quote": "mogu uključiti u bilo koji sudski i/ili upravni postupak predviđen radi provedbe obveza iz ove Direktive, bilo u ime tužitelja ili kao podrška tužitelju, uz njegov pristanak.",
+   "searched": "nn_search --laws-only: 'udrug* umješač* diskriminacij*' (only ZSD čl. 21), 'udrug* upravn* spor* diskriminacij*' (no relevant hit). Read ZUS 2024/36/564 čl. 20 (interested person needs own right or legal interest) and čl. 26 (closed list of representatives; only a civil servant's trade union), ZPP čl. 89a, 206 (intervener needs legal interest), 434a (trade union / employers' association as proxy in labour disputes), ZUP 2009 čl. 36 (any capable person may be proxy, so administrative procedure before the authority is covered).",
+   "explanation": "ZSD čl. 21 lets an association join as intervener only in the special action under čl. 17(1), although čl. 16(1) also lets discrimination be raised in whatever procedure decides the right as the main question. In an administrative dispute an association without its own legal interest can neither join as an interested person nor act as the claimant's representative (ZUS čl. 20 and 26), apart from a civil servant's trade union. The directives require that associations with a legitimate interest may engage, on behalf or in support of the complainant, in any judicial and/or administrative procedure provided for enforcement. The gap is limited to administrative disputes and to civil proceedings other than the čl. 17 action in which no other rule gives the association standing.",
+   "defence": "The complainant can always bring the čl. 17 action (also joined with other claims, čl. 17(3)), where the association may intervene, and associations have a collective action under čl. 24. The directives leave the criteria to national law, unions represent workers in labour disputes, and ZPP čl. 206 might be read in conformity so that a statutory aim counts as legal interest.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

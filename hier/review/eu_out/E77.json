@@ -1,0 +1,53 @@
+[
+ {
+  "id": "E77-1",
+  "bylaw": "2008/85/2728",
+  "title": "Zakon o suzbijanju diskriminacije",
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 21 st. 1 (2008/85/2728)",
+  "bylaw_quote": null,
+  "eu_celex": "32000L0078",
+  "law_provision": "Direktiva 2000/78/EZ čl. 9 st. 2 (also 2000/43/EZ art 7(2), 2004/113/EZ art 8(3), 2006/54/EZ art 17(2))",
+  "law_quote": "mogu uključiti u bilo koji sudski i/ili upravni postupak predviđen radi provedbe obveza iz ove Direktive, bilo u ime tužitelja ili kao podrška tužitelju, uz njegov pristanak.",
+  "searched": "nn_search --laws-only: 'udrug* umješač* diskriminacij*' (only ZSD čl. 21), 'udrug* upravn* spor* diskriminacij*' (no relevant hit). Read ZUS 2024/36/564 čl. 20 (interested person needs own right or legal interest) and čl. 26 (closed list of representatives; only a civil servant's trade union), ZPP čl. 89a, 206 (intervener needs legal interest), 434a (trade union / employers' association as proxy in labour disputes), ZUP 2009 čl. 36 (any capable person may be proxy, so administrative procedure before the authority is covered).",
+  "explanation": "ZSD čl. 21 lets an association join as intervener only in the special action under čl. 17(1), although čl. 16(1) also lets discrimination be raised in whatever procedure decides the right as the main question. In an administrative dispute an association without its own legal interest can neither join as an interested person nor act as the claimant's representative (ZUS čl. 20 and 26), apart from a civil servant's trade union. The directives require that associations with a legitimate interest may engage, on behalf or in support of the complainant, in any judicial and/or administrative procedure provided for enforcement. The gap is limited to administrative disputes and to civil proceedings other than the čl. 17 action in which no other rule gives the association standing.",
+  "defence": "The complainant can always bring the čl. 17 action (also joined with other claims, čl. 17(3)), where the association may intervene, and associations have a collective action under čl. 24. The directives leave the criteria to national law, unions represent workers in labour disputes, and ZPP čl. 206 might be read in conformity so that a statutory aim counts as legal interest.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "medium"
+ },
+ {
+  "id": "E77-2",
+  "bylaw": "2008/85/2728",
+  "title": "Zakon o suzbijanju diskriminacije",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 3 st. 1 (2008/85/2728)",
+  "bylaw_quote": "Uznemiravanje je svako neželjeno ponašanje uzrokovano nekim od osnova iz članka 1. stavka 1. ovoga Zakona koje ima za cilj ili stvarno predstavlja povredu dostojanstva osobe, a koje uzrokuje strah, neprijateljsko, ponižavajuće ili uvredljivo okruženje.",
+  "eu_celex": "32000L0078",
+  "law_provision": "Direktiva 2000/78/EZ čl. 2 st. 3 (same structure in 2000/43/EZ art 2(3))",
+  "law_quote": "sa svrhom ili učinkom povrede dostojanstva osobe i stvaranja zastrašujuće, neprijateljske, degradirajuće, ponižavajuće ili uvredljive sredine.",
+  "searched": "ZR čl. 134 gives no definition of its own; ZRS 2008/82/2663 čl. 8 covers sex only; 2012/112/2430 changed čl. 3 st. 2 (sexual harassment) but not st. 1.",
+  "explanation": "In the directives 'purpose or effect' governs both the violation of dignity and the creation of the hostile environment. ZSD applies 'aim or actual' only to the violation of dignity and then requires that the conduct actually causes such an environment, so conduct intended to create it that has not yet done so is literally outside. ZSD also says 'caused by' a protected ground where the directives say 'related to' it. The 2012 amendment made the environment element non-cumulative for sexual harassment only.",
+  "defence": "Both directives allow the concept of harassment to be defined under national law and practice, and čl. 3 st. 1 can be read so that 'aim or effect' covers the whole definition; conduct with that aim is in practice capable of creating the environment.",
+  "needs": [],
+  "confidence": "pitanje",
+  "severity": "low"
+ },
+ {
+  "id": "E77-3",
+  "bylaw": "2008/85/2728",
+  "title": "Zakon o suzbijanju diskriminacije",
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 3 i čl. 7 (2008/85/2728)",
+  "bylaw_quote": null,
+  "eu_celex": "32006L0054",
+  "law_provision": "Direktiva 2006/54/EZ čl. 2 st. 2 toč. (a); Direktiva 2004/113/EZ čl. 4 st. 3",
+  "law_quote": "uznemiravanje i spolno uznemiravanje kao i svaki nepovoljniji tretman koji osoba ima zbog odbijanja ili trpljenja takvog ponašanja;",
+  "searched": "nn_search --laws-only: 'odbij* uznemirav*', 'trpljenj* uznemirav*' (no relevant hit). ZSD čl. 7 protects reporting, witnessing, refusing an order to discriminate and taking part in proceedings. ZRS čl. 2, 6-8 (read in our consolidated text) have no such rule. ZR čl. 134 st. 12 covers only a worker's opposition to harassment.",
+  "explanation": "Neither ZSD nor ZRS states that less favourable treatment because a person rejected or submitted to harassment or sexual harassment is itself discrimination. ZR čl. 134 st. 12 protects only workers who oppose the conduct; it does not cover submission, job applicants, or customers of goods and services.",
+  "defence": "Such treatment is conduct conditioned by sex and can be caught as direct discrimination under ZSD čl. 2 st. 1 and ZRS čl. 7, read in conformity with the directives.",
+  "needs": [],
+  "confidence": "pitanje",
+  "severity": "low"
+ }
+]
