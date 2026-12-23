@@ -1,10 +1,10 @@
 id: plan-eu2
 title: Recenzija zakona koji prenose direktive EU-a (E09 i dalje)
-status: open
-owner: 
-claimed: 
-heartbeat: 
-expires: 
+status: claimed
+owner: dorian/claude-code
+claimed: 2026-12-23T00:29Z
+heartbeat: 2026-12-23T00:29Z
+expires: 2026-12-25T00:29Z
 depends: 
 tokens: 
 ---
@@ -12,3 +12,4 @@ tokens:
 
 ## Log
 - 2026-12-23T00:29Z dorian/claude-code: created
+- 2026-12-23T00:29Z dorian/claude-code: claimed
