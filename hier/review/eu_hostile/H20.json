@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E69-12",
+  "bylaw": "2022/76/1116",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 53 st. 3 (2022/76/1116); čl. 54 (2022/76/1116)",
+  "bylaw_quote": "Operatori iz stavka 1. ovoga članka obvezni su zadržati podatke iz stavka 1. ovoga članka u razdoblju od dvanaest mjeseci od dana obavljene komunikacije",
+  "eu_celex": "32002L0058",
+  "law_provision": "Direktiva 2002/58/EZ čl. 15 st. 1 (i čl. 5, 6 i 9)",
+  "law_quote": "kada takvo ograničenje predstavlja nužnu, prikladnu i razmjernu mjeru unutar demokratskog društva",
+  "one_line": "Croatian law makes every telecoms operator keep for twelve months data on who contacted whom, when, from where and with what equipment, for all users and for criminal offences in general; EU court rulings forbid such blanket retention of traffic and location data, though the content is not kept and targeted retention, quick freezing and general retention of IP source addresses and subscriber identity remain allowed.",
+  "severity": "high"
+ },
+ {
+  "key": "E94-00",
+  "bylaw": "2008/152/4149",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 327.a st. 3 (2013/145/3090)",
+  "bylaw_quote": "pravomoćno oslobođen optužbe, ili je postupak obustavljen ili je optužba odbijena, te podaci prikupljeni molekularno-genetskom analizom uzoraka uzetih od osoba iz članka 327. stavka 2. točke 3. ovog Zakona čuvaju se deset godina od završetka postupka.",
+  "eu_celex": "32016L0680",
+  "law_provision": "Direktiva (EU) 2016/680 čl. 4 st. 1 toč. (e); with čl. 5 and čl. 10",
+  "law_quote": "čuvani u obliku koji omogućuje identifikaciju ispitanikâ samo onoliko dugo koliko je potrebno u svrhe radi kojih se osobni podaci obrađuju;",
+  "one_line": "Croatian law keeps the DNA profile of a person who was acquitted, or whose case was dropped, for a flat ten years whatever the offence and without a review in between, then deletes it; EU court rulings on genetic data give a serious argument that such a uniform period is not allowed, although no ruling read has judged a ten-year limit.",
+  "severity": "medium"
+ },
+ {
+  "key": "E103-02",
+  "bylaw": "2022/152/2372",
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 54 st. 1 podst. 1 (2022/152/2372)",
+  "bylaw_quote": "da je hrvatski državljanin s prebivalištem ili stranac sa stalnim boravkom odnosno dugotrajnim boravištem u Republici Hrvatskoj u neprekidnom trajanju od najmanje 12 mjeseci",
+  "eu_celex": "32011R0492",
+  "law_provision": "Uredba (EU) br. 492/2011 čl. 7 st. 2",
+  "law_quote": "Takav radnik uživa jednake socijalne i porezne povlastice kao domaći radnici.",
+  "one_line": "A worker or self-employed person from another EU country who has a child in Croatia before completing 12 months of residence is refused the one-off newborn grant by the wording of the 2022 act, although the EU Court rejected the same condition for a Luxembourg birth allowance; the EU regulation applies directly, so a worker can rely on it against a refusal.",
+  "severity": "high"
+ },
+ {
+  "key": "E103-04",
+  "bylaw": "2022/152/2372",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 21 st. 1 (2022/152/2372; 2025/34/384 čl. 5 only added an outer limit), with čl. 7 st. 1 t. 6 and 11",
+  "bylaw_quote": "ima pravo na rodiljni dopust odnosno ima pravo nastaviti koristiti pravo na rodiljni odnosno roditeljski dopust još tri mjeseca računajući od idućeg dana od dana rođenja mrtvog djeteta odnosno od dana smrti djeteta",
+  "eu_celex": "31992L0085",
+  "law_provision": "Direktiva 92/85/EEZ čl. 8 st. 1, with čl. 2 toč. (a) and (b)",
+  "law_quote": "pravo na neprekidan rodiljni dopust od najmanje 14 tjedana raspoređenih prije i/ili nakon poroda",
+  "one_line": "An employed woman whose child is stillborn before her maternity leave has started gets three months (90 days) of fully paid leave, eight days less than the EU minimum of 14 weeks; the EU Court has not yet ruled on a stillbirth, but its reasons for the minimum apply to her.",
+  "severity": "high"
+ },
+ {
+  "key": "E109-03",
+  "bylaw": "2020/16/328",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 138 st. 3, u vezi s čl. 1 st. 2, čl. 77, 87 st. 2 i 93 (2020/16/328)",
+  "bylaw_quote": "Zaštitu prava iz stavka 1. ovoga članka ne može zahtijevati nositelj uporabnog modela.",
+  "eu_celex": "32004L0048",
+  "law_provision": "Direktiva 2004/48/EZ čl. 4 t. (a), u vezi s čl. 1 i čl. 2 st. 1",
+  "law_quote": "nositelje prava intelektualnog vlasništva, u skladu s odredbama mjerodavnog prava;",
+  "one_line": "Since 2020 the holder of a Croatian utility model (a cheaper, unexamined form of invention protection lasting up to ten years) cannot go to court against copying; the way out is a paid full examination that turns it into a patent, which can be requested only in the first seven years.",
+  "severity": "high"
+ },
+ {
+  "key": "E179-00",
+  "bylaw": "2013/15/241",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 16 st. 2 (2013/15/241)",
+  "bylaw_quote": "niti se motorno vozilo smije otuđiti, iznajmiti ili posuditi, te ga ne smije koristiti druga osoba osim one koja ga je unijela",
+  "eu_celex": "31983L0182",
+  "law_provision": "Direktiva 83/182/EEZ čl. 3 toč. (b)",
+  "law_quote": "se navedeno prijevozno sredstvo ne otuđi ili iznajmi u državi članici u koju je privremeno uvezeno ili se posudi osobi koja ima boravište u toj državi članici",
+  "one_line": "A person living in another EU country who temporarily brings a private car to Croatia may not let anyone else drive it, not even a spouse or friend who also lives abroad, although EU law only forbids lending it to people who live in Croatia; the person who brought it may still drive it tax-free for up to six months in any twelve.",
+  "severity": "high"
+ },
+ {
+  "key": "E184-00",
+  "bylaw": "2018/46/859",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 18 st. 1 (2023/47/809 čl. 16); isto čl. 1 st. 2, čl. 5 st. 2, čl. 12 st. 1 podst. 2, čl. 19 i čl. 26 st. 2",
+  "bylaw_quote": "ako su ti podaci potrebni za određeni slučaj sprječavanja, otkrivanja, provođenja istraživanja i vođenja kaznenog postupka ili izvršavanja kaznenih sankcija za kaznena djela iz članka 5. stavka 2. ovog Zakona",
+  "eu_celex": "32016L0681",
+  "law_provision": "Direktiva (EU) 2016/681 čl. 1 st. 2; isto čl. 6 st. 2 toč. (b), čl. 7 st. 4 i čl. 9 st. 2",
+  "law_quote": "Podaci iz PNR-a prikupljeni u skladu s ovom Direktivom mogu se obrađivati samo u svrhu sprečavanja, otkrivanja, istrage i kaznenog progona kaznenih djela terorizma i teških kaznenih djela",
+  "one_line": "Since 11 May 2023 Croatian law lets the police passenger-data unit search and hand over air passengers' booking data also to enforce criminal sentences for terrorism and other listed serious crimes, although the EU directive allows such data to be used only to prevent, detect, investigate and prosecute those crimes.",
+  "severity": "high"
+ },
+ {
+  "key": "E184-01",
+  "bylaw": "2018/46/859",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 28 st. 3 (2023/47/809 čl. 24)",
+  "bylaw_quote": "Pravo pristupa iz stavka 1. ovog članka ne odnosi se na podatke koji su depersonalizirani sukladno članku 25. ovog Zakona.",
+  "eu_celex": "32016L0681",
+  "law_provision": "Direktiva (EU) 2016/681 čl. 13 st. 1 (preko čl. 59 st. 2 Direktive (EU) 2016/680 i njezini čl. 14 i 15)",
+  "law_quote": "u pogledu obrade svih osobnih podataka na temelju ove Direktive svaki putnik ima jednako pravo na zaštitu svojih osobnih podataka, pravâ pristupa, ispravljanja, brisanja i ograničavanja",
+  "one_line": "Croatian law gives air passengers no right of access to their booking data held by the police once the data have been masked, that is from six months after transfer until deletion after five years, although the EU directive gives the right of access for all such processing; access in the first six months and a complaint to the data protection authority remain.",
+  "severity": "high"
+ },
+ {
+  "key": "E184-08",
+  "bylaw": "2018/68/1391",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 50 st. 1 (2018/68/1391)",
+  "bylaw_quote": "Ispitanik ili osoba koje ga je ovlaštena zastupati može u roku od 30 dana od dana saznanja za moguću povredu nadzornom tijelu podnijeti prigovor ako smatra da mu je povrijeđeno neko pravo utvrđeno ovim Zakonom.",
+  "eu_celex": "32016L0680",
+  "law_provision": "Direktiva (EU) 2016/680 čl. 52 st. 1; čl. 46 st. 1 toč. (f), st. 2 i 4",
+  "law_quote": "države članice osiguravaju da svaki ispitanik ima pravo podnijeti pritužbu jednom nadzornom tijelu, ako ispitanik smatra da obrada osobnih podataka koji se odnose na njega krši odredbe donesene na temelju ove Direktive",
+  "one_line": "A person who believes the police or another criminal-justice body has misused their data has only 30 days from learning of it to complain to the Croatian data protection authority, although the EU directive gives the right to complain without a time limit; a damages claim and the authority's own checks remain.",
+  "severity": "high"
+ },
+ {
+  "key": "E187-08",
+  "bylaw": "2023/133/1817",
+  "category": "eu_missing",
+  "bylaw_provision": "Kazneni zakon čl. 14 st. 1 (2011/125/2498), applied through čl. 6 KZ to the offences in čl. 21 ZMO (2023/133/1817 as replaced by 2025/151/2251); exceptions in čl. 14 st. 5 (2025/136/2018) and čl. 16",
+  "bylaw_quote": "ako je to kazneno djelo kažnjivo i prema zakonu države u kojoj je počinjeno.",
+  "eu_celex": "32024L1226",
+  "law_provision": "Direktiva (EU) 2024/1226 čl. 12 st. 1 t. (c), with čl. 20 st. 1",
+  "law_quote": "počinitelj je njezin državljanin.",
+  "one_line": "Croatia can prosecute its citizens for breaking EU sanctions entirely abroad only if the act is also a crime in that country, although since 20 May 2025 the Directive requires jurisdiction over nationals without that condition; acts committed even partly in Croatia or on Croatian ships and aircraft are covered.",
+  "severity": "medium"
+ }
+]
