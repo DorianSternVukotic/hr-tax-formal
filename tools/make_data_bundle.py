@@ -7,15 +7,19 @@ nn-cache.zip  data/raw/ (akti i metapodaci Narodnih novina kako su preuzeti, ukl
               ELI-ju, izrađuje ingest/kazalo.py), data/eurlex/
 corpora.zip   tekstovi i katalozi izrađeni iz predmemorije: sweep/corpus/, hier/bylaw_corpus/, corpus/, hier/out/*.json
 
-Namjerno izostavljeno: data/zakonhr/ i druge tuđe kopije, zapisi preuzimanja, sigurnosne kopije. Putanje u zipovima
+Namjerno izostavljeno: data/zakonhr/ i druge tuđe kopije, zapisi preuzimanja, sigurnosne kopije te slike ugrađene u
+tekstove EU-a (data/eurlex/text/; bez njih je paket višestruko manji, a skripte čitaju samo tekst). Putanje u zipovima
 polaze od korijena repozitorija, pa ih tools/get_data.py raspakira na mjesto. Zatim objavite s
     gh release create TAG OUT_DIR/nn-cache.zip OUT_DIR/corpora.zip --title ... --notes ...
 i spremite tools/data_manifest.json u git.
 """
+import gzip
 import hashlib
 import json
+import re
 import sys
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -35,6 +39,16 @@ def files_for(spec):
         it = base.rglob(pattern) if pattern == "*" else base.glob(pattern)
         out += [p for p in it if p.is_file() and p.name not in SKIP_NAMES and p.suffix not in SKIP_SUFFIXES]
     return sorted(set(out))
+
+
+INLINE_IMAGE = re.compile(rb"data:image/[a-z.+-]+;base64,[A-Za-z0-9+/=\s]+")
+
+
+def content(p):
+    b = p.read_bytes()
+    if p.parent.name == "text" and p.name.endswith(".html.gz"):
+        b = gzip.compress(INLINE_IMAGE.sub(b"", gzip.decompress(b)), mtime=0)
+    return b
 
 
 def sha256(path):
@@ -57,11 +71,12 @@ def main():
         fs = files_for(spec)
         z = out / name
         raw = 0
-        with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
-            for i, p in enumerate(fs, 1):
-                rel = p.relative_to(ROOT).as_posix()
-                zf.write(p, rel)
-                raw += p.stat().st_size
+        with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as zf, ThreadPoolExecutor(8) as pool:
+            for i in range(0, len(fs), 200):                      # many small files: read 8 at a time, write in order
+                for p, b in zip(fs[i:i + 200], pool.map(content, fs[i:i + 200])):
+                    info = zipfile.ZipInfo.from_file(p, p.relative_to(ROOT).as_posix())
+                    zf.writestr(info, b, zipfile.ZIP_DEFLATED, 6)
+                    raw += len(b)
                 if i % 5000 == 0:
                     print(name, i, "/", len(fs), flush=True)
         manifest["bundles"][name] = {"sha256": sha256(z), "bytes": z.stat().st_size, "files": len(fs),

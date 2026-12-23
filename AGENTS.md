@@ -42,7 +42,7 @@ engleskom, da se slažu s dosadašnjima. Nazivi datoteka, naredbe, ključevi JSO
 
 1. Prihvatite pozivnicu na GitHubu (pravo pisanja), klonirajte i radite u korijenskoj mapi repozitorija.
 2. `git config user.email <vaša GitHub noreply adresa>` i `git config task.owner "<vi>/<agent>"`.
-3. `python -I -X utf8 tools/get_data.py` (preuzima 0,75 GB, na disku 6,4 GB).
+3. `python -I -X utf8 tools/get_data.py` (preuzima 0,87 GB, na disku 6,6 GB).
 4. `python -I -X utf8 tools/task.py list`, izaberite zadatak, preuzmite ga (`claim`) pa pročitajte upute koje traži.
 
 Repozitorij se do 22. prosinca 2026. zvao `hr-tax-formal`. Stare adrese GitHub preusmjerava, a postojeći klon možete

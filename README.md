@@ -125,7 +125,7 @@ objavljenim tekstovima, a ishod se bilježi ovdje. Dosadašnji ispravci:
 
 ## Podaci
 
-Tekstovi zakona i podzakonskih propisa preuzimaju se zasebno (0,75 GB, raspakirano 6,4 GB): u korijenskoj mapi
+Tekstovi zakona i podzakonskih propisa preuzimaju se zasebno (0,87 GB, raspakirano 6,6 GB): u korijenskoj mapi
 repozitorija pokrenite `python -I -X utf8 tools/get_data.py`. Skripta preuzima predmemoriju Narodnih novina i iz nje
 izrađene pročišćene tekstove, provjerava ih i raspakira na njihova mjesta. Izvor: Narodne novine
 (narodne-novine.nn.hr), službeni tekstovi; podaci EUR-Lexa (© Europska unija).

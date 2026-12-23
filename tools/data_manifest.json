@@ -1,14 +1,14 @@
 {
- "tag": "data-2026-12-16",
+ "tag": "data-2026-12-23",
  "repo": "DorianSternVukotic/pregled-hrvatskog-zakonodavstva",
- "created_utc": "2026-12-16T22:14Z",
+ "created_utc": "2026-12-23T13:44Z",
  "source": "Narodne novine (narodne-novine.nn.hr), official texts; EUR-Lex SPARQL results (c) European Union",
  "bundles": {
   "nn-cache.zip": {
-   "sha256": "3648448c6f68ff83413a402e8d19bad10be9540f1162a264e48483045bd0d190",
-   "bytes": 645082531,
-   "files": 47698,
-   "unpacked_bytes": 5895506418,
+   "sha256": "b9e9eadab185256110597e8a29e6e2ce62422d71dc67ed8eae9cac893dba38b5",
+   "bytes": 751571292,
+   "files": 51845,
+   "unpacked_bytes": 6029559696,
    "folders": [
     "data/raw",
     "data",
@@ -17,10 +17,10 @@
    ]
   },
   "corpora.zip": {
-   "sha256": "e1f13cd71fa7f4156d0c43141face66ebd9ca89d0489e1100b46e7d9a44d0e55",
-   "bytes": 114838905,
-   "files": 15629,
-   "unpacked_bytes": 530281176,
+   "sha256": "c9f37b176af00d0c2c4cd555dafbe27d46b4be5c082f3fc8be2113867793dc0a",
+   "bytes": 115781941,
+   "files": 15631,
+   "unpacked_bytes": 536729828,
    "folders": [
     "sweep/corpus",
     "hier/bylaw_corpus",

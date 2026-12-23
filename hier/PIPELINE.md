@@ -212,7 +212,7 @@ flowchart LR
         G3["hier/out/report/, STATUS.md"]:::git
     end
     subgraph R["izdanje na GitHubu (tools/get_data.py, provjera SHA-256)"]
-        Z1["nn-cache.zip, zajedno ~0,75 GB<br/>data/raw, nn_index.jsonl, data/eurlex"]:::cache
+        Z1["nn-cache.zip, zajedno ~0,87 GB<br/>data/raw, nn_index.jsonl, data/eurlex"]:::cache
         Z2["corpora.zip<br/>sweep/corpus, hier/bylaw_corpus,<br/>corpus/, hier/out/*.json"]:::built
     end
     subgraph L["samo lokalno, nikad u gitu"]

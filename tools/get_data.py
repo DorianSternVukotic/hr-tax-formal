@@ -1,7 +1,7 @@
 """Preuzima i raspakira podatkovne pakete iz tools/data_manifest.json (predmemoriju NN-a i korpuse izrađene iz nje), da
 se obrada može pokrenuti. Samo standardna biblioteka.
 
-    python -I -X utf8 tools/get_data.py                 oba paketa (preuzima 0,75 GB, raspakirano 6,4 GB)
+    python -I -X utf8 tools/get_data.py                 oba paketa (preuzima 0,87 GB, raspakirano 6,6 GB)
     python -I -X utf8 tools/get_data.py nn-cache.zip    samo predmemorija Narodnih novina
     python -I -X utf8 tools/get_data.py --force ...     prepisuje datoteke koje već postoje
 
