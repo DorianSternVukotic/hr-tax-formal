@@ -1,0 +1,395 @@
+[
+ {
+  "key": "E156-12",
+  "batch": "E156",
+  "a": {
+   "id": "E156-13",
+   "bylaw": "2009/65/1454",
+   "title": "Zakon o biogorivima za prijevoz",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 4 st. 2 i 3 (2021/52/1055)",
+   "bylaw_quote": "2. životinjske masti iz kategorija 1. i 2. u skladu s Uredbom (EZ) br. 1069/2009.",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 Prilog IX. (kako je dopunjen Delegiranom direktivom (EU) 2024/1405)",
+   "law_quote": "(s) sirovi metanol iz proizvodnje sulfatne celuloze povezane s proizvodnjom drvne celuloze;",
+   "searched": "nn_search 'cijanobakterije', 'patočna ulja', 'degradiranom zemljištu biogoriv*', 'međukulture biogoriv*': no hit anywhere. Text of 32024L1405 is not cached, so its transposition deadline is not checked.",
+   "explanation": "Annex IX now also lists fusel oils, raw methanol from kraft pulping, intermediate crops, crops from severely degraded land and cyanobacteria (part A) and damaged crops, municipal waste water and others (part B). The law's closed lists omit them all, so suppliers cannot double-count fuels from these feedstocks.",
+   "defence": "The deadline or the form of transposition may still be open (not checked), and the Commission database may treat the fuels as eligible.",
+   "needs": [
+    "32024L1405"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E156-12",
+   "bylaw": "2009/65/1454",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 4 st. 2 i 3 (2021/52/1055)",
+   "bylaw_quote": "2. životinjske masti iz kategorija 1. i 2. u skladu s Uredbom (EZ) br. 1069/2009.",
+   "eu_celex": "32018L2001",
+   "eu_version": "02018L2001-20240716; 32024L1405",
+   "law_provision": "Direktiva (EU) 2018/2001 Prilog IX. dio A toč. (r)-(v) i dio B toč. (c)-(f) (kako je dopunjen Delegiranom direktivom (EU) 2024/1405), u vezi s čl. 27 st. 2 toč. (c)",
+   "law_quote": "(s) sirovi metanol iz proizvodnje sulfatne celuloze povezane s proizvodnjom drvne celuloze;",
+   "strongest_defence": "The transposition deadline of Delegated Directive 2024/1405 may not have passed. Its text is now in the cache, but the official Croatian version leaves the date out: art. 2(1) reads 'najkasnije do.' and stops there. Some of the new feedstocks may also fall under general items of the Croatian list (biomass from industrial waste, other non-food cellulosic material). The first point cannot be settled from the cache.",
+   "reason": "On substance the finding is right: the lists in art. 4(2) and (3) of the law are closed, do not contain the feedstocks added in 2024 (for example cyanobacteria, damaged crops, crops from severely degraded land), and art. 27(2)(c) now requires double counting for all of Annex IX; full-text searches found these feedstocks in no Croatian act. But a conflict exists only once the deadline has passed. The directive was adopted on 14 March 2024 and published on 17 May 2024, so a deadline later than today would be unusual, yet the date itself was not read anywhere. Another language version or a corrigendum decides the row.",
+   "one_line": "The Croatian biofuels law does not list the raw materials the EU added in 2024 to those that count double (such as damaged crops and crops from badly degraded land), but the official Croatian text of the EU act omits the deadline, so it is not established that Croatia is late.",
+   "needs": [
+    "32024L1405 (English version; the Croatian text of art. 2(1) lacks the date)"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32024L1405"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E163-01",
+  "batch": "E163",
+  "a": {
+   "id": "E163-2",
+   "bylaw": "2017/117/2703",
+   "title": "Payment period may start from receipt of the invoice",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 st. 3, 4, 6 i 7 (2024/27/405; st. 6 i 7 i 2021/52/1052)",
+   "bylaw_quote": "odnosno računa ili od dana zaprimanja računa",
+   "eu_celex": "32019L0633",
+   "law_provision": "Direktiva (EU) 2019/633 čl. 3 st. 1 t. (a)",
+   "law_quote": "više od 30 dana nakon datuma isporuke ili više od 30 dana nakon datuma na koji je utvrđen iznos koji treba platiti, ovisno o tome koji od ta dva datuma nastupa kasnije",
+   "searched": "čl. 5 st. 8 and čl. 11 st. 1 t. 1 of the law read; st. 8 removes the problem only where the buyer itself sets the amount. Wording rebuilt from 2021/52/1052 čl. 5 and 2024/27/405 čl. 3.",
+   "explanation": "The Directive counts 30 or 60 days from delivery (or the end of the delivery period) or from the date the amount payable is set, whichever is later. Croatian law also lists the date on which the buyer receives the invoice and takes the latest of all the listed dates. Where the supplier sets the amount on an invoice that reaches the buyer later, the lawful payment period and the point at which late payment becomes punishable (čl. 11 st. 1 t. 1) move later than the Directive allows.",
+   "defence": "The words \"na kojem je utvrđen iznos\" may be read as meaning that the amount counts as set only once the buyer has the invoice; with electronic invoicing the two dates usually coincide.",
+   "confidence": "argument",
+   "severity": "medium",
+   "needs": []
+  },
+  "first": {
+   "key": "E163-01",
+   "bylaw": "2017/117/2703",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 st. 3 i 4 (2024/27/405) te st. 6 i 7 (2021/52/1052, 2024/27/405)",
+   "bylaw_quote": "odnosno računa ili od dana zaprimanja računa",
+   "eu_celex": "32019L0633",
+   "eu_version": "32019L0633",
+   "law_provision": "Direktiva (EU) 2019/633 čl. 3 st. 1 t. (a) podt. i. i ii.",
+   "law_quote": "više od 30 dana nakon datuma isporuke ili više od 30 dana nakon datuma na koji je utvrđen iznos koji treba platiti, ovisno o tome koji od ta dva datuma nastupa kasnije",
+   "strongest_defence": "The Directive does not define the date on which the amount payable is set. The Croatian text counts only from an invoice \"na kojem je utvrđen iznos koji treba platiti\", so it can be read as naming the moment when the amount becomes set towards the buyer: receipt of the supplier's own invoice. Where the buyer sets the amount, čl. 5 st. 8 starts the period at delivery or at the end of the delivery period, exactly as the Directive does. This defence is plausible but not conclusive, because the Croatian text lists the invoice date and the date of its receipt separately and takes the latest.",
+   "reason": "The Directive has two possible starting dates; Croatian law has delivery (or the end of the delivery period), the date of the invoice or purchase slip, and the date the invoice is received, and the latest one counts. The two texts agree only if the amount is \"set\" when the invoice reaches the buyer; if it is set by the contract and the delivery, or on the date of the invoice, Croatian law allows later payment than the Directive. Neither the articles nor recitals 17 and 18 say which reading is right, and no ruling on the point is in the cache. The supplier controls when the invoice is issued, so the possible extension is usually the time between issue and receipt.",
+   "one_line": "Croatian law lets a food buyer count the 30- or 60-day payment period from the day it receives the supplier's invoice; whether that is later than EU law allows depends on when the amount payable counts as set, which the Directive does not define.",
+   "needs": [
+    "32011L0007"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32011L0007"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E167-00",
+  "batch": "E167",
+  "a": {
+   "id": "E167-1",
+   "bylaw": "2009/75/1784",
+   "title": "Use of material moved from other Member States requires a case-by-case provenance approval",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 18 st. 4 (2013/56/1150)",
+   "bylaw_quote": "U slučaju premještanja šumskog reprodukcijskog materijala iz stavka 2. ovoga članka, Službeno tijelo odobrava provenijenciju u kojoj se taj materijal smije koristiti.",
+   "eu_celex": "31999L0105",
+   "law_provision": "Direktiva 1999/105/EZ čl. 17 st. 1",
+   "law_quote": "Države članice osiguravaju da za reprodukcijski materijal koji se stavlja na tržište u skladu s odredbama ove Direktive ne vrijede nikakva ograničenja",
+   "searched": "Read čl. 17 st. 2-4 (ban only with Commission authorisation, or for known-origin material where art. 8 is used), art. 7 and recitals 10, 17, 28; čl. 18 st. 1-6 and čl. 64(1)(2) of the law.",
+   "explanation": "For economically significant and rare species in the categories known origin and selected, material moved from another Member State may be used in forestry only if the Official body finds that the ecology of its provenance matches that of the place of use (čl. 18(2)-(4)), and use against čl. 18(1) is an offence (čl. 64(1)(2), 35,000-100,000 kn). The Directive forbids restrictions on compliant material other than those it contains; a Member State may stop such material reaching end users for planting only with Commission authorisation (art. 17(2)), and without it only for known-origin material (art. 17(4)). Selected material from other Member States is therefore subject to a national prior check that the Directive does not provide.",
+   "defence": "Čl. 18 regulates use in forest management, not marketing; domestic material is also bound by provenance rules (čl. 18(1)); forest policy and environmental protection (art. 36 TFEU, recitals 3 and 12) may justify matching provenance to site.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E167-00",
+   "bylaw": "2009/75/1784",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "high",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 18 st. 4 (2013/56/1150, čl. 9); čl. 18 st. 2-3 (2009/75/1784)",
+   "bylaw_quote": "U slučaju premještanja šumskog reprodukcijskog materijala iz stavka 2. ovoga članka, Službeno tijelo odobrava provenijenciju u kojoj se taj materijal smije koristiti.",
+   "eu_celex": "31999L0105",
+   "eu_version": "31999L0105",
+   "law_provision": "Direktiva 1999/105/EZ čl. 17 st. 1 (with čl. 1 and čl. 17 st. 2 and 4)",
+   "law_quote": "Države članice osiguravaju da za reprodukcijski materijal koji se stavlja na tržište u skladu s odredbama ove Direktive ne vrijede nikakva ograničenja",
+   "strongest_defence": "Čl. 18 regulates where material may be planted, not whether it may be sold; the Directive covers only production for marketing and marketing (art. 1), and marketing means offer, sale or delivery (art. 2(i)). Domestic material is also tied to its provenance zone (čl. 18 st. 1; Pravilnik 2011/147/2987 as amended by 2014/115/2186 and 2015/114/2183), and recital 12 favours locally adapted origins. This defence is serious but not decisive: the check is triggered by the supplier's request (čl. 18 st. 3), and art. 17(2) with Regulation 1602/2002 art. 2 sends exactly this objection (unsuitable provenance of 'source-identified' or 'selected' material) to the Commission.",
+   "reason": "The texts alone do not settle it. If 'no restrictions' in art. 17(1) also covers national rules on use after sale, a prior approval of the planting zone for every lot of 'selected' material from another Member State bypasses art. 17(2); if it does not, the rule must be tested under arts. 34 and 36 TFEU, where protection of forest genetic resources may justify it. That turns on case law that is not in the cache (Nilsson on national genetic conditions for harmonised breeding material, Bluhme on biodiversity, Commission v Italy and Mickelsson on restrictions on use; all cited from memory, not checked). For 'source-identified' material the claim is weaker still, because art. 17(4) lets some Member States ban it for end users. The input also overstates the fine: čl. 64 st. 1 t. 2 refers to čl. 18 st. 1, not to st. 2-4. Severity is the one that would apply if the finding held.",
+   "one_line": "Seed and seedlings of economically important or rare tree species sold from another EU country in the two lowest categories may be planted in Croatian forests only in the zone the Croatian forestry institute approves; whether EU law allows such a check on use, as opposed to sale, is an open question.",
+   "needs": [
+    "61997CJ0162",
+    "61997CJ0067",
+    "62005CJ0110",
+    "62005CJ0142"
+   ],
+   "news": false
+  },
+  "cached": [
+   "61997CJ0162",
+   "61997CJ0067",
+   "62005CJ0110",
+   "62005CJ0142"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E168-01",
+  "batch": "E168",
+  "a": {
+   "id": "E168-2",
+   "bylaw": "2013/80/1665",
+   "title": "Zakon o nadzoru prometa robe vojne namjene i nevojnih ubojnih sredstava",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 65. st. 2. al. 4. i 5. (2013/80/1665)",
+   "bylaw_quote": "pisanom potvrdom tvrtke potpisanom od strane osobe na upravnoj funkciji iz podstavka 3. ovoga stavka da je tvrtka nadležnom tijelu dostavila detaljnu informaciju kao odgovor na zahtjeve i pitanja u vezi s krajnjim korisnicima",
+   "eu_celex": "32009L0043",
+   "law_provision": "Direktiva 2009/43/EZ čl. 9. st. 2. toč. (d) i (e)",
+   "law_quote": "pisana izjava poduzeća potpisana od strane osobe na upravnoj funkciji iz točke (c) kojom se poduzeće obvezuje nadležnom tijelu dostaviti detaljne informacije kao odgovor na zahtjeve i pitanja u vezi krajnjih korisnika",
+   "searched": "Read čl. 64-71; Pravilnik čl. 32 refers to forms MG-ZCERT and MG-CERT, which are published only as images and were not read.",
+   "explanation": "The Directive requires forward-looking written commitments: the undertaking will take all necessary steps and will supply information when asked. The Act instead requires a statement that the firm HAS taken the steps and HAS supplied the information. An applicant that never received such requests cannot truthfully give the second statement, and neither wording binds the certified firm for the future, although other Member States must recognise the certificate and ship under general licences in reliance on it.",
+   "defence": "A conforming reading treats the statements as covering ongoing conduct, and the application form MG-ZCERT (not read) may contain the commitments in the Directive wording; čl. 67 allows extra conditions on the certificate.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E168-01",
+   "bylaw": "2013/80/1665",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "low",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 65 st. 2 al. 4 i 5 (2013/80/1665)",
+   "bylaw_quote": "pisanom potvrdom tvrtke potpisanom od strane osobe na upravnoj funkciji iz podstavka 3. ovoga stavka da je tvrtka nadležnom tijelu dostavila detaljnu informaciju kao odgovor na zahtjeve i pitanja u vezi s krajnjim korisnicima",
+   "eu_celex": "32009L0043",
+   "eu_version": "02009L0043-20260605",
+   "law_provision": "Direktiva 2009/43/EZ čl. 9 st. 2 t. (d) i (e)",
+   "law_quote": "kojom se poduzeće obvezuje nadležnom tijelu dostaviti detaljne informacije kao odgovor na zahtjeve i pitanja u vezi krajnjih korisnika i krajnje uporabe svih izvezenih proizvoda",
+   "strongest_defence": "The commitments may stand in the prescribed application form MG-ZCERT, which under čl. 32(3) of 2013/104/2338 is part of that ordinance; the ordinance also tells the commission to use the Commission's 2011 recommendation on certification (čl. 23(5)). In substance the act already binds recipients for the future: they must keep data on end use and end users and hand them over on request (čl. 60 and 62) and respect export limits (čl. 63), with fines in čl. 82. The defence cannot be tested to the end because the form is published only as an image that is not in the cache.",
+   "reason": "The wording does differ: the Directive asks for signed undertakings about future conduct, while the act asks for statements that the firm has already taken the steps and supplied the information. Whether an applicant in fact signs the undertakings depends on forms MG-ZCERT and MG-CERT (2013/104/2338, čl. 32), which could not be read. If they contain them, nothing is left of the finding; if not, a formal difference remains, softened by the statutory duties in čl. 60, 62 and 63.",
+   "one_line": "For certification of defence firms the act asks for statements about what the firm has done, where the Directive asks for signed commitments for the future; whether the application form makes up for this could not be checked because it is published only as an image.",
+   "needs": [
+    "32011H0024"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32011H0024"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E174-09",
+  "batch": "E174",
+  "a": {
+   "id": "E174-10",
+   "bylaw": "2017/69/1603",
+   "title": "Zakon o koncesijama",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 25 st. 1 t. 3 (2017/69/1603)",
+   "bylaw_quote": "ako je gospodarski subjekt pravomoćno osuđen za kazneno djelo ili prekršaj u vezi s obavljanjem profesionalne djelatnosti",
+   "eu_celex": "32014L0023",
+   "law_provision": "Direktiva 2014/23/EU čl. 38 st. 7 t. (c)",
+   "law_quote": "ako javni naručitelj može dokazati bilo kojim prihvatljivim sredstvima da je gospodarski subjekt kriv zbog grubog nehaja u profesionalnoj djelatnosti koji dovodi u pitanje njegov integritet;",
+   "searched": "",
+   "explanation": "The law adds an exclusion ground for any final conviction for a crime or minor offence related to professional activity, with no gravity or integrity test. The Directive's list in art. 38(7) has no such ground; the nearest one requires grave misconduct that calls integrity into question, which the law already provides separately (čl. 25(1)(4)). Whether the list is exhaustive is taken from its wording; case law not checked.",
+   "defence": "The ground is optional, must be announced with the specific offences in the tender documents (čl. 25(3)), allows self-cleaning, and can be seen as a way of proving grave professional misconduct.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E174-09",
+   "bylaw": "2017/69/1603",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 25 st. 1 t. 3 (2017/69/1603)",
+   "bylaw_quote": "ako je gospodarski subjekt pravomoćno osuđen za kazneno djelo ili prekršaj u vezi s obavljanjem profesionalne djelatnosti",
+   "eu_celex": "32014L0023",
+   "eu_version": "02014L0023-20260101",
+   "law_provision": "Direktiva 2014/23/EU čl. 38 st. 7, in particular t. (c)",
+   "law_quote": "ako javni naručitelj može dokazati bilo kojim prihvatljivim sredstvima da je gospodarski subjekt kriv zbog grubog nehaja u profesionalnoj djelatnosti koji dovodi u pitanje njegov integritet;",
+   "strongest_defence": "A final conviction is an acceptable means of proving grave professional misconduct (art. 38(7)(c)). The ground is optional, the grantor must name the specific offences in the tender documents (čl. 25 st. 3), must respect proportionality (čl. 6 st. 1) and must accept self-cleaning (čl. 25 st. 4-7). This is weakened by the text: grave misconduct is a separate ground (t. 4), so t. 3 has effect precisely where gravity and integrity are not shown, including for minor offences.",
+   "reason": "The extra ground is real: art. 38(7) has no item for convictions linked to professional activity, and the parallel Croatian procurement act (2016/120/2607 čl. 254) has none either. Whether it breaches the Directive depends on whether the list in art. 38(7) is exhaustive for the member states. The wording ('one of the following conditions') points that way, but neither the articles nor the recitals say so, and the Court's case law on exclusion grounds is not in the cache. If the list is not exhaustive, the ground is a permitted choice; if it is, the ground is too wide wherever the offence is not grave misconduct. The case numbers in 'needs' come from the README (62019CJ0472) and from memory (the other two); none has been read.",
+   "one_line": "The concessions act lets authorities exclude a bidder for any final conviction, even for a minor offence, linked to its business if the tender documents announce it; the EU directive has no such ground, but whether its list is closed depends on court rulings that were not available.",
+   "needs": [
+    "62019CJ0472",
+    "62004CJ0226",
+    "62011CJ0465"
+   ],
+   "news": false
+  },
+  "cached": [
+   "62019CJ0472",
+   "62004CJ0226",
+   "62011CJ0465"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E186-11",
+  "batch": "E186",
+  "a": {
+   "id": "E186-12",
+   "bylaw": "2022/53/681",
+   "title": "Cover pool and covered bonds of a failed issuer may be transferred only to a credit institution seated in Croatia",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 58 st. 1 and 8 (2022/53/681)",
+   "bylaw_quote": "Posebni upravitelj dužan je pokušati prenijeti obveze iz pokrivenih obveznica i skup za pokriće drugoj kreditnoj instituciji sa sjedištem u Republici Hrvatskoj",
+   "eu_celex": "32019L2162",
+   "law_provision": "Direktiva 2019/2162 čl. 20 st. 3 toč. (b)",
+   "law_quote": "uključujući prijenos te imovine zajedno s obvezama koje proizlaze iz pokrivenih obveznica na drugu kreditnu instituciju koja izdaje pokrivene obveznice",
+   "searched": "Read čl. 20, 56-62.",
+   "explanation": "The Directive speaks of another credit institution issuing covered bonds without a seat requirement. Croatia excludes banks of other Member States as acquirers, including in the court-ordered sale, which restricts establishment and capital movement and narrows the pool of buyers to investors' detriment.",
+   "defence": "Only Croatian-seated institutions can issue covered bonds under this law (čl. 20), so continued HANFA supervision of the programme requires a domestic acquirer.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E186-11",
+   "bylaw": "2022/53/681",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 58 st. 1 and 8 (2022/53/681)",
+   "bylaw_quote": "Posebni upravitelj dužan je pokušati prenijeti obveze iz pokrivenih obveznica i skup za pokriće drugoj kreditnoj instituciji sa sjedištem u Republici Hrvatskoj",
+   "eu_celex": "32019L2162",
+   "eu_version": "02019L2162-20240109",
+   "law_provision": "Direktiva (EU) 2019/2162 čl. 20 st. 3 (b); UFEU čl. 49 (read) and 63 (not in the cache)",
+   "law_quote": "upravljanja i realizacije imovine za pokriće, uključujući prijenos te imovine zajedno s obvezama koje proizlaze iz pokrivenih obveznica na drugu kreditnu instituciju koja izdaje pokrivene obveznice",
+   "strongest_defence": "Covered bonds are authorised and supervised by the authority of the issuer's State (čl. 18-19), the Croatian act covers only issuers seated in Croatia (čl. 3, 20), and a transfer needs approval on the same terms as a new programme (čl. 58 st. 3-4), so a domestic buyer keeps the bonds under supervision. This answers the Directive, but whether it justifies shutting out all banks from other Member States under the Treaty cannot be settled from the cached texts.",
+   "reason": "The Directive alone is not breached: čl. 20 st. 3 only asks States that provide for a special administrator to lay down his tasks, including such transfers, and says nothing on who may buy. The seat condition does exclude banks from other Member States, even those with a branch in Croatia, from the negotiated and the court-ordered sale, which is a restriction calling for justification. That depends on čl. 63 TFEU and on case law about seat requirements for financial firms, neither of which is in the cache (the case number in 'needs' is from memory and not checked). The rule does not apply in terms to transfers in resolution (čl. 62 st. 1).",
+   "one_line": "If a Croatian bank that issued covered bonds goes into compulsory liquidation, the bonds and their collateral may be transferred only to a bank seated in Croatia; whether EU law allows shutting out banks from other member states is open.",
+   "needs": [
+    "12016E063",
+    "61994CJ0101"
+   ],
+   "news": false
+  },
+  "cached": [
+   "61994CJ0101"
+  ],
+  "missing": [
+   "12016E063"
+  ]
+ },
+ {
+  "key": "E189-12",
+  "batch": "E189",
+  "a": {
+   "id": "E189-13",
+   "bylaw": "2026/69/832",
+   "title": "Zakon o zaštiti osoba uključenih u javno djelovanje",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 11 st. 1 (2026/69/832)",
+   "bylaw_quote": "sud će izreći tužitelju pravnoj osobi novčanu kaznu u iznosu od 20 % vrijednosti predmeta spora, ali ne manje od 10.000,00 eura odnosno tužitelju fizičkoj osobi novčanu kaznu u iznosu od 10 % vrijednosti predmeta spora, ali ne manje od 3000,00 eura",
+   "eu_celex": "32024L1069",
+   "law_provision": "Direktiva (EU) 2024/1069 čl. 15",
+   "law_quote": "izreći djelotvorne, proporcionalne i odvraćajuće sankcije ili druge jednako djelotvorne odgovarajuće mjere",
+   "searched": "",
+   "explanation": "The fine is mandatory, a fixed percentage of the value in dispute with high minimums and no cap or judicial discretion, so it cannot be adapted to the gravity of the abuse or the claimant's means. Čl. 15 requires proportionate sanctions and recital 42 says they should be set case by case, proportionate to the abuse and taking account of the claimant's economic situation.",
+   "defence": "Čl. 3 allows more protective national rules; the fine is tied to the value chosen by the claimant and so scales with the intimidation; minimums ensure deterrence in non-money claims.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E189-12",
+   "bylaw": "2026/69/832",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 11 st. 1 (2026/69/832)",
+   "bylaw_quote": "sud će izreći tužitelju pravnoj osobi novčanu kaznu u iznosu od 20 % vrijednosti predmeta spora, ali ne manje od 10.000,00 eura odnosno tužitelju fizičkoj osobi novčanu kaznu u iznosu od 10 % vrijednosti predmeta spora, ali ne manje od 3000,00 eura",
+   "eu_celex": "32024L1069",
+   "eu_version": "32024L1069",
+   "law_provision": "Direktiva (EU) 2024/1069 čl. 15 (i uvodna izjava 42)",
+   "law_quote": "izreći djelotvorne, proporcionalne i odvraćajuće sankcije ili druge jednako djelotvorne odgovarajuće mjere",
+   "strongest_defence": "The choice of sanction belongs to the Member State, čl. 3(1) allows rules more favourable to the persons targeted, the fine follows the value the claimant put on the claim, which is itself a sign of abuse when excessive, and only a claimant found to have abused the court pays it. Recital 42, which wants case-by-case fines that consider the claimant's means, is not binding. It is a good defence, but 'proporcionalne' stands in čl. 15 itself, and the court has no power to go below the percentage or the minimum.",
+   "reason": "The texts alone do not decide this. Čl. 11(1) is mandatory and leaves the court no discretion on the amount, so a natural person with a small claim pays at least EUR 3,000, more than twice the EUR 1,320 maximum for abuse of procedure in ZPP čl. 10. The cached judgment C-443/13 (Reindl, the paragraphs on questions 2 and 3) says only that proportionality depends on the gravity of the breach and the way the amount is set, and leaves the assessment to the national court. Whether a fixed percentage with a minimum and no discretion fails that test depends on judgments on fixed fines that are not in the cache (listed in 'needs'; not checked).",
+   "one_line": "Croatian courts must fine an abusive claimant a fixed 10% or 20% of the claim's value, at least EUR 3,000 or EUR 10,000, with no power to lower it; whether that is still 'proportionate' under EU law depends on case-law that was not available.",
+   "needs": [
+    "62014CJ0255",
+    "62010CJ0210",
+    "62017CJ0384",
+    "62013CJ0272"
+   ],
+   "news": false
+  },
+  "cached": [
+   "62014CJ0255",
+   "62010CJ0210",
+   "62017CJ0384",
+   "62013CJ0272"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E17-02",
+  "batch": "E17",
+  "a": {
+   "id": "E17-3",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 97 st. 5 t. b) (2026/86/1072)",
+   "bylaw_quote": "poziva osumnjičenika ili okrivljenika na ispitivanje u skladu s domaćim pravom te uz poziv dostavlja i pouku o pravima koja toj osobi pripadaju prema pravu države izdavanja.",
+   "eu_celex": "32014L0041",
+   "law_provision": "Direktiva 2014/41/EU čl. 24 st. 3 t. b)",
+   "law_quote": "uputiti poziv osumnjičeniku ili okrivljeniku za dolazak na saslušanje u skladu s detaljnim pravilima utvrđenima u pravu države izdavateljice i obavijestiti te osobe o pravima koja im pripadaju prema pravu države izdavateljice, u roku koji im omogućuje djelotvorno korištenje prava na obranu",
+   "searched": "",
+   "explanation": "When Croatia executes an EIO for a videoconference hearing of a suspect or accused, the summons follows Croatian law instead of the issuing state's detailed rules. The requirement that summons and rights information arrive early enough for the defence to be exercised is also omitted. The same applies to telephone hearings only as far as čl. 98 st. 3 extends it (witnesses and experts).",
+   "defence": "Domestic summons rules guarantee a reasonable notice period, and čl. 81 st. 2 lets the issuing authority request its own formalities, which Croatia must follow.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E17-02",
+   "bylaw": "2026/86/1072",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 97 st. 5 t. b) (2026/86/1072)",
+   "bylaw_quote": "poziva osumnjičenika ili okrivljenika na ispitivanje u skladu s domaćim pravom te uz poziv dostavlja i pouku o pravima koja toj osobi pripadaju prema pravu države izdavanja.",
+   "eu_celex": "32014L0041",
+   "eu_version": "02014L0041-20220313; 32014L0041 (hrv)",
+   "law_provision": "Direktiva 2014/41/EU čl. 24 st. 3 t. (b)",
+   "law_quote": "uputiti poziv osumnjičeniku ili okrivljeniku za dolazak na saslušanje u skladu s detaljnim pravilima utvrđenima u pravu države izdavateljice i obavijestiti te osobe o pravima koja im pripadaju prema pravu države izdavateljice, u roku koji im omogućuje djelotvorno korištenje prava na obranu",
+   "strongest_defence": "The Croatian version of Art 24(3)(b) may be mistranslated: as I recall the English text, the summons follows the law of the EXECUTING state and only the information on rights follows the law of the issuing state, which is exactly what čl. 97 st. 5 t. b) says. This is from memory and not checked. Even on the Croatian wording the conflict would be narrow: the details are agreed with the issuing authority (čl. 97 st. 5) and its special requirements must be followed (čl. 81 st. 2).",
+   "reason": "The text fetched for this second look does not decide the row: 32014L0041 was cached only in Croatian, as published in 2014, and Art 24(3)(b) reads word for word the same as in the consolidated version the first adjudicator used. The question is whether that wording is a translation error, and only another language version can answer it. Signs inside the Directive point to an error (Art 9(1): execution as in a domestic case; Art 9(2): the issuing state's formalities only when expressly requested) but do not prove it. If another version says 'executing State', the finding is to be rejected; if it says 'issuing State', a narrow conflict about the form of the summons remains.",
+   "one_line": "Croatia summons a suspect to a video hearing for another EU country under Croatian rules; the Croatian version of the directive points to the other country's rules, but that may be a translation error, which only another language version can show.",
+   "needs": [
+    "32014L0041 in English (or French or German), Art 24(3)(b); only the Croatian version is cached, and the fetch script takes Croatian first, so the language must be forced"
+   ],
+   "news": false,
+   "read": [
+    "32014L0041 (hrv, as published) čl. 24; 02014L0041-20220313 čl. 9, 24, 25",
+    "2026/86/1072 čl. 3, 81, 97, 98"
+   ]
+  },
+  "cached": [
+   "32014L0041:eng"
+  ],
+  "missing": []
+ }
+]

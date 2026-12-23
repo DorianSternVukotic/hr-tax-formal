@@ -1,0 +1,142 @@
+[
+ {
+  "key": "E67-10",
+  "bylaw": "2015/70/1328",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 74 st. 6 (2026/59/732)",
+  "bylaw_quote": "može se uskratiti smještaj koji uživaju na teret Republike Hrvatske ili davanja iz sustava socijalne skrbi koja primaju",
+  "eu_celex": "32024R1347",
+  "eu_version": "02024R1347-20240522",
+  "law_provision": "Uredba (EU) 2024/1347 čl. 31 st. 1 drugi podstavak",
+  "law_quote": "Pristup određenim oblicima socijalne pomoći navedenima u nacionalnom pravu može se uvjetovati stvarnim sudjelovanjem korisnika međunarodne zaštite u mjerama integracije",
+  "strongest_defence": "Conforming reading. Čl. 74 st. 6 says benefits 'may' be withheld and only 'bez opravdanog razloga', spares benefits for minor children, pregnant women and persons with special needs, and the state pays for the course and exam. Pravilnik 2026/97/1180 čl. 7 st. 3-4 has individual circumstances taken into account and the duties adapted, and its čl. 8 st. 3 and 9 st. 3 do not count unavailable activities against the person.",
+  "reason": "C-158/23 (Keren), decided on the earlier Directive 2011/95, allows a duty to follow courses and pass an exam (point 66) and forbids systematic sanctions for failing it: individual circumstances must count, someone who failed must be able to show real efforts, and a sanction is left for cases such as proven, persistent unwillingness (points 67-71 and 74-76). Regulation 2024/1347 Art. 31(1) lets certain social assistance depend on actual participation when the measures are compulsory, available and free, and Art. 35 excludes sanctions for circumstances beyond the person's control. The Croatian text can be read within both: a person who attended and tried but failed has a justified reason, so only unwillingness is left to sanction. The defence therefore stands. An authority that cut benefits automatically for a failed exam would breach EU law, but that would be a fault of the individual decision, not of the provision.",
+  "one_line": "A refugee in Croatia can lose some social benefits for not meeting integration duties, including language exams, without a justified reason; the rule is optional and can be applied as EU law requires, provided a person who really tried but failed is not penalised.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "62023CJ0158: points 62, 63, 66-76"
+  ]
+ },
+ {
+  "key": "E69-12",
+  "bylaw": "2022/76/1116",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 53 st. 3 (2022/76/1116); čl. 54 (2022/76/1116)",
+  "bylaw_quote": "Operatori iz stavka 1. ovoga članka obvezni su zadržati podatke iz stavka 1. ovoga članka u razdoblju od dvanaest mjeseci od dana obavljene komunikacije",
+  "eu_celex": "32002L0058",
+  "eu_version": "02002L0058-20091219",
+  "law_provision": "Direktiva 2002/58/EZ čl. 15 st. 1 (i čl. 5, 6 i 9)",
+  "law_quote": "kada takvo ograničenje predstavlja nužnu, prikladnu i razmjernu mjeru unutar demokratskog društva",
+  "strongest_defence": "Art. 15(1) of Directive 2002/58 expressly allows laws that keep data for a limited period to fight crime and protect national security; twelve months is limited, the data must then be destroyed, and access has its own conditions.",
+  "reason": "Čl. 53 and 54 are a standing statutory duty on all operators to keep source, destination, time, type, equipment and location data of all users' communications for twelve months, with no targeting by person, place or threat and for criminal offences in general as well as defence and national security. The Court has held that Art. 15(1) precludes general and indiscriminate preventive retention of traffic and location data, even for serious crime (C-203/15 points 103-107 and 112; C-511/18 points 141 and 168; C-140/20 points 65 and 101). The strongest defence fails on both limbs: general retention for national security is allowed only by a time-limited order, issued under a genuine and present or foreseeable serious threat and open to review by a court or independent body (C-511/18 points 137-139), and crime cannot be equated with such a threat (C-140/20 point 63). Rules on access do not cure the retention itself (C-140/20 point 47). The 2026 amendment (2026/45/523) leaves both articles as they were.",
+  "one_line": "Croatian law makes every telecoms operator keep for twelve months data on who contacted whom, when, from where and with what equipment, for all users and for criminal offences in general; EU court rulings forbid such blanket retention of traffic and location data, though the content is not kept and targeted retention, quick freezing and general retention of IP source addresses and subscriber identity remain allowed.",
+  "needs": [],
+  "news": true,
+  "read": [
+   "62018CJ0511: points 99-104, 115, 116, 137-145, 168",
+   "62020CJ0140: points 47, 59, 62, 63, 65-67, 97-101",
+   "62015CJ0203: points 97, 103-107, 112"
+  ]
+ },
+ {
+  "key": "E71-13",
+  "bylaw": "2019/126/2524",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 4. st. 5. (2019/126/2524); čl. 2. st. 1., 4. i 7. Naputka (2013/83/1805)",
+  "bylaw_quote": "Potvrdu o zaprimljenoj obavijesti subjekta u poslovanju s hranom i/ili hranom za životinje o stavljanju na tržište Republike Hrvatske genetski modificirane hrane i genetski modificirane hrane za životinje odobrene na tržištu Europske unije",
+  "eu_celex": "32003R1829",
+  "eu_version": "02003R1829-20210327",
+  "law_provision": "Uredba (EZ) br. 1829/2003 čl. 7. st. 5. (i čl. 4. st. 2. i 5.)",
+  "law_quote": "Odobrenje izdano u skladu s postupkom iz ove Uredbe valjano je u cijeloj Zajednici 10 godina",
+  "strongest_defence": "The notice is due within 30 days after the first sale, so neither the sale nor the EU authorisation depends on it, and čl. 7 of Act 2013/18/298 contains no fine for omitting it. Regulation 1830/2003 Art. 9(1) requires inspections and other control measures, and Regulation 2017/625 Art. 10(2) and 15(5) have operators supply 'at least' certain data.",
+  "reason": "Member States may adopt measures applying a regulation if they do not obstruct its direct effect, stay within its limits and are proportionate (C-316/10 points 39-43, 51 and 52). C-390/99 concerns prior authorisation, which it does not exclude as such, but which may not repeat checks already made or delay marketing (points 35-43); the Croatian notice comes after marketing and delays nothing. Čl. 4 st. 5 of the Act only names the authority that confirms receipt, and it does not limit the EU-wide validity of the authorisation in Art. 7(5). What remains is a small point: čl. 2 st. 4 of the Naputak asks for the marketing application with the scientific evidence behind the EU authorisation, which arguably repeats an EU check, but it rests on an ordinance that has since been repealed (2020/44/906 čl. 13) and does not support the finding as made.",
+  "one_line": "Food businesses that first sell EU-approved GM food in Croatia must notify the health ministry within 30 days after the first sale; this does not make the sale depend on Croatian approval, so no conflict with the EU rules read was shown.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "62010CJ0316: points 39-43, 51, 52",
+   "61999CJ0390: points 27-29, 33-43, operative part 1 and 2"
+  ]
+ },
+ {
+  "key": "E76-01",
+  "bylaw": "2019/91/1814",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 16 st. 6 (2019/91/1814)",
+  "bylaw_quote": "te prema mjerilu reguliranog prebivališta, odnosno kontinuiteta boravišta davatelja krvi u trajanju ne kraćem od godine dana",
+  "eu_celex": "32002L0098",
+  "eu_version": "02002L0098-20090807",
+  "law_provision": "Direktiva 2002/98/EZ čl. 4 st. 2",
+  "law_quote": "Ova Direktiva ne sprečava države članice da održavaju ili uvedu strože zaštitne mjere na svojem području koje su u skladu s odredbama Ugovora.",
+  "strongest_defence": "The condition is alternative: a registered permanent residence is enough at once, and one year of continuous stay is needed only without it. Art. 4(2) of Directive 2002/98 keeps stricter protective measures, and a link to the territory can serve donor tracing and the assessment of local infection risks.",
+  "reason": "The finding reads the rule as one year of residence or stay for everyone, but čl. 16 st. 6 lets a person with a registered permanent residence give blood without any waiting time. The separate nationality condition in čl. 16 st. 5 already excludes other EU citizens; while it stands, st. 6 adds no disadvantage of its own for them, and st. 5 is a different finding. Donor criteria stricter than the Directive are allowed but must be proportionate, which the state has to show and the national court checks on the facts (C-528/13 points 41, 47, 48 and 52-69; C-421/09 points 32-34, 38-40 and 42-45). Nothing in the texts shows that this alternative condition is disproportionate, so the defence stands. If st. 5 were removed, the one-year stay for EU citizens with only a temporary residence would need its own epidemiological justification.",
+  "one_line": "Croatian blood donors need either a registered permanent residence, which suffices at once, or a year of continuous stay; the texts do not show that this alternative condition breaches EU law, while the separate rule admitting only Croatian citizens is another question.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "62013CJ0528: points 41, 47, 48, 52, 55-69",
+   "62009CJ0421: points 32-34, 38-40, 42-45"
+  ]
+ },
+ {
+  "key": "E78-00",
+  "bylaw": "2013/83/1804",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 5 st. 1 (2018/59/1234)",
+  "bylaw_quote": "kao i za dodatke prehrani namijenjene dojenčadi i maloj djeci subjekt u poslovanju s hranom obvezan je prije stavljanja na tržište Republike Hrvatske podnijeti Ministarstvu zahtjev za ishođenje rješenja",
+  "eu_celex": "32002L0046",
+  "eu_version": "02002L0046-20251126",
+  "law_provision": "Direktiva 2002/46/EZ čl. 11 st. 2 (with čl. 11 st. 1, čl. 10 and čl. 5)",
+  "law_quote": "Ne dovodeći u pitanje Ugovor, a posebno njegove članke 28. i 30., stavak 1. ne utječe na nacionalne odredbe koje su primjenjive u slučaju da ne postoje akti Zajednice usvojeni na temelju ove Direktive.",
+  "strongest_defence": "Art. 11(2) of Directive 2002/46 leaves national rules in place while the EU has set no maximum amounts, and it still has not set them. The Croatian prior decision covers only new or materially changed supplements for infants and young children, follows a published procedure with documents and time limits, and can be challenged in court.",
+  "reason": "Prior authorisation of foods with added nutrients is not contrary to EU law as such; the procedure must be laid down in a binding act, be accessible, end within a reasonable time and be open to court challenge, and a refusal must rest on a real health risk (C-24/00 points 25-27, 36, 37 and 49-53). While harmonisation is missing, Member States decide whether to require it, and they may take account of sensitive groups such as children (C-446/08 points 22-24, 35, 36, 53-57 and 61; C-672/15 points 21-23 and 25-28). Pravilnik 2013/83/1804 čl. 5 as amended by 2018/59/1234, together with the time limits in ZUP čl. 101, meets those procedural conditions on its face, and products listed earlier stay on the market. A refusal because a supplement is not useful, a matter on which the Committee also gives an opinion (čl. 3), would not be allowed, but that concerns individual decisions and not the requirement itself.",
+  "one_line": "Since July 2018 a new food supplement intended for infants and young children needs a ministry decision before sale in Croatia; EU case law allows such prior approval if the procedure is accessible, timely and open to court review, and the Croatian text provides for that.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "62000CJ0024: points 25-27, 36, 37, 49-53",
+   "62008CJ0446: points 22-24, 35, 36, 42, 53-57, 61",
+   "62015CJ0672: points 21-23, 25-28"
+  ]
+ },
+ {
+  "key": "E94-00",
+  "bylaw": "2008/152/4149",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 327.a st. 3 (2013/145/3090)",
+  "bylaw_quote": "pravomoćno oslobođen optužbe, ili je postupak obustavljen ili je optužba odbijena, te podaci prikupljeni molekularno-genetskom analizom uzoraka uzetih od osoba iz članka 327. stavka 2. točke 3. ovog Zakona čuvaju se deset godina od završetka postupka.",
+  "eu_celex": "32016L0680",
+  "eu_version": "02016L0680-20160504",
+  "law_provision": "Direktiva (EU) 2016/680 čl. 4 st. 1 toč. (e); with čl. 5 and čl. 10",
+  "law_quote": "čuvani u obliku koji omogućuje identifikaciju ispitanikâ samo onoliko dugo koliko je potrebno u svrhe radi kojih se osobni podaci obrađuju;",
+  "strongest_defence": "Art. 5 of Directive 2016/680 lets the state choose a time limit for erasure instead of periodic review. Croatia set a definite limit of ten years with erasure ex officio, shorter than the 20 or 40 years for convicted persons, and ZZOPKIP (2018/68/1391) čl. 17 st. 3 lets a person ask for erasure of data kept in breach of the storage-limitation rule.",
+  "reason": "A limit for keeping genetic data is 'appropriate' under Art. 5 only if it takes account of circumstances such as the nature and gravity of the offence, and one period applied to everyone without distinction does not (C-118/22 points 59, 60 and 67-70); a relevant change in criminal status must also lead to a review (C-57/23 points 87 and 100-103). Čl. 327.a st. 3 keeps the DNA data of acquitted persons for a flat ten years for every offence, and čl. 188 st. 3 excludes the five-year review for such data, while čl. 307 st. 6 destroys the fingerprints of the same persons at once. The strongest defence fails because a definite limit is not yet an appropriate one, and because ZZOPKIP čl. 7 refers back to the special rule and čl. 11 st. 2 asks only whether processing is needed for duties under it, so the general erasure clause does not supply the missing assessment. This is an argument and not a certainty: C-118/22 was about convicted persons and storage until death, C-57/23 about storage without a maximum period, and neither judged a ten-year limit. The part of the finding on victims is not confirmed, because the rulings read concern suspects, accused and convicted persons.",
+  "one_line": "Croatian law keeps the DNA profile of a person who was acquitted, or whose case was dropped, for a flat ten years whatever the offence and without a review in between, then deletes it; EU court rulings on genetic data give a serious argument that such a uniform period is not allowed, although no ruling read has judged a ten-year limit.",
+  "needs": [],
+  "news": true,
+  "read": [
+   "62022CJ0118: points 45, 48, 52, 59, 60, 65, 67-72",
+   "62023CJ0057: points 87, 94-104",
+   "62021CJ0205: points 116-118, 126-132"
+  ]
+ }
+]
