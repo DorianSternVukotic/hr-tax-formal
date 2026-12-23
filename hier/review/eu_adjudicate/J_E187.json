@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E187-00",
+  "a": {
+   "id": "E187-1",
+   "bylaw": "2025/120/1707",
+   "title": "Winning an objection against the sale or lease of seized property makes the owner pay custody costs, value loss and lost rent",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 st. 13; also čl. 5 st. 11, čl. 6 st. 8, čl. 7 st. 15 (2025/120/1707), Uredba under čl. 46 of 2023/155/2361",
+   "bylaw_quote": "U slučaju prihvaćanja prigovora protustranka je dužna snositi troškove čuvanja i održavanja pokretnine, te je dužna nadoknaditi eventualni gubitak vrijednosti privremeno oduzete pokretnine",
+   "eu_celex": "32014L0042",
+   "law_provision": "Direktiva 2014/42/EU čl. 8 st. 1",
+   "law_quote": "Države članice poduzimaju potrebne mjere kako bi osigurale da osobe pogođene mjerama predviđenima u okviru ove Direktive imaju pravo na učinkovita pravna sredstva i na pravično suđenje kako bi sačuvale svoja prava.",
+   "searched": "Read Uredba 2025/120/1707 čl. 4-8 and predecessor 2018/103/2015; ZUNP čl. 43-46 contains no such charge.",
+   "explanation": "A person whose property is only provisionally seized may object to the Ministry's decision to sell or lease it (within three days). If the court upholds the objection, the objector must bear custody costs and any loss of value, and for real estate also the rent that would have been earned (čl. 5 st. 11). Attaching a financial burden to success in the remedy strongly deters its use, even where the Ministry's decision had no legal ground. Disposal of frozen property is a measure under Art. 10(2) of the Directive, which applies to the offences listed in Art. 3.",
+   "defence": "The objector chose to keep the asset frozen rather than converted into money, so allocating the carrying risk to them is a matter of national law. The remedy remains formally available and the court decides on it.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E187-01",
+  "a": {
+   "id": "E187-2",
+   "bylaw": "2023/155/2362",
+   "title": "UTPR for groups whose parent is in a six-year deferral Member State is collected for one fiscal year only",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 56 st. 1 with čl. 61 st. 2 (2023/155/2362)",
+   "bylaw_quote": "za fiskalnu godinu koja počinje 31. prosinca 2023. u skladu s člankom 14. ovoga Zakona.",
+   "eu_celex": "32022L2523",
+   "law_provision": "Direktiva (EU) 2022/2523 čl. 50 st. 2",
+   "law_quote": "podliježu iznosu dopunskog poreza na temelju pravila o prenisko oporezivanoj dobiti dodijeljenom toj državi članici za fiskalne godine koje počinju od 31. prosinca 2023. u skladu s člankom 14.",
+   "searched": "čl. 14-16, 56 and 61 of the law; amendment 2025/151/2260 čl. 10 changes only čl. 56 st. 2 and 3 and the heading.",
+   "explanation": "The Directive requires the UTPR charge for every fiscal year beginning from 31 December 2023 while the parent's Member State defers. Croatia names only the fiscal year beginning 31 December 2023. čl. 14 and 15 reach only third-country or excluded parents, so no other provision covers an EU parent in a deferral state for 2024-2029.",
+   "defence": "The singular can be read as 'a fiscal year beginning (from) 31 December 2023', and čl. 56 st. 3 speaks generically of 'a fiscal year'. A court could read it in line with the Directive, although a tax charge is construed strictly.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E187-02",
+  "a": {
+   "id": "E187-3",
+   "bylaw": "2023/155/2362",
+   "title": "Initial-phase groups are exempted from the domestic top-up tax as well, which the Directive does not provide",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 55 st. 6 (2023/155/2362)",
+   "bylaw_quote": "Kvalificirani domaći dopunski porez iz članka 13. ovoga Zakona neće se primijeniti na subjekte skupine MNP-a i velike domaće skupine koja je u početnoj fazi utvrđenoj prema ovom članku Zakona.",
+   "eu_celex": "32022L2523",
+   "law_provision": "Direktiva (EU) 2022/2523 čl. 11 st. 1",
+   "law_quote": "svi sastavni subjekti skupine MNP-ova ili velike domaće skupine koji podliježu niskoj poreznoj stopi u toj državi članici podliježu tom domaćem dopunskom porezu za određenu fiskalnu godinu.",
+   "searched": "Compared čl. 11 and 49 of the Directive with čl. 13 and 55 of the law; Art. 49 reduces only IIR and UTPR top-up.",
+   "explanation": "Once a Member State elects a qualified domestic top-up tax, all low-taxed constituent entities there are subject to it. The initial-phase relief in Art. 49 is confined to tax due under the IIR and UTPR. Croatia switches off its domestic tax altogether for such groups for up to five years.",
+   "defence": "The domestic tax is optional, and OECD guidance (not in the cache, not checked) lets a jurisdiction mirror the initial-phase exclusion in its domestic tax. The relief favours taxpayers.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E187-04",
+  "a": {
+   "id": "E187-5",
+   "bylaw": "2023/155/2362",
+   "title": "No fine under the law for non-payment by a group with a single Croatian entity",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 52 t. 4 (2025/151/2260) with čl. 46 st. 8",
+   "bylaw_quote": "kaznit će se odgovorni subjekt ili sastavni subjekt iz članka 46. stavka 8. ovoga Zakona ako:",
+   "eu_celex": "32022L2523",
+   "law_provision": "Direktiva (EU) 2022/2523 čl. 46",
+   "law_quote": "uključujući ona koja se odnose na obvezu sastavnog subjekta da podnese i plati svoj udio dopunskog poreza",
+   "searched": "Opći porezni zakon penalty articles (čl. 193 t. 9 penalises a legal person that does not file a tax return in time, which covers the filing limb); no fine for late payment found among the articles matching 'ne plati' or 'prijav'. Administrative Cooperation Act čl. 66 st. 1 t. 10 (2025/146/2167) covers the information return.",
+   "explanation": "čl. 46 st. 8 concerns only the case of two or more constituent entities in Croatia, which must appoint a responsible entity. A sole Croatian entity is therefore outside the class of offenders in čl. 52. It can be fined under the general tax act for not filing, but no fine was found for not paying the top-up tax.",
+   "defence": "Default interest and enforced collection are effective and dissuasive consequences of non-payment. 'Sastavni subjekt' could be read to include a sole entity.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E187-08",
+  "a": {
+   "id": "E187-9",
+   "bylaw": "2023/133/1817",
+   "title": "No jurisdiction over sanctions offences committed by Croatian nationals in states where the act is not an offence",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 21 (2025/151/2251); Kazneni zakon čl. 14 st. 1 and 5 (2011 code as amended, incl. 2025/136/2018)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L1226",
+   "law_provision": "Direktiva (EU) 2024/1226 čl. 12 st. 1 t. (c)",
+   "law_quote": "počinitelj je njezin državljanin.",
+   "searched": "ZMO full text and 2025/151/2251 (no jurisdiction rule); Kazneni zakon čl. 10-18 incl. 2025/136/2018 amendments. čl. 14 st. 1 requires double criminality; the exceptions in čl. 14 st. 5 and čl. 16 cover listed offences and obligations under international treaties, not this Directive.",
+   "explanation": "Art. 12(1)(c) requires jurisdiction over offences by nationals without any double criminality condition. Croatian law applies to nationals abroad for these offences only if the act is also punishable where committed. EU sanctions violations are typically not offences in third states, so the conduct that matters most falls outside. The transposition deadline was 20 May 2025.",
+   "defence": "čl. 16 (and čl. 14 st. 5) cover offences Croatia must punish under an international treaty, and a court might treat the obligation arising under the EU Treaties and this Directive as such.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

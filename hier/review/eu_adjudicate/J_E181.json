@@ -1,0 +1,142 @@
+[
+ {
+  "key": "E181-00",
+  "a": {
+   "id": "E181-1",
+   "bylaw": "2014/93/1874",
+   "title": "Statutory protection covers only EWC members, not SNB members or representatives in an information and consultation procedure",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 32 (2014/93/1874)",
+   "bylaw_quote": "Na članove europskog radničkog vijeća iz članaka 18. i 21. ovoga Zakona, koji su zaposleni u Republici Hrvatskoj, u pogledu prava i zaštite",
+   "eu_celex": "32009L0038",
+   "law_provision": "Direktiva 2009/38/EZ čl. 10. st. 3.",
+   "law_quote": "Članovi posebnih pregovaračkih tijela, članovi Europskog radničkog vijeća i predstavnici radnika koji obavljaju svoje poslove na temelju postupka iz članka 6. stavka 3.",
+   "searched": "nn_search (--laws-only and all): 'pregovaračk* odbor* otkaz*', 'pregovaračk* odbor* zašti* radnik* europsk*', 'europsk* radničko* vijeć* zašti*'; grep of Zakon o radu (radu-2014) for 'europsk|pregovarač'. Hits rejected: old ZR 2009/149/3635 (repealed), SE/SCE Act 2014/93/1876 art. 29 (covers only SE/SCE).",
+   "explanation": "Art. 10(3) gives three groups the protection and guarantees that national law gives employee representatives. Art. 32 extends the works-council rules only to EWC members under arts. 18 and 21. Members of the special negotiating body employed in Croatia (art. 12) and representatives under an art. 20 procedure get no such extension, and the dismissal-consent rule of art. 151 of the Labour Act (works council members, candidates, board-level representative) does not name them.",
+   "defence": "Many SNB members will already be works council members or union trustees with their own protection, and art. 14(2) covers pay for SNB work. A court could apply art. 32 by analogy in conformity with the Directive.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E181-01",
+  "a": {
+   "id": "E181-2",
+   "bylaw": "2014/93/1874",
+   "title": "Preparatory meeting is held WITH central management and only in exceptional cases; no right of the EWC to meet alone",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 28. st. 5. (2014/93/1874)",
+   "bylaw_quote": "ima pravo na pripremni sastanak sa središnjom upravom bez prisutnosti uprave poslodavca kod kojeg je nastao poseban slučaj",
+   "eu_celex": "32009L0038",
+   "law_provision": "Direktiva 2009/38/EZ Prilog I. točka 4.",
+   "law_quote": "Prije bilo kojeg sastanka sa središnjom upravom, Europsko radničko vijeće ili izabrani odbor, prema potrebi proširen u skladu s drugim stavkom točke 3., ima se pravo sastati bez prisutnosti navedene uprave.",
+   "searched": "",
+   "explanation": "Under the subsidiary requirements the EWC or select committee may meet without the management concerned before any meeting with central management, including the annual one. Art. 28(5) grants only a preparatory meeting that central management itself attends, excluding just the local management, and only before a special-circumstances meeting. The right to meet alone in art. 14(4) is given to the negotiating body, and art. 26(3) borrows art. 14 only for costs.",
+   "defence": "Art. 26(3) applies art. 14 'mutatis mutandis' to costs of establishment and operation of the EWC, so a court could read art. 14(4) into it, in conformity with Annex I.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E181-02",
+  "a": {
+   "id": "E181-3",
+   "bylaw": "2014/93/1874",
+   "title": "Subsidiary information and consultation list omits investments and cut-backs or closures",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 27. st. 3. (2014/93/1874)",
+   "bylaw_quote": null,
+   "eu_celex": "32009L0038",
+   "law_provision": "Direktiva 2009/38/EZ Prilog I. točka 1. podtočka (a)",
+   "law_quote": "Obavijesti i savjetovanje Europskog radničkog vijeća odnose se posebno na situaciju i vjerojatni razvoj zapošljavanja, ulaganja i bitne promjene u organizaciji",
+   "searched": "Read arts. 27 and 28 in full; nn_search 'europsk* radničk* vijeć* ulaganj*' (--laws-only and all): only company-law and unrelated hits.",
+   "explanation": "Art. 7(2) requires the subsidiary rules to satisfy Annex I, which names investments, new working methods or production processes, transfers of production, mergers and cut-backs or closures. The closed-looking list in art. 27(3), and the examples in art. 28(3), do not mention investments or cut-backs and closures.",
+   "defence": "'Development plans', 'state and results of business', 'organisational changes' and 'redundancies' in art. 27(3) can be read broadly enough to include them, and art. 28(3) is only illustrative ('osobito').",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E181-04",
+  "a": {
+   "id": "E181-5",
+   "bylaw": "2015/36/732",
+   "title": "Croatian undertakers may not subcontract to EEA providers who lawfully work cross-border without a Croatian decision",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 8. st. 3. (2015/36/732)",
+   "bylaw_quote": "ne smije povjeriti obavljanje pojedinog pogrebničkog posla pogrebniku koji nema rješenje o ispunjavanju uvjeta za obavljanje pogrebničke djelatnosti",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 19. točka (a)",
+   "law_quote": "obvezu da pribavi ovlaštenje od nadležnih tijela ili da podnese izjavu pri takvim tijelima",
+   "searched": "Read arts. 4, 7, 8, 12, 22 and Zakon o uslugama arts. 14-18.",
+   "explanation": "Art. 7(2) lets EEA providers work in Croatia temporarily under the Services Act, without the art. 12 decision. Art. 8(3), sanctioned by art. 22(1), still forbids a Croatian undertaker (the recipient) from giving a job to anyone without that decision, so it restricts the use of such providers by requiring an authorisation (arts. 16(2)(b) and 19 of the Directive).",
+   "defence": "Art. 7(2) and art. 18 of the Services Act (which transposes art. 19) are a basis for reading 'pogrebnik without a decision' as meaning only those who need one, that is those established in Croatia.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E181-05",
+  "a": {
+   "id": "E181-6",
+   "bylaw": "2015/71/1365",
+   "title": "Cross-class cram-down does not require a secured or senior class among the approving classes",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 59.a st. 1. t. 3. (2022/36/431)",
+   "bylaw_quote": "najmanje jedna od skupina vjerovnika koja je prihvatila plan ne smije biti skupina vjerovnika koji su nositelji udjela ili skupina vjerovnika s tražbinama nižih isplatnih redova",
+   "eu_celex": "32019L1023",
+   "law_provision": "Direktiva (EU) 2019/1023 čl. 11. st. 1. točka (b) podtočka i.",
+   "law_quote": "većina kategorija zahvaćenih strana koje glasuju, pod uvjetom da je barem jedna od tih kategorija kategorija osiguranih vjerovnika ili da je nadređena u odnosu na kategoriju uobičajenih neosiguranih vjerovnika",
+   "searched": "Read arts. 56-61.b and the text of art. 59.a in 2022/36/431; nn_search 'predstečajn* skupin* vjerovnika prihvatil* plan'.",
+   "explanation": "The Directive allows a majority of classes to bind dissenters only if at least one approving class is secured or ranks above ordinary unsecured creditors. SZ only requires that one approving class not be equity holders or lower-ranking creditors, so a majority made up of ordinary unsecured classes can force the plan on a dissenting class. This affects dissenting creditors in every pre-bankruptcy plan confirmed under art. 59.a.",
+   "defence": "Art. 59.a(1)-(2) adds a no-worse-off test and a priority rule for the dissenting class, so creditors keep substantive protection. Art. 11 sets conditions that 'at least' must be met, but the Member State may only add to them.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E181-06",
+  "a": {
+   "id": "E181-7",
+   "bylaw": "2015/71/1365",
+   "title": "No cram-down where a majority of classes is not reached but at least one in-the-money class approves",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 59.a st. 1. t. 3. (2022/36/431)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L1023",
+   "law_provision": "Direktiva (EU) 2019/1023 čl. 11. st. 1. točka (b) podtočka ii.",
+   "law_quote": "barem jedna od kategorija zahvaćenih strana koje glasuju ili, ako je tako predviđeno nacionalnim pravom, ugrožene strane, koje nisu kategorija nositelja udjela",
+   "searched": "Read arts. 59, 59.a, 60, 61 in full; nn_search 'predstečajn* skupin* vjerovnika prihvatil* plan' (only SZ art. 59 and Constitutional Court ruling U-I-1694/2017).",
+   "explanation": "Art. 11(1)(b) requires confirmation to be possible under (i) or, failing that, under (ii): approval by at least one class that would receive something on a going-concern valuation. SZ knows only the majority-of-classes route, so a debtor whose plan is approved by fewer classes cannot obtain confirmation. Member States may raise the minimum number of classes under (ii) but not drop the route.",
+   "defence": "The last subparagraph of art. 11(1) lets the Member State raise the number of approving classes required under (ii); Croatia could be said to have raised it to a majority.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E181-07",
+  "a": {
+   "id": "E181-8",
+   "bylaw": "2015/71/1365",
+   "title": "Debtors convicted of fraud, breach of trust and other offences get conditional access, beyond the accounting convictions the Directive allows",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3. st. 7. (2022/36/431)",
+   "bylaw_quote": "Nad dužnikom koji je pravomoćno osuđen za kazneno djelo zlouporabe povjerenja u gospodarskom poslovanju, prijevare u gospodarskom poslovanju, prouzročenja stečaja, pogodovanja vjerovnika ili povrede obveze vođenja trgovačkih i poslovnih knjiga",
+   "eu_celex": "32019L1023",
+   "law_provision": "Direktiva (EU) 2019/1023 čl. 4. st. 2.",
+   "law_quote": "Države članice mogu predvidjeti da je dužnicima koji su osuđeni za teška kršenja računovodstvenih ili knjigovodstvenih obveza prema nacionalnom pravu dopušten pristup okviru za preventivno restrukturiranje samo ako",
+   "searched": "",
+   "explanation": "Art. 4(1) gives access whenever insolvency is likely; art. 4(2) permits a condition only after convictions for serious breaches of accounting or bookkeeping duties. SZ puts the same condition on convictions for abuse of trust, business fraud, causing bankruptcy and favouring creditors, with no time limit.",
+   "defence": "Access is not excluded, only made conditional on remedial measures and disclosure, and keeping convicted debtors honest can be seen as part of the national viability and abuse control.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

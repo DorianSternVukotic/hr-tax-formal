@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E182-00",
+  "bylaw": "2015/100/1936",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 69 st. 3 (2015/100/1936); maximum of three years set by 2022/36/432 čl. 9",
+  "bylaw_quote": "Razdoblje provjere ponašanja počinje teći od pravomoćnosti rješenja o zaključenju postupka stečaja potrošača.",
+  "eu_celex": "32019L1023",
+  "eu_version": "32019L1023",
+  "law_provision": "Direktiva (EU) 2019/1023 čl. 21 st. 1 t. (a) i (b), u vezi s čl. 2 st. 1 t. 11 i uvodnom izjavom 75",
+  "law_quote": "u slučaju postupka koji uključuje plan otplate, od datuma odluke pravosudnog ili upravnog tijela kojom se potvrđuje plan ili početak provedbe plana",
+  "strongest_defence": "Point (a) of art. 21(1), not point (b), can govern this procedure. Art. 2(1)(11) defines a repayment plan also as a periodic transfer to creditors of a certain part of the entrepreneur's disposable income during the discharge period. In the verification period the debtor must assign all receipts not exempt from enforcement to the trustee (čl. 71 st. 3-4), who distributes them to creditors once a year (čl. 71a st. 1). Recital 75 says that where realisation of assets is combined with a repayment plan, the period starts at the latest when the plan is confirmed or its implementation begins, and only 'could' start earlier, at the opening. On that reading three years from the final closing decision is allowed. The defence stands.",
+  "reason": "The finding rests only on point (b), which covers 'every other procedure', and never deals with point (a), the definition of a repayment plan or recital 75. The Croatian procedure combines realisation of the estate with a period of assigned income paid out to creditors, which fits that definition, and čl. 69 st. 1 caps the period at three years. An argument for the reviewer remains: no court confirms a document called a repayment plan, and non-exempt income already goes to the trustee's account from the opening (čl. 42 st. 7, čl. 60), so the start could be placed earlier. That is a question of interpretation, not a clear conflict. The individual-debtor discharge in the Bankruptcy Act (čl. 373 st. 2) also counts three years from closing, so it neither cures nor worsens the point. No Court of Justice ruling on point (a) against point (b) was found in the cache.",
+  "one_line": "Small entrepreneurs in consumer bankruptcy get their discharge up to three years after the proceedings close, not after they open, but the Directive can be read to allow this because the debtor's income is paid to creditors during that period.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E182-01",
+  "bylaw": "2026/142/1782",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 14 st. 3 (2026/142/1782), in force from 1 January 2027 (čl. 92)",
+  "bylaw_quote": "ne mogu biti na udaljenosti manjoj od 100 m od postojećega ugostiteljskog objekta […] te ako ugostiteljsku djelatnost u ugostiteljskim objektima iz stavaka 1. i 2. ovoga članka obavlja ugostitelj i s njim povezana društva, koji posluje u postojećem ugostiteljskom objektu",
+  "eu_celex": "32006L0123",
+  "eu_version": "32006L0123",
+  "law_provision": "Direktiva 2006/123/EZ čl. 15 st. 2 t. (a) i st. 3 t. (b) i (c), u vezi sa st. 1 i 6",
+  "law_quote": "kvantitativnih ili teritorijalnih ograničenja, a posebno u obliku granica koje se utvrđuju s obzirom na populaciju ili minimalnu geografsku udaljenost između pružatelja usluga; […] nužnosti: zahtjevi moraju biti opravdani prevladavajućim razlogom od društvenog interesa",
+  "strongest_defence": "Art. 15 does not ban distance rules outright: they may stay if justified by an overriding reason and proportionate, and art. 4(8) and recital 40 accept the urban environment, public health and even the prevention of unfair competition. This does not hold for the rule as written. The same kiosk on the same spot is allowed when the neighbouring operator or its affiliates run it, so crowding, noise, waste, appearance or traffic cannot be what the 100 m protects against. A competitor who holds the same approval and meets the same minimum conditions is not competing unfairly merely by being near. Appearance and location are already controlled separately (čl. 14 st. 1, 2 and 4).",
+  "reason": "A minimum distance between providers is named in art. 15(2)(a), and art. 15(3) allows it only if it is necessary and proportionate. The 2026 Act keeps the 100 m rule, known since at least the 2006 Act (čl. 13), and adds an exemption for the operator of the existing establishment and its affiliates, so that within 100 m it now shuts out only that operator's competitors. The rule is specific to hospitality, so the planning-law carve-out in recital 9 does not apply. The Services Act does not cure it, because its čl. 3 st. 3 gives way to special laws, and no other Croatian rule or stated justification was found. It stays an argument: the State may have given reasons in its notification (čl. 2 st. 3), which is not in the cache, and the case law on consistency, minimum distances and purely internal situations was not checked.",
+  "one_line": "From 1 January 2027 a food or drink kiosk, van, tent or stall may not stand within 100 m of an existing hospitality establishment unless that establishment's own operator or its affiliates run it, which is hard to justify under the EU Services Directive; fairs and events, hotel and campsite grounds, and places further away are not affected.",
+  "needs": ["62007CJ0169", "62014CJ0168", "62016CJ0031"],
+  "news": true
+ }
+]

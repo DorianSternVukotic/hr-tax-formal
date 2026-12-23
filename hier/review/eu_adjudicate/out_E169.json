@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E169-00",
+  "bylaw": "2015/82/1567",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 17 st. 5 (2021/20/444); repeated in Pravilnik 2021/66/1281 čl. 36 st. 2",
+  "bylaw_quote": "svim osobama koje bi mogle imati značajne materijalne i zdravstvene posljedice zbog nastanka velike nesreće u području postrojenja ili grupi područja postrojenja",
+  "eu_celex": "32012L0018",
+  "eu_version": "32012L0018",
+  "law_provision": "Direktiva 2012/18/EU čl. 14 st. 2 prvi podstavak t. (a)",
+  "law_quote": "da sve osobe koje bi mogle biti pogođene velikom nesrećom primaju redovito i u najprimjerenijem obliku, a da za to ne trebaju podnositi zahtjeve",
+  "strongest_defence": "The group left out by the word 'significant' is covered elsewhere, and this defence holds. (1) Pravilnik 2021/66/1281 čl. 36 st. 1, the paragraph just before the one quoted, obliges the same county to inform 'stanovništvo koje u slučaju nesreće može biti ugroženo' about possible risks and hazards, the consequences of a major accident and protection in an actual accident, with no seriousness threshold. (2) Zakon o zaštiti okoliša čl. 128 st. 1 (2013/80/1659, as amended by 2015/78/1498) obliges the operator to inform 'pravne i fizičke osobe za koje je vjerojatno da bi mogle biti zahvaćene velikim nesrećama' about its safety measures, on pain of a fine. (3) Čl. 17 st. 5 can be read in conformity with the Directive.",
+  "reason": "The finding rests on čl. 17 st. 5 and čl. 36 st. 2 alone and does not mention čl. 36 st. 1 or Zakon o zaštiti okoliša čl. 128 st. 1; both use the Directive's wider group (people who may be endangered, or are likely to be affected). The quoted words can also be read in line with the Directive: a 'major accident' is by definition one leading to serious danger to human health or the environment (čl. 3 t. 13), the text says 'could have' consequences, and 'materijalne i zdravstvene' need not be read as requiring both kinds of harm in one person. The wording of čl. 17 st. 5 is narrower than the Directive on its face, and čl. 36 st. 1 does not repeat 'regularly', but that is a drafting weakness and not an irreconcilable conflict.",
+  "one_line": "The law on civil protection describes the people to be informed about chemical-accident risks more narrowly than the Seveso III Directive, but a neighbouring rule obliges the county to inform everyone who may be endangered, so no conflict is shown.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E169-01",
+  "bylaw": "2015/82/1567",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 17 st. 5 (2021/20/444); Pravilnik 2021/66/1281 čl. 36 st. 1 i 2",
+  "bylaw_quote": "pruža redovito i u najprimjerenijem obliku jasne i lako razumljive, preispitane i usklađene informacije o sigurnosnim mjerama i nužnom ponašanju u slučaju velike nesreće",
+  "eu_celex": "32012L0018",
+  "eu_version": "32012L0018",
+  "law_provision": "Direktiva 2012/18/EU čl. 14 st. 2 drugi podstavak prva rečenica i Prilog V",
+  "law_quote": "Informacije koje treba dostaviti u skladu s točkom (a) prvog podstavka ovog stavka uključuju najmanje informacije iz Priloga V.",
+  "strongest_defence": "Strongest defence: the operator must publish all the Annex V items (Uredba 2014/44/813 čl. 26 st. 1 and Prilog VI, updated at least yearly), the county must also inform the endangered population about risks, hazards, consequences and protection (Pravilnik čl. 36 st. 1), and 'information on safety measures and requisite behaviour' can be read in conformity with the Directive as including Annex V. It narrows the finding but does not defeat it. Publication is the separate duty in čl. 14 st. 1; st. 2 requires the information to be delivered without a request, and Annex V itself allows a mere pointer to an electronic source only in points 5 and 6 of Part 1. The Croatian texts separate the two channels: the Annex list is tied only to the operator's publication (Uredba čl. 26 st. 1), while the active notices (Uredba čl. 26 st. 2, Zakon čl. 17 st. 5, Pravilnik čl. 36) have their own, shorter content and do not refer to the list. A county reading them would not learn that it must send, for example, the operator's identity, the substances present or the date of the last site visit. Zakon o zaštiti okoliša čl. 128 st. 1 covers only the operator's activities and safety measures.",
+  "reason": "The Directive's minimum content for the information actively delivered around upper-tier establishments is clear and unconditional, and its transposition deadline passed on 31 May 2015. I found no Croatian provision that sets that minimum for the delivered information: read Zakon čl. 17 and 67, Pravilnik 2021/66/1281 čl. 30-40 and its Prilog, Uredba 2014/44/813 čl. 26-27 and Prilozi V-VI, 2017/31/694, Zakon o zaštiti okoliša čl. 128, and repeated the searches in my own words. The finding is overstated where it says the active duty covers only safety measures and behaviour: Pravilnik čl. 36 st. 1 also covers hazards, consequences and protection. What remains missing is the operator's identity, the activity, the names of the substances, the last site visit, the operator's duty to act and cross-border risk. The earlier bylaws (2014/30/534 čl. 42, then 2017/49/1131 čl. 43) listed some of these items, such as the operator and the substances, for the additional information accompanying the external plan; both are repealed and the current 2021/66/1281 čl. 37 no longer has that list. Not checked: case law on how precisely such lists must be transposed, and the State civil protection plan (2023/107/1538), which is not in the cache.",
+  "one_line": "Counties must send people who could be affected by an accident at an upper-tier (high-risk) chemical site information on dangers, safety measures and how to behave, but no Croatian rule we found says it must contain the full minimum list in Annex V of the Seveso III Directive, such as the operator, the substances on site and the last inspection date; people can still look these up in what the operator must publish.",
+  "needs": [],
+  "news": false
+ }
+]

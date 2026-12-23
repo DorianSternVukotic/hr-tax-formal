@@ -1,0 +1,61 @@
+[
+ {
+  "key": "E163-00",
+  "bylaw": "2017/117/2703",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 3 st. 1 (2024/27/405), u vezi s čl. 4 st. 1, čl. 20 st. 1 t. 1 i čl. 24 st. 2 (2021/52/1052)",
+  "bylaw_quote": "Smatra se da značajnu pregovaračku snagu u smislu ovoga Zakona ima kupac koji je ostvario ukupni godišnji prihod od najmanje 2.000.000,00 eura i koji je prihodovno snažniji od dobavljača",
+  "eu_celex": "32019L0633",
+  "eu_version": "32019L0633",
+  "law_provision": "Direktiva (EU) 2019/633 čl. 1 st. 2 treći podstavak (i uvodna izjava 11)",
+  "law_quote": "Odstupajući od prvog podstavka, ova se Direktiva primjenjuje u odnosu na prodaju poljoprivrednih i prehrambenih proizvoda od strane dobavljačâ čiji godišnji promet ne premašuje 350 000 000 EUR svim kupcima koji su javna tijela.",
+  "strongest_defence": "Čl. 2 st. 1 t. 1 and 7 expressly name public bodies as buyers, so the Act could be read in conformity with the Directive, and suppliers to public bodies are protected against late payment by the Financial Operations Act (2012/108/2361 čl. 12 and 14 as amended by 2013/81/1705: 30 days, exceptionally 60, longer terms void, fines in čl. 88.a). This fails: being named as a buyer does not lift the revenue test of čl. 3 st. 1, and the prohibition (čl. 4 st. 1), the Agency's power to find an infringement (čl. 20 st. 1 t. 1) and the fines (čl. 24 st. 2) all require significant bargaining power. A fine cannot be extended to a buyer below the statutory threshold by interpretation. The payment-deadline law covers one practice out of the Directive's list and gives no enforcement authority of the kind required by Articles 4 to 6.",
+  "reason": "Article 1(2), third subparagraph, removes the turnover comparison for public buyers: every supplier with turnover up to EUR 350 million is protected against all of them, and recital 11 says the Directive should apply to all public authorities acting as buyers. Article 9 allows only stricter national rules, so minimum harmonisation does not help. Croatian law applies one test to every buyer: at least EUR 2,000,000 of annual revenue and more revenue than the supplier; neither amending act (2021/52/1052, 2024/27/405) nor any other act found makes an exception for public bodies (nn_search: \"nepošten* trgovačk* praks* javn* tijel*\", \"značajn* pregovaračk* snag*\", \"poljoprivredn* prehrambe* proizvod* javn* tijel* kupac dobavljač* zabran*\", \"2019/633\", with and without --laws-only). The transposing rules had to apply from 1 November 2021; the present wording has been in force since 14 March 2024, and the 2021 version also had a revenue threshold (HRK 15 million).",
+  "one_line": "A food supplier with turnover up to EUR 350 million is not protected by Croatia's ban on unfair trading practices, or by the competition agency's fines, when the public body buying from it (for example a school, kindergarten or small municipality) has annual revenue below EUR 2 million or below the supplier's own, although EU law has required protection against all public buyers since 1 November 2021; the supplier keeps general contract law and the separate payment-deadline rules (30, at most 60 days).",
+  "needs": [],
+  "news": true
+ },
+ {
+  "key": "E163-01",
+  "bylaw": "2017/117/2703",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 5 st. 3 i 4 (2024/27/405) te st. 6 i 7 (2021/52/1052, 2024/27/405)",
+  "bylaw_quote": "odnosno računa ili od dana zaprimanja računa",
+  "eu_celex": "32019L0633",
+  "eu_version": "32019L0633",
+  "law_provision": "Direktiva (EU) 2019/633 čl. 3 st. 1 t. (a) podt. i. i ii.",
+  "law_quote": "više od 30 dana nakon datuma isporuke ili više od 30 dana nakon datuma na koji je utvrđen iznos koji treba platiti, ovisno o tome koji od ta dva datuma nastupa kasnije",
+  "strongest_defence": "The Directive does not define the date on which the amount payable is set. The Croatian text counts only from an invoice \"na kojem je utvrđen iznos koji treba platiti\", so it can be read as naming the moment when the amount becomes set towards the buyer: receipt of the supplier's own invoice. Where the buyer sets the amount, čl. 5 st. 8 starts the period at delivery or at the end of the delivery period, exactly as the Directive does. This defence is plausible but not conclusive, because the Croatian text lists the invoice date and the date of its receipt separately and takes the latest.",
+  "reason": "The Directive has two possible starting dates; Croatian law has delivery (or the end of the delivery period), the date of the invoice or purchase slip, and the date the invoice is received, and the latest one counts. The two texts agree only if the amount is \"set\" when the invoice reaches the buyer; if it is set by the contract and the delivery, or on the date of the invoice, Croatian law allows later payment than the Directive. Neither the articles nor recitals 17 and 18 say which reading is right, and no ruling on the point is in the cache. The supplier controls when the invoice is issued, so the possible extension is usually the time between issue and receipt.",
+  "one_line": "Croatian law lets a food buyer count the 30- or 60-day payment period from the day it receives the supplier's invoice; whether that is later than EU law allows depends on when the amount payable counts as set, which the Directive does not define.",
+  "needs": [
+   "32011L0007"
+  ],
+  "news": false
+ },
+ {
+  "key": "E163-02",
+  "bylaw": "2017/117/2703",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 3 st. 2 (2021/52/1052)",
+  "bylaw_quote": "ukupni godišnji prihod kupca izračunava se tako da se ukupnom godišnjem prihodu odnosno primicima kupca ostvarenima na području Republike Hrvatske pribrajaju ukupni godišnji prihodi odnosno primici njegovih povezanih društava na svjetskoj razini",
+  "eu_celex": "32019L0633",
+  "eu_version": "32019L0633; 32003H0361 (eng)",
+  "law_provision": "Direktiva (EU) 2019/633 čl. 1 st. 2 drugi podstavak, u vezi s čl. 6 Priloga Preporuci 2003/361/EZ",
+  "law_quote": "Godišnji promet dobavljača i kupaca iz prvog podstavka točaka od (a) do (e) treba razumjeti u skladu s odgovarajućim dijelovima Priloga Preporuci Komisije 2003/361/EZ (8), a posebno člancima 3., 4. i 6. tog Priloga",
+  "strongest_defence": "Čl. 2 st. 1 t. 10 of the same Act defines total annual revenue without a territorial limit and \"u smislu odredbi članaka 3., 4. i 6. Priloga Preporuke Komisije\", so čl. 3 st. 2 could be read in its light; linked companies are counted worldwide, and a buyer without linked companies falls under čl. 3 st. 1, which has no territorial limit. This does not remove the conflict: t. 10 itself sends the calculation to čl. 3 (\"kako je to propisano člankom 3. ovoga Zakona\"), and čl. 3 st. 2 says in terms that the buyer's own revenue is that earned in Croatia. Reading those words out would go against the text. The contradiction inside the Act is why the confidence is only argument.",
+  "reason": "The Annex to Recommendation 2003/361/EC was read in the cache (English text): under Article 6(2) the data of an enterprise with linked or partner enterprises are its own accounts, plus partners pro rata, plus 100 % of linked enterprises; nothing limits the enterprise's own turnover to one country. Čl. 3 st. 2 counts only the buyer's own revenue earned in Croatia and does not mention partner enterprises. A buyer from another Member State whose own sales are mostly outside Croatia and whose linked companies are small can therefore fall below EUR 2 million, or below the supplier's revenue, and escape the prohibition, although the Act covers sales where only one party is established in the EU (čl. 1 st. 3) and Article 5(1) of the Directive lets the supplier complain in its own Member State. The effect is narrow: large groups will usually pass the threshold through their linked companies.",
+  "one_line": "When a food buyer has linked companies, Croatian law counts only the buyer's own revenue earned in Croatia (plus the linked companies' worldwide revenue), so a foreign buyer with large sales of its own elsewhere can fall below the EUR 2 million threshold and outside the ban, although the EU Directive counts the whole turnover; another article of the same Act points to the correct EU method.",
+  "needs": [],
+  "news": false
+ }
+]

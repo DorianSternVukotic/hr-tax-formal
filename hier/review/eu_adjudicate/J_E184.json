@@ -1,0 +1,328 @@
+[
+ {
+  "key": "E184-00",
+  "a": {
+   "id": "E184-1",
+   "bylaw": "2018/46/859",
+   "title": "Zakon o prijenosu i obradi podataka o putnicima u zračnom prometu (PNR)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 18 st. 1 (2023/47/809); čl. 1 st. 2",
+   "bylaw_quote": "ako su ti podaci potrebni za određeni slučaj sprječavanja, otkrivanja, provođenja istraživanja i vođenja kaznenog postupka ili izvršavanja kaznenih sankcija",
+   "eu_celex": "32016L0681",
+   "law_provision": "Direktiva (EU) 2016/681 čl. 1 st. 2",
+   "law_quote": "Podaci iz PNR-a prikupljeni u skladu s ovom Direktivom mogu se obrađivati samo u svrhu sprečavanja, otkrivanja, istrage i kaznenog progona",
+   "searched": "",
+   "explanation": "Since 11 May 2023 the Act adds a fifth purpose, enforcement of criminal sanctions, for processing PNR data (čl. 1(2), 5(2), 12(1) second indent, 18(1) and 19(1)). The Directive limits processing to prevention, detection, investigation and prosecution of terrorism and serious crime ('only'). Passenger data may therefore be searched and disclosed, for example to locate a convicted person, for a purpose the Directive does not allow.",
+   "defence": "Enforcement of a sentence can be seen as the last stage of prosecution; the offences are still limited to terrorism and serious crime; Directive (EU) 2016/680 treats enforcement of penalties as part of the same law-enforcement field.",
+   "needs": [
+    "62019CJ0817"
+   ],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E184-01",
+  "a": {
+   "id": "E184-2",
+   "bylaw": "2018/46/859",
+   "title": "Zakon o prijenosu i obradi podataka o putnicima u zračnom prometu (PNR)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 28 st. 3 (2023/47/809)",
+   "bylaw_quote": "Pravo pristupa iz stavka 1. ovog članka ne odnosi se na podatke koji su depersonalizirani sukladno članku 25. ovog Zakona.",
+   "eu_celex": "32016L0681",
+   "law_provision": "Direktiva (EU) 2016/681 čl. 13 st. 1",
+   "law_quote": "svaki putnik ima jednako pravo na zaštitu svojih osobnih podataka, pravâ pristupa, ispravljanja, brisanja i ograničavanja",
+   "searched": "",
+   "explanation": "The Act removes the passenger's right of access to all data that have been depersonalised, which under čl. 25 happens six months after transfer and lasts until deletion at five years. Depersonalised data are only masked (they can be re-identified under čl. 25(4)-(5)), so they remain the passenger's personal data. The Directive gives every passenger the right of access and allows no blanket exclusion by category.",
+   "defence": "Art. 15 of Directive 2016/680 and čl. 16 of the general law allow restrictions of access, and showing masked data might require re-identification. Those restrictions must be necessary and proportionate, not a blanket removal for four and a half years.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E184-02",
+  "a": {
+   "id": "E184-3",
+   "bylaw": "2018/46/859",
+   "title": "Zakon o prijenosu i obradi podataka o putnicima u zračnom prometu (PNR)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 25 st. 5 (2018/46/859)",
+   "bylaw_quote": "Ponovno otkrivanje potpunih podataka iz stavka 4. ovog članka odobrava voditelj jedinice za informacije o putnicima",
+   "eu_celex": "32016L0681",
+   "law_provision": "Direktiva (EU) 2016/681 čl. 12 st. 3 toč. (b)",
+   "law_quote": "ii. drugo nacionalno tijelo koje je prema nacionalnom pravu nadležno provjeriti jesu li ispunjeni uvjeti za objavu",
+   "searched": "",
+   "explanation": "After six months full PNR data may be disclosed only with approval of a judicial authority or of another national authority competent to verify the conditions, with the PIU data protection officer informed. Croatia lets the head of the PIU itself, the unit that wants to use the data, approve. The same applies to full data sent to domestic authorities, other PIUs and Europol (čl. 18(2), which refers to čl. 25).",
+   "defence": "The head of the unit could be regarded as a national authority under national law and the data protection officer checks afterwards. But point (ii) says 'other' national authority and places it beside a judicial authority.",
+   "needs": [
+    "62019CJ0817"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E184-03",
+  "a": {
+   "id": "E184-4",
+   "bylaw": "2018/46/859",
+   "title": "Zakon o prijenosu i obradi podataka o putnicima u zračnom prometu (PNR)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 1 toč. 18 (2018/46/859)",
+   "bylaw_quote": "(API) (broj i vrsta putne isprave, državljanstvo, ime i prezime, datum rođenja, naziv graničnog prijelaza na kojem će ući u Republiku Hrvatsku, oznaku leta, vrijeme polaska i dolaska, ukupan broj putnika, prvo mjesto ukrcaja)",
+   "eu_celex": "32016L0681",
+   "law_provision": "Direktiva (EU) 2016/681 Prilog I. toč. 18 i čl. 8 st. 1-2",
+   "law_quote": "uključujući vrstu, broj, zemlju izdavanja i datum isteka roka važenja bilo kojeg osobnog dokumenta, državljanstvo, prezime, ime, spol, datum rođenja",
+   "searched": "",
+   "explanation": "The Croatian API list, copied from the border control law, leaves out sex, the document's country of issue and expiry date, the carrier, the departure and arrival dates and the airports, all named in Annex I point 18. Under čl. 10(3) the PIU must permanently delete data not listed in čl. 10(1). Carriers are therefore not clearly obliged to send, and the PIU may not keep, data the Directive requires Member States to collect.",
+   "defence": "Point 18 opens with 'complete and accurate information on passengers', so the parenthesis could be read as illustrative, and other points (route, travel dates) cover part of the missing items. Sex, country of issue and expiry date are not covered elsewhere.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-04",
+  "a": {
+   "id": "E184-5",
+   "bylaw": "2018/46/859",
+   "title": "Zakon o prijenosu i obradi podataka o putnicima u zračnom prometu (PNR)",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 9 (2018/46/859)",
+   "bylaw_quote": "Jedinica za informacije o putnicima obrađuje podatke iz evidencije podataka o putnicima na sigurnoj lokaciji.",
+   "eu_celex": "32016L0681",
+   "law_provision": "Direktiva (EU) 2016/681 čl. 6 st. 8",
+   "law_quote": "PIU provodi pohranu, obradu i analizu podataka iz PNR-a isključivo na sigurnoj lokaciji ili lokacijama unutar državnog područja država članica.",
+   "searched": "nn_search 'sigurn* lokacij* putnic*' (all acts): only čl. 9 of 2018/46/859 is relevant; Uredba o unutarnjem ustrojstvu MUP not read for a location rule.",
+   "explanation": "The Act requires a secure location but drops the condition that storage, processing and analysis take place only within the territory of the Member States. Nothing in the Act prevents PNR data being stored or processed in a third country, for instance by a hosting provider.",
+   "defence": "The PIU is a unit of the Ministry of the Interior and will in practice use domestic systems; the general rules on third-country transfers still apply to transfers to other controllers.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-05",
+  "a": {
+   "id": "E184-6",
+   "bylaw": "2018/46/859",
+   "title": "Zakon o prijenosu i obradi podataka o putnicima u zračnom prometu (PNR)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 18 st. 6 (2023/47/809)",
+   "bylaw_quote": "ako se tijekom aktivnosti obrade ili korištenja tih podataka otkriju takva kaznena djela ili sumnja na njihovo postojanje",
+   "eu_celex": "32016L0681",
+   "law_provision": "Direktiva (EU) 2016/681 čl. 7 st. 4-5",
+   "law_quote": "kada se druga kaznena djela ili sumnja na njihovo postojanje otkriju tijekom aktivnosti progona koja proizlazi iz takve obrade",
+   "searched": "",
+   "explanation": "The Directive's exception covers other offences discovered during enforcement action that follows from the processing. Croatia extends it to offences discovered while merely processing or using the data, for any offence prosecuted ex officio or on motion, including minor ones. This widens use beyond the terrorism and serious-crime purpose of Art. 7(4).",
+   "defence": "Art. 7(5) preserves national law-enforcement powers, and a prosecutor who learns of an offence is bound by the legality principle; the wording can be read as referring to follow-up action.",
+   "needs": [
+    "62019CJ0817"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-08",
+  "a": {
+   "id": "E184-9",
+   "bylaw": "2018/68/1391",
+   "title": "Zakon o zaštiti fizičkih osoba u vezi s obradom i razmjenom osobnih podataka (kaznene svrhe)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 50 st. 1 (2018/68/1391)",
+   "bylaw_quote": "Ispitanik ili osoba koje ga je ovlaštena zastupati može u roku od 30 dana od dana saznanja za moguću povredu nadzornom tijelu podnijeti prigovor",
+   "eu_celex": "32016L0680",
+   "law_provision": "Direktiva (EU) 2016/680 čl. 52 st. 1",
+   "law_quote": "države članice osiguravaju da svaki ispitanik ima pravo podnijeti pritužbu jednom nadzornom tijelu",
+   "searched": "nn_search '2018/68*' and the law text: no later amendment; GDPR implementing act does not apply to this processing.",
+   "explanation": "The Act makes the complaint to the supervisory authority subject to a 30-day time limit from learning of the possible breach. The Directive grants the right without any time limit. A data subject who learns of unlawful police processing and waits more than 30 days loses the complaint and with it the route to judicial review of the decision under čl. 50(4).",
+   "defence": "Member States have procedural autonomy and may set reasonable time limits; a continuing breach may restart the period, and čl. 18 indirect access has no such limit. No provision of the Directive permits a limit on the complaint.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E184-09",
+  "a": {
+   "id": "E184-10",
+   "bylaw": "2018/68/1391",
+   "title": "Zakon o zaštiti fizičkih osoba u vezi s obradom i razmjenom osobnih podataka (kaznene svrhe)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 12 st. 1 (2018/68/1391)",
+   "bylaw_quote": "Odluka koja proizvodi pravni učinak za ispitanika ne može se temeljiti samo na automatiziranoj obradi.",
+   "eu_celex": "32016L0680",
+   "law_provision": "Direktiva (EU) 2016/680 čl. 11 st. 1",
+   "law_quote": "koja proizvodi negativne pravne učinke za ispitanika ili na njega znatno utječe, osim ako je odobrena pravom Unije ili pravom države članice",
+   "searched": "nn_search 'ljudsk* intervencij*' --laws-only: no hit concerning automated decisions in criminal-law processing.",
+   "explanation": "The general ban omits decisions that significantly affect the data subject without producing a legal effect, so such solely automated decisions need no legal basis at all. Where čl. 12(2) authorises automated decisions it asks only for 'appropriate protection' and never guarantees the minimum safeguard of Art. 11(1), the right to obtain human intervention by the controller.",
+   "defence": "Čl. 12(2) speaks of decisions that 'produce or affect a legal effect', and 'odgovarajuća zaštita prava' can be read to include human intervention. Neither reading restores the omitted 'significantly affects' limb.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-11",
+  "a": {
+   "id": "E184-12",
+   "bylaw": "2018/68/1391",
+   "title": "Zakon o zaštiti fizičkih osoba u vezi s obradom i razmjenom osobnih podataka (kaznene svrhe)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 36 st. 2 (2018/68/1391)",
+   "bylaw_quote": "potreban za sprječavanje neposredne i ozbiljne prijetnje javnoj sigurnosti ili drugim bitnim interesima druge zemlje",
+   "eu_celex": "32016L0680",
+   "law_provision": "Direktiva (EU) 2016/680 čl. 35 st. 2",
+   "law_quote": "sprečavanje neposredne i ozbiljne prijetnje javnoj sigurnosti države članice ili treće zemlje ili bitnim interesima države članice",
+   "searched": "",
+   "explanation": "Onward transfer to a third country without the prior authorisation of the originating Member State is allowed by the Directive to protect the essential interests of a Member State only. The Croatian wording extends the exception to the essential interests of any 'other country', including a third country.",
+   "defence": "'Druge zemlje' may be a translation slip meant to refer to Member States and can be read in conformity with the Directive.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-12",
+  "a": {
+   "id": "E184-13",
+   "bylaw": "2018/68/1391",
+   "title": "Zakon o zaštiti fizičkih osoba u vezi s obradom i razmjenom osobnih podataka (kaznene svrhe)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 26 st. 2 (2018/68/1391)",
+   "bylaw_quote": "Bilježenje postupaka obrade odnosi se i na datum i vrijeme obrade podataka te, ako je moguće, identitet osobe koja je obavila uvid ili otkrila osobne podatke, kao i identitet primatelja takvih osobnih podataka.",
+   "eu_celex": "32016L0680",
+   "law_provision": "Direktiva (EU) 2016/680 čl. 25 st. 1",
+   "law_quote": "Zapisi o obavljanju uvida i otkrivanju omogućuju da se ustanovi obrazloženje, datum i vrijeme takvih postupaka",
+   "searched": "law text of 2018/68/1391 (čl. 25-30): no other rule on the content of logs.",
+   "explanation": "Logs of consultation and disclosure must make it possible to establish the justification of the operation. The Act lists date, time, user and recipient but not the justification, which is the element that lets a supervisor detect unlawful look-ups.",
+   "defence": "Čl. 26(3) says logs serve to check lawfulness, which may imply recording the reason; čl. 55 covers legacy systems until 2023.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-13",
+  "a": {
+   "id": "E184-14",
+   "bylaw": "2018/68/1391",
+   "title": "Zakon o zaštiti fizičkih osoba u vezi s obradom i razmjenom osobnih podataka (kaznene svrhe)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 9 (2018/68/1391)",
+   "bylaw_quote": "Obrada osobnih podataka, različita od svrhe iz članka 1. ovoga Zakona, dopuštena je ako je:",
+   "eu_celex": "32016L0680",
+   "law_provision": "Direktiva (EU) 2016/680 čl. 4 st. 2 i čl. 9 st. 1",
+   "law_quote": "Osobni podaci koje nadležna tijela prikupljaju za svrhe utvrđene u članku 1. stavku 1. ne smiju se obrađivati u svrhe koje su različite od onih utvrđenih u članku 1. stavku 1. osim ako je takva obrada odobrena pravom Unije ili pravom države članice.",
+   "searched": "",
+   "explanation": "Art. 4(2) of the Directive concerns another law-enforcement purpose; for purposes outside it Art. 9(1) requires authorisation by law and applies the GDPR. Čl. 6(9) instead allows processing for any 'other lawful purpose' if the controller is authorised to process such data and the processing is necessary and proportionate, without requiring a law that authorises that purpose.",
+   "defence": "Čl. 10(1) states correctly that other purposes need a special regulation and fall under the GDPR, so čl. 6(9) can be read together with it. This is then an internal contradiction.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-19",
+  "a": {
+   "id": "E184-20",
+   "bylaw": "2018/94/1816",
+   "title": "Zakon o nabavi i posjedovanju oružja građana",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 1 toč. 8 (2018/94/1816)",
+   "bylaw_quote": "dugo vatreno oružje su puške s glatkom, užljebljenom ili kombinacijom užlijebljenih i glatkih cijevi, čija je cijev duža od 30 cm ili čija ukupna dužina prelazi 60 cm",
+   "eu_celex": "32021L0555",
+   "law_provision": "Direktiva (EU) 2021/555 Prilog I. dio IV. toč. (a)-(b)",
+   "law_quote": "„kratko vatreno oružje” znači oružje čija cijev nije duža od 30 cm ili čija ukupna dužina oružja ne prelazi 60 cm",
+   "searched": "",
+   "explanation": "In the Directive a long firearm is any firearm that is not short, so it needs both a barrel over 30 cm and a length over 60 cm. The Act uses 'or', so a firearm meeting only one limit is at once long and short (čl. 6(1) point 12). The classification decides which magazine limit (10 or 20 rounds) makes a semi-automatic a prohibited category A firearm (čl. 7(1) point 7).",
+   "defence": "The Act can be read so that the definition of a short firearm prevails, which gives the Directive's result.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-20",
+  "a": {
+   "id": "E184-21",
+   "bylaw": "2018/94/1816",
+   "title": "Zakon o nabavi i posjedovanju oružja građana",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 1 toč. 2 (2018/94/1816)",
+   "bylaw_quote": "bitni dijelovi vatrenog oružja su odvojivi dijelovi koji su prilikom ispaljivanja streljiva opterećeni tlakom",
+   "eu_celex": "32021L0555",
+   "law_provision": "Direktiva (EU) 2021/555 čl. 1 st. 1 toč. 2",
+   "law_quote": "„bitan dio” znači cijev, kućište, uvodnik metaka, gornji ili donji uvodnik, ako je primjenjivo",
+   "searched": "Zakon o eksplozivnim tvarima 2017/70/1657 čl. 3 toč. 2 read: defines essential parts even more narrowly (barrel, bolt, receiver).",
+   "explanation": "The Directive lists essential components by name, including the lower receiver. The Act restricts them to parts under pressure on firing (those bearing proof marks), so a part such as a lower receiver that bears no such load falls outside the category A-C regime although the Directive treats it as a firearm component subject to authorisation and registration.",
+   "defence": "The list that follows ('to su cijev..., kućište, mehanizam za bravljenje') includes the receiver, which may be read to cover upper and lower receivers.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-21",
+  "a": {
+   "id": "E184-22",
+   "bylaw": "2018/94/1816",
+   "title": "Zakon o nabavi i posjedovanju oružja građana",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 27 st. 1 (2018/94/1816)",
+   "bylaw_quote": "smiju bez odobrenja nadležnog tijela nabavljati oružje kategorije C",
+   "eu_celex": "32021L0555",
+   "law_provision": "Direktiva (EU) 2021/555 čl. 5 i 6 st. 1",
+   "law_quote": "države članice dozvoljavaju nabavu i posjedovanje vatrenog oružja samo osobama koje za to imaju dobar razlog i:",
+   "searched": "all occurrences of 'kategorije C' in 2018/94/1816 read (čl. 26, 27, 46, 70-72): no conditions for čl. 27 acquisition.",
+   "explanation": "Category C includes items that are firearms under the Directive (firearms converted to fire blanks or for acoustic use, and deactivated firearms, čl. 7(3) points 1-2). Any person over 21 (18 for some groups) may acquire them with only a later registration: no good reason and no check that the person is unlikely to be a danger (criminal record, health), which čl. 11(2)-(3) require only for category B and collectors.",
+   "defence": "Art. 5 allows category C to be 'specifically permitted' under national law and Art. 11 only requires declaration; čl. 15-16 (health notification) and čl. 49 (temporary seizure) give some control, and converted or deactivated items pose less risk.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-22",
+  "a": {
+   "id": "E184-23",
+   "bylaw": "2018/94/1816",
+   "title": "Zakon o nabavi i posjedovanju oružja građana",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 46 st. 2 (2018/94/1816)",
+   "bylaw_quote": "u čijem posjedu nađe spremnik koji se može pričvrstiti na poluautomatsko ili repetirajuće vatreno oružje sa središnjom udarnom iglom",
+   "eu_celex": "32021L0555",
+   "law_provision": "Direktiva (EU) 2021/555 čl. 13 st. 1 drugi podstavak",
+   "law_quote": "dopušta se samo onim osobama kojima je izdano odobrenje u skladu s člankom 9. ili odobrenje koje je potvrđeno, obnovljeno ili produljeno na temelju članka 10. stavka 5.",
+   "searched": "nn_search 'spremnik* naboj*' (all acts): only 2018/94/1816 čl. 7 and 46, the 2026 hunting amendment (hunting use) and state-body weapon decrees; 2017/70/1657 and KZ not searched for every wording.",
+   "explanation": "The Directive forbids the acquisition of high-capacity magazines (over 20 rounds, or over 10 for long firearms) by anyone without a category A authorisation. The Act only withdraws the documents of an existing holder found with such a magazine; it does not prohibit acquisition or possession by others and čl. 70-74 carry no offence for it.",
+   "defence": "Category A includes ammunition and weapons with such magazines inserted, and holders of weapon documents are deterred by čl. 46(2). A person without documents faces nothing under this Act.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E184-23",
+  "a": {
+   "id": "E184-24",
+   "bylaw": "2018/94/1816",
+   "title": "Zakon o nabavi i posjedovanju oružja građana",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 54 st. 2 (2018/94/1816)",
+   "bylaw_quote": "nije potrebno ako je oružje koje se nosi i prenosi upisano u europsku oružnu propusnicu i ako osoba predoči poziv ili drugi dokaz",
+   "eu_celex": "32021L0555",
+   "law_provision": "Direktiva (EU) 2021/555 čl. 17 st. 2",
+   "law_quote": "lovci i sudionici u rekonstrukciji povijesnih događaja u pogledu vatrenog oružja razvrstanog u kategoriju C i sportski strijelci u pogledu vatrenog oružja razvrstanog u kategoriju B ili C",
+   "searched": "",
+   "explanation": "The Directive's travel without prior authorisation is limited by category: hunters and re-enactors only for category C, sport shooters also B (and authorised A). The Act (also čl. 53(1) and 55) applies it to any firearm listed in the pass for any of these activities, so a hunter may travel into Croatia with a category B firearm without authorisation.",
+   "defence": "Art. 3 allows only stricter rules, but čl. 53(1) limits entry to weapons that may be possessed under the Act, and the pass must carry the host state's prohibition notes. Many hunting rifles that are B under Croatian law are C under the Directive, where the rule is correct.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

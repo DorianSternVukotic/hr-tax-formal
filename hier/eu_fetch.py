@@ -226,9 +226,11 @@ def recitals() -> None:
 
 
 def raw() -> None:
-    for c in sys.argv[2:]:
-        got = "cached" if path(c, "hrv").exists() or path(c, "eng").exists() else None
-        for lang in ("hrv", "eng"):
+    for arg in sys.argv[2:]:
+        c, _, only = arg.partition(":")         # "32010L0075:eng" also keeps the English text next to the Croatian one
+        langs = (only,) if only else ("hrv", "eng")
+        got = "cached" if any(path(c, lang).exists() for lang in langs) else None
+        for lang in langs:
             if got:
                 break
             body = get(c, lang)

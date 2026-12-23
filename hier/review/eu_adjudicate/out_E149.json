@@ -1,0 +1,44 @@
+[
+ {
+  "key": "E149-00",
+  "bylaw": "2014/14/267",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 5 st. 5 Zakona o osnivanju Agencije za ugljikovodike (2021/84/1561 čl. 4)",
+  "bylaw_quote": "Agencija može povjeriti energetskom subjektu s registriranim sjedištem u Republici Hrvatskoj, specijaliziranom za obavljanje poslova skladištenja, skladištenje obveznih zaliha nafte i naftnih derivata u objektima u vlasništvu Agencije te upravljanje tim objektima.",
+  "eu_celex": "32014L0024",
+  "eu_version": "02014L0024-20260101; also read: 12016E049, 12016E056, 32006L0123 (arts 1-3, 14, 15, 17, recital 57), 02009L0119-20200101 (arts 5, 7, 8)",
+  "law_provision": "UFEU čl. 49. (i čl. 56.); Direktiva 2014/24/EU čl. 18. st. 1.; usp. Direktiva 2006/123/EZ čl. 14. t. 1. i 3.",
+  "law_quote": "Javni naručitelji se prema gospodarskim subjektima ponašaju jednako i bez diskriminacije te djeluju na transparentan i razmjeran način.",
+  "strongest_defence": "Public security: these are the State's emergency oil stocks, and Arts 52 and 62 TFEU (not in the cache) allow proportionate security exceptions; Art 15(2)-(3) of Directive 2014/24 also releases contracts that need special security measures. It does not hold on the texts read: the condition is general, gives no reason, and Art 15 requires that less drastic measures would not suffice. The tanks belong to the Agency, the operator needs a Croatian energy licence, and art. 16(5) of the oil market act already gives the Agency unannounced access to the store and its records, so the location of the operator's registered seat adds nothing visible to security. Second defence, a conforming reading in which a Croatian branch counts as a 'registered seat in Croatia': the Companies Act (art. 611(1), art. 612) uses 'registrirano sjedište' precisely to tell foreign companies from Croatian ones and lets the foreign ones work here through a branch, so the wording points the other way. Third, art. 4(1) of the Public Procurement Act and art. 14 of the Services Act state the right principle, but the 2021 provision is later and specific; this lowers the severity, it does not remove the conflict.",
+  "reason": "Confirmed, but not on the ground the reviewer quoted: Art 7(3)(b) of Directive 2009/119 only permits delegation to economic operators and says nothing about their seat. The conflict is with the free movement rules that bind the Agency, a public institution founded and financed by the State, when it hands this work to someone. Art 49 TFEU prohibits restrictions on establishment, expressly including the setting up of branches, and Art 18(1) of Directive 2014/24 requires equal treatment of economic operators. A statute that names only operators with a registered seat in Croatia excludes a company seated in another Member State even if it has a Croatian branch and a Croatian licence. Art 14(1) and (3) of Directive 2006/123 prohibits the same kind of condition (location of the registered office) for service activities, but its recital 57 leaves procurement contracts aside, so it is cited only for comparison. The wording was reintroduced in 2021 and no later amendment was found. CJEU case law on seat requirements was not checked; whether the Agency has in fact outsourced such storage is not known from the texts.",
+  "one_line": "Since 2017 the law on the Croatian Hydrocarbon Agency has allowed it to entrust the running of its own emergency oil storage only to energy companies with a registered seat in Croatia, which shuts out companies from other EU states even if they have a Croatian branch; they can still set up a Croatian subsidiary, and the rule does not cover storage in facilities the Agency does not own.",
+  "needs": [
+   "12016E052",
+   "12016E054",
+   "12016E062"
+  ],
+  "news": false
+ },
+ {
+  "key": "E149-01",
+  "bylaw": "2014/19/360",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_penalties",
+  "bylaw_provision": "čl. 27 st. 1 (2019/96/1862 čl. 8)",
+  "bylaw_quote": "Novčanom kaznom u iznosu od 20.000,00 kuna do 500.000,00 kuna kaznit će se za prekršaj pravna osoba koja je energetski subjekt ako:",
+  "eu_celex": "32009L0119",
+  "eu_version": "02009L0119-20200101",
+  "law_provision": "Direktiva 2009/119/EZ čl. 21. u vezi s čl. 5. st. 1.",
+  "law_quote": "Države članice utvrđuju pravila o sankcijama za kršenje nacionalnih odredaba usvojenih u skladu s ovom Direktivom i donose mjere koje su potrebne za osiguranje njihove primjene. Takve su sankcije učinkovite, proporcionalne i odvraćajuće.",
+  "strongest_defence": "Other Croatian laws supply the sanction, and the defence holds. Art. 18(1)(1) of the Energy Act (2012/120/2583) lets the regulator withdraw the licence of an operator that does not carry on the activity in the way prescribed by law, first temporarily and then permanently; a company storing oil for the Agency needs that licence (oil market act, art. 4(2) and (4)). Art. 232 of the Criminal Code (2011/125/2498) punishes the appropriation of entrusted goods with up to three years in prison, and six months to five years if the value is large. The storer is also liable in damages under art. 745 of the Obligations Act.",
+  "reason": "It is true that arts 27 and 28 of the oil market act, as replaced in 2019, list no fine for breach of the second sentence of art. 16(1) (no handling of the Agency's stocks without its written consent). Art 21 of the Directive, however, asks for effective penalties in national law, not for a fine in this particular act. The serious case, a storer selling or using up the Agency's oil, is a crime under art. 232 of the Criminal Code, and any unlawful way of operating the store can cost the operator its licence under the Energy Act. Arts 27(1)(4)-(7) in addition punish the refusal of warehouse receipts, access, inspection and records, which is how such a breach would be discovered. What is left without a specific fine is mainly moving or mixing stocks without consent and without appropriation, too little to show a failure to provide sanctions.",
+  "one_line": "The oil market law has no specific fine for touching the State's emergency oil stocks without the Agency's consent, but loss of the operating licence and the criminal offence of embezzlement cover the serious cases, so EU law is not shown to be breached.",
+  "needs": [],
+  "news": false
+ }
+]

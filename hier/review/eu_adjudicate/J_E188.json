@@ -1,0 +1,124 @@
+[
+ {
+  "key": "E188-00",
+  "a": {
+   "id": "E188-1",
+   "bylaw": "2025/89/1231",
+   "title": "Review of the disproportionate-burden assessment is imposed only on radio-equipment inspectors",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 22 st. 4 (2025/89/1231)",
+   "bylaw_quote": "Ako se gospodarski subjekt poziva na članak 17. ovoga Zakona, pri provođenju inspekcijskog nadzora tržišta proizvoda nadležni inspektor iz stavka 2. ovoga članka:",
+   "eu_celex": "32019L0882",
+   "law_provision": "Direktiva (EU) 2019/882 čl. 19 st. 2; čl. 23 st. 1 t. (a)",
+   "law_quote": "Ako se gospodarski subjekt poziva na članak 14. ove Direktive, pri provođenju nadzora tržišta proizvoda relevantna tijela za nadzor tržišta:",
+   "searched": "Read čl. 16, 17, 22, 23, 25, 26 and the 2026 amendment 2026/114/1371 (it added st. 5-7 to čl. 22 but left st. 4 unchanged); no other provision tells anyone to review the assessment.",
+   "explanation": "Art. 19(2) requires market surveillance authorities to check that the Art. 14 assessment was made, to review it and its use of the Annex VI criteria, and to check compliance. Čl. 22(4) places this only on the inspector of paragraph 2 (HAKOM, radio equipment); the State Inspectorate, which under paragraph 3 supervises all other products, is left out. Art. 23(1)(a) applies Art. 19(2) mutatis mutandis to services, and the Act has no corresponding review duty for service supervisors either; they may only demand a copy (čl. 17(4)).",
+   "defence": "The reference to paragraph 2 is an evident drafting slip; the State Inspectorate has general inspection powers, may demand the assessment (čl. 17(4)) and can read the duty in conformity with the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E188-01",
+  "a": {
+   "id": "E188-2",
+   "bylaw": "2025/89/1231",
+   "title": "No duty to act on another Member State's restrictive measure or on a justified safeguard measure",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 23 st. 14 i čl. 24 (2025/89/1231)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0882",
+   "law_provision": "Direktiva (EU) 2019/882 čl. 20 st. 6 i 8; čl. 21 st. 2",
+   "law_quote": "Ako se nacionalna mjera iz stavka 1. smatra opravdanom, sve države članice poduzimaju potrebne mjere kojima se osigurava povlačenje nesukladnog proizvoda s njihova tržišta te o tome obavješćuju Komisiju.",
+   "searched": "Read čl. 23-24; grep of the Act for 'opravdan'; tools/nn_search.py --laws-only 'Komisij* opravdan* povlačenj* proizvod* država članica' and 'nesukladn* proizvod* opravdan* sve države članice povuk*' (no hits). Zakon o tehničkim zahtjevima za proizvode (notified measure) was not read article by article.",
+   "explanation": "When another Member State's (or, after a Union safeguard procedure, any) national measure is held justified, every Member State must withdraw the product and inform the Commission. Čl. 24 only covers Croatia's own measures (deemed justified, or to be revoked). Čl. 23(14) turns the Art. 20(6) duty to inform about measures taken into a mere power ('ovlašten je obavijestiti'), and nothing carries out Art. 20(8).",
+   "defence": "Inspectors can act against a non-compliant product under čl. 23(5) on their own findings, and a Commission decision addressed to all Member States binds Croatia directly.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E188-07",
+  "a": {
+   "id": "E188-8",
+   "bylaw": "2025/89/1232",
+   "title": "No fine for failing to notify an incident, to apply resilience measures or to obey inspectors' orders",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 47 i 48 (2025/89/1232)",
+   "bylaw_quote": "nadležnom i koordinativnom tijelu u propisanom roku ne dostavi izvješće o incidentu (članak 32. stavak 3.)",
+   "eu_celex": "32022L2557",
+   "law_provision": "Direktiva (EU) 2022/2557 čl. 22",
+   "law_quote": "Države članice utvrđuju pravila o sankcijama koje se primjenjuju na kršenja nacionalnih mjera donesenih na temelju ove Direktive",
+   "searched": "Read čl. 45-49 in full; tools/nn_search.py 'inspektor* civiln* zaštit* kaznit*' (Zakon o sustavu civilne zaštite fines cover only its own duties).",
+   "explanation": "Čl. 47-48 fine the late detailed report (čl. 32(3)) but not failure to give the initial notification within 24 hours (čl. 32(2)). They also do not fine failure to apply or annually update the security plan and its measures (čl. 23-24), failure to carry out an inspector's order (čl. 45(3) only lets a misdemeanour procedure be started, without creating an offence), or the European-significance notification (čl. 41(1)). Art. 22 requires effective and dissuasive penalties for infringements of the national measures.",
+   "defence": "Art. 22 leaves the choice of which breaches to penalise and of the sanction; čl. 47(1) fines failure to take protective action after an incident, and inspectors can order remedies. Enforcement of orders under general administrative-enforcement rules was not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E188-08",
+  "a": {
+   "id": "E188-9",
+   "bylaw": "2025/89/1232",
+   "title": "Resilience plan due 12 months after notification, although obligations apply after 10",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 23 st. 2 (2025/89/1232)",
+   "bylaw_quote": "Kritični subjekt je dužan sigurnosni plan izraditi u roku od 12 mjeseci od zaprimanja obavijesti iz članka 19. stavka 1. ovoga Zakona",
+   "eu_celex": "32022L2557",
+   "law_provision": "Direktiva (EU) 2022/2557 čl. 6 st. 3; čl. 13 st. 2",
+   "law_quote": "Za dotične kritične subjekte poglavlje III. primjenjuje se počevši od 10 mjeseci nakon datuma obavijesti iz prvog podstavka ovog stavka.",
+   "searched": "Read čl. 19, 22-25, 47 and 50-53; no shorter deadline for the measures themselves.",
+   "explanation": "Chapter III, including the duty to have and apply a resilience plan, applies from 10 months after the entity is notified. Croatian law gives 12 months for the plan, which is also where the measures are laid down, and the fine attaches only after that date. Entities therefore get two extra months.",
+   "defence": "Art. 13(2) sets no separate drafting deadline, and the law does not say that the measures themselves may wait until the plan is adopted.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E188-09",
+  "a": {
+   "id": "E188-10",
+   "bylaw": "2025/89/1232",
+   "title": "Foreign nationals are asked to supply their own criminal-record data for background checks",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 35 st. 2 (2025/89/1232)",
+   "bylaw_quote": "Koordinativno tijelo će od osobe za koju se provjera provodi, a koja je strani državljanin zatražiti podatke iz stavka 1. podstavka 2. ovoga članka o evidentiranosti u kaznenim evidencijama matične države.",
+   "eu_celex": "32022L2557",
+   "law_provision": "Direktiva (EU) 2022/2557 čl. 14 st. 3",
+   "law_quote": "Prilikom provođenja provjera podobnosti države članice se služe Europskim informacijskim sustavom kaznene evidencije",
+   "searched": "Read čl. 3 t. 15, čl. 34-35. Čl. 35(1) indent 2 mentions the European criminal records system; st. 2 nevertheless directs the request to the person. Zakon o pravnoj pomoći / kaznena evidencija not searched.",
+   "explanation": "For data held by other Member States the Directive requires the state to use ECRIS, with central authorities answering within ten working days. For every foreign national, EU citizens included, the Act has the coordinating body ask the person concerned for the home-state record data. This puts a burden on other Member States' nationals that Croatian nationals do not bear.",
+   "defence": "Para. 1 already refers to ECRIS, so para. 2 can be read as a supplement (needed for third-country nationals); asking the person does not exclude an ECRIS query.",
+   "needs": [
+    "32009F0315"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E188-10",
+  "a": {
+   "id": "E188-11",
+   "bylaw": "2025/89/1232",
+   "title": "Incidents that only could significantly disrupt a service need not be notified",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 32 st. 2 (2025/89/1232)",
+   "bylaw_quote": "dužan je o incidentu koji ima značajan učinak na pružanje usluge i kontinuitet poslovanja",
+   "eu_celex": "32022L2557",
+   "law_provision": "Direktiva (EU) 2022/2557 čl. 15 st. 1",
+   "law_quote": "države članice osiguravaju da kritični subjekti bez nepotrebne odgode obavijeste nadležno tijelo o incidentima koji znatno poremete ili mogu znatno poremetiti pružanje ključnih usluga",
+   "searched": "Read čl. 3 t. 4 (definition of incident), čl. 32-33.",
+   "explanation": "The notification duty is limited to incidents that have a significant effect; incidents that could significantly disrupt an essential service, which the Directive expressly includes, are left out of the duty. The definition of 'incident' in čl. 3(4) mentions potential disruption, but čl. 32(2) then adds the narrower condition.",
+   "defence": "Čl. 3(4) defines an incident to include potential disruption, and 'značajan učinak' can be read in conformity to include a likely effect.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
