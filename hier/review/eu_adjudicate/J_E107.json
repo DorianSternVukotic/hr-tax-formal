@@ -1,0 +1,44 @@
+[
+ {
+  "key": "E107-00",
+  "a": {
+   "id": "E107-1",
+   "bylaw": "2018/64/1304",
+   "title": "Zakon o elektroničkom novcu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 56 st. 2 t. 11 (2018/64/1304)",
+   "bylaw_quote": "o promjeni mjera koje je poduzela radi zaštite novčanih sredstava korisnika platnih usluga i priložiti dokaz",
+   "eu_celex": "32009L0110",
+   "law_provision": "Direktiva 2009/110/EZ čl. 3 st. 2",
+   "law_quote": "Institucije za elektronički novac unaprijed izvješćuju nadležna tijela o svakoj bitnoj promjeni u mjerama poduzetima za sigurno čuvanje sredstava koja su primljena u zamjenu za izdani elektronički novac.",
+   "searched": "nn_search 'promjen* mjer* zaštit* novčan* sredstav*' and 'unaprijed izvijestiti Hrvatsku narodnu banku zaštit* sredstav*' (only čl. 56 and the payment-services counterpart, Zakon o platnom prometu čl. 119); read čl. 35, 44, 56 and 103 of the law. HNB decision NN 13/2025 on safeguarding is not in the cache.",
+   "explanation": "The directive requires notice in advance of any material change in the safeguarding of funds received for e-money. The Croatian duty is only to notify 'without delay' (opening words of st. 2), and point 11 names only the funds of payment service users, not of e-money holders, whom čl. 35 treats as a separate group. The wording matches the payment institution rule and drops the e-money specific requirement. HNB can therefore learn of a changed safeguarding arrangement only after it is in place.",
+   "defence": "Point 14 of the same paragraph catches any other change to facts on which authorisation was granted, so a change in e-money safeguarding is notifiable, and the HNB decision NN 13/2025 (not cached) might require advance notice. Neither point 14 nor the statute requires it before the change.",
+   "needs": [
+    "Odluka HNB NN 13/2025 (2025/13/124), not in cache"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E107-01",
+  "a": {
+   "id": "E107-2",
+   "bylaw": "2018/64/1304",
+   "title": "Zakon o elektroničkom novcu",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 27 st. 18 i 20 (2018/64/1304)",
+   "bylaw_quote": "Institucija za elektronički novac koja namjerava obavljati distribuciju i/ili iskup elektroničkog novca preko distributera dužna je o tome prethodno obavijestiti Hrvatsku narodnu banku.",
+   "eu_celex": "32009L0110",
+   "law_provision": "Direktiva 2009/110/EZ čl. 3 st. 4, u vezi s čl. 16 st. 1",
+   "law_quote": "Države članice dopuštaju institucijama za elektronički novac distribuiranje i iskup elektroničkog novca posredstvom fizičkih ili pravnih osoba koje djeluju u njihovo ime.",
+   "searched": "Read čl. 27 st. 1-22, čl. 82 st. 5, čl. 103 st. 1 t. 8-9; EMD čl. 3 st. 4-5 and čl. 16.",
+   "explanation": "For distribution inside Croatia the law requires prior notification with the agent-style file (st. 19: internal AML controls and, for non-PSP distributors, management data and fit-and-proper documents). HNB may ban use of the distributor (st. 20), including where managers lack knowledge and experience for providing payment services, which distributors do not provide (st. 9 t. 2 applied through st. 21). The directive provides a procedure based on the PSD2 passport rules only for distributors engaged in another Member State and subjects only agents for payment services to PSD2 čl. 19. It is a fully harmonising directive.",
+   "defence": "Čl. 16 st. 1 harmonises fully only 'to the extent' the directive harmonises; supervision and anti-money-laundering control of domestic distributors can be seen as left to Member States, and EMD čl. 3 st. 4 extends PSD2-type notification to cross-border distributors.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

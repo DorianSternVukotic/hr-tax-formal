@@ -1,0 +1,86 @@
+[
+ {
+  "key": "E110-00",
+  "a": {
+   "id": "E110-1",
+   "bylaw": "2012/120/2584",
+   "title": "Zakon o regulaciji energetskih djelatnosti",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 11 (2012/120/2584); no hydrogen task or power anywhere in the Act",
+   "bylaw_quote": null,
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 78 st. 1 t. (c), čl. 94 st. 1",
+   "law_quote": "određivanje ili odobravanje, u skladu s transparentnim kriterijima, tarifa za pristup mreži za vodik ili njihovih metodologija, ili oboje",
+   "searched": "nn_search 'vodik* agencij* regulat*' (from 2021), 'vodik* mrež*' (laws, from 2021), 'vodik* mrež* operator* regulator*', '\"2024/1788\"' and '\"2024/1789\"' (no hits); grep for vodik in Zakon o energiji and Zakon o tržištu plina (no regulatory rule). Hits rejected: NN 114/2026 electricity amendments only require system operators to exchange data with hydrogen network operators; NN 114/2026 georesources Act concerns storage facilities.",
+   "explanation": "Directive 2024/1788 had to be transposed by 5 August 2026 and gives the national regulator tariff, supervision and binding-decision duties for hydrogen networks (Art. 78(1)(c), (e), 78(4)). Neither this Act nor the other Acts searched gives HERA any such duty or power, and no hydrogen market law was found up to NN 146/2026. An undertaking wanting access to a hydrogen network has no regulator to set or approve tariffs.",
+   "defence": "Croatia has no hydrogen network in operation, so there is no present practical effect; the duties would normally come with a new gas and hydrogen market Act, and Art. 35(4) allows negotiated access for a transitional period.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E110-01",
+  "a": {
+   "id": "E110-2",
+   "bylaw": "2012/120/2584",
+   "title": "Zakon o regulaciji energetskih djelatnosti",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 7 st. 1 (2018/68/1397), čl. 22 (2012/120/2584)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 76 st. 4 t. (b) podt. ii.",
+   "law_quote": "pri izvršavanju regulatornih zadaća ne traže niti primaju izravne upute ni od koje vlade ni drugog javnog ni privatnog subjekta",
+   "searched": "nn_search '\"ne traže niti primaju\" agencij*' (only Zakon o tržištu električne energije čl. 109 among energy Acts), 'agencij* uput* vlad* neovisn* regulator*'; grep for 'upute|neovisn' in Zakon o energiji and Zakon o tržištu plina (no ban for HERA). Hit rejected for gas: ZoTEE čl. 109 covers only tasks entrusted by that Act.",
+   "explanation": "The ban on seeking or taking instructions (already in Directive 2009/73 Art. 39(4), not checked, and repeated in 2024/1788) is enacted only for HERA's electricity tasks (NN 111/21 Art. 109). For its gas tasks, including those listed in this Act, there is only the general statement that the Agency is autonomous and independent.",
+   "defence": "Art. 7(1) declares HERA an autonomous and independent legal person and Art. 22 makes it autonomous in taking all measures; read in conformity with the Directive this excludes government instructions.",
+   "needs": [
+    "32009L0073"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E110-02",
+  "a": {
+   "id": "E110-3",
+   "bylaw": "2012/120/2584",
+   "title": "Zakon o regulaciji energetskih djelatnosti",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 36.a st. 1 i 4, čl. 36.c (2018/68/1397), čl. 2 st. 2 (2018/68/1397)",
+   "bylaw_quote": null,
+   "eu_celex": "32011R1227",
+   "law_provision": "Uredba (EU) br. 1227/2011 čl. 13 st. 2 t. (f) i (g)",
+   "law_quote": "zatraži od suda da blokira ili privremeno zaplijeni imovinu",
+   "searched": "nn_search '\"1227/2011\"', 'veleprodajn* tržišt* manipul*', 'veleprodajn* energij* imovin* sud*', 'agencij* sud* zabran* obavljanja zvanj* energij*', 'telefonsk* razgovor* \"Agencij*\" energetsk* nadzor*', 'periodičn* penal* agencij*'; grep of ZoTEE (incl. NN 114/2026) for snimk/telefonsk/zamrzav/blokira. Hits rejected: ZoTEE čl. 128 and ZoTP čl. 111 are fines only; periodic penalties found only in capital-market law; on-site inspection and cease orders are covered by čl. 36.a and 36.c.",
+   "explanation": "Art. 2(2) says this Act secures implementation of REMIT, and Art. 13(1)-(2) requires the regulator to have investigative and enforcement powers including asking a court to freeze or sequester assets and to order a temporary ban on professional activity, and requiring existing telephone and data traffic records. The supervision chapter and the other energy Acts searched give HERA none of the two court applications and no express power over telephone or data traffic records.",
+   "defence": "Art. 13(1) lets powers be exercised through judicial authorities under national law, so general criminal and misdemeanour procedure may supply freezing and bans; Art. 35(1) and 36.a(12) let HERA require any data from any person, which can be read to include recordings and traffic data.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E110-03",
+  "a": {
+   "id": "E110-4",
+   "bylaw": "2012/120/2584",
+   "title": "Zakon o regulaciji energetskih djelatnosti",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 38 st. 1 t. 4 i 5 (2012/120/2584)",
+   "bylaw_quote": "4. ne ispuni obvezu u svezi s davanjem informacija u skladu s Uredbom 714/2009 i Uredbom 715/20009,",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 78 st. 4 t. (d)",
+   "law_quote": "koja ne poštuju svoje obveze na temelju ove Direktive ili bilo koje odgovarajuće pravno obvezujuće odluke regulatornog tijela ili ACER-a",
+   "searched": "grep of ZoTEE čl. 127 and ZoTP čl. 104-111; nn_search '\"2024/1789\"' (no hits). Hits rejected: ZoTEE čl. 127 covers the electricity side (Regulation 2019/943); ZoTP čl. 110 also names only Regulation 715/2009.",
+   "explanation": "The turnover-based fine for information duties, and the express limb on ACER decisions, are tied to Regulations 714/2009 and 715/2009 (715/2009 was replaced by Regulation 2024/1789; repeal not checked in the inputs; the article also misprints it as 715/20009). For gas transmission and distribution operators, breaches of the information duties of the new Regulation and of ACER decisions taken under current law are not clearly punishable under this Act or ZoTP.",
+   "defence": "Point 5 punishes failure to follow the Agency's decisions generally and uses 'in particular' for ACER decisions; electricity operators are covered by ZoTEE čl. 127; references to a repealed regulation might be read as references to its successor, although that is doubtful for penal provisions.",
+   "needs": [
+    "32024R1789"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

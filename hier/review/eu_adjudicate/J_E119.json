@@ -1,0 +1,22 @@
+[
+ {
+  "key": "E119-00",
+  "a": {
+   "id": "E119-1",
+   "bylaw": "2008/87/2789",
+   "title": "Detained third-country minors: access to education limited to primary (basic) education",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 46 st. 2 (2013/94/2131)",
+   "bylaw_quote": "Strancima koji nezakonito borave u Republici Hrvatskoj omogućit će se pohađanje nastave u osnovnom obrazovanju ako:",
+   "eu_celex": "32008L0115",
+   "law_provision": "Direktiva 2008/115/EZ čl. 17 st. 3",
+   "law_quote": "Zadržani maloljetnici imaju mogućnost uključivanja u slobodne aktivnosti, uključujući igru i rekreativne aktivnosti primjerene njihovoj dobi a ovisno o duljini boravka, imaju pristup obrazovanju.",
+   "searched": "nn_search: 'nezakonit* borav* obrazovan*', 'stranc* nezakonit* srednj* obrazovanj*', 'pravo na školovanje stranc* povratk*', 'prihvatn* centr* strance maloljet* obrazov*', 'boravak* centr* maloljetn* obrazovanj*', 'pravilnik boravak* prihvatn* centr* stranc*'. Zakon o strancima (2020/133/2520) čl. 182 st. 3 only refers to the rules on schooling; the article on minors in the centre speaks of free-time activities only; a regex search of Pravilnik 2021/145/2502 (obrazov|školov|nastav) returned no education provision (its 2022 amendment was not read).",
+   "explanation": "The only Croatian rule found that gives education to an irregularly staying third-country national, including a minor held in the reception centre (first indent), is limited to primary education. Art 17(3) of the directive gives detained minors access to 'education' (depending on length of stay), whereas Art 14(1)(c), for minors not detained, speaks of the 'basic education system'. A detained minor who has already completed primary school, typically aged 15 to 17, therefore gets no access to any education, however long the detention lasts. The point concerns only detained minors beyond primary education; for minors in voluntary departure or postponed removal the limitation matches Art 14(1)(c).",
+   "defence": "Art 17(3) makes access depend on the length of stay and can be read in the light of Art 14(1)(c) as basic education only; compulsory schooling in Croatia is primary school, detention of minors and families is a short last resort, and Art 4(3) and 17(5) together with the best-interests principle allow educational activities to be provided in practice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

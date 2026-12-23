@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E113-00",
+  "a": {
+   "id": "E113-1",
+   "bylaw": "2025/151/2247",
+   "title": "Zakon o kontaminantima: no fine for breaching the labelling and intended-use duties of Regulation (EU) 2023/915",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 12 st. 1 toč. 4 (2025/151/2247)",
+   "bylaw_quote": "4. obavlja umješavanje hrane koja je namijenjena sortiranju i drugoj fizičkoj obradi s ostalom zdravstveno ispravnom hranom protivno članku 5. stavku 3. Uredbe (EU) 2023/915",
+   "eu_celex": "32002R0178",
+   "law_provision": "Uredba (EZ) br. 178/2002 čl. 17 st. 2 treći podstavak; Uredba (EU) 2023/915 čl. 5 st. 1 i 2, čl. 6 st. 1 i 3",
+   "law_quote": "Države članice također utvrđuju propise za mjere i sankcije koje se primjenjuju na povrede propisa o hrani i hrani za životinje. Mjere i sankcije su učinkovite, proporcionalne i odvraćajuće.",
+   "searched": "Read čl. 12 and 13 in full; nn_search '2023/915' (laws only: only this Act), 'kontaminant*', 'sortir* drob*', 'predviđen* uporab* žitaric*'; scanned the penalty articles of Zakon o hrani (2023/18/302, čl. 37-40), Zakon o higijeni hrane (2022/83/1248), Zakon o informiranju potrošača o hrani (2013/56/1136, penalties tied to Reg. 1169/2011) and Zakon o službenim kontrolama (2021/52/1050): none found for these duties. The repealed 2013/39/721 čl. 10 st. 1 toč. 7 fined conduct contrary to čl. 5 and 6 of Reg. 1881/2006 (content of those articles not checked).",
+   "explanation": "Article 12 fines breaches of Art. 2(1), 2(2), 4 and 5(3) of Regulation 2023/915 only. No fine was found for failing to label food intended for sorting with its intended use and lot identification (Art. 5(1)(c) and 5(2)), or for failing to state the intended use and lot on groundnuts, other oilseeds and cereals and their products (Art. 6(1), 6(3)). Art. 17(2) of Regulation 178/2002 requires dissuasive measures and penalties for infringements of food law. The gap concerns only these labelling and document duties, which are what keep high-level lots out of the food chain.",
+   "defence": "Official measures under Art. 138 of Regulation 2017/625 remain available (čl. 10), and Art. 6(2) of Regulation 2023/915 makes the final-consumer maximum levels apply where the intended use is not stated, so an exceeding lot placed on the market is still fined under čl. 12 st. 1 toč. 1. Art. 17(2) also speaks of 'measures and penalties' and leaves their choice to the Member State.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E113-01",
+  "a": {
+   "id": "E113-2",
+   "bylaw": "2025/151/2247",
+   "title": "Zakon o kontaminantima: second expert opinion only through the operator's own laboratory result; no documentary review",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 8 st. 13 i 15 (2025/151/2247)",
+   "bylaw_quote": "Subjekt u poslovanju s hranom ima pravo u roku od 15 dana od dana kada je zaprimljena obavijest o rezultatima analize službenog uzorka prigovoriti navedenim rezultatima službenog uzorka predočenjem rezultata analize uzroka za drugo mišljenje",
+   "eu_celex": "32017R0625",
+   "law_provision": "Uredba (EU) 2017/625 čl. 35 st. 1 drugi podstavak",
+   "law_quote": "Pravo na drugo stručno mišljenje subjektu omogućuje da zatraži pregled dokumenata uzorkovanja, analize, ispitivanja ili dijagnosticiranja od strane drugog stručnjaka, koji je priznat i ima odgovarajuće kvalifikacije.",
+   "searched": "Zakon o kontaminantima čl. 8-11 read in full (no mention of documentary review); Zakon o službenim kontrolama 2021/52/1050 čl. 39 read in full and grepped for 'pregled dokument': nothing, and its čl. 39 st. 22 excludes sampling and the decisiveness of analyses governed by contaminant legislation; nn_search 'drug* stručn* mišljenj*' --laws-only: no relevant hit.",
+   "explanation": "Under čl. 8 st. 13 a food business operator can contest the official result only by presenting the analysis of its own second-opinion sample, and under st. 15 the official result is decisive if it does not contest in that way. The regulation also gives a right to have the sampling and analysis documents reviewed by another qualified expert, which needs no sample analysis. National law neither provides that review nor gives its outcome any effect, so an operator whose expert finds a sampling or procedural defect has no route to the referral analysis. The right itself still exists by direct effect of the Regulation.",
+   "defence": "Art. 35 is directly applicable, so the operator may commission a documentary review whatever the Act says and use it in the appeal or administrative dispute (čl. 9 and 10). Art. 35(3) makes the referral procedure optional for Member States, so Croatia may tie it to an analytical counter-result.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

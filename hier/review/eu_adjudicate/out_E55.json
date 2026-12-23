@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E55-00",
+  "bylaw": "2013/80/1667",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 30 st. 3, with čl. 3, čl. 30 st. 4 and čl. 36 (2013/80/1667)",
+  "bylaw_quote": "obvezni su u slučaju iz stavka 1. ovoga članka od stranca zahtijevati prethodnu uplatu novčanog iznosa u visini očekivanih troškova tražene zdravstvene usluge.",
+  "eu_celex": "32011L0024",
+  "eu_version": "02011L0024-20250112",
+  "law_provision": "Direktiva 2011/24/EU čl. 4 st. 3",
+  "law_quote": "Načelo zabrane diskriminacije s obzirom na nacionalnost primjenjuje se na pacijente iz drugih država članica.",
+  "strongest_defence": "The second subparagraph of Art. 4(3) allows measures on access to treatment for overriding reasons such as planning and cost control, and unpaid bills are harder to collect abroad. It does not stand on these texts: such measures must be necessary and proportionate and not arbitrary discrimination, while the Act ties the duty to citizenship alone, gives no reason, and denies public hospitals the lighter 'other guarantee' it allows other providers. Nor are EU patients outside čl. 30: čl. 32 st. 2 sets the price rule for the same care for foreigners from other Member States.",
+  "reason": "Čl. 3 defines a foreigner as anyone who is not a Croatian citizen, and čl. 30 st. 3 obliges state, county and municipal health institutions to take the full expected cost in advance for non-emergency care outside insurance or statutory cover; čl. 36 fines them if they do not. Own searches of the health care and health insurance acts found no such duty for Croatian citizens who pay for themselves, whom čl. 32 st. 2 uses as the comparator. Severity is kept at medium because the price must be the same, emergency care is excluded and the money is owed anyway. Whether hospitals also ask citizens for prepayment under internal price lists was not checked.",
+  "one_line": "Since July 2013 public hospitals must make patients who are not Croatian citizens, including those from other EU countries, pay the full expected cost in advance for non-emergency care not covered by insurance or by the Act, with no such statutory duty found for Croatian self-payers; emergency care and the equal-price rule are unaffected.",
+  "needs": [],
+  "news": true
+ },
+ {
+  "key": "E55-01",
+  "bylaw": "2013/80/1667",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 16 st. 2 (2013/80/1667)",
+  "bylaw_quote": "stranac dokazuje svoj status dokumentom izdanim od strane policijske uprave, odnosno policijske postaje.",
+  "eu_celex": "32004L0038",
+  "eu_version": "02004L0038-20110616",
+  "law_provision": "Direktiva 2004/38/EZ čl. 6 st. 1 and čl. 25 st. 1",
+  "law_quote": "Građani Unije imaju pravo na boravak na državnom području druge države članice u razdoblju do tri mjeseca bez bilo kakvih uvjeta ili formalnosti, osim zahtjeva da imaju važeću osobnu iskaznicu ili putovnicu.",
+  "strongest_defence": "Stands: the later and more specific Act on EEA nationals (2019/66/1288) contains the right rule. Čl. 34 st. 1 says police-issued registration certificates and residence cards 'nisu preduvjet za ostvarivanje prava' if entitlement can be proved by other means, and čl. 11 lets EEA nationals stay up to three months with an ID card or passport without registering with the police. For them čl. 16 st. 2 can be read as satisfied by an identity document.",
+  "reason": "Read alone, čl. 16 st. 2 asks every foreigner for a police-issued document before care, which an EU citizen on a short stay does not have. The reviewer did not consider the 2019 Act, whose čl. 34 st. 1 transposes Art. 25(1) and governs EEA nationals and their family members. The health act sets no penalty or refusal for a missing police document, and čl. 26 st. 2 asks only for identity documents in the emergency-care billing rules. The old wording is stale and may mislead providers; how they apply it was not checked.",
+  "one_line": "Not a proven conflict: the health act's demand for a police-issued document is outdated wording, because the 2019 Act on EEA nationals says such documents are not a precondition for exercising rights when status can be proved otherwise.",
+  "needs": [],
+  "news": false
+ }
+]

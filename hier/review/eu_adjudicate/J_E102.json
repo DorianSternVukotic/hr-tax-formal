@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E102-00",
+  "a": {
+   "id": "E102-1",
+   "bylaw": "2020/146/2826",
+   "title": "Zakon o prisilnoj likvidaciji kreditnih institucija",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 33 st. 7 (2026/48/581)",
+   "bylaw_quote": "U tražbine šestog višeg isplatnog reda razvrstavaju se sve ostale tražbine prema kreditnoj instituciji, osim onih navedenih u stavcima 8. do 12. ovoga članka.",
+   "eu_celex": "32014L0059",
+   "law_provision": "Direktiva 2014/59/EU čl. 108 st. 3",
+   "law_quote": "Države članice osiguravaju da neosigurane tražbine koje proizlaze iz dužničkih instrumenata koji ispunjavaju uvjete utvrđene u stavku 2. točkama (a), (b) i (c) ovog stavka imaju viši red prvenstva u njihovim nacionalnim propisima",
+   "searched": "Checked 2020 wording of čl. 33 (2020/146/2826), amendment 2026/48/581 incl. transitional čl. 3, Stečajni zakon čl. 139 (2015/71/1365), ZSKI čl. 32 as amended (2026/48/582), čl. 85 and čl. 93.",
+   "explanation": "Since NN 48/2026 the separate rank for contractually subordinated claims (old st. 7 točka 2 and st. 8) is gone. Contractually subordinated debt that is not an own-funds item is not among st. 8-12, so it falls into the sixth senior rank, which st. 10 pays before non-preferred senior instruments. Art. 108(3) requires non-preferred senior claims to rank above the instruments of Art. 48(1)(a)-(d), and point (d) is subordinated debt that is not AT1 or T2. Holders of non-preferred senior debt (and ordinary creditors, who must share their rank with subordinated lenders) are therefore worse off. New st. 9 saves only a ranking agreement for claims already listed in st. 8. Applies to liquidations opened after the 2026 amendment entered into force.",
+   "defence": "Čl. 7 and čl. 19 st. 8 apply the Stečajni zakon by analogy, and its čl. 139 st. 2 ranks agreed-subordinated claims after all lower ranks; a court could read čl. 33 st. 7 and 9 as leaving that rule intact. The counter-argument is that the Stečajni zakon applies only where this Act does not provide otherwise, and st. 7 says 'all other claims'.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E102-01",
+  "a": {
+   "id": "E102-2",
+   "bylaw": "2020/146/2826",
+   "title": "Zakon o prisilnoj likvidaciji kreditnih institucija",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 58 st. 1 (2020/146/2826)",
+   "bylaw_quote": "donosi odluka o otvaranju postupka prisilne likvidacije nad kreditnom institucijom koja ima podružnicu u drugoj državi članici, likvidator će bez odgode o toj odluci obavijestiti i pojedinačno poznate vjerovnike koji svoje prebivalište, boravište ili sjedište imaju u drugim državama članicama.",
+   "eu_celex": "32001L0024",
+   "law_provision": "Direktiva 2001/24/EZ čl. 14 st. 1",
+   "law_quote": "Kada je pokrenut postupak likvidacije, upravna ili pravosudna tijela matične države članice ili likvidator bez odgode pojedinačno obavješćuju poznate vjerovnike koji imaju domicil, uobičajeno boravište ili sjedište u nekoj drugoj državi članici",
+   "searched": "Act čl. 15, 16, 57-60; Stečajni zakon searched for individual notice to foreign creditors (none found).",
+   "explanation": "The Croatian duty to notify known creditors in other member states individually exists only if the bank has a branch in another member state. Art. 14 has no such condition. Known depositors and other creditors abroad of a bank that serves them directly, or has no foreign branch at all, get no individual notice of the 60-day filing period (čl. 15 st. 3). Publication on the court notice board and the bank's website remains (čl. 15-16), and their right to file (čl. 59) is not affected.",
+   "defence": "Art. 1(1) says the Directive concerns credit institutions and their branches set up in other member states, so it may be read as covering only institutions that have such branches.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E102-02",
+  "a": {
+   "id": "E102-3",
+   "bylaw": "2020/146/2826",
+   "title": "Zakon o prisilnoj likvidaciji kreditnih institucija",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 70 st. 2 i 3 (2020/146/2826)",
+   "bylaw_quote": "Iznimno od stavka 1. ovoga članka, tijekom provođenja reorganizacijske mjere ili otvaranja likvidacijskog postupka nad kreditnom institucijom iz Republike Hrvatske",
+   "eu_celex": "32001L0024",
+   "law_provision": "Direktiva 2001/24/EZ čl. 26 i 27",
+   "law_quote": "Ne dovodeći u pitanje članak 24., transakcije izvršene u kontekstu uređenog tržišta podliježu isključivo ugovornom pravu koji regulira takve transakcije.",
+   "searched": "",
+   "explanation": "Arts. 26 and 27 make the contract law for repos and regulated-market transactions yield to Art. 24: rights in registered or book-entry instruments are governed by the law of the register, account or depository. Croatian st. 2 and 3 reverse this by making the repo and market rules exceptions from st. 1 (the Art. 24 rule). A dispute over proprietary rights in securities used in a repo or on-market trade can thus be decided under the contract law instead of the register law. St. 2 also omits the reservation of BRRD Arts. 68 and 71.",
+   "defence": "The exceptions can be read as limited to the contractual side of the repo or trade, leaving proprietary rights to st. 1; 'za ugovore' and 'na poslove' support that for the contract as such.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E121-00",
+  "a": {
+   "id": "E121-1",
+   "bylaw": "2009/153/3745",
+   "title": "Zakon o financiranju vodnoga gospodarstva",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3.a st. 9 (2017/127/2879)",
+   "bylaw_quote": "Odredbe stavaka 3. i 4. ovoga članka neće se primijeniti na određenu vodnu aktivnost ako je to u skladu s ustaljenom praksom",
+   "eu_celex": "32000L0060",
+   "law_provision": "Direktiva 2000/60/EZ čl. 9 st. 4",
+   "law_quote": "ne primjenjuju odredbe stavka l. druge rečenice i za tu svrhu odgovarajuće odredbe stavka 2., za neku djelatnost korištenja vode",
+   "searched": "nn_search (cache): 'povrat* troškova vodnih', 'neprimjen* povrat* troškova', 'vodn* uslug* povrat* troškova razlog*'; read 2017/127/2879 art. 2 and 2019/66/1292 art. 1; Zakon o vodama 2019/66/1285 čl. 4 and čl. 39.",
+   "explanation": "Art. 9(4) lets a Member State disapply only the second sentence of Art. 9(1) (the incentive pricing and adequate-contribution duties) and the related parts of Art. 9(2). Art. 3.a has ten paragraphs: st. 3 is the economic analysis and polluter-pays rule, st. 4 the incentive rule and st. 5 the contribution rule. St. 9 therefore allows the polluter-pays and economic-analysis basis of cost recovery to be disapplied, which the Directive does not permit, and does not cover the contribution rule, which it does permit. This looks like an off-by-one reference: st. 2 likewise cites 'stavka 6.' for the water-services rule that is in st. 7.",
+   "defence": "A court can read st. 3 and 4 as meaning st. 4 and 5 in conformity with the Directive. The polluter-pays principle also stands independently in Zakon o vodama čl. 4 st. 5, and st. 9 applies only where the purpose and water objectives are not compromised.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E121-01",
+  "a": {
+   "id": "E121-2",
+   "bylaw": "2009/153/3745",
+   "title": "Zakon o financiranju vodnoga gospodarstva",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3.a st. 10 (2017/127/2879)",
+   "bylaw_quote": "izvještaj o neprimjeni odredbi navedenih u stavku 8. ovoga članka i razloge te neprimjene.",
+   "eu_celex": "32000L0060",
+   "law_provision": "Direktiva 2000/60/EZ čl. 9 st. 4",
+   "law_quote": "Države članice dužne su navesti razloge neprimjenjivanja stavka l., druge rečenice, u planovima upravljanja riječnim slivovima.",
+   "searched": "nn_search (cache): 'neprimjen* povrat* troškova', 'povrat* troškova vodnih', 'vodn* uslug* povrat* troškova razlog*'. Zakon o vodama 2019/66/1285 čl. 39 st. 5 covers planned steps and user contributions (Art. 9(2)) but not reasons for non-application. Pravilnik o sadržaju Plana upravljanja vodnim područjima 2013/74/1488, as amended by 2016/53/1391 (and 2018/64/1317), requires a cost-recovery report but no reasons for non-application. Plan itself (2023/84/1335) is not in the cache.",
+   "explanation": "The only Croatian rule found that asks for reasons for disapplying cost-recovery duties points to st. 8, which is the clause on financing preventive or remedial measures and disapplies nothing. The derogation is in st. 9, so on the wording no reasons are ever required for using it. The reasons are also tied to the 'Izvještaj o provedbi Plana' (implementation report), whereas the Directive requires them in the river basin management plan. The obligation matters only if the derogation is actually used.",
+   "defence": "The reference is an evident drafting error that the words 'neprimjeni odredbi' allow one to read as st. 9, and the authorities can apply Art. 9(4) directly when drawing up the plan. If Croatia does not use the derogation, there is no practical effect.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

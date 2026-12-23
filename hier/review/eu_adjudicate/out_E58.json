@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E58-00",
+  "bylaw": "2022/18/181",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 261 st. 1 t. 1 (2022/18/181); st. 1 not touched by 2023/71/1177 čl. 49 or 2025/61/800 čl. 40",
+  "bylaw_quote": "koja je pravomoćno osuđena za neko od kaznenih djela … kaznenih djela spolnog zlostavljanja i iskorištavanja djeteta (glava XVII.) … iz Kaznenog zakona (»Narodne novine, br. 125/11., 144/12., 56/15., 61/15.",
+  "eu_celex": "32011L0093",
+  "eu_version": "02011L0093-20111217",
+  "law_provision": "Direktiva 2011/93/EU čl. 10 st. 1 (uz st. 3)",
+  "law_quote": "fizička osoba, koja je bila osuđena zbog počinjenja bilo kojeg kaznenog djela iz članaka od 3. do 7. privremeno ili trajno bude spriječena u obavljanju barem onih profesionalnih djelatnosti koje uključuju izravan i redovit doticaj s djecom.",
+  "strongest_defence": "Art. 10(1) does not mention convictions by courts of other Member States, the English text only asks that the person 'may be' prevented, and čl. 261 could be read as describing types of offence, so that a conviction abroad for the same conduct counts. This does not fully hold. Art. 10(3) requires conviction data to be exchanged between Member States under Framework Decision 2009/315 'for the application of paragraphs 1 and 2', and recital 12 of that Framework Decision (read) says the purpose is that a person convicted of a sexual offence against a child cannot hide it to work with children in another Member State; paragraph 1 therefore reaches foreign convictions. The conforming reading is strained: čl. 261 names the statute, its chapters and its Official Gazette numbers, is also the basis of a misdemeanour (čl. 308) and of mandatory dismissal (st. 4), and Croatian law adds an express clause where it wants foreign convictions to count (Zakon o udrugama čl. 11 st. 7 t. 2, 2022/151/2346; Zakon o osiguranju čl. 36; Zakon o sprječavanju pranja novca čl. 9e).",
+  "reason": "Čl. 261 st. 1 bars from social care work only persons finally convicted of listed offences 'iz Kaznenog zakona' (the 2011 and 1997 Codes, by NN number); no clause covers the same offence under another Member State's law. No other Croatian rule closes the gap: the criminal-records act (2012/143/3030 čl. 4, 13, 14, 28, 29 and its amendments 2015, 2017, 2022) moves the information (since 2022/53/682 employers must ask for a special certificate for jobs with regular contact with children, and for EU nationals it is requested from their home state) but attaches no bar to it; the court ban on work with children (Kazneni zakon čl. 71 st. 3) is imposed only by a Croatian court on the offender it sentences; Zakon o radu čl. 19.b concerns employers of minors and organisers of children's activities; the 2026 act on judicial cooperation (2026/86/1072) has no such rule. The dismissal duty in čl. 261 st. 4 depends on the same list. The point is limited to convictions handed down abroad; whether Art. 10(1) requires an automatic bar for them has not been checked against case law.",
+  "one_line": "Croatia's social care law bars people convicted of child sexual abuse from working in social care only if the conviction was under the Croatian Criminal Code, so someone convicted of the same crime by a court in another EU country is not clearly barred, although the criminal-record check that employers must make before hiring for work with children can reveal such a conviction and let them refuse.",
+  "needs": [],
+  "news": true
+ },
+ {
+  "key": "E58-01",
+  "bylaw": "2022/18/181",
+  "verdict": "REJECTED",
+  "confidence": "sigurno",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 19 st. 1 t. 2 (2022/18/181); benefit abolished by čl. 45 st. 1 (2023/156/2383)",
+  "bylaw_quote": "Danom stupanja na snagu ovoga Zakona prestaju važiti članci 50. do 60. Zakona o socijalnoj skrbi",
+  "eu_celex": "32016L0801",
+  "eu_version": "02016L0801-20211117",
+  "law_provision": "Direktiva (EU) 2016/801 čl. 22 st. 1",
+  "law_quote": "Istraživači imaju pravo na jednako postupanje kao i državljani dotične države članice kako je predviđeno člankom 12. stavkom 1. i člankom 12. stavkom 4. Direktive 2011/98/EU.",
+  "strongest_defence": "The benefit the finding is about no longer exists in this Act. Zakon o inkluzivnom dodatku (2023/156/2383) čl. 45 st. 1 repealed čl. 50-60 of the Social Welfare Act, including the whole of 'doplatak za pomoć i njegu' (čl. 55-60), from 1 January 2024, and 2025/61/800 čl. 1 deleted it from the list in čl. 21. The successor benefit is open to 'državljaninu treće zemlje sa stalnim boravkom ili dugotrajnim boravištem ili odobrenim privremenim boravkom' (2023/156/2383 čl. 8 st. 1), which covers researchers and students with temporary residence. This defence holds.",
+  "reason": "The finding compares čl. 19 with čl. 55 and 58 as published in 2022, but those articles have not been in force since 1 January 2024. The act that replaced the benefit expressly admits third-country nationals with approved temporary residence, so the unequal treatment described is gone. Separately, Zakon o strancima čl. 75 st. 1 t. 5 already grants researchers equal treatment in the social security branches of Reg. 883/2004. The finding expressly covered only this benefit; whether čl. 19 is a problem for the carer status in čl. 61 ff., which remains in the Act, was not raised and is not decided here.",
+  "one_line": "The care allowance in question was abolished on 1 January 2024, and the benefit that replaced it is open to non-EU nationals with temporary residence, so there is no conflict today.",
+  "needs": [],
+  "news": false
+ }
+]

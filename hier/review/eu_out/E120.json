@@ -1,0 +1,36 @@
+[
+ {
+  "id": "E120-1",
+  "bylaw": "2009/30/648",
+  "title": "The Noise Act excludes noise sources that Directive 2002/49/EC does not exclude (unregistered activities, sporting activities, church bells, protected cultural objects)",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 1 st. 8 (2013/55/1118); also st. 7 (2013/55/1118) and st. 5 (2009/30/648)",
+  "bylaw_quote": "Odredbe ovog Zakona ne odnose se na buku koja potječe iz objekata u kojima se obavlja neregistrirana djelatnost, odnosno obavlja djelatnost bez odobrenja nadležnog tijela državne uprave.",
+  "eu_celex": "32002L0049",
+  "law_provision": "Direktiva 2002/49/EZ čl. 2 st. 2",
+  "law_quote": "Ova Direktiva ne primjenjuje se na buku koju izaziva sama izložena osoba, buku od svakodnevnih kućanskih aktivnosti, buku iz stambenih prostora, buku na radnome mjestu, buku unutar prijevoznih sredstava ili buku od vojnih aktivnosti u vojnim područjima.",
+  "searched": "Checked čl. 1 as amended by 2013/55/1118 and 2016/41/1065 (which deleted only the aircraft exclusion, st. 9); no later act changes these paragraphs. Read Pravilnik 2009/75/1811 (amended by 2016/60/1516, 2018/117/2330, 2021/146/2532): čl. 9 names 'objekte za šport i rekreaciju' among strategic-map sources, which does not restore the excluded sporting equipment, vessels and vehicles in the Act and does not address unregistered activities or bells.",
+  "explanation": "Art 2(2) lists what the Directive leaves out, and Art 3(a) covers outdoor sound created by human activities, including transport and industrial activity. The Act removes further human sources from its whole scope: facilities operating without registration or approval, devices, equipment, vessels and vehicles used in sporting activities, and bells or loudspeakers of religious buildings and objects that are cultural goods (st. 5, 2009). In so far as these contribute to environmental noise, they fall outside the Act's mapping and action-planning rules. The practical effect on strategic maps is limited, because these centre on roads, railways, airports and industrial areas.",
+  "defence": "Strategic maps and action plans are aimed at the major source categories, which are all covered, so these marginal sources would not change the exposure figures. Unlawful activities are dealt with by closing them rather than mapping them, and the Pravilnik (čl. 9) still includes sport and recreation facilities in strategic maps.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "medium"
+ },
+ {
+  "id": "E120-2",
+  "bylaw": "2009/30/648",
+  "title": "The Act still says only that EU recommendations on computation methods are to be taken into account, although the Annex II methods are mandatory",
+  "category": "eu_stale",
+  "bylaw_provision": "čl. 7 st. 10 (2009/30/648; st. 9 before the renumbering by 2016/41/1065)",
+  "bylaw_quote": "Pri izradi strateških karata buke i akcijskih planova potrebno je uzeti u obzir odgovarajuće preporuke Europske unije o računskim metodama za izračun buke industrijskih područja, glavne ceste, glavne željezničke pruge i glavne zračne luke.",
+  "eu_celex": "32002L0049",
+  "law_provision": "Direktiva 2002/49/EZ čl. 6 st. 1",
+  "law_quote": "Vrijednosti Lden i Lnight određuju se metodama ocjene definiranima u Prilogu II.",
+  "searched": "Pravilnik 2009/75/1811 čl. 6 as replaced by 2018/117/2330 čl. 2, čl. 14, čl. 16 and Prilog II as amended by 2021/146/2532; none of 2016/41/1065, 2018/114/2199 or 2021/14/272 changes this paragraph of the Act.",
+  "explanation": "The wording is left over from the interim regime, when Member States applied recommended or national methods (Art 5(1), second subparagraph). Art 6(1) now requires Lden and Lnight to be determined by the methods of Annex II, not merely to take recommendations into account. The gap is closed in practice by the Pravilnik, which since 2018/117/2330 prescribes the Annex II (CNOSSOS-EU) methods in čl. 6. The penalty in čl. 20 is still framed around failing to take the recommendations into account.",
+  "defence": "Taking recommendations into account does not forbid using the mandatory methods, and the Pravilnik adopted under the same Act prescribes them, so the Act can be read in conformity with the Directive and no noise map need be computed differently.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "low"
+ }
+]

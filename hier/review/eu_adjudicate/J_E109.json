@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E109-00",
+  "a": {
+   "id": "E109-1",
+   "bylaw": "2020/16/328",
+   "title": "SPC application: curing a fee, translation or representation defect moves the filing date to the date of the correction",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 82 st. 3, with st. 1-2 and čl. 85 st. 2 (2020/16/328)",
+   "bylaw_quote": "Ako podnositelj zahtjeva u propisanom roku postupi u skladu sa zaključkom iz stavka 2. ovoga članka, Zavod ga obavještava da se danom primitka zahtijevanih ispravaka utvrđuje kao dan podnošenja zahtjeva za izdavanje svjedodžbe.",
+   "eu_celex": "32009R0469, 31996R1610",
+   "law_provision": "Uredba (EZ) br. 469/2009 čl. 10 st. 3 i 4 (with čl. 7); Uredba (EZ) br. 1610/96 čl. 10 st. 3 i 4",
+   "law_quote": "Ako zahtjev za izdavanje svjedodžbe ne zadovoljava uvjete navedene u članku 8., nadležno tijelo iz članka 9. stavka 1. traži od podnositelja zahtjeva da ispravi nepravilnost ili podmiri pristojbu u određenom vremenskom roku.",
+   "searched": "nn_search 'svjedodžb* \"dan podnošenja\" ispravak*' (only čl. 82 of this Act); read čl. 28(4) t.6 (re-establishment of rights excluded for SPC applications and extensions), čl. 49, 54 (basic patent: fee, translation and representative defects are cured without moving the filing date), čl. 79-86; no other Act amends 2020/16/328.",
+   "explanation": "Čl. 82(1) lists, besides the filing-date items of čl. 81, the fee, the Croatian translation of evidence, representation and the power of attorney; under čl. 82(3) curing any of them makes the date of the correction the filing date. The Regulations provide that the irregularity or unpaid fee is rectified within the set time and that the application is rejected only if it is not. Because čl. 7 sets a six-month lodging period (and two years before expiry for extending a granted certificate, čl. 85(2) applying čl. 82), an applicant who lodged in time but cures a defect after that period has expired is treated as late and can lose the certificate. It affects only applications with a defect, and only where the cure falls after the Regulation deadline; čl. 28(4) t.6 gives no restitution.",
+   "defence": "The filing date is not defined by the Regulations, and Art 19(1) of Regulation 469/2009 lets national law make special procedural provisions for certificates; the authority could read čl. 82(3) as limited to the filing-date requirements of čl. 81 (čl. 82(1) t.1) and keep the original date for other cures.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E109-01",
+  "a": {
+   "id": "E109-2",
+   "bylaw": "2020/16/328",
+   "title": "Farmer's privilege for patented plant material granted without the limits and conditions of Art 14 of Regulation 2100/94",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 99 st. 2 (2020/16/328)",
+   "bylaw_quote": "prodajom ili nekim drugim oblikom komercijalizacije biljnog reproduktivnog materijala poljoprivredniku od strane nositelja patenta ili uz njegov pristanak za poljoprivredne svrhe poljoprivrednik stječe ovlaštenje za korištenje svog uroda za razmnožavanje ili reprodukciju koju provodi na svojem poljoprivrednom dobru.",
+   "eu_celex": "31998L0044",
+   "law_provision": "Direktiva 98/44/EZ čl. 11 st. 1",
+   "law_quote": "pri čemu opseg i uvjeti ovog dokidanja odgovaraju opsegu i uvjetima navedenim u članku 14. Uredbe (EZ) br. 2100/94.",
+   "searched": "nn_search '\"2100/94\" patent*' (only čl. 4 t. g of this Act, a definition of plant variety); 'poljoprivredn* patent* urod*' and 'poljoprivrednik* urod* razmnožav* naknad* patent*' (only čl. 99 of this Act among relevant hits); read čl. 98-99 and čl. 159 (no rulebook delegation for this point). Read cached 31994R2100 art 14.",
+   "explanation": "The Directive allows the farm-saved seed derogation only within the extent and conditions of Art 14 of Regulation 2100/94: a closed list of species (no hybrids or synthetic varieties), equitable remuneration from all farmers except small farmers, and information duties. Čl. 99(2) keeps only the first half of Art 11(1) and drops the sentence that imports those conditions. A patent holder therefore loses control over saved seed of any species, with no remuneration and no information right.",
+   "defence": "A court could read čl. 99(2) in conformity with the Directive and apply Art 14 of Regulation 2100/94 through čl. 2 (the Act declares alignment with Directive 98/44); but the Act contains no reference a private party could rely on, and the Directive cannot by itself impose payment on a farmer.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E109-02",
+  "a": {
+   "id": "E109-3",
+   "bylaw": "2020/16/328",
+   "title": "Re-deposit of biological material requires a certificate issued by the depositary institution instead of the depositor's signed statement",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 39 st. 5 (2020/16/328)",
+   "bylaw_quote": "Smatrat će se da nisu nastupile pravne posljedice prekida dostupnosti ako je potvrda o novoj pohrani koju je izdala ovlaštena ustanova za pohranu mikroorganizama, a kojom se potvrđuje da je novi pohranjeni živi biološki materijal jednak onome koji je prvobitno pohranjen, dostavljena Zavodu",
+   "eu_celex": "31998L0044",
+   "law_provision": "Direktiva 98/44/EZ čl. 14 st. 2",
+   "law_quote": "Svaka se nova pohrana poprati izjavom koju potpisuje pohranitelj a kojom se potvrđuje da je novi pohranjeni biološki materijal jednak onome koji je prvotno pohranjen.",
+   "searched": "nn_search '\"nove pohrane\"' (only čl. 39); Pravilnik o patentu 2020/55/1106 searched for 'pohran' (čl. 11 t.7 only asks for proof of the new deposit under čl. 39 st. 4, no depositor statement).",
+   "explanation": "Under the Directive the depositor certifies, in a signed statement, that the new deposit is the same material. Čl. 39(5) instead makes the absence of legal consequences depend on a certificate in which the depositary institution confirms that identity, filed within four months. An applicant or patentee who files exactly what the Directive requires does not meet the Croatian condition and risks the deposit being treated as unavailable (insufficient disclosure).",
+   "defence": "The institution's receipt for the new deposit, which records the depositor's declaration under the Budapest Treaty procedure (not checked), could be accepted as the required certificate, so the difference would be only formal.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E109-03",
+  "a": {
+   "id": "E109-4",
+   "bylaw": "2020/16/328",
+   "title": "Holder of a utility model has no standing to seek protection of the right",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 138 st. 3 (2020/16/328)",
+   "bylaw_quote": "Zaštitu prava iz stavka 1. ovoga članka ne može zahtijevati nositelj uporabnog modela.",
+   "eu_celex": "32004L0048",
+   "law_provision": "Direktiva 2004/48/EZ čl. 4 t. (a), with čl. 1",
+   "law_quote": "nositelje prava intelektualnog vlasništva, u skladu s odredbama mjerodavnog prava;",
+   "searched": "nn_search 'uporabn* model* povred*' (no other provision granting utility-model enforcement); read čl. 1(2), 71-78, 93, 138, 141-156. Čl. 77 allows full examination and conversion into a patent only on request filed by the end of the seventh year (čl. 87(2): term ten years).",
+   "explanation": "A registered utility model is an industrial property right with a ten-year term, but čl. 138(3) denies its holder the right to claim protection, so none of the measures of Directive 2004/48 (injunctions, provisional measures, evidence, damages) is available. The only route is to obtain a patent after paid full examination (čl. 77), which can be requested only until the end of year seven, so a model not converted by then cannot be enforced at all in years eight to ten.",
+   "defence": "Art 4(a) refers to 'applicable law' and Art 2(1) to infringements as provided by national law: Croatia may make the unexamined right enforceable only after substantive examination. That the Commission lists utility models among rights covered by the Directive (statement 2005/295/EC) was not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

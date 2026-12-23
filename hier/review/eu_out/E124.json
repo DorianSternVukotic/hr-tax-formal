@@ -1,0 +1,19 @@
+[
+  {
+    "id": "E124-1",
+    "bylaw": "2013/56/1133",
+    "title": "Zakon o rudarstvu",
+    "category": "none",
+    "bylaw_provision": "čl. 201 st. 2 (2018/52/1024)",
+    "bylaw_quote": "Danom stupanja na snagu ovoga Zakona prestaje važiti članak 3., članak 5. stavak 1. točka 1.",
+    "eu_celex": "31994L0022",
+    "law_provision": null,
+    "law_quote": null,
+    "searched": "Checked Zakon o rudarstvu against Directives 94/22/EC and 2009/31/EC. Scanned our consolidated text for 'ugljikovod', 'ugljikov', 'geološk struktur', 'trajno zbrinjav', 'Europske unije', 'država članica', 'državljan' and compared every hydrocarbon and CO2-storage hit with the repeal list in čl. 201 st. 2 of 2018/52/1024. Checked amendments 2019/98/1967 and 2023/83/1297 for re-insertion of hydrocarbon or storage wording (only the new čl. 6, which excludes hydrocarbons) and looked at 2019/52/995 and 2021/30/647, the later amendments of the hydrocarbons act.",
+    "explanation": "Since 2018/52/1024 entered into force, čl. 201 st. 2 has repealed čl. 3 (the statement that this Act transposes Directives 94/22/EC and 2009/31/EC), the hydrocarbon entry in čl. 5 and the hydrocarbon and geological-storage provisions of the Mining Act. Both fields are now governed by Zakon o istraživanju i eksploataciji ugljikovodika, whose čl. 2 declares alignment with both directives; that act is not part of this batch and was not reviewed. No live provision of the Mining Act was found that falls within either directive, so no conflict or gap is reported. Note that our consolidated text does not apply the čl. 201 st. 2 repeals and still shows the repealed wording, and law_rudarstvu-2013_SHAKY.txt does not list these articles.",
+    "defence": "Not applicable (no finding). A possible objection is that fragments left after the partial repeals (for example general concession articles) still touch hydrocarbons, but with the hydrocarbon entry of čl. 5 repealed, hydrocarbons are no longer a mineral raw material listed by the Act.",
+    "needs": [],
+    "confidence": "argument",
+    "severity": "low"
+  }
+]

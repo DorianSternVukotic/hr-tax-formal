@@ -1,0 +1,186 @@
+[
+ {
+  "key": "E115-00",
+  "a": {
+   "id": "E115-1",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17 st. 2 toč. 3 (2008/147/4044)",
+   "bylaw_quote": "3. metodom knjigovodstvene dedukcije i",
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ Prilog I. dio II., Metoda 3",
+   "law_quote": "Nadležna tijela mogu odobriti kombinaciju metode 1. i metode 2.",
+   "searched": "Annex I of the consolidated text 02002L0087-20240109 lists only method 1 (accounting consolidation), method 2 (deduction and aggregation) and method 3 (combination of 1 and 2).",
+   "explanation": "The Act still offers a book value/requirement deduction method, and combinations containing it, for the conglomerate-level capital adequacy calculation. Annex I as it stands today contains no such method, so a calculation that the Directive does not allow can be chosen. The 2013 amendment (2013/54/1088 art. 17) removed the words on this method from art. 17(7) but left it in art. 17(2), which points to an incomplete deletion. That Directive 2011/89/EU is the act that deleted the method, and the content of Delegated Regulation (EU) No 342/2014, were not checked.",
+   "defence": "Directive recital 16 calls its standards minimum ones, and the coordinator chooses the method and can simply never choose the book value method, so the provision can be applied compatibly in every case.",
+   "needs": [
+    "32014R0342"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-01",
+  "a": {
+   "id": "E115-2",
+   "bylaw": "2009/70/1722",
+   "title": "Pravilnik o načinu izračuna adekvatnosti jamstvenog kapitala na razini financijskog konglomerata",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 1, u vezi s čl. 6 i 10 (2009/70/1722)",
+   "bylaw_quote": "Ako se koristi metoda knjigovodstvene dedukcije, izračun dodatnih kapitalnih zahtjeva reguliranih subjekata u financijskom konglomeratu provodi se na temelju financijskog izvještaja svakoga pojedinog subjekta u grupi.",
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ Prilog I. dio II., Metoda 3",
+   "law_quote": "Nadležna tijela mogu odobriti kombinaciju metode 1. i metode 2.",
+   "searched": "data/nn_index.jsonl and nn_search 'konglomerat*': this is the only Croatian by-law on financial conglomerates and no act in the index amends or repeals it.",
+   "explanation": "The by-law sets out a full calculation formula for the book value deduction method and allows it to be combined with the other two. Annex I of the Directive now provides only for accounting consolidation, deduction and aggregation, and a combination of those two. The by-law was never amended after 2009. Whether the directly applicable Delegated Regulation (EU) No 342/2014 also governs these calculations was not checked.",
+   "defence": "The method is only an option that the coordinator need not pick, and a directly applicable delegated regulation would prevail over the by-law anyway.",
+   "needs": [
+    "32014R0342"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-02",
+  "a": {
+   "id": "E115-3",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 2 (2008/147/4044)",
+   "bylaw_quote": "ti izvještaji mogu se koristiti umjesto izvještaja izrađenih na temelju skupnih (agregiranih) bilančnih iznosa pojedinih osoba u grupi.",
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ čl. 3. st. 7.",
+   "law_quote": "Međutim, ako postoje konsolidirani financijski izvještaji, oni se koriste umjesto agregiranih financijskih izvještaja.",
+   "searched": "Art. 10 of the Act (no amendment to para 2 in 2013/54/1088, 2023/51/841, 2025/151/2256).",
+   "explanation": "The Directive makes consolidated accounts mandatory for the balance sheet ratios whenever they exist; the Act leaves their use optional. Aggregated figures include intra-group positions that consolidation removes, so the choice can move a group across the 40 %, 10 % or EUR 6 billion thresholds and change whether it is a financial conglomerate. The Act's wording also speaks of accounts that 'can be drawn up', not only of existing ones.",
+   "defence": "'Mogu se koristiti' could be read in conformity with the Directive as an instruction to use consolidated accounts when they exist, and recital 16 allows stricter national rules.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-03",
+  "a": {
+   "id": "E115-4",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 23 st. 1 toč. 6.a i st. 2 toč. 7.a (2013/54/1088)",
+   "bylaw_quote": "podređen je najmanje jedan regulirani subjekt sa sjedištem u Republici Hrvatskoj i najmanje jedan regulirani subjekt sa sjedištem u državi članici, a jedan od tih subjekata je kreditna institucija koja ima odobrenje za rad Hrvatske narodne banke.",
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ čl. 10. st. 2. toč. (b) podtoč. ii.",
+   "law_quote": "a jedan od tih subjekata ima odobrenje za rad u državi članici u kojoj je sjedište mješovitog financijskog holdinga, tada posao koordinatora obavlja nadležno tijelo reguliranog subjekta koje ima odobrenje za rad u toj državi članici;",
+   "searched": "Compared all of art. 23(1) and (2) with art. 10(2); art. 23(3) (agreed derogation) does not cure the automatic rule.",
+   "explanation": "Points 6.a and 7.a make HNB or HANFA coordinator whenever a mixed financial holding company has one Croatian-authorised and one other EU subsidiary, without requiring the holding's seat to be in Croatia and without any test of sector or balance sheet size. Where the holding is seated in another Member State that has authorised one of the subsidiaries, the Directive gives the role to that state's authority, and where neither is authorised there, to the authority with the largest balance sheet in the most important sector. Where the group has both an HNB credit institution and a HANFA entity, 6.a and 7.a apply at the same time and name two coordinators. The missing words appear to be a drafting omission in the 2013 amendment.",
+   "defence": "The points can be read together with points 3, 7 and 8.a and with art. 23(4) (a single coordinator) as covering only the cases the Directive assigns to Croatia; art. 23(3) also allows the authorities to agree otherwise.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-04",
+  "a": {
+   "id": "E115-5",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 22 st. 2 (2008/147/4044, izraz 'nadležno tijelo' izmijenjen 2013/54/1088 čl. 39)",
+   "bylaw_quote": "reguliranom subjektu ako se radi o financijskom konglomeratu na čijem čelu nije mješoviti financijski holding.",
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ čl. 16.",
+   "law_quote": "od strane nadležnih tijela za regulirane subjekte; u tu svrhu koordinator obavješćuje ta nadležna tijela o svojim nalazima.",
+   "searched": "Art. 22 st. 1-3; nn_search 'financijsk* konglomerat* mjer*' --laws-only (only ZKI 2026/22/254 art. 153 on applying provisions to mixed financial holding companies and coordinator tasks; no substitute measure found).",
+   "explanation": "The Directive requires the necessary measures to be taken by the coordinator towards the mixed financial holding company and by the competent authorities towards the regulated entities, both as needed. The Act allows measures against a regulated entity under art. 22 only where the conglomerate is not headed by a mixed financial holding company. In a holding-led conglomerate there is therefore no conglomerate-law basis for measures against a regulated entity that breaches arts 16 to 21 or whose solvency is threatened. Art. 22(1) also says authorities 'may' act, while art. 16 of the Directive says the measures are to be taken.",
+   "defence": "Art. 22(1) names any 'person in the financial conglomerate', which includes regulated entities, and sectoral laws give HNB and HANFA their own supervisory measures against the entities they authorise.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-05",
+  "a": {
+   "id": "E115-6",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 15 st. 1 toč. 3 (2008/147/4044)",
+   "bylaw_quote": "3. svakim reguliranim subjektom koji je predvodnik u grupi i povezan je s drugom osobom u financijskom sektoru zajedničkim vođenjem ili",
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ čl. 5. st. 2. toč. (c)",
+   "law_quote": "svaki regulirani subjekt koji je sa subjektom iz drugog financijskog sektora povezan u smislu članka 12. stavka 1. Direktive 83/349/EEZ.",
+   "searched": "Art. 2 toč. 21 (definition of 'predvodnik u grupi'), art. 15 and art. 16(1)-(2) of the Act.",
+   "explanation": "The Directive subjects every regulated entity linked by unified management to an entity of another financial sector to supplementary supervision. The Act adds the condition that the entity must be the lead entity of the group, and under art. 2(21) in a unified-management group that is only the one with the largest balance sheet in the most important sector. The other linked regulated entities then fall outside art. 15(1) and the art. 16 duties addressed to art. 15 entities. The effect is limited to horizontal groups coordinated from Croatia.",
+   "defence": "The first limb of art. 2(21) read literally covers any entity linked by unified management, and arts 16(2), 17(1) and 21(2) bind all regulated entities in the conglomerate regardless of art. 15.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-06",
+  "a": {
+   "id": "E115-7",
+   "bylaw": "2009/70/1722",
+   "title": "Pravilnik o načinu izračuna adekvatnosti jamstvenog kapitala na razini financijskog konglomerata",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 (2009/70/1722)",
+   "bylaw_quote": "Jamstveni kapital mješovitog financijskog holdinga izračunava se na temelju sektorskih propisa za najznačajniji financijski sektor unutar financijskog konglomerata.",
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ Prilog I. dio I. toč. 2. podtoč. ii.",
+   "law_quote": "fiktivni zahtijevani kapital za mješoviti financijski holding izračunava se na temelju sektorskih propisa za najznačajniji financijski sektor u financijskom konglomeratu.",
+   "searched": "Arts 2-10 of the by-law and art. 17 of the Act for a notional capital requirement of the mixed financial holding company ('fiktivni', 'kapitalni zahtjev', 'mješovit').",
+   "explanation": "The Directive prescribes how to calculate the notional capital requirement of a mixed financial holding company; the by-law applies the same words to its own funds instead. Art. 2 of the by-law gives notional requirements only for unregulated entities of the financial sector, and a mixed financial holding company is a parent defined outside that sector. No provision therefore clearly puts a capital requirement of the holding company into the conglomerate calculation, which can understate the required capital.",
+   "defence": "The holding company is an unregulated entity whose notional requirement follows from art. 2(2)-(3) of the by-law, and the accounting consolidation method captures it in any case.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-07",
+  "a": {
+   "id": "E115-8",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 17 st. 7 (2008/147/4044, izmijenjen 2013/54/1088)",
+   "bylaw_quote": null,
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ Prilog I. dio I. toč. 1.",
+   "law_quote": "Ako između subjekata u financijskom konglomeratu ne postoji kapitalna povezanost, koordinator nakon savjetovanja s drugim odgovarajućim nadležnim tijelima odlučuje koji srazmjerni udio treba uzeti u obzir",
+   "searched": "Arts 17, 18 and 34 of the Act; all of Pravilnik 2009/70/1722; nn_search 'srazmjern* udio kapitaln* povezan* konglomerat*' (no hit).",
+   "explanation": "The Directive requires the coordinator to determine the proportional share to be counted where entities in the conglomerate have no capital ties. Neither the Act nor the by-law gives this power. Art. 17(7) defines the proportional share only as subscribed capital held, which is nil between entities linked by unified management or significant influence without capital.",
+   "defence": "Under art. 4 of the by-law the data of parent and subsidiary are included in full, and the accounting consolidation method handles horizontal groups through sectoral consolidation rules.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E115-08",
+  "a": {
+   "id": "E115-9",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 19 st. 1 (2008/147/4044)",
+   "bylaw_quote": null,
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ Prilog II.",
+   "law_quote": "koordinator će nakon savjetovanja s drugim odgovarajućim nadležnim tijelima i sa samim konglomeratom definirati odgovarajuće pragove na temelju regulatornih vlastitih sredstava i/ili tehničkih pričuva.",
+   "searched": "Arts 16(4), 19, 20, 24 and 34 of the Act; data/nn_index.jsonl for 'konglomerat' (only the capital adequacy by-law); nn_search 'koncentracij* rizik* mješovit* financijsk* holding*' and 'financijsk* konglomerat*' (no rule on types or thresholds).",
+   "explanation": "The coordinator must determine which types of risks and intra-group transactions are to be reported and, after consulting the other authorities and the conglomerate, set thresholds. The Act requires reports on 'significant' risk concentration but gives no definition, threshold or coordinator duty to set one, and no power to determine the types of exposures or transactions to report. Only intra-group transactions have a default 5 % threshold with a coordinator override (art. 20(2)).",
+   "defence": "Art. 16(4) lets the authorities prescribe the method and reporting in more detail, art. 19(2) allows limits and measures case by case, and HNB and HANFA can set thresholds in coordination agreements under art. 24(2).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

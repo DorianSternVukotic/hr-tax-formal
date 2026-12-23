@@ -1,0 +1,19 @@
+[
+  {
+    "id": "E123-1",
+    "bylaw": "2013/18/293",
+    "title": "Zakon o Državnoj komisiji za kontrolu postupaka javne nabave",
+    "category": "eu_penalties",
+    "bylaw_provision": "čl. 3 st. 5 (2013/18/293)",
+    "bylaw_quote": "U postupcima javne nabave u kojima je Državna komisija naručitelj nije dopuštena žalba, već se može pokrenuti upravni spor pred nadležnim upravnim sudom.",
+    "eu_celex": "31989L0665",
+    "law_provision": "Direktiva 89/665/EEZ čl. 2.d st. 1 (i čl. 2.e st. 1)",
+    "law_quote": "Države članice osiguravaju da tijelo nadležno za pravnu zaštitu, neovisno o javnom naručitelju, smatra ugovor nevažećim ili da se njegovo nevaženje zasniva na odluci takvog tijela nadležnog za pravnu zaštitu u svakom od sljedećih slučajeva:",
+    "searched": "nn_search (with and without --laws-only): 'upravn* sud* poništ* ugovor* javnoj nabavi'; 'Državn* komisij* naručitelj* upravn* spor*'; 'ugovor* javnoj nabavi ništetan sud*'. Also searched ZJN (consolidated text of 2026-05-16): 'upravn* spor', 'ništet', 'poništ* ugovor', 'mirovanj'. ZJN čl. 425 and 428-429 give the power to annul a concluded contract and to impose the alternative fine only to the State Commission in its appeal procedure; ZJN čl. 434 and 440 on administrative disputes add no such power. ZUS 2024 (čl. 3, 38, 117) covers individual decisions, conduct, omissions and administrative contracts, not the invalidity of a civil-law procurement contract. Rejected as not filling the gap: ZOO čl. 322 (general nullity, with st. 2 keeping a contract valid where the prohibition binds only one party).",
+    "explanation": "Where the State Commission is itself the contracting authority, the ZJN appeal is excluded and only an administrative dispute is available. The ineffectiveness and alternative-penalty powers that transpose Art. 2.d and 2.e (ZJN čl. 428-429) belong to the State Commission, and neither this law, ZJN nor ZUS found in the search gives them to the administrative court. So for an above-threshold contract awarded by the Commission unlawfully without prior publication, or concluded in breach of standstill or automatic suspension, a tenderer has no express route to have the contract declared ineffective or an alternative penalty imposed. The finding is confined to the Commission's own procurement covered by Directive 2014/24 (likely rare); the tenderer keeps the administrative action, its suspensive effect where an appeal would have had one, interim relief (ZUS čl. 42) and damages.",
+    "defence": "The administrative court could apply ZJN čl. 428-429 by analogy, or read čl. 3 st. 5 in line with the directive as transferring all review powers, including annulment of the contract, to the court. A civil court could also find the contract null under ZOO čl. 322(1). The suspensive effect of the action prevents most standstill breaches, although the 30-day time limit for the action (ZUS čl. 40) is longer than the 10-day standstill (ZJN čl. 306), after which the contract may lawfully be concluded. For a direct award the Commission may rarely or never have contracts above the EU thresholds.",
+    "needs": [],
+    "confidence": "argument",
+    "severity": "medium"
+  }
+]

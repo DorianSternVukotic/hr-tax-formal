@@ -1,0 +1,22 @@
+[
+ {
+  "key": "E111-00",
+  "a": {
+   "id": "E111-1",
+   "bylaw": "2013/54/1076",
+   "title": "The only penalty provision in the Agency Act covers obstruction of official actions; no penalty found for several duties under Regulation 996/2010",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 21a st. 1 (2018/96/1854 čl. 7)",
+   "bylaw_quote": "Novčanom kaznom u iznosu od 5000,00 do 10.000,00 kuna kaznit će se pravna osoba koja spriječi ili omete službenu radnju koju Agencija i njezini istražitelji poduzimaju",
+   "eu_celex": "32010R0996",
+   "law_provision": "Uredba (EU) br. 996/2010 čl. 23 (u vezi s čl. 13. st. 2. i 3., čl. 18. st. 1., čl. 20. i čl. 21. st. 2.)",
+   "law_quote": "Države članice propisuju pravila o sankcijama koje se primjenjuju na povrede ove Uredbe. Predviđene sankcije moraju biti učinkovite, razmjerne i odvraćajuće.",
+   "searched": "nn_search \"996/2010\" (also --laws-only: the only law hit is this Act), \"sigurnosn* preporu* 90 dana\", \"popis* osoba zrakoplov* opasn*\", \"popis* putnik* zrakoplovn* nesreć*\", \"pomoć žrtvama zrakoplovn* nesreć*\", \"rodbin* žrtav* zrakoplovn*\", \"olupin* zrakoplov* kazn*\" (laws), \"Agencij* istraživanj* nesreć* kazn*\" (laws). Read Zakon o zračnom prometu 2009/69/1663 čl. 106-110 and penalty čl. 150, 156, 160, and grepped its amendments 2011/84/1799, 2013/127/2757, 2014/92/1841: the penalties found concern notification and occurrence reporting only. Pomorski zakonik čl. 49.m and 993.a penalise failure to report on safety recommendations for maritime cases only.",
+   "explanation": "Croatia's implementing Act (čl. 2 st. 2) says it ensures implementation of Regulation 996/2010, but its only penalty provision reaches obstruction of official actions taken by the Agency and its investigators. No penalty was found for an addressee that does not answer an aviation safety recommendation within 90 days (Art 18(1)), an airline that cannot produce the passenger and dangerous-goods lists (Art 20) or has no victim-assistance plan (Art 21(2)), or for altering the accident site or deleting recordings before investigators act (Art 13(2)-(3)). The maritime code penalises the equivalent failure to report on recommendations, the aviation rules read here do not. Notification of accidents (Art 9) is penalised by the Air Traffic Act and is not part of this finding.",
+   "defence": "Deliberate interference with evidence after the Agency has started work can be punished as obstruction under čl. 21a; disclosure of secrets is covered by general criminal law; duties under Arts 20 and 21 may be enforced through aviation inspection measures or EU air-operator rules (not checked). Art 23 leaves the choice and design of sanctions to the Member State.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
