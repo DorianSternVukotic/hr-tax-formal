@@ -1,0 +1,53 @@
+[
+ {
+  "id": "E99-1",
+  "bylaw": "2016/120/2609",
+  "title": "Road-fee reduction in the Act names only towing and towed vehicles, not rigid lorries",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 6 st. 1 (2016/120/2609), with st. 3 and čl. 3 st. 1 t. 3",
+  "bylaw_quote": "Smanjenje ili nadoknada godišnje naknade za uporabu javnih cesta koja se plaća pri registraciji vučnih i priključnih vozila osnovna je mjera kojom se potiče kombinirani prijevoz tereta.",
+  "eu_celex": "31992L0106",
+  "law_provision": "Direktiva 92/106/EEZ čl. 6 st. 1",
+  "law_quote": "porezi navedeni u stavku 3., koji se primjenjuju na cestovna vozila (kamioni, tegljači, prikolice ili poluprikolice), kada se radi o pravcima kombiniranog prijevoza, smanje ili nadoknade",
+  "searched": "nn_search 'kombiniran* prijevoz*' (laws only and all acts), 'kombiniran* terminal*', 'željeznic* \"godišnj* naknad*\" javnih cest*' (no hits); road-fee rulebooks 2015/96/1850, 2015/98/1907, 2025/155/2333 and reimbursement rulebooks 2016/92/1960, 2024/55/972 searched for 'kombiniran' / 'željezn' (nothing). The only other rule found is Pravilnik 2018/5/155 čl. 5 st. 1, which grants the exemption to 'motornih i priključnih vozila'.",
+  "explanation": "The Directive requires the tax reduction for lorries, tractors, trailers and semi-trailers. Čl. 6 st. 1 of the Act speaks only of the fee on towing and towed vehicles, st. 3 elaborates the measure for those vehicles only, and čl. 3 st. 1 t. 3 defines a towing vehicle as one specially designed to pull trailers, which leaves out a rigid lorry. Pravilnik 2018/5/155 čl. 5 st. 1 uses the wider 'motor and towed vehicles', so a lorry owner registered in Croatia can still claim under the rulebook, but that right rests on wording wider than the Act's. The practical effect is therefore limited to the Act's own text and to how the Ministry reads the two together.",
+  "defence": "The rulebook, which actually grants the exemption, covers all motor vehicles, lorries included; čl. 4 of the Act names lorries as combined-transport vehicles, so čl. 6 can be read broadly ('vučno vozilo' including a lorry that pulls a trailer), and the Act calls the measure the 'basic' one, not the only one.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "low"
+ },
+ {
+  "id": "E99-2",
+  "bylaw": "2016/120/2609",
+  "title": "Own-account final leg: the Act speaks of 'carriers' where the Directive speaks of any undertaking",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 6 st. 7 i 8 (2016/120/2609)",
+  "bylaw_quote": "prijevoznik koji šalje teret obavlja prijevoz tereta u početnoj dionici za vlastiti račun, prijevoznik koji treba primiti prevezen teret može obaviti za vlastiti račun prijevoz tereta u završnoj dionici",
+  "eu_celex": "31992L0106",
+  "law_provision": "Direktiva 92/106/EEZ čl. 9",
+  "law_quote": "poduzetnik koji šalje robu obavlja početnu dionicu cestovnog prijevoza za vlastiti račun",
+  "searched": "Definitions of 'prijevoznik' and 'prijevoz za vlastite potrebe' in Zakon o prijevozu u cestovnom prometu 2018/41/784 čl. 4 and amendments 2019/98/1961, 2021/30/646, 2022/114/1731, 2024/136/2249, 2026/77/901; čl. 3 st. 2 of the reviewed Act sends undefined terms to the special legislation.",
+  "explanation": "The Directive gives the own-account right to any undertaking that sends or receives goods, such as a manufacturer or trader. The Act uses 'prijevoznik' (carrier) for both, which in ordinary usage suggests a transport operator. The road transport law's definitions of carrier (domestic as restored by 2026/77/901, EU and foreign) include persons doing own-account transport, so the provision can be read in conformity. 2024/136/2249 had removed own-account operators from the domestic definition until the 2026 amendment restored them.",
+  "defence": "Under čl. 3 st. 2 of the Act the term takes its meaning from road transport law, where a 'prijevoznik' includes an entity carrying for its own account, so no sender or consignee doing own-account haulage is excluded.",
+  "needs": [],
+  "confidence": "pitanje",
+  "severity": "low"
+ },
+ {
+  "id": "E99-3",
+  "bylaw": "2018/5/155",
+  "title": "Rulebook on combined-transport incentives: no conflict found",
+  "category": "none",
+  "bylaw_provision": "čl. 1-10 (2018/5/155)",
+  "bylaw_quote": null,
+  "eu_celex": "31992L0106",
+  "law_provision": "Direktiva 92/106/EEZ čl. 3, 6, 7",
+  "law_quote": null,
+  "searched": "Full rulebook read against Directive 92/106 and the 2006/103 and 2013/22 amendments to čl. 6 st. 3; nn_index searched for later amendments of the rulebook (none found).",
+  "explanation": "Limiting the road-fee exemption to vehicles registered in Croatia and the 50% cap fall within čl. 6 st. 1; the payments to organisers and rail undertakings in čl. 4 are not regulated by the Directive (state-aid compliance not checked). The requirement in čl. 6 st. 2 to attach Regulation No 11 documentation can be read with the own-account exemption in čl. 7 st. 3 of the Act, to which čl. 8 refers. The exemption formula in čl. 5 st. 2 is an image and was not checked. Also noted on the Act, not reported: čl. 6 st. 9 exempts road legs from compulsory 'customs' rules, copying the Croatian version of Directive čl. 8; other language versions were not checked.",
+  "defence": "",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "low"
+ }
+]

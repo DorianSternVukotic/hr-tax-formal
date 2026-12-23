@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E48-00",
+  "bylaw": "2014/19/362",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 135 st. 2 i 3 (2014/19/362)",
+  "bylaw_quote": "Pravo na državna poticajna sredstva iz stavka 1. ovoga članka ima i svaki član fonda koji nije državljanin Republike Hrvatske, pod uvjetom da ima prebivalište u nekoj od država članica, ali to pravo mu pripada samo tijekom razdoblja",
+  "eu_celex": "32011R0492",
+  "eu_version": "02011R0492-20210801; 62007CJ0269 (eng)",
+  "law_provision": "Uredba (EU) br. 492/2011 čl. 7 st. 2",
+  "law_quote": "Takav radnik uživa jednake socijalne i porezne povlastice kao domaći radnici.",
+  "strongest_defence": "The incentive is a budget subsidy for voluntary private saving, not a worker's advantage, and a State may ask non-residents for a real link with its society, here second-pillar contributions; frontier workers in the second pillar do get it. It fails for workers employed in Croatia. In C-269/07 (read in English) the Court held that a State bonus for voluntary supplementary pension saving is a social advantage under Article 7(2) of Regulation 1612/68 (now 492/2011), even though the saving is voluntary and non-workers also get it (paras 39-49), and that insurance in the statutory pension scheme is already a sufficient link (para 60). Croatia asks no link at all of its own nationals living abroad, so the extra condition rests openly on nationality (paras 52-53).",
+  "reason": "Art. 135(2) gives the 15% incentive to every Croatian national wherever he or she lives; art. 135(3) gives it to a non-national living in another Member State only while second-pillar contributions are paid in Croatia. Under art. 90(1) of the Act on Mandatory Pension Funds (2014/19/361) only insured persons under 40 must join the second pillar, so a frontier worker first insured in Croatia at 40 or later pays Croatian pension contributions but gets no incentive, while a Croatian colleague living in the same foreign town does. The five amending acts (to 2026/13/117) changed only the amount in st. 4, and no other act extends the right. The finding is confirmed only for workers employed in Croatia; the reviewer's second example (a former worker who has moved home) is not proven by the texts read. 'Argument', not 'sigurno', because the judgment concerns a German scheme.",
+  "one_line": "A worker from another EU country who works in Croatia but lives abroad and is not in the Croatian second pension pillar (for example, first insured here at 40 or later) is refused the 15% State top-up on voluntary pension savings (at most about EUR 99.54 a year), which a Croatian citizen living abroad gets without that condition; those in the second pillar or resident in Croatia do get it.",
+  "needs": [],
+  "news": true
+ },
+ {
+  "key": "E48-01",
+  "bylaw": "2014/19/362",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 121 (2014/19/362)",
+  "bylaw_quote": "Mirovinsko društvo dužno je za članove zatvorenih fondova koji su državljani drugih država članica osigurati isplate mirovina u drugim državama članicama u neto iznosima",
+  "eu_celex": "31998L0049",
+  "eu_version": "31998L0049",
+  "law_provision": "Direktiva 98/49/EZ čl. 5",
+  "law_quote": "Države članice osiguravaju da za članove dopunskog mirovinskog sustava, kao i druge ovlaštenike u okviru tih sustava, dopunski mirovinski sustavi obavljaju isplate svih davanja iz tih sustava u drugim državama članicama",
+  "strongest_defence": "The general rules give the same result to everyone, whatever their nationality, and this defence stands. Art. 179 of the Civil Obligations Act (2005/35/707) makes money debts payable at the creditor's residence or at the institution that keeps the creditor's account, with extra costs of a later move borne by the creditor (the 'net' amount of the Directive). Art. 9(1) of Regulation (EU) 260/2012 forbids a payer to specify the Member State of the payee's account, and art. 13 of the Act 2024/136/2241 makes breach by a non-consumer payer, such as a pension company, an offence.",
+  "reason": "Art. 121 is indeed drafted too narrowly: it names only nationals of other Member States, while Article 5 of the Directive covers all members and other entitled persons. But nothing in the Act forbids or conditions payment abroad for others, and the general law of obligations together with the directly applicable SEPA Regulation obliges the company to pay any member or heir into an account in another Member State. The result required by Article 5 is therefore secured, and what remains is a drafting flaw. The reviewer searched only pension legislation, not the general law.",
+  "one_line": "Article 121 mentions only foreign EU nationals, but Croatian members and heirs living in another EU country can also demand payment there under the general law of obligations and the EU payments regulation.",
+  "needs": [],
+  "news": false
+ }
+]

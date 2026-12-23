@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E95-00",
+  "a": {
+   "id": "E95-1",
+   "bylaw": "2011/84/1792",
+   "title": "No victim review of discretionary non-prosecution of juveniles (čl. 71 and 73)",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 71 st. 1-3 i čl. 73 (2011/84/1792)",
+   "bylaw_quote": null,
+   "eu_celex": "32012L0029",
+   "law_provision": "Direktiva 2012/29/EU čl. 11 st. 1 (i st. 3)",
+   "law_quote": "Države članice osiguravaju da žrtve, u skladu sa svojim položajem u odgovarajućim kaznenopravnim sustavima, imaju pravo na preispitivanje odluke o nepoduzimanju kaznenog progona.",
+   "searched": "ZSM čl. 51, 70-73, 79-81, 107; ZKP čl. 55, 206, 206.a-206.e (consolidated 2026-02-14, unverified); Zakon o državnom odvjetništvu (regex for victim/complaint/review: only an ethics complaint); nn_search 'pritužb* maloljetn* svrhovit*' (only rulebooks on sanctions and ministry organisation). ZKP 206.c gives a complaint to the higher state attorney but applies 'osim kad mu je to dopušteno prema posebnom zakonu', i.e. not to the ZSM decisions. ZSM 70(2) and 80(1) cover only dismissal for lack of grounds and discontinuance of the preparatory proceeding.",
+   "explanation": "Where the state attorney drops a case against a juvenile on pure expediency grounds (čl. 71 st. 1 for offences up to five years, čl. 71 st. 2 for further offences, čl. 73 for any further offence while a sanction is running or the juvenile is placed in care), the injured party is only told that the damages claim can be pursued in civil proceedings. No request to the juvenile panel or complaint to a higher state attorney is provided, and čl. 51 bars taking over the prosecution. Art 11(5) excludes only decisions resulting in an out-of-court settlement, which at most covers the conditional diversion of čl. 72. The same rules reach young adults tried under juvenile law (čl. 107 st. 1).",
+   "defence": "Art 11(1) grants review only 'in accordance with the victim's role' in the national system, and Croatia deliberately limits that role in juvenile proceedings. ZKP 206.a(2)-(3) lets a victim dissatisfied with the actions taken complain to the higher state attorney, who also has general hierarchical control, and that could be read as a review.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E95-01",
+  "a": {
+   "id": "E95-2",
+   "bylaw": "2011/84/1792",
+   "title": "Prosecution deemed abandoned by lapse of time without notice or review (čl. 81 st. 3)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 81 st. 3 (2011/84/1792)",
+   "bylaw_quote": "Ako državni odvjetnik u rokovima iz stavka 1. i 2. ovog članka ne stavi prijedlog za izricanje maloljetničke sankcije smatrat će se da je odustao od vođenja kaznenog postupka.",
+   "eu_celex": "32012L0029",
+   "law_provision": "Direktiva 2012/29/EU čl. 11 st. 1 i 3",
+   "law_quote": "Države članice osiguravaju da žrtve, u skladu sa svojim položajem u odgovarajućim kaznenopravnim sustavima, imaju pravo na preispitivanje odluke o nepoduzimanju kaznenog progona.",
+   "searched": "ZSM čl. 51, 70, 80, 81; ZKP čl. 43, 55, 206.a, 206.b.",
+   "explanation": "For offences without a preparatory proceeding, silence for six months (extendable by three) ends the prosecution by operation of law. No decision is issued, the victim is not notified and cannot ask anyone to review the outcome, while čl. 51 bars a subsidiary prosecution. Art 11 (and the Art 6 right to information on a decision not to proceed, not quoted here) presupposes that the victim learns of the abandonment and can have it reviewed.",
+   "defence": "A statutory deadline protects the child's right to speedy proceedings (Directive 2016/800 Art 13) and is not a 'decision' of the prosecutor. Before it expires the victim can complain of delay to the higher state attorney under ZKP 206.b and ask for information under 206.a.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E95-02",
+  "a": {
+   "id": "E95-3",
+   "bylaw": "2011/84/1792",
+   "title": "No presumption of childhood where a suspect's age is unclear",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 2 (2011/84/1792)",
+   "bylaw_quote": null,
+   "eu_celex": "32016L0800",
+   "law_provision": "Direktiva (EU) 2016/800 čl. 3 drugi stavak",
+   "law_quote": "u slučajevima kada nije jasno ima li osoba 18 godina, pretpostavlja se da je ta osoba dijete.",
+   "searched": "nn_search (laws only and all): 'pretpostavit* djetet*', 'pretpostavlja* djetet*', 'pretpostavit* maloljetn*', 'pretpostavlja* dijete', 'smatra* maloljetn* dob*', 'smatrat* djetetom sumnj*', 'dob* nije poznat*'. Hits: ZKP čl. 44 st. 3 (child victims only), Zakon o pravosudnoj suradnji s državama članicama EU (cooperation with EU states only, 2019/70/1448 and 2026/86/1072), Zakon o strancima and Zakon o međunarodnoj i privremenoj zaštiti (migration). Also regex over ZKP and Kazneni zakon: no rule for suspects.",
+   "explanation": "The ZSM and the ZKP state the presumption of childhood for victims (ZKP čl. 44 st. 3) and for EU cooperation cases, but not for a domestic suspect or accused whose age is unclear. Such a person has no textual right to be treated as a juvenile (mandatory counsel, juvenile judge, limits on detention) while the age is being established.",
+   "defence": "In dubio pro reo and interpretation in conformity with the Directive would lead a court to treat the person as a juvenile. The youth parts of the ZSM apply by age at the time of the offence, which authorities must establish ex officio.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

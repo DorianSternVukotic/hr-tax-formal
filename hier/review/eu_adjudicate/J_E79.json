@@ -1,0 +1,104 @@
+[
+ {
+  "key": "E79-00",
+  "a": {
+   "id": "E79-1",
+   "bylaw": "2019/28/598",
+   "title": "Pravilnik o vrstama alternativnih investicijskih fondova",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 36.b st. 1 i čl. 36.a (2026/27/320)",
+   "bylaw_quote": "Financijska poluga AIF-a za odobravanje zajmova ne smije iznositi više od:",
+   "eu_celex": "32011L0061",
+   "law_provision": "Direktiva 2011/61/EU čl. 61 st. 6",
+   "law_quote": "Za UAIF-e koji upravljaju AIF-ima koji odobravaju zajmove i koji su osnovani prije 15. travnja 2024. smatra se da poštuju članak 15. stavke od 4.a do 4.d i članak 16. stavak 2a. do 16. travnja 2029.",
+   "searched": "Read art. 107-111 of 2026/13/120 and art. 9-10 of 2026/27/320 (no transitional rule); nn_search 'AIF* odobrava* zajm* osnovan* prije travnja 2024' (no hits); grep of the Act for 'zajmov'.",
+   "explanation": "The Ordinance applies the 175%/300% leverage caps and the 20% single-borrower limit to all loan-originating AIFs from its entry into force (March 2026). It contains no transitional rule for funds constituted before 15 April 2024, which the Directive deems compliant until 16 April 2029 (subject to a no-increase rule), and permanently if they raise no further capital. Such a fund that is above the limits is in breach under Croatian law although EU law lets it run on unchanged. The opt-in in the fourth subparagraph shows the exemption is the manager's choice.",
+   "defence": "AIFMD does not fully harmonise AIF product rules and a member state may impose stricter limits on its domestic AIFs; no Croatian loan-originating fund above the limits may exist. The Agency could apply the Ordinance in line with Article 61(6).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E79-01",
+  "a": {
+   "id": "E79-2",
+   "bylaw": "2019/28/598",
+   "title": "Pravilnik o vrstama alternativnih investicijskih fondova",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 36.d st. 4, čl. 36.e st. 1 i čl. 36.a st. 1 (2026/27/320)",
+   "bylaw_quote": "AIF-u za odobravanje zajmova zabranjeno je davanje zajmova sljedećim osobama:",
+   "eu_celex": "32011L0061",
+   "law_provision": "Direktiva 2011/61/EU čl. 15 st. 4.a, 4.e i 4.i",
+   "law_quote": "UAIF osigurava da AIF kojim upravlja ne dodjeljuje zajmove sljedećim subjektima:",
+   "searched": "grep of the Act for 'odobrava* zajm', 'zajmoprim', '5 %', '175', '300' (only art. 58(7)-(9) and 209a(7)-(8)); nn_search 'odobrava* zajm* alternativn*' (only 2026/13/120 and 2026/27/320); nn_search 'UAIF zadržava 5 zamišljene vrijednosti zajma' (no hits); read 2026/27/320 art. 36.a-36.e.",
+   "explanation": "The Directive's ban on lending to the manager, its staff, the depositary, delegates and group entities (4e), the 5% retention (4i) and the 20% limit (4a) apply to any AIF that originates loans. The Ordinance binds only a 'loan-originating AIF', which the Act defines as one whose strategy is mainly loan origination or whose originated loans are at least 50% of NAV. Any other AIF that originates loans may therefore lend to its own manager or staff and sell on loans without retaining anything.",
+   "defence": "General conflict-of-interest rules (Act art. 54) and prohibited acts (art. 92) limit abusive related-party lending; the Agency could read the Ordinance in light of the Act's art. 58(8), which covers all AIFs that originate loans.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E79-03",
+  "a": {
+   "id": "E79-4",
+   "bylaw": "2018/21/419",
+   "title": "Zakon o alternativnim investicijskim fondovima",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 142 st. 2 (2018/21/419; renumbered by 2021/110/1928)",
+   "bylaw_quote": "UAIF iz druge države članice ili iz treće države koji u Republici Hrvatskoj namjerava trgovati udjelima AIF-a osnovanog u drugoj državi članici odnosno trećoj državi mora u Republici Hrvatskoj osigurati sve raspoložive uvjete potrebne za neometano:",
+   "eu_celex": "32011L0061",
+   "law_provision": "Direktiva 2011/61/EU čl. 32 st. 1 (i čl. 43.a st. 1)",
+   "law_quote": "Države članice osiguravaju da UAIF u EU koji ima odobrenje za rad može trgovati udjelima ili dionicama AIF-a u EU kojim upravlja s profesionalnim ulagateljima u drugoj državi članici koja nije matična država članica UAIF-a, čim su ispunjeni uvjeti propisani ovim člankom.",
+   "searched": "",
+   "explanation": "An authorised EU AIFM using the marketing passport for professional investors must still set up facilities in Croatia for payments, subscriptions and redemptions, publication of documents and complaint handling. Article 32 allows marketing as soon as its notification conditions are met, and facilities are required by Article 43a only for retail investors. The obligation in art. 142(2) is not limited to retail investors, unlike art. 151(3).",
+   "defence": "The paragraph predates the passport paragraph added as st. 1 in 2021 and can be read as applying only to marketing outside art. 142(1), e.g. third-country AIFs without a passport or retail marketing.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E79-04",
+  "a": {
+   "id": "E79-5",
+   "bylaw": "2018/21/419",
+   "title": "Zakon o alternativnim investicijskim fondovima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 186 st. 4 toč. 3 i 6, čl. 187 st. 1 (2024/152/2511)",
+   "bylaw_quote": "podružnica kreditne institucije iz treće države, osnovana u Republici Hrvatskoj u skladu s odredbama zakona kojim se uređuje osnivanje i poslovanje kreditnih institucija",
+   "eu_celex": "32011L0061",
+   "law_provision": "Direktiva 2011/61/EU čl. 21 st. 3",
+   "law_quote": "Samo za AIF-e izvan EU i ne dovodeći u pitanje odredbe točke (b) stavka 5., depozitar također može biti kreditna institucija ili neki drugi subjekt iste vrste kao i subjekti iz točaka (a) i (b) prvog podstavka ovog stavka",
+   "searched": "",
+   "explanation": "For EU AIFs the depositary must be a credit institution or investment firm with its registered office in the Union, or a category under point (c). Croatian law lets the Croatian branch of a third-country bank (also for retail AIFs) or of a third-country investment firm (professional only) be depositary of a Croatian AIF. A third-country entity is permitted by the Directive only for non-EU AIFs.",
+   "defence": "Article 21(3)(c) preserves other categories of prudentially supervised institutions that could be UCITS depositaries on 21 July 2011, and a locally authorised and supervised branch could be argued to fall within it.",
+   "needs": [
+    "32009L0065"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E79-05",
+  "a": {
+   "id": "E79-6",
+   "bylaw": "2018/21/419",
+   "title": "Zakon o alternativnim investicijskim fondovima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 179 st. 6 (2018/21/419)",
+   "bylaw_quote": "osim glasačkih prava koje imaju UAIF-ovi, u obzir se uzimaju i glasačka prava sljedećih osoba:",
+   "eu_celex": "32011L0061",
+   "law_provision": "Direktiva 2011/61/EU čl. 26 st. 5",
+   "law_quote": "(a) društva kojeg kontrolira AIF; i",
+   "searched": "",
+   "explanation": "To determine control of a non-listed company the Directive adds to the AIF's own votes those of undertakings controlled by the AIF and of persons acting for the AIF. The Act substitutes the manager for the fund and counts only entities the UAIF controls. Votes held through a holding company controlled by the AIF, not by the manager, are not counted on the literal text, so notifications, information to employees and the 24-month asset-stripping ban can be avoided.",
+   "defence": "A manager controlling the AIF indirectly controls the AIF's subsidiaries, and art. 179(1) speaks of control acquired 'for the account of' AIFs, so a directive-conforming reading is available.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

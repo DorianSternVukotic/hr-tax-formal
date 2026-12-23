@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E100-00",
+  "a": {
+   "id": "E100-1",
+   "bylaw": "2018/118/2333",
+   "title": "Employment-service providers may carry on only three listed side activities (fine and temporary ban otherwise)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 st. 4 (2018/118/2333); čl. 95 st. 1 t. 2 i čl. 92 st. 4 (2024/152/2516)",
+   "bylaw_quote": "Pravne i fizičke osobe koje obavljaju djelatnosti u svezi sa zapošljavanjem uz iste mogu obavljati djelatnosti istraživanja tržišta i ispitivanja javnog mnijenja, djelatnosti savjetovanja u vezi s upravljanjem te djelatnost ustupanja radnika korisnicima",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 25 st. 1",
+   "law_quote": "Države članice osiguravaju da pružatelji ne podliježu zahtjevima koji ih obvezuju da obavljaju isključivo određenu, specifičnu djelatnost ili koji ograničavaju zajedničko ili partnersko izvođenje različitih djelatnosti.",
+   "searched": "Zakon o uslugama 2011/80/1702 (čl. 3 st. 3: the special sector rule prevails; čl. 24 st. 1 repeats the Directive's prohibition); nn_search 'djelatnost* ustupanj* radnik* uz djelatnosti u svezi sa zapošljavanjem' (only this Act and the Pravilnik o obavljanju djelatnosti u svezi sa zapošljavanjem restating it).",
+   "explanation": "A private employment-placement provider may combine placement only with market research and opinion polling, management consulting and the assignment of workers to user undertakings. A legal person doing any other business is fined EUR 5,300 to 13,270 (čl. 95 st. 1 t. 2), and the labour inspector must temporarily ban its employment services for acting contrary to čl. 4 st. 4 (čl. 92 st. 4). Art. 25(1) forbids such exclusivity requirements; its two exceptions (regulated professions; certification, accreditation, technical monitoring and testing) do not cover placement, and recital 33 places employment services within the Directive (only temporary work agencies are excluded by art. 2(2)(e)). Croatia's own Zakon o uslugama čl. 24 st. 1 states the same prohibition, which this special rule overrides.",
+   "defence": "The limit protects jobseekers against conflicts of interest and abuse, and ILO Convention 181 lets states regulate private employment agencies. Art. 25(1), however, has no general public-interest justification for providers outside its two listed groups.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E100-01",
+  "a": {
+   "id": "E100-2",
+   "bylaw": "2018/118/2333",
+   "title": "EEA providers must notify the ministry before temporary cross-border employment services, under threat of fine",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 4 st. 3 (2018/118/2333); čl. 95 st. 1 t. 1 (2024/152/2516)",
+   "bylaw_quote": "može u Republici Hrvatskoj privremeno ili povremeno obavljati one poslove koje je prema propisima države u kojoj ima sjedište ovlaštena obavljati, nakon što o tome obavijesti ministarstvo nadležno za rad u pisanom ili elektroničkom obliku.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 1",
+   "law_quote": "nužnosti: zahtjevi moraju biti opravdani razlozima javnog reda, javne sigurnosti, javnog zdravlja ili zaštite okoliša;",
+   "searched": "Zakon o uslugama 2011/80/1702 čl. 14-17 (same four grounds; čl. 3 st. 3 gives the sector law priority); art. 17 of the Directive checked, no derogation for employment services.",
+   "explanation": "A provider established in another EEA state may serve temporarily in Croatia only after notifying the ministry, and omitting the notice costs a legal person EUR 5,300 to 13,270. A prior-declaration duty is a requirement on the exercise of a cross-border service, so under art. 16(1) and (3) it must be justified by public policy, public security, public health or the environment. Protection of jobseekers or workers, the apparent aim, is not one of those grounds. The duty applies only to temporary or occasional providers from another EEA state.",
+   "defence": "A simple notification is not an authorisation or registration banned by art. 16(2)(b), it enables supervision, and it can be defended as a public-policy measure protecting jobseekers against abusive recruitment.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

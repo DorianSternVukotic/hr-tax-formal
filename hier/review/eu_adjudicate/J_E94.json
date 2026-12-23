@@ -1,0 +1,45 @@
+[
+ {
+  "key": "E94-00",
+  "a": {
+   "id": "E94-1",
+   "bylaw": "2008/152/4149",
+   "title": "DNA data of acquitted persons and of victims kept for a flat ten years",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 327.a st. 3 (2013/145/3090); with čl. 188 st. 3",
+   "bylaw_quote": "pravomoćno oslobođen optužbe, ili je postupak obustavljen ili je optužba odbijena, te podaci prikupljeni molekularno-genetskom analizom uzoraka uzetih od osoba iz članka 327. stavka 2. točke 3. ovog Zakona čuvaju se deset godina od završetka postupka.",
+   "eu_celex": "32016L0680",
+   "law_provision": "Direktiva (EU) 2016/680 čl. 4 st. 1 toč. (e); čl. 6 i čl. 10",
+   "law_quote": "čuvani u obliku koji omogućuje identifikaciju ispitanikâ samo onoliko dugo koliko je potrebno u svrhe radi kojih se osobni podaci obrađuju;",
+   "searched": "nn_search '\"čuvaju se deset godina od završetka\"' (only 2013/145/3090), '\"Zakona o kaznenom postupku\" molekularno* genetsk* brisanj*' (Pravilnik 2014/120/2292, USRH U-I-448/2009 of 2012, which predates čl. 327.a); ZZOPKIP 2018/68/1391 čl. 7 only refers back to special rules; čl. 188 st. 3 ZKP excludes the five-year review of čl. 187 for DNA data.",
+   "explanation": "DNA analysis data of a person who was acquitted, or whose proceedings were discontinued or charge rejected, and of the victim, are kept for ten years after the proceedings, regardless of the offence, the person's age or the reason for the outcome, and without any interim review. Art. 4(1)(e) allows storage only as long as necessary, art. 10 allows processing of genetic data only where strictly necessary, and art. 6 requires distinguishing convicted persons from others. The same Act destroys fingerprints of acquitted persons immediately after the proceedings (čl. 307 st. 6), which suggests that ten years of DNA retention is not needed.",
+   "defence": "Art. 5 leaves the length of the time limits to the Member State, and ten years is a definite limit with automatic deletion (čl. 327.a st. 4); unsolved offences may justify keeping profiles of discontinued cases. A person may also invoke the right to erasure under ZZOPKIP art. 17.",
+   "needs": [
+    "62021CJ0205",
+    "62022CJ0118"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E94-01",
+  "a": {
+   "id": "E94-2",
+   "bylaw": "2008/152/4149",
+   "title": "Unattributed DNA data kept permanently with no periodic review",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 327.a st. 5 (2013/145/3090); with čl. 188 st. 3",
+   "bylaw_quote": "Podaci prikupljeni molekularno-genetskom analizom uzoraka pronađenih na mjestu događaja te drugih uzoraka koji nisu pridruženi određenoj osobi čuvaju se trajno.",
+   "eu_celex": "32016L0680",
+   "law_provision": "Direktiva (EU) 2016/680 čl. 5",
+   "law_quote": "Države članice osiguravaju da se za brisanje osobnih podataka ili za periodično preispitivanje potrebe za pohranom osobnih podataka predvide odgovarajući rokovi.",
+   "searched": "čl. 186-188 and 327.a ZKP; ZZOPKIP 2018/68/1391 čl. 7; nn_search '\"molekularno genetskom analizom\" preispit*' (no rule); Pravilnik 2014/120/2292 appeared in the DNA search and no review hit came from it (not read in full).",
+   "explanation": "Profiles from crime-scene and other samples not linked to a named person are stored forever. There is neither an erasure limit nor a periodic review: the five-year review of čl. 187 st. 1 is excluded for DNA data by čl. 188 st. 3. Such a profile identifies a person as soon as it is matched and can belong to a victim or a bystander. Art. 5 requires one of the two mechanisms. Fingerprint traces (čl. 307 st. 8) are also kept permanently but may fall under the five-year review.",
+   "defence": "An unattributed profile does not relate to an identified person, and offences that are not time-barred justify keeping traces; the Pravilnik or police rules may provide a review in practice, and čl. 187 might be applied by analogy.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E97-00",
+  "a": {
+   "id": "E97-1",
+   "bylaw": "2012/144/3070",
+   "title": "Substantial changes are only notified after the fact; no prior written approval",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 31 st. 4 (2012/144/3070)",
+   "bylaw_quote": "obvezni su o svakoj promjeni u radu i ustrojstvu koja utječe na sigurnost i kvalitetu tkiva izvijestiti Ministarstvo u najkraćem roku, a najdulje u roku od tri dana od dana nastale promjene.",
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 6 st. 3",
+   "law_quote": "Zdravstvena ustanova ne smije unijeti bitne promjene u svoje djelatnosti bez prethodnog pisanog odobrenja nadležnog tijela.",
+   "searched": "nn_search: 'prethodn* odobrenj* bank* tkiv*', 'bitn* promjen* prethodn* pisan* odobrenj* tkiv*'. The only hit with the rule is 2006/1/6 čl. 44, which 2013/57/1182 čl. 29 was meant to repeal (it cites the number as 1/2005). 2013/80/1689 čl. 52 st. 3 also only requires immediate notification; 2018/100/1929 čl. 242 st. 1 t. 14 concerns extending activity before a decision on space, staff and equipment.",
+   "explanation": "The Directive forbids a tissue establishment to make substantial changes to its activities without prior written approval. The Act lets banks and laboratories make any change affecting safety and quality and report it up to three days afterwards, and bylaw 2013/80/1689 čl. 52 st. 3 likewise asks only for notification of substantial changes to the approval conditions. New activity groups and tissue types still need their own approval, so the gap concerns changes within an approved activity (processes, premises, equipment, organisation).",
+   "defence": "A substantial change could be read as needing a new or amended decision under čl. 26 and 30, so čl. 31 st. 4 would cover only minor changes; its wording ('every change affecting safety and quality') does not support that well.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E97-01",
+  "a": {
+   "id": "E97-2",
+   "bylaw": "2013/80/1689",
+   "title": "Living donor whose tissue cannot be stored: repeat sampling rule points to the stem cell paragraph",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 22 st. 10 (2023/138/1883)",
+   "bylaw_quote": "Kada se tkivo alogenog živog darivatelja ne može pohraniti za duže razdoblje primjenjuje se odredba stavka 7. ovoga članka.",
+   "eu_celex": "32006L0017",
+   "law_provision": "Direktiva 2006/17/EZ Prilog II. točka 2.5 (c), u vezi s točkom 2.5 (a)",
+   "law_quote": "U slučaju kada tkiva i stanice alogenih darivatelja nije moguće pohraniti kroz dulja razdoblja, čime je onemogućeno i opetovano uzorkovanje, primjenjuju se odredbe točke 2.5 podtočki (a).",
+   "searched": "Read čl. 22 st. 7-11 in the 2013 text and as replaced in 2023.",
+   "explanation": "The Directive sends this case back to the ordinary rule: sample at the time of donation or within seven days after it. The Croatian text refers to st. 7, which since 2023 is the bone marrow and peripheral blood stem cell rule (sample within 30 days before donation); the ordinary donation sample rule is st. 8. Applied literally, a donor of other non-storable tissue is tested on a sample taken up to 30 days before donation and none at donation. The 2013 text already pointed to st. 8, then the stem cell paragraph.",
+   "defence": "An evident drafting slip: st. 8 by its own terms covers all other living donors, so a reader may apply it regardless of st. 10.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E97-02",
+  "a": {
+   "id": "E97-3",
+   "bylaw": "2013/80/1689",
+   "title": "Storage abroad, including in EU banks, requires a Croatian certificate after a full re-authorisation procedure",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 51 st. 2 (2013/80/1689)",
+   "bylaw_quote": "Banka tkiva može sklopiti ugovor iz stavka 1. ovoga članka samo s onom inozemnom bankom tkiva koja ima odobrenje nacionalnog i/ili regionalnog nadležnog tijela za tkiva i stanice te kojoj je nadležno tijelo za tkiva i stanice Republike Hrvatske dalo potvrdu sukladnosti.",
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 4 st. 2 (i uvodna izjava 4.)",
+   "law_quote": "Ova Direktiva ne sprečava države članice da zadrže ili uvedu strože zaštitne mjere, pod uvjetom da su usklađene s odredbama Ugovora.",
+   "searched": "Checked the amending bylaw 2023/138/1883: čl. 51 unchanged. nn_search: 'inozemn* bank* tkiv* potvrd* sukladnosti'.",
+   "explanation": "For export for personal storage (e.g. cord blood), a Croatian bank may contract only with a foreign bank that, besides its own national authorisation, holds a Croatian certificate issued after a procedure matching Croatian authorisation (st. 3). This applies to banks already authorised in another Member State under the same Directive, giving no weight to that authorisation. It restricts cross-border services and the exchange the Directive is meant to facilitate (recital 4); the Treaty articles and CJEU case law were not checked.",
+   "defence": "Art. 4(2) allows stricter protective measures and Art. 168(4)(a) TFEU minimum harmonisation (not checked); Croatia may want to verify quality before citizens' cells leave the country.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E97-04",
+  "a": {
+   "id": "E97-5",
+   "bylaw": "2012/144/3070",
+   "title": "Penalty list covers five breaches only; none for unauthorised activity, traceability, import/export or quality duties",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 52 st. 1 (2012/144/3070)",
+   "bylaw_quote": "Novčanom kaznom od 70.000,00 do 100.000,00 kuna kaznit će se za prekršaj pravna osoba ako:",
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 27",
+   "law_quote": "Države članice utvrđuju pravila o kaznama koje se primjenjuju na kršenje nacionalnih odredbi usvojenih u skladu s ovom Direktivom te poduzimaju sve mjere potrebne za osiguranje njihove provedbe.",
+   "searched": "nn_search: 'tkiv* stanic* kazn*' (laws), 'sljediv* tkiv* kaznit*', 'tkiv* inspektor* prekršaj*', 'nedozvoljen* uzim* tkiv*'. Read Kazneni zakon čl. 182 and 107 (consent, payment, advertising for gain) and Zakon o zdravstvenoj zaštiti 2018/100/1929 čl. 242, 245, 246 (starting or extending activity before the decision on space, staff, equipment; medical records). GDPR fines cover data breaches.",
+   "explanation": "Čl. 52 penalises only breaches of čl. 8, 13, 14, 15 and 46. No Act found penalises performing tissue activities without the čl. 26/30 approval as such, breaching traceability and identification (čl. 37-39), import or export conditions (čl. 40-41), responsible person and quality system duties (čl. 28-29) or record and reporting duties (čl. 48-49). The bylaws under these articles add no sanctions.",
+   "defence": "Inspectors can order remedies and ban activities (čl. 44), approval can be revoked (čl. 33), the Health Care Act punishes starting work without its own decision, and the Criminal Code covers the gravest conduct; čl. 8 (duty to avoid any act affecting safety) is broad and punishable.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
