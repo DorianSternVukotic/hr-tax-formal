@@ -1082,3 +1082,13 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Result: 1 finding moot. G207-01 (čl. 6 st. 1 of 2008/134/3789, town-founded companies ordering tows and fining) relies on words annulled by U-II-5696/2012 of 9.10.2018 (NN 98/2018), on the same ground; the 2019 amendment did not restore them. The review had quoted the 2008 base text. 10 findings: the Court annulled other parts of the same bylaw. 7: the Court's reasoning supports the finding. None was upheld against the finding's argument; the rest cite the bylaw only in passing.
 - New `hier/review/court_annulled.json` (key, decision, operative quote); `hier/report_tables.py` drops its keys from the final lists (the adjudicators' records are unchanged) and `REPORT.md` states the correction. Final findings 2,091 -> 2,090 (high 1,057 -> 1,056).
 - Limit: a decision that cites a bylaw only by an amending act's issue number is not matched.
+
+## plan-eu1: pilot of the review against EU law, E01-E08 (2026-12-23; dorian/claude-code)
+- New sources: `hier/eu_refs_bylaws.py` (1,251 of 6,690 bylaws presumed in force cite an EU act, 482 appear to transpose or implement one), `hier/eu_fetch.py` (metadata and Croatian texts from the EU Publications Office, by CELEX), `hier/eu_text.py` (reader). Laws and bylaws together cite 2,587 EU acts.
+- Pilot: 11 laws and 6 bylaws against 29 EU acts, reviewer Sonnet 5.6, adjudicator Opus 5.6, briefs `EU_BRIEF.md` / `EU_ADJ_BRIEF.md`. 118 findings; 83 high or medium ones rated sigurno/argument went to adjudication: 49 CONFIRMED (23 high, 25 medium, 1 low), 26 REJECTED, 8 UNSURE. All quotes pass the mechanical check (`eu_adjudication.py check`).
+- Hostile re-test (`eu_hostile/`; Opus 5.6 as counsel for the state; random 8 high + 8 other confirmed): 10 SURVIVES, 6 WEAKENED (real, but worded too broadly or too severe), 0 FALLS. The bylaw review's test gave 20 of 43 clear. Two high findings (E08-09, E08-10) should be medium and E07-03 low; use the `fix` wording when quoting any tested finding.
+- UNSURE rows wait for texts that were not in the cache: Regulation 2024/1157, judgments C-350/06, C-214/10, C-337/10, C-292/12, recitals of Directive 2023/2673, EEA and Swiss agreements, and forms that NN publishes only as images.
+- Consolidated EU texts carry no recitals; `eu_fetch.py recitals` fetches the text as published for directives as well.
+- Limits: EU court judgments were not read; a "missing" rule means it was not found in the local cache.
+- Plan for the rest (`select_eu.py`): 188 batches of laws with directives, 101 of other bylaws, 165 of laws that only implement regulations.
+- Cost: 73.5M subagent tokens for the pilot (9.2M a batch, 1.5M per confirmed finding) and 13.7M for the hostile test.
