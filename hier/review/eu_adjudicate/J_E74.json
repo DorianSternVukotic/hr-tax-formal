@@ -1,0 +1,144 @@
+[
+ {
+  "key": "E74-00",
+  "a": {
+   "id": "E74-1",
+   "bylaw": "1995/1/1",
+   "title": "Zakon o sudskom registru",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 37 st. 3 t. 5 (2010/91/2572)",
+   "bylaw_quote": "5. ako je osnivač društvo kapitala, visina temeljnog kapitala i iznos uplaćenih uloga",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 30 st. 1",
+   "law_quote": "Obveznim objavljivanjem predviđenim u članku 29. obuhvaćeni su samo sljedeći dokumenti i podaci:",
+   "searched": "Zakon o trgovačkim društvima čl. 7, 8, 613, 614 (our consolidated text); čl. 613 st. 8 exempts EU founders from the capital data required by st. 2 in the founding decision.",
+   "explanation": "For a branch of a company from another Member State the Directive lists the only particulars that may be made compulsory, and share capital and paid-in contributions are not among them (they appear only for third-country companies, Art. 37(f)). ZSR requires them to be entered for every foreign capital company, with no EU exception, and Art. 83a(1) makes the čl. 37(3) data available through the register interconnection system. ZTD čl. 613(8) expressly exempts EU founders from stating capital in the branch decision, so the two Croatian acts contradict each other.",
+   "defence": "ZTD čl. 613(8) is the special EU rule and čl. 37(3)(5) can be read as limited to founders to whom ZTD čl. 613(2) applies. Art. 30(2)(b) allows the articles of association, which often show capital, to be required.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E74-01",
+  "a": {
+   "id": "E74-2",
+   "bylaw": "1995/1/1",
+   "title": "Zakon o sudskom registru",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 39 st. 4 (2022/34/397)",
+   "bylaw_quote": "da se prilikom podnošenja prijave krše propisi o sprječavanju pranja novca ili da postoje druge protupravnosti u postupku, javni bilježnik može zahtijevati njihovu fizičku prisutnost",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 13.g st. 8 (with čl. 13.b st. 4, 13.j st. 1)",
+   "law_quote": "Države članice osiguravaju da se u takvim slučajevima fizička prisutnost podnositelja zahtjeva može zahtijevati samo u pojedinačnim slučajevima ako postoje razlozi za sumnju u pogledu usklađenosti s pravilima iz stavka 3. točke (a).",
+   "searched": "ZSR čl. 39, 40b, 52d; čl. 52d st. 2 (court, remote formation without notary) lists only identity, capacity and authority.",
+   "explanation": "In online procedures the Directive permits requiring physical presence only on suspicion of identity falsification (Art. 13b(4)) or of non-compliance with the rules on legal capacity and authority to represent (Art. 13g(8)). ZSR čl. 39(4) lets the notary also require it on suspected anti-money-laundering breaches or any 'other unlawfulness in the procedure', an open ground. It concerns electronic applications filed through a notary; ZSR čl. 52d(2) for the no-notary route stays within the Directive.",
+   "defence": "Art. 13c(2)-(3) preserves national legality checks, and anti-money-laundering duties of notaries rest on separate EU legislation (not checked). The ground requires a concrete suspicion in an individual case.",
+   "needs": [
+    "32019L1151"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E74-02",
+  "a": {
+   "id": "E74-3",
+   "bylaw": "1995/1/1",
+   "title": "Zakon o sudskom registru",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 83b st. 4 (2014/93/1878)",
+   "bylaw_quote": "osim podataka o nazivu i pravnom obliku, sjedištu i državi članici u kojoj je registrirano te registracijskom broju subjekta upisa koji su dostupni bez naknade",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 19 st. 2",
+   "law_quote": "Države članice osiguravaju da su preko sustava povezivanja registara besplatno dostupni najmanje sljedeće informacije i dokumenti:",
+   "searched": "NN index 'sustava povezivanja|pristup podacima sudskog registra'; nn_search 'naknad* sustav* povezivanj* registar*' (no decree setting such fees found). ZSR čl. 4 st. 7 (free access on the register website).",
+   "explanation": "The free minimum through the interconnection system now also covers the EUID, website details, company status, objects, persons authorised to represent the company and whether they act alone or jointly, and branches in other Member States. ZSR čl. 83b(4) still has the old, short list and lets the Government charge users for everything else. MS may limit only items (d) and (f) to other states' authorities (Art. 19(4)), which čl. 83b(4) does not do in those terms.",
+   "defence": "It is only an enabling power that the Government has apparently not used, and čl. 4(7) gives free access to public register data on the website. A decree would have to be read in line with Art. 19(2).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E74-03",
+  "a": {
+   "id": "E74-4",
+   "bylaw": "1995/1/1",
+   "title": "Zakon o sudskom registru",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3 st. 5 (2007/40/1345)",
+   "bylaw_quote": "Zbirka isprava vodi se na papiru ili u elektroničkom obliku.",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 16 st. 2 drugi podstavak",
+   "law_quote": "Države članice osiguravaju da sve takve dokumente i informacije koji su podneseni u papirnatom obliku registar što brže pretvori u elektronički oblik.",
+   "searched": "Pravilnik o načinu upisa (2019/121/2399, 2023/2/25, 2025/56/746): 'na papiru|pretvor|skenir'. čl. 11 and 24 keep a paper file; čl. 89 converts older files only on the company's proposal and at its cost; no general duty to convert new paper filings found.",
+   "explanation": "All Art. 14 documents, however filed, must be kept in the file or entered in the register in electronic form, and paper filings must be converted as soon as possible. ZSR allows the collection of documents to be kept on paper, and the 2025 amendment of the Pravilnik still provides for files held partly on paper. Documents that exist only on paper cannot be viewed online or supplied through the interconnection system (Art. 18).",
+   "defence": "'Or in electronic form' lets courts keep everything electronically, and the minister may order electronic-only files (Pravilnik čl. 11). Paper originals may be kept alongside electronic copies; how courts scan in practice is a fact not in the texts.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E74-04",
+  "a": {
+   "id": "E74-5",
+   "bylaw": "1995/1/1",
+   "title": "Zakon o sudskom registru",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 83b st. 2 (2022/34/397)",
+   "bylaw_quote": null,
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 34 st. 2 (with čl. 20 st. 2 and čl. 30.a second paragraph)",
+   "law_quote": "Države članice utvrđuju postupak koji se mora slijediti nakon primitka informacija iz članka 20. stavaka 1. i 2.",
+   "searched": "nn_search 'inozemn* podružnic* likvidacij*', 'podružnic* stran* društv* stečaj* prijav*', 'inozemn* osnivač* stečaj* podružnic* registar*' (--laws-only and all); Pravilnik 2019/121/2399, 2023/2/25, 2025/56/746 'povezivanj'. Found only ZSR čl. 37, 70, 83b and ZTD čl. 613 st. 9, 618 st. 2.",
+   "explanation": "When the company's home register reports winding-up, insolvency, strike-off or changes of name, seat, number, legal form, representatives or accounts, the branch register must receive the information, update the branch data without delay and delete branches of dissolved companies without undue delay. ZSR čl. 83b(2)(6) only confirms receipt of notices about a foreign founder; updating depends on the founder's own application (čl. 37(4)) and ZTD čl. 618(2) says the court 'may' delete the branch of a founder that has ceased to exist. No procedure triggered by the BRIS notice was found.",
+   "defence": "Registry courts can act of their own motion (ZSR čl. 63(1), ZTD čl. 618(2)) and the BRIS messages are governed by the directly applicable implementing regulation (not checked), so 'may' can be read in line with the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E74-05",
+  "a": {
+   "id": "E74-6",
+   "bylaw": "1995/1/1",
+   "title": "Zakon o sudskom registru",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 37 st. 3 (2010/91/2572)",
+   "bylaw_quote": null,
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 30 st. 1 t. (f) (also čl. 37 t. (i))",
+   "law_quote": "stečajni postupci, aranžmani, nagodbe ili drugi slični postupci kojima trgovačko društvo podliježe;",
+   "searched": "ZSR čl. 24, 37, 38; ZTD čl. 7, 8, 613, 614; Pravilnik 2019/121/2399 'nad osnivačem|inozemni osnivač + likvidacija/stečaj' (only an entry code 'otvaranje stečajnog postupka nad osnivačem podružnice u državi osnivača'); nn_search queries as in E74-5.",
+   "explanation": "Disclosure for a branch of a foreign company must include the company's winding-up, its liquidators and their powers, the end of the liquidation, and insolvency or similar proceedings. Neither ZSR čl. 37(3) nor the ZTD branch rules list any of these, and ZTD čl. 613(9) does not require the founder to report them. The Pravilnik has a code for entering the founder's insolvency but imposes no duty, and no code for its liquidation was found.",
+   "defence": "ZSR čl. 24(1) and (2)(14) and (16) cover liquidation and insolvency entries generally, and čl. 37(3)(9)(b) covers the founder ceasing to exist. Insolvency of EU companies is also published under the Insolvency Regulation (not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E74-06",
+  "a": {
+   "id": "E74-7",
+   "bylaw": "1995/1/1",
+   "title": "Zakon o sudskom registru",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 4 st. 8 (2022/34/397)",
+   "bylaw_quote": null,
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 16.a st. 3 i 4",
+   "law_quote": "Države članice osiguravaju da su elektroničke preslike i izvadci iz dokumenata i informacija dobivenih iz registra autenticirani uslugama povjerenja",
+   "searched": "ZSR čl. 4, 5; Pravilnik 2019/121/2399 čl. 26 and 83 and amendments 2023/2/25, 2025/56/746 ('elektroničk* preslik|pečat|kvalificiran'): only paper certified copies and electronically signed extracts.",
+   "explanation": "Electronic copies of documents from the register must be certified as true copies (unless the applicant waives it) and authenticated with eIDAS trust services. ZSR čl. 4(8) imposes a qualified signature only on electronic extracts; the Pravilnik issues certified copies of documents on paper (čl. 83) and offers the electronic file for viewing. No rule authenticating electronic copies of filed documents was found.",
+   "defence": "Documents filed electronically already carry their author's or notary's qualified signature, and čl. 4(2) entitles anyone to a certified copy. The IT system may in practice seal downloads, a fact not in the texts.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

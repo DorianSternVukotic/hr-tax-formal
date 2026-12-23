@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E62-00",
+  "a": {
+   "id": "E62-1",
+   "bylaw": "2018/36/699",
+   "title": "Recognition of EU radiation protection experts: B2 Croatian certificate demanded with the application",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 19 st. 1 t. 4 (2018/36/699)",
+   "bylaw_quote": "dokaz o poznavanju hrvatskog jezika najmanje razine B2 Zajedničkog europskog referentnog okvira.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 53 st. 3",
+   "law_quote": "Kontrole se mogu provoditi samo nakon izdavanja europske strukovne iskaznice u skladu s člankom 4.d ili nakon prepoznavanja stručnih kvalifikacija, ovisno o slučaju.",
+   "searched": "Zakon o reguliranim profesijama 2015/82/1569 čl. 21 as amended by 2019/70/1452 čl. 9 (the general rule repeats the Directive and does not cure the bylaw). No later amendment of 2018/36/699 found in nn_index.",
+   "explanation": "A radiation protection expert certified in another Member State must attach proof of Croatian at level B2 to the recognition application. Art. 53(3) allows language checks only after recognition, and for professions not affecting patient safety only where there is serious and concrete doubt; this expert advises licence holders on occupational and public exposure (law čl. 37.a st. 1), not on patient treatment. Croatia's own Zakon o reguliranim profesijama čl. 21 states the same rule, so the bylaw also conflicts with national law. Applies since the bylaw entered into force in 2018.",
+   "defence": "The expert's advice affects safety and must be given in Croatian, and art. 21 of the general act could be read as prevailing over the bylaw so that the authority does not insist on the certificate. The text of čl. 19 st. 1 nevertheless lists it as a mandatory attachment. Whether this profession is entered in the national list of regulated professions was not checked.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E62-02",
+  "a": {
+   "id": "E62-3",
+   "bylaw": "2013/141/3012",
+   "title": "Disposal of radioactive waste and spent fuel abroad allowed without any agreement if safety is equal or higher",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 49 st. 2 al. 2 (2013/141/3012)",
+   "bylaw_quote": "zbrinjavanje radioaktivnog otpada i istrošenog nuklearnog goriva na teritoriju druge države jamči jednaku ili veću sigurnost od one zajamčene hrvatskim zakonodavstvom i praksom.",
+   "eu_celex": "32011L0070",
+   "law_provision": "Direktiva 2011/70/Euratom čl. 4 st. 4",
+   "law_quote": "Radioaktivni otpad se odlaže u državi članici u kojoj je nastao, osim ako u trenutku njegovog slanja između predmetne države članice i druge države članice ili treće zemlje na snagu nije stupio sporazum o uporabi odlagališta u nekoj od tih država",
+   "searched": "Law čl. 49 st. 1-7, 53, 59; 2015/39/803, 2017/130/2988, 2018/118/2352, 2022/21/226, 2022/114/1707 do not change st. 2; Pravilnik 2022/88/1368 adds no agreement condition.",
+   "explanation": "The two indents are alternatives ('ili'): either a bilateral agreement concluded before the 2013 Act, or merely equal or higher safety abroad. The Directive allows disposal outside the producing state only if an agreement on use of a disposal facility is in force at the time of shipment. The second alternative therefore permits disposal abroad with no agreement at all. No practical case is known; Krško waste is covered by the first indent.",
+   "defence": "St. 6 speaks of notifying the Commission of the 'existing agreement' and of a state that has concluded an agreement, so st. 2 can be read as presupposing an agreement in every case; the Directive's text then governs the reading.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E62-03",
+  "a": {
+   "id": "E62-4",
+   "bylaw": "2013/141/3012",
+   "title": "The general ban on under-18s becoming exposed workers was deleted in 2017",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 25 (2017/130/2988)",
+   "bylaw_quote": null,
+   "eu_celex": "32013L0059",
+   "law_provision": "Direktiva 2013/59/Euratom čl. 8",
+   "law_quote": "Države članice brinu se da u skladu s člankom 12. stavkom 2. osobe ispod 18 godina starosti ne mogu dobiti posao zbog kojeg bi postali izloženi radnici.",
+   "searched": "nn_search 'mlađ* 18 godina izložen* radnik*', 'mlađ* od 18 godina područj* izloženost*', 'izložen* radnik* dob* 18 godina ne smij*', 'maloljetn* ionizirajuć*'. Original 2013 čl. 25 st. 1 had the ban; 2017/130/2988 replaced the whole article with a sentence on trainees aged 16-18 only. Pravilnik 2018/38/739 čl. 5 covers trainees and students only; 2018/53/1062 bans under-18s only from holding animals during X-ray; 2015/28/592 čl. 11 is limited to X-ray devices in one internal regime. General law: Zakon o radu 2014/93/1872 čl. 21; Pravilnik 2015/89/1742 čl. 3 (amended 2016/94/1998, 2019/109/2194).",
+   "explanation": "Since the 2017 amendment the radiation act prohibits only trainees and students aged 16-18 from doing work that would make them exposed; no provision says the same for employees under 18, and the fine in čl. 92 st. 1 t. 8 was narrowed to match. General labour rules protect minors, but in terms of 'harmful' exposure to radiation (Pravilnik 2015/89/1742 čl. 3), not the Directive's absolute test of becoming an exposed worker (exposure above public dose limits).",
+   "defence": "Zakon o radu and Pravilnik 2015/89/1742 (Annex 1 lists ionising radiation; čl. 3 st. 2 t. 3 forbids jobs with harmful exposure to radiation) can be read in conformity with the Directive as covering any occupational exposure above public limits.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

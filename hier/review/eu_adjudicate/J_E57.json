@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E57-00",
+  "a": {
+   "id": "E57-1",
+   "bylaw": "2016/120/2607",
+   "title": "Zakon o javnoj nabavi",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 265 st. 1 t. 1 (2026/48/584)",
+   "bylaw_quote": "1. Izjavu s ovjerenim potpisom kod nadležne sudske ili upravne vlasti, javnog bilježnika ili strukovnog ili trgovinskog tijela",
+   "eu_celex": "32014L0024",
+   "law_provision": "Direktiva 2014/24/EU čl. 60 st. 2 t. (a); Direktiva 2009/81/EZ čl. 39 st. 3 t. (a)",
+   "law_quote": "što se tiče stavka 1. tog članka, prilaganje izvatka iz odgovarajućeg registra kao što je sudski registar ili, ako to nije moguće, jednakovrijednog dokumenta",
+   "searched": "Pravilnik o dokumentaciji o nabavi 2026/94/1148 searched for 'kaznene evidencije', '265.', 'ne izdaje': no rule restoring the extract.",
+   "explanation": "Since 16 May 2026 the list of evidence that the authority must accept as sufficient for the criminal-conviction grounds (čl. 251 st. 1 and 2) no longer contains the extract from the criminal record; it names only a statement with a certified signature (čl. 264 st. 2 bars requiring other means). The directive makes the register extract the primary proof that authorities shall accept, and allows a sworn or solemn statement only where no such document is issued or it does not cover all cases. A bidder from a state that issues extracts has no statutory right to rely on the extract alone and must have a statement certified; exclusion is also tested first on self-declaration. Through čl. 70 st. 1 of Uredba 2018/19/394 the same applies to defence procurement (2009/81 art. 39 st. 3).",
+   "defence": "A certified statement is cheaper and quicker than extracts for every director, so it favours bidders; čl. 262 st. 1 still lets the authority check criminal records, and nothing expressly forbids accepting an extract.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E57-01",
+  "a": {
+   "id": "E57-2",
+   "bylaw": "2016/120/2607",
+   "title": "Zakon o javnoj nabavi",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 403a st. 1 (2026/48/584)",
+   "bylaw_quote": "obvezan upozoriti naručitelja na konkretnu nezakonitost putem EOJN RH najkasnije tijekom desetog dana od dana",
+   "eu_celex": "31989L0665",
+   "law_provision": "Direktiva 89/665/EEZ čl. 1 st. 4 (isto 92/13/EEZ čl. 1 st. 4; 2009/81/EZ čl. 55 st. 5)",
+   "law_quote": "pod uvjetom da to ne utječe na rok mirovanja u skladu s člankom 2.a stavkom 2. ili bilo kojim drugim rokovima za podnošenje zahtjeva za pravnu zaštitu u skladu s člankom 2.c.",
+   "searched": "",
+   "explanation": "For complaints against the contract notice, procurement documents, corrections and amendments, the statute gives 15 days (čl. 406, 407, 409), but since 16 May 2026 the complaint is dismissed (čl. 425 st. 1 t. 2) unless the authority was warned by day 10, and it may not be filed until three days after the warning. The directive permits a prior-notification duty only if it does not affect the time limits for seeking review; here a person who first sees the illegality on days 11-15 loses a review that the national 15-day limit would otherwise allow, and late warners get a shortened filing window. It does not affect complaints against award or cancellation decisions, and it also reaches defence procurement (čl. 78 of Uredba 2018/19/394).",
+   "defence": "The effective limit is still 10 days from publication, which meets the minimum of art. 2c, and a warning is a light step that lets the authority correct errors early.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E57-02",
+  "a": {
+   "id": "E57-3",
+   "bylaw": "2016/120/2607",
+   "title": "Zakon o javnoj nabavi",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 411 (2016/120/2607)",
+   "bylaw_quote": "Rok za žalbu u slučajevima sklapanja ugovora bez prethodno provedenog postupka javne nabave iznosi 60 dana od dana saznanja za takav ugovor",
+   "eu_celex": "31989L0665",
+   "law_provision": "Direktiva 89/665/EEZ čl. 2.f st. 1 (isto 92/13/EEZ čl. 2.f; 2009/81/EZ čl. 62 st. 1)",
+   "law_quote": "i u svakom slučaju prije isteka roka od najmanje šest mjeseci računajući od dana poslije dana sklapanja ugovora.",
+   "searched": "",
+   "explanation": "For contracts concluded without any procurement procedure, the directive lets a state shorten the period for an ineffectiveness claim to 30 days only after publication of a reasoned award notice or after informing the tenderers concerned; otherwise the period is at least six months from conclusion. Čl. 411 cuts it to 60 days from any knowledge of the contract, without publication or a reasoned notification, so a claimant who learns of an illegal direct award in the first months loses the claim before six months expire. Čl. 408 st. 5, čl. 413 st. 2 and čl. 81 st. 5 of Uredba 2018/19/394 send further cases to the same rule.",
+   "defence": "Art. 2f st. 2 leaves other limits to national law, and a limit running from actual knowledge respects effectiveness; 60 days is well above the 10-day minimum of art. 2c.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E57-06",
+  "a": {
+   "id": "E57-7",
+   "bylaw": "2018/19/394",
+   "title": "Uredba o javnoj nabavi u području obrane i sigurnosti",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 11 st. 1 t. 2 podt. b (2018/19/394)",
+   "bylaw_quote": "naručitelj pozove na pregovaranje samo one ponuditelje koji su dokazali sposobnost",
+   "eu_celex": "32009L0081",
+   "law_provision": "Direktiva 2009/81/EZ čl. 28 t. 1 (b) ii",
+   "law_quote": "oni uključe u pregovarački postupak sve, i samo one, ponuditelje koji ispunjavaju kriterije",
+   "searched": "",
+   "explanation": "The negotiated procedure without a notice after irregular or unacceptable tenders is allowed only if all, and only, the qualified tenderers with formally compliant tenders are included. The decree keeps 'only' and drops 'all', so an authority may lawfully invite some of them and leave a qualified tenderer out of a procedure that has no notice.",
+   "defence": "Equal treatment (čl. 4 ZJN) and a conforming reading of 'samo one ponuditelje koji' as the whole class would require inviting everyone.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E57-07",
+  "a": {
+   "id": "E57-8",
+   "bylaw": "2018/19/394",
+   "title": "Uredba o javnoj nabavi u području obrane i sigurnosti",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 11 st. 1 t. 1 (2018/19/394)",
+   "bylaw_quote": "ako nije podnesena nijedna ponuda ili nijedna prikladna ponuda ili nije dostavljen nijedan zahtjev ili nijedan prikladan zahtjev za sudjelovanje",
+   "eu_celex": "32009L0081",
+   "law_provision": "Direktiva 2009/81/EZ čl. 28 t. 1 (a)",
+   "law_quote": "nije dostavljena nijedna ponuda ili nijedna prikladna ponuda, ili ako nije dostavljen nijedan zahtjev za sudjelovanje",
+   "searched": "",
+   "explanation": "Directive 2009/81 permits the direct negotiated procedure only when no request to participate at all was received; the decree adds the case where requests were received but none was suitable. This widens an exhaustive exception to publication (the wording matches the broader rule of Directive 2014/24).",
+   "defence": "If no request is suitable there is no one to invite to tender, which is functionally the same as receiving none.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

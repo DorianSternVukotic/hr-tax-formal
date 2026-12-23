@@ -1,0 +1,46 @@
+[
+ {
+  "key": "E87-00",
+  "a": {
+   "id": "E87-1",
+   "bylaw": "2018/118/2338",
+   "title": "Zakon o lučkim kapetanijama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 30 st. 3 (2018/118/2338)",
+   "bylaw_quote": "Odredbe propisa kojim se uređuje rad državnih službenika i u skladu s njim sklopljenog kolektivnog ugovora u pogledu ograničenja prekovremenog rada ne primjenjuju se na obavljanje poslove iz članka 4.",
+   "eu_celex": "32003L0088",
+   "law_provision": "Direktiva 2003/88/EZ čl. 6 toč. (b)",
+   "law_quote": "prosječan broj radnih sati u svakom sedmodnevnom razdoblju, uključujući prekovremene sate, ne prelazi 48.",
+   "searched": "nn_search (all acts): 'prekovremen* državn* službenik*', 'prekovremen* rad* 180 sati', 'kolektivn* ugovor* državn* službenik* prekovremen*'. Read ZDS 2023/155/2358 (art. 6(2) sends unregulated matters to general labour law; no overtime cap of its own found). Zakon o radu art. limits found only via its offence provision (50 h/week, 180/250 h/year). Kolektivni ugovor 2022/56/799 is not in the cache.",
+   "explanation": "Para 3 removes the civil-service overtime limits for all performance of search-and-rescue on sea and river-rescue coordination tasks (art. 4(1) points 1 and 2), and the law puts no other ceiling in their place. Art. 6(b) of Directive 2003/88 requires average weekly time including overtime not to exceed 48 hours, and art. 17 allows no derogation from art. 6 for civil protection or accidents. The affected persons are civil servants of the harbour master offices and the rescue coordination centre doing these tasks. They keep the other working time rules, and possibly the general labour law limits through ZDS art. 6(2).",
+   "defence": "Para 3 follows para 1, which concerns only cases where human lives are at risk; read that way it covers genuine emergencies, which Directive 89/391 art. 2(2) can take outside the Directive for certain civil protection activities (CJEU case law on how narrow that is: not checked). It names only civil-service rules and the collective agreement, so the general labour law ceiling and the Directive itself may still apply.",
+   "needs": [
+    "62004CO0052"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E87-01",
+  "a": {
+   "id": "E87-2",
+   "bylaw": "2018/118/2338",
+   "title": "Zakon o lučkim kapetanijama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 25 st. 2 (2018/118/2338)",
+   "bylaw_quote": "Neovisna prosudba sustava upravljanja kvalitetom iz stavka 1. ovoga članka obavlja se od strane tijela akreditiranog u Republici Hrvatskoj",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 2 toč. (b); usp. Direktiva 2009/21/EZ čl. 8 st. 1",
+   "law_quote": "obvezu da pružatelj dobije ovlaštenje od njihovih nadležnih tijela, uključujući unos u registar ili registraciju kod profesionalnog tijela ili udruženja na njihovom državnom području",
+   "searched": "nn_search --laws-only 'akreditaci* prizna* inozemn* ocjenjivanj* sukladnosti država članica': no hits. Regulation (EC) 765/2008 is not in the cache.",
+   "explanation": "The independent assessment of the harbour master offices' quality management system may be done only by a body accredited in Croatia, so a certification body established and accredited in another Member State is excluded. Directive 2009/21 art. 8(1) asks only for certification to applicable international quality standards. A national accreditation condition is a host-state authorisation requirement of the kind art. 16(2)(b) of Directive 2006/123 rules out; Regulation 765/2008 art. 11(2) on mutual recognition of accreditation points the same way (not checked, text not cached). The restriction bears on foreign certification bodies, not on citizens.",
+   "defence": "The State is here choosing the certifier of its own administration, which is a purchasing decision and not a regulation of market access; directly applicable Regulation 765/2008 would make an equivalent foreign accreditation count in any event, so the words can be applied in conformity with EU law.",
+   "needs": [
+    "32008R0765"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

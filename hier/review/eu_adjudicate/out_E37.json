@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E37-00",
+  "bylaw": "2017/132/3038",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "low",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 18 st. 1",
+  "bylaw_quote": "kontaktna točka Republike Hrvatske može obavijestiti kontaktnu točku države članice Europske unije u kojoj je vozilo registrirano o rezultatima pregleda vozila.",
+  "eu_celex": "32014L0047",
+  "eu_version": "02014L0047-20220927",
+  "law_provision": "čl. 18 st. 1",
+  "law_quote": "kontaktna točka obavještava kontaktnu točku države članice u kojoj je vozilo registrirano o rezultatima pregleda vozila.",
+  "strongest_defence": "The correct rule already exists: ZSPC art. 255(11), as worded by 2017/108/2491 art. 32, says the ministry 'će obavijestiti' (shall notify) the contact point of the State of registration, and Implementing Regulation (EU) 2017/2205 art. 4(1), directly applicable since 20 May 2018, requires notification at once. This removes any practical gap and limits the severity, but it does not reconcile the bylaw's own text: 'može obavijestiti' states an option where the directive, the regulation and the statute all state a duty, and the directive uses 'may' only for the follow-up request in art. 18(2).",
+  "reason": "Directive 2014/47 art. 18(1) makes the notice of major or dangerous deficiencies mandatory; the bylaw turns it into an option in the very paragraph that transposes it. Art. 18 was not changed by 2020/117/2288, 2022/100/1463 or 2025/4/20. Because the higher-ranking statute and a directly applicable EU regulation impose the duty in clear words on the same ministry, the reader resolves the conflict in favour of the duty, so the severity is 'low'.",
+  "one_line": "The Croatian bylaw on roadside checks says the authorities 'may' tell another EU country about serious defects found on a truck or bus registered there, although EU law and the Croatian road safety act itself say they must.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E37-01",
+  "bylaw": "2017/132/3038",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 6 st. 2",
+  "bylaw_quote": "za vozila registrirana u Republici Hrvatskoj, nadležno tijelo može koristiti i podatke koje je primilo od druge države.",
+  "eu_celex": "32014L0047",
+  "eu_version": "02014L0047-20220927",
+  "law_provision": "čl. 6 drugi podstavak",
+  "law_quote": "država članica u kojoj je vozilo registrirano koristi informacije koje je primila od druge države članice na temelju članka 18. stavka 1.",
+  "strongest_defence": "The provision can reasonably be read in conformity with the directive, and this defence stands. 'Može koristiti i podatke' empowers the authority to add data from abroad to its own; it covers any 'other State', including non-EU States, for which use really is optional, and it serves para 1, which orders that deficiency data be used for the risk rating. The statute is neutral as to origin: under ZSPC art. 255(8) the risk rating system is formed from the results of vehicle inspections and the categorised deficiencies, without limiting them to inspections made in Croatia.",
+  "reason": "Directive 2014/47 art. 6 does say that the State of registration 'uses' the information received under art. 18(1), so the bylaw's wording is weaker than the directive's. But nothing in the bylaw or in ZSPC art. 255 allows the authority to disregard data received from another Member State, and the power can be exercised exactly as the directive requires, unlike art. 18(1) of the same bylaw, where the statute itself shows that a duty was meant. No act of an individual authority refusing such data is alleged. Whether so loose a wording is sufficiently precise transposition is a question of case law, which was not read and cannot support a confirmed finding.",
+  "one_line": "The bylaw says Croatian authorities 'may' use roadside-check results from other countries when rating the risk of hauliers; this can be read in line with the EU duty to use them, so it is not a proven conflict.",
+  "needs": [],
+  "news": false
+ }
+]

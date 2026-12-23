@@ -1,0 +1,36 @@
+[
+  {
+    "id": "E86-1",
+    "bylaw": "2014/22/399",
+    "title": "Art. 198a: ESRB and the European supervisory authorities are folded into the point on payment-system overseers, and the article refers to 'this Directive'",
+    "category": "eu_contra",
+    "bylaw_provision": "čl. 198.a st. 1. i 3. (2018/115/2239)",
+    "bylaw_quote": "2. ostalim javnim tijelima nadležnima za nadzor nad platnim sustavima, prema potrebi ESRB-u, EIOPA-i, EBA-i ESMA-i.",
+    "eu_celex": "32016L2341",
+    "law_provision": "Direktiva (EU) 2016/2341 čl. 56. st. 1. točke (b) i (c)",
+    "law_quote": "(b) ostalim javnim tijelima nadležnima za nadzor nad platnim sustavima, prema potrebi;",
+    "searched": "Directive 2016/2341 is not among the acts listed for the packet; its cached Croatian consolidated text (02016L2341-20250117) was read with hier/eu_text.py --art 56, because art. 198a is the provision that brings in the ESRB (Reg. 1092/2010) and EBA (Reg. 1093/2010). Acts 2023/156/2394, 2025/52/671 and 2026/13/118 searched for amendments of art. 198.a: none found.",
+    "explanation": "Art. 56(1) of IORP II lists three separate recipients: central banks, payment-system overseers where appropriate, and (point (c)) the ESRB, EIOPA, EBA and ESMA. Art. 198a(1) merges (b) and (c), so the ESRB and the authorities read as examples of 'other public bodies overseeing payment systems', and art. 198a(2) then speaks only of the bodies in points 1 and 2. Art. 198a(3) also measures professional secrecy by the requirements 'in this Directive', which has no referent in a Croatian act. The defect is drafting only: the four bodies are still named as possible recipients.",
+    "defence": "All recipients of art. 56(1) are still named, so the Agency can transmit information to each of them; read in conformity with the directive there is no practical difference, and direct duties to supply the ESRB and the authorities follow from the EU regulations themselves.",
+    "needs": [],
+    "confidence": "argument",
+    "severity": "low"
+  },
+  {
+    "id": "E86-2",
+    "bylaw": "2014/22/399",
+    "title": "No further finding against Directives 98/49, 2006/54, 2010/41 and Regulations 1092/2010, 1093/2010",
+    "category": "none",
+    "bylaw_provision": "čl. 104. i 105. (2014/22/399)",
+    "bylaw_quote": "Društvo isplaćuje bez ograničenja mirovine u smislu ovoga Zakona, korisnicima mirovina u državama članicama",
+    "eu_celex": "31998L0049",
+    "law_provision": "Direktiva 98/49/EZ čl. 5.",
+    "law_quote": "dopunski mirovinski sustavi obavljaju isplate svih davanja iz tih sustava u drugim državama članicama",
+    "searched": "Keyword searches of the consolidated law for sex and equal treatment, nationality, residence, language, cross-border payment, supplementary pension, ESRB/EBA/ESMA. Read: arts. 103-119, 126, 198a-199a.",
+    "explanation": "Art. 104 pays pensions to member states without restriction and the company bears the payment costs; art. 3 point 6 (definition of pension beneficiary) can be read to cover nominated beneficiaries. Art. 105 bans direct and indirect sex inequality in calculating pensions, and arts. 107-108 make unit amounts independent of sex; the age carve-out in art. 105(2) can be read as referring to statutory-scheme ages, and art. 115(2) sets the same voluntary-scheme ages for everyone. Nothing in the law was found that conflicts with Directive 2010/41. Arts. 3(63)-(65) label Regulations 1092/2010, 1093/2010 and 1095/2010 '(EZ)' instead of '(EU)', with no effect on substance.",
+    "defence": "Not applicable.",
+    "needs": [],
+    "confidence": "argument",
+    "severity": "low"
+  }
+]

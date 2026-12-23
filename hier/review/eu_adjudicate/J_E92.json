@@ -1,0 +1,127 @@
+[
+ {
+  "key": "E92-00",
+  "a": {
+   "id": "E92-1",
+   "bylaw": "2023/18/302",
+   "title": "Zakon o hrani",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13. st. 2. (2023/18/302)",
+   "bylaw_quote": "za koju je procjenom rizika utvrđeno da ima ili može imati štetan utjecaj na zdravlje ljudi ili životinja i/ili koja ne udovoljava odredbama propisa o hrani za životinje",
+   "eu_celex": "32002R0178",
+   "law_provision": "Uredba (EZ) br. 178/2002 čl. 15. st. 2.",
+   "law_quote": "Hrana za životinje se mora smatrati nesigurnom za svoju predviđenu uporabu ako:",
+   "searched": "",
+   "explanation": "Art. 15(2) deems feed unsafe on two criteria: adverse effect on human or animal health, or making food from food-producing animals unsafe. The Croatian definition makes any feed that fails any feed provision 'unsafe' ('i/ili'), which brings in withdrawal, notification, batch-presumption duties and the highest fine band (čl. 37. st. 1. t. 7). It also ties the health limb to a risk assessment and drops the second EU criterion (unsafe derived food). A regulation's definition may not be rewritten nationally.",
+   "defence": "Art. 15(6) lets national feed rules govern safety where there are no EU rules, and Art. 15(5) allows measures against compliant feed. Čl. 13. st. 1. refers back to Art. 15, so a court could read 'propisi' as safety rules only; the general clause 'ima štetan učinak' still applies directly.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E92-01",
+  "a": {
+   "id": "E92-2",
+   "bylaw": "2023/18/302",
+   "title": "Zakon o hrani",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 12. st. 3. (2023/18/302), osobito podstavci 6. i 14.",
+   "bylaw_quote": "koju je proizvela ili pripremila fizička osoba koja obavlja neregistriranu djelatnost ili potječe iz objekata u kojima se obavlja neregistrirano poslovanje s hranom",
+   "eu_celex": "32002R0178",
+   "law_provision": "Uredba (EZ) br. 178/2002 čl. 14. st. 5.",
+   "law_quote": "uzima se u obzir je li ta hrana neprihvatljiva za prehranu ljudi prema svojoj predviđenoj uporabi zbog njezinog zagađenja vanjskim uzročnikom ili na neki drugi način, ili zbog truljenja, kvarenja ili raspadanja",
+   "searched": "",
+   "explanation": "Art. 14(5) makes unfitness a matter of contamination, putrefaction, deterioration or decay. Čl. 12. st. 3. declares food unfit, and therefore unsafe, on purely administrative grounds too: unregistered producer, origin or traceability not provable, missing GM labelling, unproven non-novel status. The unsafe status triggers the Art. 14(1) ban, the Art. 14(6) batch presumption, Art. 19 recall and fines up to 13,270 EUR (čl. 37.-39.); those consequences go beyond the EU definition. Indents 1 and 2 (spoilage, foreign matter) are not affected.",
+   "defence": "'Ili na neki drugi način' in Art. 14(5) is open-ended, food of unknown origin can reasonably be unacceptable, and Art. 14(8) and Art. 138 of Regulation 2017/625 allow measures against non-compliant food. Those powers do not require redefining such food as unsafe.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E92-03",
+  "a": {
+   "id": "E92-4",
+   "bylaw": "2023/18/302",
+   "title": "Zakon o hrani",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 33. st. 7. i čl. 36. st. 1. (2023/18/302)",
+   "bylaw_quote": "moraju uspostaviti unutarnju sljedivost na razini svojeg objekta na način da se sva zaprimljena hrana životinjskog podrijetla, a koja se ne skladišti u originalnoj ambalaži, prilikom skladištenja u objektu označi internim oznakama",
+   "eu_celex": "32002R0178",
+   "law_provision": "Uredba (EZ) br. 178/2002 čl. 18. st. 2. i 3.",
+   "law_quote": "Subjekti u poslovanju s hranom i hranom za životinje su u mogućnosti identificirati svaku osobu koja ih je opskrbljivala hranom",
+   "searched": "nn_search 'intern* sljedivost*' (hits: fisheries and tuna rules, this Act); Art. 18 read in eu_32002R0178 consolidated 2026-01-01.",
+   "explanation": "Art. 18(2)-(3) harmonise traceability as identifying suppliers and business customers; they require no internal marking inside an establishment. Croatia adds it for producers, processors, caterers and health, education and social-care establishments, for animal-origin food stored out of original packaging. A breach is fined (čl. 38. st. 1. t. 33) and čl. 36. st. 1. orders a ban on use and destruction of the food for lack of the internal mark alone, however safe it is.",
+   "defence": "Art. 18(1) speaks of traceability at all stages, Art. 18 sets an objective that national law may secure in detail, and hygiene rules (Regulation 852/2004, national measures, not checked) may justify it for animal-origin food.",
+   "needs": [
+    "32004R0852",
+    "32004R0853"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E92-04",
+  "a": {
+   "id": "E92-5",
+   "bylaw": "2023/18/302",
+   "title": "Zakon o hrani",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17. st. 16. i čl. 16. st. 4. (2023/18/302)",
+   "bylaw_quote": "na prijedlog veterinarske inspekcije kada se pri službenoj kontroli utvrdi da objekt ne udovoljava svim propisanim zahtjevima",
+   "eu_celex": "32005R0183",
+   "law_provision": "Uredba (EZ) br. 183/2005 čl. 14. i 15.",
+   "law_quote": "Takva privremena obustava traje sve dok objekt opet ne ispuni te uvjete. Ako se u roku od jedne godine uvjeti ne ispune, primjenjuje se članak 15.",
+   "searched": "nn_search 'obustav* registracij* objekt* hran* životinj*', 'privremen* obustav* odobrenj* hran* životinj*'; checked Pravilnik 2008/72/2398 (no suspension provision) and 2008/125/3580 (food establishments); čl. 36. of the Act has no suspension of registration/approval.",
+   "explanation": "Where an establishment no longer meets the conditions, Art. 14 requires suspension until it complies; Art. 15 permits revocation only after one year of non-compliance, cessation, or serious deficiencies/repeated stoppages. Čl. 17. st. 16. revokes approval and removes the operator from the register on any failure to meet any requirement found at a control, and čl. 16. st. 4. does the same for registration ('nakon utvrđenih nedostataka'). The operator loses the suspension stage and the period to remedy.",
+   "defence": "Čl. 36. st. 1. empowers inspectors to order Art. 138(2) measures of Regulation 2017/625, which include suspension, and proportionality under the ZUP could lead the ministry to suspend first. But čl. 17. st. 16. says the ministry 'donosi rješenje' revoking, with no suspension step or seriousness threshold.",
+   "needs": [
+    "32017R0625"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E92-06",
+  "a": {
+   "id": "E92-7",
+   "bylaw": "2023/18/302",
+   "title": "Zakon o hrani",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 36. st. 9. i 10. (2023/18/302)",
+   "bylaw_quote": "neće pokrenuti prekršajni postupak ako je po zaprimljenoj RASFF obavijesti na tržište stavljen nesukladan proizvod koji je predmet zabrane, ali je postupak uzorkovanja i/ili dokazivanja nesukladnosti proveden u drugoj državi članici",
+   "eu_celex": "32002R0178",
+   "law_provision": "Uredba (EZ) br. 178/2002 čl. 17. st. 2.",
+   "law_quote": "Mjere i sankcije su učinkovite, proporcionalne i odvraćajuće.",
+   "searched": "nn_search 'RASFF neće pokrenuti prekršajni' (only this Act).",
+   "explanation": "The Act bars misdemeanour proceedings for placing a banned non-compliant product on the market when a RASFF notice exists and sampling or proof took place in another Member State, except for Croatian-made products (st. 10.). The bar is mandatory and does not depend on the trader's knowledge or diligence, so it can also cover sales made after the trader learned of the notice. That removes any dissuasive penalty for a class of food-law infringements, chiefly involving foreign products.",
+   "defence": "The rule may intend to protect traders who sold before they could know, since the evidence sits abroad; administrative measures (withdrawal, destruction, costs) remain, and Art. 17(2) leaves choice of penalty to the Member State.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E92-11",
+  "a": {
+   "id": "E92-12",
+   "bylaw": "2026/141/1775",
+   "title": "Pravilnik o hrani podvrgnutoj ionizirajućem zračenju",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 10. st. 1. (2026/141/1775)",
+   "bylaw_quote": null,
+   "eu_celex": "31999L0002",
+   "law_provision": "Direktiva 1999/2/EZ čl. 8. st. 1. točke (d) i (h)",
+   "law_quote": "(d) primatelju hrane podvrgnute ionizirajućem zračenju;",
+   "searched": "nn_search 'primatelj* hran* podvrgnut* zračenj*': only repealed 38/08 čl. 14.; full text of 2026/141/1775 read, annexes included; čl. 31. of the Act only refers to the Pravilnik.",
+   "explanation": "Art. 8(1) lists eight record items for irradiation facilities. The new Pravilnik (NN 141/2026) omits (d) the recipient of the irradiated food and (h) the initial dose validation measurements, both of which the repealed Pravilnik 38/08 čl. 14. contained. Official control can no longer follow irradiated batches to recipients from the facility's records.",
+   "defence": "General one-step-forward traceability (Art. 18(3) of Regulation 178/2002) identifies business customers; Annex IV point 2.1 of the Pravilnik requires validation measurements to be made, and dosimetry results are recorded.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

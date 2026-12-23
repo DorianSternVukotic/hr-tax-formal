@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E83-00",
+  "a": {
+   "id": "E83-1",
+   "bylaw": "2022/19/203",
+   "title": "Successive financial operations without an initial agreement: withdrawal right limited to the first operation",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 43 st. 3 (2026/59/728 čl. 19)",
+   "bylaw_quote": "članci 87. do 89., 92. do 97. ovoga Zakona primjenjuju se samo na prvi posao",
+   "eu_celex": "32023L2673",
+   "law_provision": "Direktiva 2011/83/EU čl. 3 st. 1.b (Direktiva 2023/2673 čl. 1 t. 1)",
+   "law_quote": "članci 16.a i 16.d primjenjuju se samo na prvi posao.",
+   "searched": "",
+   "explanation": "The directive limits only pre-contract information (Art. 16a) and adequate explanations (Art. 16d) to the first operation. Art. 43(3) instead also restricts Arts. 93-97, i.e. the right of withdrawal, its long-stop, exceptions, start of performance and ancillary contracts, so a consumer has no statutory withdrawal right for later same-type operations concluded without an initial agreement (unless more than a year apart). It also leaves out Arts. 90-91 (the Art. 16d rules), which the directive does limit; the list looks like a numbering error.",
+   "defence": "Many repeated operations are price-dependent and excluded from withdrawal anyway (Art. 95(1)), and operations under one continuing contract are covered by paragraph 2; a court could hardly read '92. do 97.' away, though.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E83-01",
+  "a": {
+   "id": "E83-2",
+   "bylaw": "2022/19/203",
+   "title": "Trader is fined for failing to layer exactly the items that must not be layered",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 149 st. 1 t. 92 (2026/59/728 čl. 60)",
+   "bylaw_quote": "nije raščlanio na više razina obavijesti iz članka 88. stavka 1. točaka 1., 6., 7., 12., 17. i 25., u slučaju kada te obavijesti pruža elektroničkim sredstvima (članak 88. stavak 9.)",
+   "eu_celex": "32023L2673",
+   "law_provision": "Direktiva 2011/83/EU čl. 16.a st. 7 (Direktiva 2023/2673 čl. 1 t. 4)",
+   "law_quote": "Trgovcu se dopušta raščlanjivanje informacija na više razina kada se one pružaju elektroničkim sredstvima, osim informacija iz stavka 1. točaka (a), (f), (g), (k) i (p).",
+   "searched": "",
+   "explanation": "Art. 16a(7), copied correctly into Art. 88(9), forbids layering of the key items; the offence punishes a trader who did not layer those very items. A trader that complies with EU law (and Art. 88(9)) literally commits the offence, with a fine of EUR 1,500-50,000 and, through Art. 150, a turnover-based fine in cross-border cases.",
+   "defence": "Nulla poena and purposive reading would lead a court to refuse to punish compliant conduct, and the offence cites Art. 88(9), which shows the intended rule; but the offence as worded cannot punish the actual breach (unlawful layering) either.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E83-02",
+  "a": {
+   "id": "E83-3",
+   "bylaw": "2022/19/203",
+   "title": "Withdrawal period for late delivery of terms and information starts at conclusion except in the telephone case",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 93 st. 2 i 3 (2026/59/728 čl. 37)",
+   "bylaw_quote": "Rok za raskid ugovora iz stavka 1. ovoga članka započinje teći od dana sklapanja ugovora odnosno u slučaju sklapanja ugovora o dobrovoljnom mirovinskom osiguranju od dana kada je potrošač obaviješten da je ugovor sklopljen.",
+   "eu_celex": "32023L2673",
+   "law_provision": "Direktiva 2011/83/EU čl. 16.b st. 1 (Direktiva 2023/2673 čl. 1 t. 4)",
+   "law_quote": "od dana na koji potrošač primi ugovorne uvjete i informacije u skladu s člankom 16.a ako je taj dan kasniji od dana iz točke (a) ovog podstavka.",
+   "searched": "",
+   "explanation": "Under the directive the period always runs from receipt of the contract terms and Art. 16a information if that is later than conclusion. Art. 93(3) postpones the start only where the contract was concluded early under Art. 88(7) (telephone); Art. 88 also imposes no delivery of the contract terms, so late or missing terms or information in online or written distance contracts do not move the start. Art. 94 sets only when the right ends.",
+   "defence": "Art. 94(1) ends the right 12 months and 14 days after conclusion where the trader did not inform under Art. 88, which presupposes that the period has not expired after 14 days; a directive-conform reading of Arts. 93 and 94 together is possible for missing information, less so for missing contract terms.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

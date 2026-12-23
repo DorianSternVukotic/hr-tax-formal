@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E85-00",
+  "a": {
+   "id": "E85-1",
+   "bylaw": "2018/118/2343",
+   "title": "Zakon o poljoprivredi",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 103.a st. 2 (2022/152/2374)",
+   "bylaw_quote": "Pravne i fizičke osobe iz stavka 1. ovoga članka podnose Ministarstvu prijavu za upis u Evidenciju izuzeća za trgovce/distributere ekoloških proizvoda",
+   "eu_celex": "32018R0848",
+   "law_provision": "Uredba (EU) 2018/848 čl. 34 st. 2",
+   "law_quote": "Subjekti koji prodaju pretpakirane ekološke proizvode izravno krajnjem potrošaču ili korisniku izuzimaju se od obveze prijavljivanja iz stavka 1. ovog članka",
+   "searched": "",
+   "explanation": "Article 34(2) exempts direct sellers of pre-packed organic products (meeting its conditions) by operation of law from both the notification duty and the certificate. Since 31 December 2022 Art. 103.a of the Act makes them file an application to the Ministry, and para 1 says the exemption 'may be approved' (\"može se odobriti\"), with a refusal decision under para 5. That re-imposes a notification duty and turns a directly applicable exemption into a discretionary one; a retailer who has not filed risks being treated as not exempt from registration under Art. 102(1). The Regulation gives no national option here (the option in Art. 35(8) concerns unpacked products and the certificate).",
+   "defence": "Regulation (EU) 2017/625 Art. 10(2) and 15(5) let authorities keep lists of operators and require operators to give their name and activities, so the application can be seen as a registration needed for official controls; the Ministry only verifies the EU conditions.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E85-01",
+  "a": {
+   "id": "E85-2",
+   "bylaw": "2022/110/1625",
+   "title": "Pravilnik o kontrolnom sustavu ekološke poljoprivrede",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 36 st. 2 (2022/110/1625)",
+   "bylaw_quote": "Subjekt koji udovoljavaju uvjetima za izuzeće iz stavka 1. ovoga članka radi evidentiranja izuzeća dostavlja Ministarstvu obavijest o obavljanju aktivnosti prodaje pretpakiranih ekoloških proizvoda",
+   "eu_celex": "32018R0848",
+   "law_provision": "Uredba (EU) 2018/848 čl. 34 st. 2",
+   "law_quote": "Subjekti koji prodaju pretpakirane ekološke proizvode izravno krajnjem potrošaču ili korisniku izuzimaju se od obveze prijavljivanja iz stavka 1. ovog članka",
+   "searched": "",
+   "explanation": "The bylaw requires retailers who are exempt from notification to send the Ministry a notification with personal data of the contact person and a signed declaration (para 3), while para 1 describes the exemption as something that is 'approved'. Art. 34(2) exempts them from the notification obligation itself. Same root problem as Art. 103.a of the Act; it applies only to direct sellers of pre-packed products who meet the Art. 34(2) conditions.",
+   "defence": "The list is informative and serves inspection (para 4); Regulation (EU) 2017/625 Art. 10(2) and 15(5) support a list of operators, and food retailers are registered as food businesses anyway.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E85-02",
+  "a": {
+   "id": "E85-3",
+   "bylaw": "2022/110/1625",
+   "title": "Pravilnik o kontrolnom sustavu ekološke poljoprivrede",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 8 st. 3 toč. c) (2022/110/1625)",
+   "bylaw_quote": "skupina subjekata je pravna osoba koja ima poslovni nastan u Republici Hrvatskoj u skladu s uvjetima iz članka 36. stavka 1. točke c) i d) Uredbe (EU) 2018/848",
+   "eu_celex": "32018R0848",
+   "law_provision": "Uredba (EU) 2018/848 čl. 36 st. 1 toč. c)",
+   "law_quote": "ima poslovni nastan u državi članici ili u trećoj zemlji",
+   "searched": "",
+   "explanation": "For recognition as a group of operators the bylaw demands establishment in Croatia, proven by an extract from the court register, although it cites Art. 36(1)(c), which accepts establishment in any Member State or third country. A legal person established in another Member State whose members all farm in close proximity in Croatia (as point (e) requires) cannot be recognised. Art. 102.a of the Act, which lists the recognition conditions, only refers to Art. 36(1)(a)-(e) and adds no Croatian seat.",
+   "defence": "Point (e) ties all members' production to one Member State, so a group active in Croatia would in practice be established there; a local seat eases supervision.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E85-03",
+  "a": {
+   "id": "E85-4",
+   "bylaw": "2022/110/1625",
+   "title": "Pravilnik o kontrolnom sustavu ekološke poljoprivrede",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 2 toč. 1 (2022/110/1625)",
+   "bylaw_quote": "uključene u Program ruralnog razvoja Republike Hrvatske za mjere koje se odnose na poljoprivredne prakse korisne za klimu i okoliš, ili su uključene u područja koja su zaštićena (parkovi prirode i sl.)",
+   "eu_celex": "32020R0464",
+   "law_provision": "Provedbena uredba (EU) 2020/464 čl. 1 st. 1 (uz Uredbu (EU) 2018/848 čl. 10 st. 3 toč. a))",
+   "law_quote": "i da na tim zemljišnim parcelama nisu korišteni proizvodi ili tvari koji nisu odobreni za upotrebu u ekološkoj proizvodnji",
+   "searched": "",
+   "explanation": "For retroactive recognition under Art. 10(3)(a) the applicant must show with official documents both that the parcels were under rural development measures designed to ensure no non-authorised products, and that none were used. The bylaw asks only for proof of enrolment in climate/environment measures and drops the second limb; it also offers inclusion in a protected area (nature park) as an alternative, which is not a ground under Art. 10(3)(a). The evidential list is therefore wider than the EU rule and could lead to shortened conversion periods for land that does not qualify.",
+   "defence": "Para 2 says the evidence is submitted 'u skladu s člankom 1. stavkom 1. Uredbe (EU) 2020/464', which is directly applicable and carries the missing requirement; a protected area could be read as an example of point (b) natural areas, and the Ministry still decides.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

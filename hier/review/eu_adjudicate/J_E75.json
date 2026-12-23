@@ -1,0 +1,162 @@
+[
+ {
+  "key": "E75-00",
+  "a": {
+   "id": "E75-1",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 402 st. 1 (2005/35/707); st. 3 (2021/126/2134)",
+   "bylaw_quote": "Prodavatelj ne odgovara za nedostatke ako su u trenutku sklapanja ugovora bili poznati kupcu ili mu nisu mogli ostati nepoznati.",
+   "eu_celex": "32019L0771",
+   "law_provision": "Direktiva (EU) 2019/771 čl. 7 st. 5 (uz čl. 4 i 5)",
+   "law_quote": "potrošač bio posebno obaviješten da određena značajka robe odstupa od objektivnih zahtjeva u pogledu usklađenosti utvrđenih u stavku 1. ili 3. te ako je potrošač izričito i zasebno prihvatio to odstupanje",
+   "searched": "Read čl. 399a-413a of the consolidated text; 2021/126/2134 čl. 6 (new čl. 402 st. 3 excludes only st. 2 for consumer contracts); čl. 401 st. 4 and 401a st. 4.",
+   "explanation": "Čl. 402 st. 3 disapplies only st. 2 (the objective 'careful person' test) to consumer contracts, so st. 1 still releases the seller from liability for any defect the consumer knew of or could not have been unaware of. The Directive is fully harmonising and allows this only for objective requirements, and only where the consumer was specifically informed and expressly and separately accepted the deviation. Čl. 401 st. 4 transposes that rule, but st. 1 makes it pointless whenever the seller can prove mere knowledge, and it also covers subjective requirements and installation defects, for which the Directive has no knowledge defence at all.",
+   "defence": "Čl. 401 st. 4 is the later and more specific consumer rule, so a court can read čl. 402 st. 1 as not applying to consumer contracts, in conformity with the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E75-01",
+  "a": {
+   "id": "E75-2",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 1076 st. 4 (2026/69/833)",
+   "bylaw_quote": "Ako nije moguće identificirati niti jednog od gospodarskih subjekata navedenih u stavku 1. ovoga članka, za štetu prouzročenu neispravnošću proizvoda odgovara distributer neispravnog proizvoda",
+   "eu_celex": "32024L2853",
+   "law_provision": "Direktiva (EU) 2024/2853 čl. 8 st. 3",
+   "law_quote": "ako se gospodarski subjekt među onima iz stavka 1. s poslovnim nastanom u Uniji ne može identificirati, svaki distributer neispravnog proizvoda odgovoran",
+   "searched": "Read čl. 1072a-1080 as amended by 2026/69/833 čl. 11-20 and the transitional čl. 21 (applies to products placed on the market from 9 December 2026).",
+   "explanation": "The Directive makes the distributor liable when no responsible operator established in the Union can be identified. Croatia triggers liability only when none of the operators in st. 1 can be identified at all, and st. 1 includes a manufacturer established anywhere. Where a non-EU manufacturer is identifiable but there is no EU importer, authorised representative or fulfilment provider (typical for direct third-country sales), the injured person loses the claim against the distributor, and through st. 5 against the online platform.",
+   "defence": "The second half of the same stavak asks the distributor to name an operator 'established in the European Union', so the trigger can be read as referring to EU-established operators only.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E75-02",
+  "a": {
+   "id": "E75-3",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 412 st. 1 (2005/35/707); čl. 413a (2021/126/2134)",
+   "bylaw_quote": "Kupac može raskinuti ugovor samo ako je prethodno dao prodavatelju naknadni primjereni rok za ispunjenje ugovora.",
+   "eu_celex": "32019L0771",
+   "law_provision": "Direktiva (EU) 2019/771 čl. 13 st. 4",
+   "law_quote": "Potrošač ima pravo ili na razmjerno sniženje cijene u skladu s člankom 15. ili na raskid ugovora o kupoprodaji u skladu s člankom 16. u bilo kojem od sljedećih slučajeva:",
+   "searched": "Read čl. 410-413a; 2021/126/2134 čl. 10-12; čl. 410 st. 6 as replaced by 2026/69/833 čl. 7; recital 50; ZZP 2022/19/203 čl. 47 st. 2 refers back to the ZOO.",
+   "explanation": "Under the Directive a consumer may terminate as soon as any of the four conditions is met (e.g. repair failed, or the lack of conformity is serious), without setting a further deadline. Čl. 412 st. 1 allows termination only after an additional reasonable period, with exceptions narrower than art. 13(4): nothing for a defect persisting after a repair attempt or a serious defect. The consumer provision čl. 413a also speaks of failure 'in an additional reasonable period'.",
+   "defence": "Čl. 410 st. 6 (which lists the Directive's cases) and čl. 411 (termination if no performance in a reasonable time) are enough for a conforming reading, with čl. 412 applying only outside consumer sales.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E75-03",
+  "a": {
+   "id": "E75-4",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 1077a (2026/69/833)",
+   "bylaw_quote": "nema pravo na regres od proizvođača neispravnog softverskog sastavnog dijela koji je prouzročio štetu u slučajevima:",
+   "eu_celex": "32024L2853",
+   "law_provision": "Direktiva (EU) 2024/2853 čl. 12 st. 2",
+   "law_quote": "; i (b) ako je proizvođač koji je ugradio neispravni softverski sastavni dio u proizvod ugovorom dogovorio s proizvođačem neispravnog softverskog sastavnog dijela da se odrekne tog prava.",
+   "searched": "Compared čl. 1077a (2026/69/833 čl. 17) with art. 12(2)(a)-(b).",
+   "explanation": "The Directive bars recourse only if both conditions hold: the software supplier was a micro or small enterprise AND the integrator contractually waived recourse. The Croatian text drops the 'and' and lists them as two 'cases', so an integrator loses recourse against any micro or small software supplier even without a waiver. This affects only recourse between manufacturers, not the injured person.",
+   "defence": "The list could be read cumulatively, since the second item (a waiver) would be largely superfluous on its own given freedom of contract, and a court can follow the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E75-04",
+  "a": {
+   "id": "E75-5",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 1080 st. 3 (2026/69/833)",
+   "bylaw_quote": "Iznimno od stavka 2. ovoga članka, ako oštećenik nije mogao pokrenuti postupak u roku iz stavka 2. ovoga članka zbog latentnosti tjelesne ozljede, pravo na popravljanje štete prouzročene neispravnim proizvodom gasi se u roku od 25 godina od dana iz stavka 2. ovoga članka.",
+   "eu_celex": "32024L2853",
+   "law_provision": "Direktiva (EU) 2024/2853 čl. 17 st. 2",
+   "law_quote": "istekom razdoblja od 25 godina, osim ako je taj oštećenik u međuvremenu pokrenuo postupak protiv gospodarskog subjekta",
+   "searched": "Compared čl. 1080 st. 2-3 with art. 17(1)-(2).",
+   "explanation": "St. 2 (10 years) says the right does not lapse if proceedings were started in time; st. 3 (25 years, latent personal injury) replaces st. 2 'by way of exception' and leaves that saving clause out. Read literally, a claim for a latent injury that is already before a court lapses when the 25 years run out. The Directive excludes that.",
+   "defence": "The saving clause of st. 2 can be applied by analogy, or st. 3 read as only lengthening the period in st. 2 with its condition.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E75-05",
+  "a": {
+   "id": "E75-6",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 405 st. 2 (2026/69/833)",
+   "bylaw_quote": "rokovi odgovornosti za materijalne nedostatke iz članka 403. stavka 4. i članka 404. stavka 2. ovoga Zakona produljuju se jednom za dvanaest mjeseci",
+   "eu_celex": "32019L0771",
+   "law_provision": "Direktiva (EU) 2019/771 čl. 10 st. 2.a",
+   "law_quote": "popravak obavlja kao pravno sredstvo za ostvarivanje usklađenosti robe, rok odgovornosti produljuje se jednom za dvanaest mjeseci.",
+   "searched": "Read čl. 403-405, 404a; 2026/69/833 čl. 6 and čl. 21 st. 1 (contracts from 31 July 2026).",
+   "explanation": "The extension is tied only to čl. 403 st. 4 and čl. 404 st. 2, not to the shortened one-year period for used goods (čl. 404 st. 3) or the continuous-supply periods in čl. 404a st. 1. For used goods with an agreed one-year period, čl. 405 st. 1 merely restarts one year from the return of the repaired item, so a repair in month 2 ends liability around month 14 instead of month 24. Consumers buying goods with digital elements supplied for more than two years get no extension of that period after repair.",
+   "defence": "Čl. 404 st. 3 only shortens the period of st. 2, so the reference to st. 2 covers used goods too; for new goods the restart under čl. 405 st. 1 is more generous than the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E75-06",
+  "a": {
+   "id": "E75-7",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 403 st. 4 (2008/41/1382)",
+   "bylaw_quote": "a najkasnije u roku od dvije godine od prijelaza rizika na potrošača.",
+   "eu_celex": "32019L0771",
+   "law_provision": "Direktiva (EU) 2019/771 čl. 12 (uz čl. 10 st. 1)",
+   "law_quote": "potrošač, kako bi iskoristio svoja prava, mora obavijestiti prodavatelja o neusklađenosti u roku od najmanje 2 mjeseca od dana kada je potrošač otkrio takvu neusklađenost.",
+   "searched": "Read čl. 403-404; 2005/35/707 čl. 403 st. 4 (no cap) and 2008/41/1382 čl. 6 (cap added).",
+   "explanation": "For visible defects a consumer has two months from discovery, but never beyond two years from the passing of risk. A defect discovered in month 23 must be notified within one month, and one discovered in the last days of month 24 practically at once, although the Directive guarantees at least two months from discovery for any defect that becomes apparent within the liability period. Hidden defects (čl. 404 st. 1) have no such cap.",
+   "defence": "The two-year cap mirrors the liability period, and visible defects are normally discovered at delivery; a court may read the cap as limiting when the defect must appear, not when notice must arrive.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E75-07",
+  "a": {
+   "id": "E75-8",
+   "bylaw": "2005/35/707",
+   "title": "Zakon o obveznim odnosima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 1074a (2026/69/833)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L2853",
+   "law_provision": "Direktiva (EU) 2024/2853 čl. 9 st. 5",
+   "law_quote": "nacionalni sudovi ovlašteni, na propisno obrazložen zahtjev jedne od strana ili na vlastitu inicijativu, poduzeti posebne mjere potrebne za očuvanje povjerljivosti tih informacija kad se one koriste ili se na njih upućuje tijekom sudskog postupka ili nakon njega",
+   "searched": "nn_search --laws-only: 'poslovn* tajn* dokaz* sud* povjerljivost*', 'poslovn* tajn* tijekom sudsk* postupk*', 'isključ* javnost* poslovn* tajn* rasprav*'; all acts: 'neispravn* proizvod* poslovn* tajn*'. Zakon o zaštiti neobjavljenih informacija s tržišnom vrijednosti 2018/30/605 čl. 10 (only proceedings on unlawful acquisition, use or disclosure of trade secrets); ZPP čl. 307 (exclusion of the public only); ZPP amendment 2025/146/2168 searched for 'tajn', 'povjerljiv': nothing.",
+   "explanation": "A defendant ordered to disclose trade secrets in a product liability case gets no Croatian rule letting the court take specific confidentiality measures during and after the proceedings (restricted access, confidentiality duty, redacted judgment). Čl. 1074a st. 3 only weighs secrecy when deciding whether to order disclosure; ZPP čl. 307 only closes the hearing; the special measures of the 2018 trade secrets act are limited to trade secret infringement cases.",
+   "defence": "Courts can protect secrets by narrowing the disclosure order under čl. 1074a st. 3 and excluding the public under ZPP čl. 307, or apply the 2018 act by analogy.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "key": "E63-00",
+  "a": {
+   "id": "E63-1",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 263.a st. 3. toč. 1. (2023/130/1794)",
+   "bylaw_quote": "ili ako u tim ovisnim društvima ni jedna s društvom nepovezana osoba nije član",
+   "eu_celex": "32007L0036",
+   "law_provision": "Direktiva 2007/36/EZ čl. 9.c st. 6. toč. (a)",
+   "law_quote": "pod uvjetom da su u potpunom vlasništvu trgovačkog društva ili da nijedna druga povezana stranka trgovačkog društva nije interesno povezana s društvom kćeri",
+   "searched": "",
+   "explanation": "The exemption is inverted: a transaction with a subsidiary is taken out of the related-party regime when no UNRELATED person holds shares in it, i.e. exactly when the only co-shareholders are related parties of the company (e.g. its controlling shareholder or a director). The Directive allows the exemption only when no other related party has an interest. Such transactions escape supervisory-board consent (čl. 263.b), disclosure (čl. 263.c) and the rest of the regime. The 2019 wording (2019/40/816) correctly said 'povezana'; 2023/130/1794 changed it to 'nepovezana'. The third limb (EU-listed subsidiaries) is not listed in čl. 9.c(6)(a) either and stands only if national law otherwise protects adequately.",
+   "defence": "A court could treat 'nepovezana' as an obvious drafting error and read it as 'povezana', or argue that the concern-law rules (čl. 497-502) give adequate protection, the Directive's third alternative. The wording is unambiguous, though, and the provision does not rely on that alternative.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E63-01",
+  "a": {
+   "id": "E63-2",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 551.h (2023/130/1794), u vezi s čl. 550.k st. 1. toč. 1.",
+   "bylaw_quote": "Odluka o prekograničnoj podjeli ne može se pobijati, osim razloga iz članka 550.k stavka 1. ovoga Zakona",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 160.i st. 6.",
+   "law_quote": "mogu osporiti taj omjer i potraživati isplatu u gotovini",
+   "searched": "grep of čl. 550-551.o for 'omjer zamjene', 'doplat', '532'; nn_search 'prekograničn* podjel* omjer* zamjene* sud* doplat*' (only 2023/130/1794 čl. 109 report provisions and the 2007 merger rules).",
+   "explanation": "In a cross-border division a member who did not have or did not use the exit right cannot challenge the resolution over an inadequate exchange ratio (čl. 550.k(1)(1), imported by čl. 551.h) and gets no alternative cash claim. Čl. 551.i(6) covers only the cash compensation of those exiting. For cross-border mergers čl. 549.g(4) applies čl. 532 and 547, but section 551 has no equivalent, and čl. 551.a(4)-(5) exclude division by acquisition and čl. 550.g-550.j, 550.k(2). The right in čl. 160.i(6) is therefore missing for divisions out of Croatia.",
+   "defence": "A member might sue the organs or auditor for damages, or a court might apply čl. 532 by analogy through čl. 551.a(3). Čl. 551.a(3) refers only to sections 1 and 2 of chapter VII.a, which contain no ratio-review procedure for division with formation of new companies.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E63-02",
+  "a": {
+   "id": "E63-3",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 551.j st. 1. (2023/130/1794)",
+   "bylaw_quote": "te da će se zbog prekogranične podjele znatno otežati ostvarenje njegove tražbine",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 160.j st. 1.",
+   "law_quote": "da je zbog prekogranične podjele ugroženo namirenje njihovih tražbina",
+   "searched": "",
+   "explanation": "For cross-border divisions a creditor gets security only if recovery will be made 'significantly' more difficult. The Directive requires only that satisfaction of the claim is at stake. The same Act uses 'ugroženo' without qualification for cross-border mergers (čl. 549.h) and conversions (čl. 582.i), so division creditors alone face a higher threshold.",
+   "defence": "'Znatno otežati' may be read in conformity as the same level of risk as 'jeopardised', and the creditor need only make it probable, a lower standard of proof than the Directive's.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-03",
+  "a": {
+   "id": "E63-4",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 272.r st. 6. (2019/40/816)",
+   "bylaw_quote": "Izvješće o primicima ne treba sadržavati podatke koji, prema prosudbi razumnoga gospodarstvenika, mogu nanijeti društvu štetu koja nije beznačajna.",
+   "eu_celex": "32007L0036",
+   "law_provision": "Direktiva 2007/36/EZ čl. 9.b st. 1.",
+   "law_quote": "Ako je to primjenjivo, izvješće o primitcima sadržava sljedeće informacije o primitcima svakog pojedinog direktora:",
+   "searched": "",
+   "explanation": "The Act lets a listed company leave out of the remuneration report any mandatory item whose disclosure could cause it more than trivial harm. Art. 9b lists the minimum content per director and excludes only special-category and family data (para 2); it has no business-harm exception. Shareholders can thus be denied information needed for the advisory vote.",
+   "defence": "Commercially sensitive details (e.g. targets behind performance criteria) might be protected by general trade-secret law or Commission guidelines (not checked), and the omitted data must be reported later once the reason lapses.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-04",
+  "a": {
+   "id": "E63-5",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 272.t st. 3. (2024/136/2248)",
+   "bylaw_quote": "Ako su povodom izbora člana nadzornog odbora razmatrana dva ili više kandidata podjednakih kvalifikacija i sposobnosti, prednost se mora dati pripadniku podzastupljenog spola",
+   "eu_celex": "32022L2381",
+   "law_provision": "Direktiva (EU) 2022/2381 čl. 6. st. 2.",
+   "law_quote": "da se pri odabiru između kandidata koji su jednako kvalificirani u smislu prikladnosti, osposobljenosti i izvršenja dužnosti prednost daje kandidatu nedovoljno zastupljenog spola",
+   "searched": "",
+   "explanation": "The tie-break preference is written only for elections to the supervisory board. Listed companies with a one-tier system are covered by čl. 272.s and 272.t(1)-(2) for non-executive members of the board of directors (upravni odbor), but an equally qualified candidate of the under-represented sex for that board gets no preference under para 3.",
+   "defence": "Čl. 630 point 33.a penalises ignoring the preference for members of the 'nadzorni odnosno upravni odbor', so the sentence can be read to cover both boards. This internal inconsistency caps the finding at medium.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-06",
+  "a": {
+   "id": "E63-7",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 272.p st. 3. (2024/136/2248); čl. 630",
+   "bylaw_quote": "dužni su pravobranitelju/pravobraniteljici za ravnopravnost spolova dostaviti informacije iz stavka 2. ovoga članka u roku od 15 dana",
+   "eu_celex": "32022L2381",
+   "law_provision": "Direktiva (EU) 2022/2381 čl. 8. st. 1.",
+   "law_quote": "Države članice utvrđuju pravila o sankcijama za uvrštena trgovačka društva koje se primjenjuju na kršenja nacionalnih odredaba donesenih na temelju članka 5. stavka 2. te članaka 6. i 7.",
+   "searched": "čl. 630 searched for 272.p/272.t/272.u; nn_search '\"272.p\" stavk* pravobranitelj*' and 'pravobranitelj* ravnopravnost* spolova pravn* osob* dostav* podat* novčan* kazn*' (only 2008/82/2663).",
+   "explanation": "No penalty attaches to failing to send the annual gender information to the competent body. Čl. 630 point 35.a covers only the corporate governance statement, points 31.a and 33.a cover goals and selection rules. Art. 7 breaches must be sanctioned.",
+   "defence": "The information is part of the čl. 272.p statement, so a defective statement is punishable under point 35.a, and the Ombudsperson can collect public annual reports. The Gender Equality Act (2008/82/2663) has an information duty and fines, but its fine for non-delivery concerns other bodies and discrimination cases.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-07",
+  "a": {
+   "id": "E63-8",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 263.c st. 1. (2023/130/1794); čl. 263.b; čl. 630",
+   "bylaw_quote": "moraju bez odgode objaviti transakcije s povezanim osobama za koje je potrebna suglasnost u skladu s člankom 263.b ovoga Zakona na svojim internetskim stranicama",
+   "eu_celex": "32007L0036",
+   "law_provision": "Direktiva 2007/36/EZ čl. 14.b",
+   "law_quote": "Države članice utvrđuju pravila o mjerama i sankcijama koje se primjenjuju na kršenja nacionalnih odredaba donesenih na temelju ove Direktive",
+   "searched": "čl. 630 searched for '263'; nn_search '263.c' and '\"263.c\" Zakona trgovačkim društvima' (only ZTD); nn_search 'transakcij* povezan* osob* prethodn* suglasnost* prekršaj* ...' --laws-only (no relevant hit).",
+   "explanation": "The penalty article has fines for remuneration policy and report and for intermediary duties, but none for failing to obtain supervisory-board consent to a material related-party transaction or failing to publish it (čl. 263.b, 263.c).",
+   "defence": "Board members are liable for damage for breach of duty (čl. 252, 272), a 'measure' under art. 14b, and inside information is separately sanctioned under MAR. Publication failures, however, rarely cause provable damage, so civil liability is hardly dissuasive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-08",
+  "a": {
+   "id": "E63-9",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 277. st. 8. (2009/137/3317)",
+   "bylaw_quote": "koja nisu izdala samo dionice koje glase na ime i nisu poziv za glavnu skupštinu poslala neposredno dioničarima",
+   "eu_celex": "32007L0036",
+   "law_provision": "Direktiva 2007/36/EZ čl. 5. st. 2.",
+   "law_quote": "Država članica ne treba primjenjivati prvi podstavak na trgovačka društva koja mogu pronaći imena i adrese svojih dioničara u postojećoj knjizi dioničara, pod uvjetom da je to društvo obvezno poslati poziv svakom od svojih dioničara",
+   "searched": "",
+   "explanation": "EU-wide dissemination of the meeting notice is required only of companies that both have not issued only registered shares AND have not sent the notice directly. A listed company with only registered shares that publishes on the court-register site and in its gazette without writing to shareholders is exempt. Writing to them is optional under čl. 277(6), so the Directive's condition for the exemption is not met. The same applies to amended agendas via čl. 280(1).",
+   "defence": "A conform reading could turn 'i' into 'ili'. Listed companies may in practice also publish through the capital-market regulated-information system under the Capital Market Act (not checked for meeting notices).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-09",
+  "a": {
+   "id": "E63-10",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 282. st. 2. toč. 6. i 7. (1993/111/2133)",
+   "bylaw_quote": "ako je vidljivo da dioničar neće sudjelovati",
+   "eu_celex": "32007L0036",
+   "law_provision": "Direktiva 2007/36/EZ čl. 5. st. 4. toč. (d)",
+   "law_quote": "osim toga, prijedlog odluke koji su dioničari izložili stavlja se na internet što je moguće prije, nakon što ga društvo dobije",
+   "searched": "",
+   "explanation": "A listed company may refuse to make a shareholder's counter-proposal available, including on its website, if the shareholder will evidently not attend or be represented, or has not moved a previously notified counter-proposal at two meetings in two years (point 7). The Directive requires shareholders' draft resolutions to be put on the website and allows no such personal grounds.",
+   "defence": "The shareholder keeps the right to table the resolution at the meeting (čl. 282(1) last sentence), and refusing abusive or purely formal proposals could be seen as acceptable regulation of art. 6(1)(b).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-10",
+  "a": {
+   "id": "E63-11",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 532. st. 1. (2023/130/1794), primjenom čl. 549.g st. 4.",
+   "bylaw_quote": "Ako je omjer zamjene dionica neprimjereno odmjeren, sud može na temelju zahtjeva odrediti da se doplate iznosi koji ne mogu prelaziti deseti dio",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 126.a st. 6.",
+   "law_quote": "mogu osporiti taj omjer i potraživati isplatu u gotovini",
+   "searched": "",
+   "explanation": "In cross-border mergers the court-ordered cash payment for an inadequate exchange ratio is capped at one tenth of the nominal amount of the shares issued (the same cap in čl. 547(1) for limited companies). The Directive gives a right to claim cash for an inadequate ratio with no ceiling, so a larger shortfall stays uncompensated.",
+   "defence": "The 10% cap mirrors the cap on cash payments in a merger, and čl. 532(5) lets the court allow additional shares, which art. 126a(7) permits. That substitution is only on the acquiring company's request.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E63-11",
+  "a": {
+   "id": "E63-12",
+   "bylaw": "1993/111/2133",
+   "title": "Zakon o trgovačkim društvima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 532. st. 2. (1993/111/2133), primjenom čl. 549.g st. 4.",
+   "bylaw_quote": "članka 362. točke 1 i 2.",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 126.a st. 6.",
+   "law_quote": "članovi trgovačkih društava koja se spajaju koji nisu imali ili nisu iskoristili pravo raspolaganja svojim dionicama",
+   "searched": "",
+   "explanation": "Only a shareholder who would have standing to challenge under čl. 362 points 1-2 may claim the cash payment: one who attended and had an objection minuted (or was wrongly excluded) and held shares before the agenda was published. The Directive gives the claim to any member who did not have or did not use the exit right, including those who were absent or voted without minuting an objection.",
+   "defence": "Member states may set the procedure under national law, and objection requirements are common. Art. 126a(1) allows documentation of opposition only for the exit right, not for the ratio claim.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

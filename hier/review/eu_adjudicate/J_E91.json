@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E91-00",
+  "a": {
+   "id": "E91-1",
+   "bylaw": "2018/94/1817",
+   "title": "Zakon o elektroničkom izdavanju računa u javnoj nabavi",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 st. 1 redak 1 (2018/94/1817); vezano uz čl. 14 st. 1 t. 3 i st. 3 t. 3",
+   "bylaw_quote": "oznake procesa i računa te vrijeme izdavanja računa (godina, mjesec i dan te sat i minuta)",
+   "eu_celex": "32014L0055",
+   "law_provision": "Direktiva 2014/55/EU čl. 6 točka (a), u vezi s čl. 7",
+   "law_quote": "Države članice osiguravaju da javni naručitelji i naručitelji primaju i obrađuju elektroničke račune koji su u skladu s europskom normom o elektroničkom izdavanju računa",
+   "searched": "nn_search '\"vrijeme izdavanja\" računa' --laws-only: the only other hits are fiscalisation of retail receipts (2025/89/1233 čl. 7, 2012/133/2822 čl. 9) and the VAT Act (2013/73/1451 čl. 70). VAT Act čl. 79 st. 1 t. 1, read as originally published, asks for the number and date of issue only (later amendments of that article not checked). Pravilnik 2019/32/676 čl. 4 and 6 take the semantic model from EN 16931 and do not mention the time of issue.",
+   "explanation": "Art. 6(a) lists 'process and invoice identifiers' as a core element; the Croatian law adds to the same item a mandatory time of issue down to the hour and minute. Art. 7 requires every invoice that complies with the European standard to be received and processed, and recital 34 says it should not be rejected for national requirements. Under the Croatian text an EN-compliant invoice from a supplier that carries only the issue date is not compliant with the Act, and čl. 14 punishes an authority that pays an invoice not compliant with the Act. EN 16931 itself has, as far as we know, only an issue date and no issue time, but the standard is not in the cache (not checked).",
+   "defence": "Art. 6 says 'between others' (između ostalog), so the list is not closed, and čl. 4, 6 st. 1 and 7 tie the duty to the European standard, so authorities can read čl. 5 as not overriding it; the fines in čl. 14 st. 1 t. 1 and 3 are aimed at invoices that do not follow the standard. In practice the national usage specification (not in the cache) may supply the time as an extension field, and suppliers using FINA's platform may get a timestamp automatically (Pravilnik 2019/32/676 čl. 18 st. 4).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E91-01",
+  "a": {
+   "id": "E91-2",
+   "bylaw": "2018/94/1817",
+   "title": "Zakon o elektroničkom izdavanju računa u javnoj nabavi",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 1 st. 1 (2018/94/1817)",
+   "bylaw_quote": "Ovaj se Zakon primjenjuje na elektroničke račune koji su izdani na temelju ugovora o javnoj nabavi ili okvirnih sporazuma sklopljenih sukladno posebnom zakonu kojim se uređuje javna nabava.",
+   "eu_celex": "32014L0055",
+   "law_provision": "Direktiva 2014/55/EU čl. 1 stavak 1 (i čl. 7)",
+   "law_quote": "Ova se Direktiva primjenjuje na elektroničke račune koji su izdani po izvršenju ugovora na koje se primjenjuju Direktiva 2009/81/EZ, Direktiva 2014/23/EU, Direktiva 2014/24/EU ili Direktiva 2014/25/EU.",
+   "searched": "nn_search 'elektroničk* račun*' --law 'Zakon o koncesijama' (no e-invoice provision); 'elektroničk* račun*' --laws-only (hits: this Act, Zakon o fiskalizaciji, VAT Act, General Tax Act and unrelated acts; none for concession contracts); 'koncesij* elektroničk* račun*' 2017- (first 15 hits, all unrelated); 'koncesij* \"javnoj nabavi\" primjenjuj*' --law 'Zakon o koncesijama' (only čl. 27 on mixed contracts, plus exclusion grounds). ZJN 2016 čl. 2 lists Directives 2014/24 and 2014/25, not 2014/23 as a directive on concession award; concessions are governed by Zakon o koncesijama 2017/69/1603.",
+   "explanation": "The Directive also covers contracts under the Concessions Directive 2014/23 (recital 15: concessions under which the concessionaire has to issue invoices for payments). The Croatian Act covers only public contracts and framework agreements concluded under the public procurement law, and concession contracts are concluded under a separate Concessions Act that has no e-invoice rule. A concessionaire therefore has no statutory right to have a compliant e-invoice received and processed by the grantor; this matters since the April 2019 / April 2020 transposition dates, and since 1 January 2026 still for cross-border invoices, because the e-invoice part of Zakon o fiskalizaciji (čl. 33 st. 3) covers domestic transactions only.",
+   "defence": "Concessions in which the grantor pays invoices are rare (the concessionaire is normally remunerated by users). Mixed public-procurement and concession contracts fall under procurement rules (ZJN čl. 10 st. 5; Zakon o koncesijama čl. 27 st. 4). Public authorities that are connected to FINA receive any e-invoice in practice (Pravilnik 2019/32/676 čl. 16), čl. 6 st. 1 is worded generally, and since 2026 domestic e-invoices must be received under Zakon o fiskalizaciji čl. 41.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
