@@ -29,8 +29,8 @@ import eu_text as T  # noqa: E402
 
 MAX_EU, MAX_LAWS, MAX_BYLAWS = 5, 3, 4
 OPENING = {"1", "2", "3", "1a", "1.a", "2a", "2.a"}
-AMENDING = re.compile(r"^[^,]{0,200}?\bo\s+(?:\w+\s+)?izmjen(?:i|ama)\b(?!.*\bte\s+o\b)|\bkoj(?:om|im|a)\s+se\s+(?:samo\s+)?(?:mijenja|izmjenjuj)\w*\s+(?:i\s+ispravlja\w*\s+)?"
-                      r"(?:Direktiv|Uredb|prilo)", re.I)
+# the title's subject, right after the date, is amending another act: "... od 31. ožujka 2004. o izmjeni Direktive ..."
+AMENDING = re.compile(r"(?:19|20)\d\d\.?\s+(?:o\s+(?:\w+\s+)?izmjen(?:i|ama)\b|koj(?:om|im|a)\s+se\s+(?:\w+\s+){0,3}?(?:mijenja|izmjenjuj|mijenjaju)\w*)", re.I)
 EU = json.loads((C.OUT / "eu_acts.json").read_text(encoding="utf-8"))
 NEED_TEXT = "--any-text" not in sys.argv
 
@@ -40,7 +40,7 @@ def usable(celex: str) -> list[str]:
     a = EU.get(celex)
     if not a or celex[5] not in "LFR":
         return []
-    if AMENDING.search((a.get("title") or "")[:400]) and not a["consolidated"]:
+    if AMENDING.search((a.get("title") or "")[:300]):
         return []
     if a["force"] == "0":
         reps = [r for r in a["repealed_by"] + a["implicitly_repealed_by"] if EU.get(r, {}).get("force") == "1" and r[5] in "LFR"]

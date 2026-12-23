@@ -12,7 +12,9 @@ Output: hier/out/eu_acts.json  {celex: {title, force, end, date, repealed_by, co
         cases, laws, bylaws, transposed_by}}
 Usage:  python -I -X utf8 hier/eu_fetch.py meta         (metadata for every cited act)
         python -I -X utf8 hier/eu_fetch.py text [--max-seconds N] [CELEX ...]
-        python -I -X utf8 hier/eu_fetch.py recitals     (directives read in a consolidated version, which has no
+        python -I -X utf8 hier/eu_fetch.py raw CELEX [...]   (any document by number, e.g. an EU court judgment
+                                                         6....CJ....; Croatian, else English)
+        python -I -X utf8 hier/eu_fetch.py recitals [CELEX ...]   (directives read in a consolidated version, which has no
                                                          recitals: fetch the text as published as well)
 """
 from __future__ import annotations
@@ -200,6 +202,8 @@ def recitals() -> None:
     todo = [c for c, a in acts.items() if c[5] in "LF" and (a["laws"] or a["bylaws"]) and a["consolidated"]
             and not path(c, "hrv").exists() and not path(c, "eng").exists()]
     todo.sort(key=lambda c: -len(acts[c]["transposed_by"]))
+    if sys.argv[2:]:
+        todo = [c for c in todo if c in sys.argv[2:]]
     n = Counter()
     try:
         for i, c in enumerate(todo, 1):
@@ -221,5 +225,19 @@ def recitals() -> None:
     print("done", len(todo), dict(n))
 
 
+def raw() -> None:
+    for c in sys.argv[2:]:
+        got = "cached" if path(c, "hrv").exists() or path(c, "eng").exists() else None
+        for lang in ("hrv", "eng"):
+            if got:
+                break
+            body = get(c, lang)
+            time.sleep(GAP)
+            if body and len(body) > 1500:
+                path(c, lang).write_bytes(gzip.compress(body, 6))
+                got = f"{lang} {len(body) // 1000} kB"
+        print(c, got or "no HTML", flush=True)
+
+
 if __name__ == "__main__":
-    {"meta": meta, "text": text, "recitals": recitals}[sys.argv[1] if len(sys.argv) > 1 else "meta"]()
+    {"meta": meta, "text": text, "recitals": recitals, "raw": raw}[sys.argv[1] if len(sys.argv) > 1 else "meta"]()

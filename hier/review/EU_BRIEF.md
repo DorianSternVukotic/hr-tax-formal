@@ -48,6 +48,26 @@ odjeljak »Priprema« u `hier/review/BRIEF.md` (`NN_OFFLINE=1`, `nn.html(eli)`, 
 Neprecizan prijevod, drukčiji redoslijed ili izostavljen programski članak nisu nedostatak. Ne prijavljujte ono što ne možete
 vezati uz dva točna citata (kod `eu_missing`: citat EU-a i upiti kojima ste tražili hrvatsku odredbu).
 
+## Pouke iz probnog kruga (arbitar je odbio 26 od 83 nalaza; ovo su bili uzroci)
+
+- **Rupu popunjava opći zakon (najčešći uzrok).** Prije `eu_missing` ili »nema sankcije / ništetnosti / pravne pomoći«
+  provjerite: Zakon o obveznim odnosima (ništetnost, odricanje od prava, odgovornost), Zakon o radu, ZUP, Zakon o upravnim
+  sporovima, Zakon o besplatnoj pravnoj pomoći, Kazneni zakon, Zakon o trgovačkim društvima (podružnice), Zakon o
+  suzbijanju diskriminacije, zakon o inspekciji. Pretražite i zakone iz 2025. i 2026.: jedan je nalaz pao jer je novi zakon
+  iz 2026. rupu već popunio.
+- **Isti zakon to rješava u drugom članku.** Popis u jednom članku nije iscrpan ako drugi članak daje isto pravo. Pročitajte
+  članke na koje se odredba poziva i one koji se pozivaju na nju, te cijeli stavak, a ne samo citiranu rečenicu.
+- **Krivo pročitana točka direktive.** Pročišćeni tekstovi imaju umetnute točke (ea), (la), (ma): prije upisivanja pročitajte
+  točku na koju članak EU-a doista upućuje.
+- **Razumno čitanje u skladu s direktivom.** »Može se odobriti«, »odgovarajući«, »zamjenski« i sl. redovito se mogu čitati u
+  skladu s direktivom. To je `pitanje`, a ne nalaz.
+- **Ovlast države članice u susjednom stavku** (privremena odstupanja, redoslijed prvenstva, izbor sankcije).
+- **Pretjerana tvrdnja.** Pravni zastupnik države oslabio je 6 od 16 potvrđenih nalaza jer su bili preširoki. Napišite točno
+  na koga se odredba odnosi (npr. samo djela do 5 godina zatvora, samo trajni rad), od kada vrijedi i što osobi ipak ostaje.
+  Ako zakon ispravno pravilo sadrži u jednom, a pogrešno u drugom stavku, to je unutarnje proturječje i najviše `medium`.
+- **Najbolji su nalazi** pogrešni brojevi članaka i točaka, dodani uvjeti (»dužan uzdržavati i«), izostavljene skupine
+  osoba, krivo prepisane iznimke te izmjene iz 2025. i 2026.: usporedite popise točku po točku s direktivom.
+
 ## Ozbiljnost i sigurnost
 
 - `high`: osobi uskraćuje pravo iz prava EU-a ili joj nameće dužnost, naknadu, sankciju ili uvjet koji pravo EU-a zabranjuje.
@@ -78,7 +98,8 @@ JSON popis na putanji iz zadatka. Barem jedan unos po hrvatskom aktu; ako nema n
  "eu_celex": "3....", "law_provision": "Direktiva/Uredba ... čl. A st. B", "law_quote": "<točno, najviše 300>",
  "searched": "<upiti i odbačeni pogodci, obvezno kod eu_missing>",
  "explanation": "<3-6 rečenica na engleskom>", "defence": "<najjači argument da nema sukoba, na engleskom>",
+ "needs": ["<CELEX teksta kojeg nema u predmemoriji, a presudan je; npr. 62006CJ0350>"],
  "confidence": "sigurno|argument|pitanje", "severity": "high|medium|low"}
 ```
 
-Završite brojem po ozbiljnosti i sigurnosti te s 3 najjača nalaza, svaki u jednom retku.
+Završno izvješće: najviše 8 redaka (broj po ozbiljnosti i sigurnosti, 3 najjača nalaza u po jednom retku, što nije provjereno).
