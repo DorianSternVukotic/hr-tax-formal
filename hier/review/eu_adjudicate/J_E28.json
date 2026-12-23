@@ -1,0 +1,202 @@
+[
+ {
+  "key": "E28-00",
+  "a": {
+   "id": "E28-1",
+   "bylaw": "2020/77/1465",
+   "title": "Uredba o razinama onečišćujućih tvari u zraku",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog 5. točka A (2020/77/1465)",
+   "bylaw_quote": "Sumporov dioksid (SO2) 500 µg/m3 Dušikov dioksid (NO2) 400 µg/m3",
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 Prilog I. odjeljak 4. točke A i B; čl. 15. st. 1.-4.",
+   "law_quote": "Sumporov dioksid (SO2) 1 sat 350 μg/m3 Dušikov dioksid (NO2) 1 sat 200 μg/m3 PM2,5 1 dan 50 μg/m3 PM10 1 dan 90 μg/m3",
+   "searched": "nn_search 'prag* upozorenja PM10' (only the statutory definition and the monitoring Pravilnik, no PM threshold value); 'indeks* kvalitete zraka'; no later amendment or correction of 2020/77/1465 in nn_index titles.",
+   "explanation": "Croatia's alert thresholds are 500 µg/m3 SO2 and 400 µg/m3 NO2; the Directive requires 350 and 200. The Uredba has no alert or information thresholds for PM10 or PM2.5 and no information thresholds for SO2 or NO2 (275 and 150). The emergency advice, restrictions and public warnings in čl. 10-11 and čl. 46 of the Act therefore start much later or never. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "The Uredba still faithfully reflects Directive 2008/50/EC, the authorities may inform the public anyway, and direct effect or consistent interpretation could bridge a short delay. None of these can change a numeric threshold in the text.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E28-01",
+  "a": {
+   "id": "E28-2",
+   "bylaw": "2019/127/2553",
+   "title": "Zakon o zaštiti zraka",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 55 st. 1 (2019/127/2553)",
+   "bylaw_quote": "postoji rizik da će razine onečišćujućih tvari prekoračiti prag upozorenja za sumporov dioksid i dušikov dioksid, predstavničko tijelo jedinice lokalne samouprave odnosno Grada Zagreba nadležno za tu zonu ili aglomeraciju dužno je donijeti kratkoročni akcijski plan",
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 20. st. 1.; Prilog I. odjeljak 4. točka A",
+   "law_quote": "Ako u određenoj zoni postoji rizik da će razine onečišćujućih tvari prekoračiti jedan ili više pragova upozorenja utvrđenih u odjeljku 4. Priloga I., države članice uspostavljaju kratkoročne akcijske planove",
+   "searched": "nn_search 'kratkoročn* akcijsk* plan*' (only the air acts and strategic-planning acts); 'prag* upozorenja PM10'; amendments 2022/57/808 and 2024/136/2247 do not change čl. 55.",
+   "explanation": "A short-term action plan is mandatory only for the SO2 and NO2 alert thresholds (ozone is handled in st. 4). The Directive now also has alert thresholds for PM10 (90 µg/m3, daily) and PM2.5 (50 µg/m3, daily) that require such plans; a PM-only limited plan is allowed, but not none. St. 2 makes plans for limit values merely optional and does not cover PM alert thresholds, which do not exist in Croatian law. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "Art. 20(1) third subparagraph gives latitude for PM where the potential to reduce risk is very limited, and čl. 55 st. 2 lets municipalities adopt plans for PM limit values. The latitude concerns the content of a plan, not whether one is adopted.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E28-02",
+  "a": {
+   "id": "E28-3",
+   "bylaw": "2020/77/1465",
+   "title": "Uredba o razinama onečišćujućih tvari u zraku",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog 1. točka C (2020/77/1465)",
+   "bylaw_quote": "Ciljne vrijednosti za PM2,5 te arsen, kadmij, nikal i benzo(a)piren u PM10 s obzirom na zaštitu zdravlja ljudi",
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 13. st. 1.; Prilog I. odjeljak 1. tablica 3.; čl. 19. st. 1.",
+   "law_quote": "Tablica 3. – Granične vrijednosti za zaštitu zdravlja ljudi koje treba postići do 11. prosinca 2026.",
+   "searched": "Read Uredba annexes 1-8 from the NN page; čl. 54 st. 1 of the Act (plans only for limit values); no later amendment of 2020/77/1465 found.",
+   "explanation": "Arsenic, cadmium, nickel and benzo(a)pyrene (6, 5, 20 and 1 ng/m3) are only target values in Croatia, while the Directive makes them binding limit values to be attained by 11 December 2026. Because čl. 54 st. 1 of the Act requires an action plan only when a limit value is exceeded, an exceedance of, for example, benzo(a)pyrene triggers no mandatory air quality plan. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "The numbers are identical and the date of attainment has only just passed; measures may still be taken under čl. 45. Target values carry only a no-disproportionate-cost duty, which the Directive no longer allows for these pollutants.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E28-03",
+  "a": {
+   "id": "E28-4",
+   "bylaw": "2020/77/1465",
+   "title": "Uredba o razinama onečišćujućih tvari u zraku",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2020/77/1465)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 13. st. 1. i 3.; Prilog I. odjeljak 1. tablica 1. i odjeljak 5.",
+   "law_quote": "Tablica 1. – Granične vrijednosti za zaštitu zdravlja ljudi koje treba postići do 1. siječnja 2030.",
+   "searched": "nn_search '2024/2881' (no hits), 'zrak* kvalitet*'; nn_index titles 2020-2026 for air acts; Uredba annexes 1 and 8 read from the NN page (limit values and PM2.5 exposure target only up to 2020).",
+   "explanation": "Croatian law contains none of the limit values to be met by 1 January 2030 (e.g. PM2.5 10 µg/m3, PM10 20 µg/m3, NO2 20 µg/m3 annual) and none of the new average exposure reduction obligations for PM2.5 and NO2. Annex I had to be transposed by 11 December 2026. The values need not be met before 2030, but they drive the roadmap duty that already applies to exceedances from 2026. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "Attainment is only due in 2030 and a late transposition of a few days has no practical effect yet; the Government can amend the Uredba in time. The duty to transpose has nevertheless expired.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E28-04",
+  "a": {
+   "id": "E28-5",
+   "bylaw": "2019/127/2553",
+   "title": "Zakon o zaštiti zraka",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2019/127/2553)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 19. st. 4.",
+   "law_quote": "Ako su od 1. siječnja 2026. do 31. prosinca 2029. u zoni ili prostornoj jedinici razine onečišćujućih tvari zabilježene iznad bilo koje granične vrijednosti ili ciljne vrijednosti koju treba postići do 1. siječnja 2030.",
+   "searched": "nn_search 'plan* djelovanja za kvalitetu zraka', '2024/2881'; čl. 54 and 54.a of the Act; Pravilnik on action plans (2023/26/427) by title only.",
+   "explanation": "No Croatian provision requires an air quality roadmap when levels between 2026 and 2029 exceed the 2030 values. Čl. 54 is triggered only by the current limit values, so zones between the old and new values get no plan. For an exceedance in 2026 the roadmap must be adopted within two years of that calendar year. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "The first roadmaps are not due until the end of 2028 and Art. 19(4) second subparagraph allows none where the baseline shows attainment. The obligation itself still has to be in national law.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E28-05",
+  "a": {
+   "id": "E28-6",
+   "bylaw": "2019/127/2553",
+   "title": "Zakon o zaštiti zraka",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 54 st. 1 (2019/127/2553)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 19. st. 1. i 5.",
+   "law_quote": "održavanje razdoblja prekoračenja što kraćim, a u svakom slučaju ne dulje od četiri godine od kraja kalendarske godine u kojoj je zabilježeno prvo prekoračenje",
+   "searched": "Read čl. 45, 54, 54.a (2022/57/808) of the Act; nn_search 'plan* djelovanja za kvalitetu zraka'.",
+   "explanation": "Čl. 54 st. 1 only asks for limit values to be reached in the shortest possible time; it sets no four-year maximum for the exceedance period and no duty to update a plan by a fixed date when exceedances continue in the third year. Čl. 54.a st. 6 requires amendment when plan targets are missed but gives no time limit. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "'As short as possible' can be read consistently with the Directive, and čl. 54.a st. 6 already forces revision. A fixed outer limit cannot be supplied by interpretation against private polluters.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E28-06",
+  "a": {
+   "id": "E28-7",
+   "bylaw": "2020/77/1465",
+   "title": "Uredba o razinama onečišćujućih tvari u zraku",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog 2. točka A (2020/77/1465)",
+   "bylaw_quote": "PM2,5 (6) gornji kalendarska godina 1 godina 17 µg/m3 (70% GV)",
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 7. st. 1. i čl. 8. st. 2.; Prilog II.",
+   "law_quote": "PM2,5 5 μg/m3 PM10 15 μg/m3 Dušikov dioksid (NO2) 10 μg/m3",
+   "searched": "Uredba Prilog 2 read from the NN page; čl. 24-28 of the Act use upper and lower assessment thresholds.",
+   "explanation": "Croatia still classifies zones by the old upper and lower assessment thresholds (PM2.5 17 and 12 µg/m3). The Directive has a single and much lower threshold (PM2.5 5, PM10 15, NO2 10 µg/m3), above which fixed measurements are mandatory. Zones between these values may lawfully under national law rely on modelling or indicative measurement, which the Directive no longer allows. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "Zones are reclassified only every five years and existing stations may already exceed the Directive's minimum. That is a factual matter and does not change the legal criterion.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E28-07",
+  "a": {
+   "id": "E28-8",
+   "bylaw": "2019/127/2553",
+   "title": "Zakon o zaštiti zraka",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2019/127/2553)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 28. st. 1.-3.",
+   "law_quote": "Ta razdoblja ne počinju teći prije nego što je kršenje prestalo i prije nego što je osoba koja traži naknadu znala ili se razumno moglo očekivati da će znati da je pretrpjela štetu",
+   "searched": "nn_search 'naknad* štet* zbog onečišćenj* zraka', 'štet* zdravlj* kvalitet* zrak*' (nothing specific); ZOO (2005/35/707) čl. 230 and 1045 read in our consolidated text; amendments 2018/29/586, 2021/126/2134, 2023/155/2365, 2026/69/833 contain no instruction naming čl. 230.",
+   "explanation": "There is no air-quality compensation rule, so the general law of obligations applies. It gives a fault-based claim (ZOO čl. 1045), but ZOO čl. 230 st. 2 bars every claim five years after the damage occurred, even while the infringement continues or before the injured person knows of it. Art. 28(3) forbids a limitation period to start before both. This matters for long-latency health damage from non-compliance with air quality plan duties. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "The general tort rules satisfy Art. 28(1), continuing harm may be treated as arising anew each day, and courts can read čl. 230 in conformity with the Directive. Art. 28 applies only to breaches of the transposed plan duties.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E28-10",
+  "a": {
+   "id": "E28-11",
+   "bylaw": "2020/77/1465",
+   "title": "Uredba o razinama onečišćujućih tvari u zraku",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog 1. točka A (2020/77/1465)",
+   "bylaw_quote": "maksimalna dnevna osmosatna srednja vrijednost 10 µg/m3",
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 Prilog I. odjeljak 1. tablica 2.",
+   "law_quote": "Najviša dnevna osmosatna srednja vrijednost (2) 10 mg/m3",
+   "searched": "Uredba annexes read from the NN page; nn_index titles show no correction (ispravak) or amendment of 2020/77/1465.",
+   "explanation": "The carbon monoxide limit value is printed as 10 µg/m3 instead of 10 mg/m3, 1000 times stricter. It contradicts the Uredba's own assessment thresholds of 7 and 5 mg/m3 (Prilog 2). Read literally, almost any zone exceeds it, which would trigger action plans and polluter duties under čl. 54 of the Act.",
+   "defence": "Member States may set stricter standards (Art. 13(7)), and the unit is an obvious printing error that authorities read as mg/m3. There is no sign of an intention to set a stricter value and no correction was published.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E28-11",
+  "a": {
+   "id": "E28-12",
+   "bylaw": "2020/72/1410",
+   "title": "Pravilnik o praćenju kvalitete zraka",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2020/72/1410)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L2881",
+   "law_provision": "Direktiva (EU) 2024/2881 čl. 10. st. 1. i 5.",
+   "law_quote": "Svaka država članica uspostavlja najmanje jednu superlokaciju za praćenje na 10 milijuna stanovnika na gradskoj pozadinskoj lokaciji",
+   "searched": "nn_search 'superlokacij*' (no hits, all acts); grep 'superlok' in the Act and the Pravilnik.",
+   "explanation": "Neither the Pravilnik nor any other act provides for monitoring supersites. Croatia needs at least one urban background and one rural background supersite measuring the Annex VII pollutants. Annex III and V minimum sampling and data quality requirements of the new Directive were not compared point by point. The transposition deadline (Art. 30(1)) expired on 11 December 2026 and no measure citing 2024/2881 is in the NN cache up to NN 146/2026.",
+   "defence": "Some rural and urban background measurements (Uredba Prilog 4) already cover part of the programme and a supersite can be set up administratively.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

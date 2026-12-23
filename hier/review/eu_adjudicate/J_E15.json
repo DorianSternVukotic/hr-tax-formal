@@ -1,0 +1,164 @@
+[
+ {
+  "key": "E15-00",
+  "a": {
+   "id": "E15-1",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 63 st. 1 (2026/86/1072)",
+   "bylaw_quote": "Kada se protiv tražene osobe vodi istraživanje ili kazneni postupak u Republici Hrvatskoj zbog drugog kaznenog djela ili se tražena osoba nalazi na izdržavanju kazne zatvora, postupak izvršenja europskog uhidbenog naloga prekida se rješenjem.",
+   "eu_celex": "32002F0584",
+   "law_provision": "Okvirna odluka 2002/584/PUP čl. 24 st. 1",
+   "law_quote": "Pravosudno tijelo izvršenja može, nakon donošenja odluke o izvršenju europskog uhidbenog naloga, odgoditi predaju tražene osobe",
+   "searched": "",
+   "explanation": "The Framework Decision allows only the surrender to be postponed, and only after the decision on execution has been taken (or a temporary surrender instead). Art 63(1) suspends the whole execution procedure, mandatorily, before any decision, whenever the person is merely under inquiry or prosecution in Croatia for another offence or is serving a sentence, until that case ends and the sentence is served. The art 17 time limits (10/60 days, plus 30) cannot then be met and the issuing state gets no decision. Art 63(2) leaves it only the option of asking for temporary surrender.",
+   "defence": "Art 63(2)-(4) lets the issuing state obtain temporary surrender, which art 24(2) offers as the alternative to postponement; a court could try to decide first and suspend only afterwards, but the wording ('postupak izvršenja ... prekida se') does not allow that reading easily.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E15-01",
+  "a": {
+   "id": "E15-2",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 65 st. 6 (2026/86/1072)",
+   "bylaw_quote": "Kada se tražena osoba po isteku rokova iz ovoga članka još uvijek nalazi u istražnom zatvoru, a novo vrijeme predaje nije dogovoreno s nadležnim tijelima države izdavanja, sud će ukinuti mjeru istražnog zatvora radi predaje i pustiti traženu osobu na slobodu.",
+   "eu_celex": "32002F0584",
+   "law_provision": "Okvirna odluka 2002/584/PUP čl. 23 st. 3-5",
+   "law_quote": "Po isteku rokova iz stavaka 2. i 4., osoba se pušta na slobodu ako se još nalazi u pritvoru.",
+   "searched": "",
+   "explanation": "Under art 23(3)-(4), after force majeure or a humanitarian postponement the surrender itself must take place within ten days of the newly agreed date, and on expiry the person must be released. Croatian art 65(2)-(3) only requires a new date to be agreed within ten days, sets no limit for the surrender after it, and art 65(5) lets detention be extended 'to the agreed date of surrender'. Art 65(6) orders release only if no new time has been agreed. A person for whom a distant date has been agreed, or whose agreed date is missed, can stay detained beyond the period the Framework Decision allows.",
+   "defence": "Art 65(1)-(4) read with a directive-conforming gloss: 'rokovi iz ovoga članka' and general ZKP rules on the length of investigative detention and proportionality would force release; the court 'may' and need not extend. None of these states the ten-day limit on surrender.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E15-02",
+  "a": {
+   "id": "E15-3",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 47 st. 2 t. 2 (2026/86/1072)",
+   "bylaw_quote": "je traženu osobu na raspravi zastupao opunomoćeni branitelj ili branitelj kojeg je postavio sud po službenoj dužnosti",
+   "eu_celex": "32002F0584",
+   "law_provision": "Okvirna odluka 2002/584/PUP čl. 4.a st. 1 t. (b)",
+   "law_quote": "bila upoznata s predviđenim suđenjem i ovlastila je pravnog zastupnika, kojeg je imenovala dotična osoba ili država, da je brani tijekom suđenja te ju je taj zastupnik uistinu branio tijekom suđenja",
+   "searched": "",
+   "explanation": "The harmonised exception requires three things: the person knew of the scheduled trial, gave a mandate to the lawyer (also a state-appointed one), and was actually defended. Croatian art 47(2)(2) keeps only representation at the hearing by a retained or court-appointed lawyer. An executing court is therefore barred from refusing where a person convicted in absentia never knew of the trial and was represented by an ex officio lawyer he had never mandated. The same omission is in art 122 point 6(b) (confiscation, only Ireland and Denmark) and art 137(1) point 10(b) (fines), recorded separately.",
+   "defence": "Art 4a is an optional ground for refusal, so a Member State may transpose it narrowly or not at all, and a wider exception merely means fewer refusals; the court may still refuse on fundamental-rights grounds (art 6(2) of the Act, art 1(3) FD).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E15-03",
+  "a": {
+   "id": "E15-4",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 137 st. 1 t. 10 toč. b) (2026/86/1072)",
+   "bylaw_quote": "osobu na raspravi zastupao opunomoćeni branitelj ili branitelj kojeg je postavio sud po službenoj dužnosti",
+   "eu_celex": "32005F0214",
+   "law_provision": "Okvirna odluka 2005/214/PUP čl. 7 st. 2 t. (i) alineja ii.",
+   "law_quote": "bila upoznata s predviđenim suđenjem i ovlastila je pravnog zastupnika, kojeg je imenovala dotična osoba ili država, da je brani tijekom suđenja te ju je taj zastupnik uistinu branio tijekom suđenja",
+   "searched": "",
+   "explanation": "Same omission as in art 47(2)(2): neither knowledge of the trial nor a mandate is required, so a fine imposed in absentia on a person represented by an unknown court-appointed lawyer must be recognised. The identical wording recurs in art 122 point 6(b) for confiscation orders (art 8(2)(e)(ii) of 2006/783; applies only to Ireland and Denmark).",
+   "defence": "The refusal ground is optional for the executing state and may be narrowed; art 137(1) is itself discretionary.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E15-04",
+  "a": {
+   "id": "E15-5",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 72 st. 2 (2026/86/1072)",
+   "bylaw_quote": "O zahtjevu iz stavka 1. ovoga članka bez prethodnog ispitivanja osobe odlučuje izvanraspravno vijeće nadležnog suda",
+   "eu_celex": "32002F0584",
+   "law_provision": "Okvirna odluka 2002/584/PUP čl. 1 st. 3 (u vezi s čl. 27 st. 4)",
+   "law_quote": "Ova Okvirna odluka ne mijenja obvezu poštovanja temeljnih prava i temeljnih pravnih načela sadržanih u članku 6. Ugovora o Europskoj uniji.",
+   "searched": "",
+   "explanation": "A consent decision under art 27(4) or 28(3) exposes the surrendered person to prosecution, deprivation of liberty, onward surrender or extradition. Art 72(2) expressly excludes hearing the person before it is taken. That is hard to reconcile with the right to be heard guaranteed through art 1(3). I recall that the CJEU (C-428/21 PPU and C-429/21 PPU, HM and TZ) held the person must be able to be heard; not checked.",
+   "defence": "Arts 27-28 prescribe no hearing by the executing authority, and the person can be heard by the issuing state's court, whose record accompanies the request.",
+   "needs": [
+    "62021CJ0428"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E15-05",
+  "a": {
+   "id": "E15-6",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 145 st. 2 t. 1 (2026/86/1072)",
+   "bylaw_quote": "ako se odluka nije mogla u cijelosti izvršiti u državi članici iz stavka 1. ovoga članka",
+   "eu_celex": "32005F0214",
+   "law_provision": "Okvirna odluka 2005/214/PUP čl. 15 st. 2 t. (a)",
+   "law_quote": "nakon što ju je država izvršiteljica obavijestila o potpunom ili djelomičnom neizvršenju ili nepriznanju ili neizvršenju odluke u slučaju iz članka 7. uz iznimku članka 7. stavka 2. točke (a)",
+   "searched": "",
+   "explanation": "After Croatia has transmitted a fine, the right to enforce it does not revert where the executing state refused under art 7(2)(a) (a decision for the same acts already delivered or enforced, i.e. ne bis in idem). Art 145(2)(1) lets the Croatian court or authority resume enforcement whenever the decision 'could not be enforced in full', without that exception, so the person can be made to pay again.",
+   "defence": "Art 137(1)(2), ZKP and Prekršajni zakon ne bis in idem rules and art 50 of the Charter would bar double enforcement; 'could not be enforced' may be read as factual impossibility, not refusal.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E15-06",
+  "a": {
+   "id": "E15-7",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 st. 1 t. 16 toč. b) (2026/86/1072)",
+   "bylaw_quote": "naknade štete određene oštećeniku u kaznenom postupku odlukom o novčanoj kazni iz točke 15. ovoga stavka",
+   "eu_celex": "32005F0214",
+   "law_provision": "Okvirna odluka 2005/214/PUP čl. 1 t. (b) podt. ii.",
+   "law_quote": "naknade štete utvrđene u istoj odluci u korist oštećenika, kada on u okviru postupka ne može postaviti građanskopravni zahtjev i sud postupa u izvršavanju svoje kaznene nadležnosti",
+   "searched": "",
+   "explanation": "The Framework Decision treats compensation to a victim as a 'financial penalty' only where the victim could not bring a civil claim in those proceedings, and excludes civil-law damages orders enforceable under Regulation 44/2001. Art 4(1)(16)(b) drops both conditions, so adhesion-procedure damages (where the victim is a civil claimant) can be issued and enforced as a criminal fine, with the fines regime's alternative sanctions, including imprisonment (art 140), and proceeds going to the state (art 143). Art 135 point 3 excludes only claims 'executed' under Regulation 1215/2012, not merely enforceable ones.",
+   "defence": "Art 135 point 3 can be read as 'enforceable under' Regulation 1215/2012, which would remove civil damages; art 135 then cures the definition.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E15-10",
+  "a": {
+   "id": "E15-11",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 4 st. 1 t. 11 (glava III., čl. 113-118) (2026/86/1072)",
+   "bylaw_quote": null,
+   "eu_celex": "32003F0577",
+   "law_provision": "Okvirna odluka 2003/577/PUP čl. 3 st. 1 t. (a)",
+   "law_quote": "Ova Okvirna odluka primjenjuje se na odluke o zamrzavanju koje su donesene radi:",
+   "searched": "nn_search 'zamrzavan* dokaz*' and 'osiguranj* dokaz* Irsk* Dansk*' with and without --laws-only: only this Act (arts 2, 9, 11), Zakon o mjerama ograničavanja (sanctions), payment-system and unrelated by-laws, and the repealed Act's amendment 2017/102/2343; none recognises an Irish or Danish evidence-freezing order. Read arts 74, 110-118 of this Act.",
+   "explanation": "For Ireland and Denmark, FD 2003/577 covers freezing to secure evidence as well as freezing for confiscation. The defined order (art 4(1)(11), 'nalog za osiguranje oduzimanja imovine') and arts 113-114 cover only proceeds and instrumentalities for confiscation. The European investigation order chapter cannot fill the gap, since Ireland and Denmark are outside it (art 74(2)(2)). Art 116 mentions 'imovine ili dokaza' as if evidence orders were covered, but no provision provides for their recognition or issue.",
+   "defence": "Art 116 and art 9 show the intention to cover evidence, so arts 113-114 can be read widely; otherwise mutual legal assistance (ZMPP) still lets the evidence be seized.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

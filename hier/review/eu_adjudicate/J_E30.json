@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E30-00",
+  "a": {
+   "id": "E30-1",
+   "bylaw": "2020/133/2520",
+   "title": "Carrier's return obligation is not extended to transit refusals (cross-reference to stavak 1 instead of stavak 2)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 52 st. 5 (2020/133/2520, renumbered from st. 3 by 2025/40/545 čl. 7)",
+   "bylaw_quote": "Odredba stavka 1. ovoga članka odnosi se i na prijevoznika koji je dovezao državljanina treće zemlje u tranzitu:",
+   "eu_celex": "32001L0051",
+   "law_provision": "Direktiva 2001/51/EZ čl. 2",
+   "law_quote": "kako bi osigurale da se obveza prijevoznika da vrate državljane trećih država, utvrđena odredbama članka 26. stavka 1. točke (a) Schengenske konvencije, primjenjuje i u slučajevima u kojima se ulazak državljaninu treće države u tranzitu odbija",
+   "searched": "nn_search (laws and all acts): 'prijevoznik* tranzit* državljan*'; hits are čl. 52, 223 and 249 of this Act and Zakon o nadzoru državne granice čl. 23 (passenger data only). Pravilnik 2021/136/2244 čl. 14 issues the return order only for čl. 52 st. 2-4.",
+   "explanation": "The Directive requires the carrier's duty to take the person back to apply also in the two transit situations. Paragraph 5 lists exactly those situations but extends paragraph 1, which only says when a carrier may bring a person in, not paragraph 2, which imposes the return duty. The 2011 Act (2011/130/2600 čl. 41 st. 3) correctly referred to stavak 2; the reference changed to stavak 1 in the 2020 Act. The fines in čl. 249 st. 2-3 and st. 6-7 cover only čl. 52 st. 2-4, so for transit cases there is no express return duty and no fine for failing to return.",
+   "defence": "Paragraph 2 speaks generally of a person 'refused entry' and could be read to cover some transit passengers returned to Croatia; čl. 223 st. 1 t. 3 refers to čl. 52 as a whole for costs; the legislative intent is obvious. A penalised duty, however, cannot easily be built on a reading against the wording.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E30-01",
+  "a": {
+   "id": "E30-2",
+   "bylaw": "2020/133/2520",
+   "title": "No bar on enforcing removal against a trafficking victim during the reflection period",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 191 st. 3 (2020/133/2520) bars only the adoption of an expulsion decision",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0081",
+   "law_provision": "Direktiva 2004/81/EZ čl. 6 st. 2",
+   "law_quote": "prema državljanima trećih zemalja na koje se to odnosi postupa se u skladu s odredbama članka 7. i protiv njih nije moguće izvršenje nikakvih naloga o protjerivanju.",
+   "searched": "nn_search (laws and all): 'razdobl* razmišljanj* žrtv*', 'rok* za razmišljanje', 'žrtv* trgovan* ljudima udalj*', 'žrtv* trgovan* protjeriv*', 'žrtv* trgovan* povrat* rješenj*'; only čl. 182 and 191 of this Act are relevant. Read čl. 81, 182-187, 191, 203, 224 and grepped Pravilnik 2021/136/2244 and 2026/116/1388.",
+   "explanation": "An identified victim has 60 days (minors 90) to decide whether to join the assistance programme (čl. 81). During that time čl. 191 st. 3 only prevents a new expulsion decision (rješenje o protjerivanju). It does not stop a return decision under čl. 184, or the forced removal under čl. 203 st. 2 of a victim who is staying illegally, including enforcement of an order issued before identification. Mandatory postponement in čl. 224 st. 1 covers only non-refoulement and court suspension.",
+   "defence": "čl. 224 st. 2 allows postponement for 'other reasons' and čl. 182 requires the vulnerability of trafficking victims to be taken into account, so authorities can and in conformity with the Directive must postpone removal for the reflection period. That is a discretion, not the prohibition the Directive requires.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E30-02",
+  "a": {
+   "id": "E30-3",
+   "bylaw": "2020/133/2520",
+   "title": "No six-month minimum validity for the residence permit of a trafficking victim",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 61 st. 1 (2025/40/545 čl. 12) sets only a maximum of one year for humanitarian permits",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0081",
+   "law_provision": "Direktiva 2004/81/EZ čl. 8 st. 3",
+   "law_quote": "odobrenje boravka vrijedi najmanje šest mjeseci. Produžuje se ako su i dalje ispunjeni uvjeti iz stavka 2. ovog članka.",
+   "searched": "nn_search: 'humanitarn* boravak* najmanje šest mjeseci žrtv*', 'žrtv* trgovan* dozvol* boravk* šest mjeseci' (no hits). Read Zakon čl. 57, 59, 61, 62, 79-86 and grepped Pravilnik 2022/20/215 (čl. 17) and 2026/43/511 for a minimum duration; none found.",
+   "explanation": "A victim's permit is a temporary stay on humanitarian grounds (čl. 79 st. 1 t. 1). The only rule on its duration is 'up to one year' (čl. 61 st. 1), and neither the Act nor the Pravilnik o boravku sets a floor. A permit valid for less than six months would be lawful under Croatian law, although the Directive requires at least six months, subject to withdrawal.",
+   "defence": "The authority has discretion up to one year and can, in conformity with the Directive, always issue at least six months; administrative practice may do so (not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E30-03",
+  "a": {
+   "id": "E30-4",
+   "bylaw": "2020/133/2520",
+   "title": "Mandatory approval of transit assistance attached to the wrong grounds (stavak 5 instead of the time-limit ground in stavak 8)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 209 st. 6 (2020/133/2520)",
+   "bylaw_quote": "(6) U posebno žurnim i opravdanim slučajevima iz stavka 5. točaka 1. i 2. ovoga članka zahtjev će se odobriti.",
+   "eu_celex": "32003L0110",
+   "law_provision": "Direktiva 2003/110/EZ čl. 4 st. 1 (i čl. 3 st. 3 toč. (a) i (b))",
+   "law_quote": "Ovaj se vremenski rok može skratiti u posebno žurnim i opravdanim slučajevima.",
+   "searched": "Compared with 2011/130/2600 čl. 120-121; čl. 209 and 210 are not changed by 2022/151/2347, 2025/40/545 or 2026/55/692.",
+   "explanation": "In the 2011 Act the urgent-case exception (čl. 121 st. 2) pointed to the discretionary grounds 'direct flight possible' and 'request filed less than two days before transit'. In the 2020 Act it points to stavak 5 points 1 and 2: the person is charged with a crime or wanted for imprisonment in Croatia, or onward transit or admission is impossible. As written, such requests must be granted when urgent, although stavak 5 says in the same article that they will be refused. The urgency derogation from the two-day deadline, which the Directive provides, is lost for stavak 8 point 2.",
+   "defence": "Refusal under čl. 3 st. 3 of the Directive is optional, so granting transit in those cases does not by itself breach the Directive; the defect is mainly an internal contradiction in the Act. čl. 210 st. 2 keeps the late filing of urgent requests for Croatia's own requests.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

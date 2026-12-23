@@ -1,0 +1,242 @@
+[
+ {
+  "key": "E21-00",
+  "a": {
+   "id": "E21-1",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 213 st. 6 (2021/111/1941)",
+   "bylaw_quote": "Odredbe ovoga članka ne primjenjuju se na autorska djela i predmete srodnih prava koji su učinjeni dostupnim javnosti prema dogovorenim uvjetima na način da im pripadnici javnosti mogu pristupiti s mjesta i u vrijeme koje sami odaberu.",
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 7 st. 2",
+   "law_quote": "Članak 6. stavak 4. prvi, treći i peti podstavak Direktive 2001/29/EZ primjenjuju se na članke od 3. do 6. ove Direktive.",
+   "searched": "Read čl. 181, 187-199 and 213 for any special rule lifting st. 6; none found.",
+   "explanation": "Art. 7(2) applies only the first, third and fifth subparagraphs of Art. 6(4) of Directive 2001/29 to the exceptions in Arts. 3-6; the fourth (no remedy for on-demand works offered on agreed terms) is deliberately left out. Art. 213(6) applies that fourth-subparagraph carve-out to every exception in this part of the Act, including text and data mining (Arts. 187-188), preservation (Art. 191) and digital teaching (Art. 199). A research organisation, heritage institution or school whose lawful use of licensed online content is blocked by technical measures therefore loses the duty of rightholders to enable the use, the court action (st. 3) and mediation (st. 4). The text of Art. 6(4) was read from the cached Directive 2001/29.",
+   "defence": "Art. 213(6) correctly copies the fourth subparagraph for the InfoSoc-based exceptions and could be read, in conformity with the directive, as not reaching Arts. 187-188, 191 and 199; its wording, however, admits no such limit.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E21-01",
+  "a": {
+   "id": "E21-2",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 213 st. 6 (2021/111/1941)",
+   "bylaw_quote": "Odredbe ovoga članka ne primjenjuju se na autorska djela i predmete srodnih prava koji su učinjeni dostupnim javnosti prema dogovorenim uvjetima na način da im pripadnici javnosti mogu pristupiti s mjesta i u vrijeme koje sami odaberu.",
+   "eu_celex": "32017L1564",
+   "law_provision": "Direktiva (EU) 2017/1564 čl. 3 st. 4",
+   "law_quote": "Članak 6. stavak 4. prvi, treći i peti podstavak Direktive 2001/29/EZ primjenjuju se na iznimku predviđenu u stavku 1. ovog članka.",
+   "searched": "Read čl. 195, 196, 213; no special rule for čl. 195.",
+   "explanation": "The same carve-out reaches the print-disability exception (Arts. 195-196), although Art. 3(4) applies only the first, third and fifth subparagraphs of Art. 6(4) InfoSoc. A blind or print-disabled beneficiary or an authorised entity with lawful access to an on-demand e-book or audiobook protected by technical measures has no right under Art. 213 to have the accessible copy made possible. Art. 195(6) bars contractual exclusion of the exception but does not restore the remedy against technical measures.",
+   "defence": "Art. 195(6) (the exception cannot be excluded or limited by contract) could be argued to override 'agreed terms', so that Art. 213(6) does not bite; but st. 6 turns on how the work is made available, not on whether a contract term excludes the exception.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E21-02",
+  "a": {
+   "id": "E21-3",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 167 st. 1 (2021/111/1941)",
+   "bylaw_quote": "Profesionalni novinari i fotoreporteri čija su autorska djela uvrštena u informativne publikacije imaju pravo na odgovarajući udio u primjerenoj naknadi koju ostvare nakladnici tih informativnih publikacija",
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 15 st. 5",
+   "law_quote": "Države članice predviđaju da autori djela uključenih u informativne publikacije dobivaju odgovarajući udio prihoda koji izdavači informativnih publikacija primaju za korištenje njihovih informativnih publikacija od strane pružatelja usluga informacijskog društva.",
+   "searched": "Read čl. 163-172, 217, 222, 239; grep 'informativnih publikacija', 'novinar'; no share for other authors.",
+   "explanation": "The directive gives the share to the authors of works included in press publications. Croatia gives it only to professional journalists and photo-reporters. Freelance non-journalists, scientists or experts writing columns, illustrators, cartoonists, translators, poets and other contributors get nothing from platform revenue. Art. 169(4) additionally gives the publisher all collectively collected remuneration for unsolicited contributions by non-professionals.",
+   "defence": "A publication consists mainly of journalistic works, and non-journalist authors can bargain for payment when licensing; but Art. 15(5) does not allow the group of authors to be narrowed.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E21-03",
+  "a": {
+   "id": "E21-4",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 166 st. 3 t. 3 (2021/111/1941)",
+   "bylaw_quote": "korištenje pojedinačnih riječi ili vrlo kratkih isječaka, koji nemaju više od nekoliko riječi i koji ne sadrže fotografije ili videosadržaje, iz informativnih publikacija",
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 15 st. 1",
+   "law_quote": "Prava predviđena u prvom podstavku ne primjenjuju se na korištenje pojedinačnih riječi ili vrlo kratkih isječaka iz informativne publikacije.",
+   "searched": "",
+   "explanation": "Croatia adds two conditions to the exclusion: an extract may have no more than a few words and may contain no photographs or video. A very short video or audiovisual extract, or a very short extract longer than a few words, falls under the publisher's exclusive right although the directive excludes very short extracts without these limits. The added conditions widen the right against information society service providers.",
+   "defence": "'Very short' is an open notion that states may concretise, and the recitals require that the exclusion not undermine the right; photographs and videos are protected subject matter in their own right.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E21-04",
+  "a": {
+   "id": "E21-5",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 52 st. 5 (2021/111/1941)",
+   "bylaw_quote": "Na autorska djela koja su stvorili korisnici usluga dijeljenja sadržaja putem interneta, pri učitavanju i činjenju dostupnim javnosti tih djela, primjenjuju se sadržajna ograničenja iz članaka 202. i 206. ovoga Zakona.",
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 17 st. 7",
+   "law_quote": "Države članice osiguravaju da se korisnici u svakoj državi članici mogu osloniti na svaku od sljedećih postojećih iznimaka ili ograničenja pri učitavanju i stavljanju na raspolaganje sadržaja koje su proizveli korisnici usluga dijeljenja sadržaja putem interneta",
+   "searched": "Read čl. 139, 145, 155, 162, 172, 179, 181, 202, 206; grep 'ograničenj', 'pastiš'; nn_search 'pastiš*' (only čl. 206).",
+   "explanation": "The parody, caricature and pastiche exception in Art. 206 covers only adaptation of an 'autorsko djelo'. The related-rights chapters (Arts. 139, 145, 155, 162) do not extend Art. 206 to performances, phonograms, videograms or broadcast signals, and Art. 181(1) allows only limitations expressly laid down. A user uploading a parody or pastiche that uses a commercial recording or performance has no exception against the related-rights holders, who can require blocking. Art. 17 covers works and other protected subject matter.",
+   "defence": "Art. 181(1)-(2) speaks of works and related subject matter, and Art. 206 could be extended to related rights by interpretation in conformity with Art. 17(7); quotation (Art. 202) does mention related subject matter.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E21-05",
+  "a": {
+   "id": "E21-6",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 199 st. 3 (2021/111/1941)",
+   "bylaw_quote": "Korištenje sadržajnog ograničenja iz članka 198. stavka 2. te stavka 1. ovoga članka ne smije zamijeniti kupnju materijala ponajprije namijenjenih tržištima obrazovanja.",
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 5 st. 2",
+   "law_quote": "toliko dugo dok su na tržištu lako dostupne prikladne licencije kojima se odobravaju radnje iz stavka 1. ovog članka i kojima su obuhvaćene potrebe i posebnosti obrazovnih ustanova.",
+   "searched": "",
+   "explanation": "The digital-teaching exception is mandatory. A state may disapply it to material primarily intended for the educational market only for as long as suitable licences are easily available, and must make those licences visible. Art. 199(3) limits the exception for such material permanently, whether or not any licence is offered.",
+   "defence": "The rule only forbids substituting purchase, which restates the three-step test (Art. 7(2), Art. 181(2)) and still allows illustrative extracts.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E21-06",
+  "a": {
+   "id": "E21-7",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 192 st. 4 (2021/111/1941)",
+   "bylaw_quote": "Odredbe stavaka 1. i 2. ovoga članka primjenjuju se samo na one vrste autorskih djela i predmete srodnih prava za koje u Republici Hrvatskoj ne postoji organizacija za kolektivno ostvarivanje prava.",
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 8 st. 3",
+   "law_quote": "Države članice predviđaju da se iznimka ili ograničenje iz stavka 2. primjenjuje samo na vrste djela ili drugih predmeta zaštite za koje ne postoji organizacija za kolektivno ostvarivanje prava koja ispunjava uvjet utvrđen u stavku 1. točki (a).",
+   "searched": "grep 'reprezentativ' context in čl. 17, 192, 217-224: no representativeness threshold for out-of-commerce licensing.",
+   "explanation": "The directive removes the out-of-commerce exception only where there is a collecting society that is sufficiently representative (Art. 8(1)(a)). The Croatian Act removes it where any collecting society exists for that type of work, and Art. 223(1) likewise sends institutions to it without a representativeness requirement. A heritage institution can thus be left without the free exception where only an unrepresentative society exists.",
+   "defence": "Only one society per category is authorised, chosen with regard to membership and representation agreements (čl. 224 st. 5), which in practice may secure representativeness.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E21-07",
+  "a": {
+   "id": "E21-8",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 223 st. 1 (2021/111/1941)",
+   "bylaw_quote": "Odobrenje za umnožavanje, distribuiranje, priopćavanje javnosti, uključujući činjenje dostupnim javnosti, za nekomercijalne svrhe, autorskih djela i predmeta srodnih prava koji su nedostupni na tržištu u smislu članka 17. ovoga Zakona",
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 8 st. 7",
+   "law_quote": "Ovaj se članak ne primjenjuje na skupove djela ili drugih predmeta zaštite nedostupnih na tržištu ako na temelju razumnog napora iz stavka 5. postoje dokazi da se ti skupovi uglavnom sastoje od:",
+   "searched": "grep 'trećoj zemlji', 'trećih zemalja': only čl. 192 st. 2 (and čl. 2 citation).",
+   "explanation": "Art. 8(7) excludes sets of mainly third-country works from both the licence and the exception, unless the society is sufficiently representative of the right holders of that third country. Croatia reproduces the exclusion only for the exception (Art. 192(2)). The collective licence under Art. 223, combined with the presumption of representation in Art. 224(6), can therefore cover sets of third-country works without that safeguard.",
+   "defence": "Art. 17 and Art. 224 could be read in conformity with the directive, and third-country right holders may opt out (čl. 17 st. 4, čl. 224 st. 6).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E21-08",
+  "a": {
+   "id": "E21-9",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 217 st. 3 (2021/111/1941)",
+   "bylaw_quote": "Sljedeća autorska imovinska prava mogu se ostvarivati samo putem organizacije za kolektivno ostvarivanje prava:",
+   "eu_celex": "32019L0789",
+   "law_provision": "Direktiva (EU) 2019/789 čl. 4 st. 1",
+   "law_quote": "Države članice osiguravaju da nositelji prava mogu ostvariti svoje pravo na davanje ili odbijanje davanja odobrenja za reemitiranje samo putem organizacije za kolektivno ostvarivanje prava.",
+   "searched": "Read čl. 44, 217-219, 224; nn_search 'reemitiranj* kolektivn* ostvarivanj*' from 2018 (only čl. 217, 239).",
+   "explanation": "Mandatory collective management of the retransmission right is listed in Art. 217(3) only for non-stage musical and literary works (t. 1) and audiovisual works (t. 3), plus performances on phonograms (Art. 218(3)). It is not imposed for other works carried in programmes, such as stage and dramatico-musical works, visual art, photographs or choreography, whose authors have the Art. 44 right. Those authors can grant or refuse retransmission individually, so retransmission operators face individual claims that the directive excludes. Broadcasters are rightly exempt (Art. 219).",
+   "defence": "Many such works reach the screen inside audiovisual works (t. 3), where management is compulsory; the gap remains for works not so incorporated.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E21-09",
+  "a": {
+   "id": "E21-10",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 155 (2021/111/1941)",
+   "bylaw_quote": "Odredbe članaka 5., 17. i 25., članka 26. stavka 3., članaka 33., 34., 36., 41. i 46., članaka od 50. do 53.",
+   "eu_celex": "32019L0789",
+   "law_provision": "Direktiva (EU) 2019/789 čl. 3 st. 1",
+   "law_quote": "u okviru pružanja prateće internetske usluge od strane ili pod kontrolom i odgovornosti organizacije za radiodifuziju, kao i za radnje reproduciranja takvih djela ili drugih predmeta zaštite",
+   "searched": "Read čl. 48, 49, 139, 145, 152, 155, 162, 172; no other provision applies čl. 49 to videograms.",
+   "explanation": "The country-of-origin rule for ancillary online services must apply to works and other protected subject matter. Audiovisual producers have an express right for ancillary online services (Art. 152), but the list in Art. 155 applies to them neither Art. 48 nor Art. 49. For videograms a broadcaster must therefore still clear rights country by country. Performers (Art. 139) and phonogram producers (Art. 145) do get Arts. 48-49.",
+   "defence": "Art. 49 might be applied to videograms by analogy or directly under a conforming interpretation; most videogram content is also covered through the audiovisual work.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E21-11",
+  "a": {
+   "id": "E21-12",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 246 st. 4 (2021/111/1941)",
+   "bylaw_quote": "najkasnije u roku od šest mjeseci od završetka financijske godine u kojoj je prihod od prava primljen",
+   "eu_celex": "32014L0026",
+   "law_provision": "Direktiva 2014/26/EU čl. 15 st. 3",
+   "law_quote": "a najkasnije šest mjeseci od primitka tih iznosa, osim ako objektivni razlozi",
+   "searched": "",
+   "explanation": "For money received from another collecting society under a representation agreement, the directive requires payment to right holders within six months of receipt. The Croatian Act counts six months from the end of the financial year in which it was received, which can add up to about twelve months to the maximum period (eighteen months instead of six).",
+   "defence": "St. 4 also says 'as soon as possible', which could be read as keeping payment within six months of receipt; the express outer limit is nevertheless later.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E21-13",
+  "a": {
+   "id": "E21-14",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 305 i 306 (2021/111/1941)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0790",
+   "law_provision": "Direktiva (EU) 2019/790 čl. 27 (uz čl. 26)",
+   "law_quote": "Na sporazume o licenciranju ili prijenosu prava autora i izvođača primjenjuje se obveza transparentnosti utvrđena u članku 19. od 7. lipnja 2022.",
+   "searched": "Read čl. 305-312; nn_search 'autor* ugovor* sklopljen* prije transparentnost*' from 2021 (no hits).",
+   "explanation": "The transparency duty must apply from 7 June 2022 to existing licensing and transfer agreements too. The transitional provisions say nothing about applying Art. 69 (or Art. 68) to contracts concluded before the Act entered into force; Art. 306 deals with other old contracts and Art. 305(3) keeps acquired exploitation rights intact. An author or performer with an older contract risks being told that the old law, which had no such duty, governs it.",
+   "defence": "Art. 69 is phrased as a continuing right of any author whose work is the subject of a contract and is mandatory, so courts may apply it to current exploitation under old contracts.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

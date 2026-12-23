@@ -1,0 +1,164 @@
+[
+ {
+  "key": "E19-00",
+  "a": {
+   "id": "E19-1",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 35 st. 4 (2021/111/1941)",
+   "bylaw_quote": "5% od dijela cijene ostvarene u iznosu od 500,00 eura do 50.000,00 eura",
+   "eu_celex": "32001L0084",
+   "law_provision": "Direktiva 2001/84/EZ čl. 4 st. 3 (s čl. 4 st. 1 i 2)",
+   "law_quote": "države članice također određuju stopu primjenjivu na dio prodajne cijene u iznosu do 3 000 eura; ta stopa ne može biti niža od 4 %.",
+   "searched": "",
+   "explanation": "Croatia set the minimum sale price at EUR 500, but art. 35(4) also applies the 5 % rate only to the slice from EUR 500 to EUR 50 000, so the first EUR 500 of every qualifying price carries no royalty. The Directive uses the minimum price only as an entry threshold: the rate applies to the portion of the price up to EUR 50 000, and where the threshold is below EUR 3 000 the portion up to EUR 3 000 must bear at least 4 %. Every author whose work is resold above EUR 500 loses up to EUR 25 per resale (at EUR 501 the royalty is a few cents instead of about EUR 25).",
+   "defence": "Art. 3(1) lets a Member State choose the threshold, and the drafter may argue that the rates apply only to the part of the price above it. Art. 4(1)(a) and 4(3) speak of the portion 'up to' the amount, not of a portion starting at the threshold.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E19-02",
+  "a": {
+   "id": "E19-3",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 185 st. 2 (2021/111/1941)",
+   "bylaw_quote": "Programski signali organizacija za emitiranje mogu se umnožavati za privatno korištenje u skladu s člankom 183. stavkom 1. ovoga Zakona, bez plaćanja odgovarajuće naknade iz članka 183. stavka 2. ovoga Zakona.",
+   "eu_celex": "32001L0029",
+   "law_provision": "Direktiva 2001/29/EZ čl. 5 st. 2 toč. (b) (s čl. 2 toč. (e))",
+   "law_quote": "u odnosu na reproduciranje na bilo koji medij koje je učinila fizička osoba za privatnu uporabu i u svrhu koja nije ni izravno ni neizravno komercijalna, uz uvjet da nositelji prava dobiju pravičnu naknadu",
+   "searched": "",
+   "explanation": "Broadcasting organisations hold the reproduction right in fixations of their broadcasts under art. 2(e). A private copying exception is allowed only on condition that rightholders receive fair compensation. The Act allows private copying of broadcasters' signals and excludes them from compensation outright, whatever harm they suffer. The exclusion covers only broadcasters' own related right, not authors, performers or producers whose content is broadcast.",
+   "defence": "Recital 35 allows no compensation where the harm to the rightholder is minimal, and a legislature may consider broadcasters' harm minimal or already covered by rights they hold as producers. The CJEU is understood to have ruled on such an exclusion (C-260/22 Seven.One, not checked).",
+   "needs": [
+    "62022CJ0260"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E19-03",
+  "a": {
+   "id": "E19-4",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 193 (2021/111/1941)",
+   "bylaw_quote": "obrazovnim ustanovama, ustanovama za predškolski odgoj te socijalnim i karitativnim ustanovama, bez odobrenja nositelja prava i bez plaćanja naknade, umnožavati autorsko djelo ili predmet srodnog prava iz ovoga Zakona na bilo koju podlogu",
+   "eu_celex": "32001L0029",
+   "law_provision": "Direktiva 2001/29/EZ čl. 5 st. 2 toč. (c)",
+   "law_quote": "u odnosu na posebne radnje reproduciranja od strane javnih knjižnica, obrazovnih ustanova, muzeja ili arhiva, koje nisu izvršene radi ostvarivanja izravne ili neizravne ekonomske ili komercijalne koristi",
+   "searched": "",
+   "explanation": "The list of exceptions in art. 5 is closed, and the free institutional copying exception covers only specific acts by publicly accessible libraries, educational establishments, museums and archives. The Act extends it to social and charitable institutions and to research organisations as defined in art. 187(2), for any medium and for 'other own needs', without compensation. Rightholders lose the reproduction right against those bodies. The only Directive exception for social institutions (art. 5(2)(e)) is limited to broadcasts and requires compensation.",
+   "defence": "The copying must match the institution's public purpose and bring no commercial benefit, and art. 181(2) applies the three-step test. Some research organisations also run libraries or archives, and art. 5(3)(o) keeps minor pre-existing cases, but only for analogue use.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E19-04",
+  "a": {
+   "id": "E19-5",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 197 st. 1 (2021/111/1941)",
+   "bylaw_quote": "u obliku zbirke koja sadržava priloge više autora i drugih nositelja prava i koja je po svojem sadržaju i sistematizaciji isključivo namijenjena nastavi ili znanstvenom istraživanju, uz navođenje izvora, osim ako to autor ili drugi nositelj prava izričito ne zabrani",
+   "eu_celex": "32001L0029",
+   "law_provision": "Direktiva 2001/29/EZ čl. 5 st. 3 toč. (a)",
+   "law_quote": "korištenje isključivo u svrhu davanja primjera u nastavi ili znanstvenog istraživanja, ako je naveden izvor, uključujući i ime autora, osim u slučajevima kada je to nemoguće, i u mjeri opravdanoj nekomercijalnom svrhom",
+   "searched": "",
+   "explanation": "Art. 197 lets anyone, including a commercial publisher, reproduce and distribute extracts, short works and whole works of visual art in a teaching or research compilation without consent, on any medium, unless the rightholder has expressly objected; remuneration is paid. The Directive's teaching exception is limited to what the non-commercial purpose justifies and requires the author's name to be given, and art. 197 contains neither condition (only 'source'). The absence of a non-commercial condition is the substantive difference.",
+   "defence": "The paper part may rest on the reprography exception in art. 5(2)(a) with fair compensation (art. 197(3) pays it), and art. 181(2) applies the three-step test. That does not cover digital media, sheet music or the communication in art. 197(2), which is however limited to educational institutions.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E19-05",
+  "a": {
+   "id": "E19-6",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 217 st. 3 i čl. 218 st. 3 (2021/111/1941)",
+   "bylaw_quote": "Sljedeća autorska imovinska prava mogu se ostvarivati samo putem organizacije za kolektivno ostvarivanje prava:",
+   "eu_celex": "31993L0083",
+   "law_provision": "Direktiva 93/83/EEZ čl. 9 st. 1",
+   "law_quote": "da se pravo nositelja autorskog prava i nositelja srodnih prava na davanje ili odbijanje davanja odobrenja kabelskim operatorima za kabelsko reemitiranje mogu ostvarivati samo preko udruge za kolektivno ostvarivanje prava.",
+   "searched": "",
+   "explanation": "The Directive requires every holder's cable retransmission right (broadcasters excepted, art. 10) to be exercised only through a collecting society. The Act makes this compulsory only for non-scenic musical works, literary works and audiovisual works (art. 217(3)) and for performances fixed on phonograms (art. 218(3)(1)). Holders of other works (for example visual art, photographs, dramatic or dramatico-musical works) and audiovisual performers whose performances are not on phonograms may exercise the right individually (art. 217(2), 218(2)), so a cable operator can be blocked by a single holder.",
+   "defence": "These rights are often assigned to producers or broadcasters, whose own rights are exempt (art. 219), and collective management is available voluntarily with the presumption of art. 224(6). Neither makes the collective exercise compulsory, and rights assigned to producers are not exempt under art. 10.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E19-06",
+  "a": {
+   "id": "E19-7",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 279 i 288 st. 1 (nedostaje trajni nalog protiv posrednika) (2021/111/1941)",
+   "bylaw_quote": null,
+   "eu_celex": "32001L0029",
+   "law_provision": "Direktiva 2001/29/EZ čl. 8 st. 3 (i Direktiva 2004/48/EZ čl. 11)",
+   "law_quote": "Države članice osiguravaju nositeljima prava mogućnost podnošenja zahtjeva za izdavanje sudskog naloga protiv posrednika čije usluge koristi treća strana za povredu autorskog prava ili srodnog prava.",
+   "searched": "grep 'posredni' in the whole Act (only art. 288(1), an interim measure); tools/nn_search.py 'posrednik* povred* autorsk*', 'davatelj* posredničk* usluga* sud* nalog*', 'posrednik* prestanak povrede intelektualnog vlasništva' (hits: art. 288, industrial property acts, unrelated financial laws); Zakon o elektroničkoj trgovini čl. 20 (still in force; 2025/67/857 čl. 25 repealed only čl. 16-18 and 21); Zakon o obveznim odnosima čl. 1047-1048.",
+   "explanation": "The Act expressly allows an order against an intermediary only as a provisional measure (art. 288(1)). The claim on the merits (arts. 279 and 273(2)) is framed against the person who infringed, and no Copyright Act provision gives a final injunction against a non-infringing intermediary, although arts. 8(3) and 11 require one. A rightholder who obtains a provisional blocking order has no express basis to make it permanent.",
+   "defence": "Art. 279(1) does not name a defendant; Zakon o elektroničkoj trgovini art. 20 preserves the courts' power 'under the laws' to order service providers to stop and prevent infringements; art. 288(1) presupposes such a claim; and Zakon o obveznim odnosima art. 1047 gives a general claim to stop a harmful or disturbing activity. A court could read these together in conformity with the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E19-07",
+  "a": {
+   "id": "E19-8",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 284 (nedostaju povlačenje i trajno uklanjanje iz trgovačkih kanala) (2021/111/1941)",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0048",
+   "law_provision": "Direktiva 2004/48/EZ čl. 10 st. 1",
+   "law_quote": "povlačenje iz trgovačkih kanala;",
+   "searched": "grep 'trgovačkih kanala|iz prometa|povlačenj' in the Act (only the provisional measure in art. 288(1)); tools/nn_search.py 'povuć* povlačenj* prometa autorsk*', 'povrede autorskog prava povlačenje s tržišta' (no hits); Zakon o žigu (2019) čl. 127 has recall and definitive removal for trade marks only.",
+   "explanation": "After a finding of infringement the Act gives the rightholder destruction or alteration of the copies and means (art. 284(1), (6)) or their handover against production cost (art. 284(2)). It does not provide for recall from, or definitive removal from, the channels of commerce, which art. 10(1)(a) and (b) require courts to be able to order. This matters for copies already held by distributors or retailers.",
+   "defence": "Art. 279(1) (cessation of the infringement) and art. 284(4) ('other necessary measures') may be read to cover recall, and destruction of copies 'put on the market' presupposes getting them back. Art. 284(4) applies only where destruction would be disproportionate.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E19-08",
+  "a": {
+   "id": "E19-9",
+   "bylaw": "2021/111/1941",
+   "title": "Zakon o autorskom pravu i srodnim pravima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 293 st. 2 (2021/111/1941)",
+   "bylaw_quote": "osobe koja u obavljanju svoje gospodarske djelatnosti daje usluge za koje se sumnja da se njima povređuje pravo",
+   "eu_celex": "32004L0048",
+   "law_provision": "Direktiva 2004/48/EZ čl. 8 st. 1 toč. (b)",
+   "law_quote": "za koju je utvrđeno da se na komercijalnoj razini koristi uslugama koje povrjeđuju pravo;",
+   "searched": "tools/nn_search.py 'informacij* podrijetl* distribucijsk* korist* uslug* povred*' with and without --laws-only (only the trade secrets act).",
+   "explanation": "The list of persons who can be ordered to give information copies art. 8(1) (holder of goods, provider of infringing services, provider of services used in infringement, person named by them) but leaves out a person found to be using the infringing services on a commercial scale. Such a user who is not himself a defendant in the case cannot be made to disclose origin and distribution data.",
+   "defence": "A commercial user of infringing services is often an infringer and then the defendant (first indent of art. 293(2)), or may be named by another addressee (last indent). Art. 290 also allows evidence to be ordered between parties.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

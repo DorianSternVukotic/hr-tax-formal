@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E22-00",
+  "a": {
+   "id": "E22-1",
+   "bylaw": "2019/96/1879",
+   "title": "Uredba o standardu kakvoće voda",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 alineja 1 (2019/96/1879)",
+   "bylaw_quote": "da se okolišne i društveno-ekonomske potrebe kojima ta ljudska aktivnost služi ne mogu zadovoljiti na drugi način koji predstavlja znatno bolju ekološku opciju, a koja bi zahtijevala nesrazmjerne troškove",
+   "eu_celex": "32000L0060",
+   "law_provision": "Direktiva 2000/60/EZ čl. 4 st. 5 toč. (a)",
+   "law_quote": "ne mogu se zadovoljiti drugim sredstvima koja su znatno bolja ekološka opcija, a ne povlače za sobom nerazmjerne troškove",
+   "searched": "Law arts. 61-64 and the Uredba arts. 4-7 read; no other Croatian wording of this condition found in the law (grep 'bolju ekološku', 'nesrazmjern').",
+   "explanation": "The Directive allows a less stringent objective only if the needs cannot be met by a significantly better environmental option that does NOT entail disproportionate cost. The Uredba drops the negation: the alternative that has to be ruled out is one that WOULD require disproportionate cost. Read literally, the existence of an affordable, significantly better alternative no longer blocks the derogation. This is the general rule on less stringent objectives for all water bodies (surface and groundwater) under čl. 6, in force since the Uredba of 2019; amendment 2023/20/341 does not change čl. 6.",
+   "defence": "An obvious drafting slip that the authorities and courts can correct by conforming interpretation; the River Basin Management Plan may apply the Directive test in practice (plan not checked).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E22-01",
+  "a": {
+   "id": "E22-2",
+   "bylaw": "2019/96/1879",
+   "title": "Uredba o standardu kakvoće voda",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 25 st. 5 (2019/96/1879)",
+   "bylaw_quote": "kada je izračunata prosječna godišnja koncentracija najmanje jedne tvari iz Priloga 5.A. ove Uredbe veća od standarda kakvoće vodnog okoliša za prosječnu godišnju koncentraciju (PGKi > SKVO za PGK), a maksimalna izmjerena koncentracija najmanje jedne tvari",
+   "eu_celex": "32000L0060",
+   "law_provision": "Direktiva 2000/60/EZ čl. 2 toč. 24",
+   "law_quote": "u kojem koncentracije onečišćujućih tvari ne prelaze standarde kvalitete okoliša za prioritetne tvari navedene u dijelu A Priloga I. Direktivi 2008/105/EZ",
+   "searched": "Uredba čl. 11, 14, 16 and 25 read together. Annex V point 1.4.3 and Directive 2008/105/EC were not read.",
+   "explanation": "The 'good chemical status not achieved' class requires, cumulatively ('a'), an annual-average exceedance AND a maximum-concentration exceedance. A water body that exceeds only the annual average standard, or only the maximum allowable one, is not classified as failing. Under the Directive good status means no exceedance of the environmental quality standards. St. 4 of the same article states the good class correctly (both must be met), so the defect is an internal contradiction.",
+   "defence": "St. 4 makes compliance with both standards the condition for 'good', and čl. 16 st. 2 applies the worst-result rule, so a body with one exceedance cannot be classified as good and must be treated as failing.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E22-02",
+  "a": {
+   "id": "E22-3",
+   "bylaw": "2019/96/1879",
+   "title": "Uredba o standardu kakvoće voda",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 43 st. 3 toč. 4 (2019/96/1879)",
+   "bylaw_quote": "onečišćenje nije znatno narušilo stanje tijela podzemne vode namijenjene za ljudsku potrošnju",
+   "eu_celex": "32006L0118",
+   "law_provision": "Direktiva 2006/118/EZ čl. 4 st. 2 toč. (c) podtoč. iv.",
+   "law_quote": "onečišćenje nije znatnije smanjilo sposobnost vodnog tijela podzemne vode ili bilo kojeg vodnog tijela u skupini vodnih tijela podzemne vode da se koriste za potrebe ljudi",
+   "searched": "Uredba čl. 39-45 read; Prilog 1.F (definitions of good status) not read for an equivalent general human-use condition.",
+   "explanation": "A groundwater body with an exceedance may still be classed as good only if, among other things, its ability to support human uses has not been significantly impaired. Croatia limits that fourth condition to bodies intended for human consumption, so impairment for irrigation, industry or other human uses is not tested at this step. The condition applies only to bodies where a quality standard or threshold value is exceeded.",
+   "defence": "Toč. 2 requires the other conditions of Prilog 1.F for good chemical status, which may protect other uses through the link to surface waters and ecosystems.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E22-06",
+  "a": {
+   "id": "E22-7",
+   "bylaw": "2020/26/622",
+   "title": "Pravilnik o graničnim vrijednostima emisija otpadnih voda",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog 1. Tablica 2.a, Napomena (2020/26/622)",
+   "bylaw_quote": "Granična vrijednost za ukupni dušik primjenjuje se kada je temperatura otpadne vode na izlazu iz aeracijskog bazena jednaka ili veća od 12 °C.",
+   "eu_celex": "31991L0271",
+   "law_provision": "Direktiva 91/271/EEZ Prilog I. tablica 2. bilješka (3)",
+   "law_quote": "Ove vrijednosti za koncentraciju su godišnje srednje vrijednosti navedene u Prilogu I. stavku D.4. točki (c).",
+   "searched": "Tablica 2.a with footnotes (1)-(3) and čl. 13 st. 13 read; consolidated Directive Prilog I B and D read.",
+   "explanation": "In the Directive the 15 and 10 mg/l total nitrogen limits are annual means over all samples; the 12 °C condition belongs only to the alternative daily-average method (20 mg/l). The Pravilnik repeats that in footnote (3) and then adds a free-standing note making the nitrogen limit itself apply only at 12 °C or more, which excludes cold-season samples from compliance. It concerns plants with tertiary treatment above 10,000 p.e. discharging to sensitive areas, for nitrogen only; the percentage-reduction alternative is not affected by the wording of the note.",
+   "defence": "The note can be read as merely repeating the temperature condition of the daily method in footnote (3), with the annual mean under čl. 13 st. 13 covering the whole year.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E22-07",
+  "a": {
+   "id": "E22-8",
+   "bylaw": "2020/26/622",
+   "title": "Pravilnik o graničnim vrijednostima emisija otpadnih voda",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 4 (2020/26/622)",
+   "bylaw_quote": "Provedba dopunskih mjera iz stavka 2. ovoga članka nije obvezna na vodnim tijelima u slučajevima iz članka 11. ovoga Pravilnika za koja su utvrđena izuzeća od postizanja ciljeva zaštite voda u Planu upravljanja vodnim područjima",
+   "eu_celex": "32000L0060",
+   "law_provision": "Direktiva 2000/60/EZ čl. 10 st. 3",
+   "law_quote": "zahtijevaju strože uvjete od onih koji bi proizašli iz primjene stavka 2., u skladu s tim određuju se strože kontrole emisija",
+   "searched": "Pravilnik čl. 10-11, Zakon čl. 61-65 and Uredba čl. 5-8 read.",
+   "explanation": "Stricter emission limits under the combined approach are made optional for every water body with any established exemption. An exemption does not remove the objective: an extended deadline (art. 4(4)) still requires progressive improvement and no further deterioration, and a less stringent objective (art. 4(5)) must still be met. The blanket release is not limited to what the particular exemption covers.",
+   "defence": "Where the plan or the Government decision has lawfully changed or deferred the objective, no objective 'requires' stricter conditions; st. 4 also refers to the čl. 11 cases, where deterioration remains forbidden for new dischargers.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,224 @@
+[
+ {
+  "key": "E16-00",
+  "a": {
+   "id": "E16-1",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 190 st. 1 toč. d) u vezi s čl. 187 (2026/86/1072)",
+   "bylaw_quote": "odluka nadležnog tijela države izdavanja sadrži mjeru opreza koja nije propisana člankom 187. točkama 1. do 8. ovoga Zakona",
+   "eu_celex": "32009F0829",
+   "law_provision": "Okvirna odluka 2009/829/PUP čl. 8 st. 1 toč. (c)",
+   "law_quote": "(c) obvezu da prema potrebi određeno vrijeme ostane na određenom mjestu;",
+   "searched": "ZKP (kaznenom-postupku-2008) čl. 98 st. 2: eleven measures, none is staying at a specified place at specified times; house detention is istražni zatvor u domu, not a supervision measure. nn_search \"mjer* opreza ostati određen* mjest*\" with and without --laws-only: no relevant hit.",
+   "explanation": "Art. 8(1) lists six supervision measures that every executing state must supervise. Art. 187 (recognisable measures) has no counterpart for (c), the obligation to remain at a specified place during specified times, and Art. 190(1)(d) lets the court refuse any decision with a measure outside points 1-8. A curfew or stay-at-place order from another Member State can therefore be refused, leaving a Croatian resident detained or supervised abroad. Art. 198(1) likewise leaves the measure out of the certificate Croatia issues.",
+   "defence": "Art. 187 point 1 (ban on leaving the residence without notice) or point 3 (ban on leaving a specified area) could be read widely enough to cover a duty to stay at a place; point 1 however allows departure on prior notice, so it is not a curfew.",
+   "confidence": "argument",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-01",
+  "a": {
+   "id": "E16-2",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 150 st. 1 toč. 5 (2026/86/1072)",
+   "bylaw_quote": "je kazna izrečena djetetu mlađem od 16 godina",
+   "eu_celex": "32008F0909",
+   "law_provision": "Okvirna odluka 2008/909/PUP čl. 9 st. 1 toč. (g)",
+   "law_quote": "(g) kazna je izrečena osobi koja, na temelju prava države članice izvršiteljice naloga, zbog svoje dobi ne bi mogla biti kazneno odgovorna za djela za koja joj je kazna izrečena;",
+   "searched": "",
+   "explanation": "The framework decision allows refusal only where the person is below the age of criminal responsibility in the executing state. That age is 14 in Croatia, and the same Act uses 14 for the arrest warrant (Art. 46(3)), probation (Art. 174(5)), supervision measures and protection orders. For custodial sentences Art. 150(1)(5) sets 16, adding a refusal ground for persons aged 14-15 who are criminally liable.",
+   "defence": "Juvenile imprisonment cannot be imposed in Croatia on 14-15 year olds, so such a sentence could not be enforced as is; the framework decision nevertheless ties the ground to criminal responsibility, not to the available sanction.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-02",
+  "a": {
+   "id": "E16-3",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 174 toč. 9 (2026/86/1072)",
+   "bylaw_quote": "je probacijska mjera ili alternativna sankcija izrečena u trajanju kraćem od šest mjeseci ili je za njezino izvršenje preostalo manje od šest mjeseci",
+   "eu_celex": "32008F0947",
+   "law_provision": "Okvirna odluka 2008/947/PUP čl. 11 st. 1 toč. (j)",
+   "law_quote": "(j) probacijska mjera ili alternativna sankcija traje kraće od šest mjeseci; ili",
+   "searched": "",
+   "explanation": "Art. 11(1)(j) permits refusal only where the measure or sanction itself lasts less than six months. Croatia adds a second ground: less than six months remaining. A convicted person living in Croatia whose longer probation is partly served can be refused transfer of supervision. The addition appears borrowed from the custodial-sentence ground in Art. 9(1)(h) of 2008/909.",
+   "defence": "The words 'lasts less than six months' could be read as referring to what is left to supervise; the Croatian text however lists both cases separately.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-03",
+  "a": {
+   "id": "E16-4",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 174 toč. 6 (2026/86/1072)",
+   "bylaw_quote": "je prema domaćem pravu nastupila zastara izvršenja probacijskih mjera ili alternativnih sankcija izrečenih stranom presudom ili probacijskom odlukom",
+   "eu_celex": "32008F0947",
+   "law_provision": "Okvirna odluka 2008/947/PUP čl. 11 st. 1 toč. (e)",
+   "law_quote": "(e) je nastupila zastara izvršenja kazne sukladno pravu države izvršenja te se to izvršenje odnosi na djelo u okviru njezine nadležnosti sukladno tom pravu;",
+   "searched": "",
+   "explanation": "Refusal for limitation is allowed only if the sanction is time-barred under Croatian law AND the act falls within Croatian jurisdiction. Art. 174(6) drops the second condition, so supervision can be refused for acts over which Croatia never had jurisdiction. Art. 190(1)(f) and Art. 207(1)(8) of the same Act keep that condition.",
+   "defence": "Domestic limitation rules may be argued to apply only to sentences Croatia could itself enforce; nothing in the text says so.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-04",
+  "a": {
+   "id": "E16-5",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 181 st. 2 (2026/86/1072)",
+   "bylaw_quote": "na temelju članka 174. točaka 1., 2., 3., 8., 9. i 11. ovoga Zakona",
+   "eu_celex": "32008F0947",
+   "law_provision": "Okvirna odluka 2008/947/PUP čl. 11 st. 3",
+   "law_quote": "U slučajevima iz stavka 1. točaka (a), (b), (c), (h), (i), (j), i (k) prije donošenja odluke o nepriznavanju presude",
+   "searched": "",
+   "explanation": "Art. 11(3) requires consultation with the issuing state before refusal on grounds (a), (b), (c), (h), (i), (j) and (k). Art. 181(2) covers points 1, 2, 3, 8, 9 and 11 but omits point 10, the territoriality ground (k). The court may refuse on territoriality without hearing the issuing state, although that ground is meant for exceptional cases only.",
+   "defence": "Art. 181(1) and the general cooperation duty of Art. 7 allow consultation; they do not require it.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-05",
+  "a": {
+   "id": "E16-6",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 150 st. 2 (2026/86/1072)",
+   "bylaw_quote": "U slučajevima iz stavka 1. točaka 1., 2., 3., 10., 11. i 12. ovoga članka sud će prije donošenja odluke o odbijanju priznanja i izvršenja kazne kontaktirati i posavjetovati se",
+   "eu_celex": "32008F0909",
+   "law_provision": "Okvirna odluka 2008/909/PUP čl. 9 st. 3",
+   "law_quote": "U predmetima iz stavka 1. točaka (a), (b), (c), (i), (k) i (l), prije donošenja odluke o nepriznavanju presude i neizvršenju kazne",
+   "searched": "",
+   "explanation": "Art. 9(3) makes consultation mandatory before refusal on grounds (a), (b), (c), (i) in absentia, (k) and (l). Art. 150(2) lists point 10 (specialty, ground (j), where consultation is not required) and omits point 9, the in absentia ground (i). A judgment can be refused as in absentia without asking the issuing state for the missing facts.",
+   "defence": "Art. 7 (effective cooperation) and Art. 3 allow consultation in any case; the obligation is nevertheless missing for point 9.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-06",
+  "a": {
+   "id": "E16-7",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 179 st. 1 toč. 4 (2026/86/1072)",
+   "bylaw_quote": "o odluci donesenoj na temelju članka 176. ovoga Zakona, kao i o razlozima za donošenje takve odluke",
+   "eu_celex": "32008F0947",
+   "law_provision": "Okvirna odluka 2008/947/PUP čl. 18 toč. 5 i čl. 9 st. 4",
+   "law_quote": "5. svim odlukama o prilagodbi probacijskih mjera ili alternativnih sankcija u skladu s člankom 9., zajedno s obrazloženjem za tu odluku;",
+   "searched": "",
+   "explanation": "Croatia must notify the issuing state of any adaptation of a probation measure, with reasons, so that it can withdraw the certificate before supervision starts. Art. 179(1) has no notice of adaptation under Art. 172; point 4 points to Art. 176 (subsequent decisions), which Art. 179(2) already covers. Art. 184(2)(1) relies on a point 4 notice to trigger withdrawal, which suggests that the reference should be to Art. 172.",
+   "defence": "Point 2 requires notice of the recognition decision, whose operative part would show the adapted measure; reasons and a separate notice are still not required.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-07",
+  "a": {
+   "id": "E16-8",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 153 (2026/86/1072)",
+   "bylaw_quote": "Ako država izdavanja uz obrazloženje povuče potvrdu u smislu članka 159. stavka 1. ovoga Zakona prije pravomoćnosti rješenja o upućivanju osuđenika na izvršavanje kazne, nadležni sudac izvršenja kaznu neće izvršiti.",
+   "eu_celex": "32008F0909",
+   "law_provision": "Okvirna odluka 2008/909/PUP čl. 13 i čl. 20 st. 2",
+   "law_quote": "Tako dugo dok izvršenje kazne u državi članici izvršiteljici naloga nije započelo, država članica izdavateljica naloga može povući potvrdu iz te države",
+   "searched": "Law čl. 146-166 read in full; grep 'obustav', 'povuč' in the Act: čl. 161 and 166 concern Croatia as issuing state only; čl. 127 and 142 concern confiscation and fines.",
+   "explanation": "The issuing state may withdraw the certificate until enforcement has begun, after which the executing state may not enforce. Art. 153 gives effect only to withdrawals made before the referral decision is final, which is earlier than the start of enforcement. Arts. 146-166 also contain no rule requiring Croatia to stop enforcing when the issuing state reports that the sentence is no longer enforceable (Art. 20(2)). A sentenced person could serve a sentence the issuing state has withdrawn.",
+   "defence": "Art. 3 applies domestic criminal procedure to matters not regulated, and the Act could be read in conformity; Art. 153 however regulates the time limit expressly.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-08",
+  "a": {
+   "id": "E16-9",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 207 st. 2 (2026/86/1072)",
+   "bylaw_quote": null,
+   "eu_celex": "32011L0099",
+   "law_provision": "Direktiva 2011/99/EU čl. 10 st. 2 toč. (b)",
+   "law_quote": "(b) ako je potrebno, obavijestiti zaštićenu osobu o mogućnosti traženja usvajanje zaštitne mjere u skladu s njenim nacionalnim pravom;",
+   "searched": "nn_search \"zaštićen* osob* obavijest* zaštitn* mjer*\" and \"obavijest* europsk* nalog* zaštit* žrtv*\" with and without --laws-only: only this Act, its 2015 predecessor text, the Act implementing Regulation 606/2013 and protective-measure bylaws, none covering this notice. ZKP text has no mention of the European protection order.",
+   "explanation": "When a European protection order is refused, the protected person must, where appropriate, be told that a protection measure can be requested under national law. Art. 207(2) requires only notice of the refusal with reasons and of the appeal. A victim whose order is refused is not told of the domestic route to protection.",
+   "defence": "General victim-information duties under the ZKP, applied through Art. 3, may lead the judge to give the information; none of them is tied to refusal of a protection order.",
+   "confidence": "sigurno",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-09",
+  "a": {
+   "id": "E16-10",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 212 (2026/86/1072)",
+   "bylaw_quote": null,
+   "eu_celex": "32011L0099",
+   "law_provision": "Direktiva 2011/99/EU čl. 6 st. 4",
+   "law_quote": "Prije izdavanja europskog naloga za zaštitu, osoba koja uzrokuje opasnost ima pravo biti saslušana i pravo na probijanje zaštitne mjere, ako toj osobi nisu ta prava bila priznata u postupku donošenja zaštitne mjere.",
+   "searched": "Law čl. 204-216 read; ZKP čl. 98 st. 1-8 checked for saslušanje/žalba of the defendant.",
+   "explanation": "Before a protection order is issued, the person causing danger has the right to be heard and to challenge the measure if not granted when the measure was adopted. Art. 212 has no hearing. ZKP Art. 98 requires the victim to be heard in violence cases but contains no hearing of the defendant before a precautionary measure.",
+   "defence": "The defendant can appeal the precautionary measure under the ZKP and is usually heard when it is imposed, which covers the challenge and often the hearing.",
+   "confidence": "argument",
+   "severity": "medium",
+   "needs": []
+  }
+ },
+ {
+  "key": "E16-10",
+  "a": {
+   "id": "E16-11",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 196 (2026/86/1072)",
+   "bylaw_quote": "pred nadležnim sudom pokrenut će se postupak za predaju na temelju odredbi glave I. (Europski uhidbeni nalog) ovoga dijela Zakona samo ako su odluke stranog tijela izdane u skladu s uvjetima za izdavanje europskog uhidbenog naloga",
+   "eu_celex": "32009F0829",
+   "law_provision": "Okvirna odluka 2009/829/PUP čl. 21 st. 2-3",
+   "law_quote": "2. U vezi s tim, nadležno tijelo države izvršenja ne smije se, radi odbijanja predaje osobe, pozvati na članak 2. stavak 1. Okvirne odluke o Europskom uhidbenom nalogu.",
+   "searched": "",
+   "explanation": "After a breach of supervision measures the executing state may not refuse surrender because the offence misses the arrest-warrant thresholds, unless it has notified that it will (Art. 21(3)). Art. 196 starts surrender only if the foreign decisions meet the conditions for issuing an arrest warrant, which under Art. 41(1) include a one-year penalty threshold. Whether Croatia made the Art. 21(3) notification was not checked.",
+   "defence": "Croatia may have notified the General Secretariat under Art. 21(3), which would make this lawful; the condition may also refer only to form.",
+   "confidence": "argument",
+   "severity": "medium",
+   "needs": [
+    "Croatian notification under Art. 21(3) of 2009/829"
+   ]
+  }
+ }
+]

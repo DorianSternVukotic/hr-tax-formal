@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E17-00",
+  "a": {
+   "id": "E17-1",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 50 st. 6 (2026/86/1072)",
+   "bylaw_quote": "Ako je nadležno tijelo države izdavanja zatražilo ograničenje prava obavještavanja treće osobe odnosno prava na komunikaciju s braniteljem, državni odvjetnik će postupiti u skladu s tim zahtjevom",
+   "eu_celex": "32013L0048",
+   "law_provision": "Direktiva 2013/48/EU čl. 10 st. 3",
+   "law_quote": "Prava predviđena u člancima 4., 5., 6., 7., 9. i, ako se primjenjuje privremeno odstupanje na temelju članka 5. stavka 3., u članku 8. primjenjuju se, mutatis mutandis, na postupak za europski uhidbeni nalog u državi izvršenja.",
+   "searched": "ZKP: čl. 75 and 76 are deleted; grep of kaznenom-postupku-2008 for restriction of communication with counsel found no rule that would govern this.",
+   "explanation": "For persons arrested in Croatia on an incoming EAW, the state attorney must follow the issuing state's request to restrict their communication with their lawyer and the notification of a third person. Art 10 gives the requested person access to and communication with a lawyer and allows no derogation from it (the derogations of art 3(5)-(6) are not carried over to art 10(3); art 4 makes lawyer communication confidential). Third-party notification may be deferred only on the compelling grounds of art 5(3), decided case by case by an authority of the executing state and subject to judicial review (art 8(3)); čl. 50 st. 6 requires none of this. Under art 17 of Directive 2016/800 and čl. 54 the gap also matters for requested children.",
+   "defence": "The paragraph ends with 'ako ono nije u suprotnosti s pravnim poretkom Republike Hrvatske', and the directive is part of that order, so the state attorney could refuse every non-compliant request; but that reading leaves the express mention of lawyer communication with no lawful application.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E17-01",
+  "a": {
+   "id": "E17-2",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 50 st. 1 (2026/86/1072)",
+   "bylaw_quote": "Odmah po uhićenju osobe tražene u svrhu izvršenja europskog uhidbenog naloga policija će tu osobu pisano poučiti o pravima uhićene osobe koja ostvaruje u skladu s odredbama domaćeg kaznenog postupovnog prava.",
+   "eu_celex": "32012L0013",
+   "law_provision": "Direktiva 2012/13/EU čl. 5 st. 1",
+   "law_quote": "Države članice osiguravaju da osobe koje su uhićene zbog izvršenja europskog uhidbenog naloga žurno dobiju odgovarajuću obavijest o pravima koja sadrži informacije o njihovim pravima u skladu s pravom kojim se u državi članici izvršiteljici provodi Okvirna odluka 2002/584/PUP.",
+   "searched": "nn_search 'europsk* uhidben* pouk*', 'europsk* uhidben* obavijest* o prav*': only this law (čl. 52) and the 2010/2013 predecessors; ZKP čl. 108a and 239 contain no EAW rights.",
+   "explanation": "The written letter of rights handed to an EAW arrestee is limited to the rights of an arrested person under domestic criminal procedure (ZKP čl. 108.a), which say nothing of the EAW: its content, consent to surrender, specialty, the right to be heard, or a lawyer in the issuing state. Those rights are listed only for the state attorney's later instruction before questioning (st. 3-4), not in a written letter on arrest. The predecessor rule (2013/81/1708 čl. 25) required a written letter, in a language the person understands, covering the EAW rights.",
+   "defence": "Čl. 50 st. 1-4 read together inform the person of all the rights within about a day, and police practice or a ministry form may already add the EAW rights to the written letter (not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E17-02",
+  "a": {
+   "id": "E17-3",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 97 st. 5 t. b) (2026/86/1072)",
+   "bylaw_quote": "poziva osumnjičenika ili okrivljenika na ispitivanje u skladu s domaćim pravom te uz poziv dostavlja i pouku o pravima koja toj osobi pripadaju prema pravu države izdavanja.",
+   "eu_celex": "32014L0041",
+   "law_provision": "Direktiva 2014/41/EU čl. 24 st. 3 t. b)",
+   "law_quote": "uputiti poziv osumnjičeniku ili okrivljeniku za dolazak na saslušanje u skladu s detaljnim pravilima utvrđenima u pravu države izdavateljice i obavijestiti te osobe o pravima koja im pripadaju prema pravu države izdavateljice, u roku koji im omogućuje djelotvorno korištenje prava na obranu",
+   "searched": "",
+   "explanation": "When Croatia executes an EIO for a videoconference hearing of a suspect or accused, the summons follows Croatian law instead of the issuing state's detailed rules. The requirement that summons and rights information arrive early enough for the defence to be exercised is also omitted. The same applies to telephone hearings only as far as čl. 98 st. 3 extends it (witnesses and experts).",
+   "defence": "Domestic summons rules guarantee a reasonable notice period, and čl. 81 st. 2 lets the issuing authority request its own formalities, which Croatia must follow.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E17-03",
+  "a": {
+   "id": "E17-4",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 109 st. 3 (2026/86/1072)",
+   "bylaw_quote": "Sud će bez odgode, a najkasnije u roku od 96 sati od primitka obavijesti obavijestiti nadležno tijelo države članice koja nadzire sljedeće:",
+   "eu_celex": "32014L0041",
+   "law_provision": "Direktiva 2014/41/EU čl. 31 st. 3",
+   "law_quote": "Nadležno tijelo obaviještenih država članica može, u slučaju kada se presretanje ne bi odobrilo u sličnom domaćem slučaju, obavijestiti bez odlaganja, a najkasnije u roku od 96 sati od primitka obavijesti iz stavka 1.",
+   "searched": "",
+   "explanation": "Whenever Croatia is notified of another state's interception of a target on Croatian territory without Croatian technical help, the court must always order it not carried out or stopped and declare all material unusable as evidence. The directive allows such a notice only where the interception would not be authorised in a similar domestic case. The Croatian text therefore blocks evidence even for offences for which a Croatian judge would order the same interception, and gives no option of conditional use or reasons.",
+   "defence": "One could read the paragraph as applying only after the court finds the measure inadmissible under Croatian law (čl. 3), but the text contains no such test and says 'će'.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E17-04",
+  "a": {
+   "id": "E17-5",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 38 st. 2 (2026/86/1072)",
+   "bylaw_quote": "Podnošenje žalbe protiv odluke o priznanju europskog istražnog naloga ili odluke o oduzimanju imovine ili predmeta odgađa njezino izvršenje i predaju predmeta do okončanja postupka povodom žalbe",
+   "eu_celex": "32014L0041",
+   "law_provision": "Direktiva 2014/41/EU čl. 14 st. 6",
+   "law_quote": "Pravno osporavanje ne suspendira izvršenje istražne mjere, osim ako je tako predviđeno u sličnim domaćim slučajevima.",
+   "searched": "",
+   "explanation": "Any appeal against recognition of an incoming EIO suspends both execution and handover. Domestic investigative measures are ordered by warrant without a suspensive appeal (e.g. ZKP čl. 263 st. 5: appeal does not stay execution), so the directive's exception does not apply. It also conflicts with čl. 85 st. 2 and art 13(2), under which urgent transfer may go ahead despite a remedy.",
+   "defence": "Under čl. 81 st. 1 carrying out the measure is itself recognition, so a separate appealable decision rarely exists; čl. 85 st. 2 can be read as the special rule for handover.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E17-05",
+  "a": {
+   "id": "E17-6",
+   "bylaw": "2026/86/1072",
+   "title": "Zakon o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 95 (2026/86/1072)",
+   "bylaw_quote": null,
+   "eu_celex": "32014L0041",
+   "law_provision": "Direktiva 2014/41/EU čl. 23 st. 2 u vezi s čl. 22 st. 6",
+   "law_quote": "Premještenoj osobi i dalje je oduzeta sloboda na državnom području države izdavateljice",
+   "searched": "nn_search 'privremen* premještaj* istražn* nalog*', 'premješten* osob* oduzet* slobod*', 'privremen* predan* osob* držat* pritvor*' (with and without --laws-only): only čl. 92-95 of this law, the 2017 predecessor and unrelated USRH decisions.",
+   "explanation": "Art 23(2) applies art 22(3)-(9) mutatis mutandis when a prisoner of the issuing state is moved temporarily to the executing state. Čl. 95 (Croatia as executing state receiving such a person) repeats consent and immunity but contains no basis for keeping the person in custody in Croatia; čl. 92 st. 3 has that rule only for the opposite direction, where Croatia issued the EIO. Without it, continued detention in Croatia lacks an express legal basis.",
+   "defence": "Čl. 92 st. 3, or the general rule in čl. 3 and čl. 7, could be applied by analogy, but deprivation of liberty needs an express statutory basis.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

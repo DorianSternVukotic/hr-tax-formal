@@ -1,0 +1,104 @@
+[
+ {
+  "key": "E12-00",
+  "a": {
+   "id": "E12-1",
+   "bylaw": "2018/65/1329",
+   "title": "Zakon o tržištu kapitala",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 262 st. 2 t. 11, 12 i 14 (2018/65/1329)",
+   "bylaw_quote": "12. osobe odgovorne za reviziju financijskih izvještaja Člana Fonda te osobe odgovorne za pripremu i pohranu računovodstvene dokumentacije Člana Fonda i izradu financijskih izvještaja",
+   "eu_celex": "31997L0009",
+   "law_provision": "Direktiva 97/9/EZ čl. 4 st. 2 i Prilog I",
+   "law_quote": "Država članica može odrediti da se neki investitori isključuju iz pokrića u sustavu ili da im se odobrava niža razina pokrića. Ova se isključenja navode u popisu u Prilogu I.",
+   "searched": "",
+   "explanation": "Exclusions from investor compensation are limited to the categories listed in Annex I. Art. 262(2) also excludes the member firm's tied agents (point 11) and the people who merely prepare and keep its accounting records and draw up its financial statements (point 12; Annex I names only those responsible for the statutory audit), and point 14 extends both exclusions to their spouses, partners and relatives up to the second degree. These clients lose the whole EUR 20,000 cover, even if they are ordinary retail investors.",
+   "defence": "A court could try to treat senior accounting officers or tied agents as 'investors with similar status' or 'other professional investors' under Annex I; the wording of Annex I points 1 and 4 does not naturally reach bookkeeping staff or tied agents.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E12-01",
+  "a": {
+   "id": "E12-2",
+   "bylaw": "2018/65/1329",
+   "title": "Zakon o tržištu kapitala",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 258 st. 2 (2018/65/1329)",
+   "bylaw_quote": "U slučaju osnove sumnje da tražbina klijenta Člana Fonda proizlazi iz transakcije povezane s pranjem novca ili financiranjem terorizma, isplata tražbine klijenta neće se izvršiti do pravomoćnosti sudske odluke",
+   "eu_celex": "31997L0009",
+   "law_provision": "Direktiva 97/9/EZ čl. 9 st. 3 (i čl. 3)",
+   "law_quote": "ako je investitor ili neka druga osoba koja ima pravo na investicijski posao ili udio u njemu optužen za kazneno djelo koje proizlazi iz pranja novca",
+   "searched": "",
+   "explanation": "The Directive allows payment to be suspended pending judgment only where the investor or another entitled person has been charged with a money-laundering offence. Art. 258(2) blocks payment on mere grounds for suspicion about the transaction, without any charge, until a final court decision, and disapplies the payment deadlines. Where nobody is prosecuted no such decision ever comes, so the client can be left unpaid indefinitely.",
+   "defence": "Anti-money-laundering law permits or requires suspicious funds to be frozen, and 'osnove sumnje' is a criminal-procedure threshold that in practice accompanies a prosecution. The text requires no charge and covers financing of terrorism as well.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E12-02",
+  "a": {
+   "id": "E12-3",
+   "bylaw": "2018/65/1329",
+   "title": "Zakon o tržištu kapitala",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 268 st. 1 (2020/17/402)",
+   "bylaw_quote": "može naknadno, u roku od godine dana od dana objave rješenja Agencije iz članka 266. ovoga Zakona u »Narodnim novinama«, podnijeti zahtjev za obeštećenje",
+   "eu_celex": "31997L0009",
+   "law_provision": "Direktiva 97/9/EZ čl. 9 st. 1",
+   "law_quote": "Sustav naknade štete za investitore ne može se, međutim, pozivati na činjenicu da je to razdoblje isteklo kako bi odbilo pokriće investitoru koji nije bio u mogućnosti istaknuti svoj zahtjev za naknadom štete na vrijeme.",
+   "searched": "",
+   "explanation": "The Directive forbids relying on expiry of the filing period against an investor who was unable to claim in time and sets no outer limit. Art. 268(1) gives such an investor only until one year after publication of the Agency's decision, so a client prevented for longer (illness, absence, late-opened estate) is refused cover.",
+   "defence": "A long-stop period serves legal certainty, and Art. 268(2) shows a general five-year time bar; a court might accept one year as a reasonable limit, but the Directive text contains no such exception.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E12-03",
+  "a": {
+   "id": "E12-4",
+   "bylaw": "2011/125/2498",
+   "title": "Kazneni zakon",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 259 st. 1 (2017/101/2322)",
+   "bylaw_quote": null,
+   "eu_celex": "32014L0057",
+   "law_provision": "Direktiva 2014/57/EU čl. 3 st. 7, čl. 4 st. 4 i čl. 6 st. 2",
+   "law_quote": "daljnje objavljivanje preporuka ili poticanja drugih iz članka 3. stavka 6. predstavlja nezakonito objavljivanje povlaštenih informacija",
+   "searched": "nn_search 'preporuk* povlašten* informacij* kazn*' and 'korištenj* preporuk* povlašten* informacij*' (laws and all): only ZTK misdemeanours (art. 714-716), the old 2008 ZTK and unrelated acts; grep of ZTK today's text for criminal offences: none on market abuse; KZ art. 259, 260, 34, 36-38 and 14 read.",
+   "explanation": "MAD requires that using a recommendation or inducement, knowing it is based on inside information (Art. 3(7)), and passing such a recommendation on (Art. 4(4)) be crimes, at least in serious intentional cases. KZ art. 259(1) reaches only a person who himself possesses inside information ('raspolažući povlaštenom informacijom') and only disclosure of the information itself, so a second-hand tippee who trades on or forwards a tip without knowing the underlying information commits no offence under it. The gap concerns criminal liability only; MAR's administrative prohibitions and ZTK misdemeanours remain.",
+   "defence": "The opening words 'suprotno propisima o tržištu kapitala' import MAR Arts 8(3) and 10(2), and a recommendation known to rest on inside information could itself be treated as inside information. That strains the elements of art. 259(1) against the principle of legality.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E12-04",
+  "a": {
+   "id": "E12-5",
+   "bylaw": "2018/65/1329",
+   "title": "Zakon o tržištu kapitala",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 34 (2021/83/1515 čl. 16)",
+   "bylaw_quote": null,
+   "eu_celex": "32013L0036",
+   "law_provision": "Direktiva 2013/36/EU čl. 88 st. 2",
+   "law_quote": "Države članice osiguravaju da institucije koje su značajne u smislu njihove veličine, interne organizacije i vrste, opsega i složenosti njihovih poslova, uspostave odbor za imenovanja",
+   "searched": "ZTK today's text grep 'odbor za imenovanja' (only art. 289, 291, 700: market operator), 'značajnog investicijskog' (none); nn_search 'odbor* za imenovanj* investicijsk* društv*'; Pravilniks 2018/89/1754, 2022/65/943, 2021/36/756, 2018/110/2135 read for 'odbor za imenovanja' (2021/36/756 mentions it only 'ako je osnovan').",
+   "explanation": "MiFID II Art. 9(1) (text not checked) applies CRD Arts 88 and 91 to investment firms, so significant investment firms need a nomination committee. Since 2021 art. 34 requires only risk and remuneration committees; the definition of a significant investment firm was dropped, and Pravilnik amendment 2022/65/943 deleted the implementing provisions (art. 33-42). Only the market operator (art. 289(10)) still has the duty.",
+   "defence": "After the IFR/IFD reform a legislator may consider that CRD governance rules on significance no longer fit investment firms (IFD provides only risk and remuneration committees). That depends on the current wording of MiFID Art. 9, which is not in the cache.",
+   "needs": [
+    "32014L0065"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

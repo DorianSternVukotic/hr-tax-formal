@@ -61,6 +61,8 @@ vezati uz dva točna citata (kod `eu_missing`: citat EU-a i upiti kojima ste tra
   točku na koju članak EU-a doista upućuje.
 - **Razumno čitanje u skladu s direktivom.** »Može se odobriti«, »odgovarajući«, »zamjenski« i sl. redovito se mogu čitati u
   skladu s direktivom. To je `pitanje`, a ne nalaz.
+- **Odredba EU-a koja se još ne primjenjuje.** Ako se uredba ili direktiva primjenjuje tek od budućeg datuma, to nije sukob:
+  upišite `pitanje` i datum. U kaznenim stvarima prije `eu_missing` pročitajte i ZKP (žalbe, nadležnost sudova, čl. 557.a i d.).
 - **Ovlast države članice u susjednom stavku** (privremena odstupanja, redoslijed prvenstva, izbor sankcije).
 - **Pretjerana tvrdnja.** Pravni zastupnik države oslabio je 6 od 16 potvrđenih nalaza jer su bili preširoki. Napišite točno
   na koga se odredba odnosi (npr. samo djela do 5 godina zatvora, samo trajni rad), od kada vrijedi i što osobi ipak ostaje.

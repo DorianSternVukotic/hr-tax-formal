@@ -1,0 +1,36 @@
+[
+ {
+  "id": "E35-1",
+  "bylaw": "2017/102/2342",
+  "title": "No generally binding ban on keeping sows and gilts tethered: the Act allows tethering and the pig rulebook bans only building or converting tether housing",
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 42 st. 3 i 4 (2017/102/2342); čl. 39 st. 6 (2017/102/2342)",
+  "bylaw_quote": null,
+  "eu_celex": "32008L0120",
+  "law_provision": "Direktiva 2008/120/EZ čl. 3 st. 3",
+  "law_quote": "Od 1. siječnja 2006. zabranjeno je korištenje priveza za krmače i nazimice.",
+  "searched": "nn_search over all acts: 'krmač* privez*', 'svinj* privez*', 'nazimic* privez*', 'privez* krmač*', 'krmač* vezan*'. 2010/119/3103 čl. 3 st. 3 bans only building or converting tether housing. 2005/136/2550 čl. 44 had 'Vezanje krmača i nazimica je zabranjeno', but 2010/119/3103 čl. 11 repealed čl. 38-59 of that rulebook and did not carry the sentence over. 2026/75/897 čl. 12 (CAP conditionality rulebook) does say sows and gilts may not be kept tethered, but it is a condition for aid recipients. 2010/44/1125 (general farm animals) provides for tethered animals. The hits in payment-scheme acts were unrelated.",
+  "explanation": "The Directive requires Member States to ensure that the use of tethers for sows and gilts is prohibited from 2006. The Act permits tethering of farmed animals if they get a daily untethered period and are tied without pain (čl. 42 st. 3-4) and leaves pig keeping to a rulebook. The rulebook in force (2010/119/3103) transposes only the ban on building or converting tether housing, having repealed the earlier express ban on tethering. The gap matters for keepers outside CAP conditionality, especially in periods and holdings not covered by the group-housing duty (around farrowing, lactation, the first four weeks after service, holdings under 10 sows).",
+  "defence": "Group housing under čl. 3 st. 4 of the rulebook excludes tethers for much of pregnancy; čl. 5 st. 2 t. 19 of the Act bans restricting movement in a way that causes pain, suffering or fear; and the conditionality rules state the ban for most commercial pig farms.",
+  "needs": [],
+  "confidence": "sigurno",
+  "severity": "medium"
+ },
+ {
+  "id": "E35-2",
+  "bylaw": "2017/102/2342",
+  "title": "Procedures with long-lasting suffering are banned even where the suffering is not severe, with no safeguard derogation",
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 24 st. 2 t. 1 (2017/102/2342)",
+  "bylaw_quote": "ako su životinje tijekom pokusa izložene dugotrajnoj patnji i tjeskobi koju nije moguće olakšati",
+  "eu_celex": "32010L0063",
+  "law_provision": "Direktiva 2010/63/EU čl. 15 st. 2 (s čl. 2 st. 1 i čl. 55 st. 3)",
+  "law_quote": "države članice osiguravaju da se postupak ne izvede ako bi prouzročio jaku bol, patnju ili stres, za koje je vjerojatno da bi bili dugotrajni te ih se ne bi moglo olakšati.",
+  "searched": "2006/135/3045 (pokus provisions, čl. 20-33): no such ban found, so it does not appear to be a measure in force on 9 November 2010; the wording appears in 2013/37/669. 2026/48/591 čl. 14 st. 2 and čl. 50 st. 3 follow the Directive (severe pain, plus a temporary safeguard permission).",
+  "explanation": "The Directive prohibits procedures causing severe pain, suffering or distress that is likely to be long-lasting and cannot be ameliorated, subject to a safeguard clause. The Act drops the severity threshold, so any long-lasting unrelievable suffering and distress, including moderate, rules out the procedure. Stricter national measures are allowed only if they were in force on 9 November 2010. The Act's absolute wording also leaves no room for the temporary permission that the 2026 rulebook provides in čl. 50 st. 3.",
+  "defence": "'Patnja i tjeskoba' that cannot be relieved and is prolonged can be read as meaning severe suffering, in line with the Directive and with čl. 14 st. 2 of the rulebook; the cases where the difference matters are few.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "low"
+ }
+]

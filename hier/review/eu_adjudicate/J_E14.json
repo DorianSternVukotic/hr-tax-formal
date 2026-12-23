@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E14-00",
+  "a": {
+   "id": "E14-1",
+   "bylaw": "2018/65/1329",
+   "title": "Zakon o tržištu kapitala",
+   "category": "eu_missing",
+   "bylaw_provision": "none (nearest: čl. 354.a, added by 2026/123/1465)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L2810",
+   "law_provision": "Direktiva (EU) 2024/2810 čl. 3. st. 4.",
+   "law_quote": "Države članice osiguravaju da investicijska društva i tržišni operateri koji upravljaju MTP-om ne sprečavaju uvrštenje dionica društva za trgovanje na temelju toga što je društvo uvelo strukturu dionica s višestrukim pravom glasa",
+   "searched": "tools/nn_search.py 'višestruk* pravom glasa' (with and without --laws-only), 'multilateraln* višestruk*', 'dionic* višestruk* MTP uvrštenj*', 'struktur* višestruk* glasačk*', 'više glasova dionic*'; read NN 142/2026 in full and ZTK čl. 352-354.a; the hits are only disclosure, definitions and Companies Act rules on issuing the shares.",
+   "explanation": "Croatia transposed Directive 2024/2810 through NN 123/2026 (capital market) and NN 142/2026 (Companies Act). Neither act, nor any other text found in the cache, forbids an MTP operator to refuse admission of shares because the company has a multiple-vote share structure. NN 142/2026 gives the company the right to issue such shares, and NN 123/2026 only adds disclosure and identification duties (čl. 354.a). The duty is clear and unconditional, and the transposition deadline (5 December 2026) has passed. It concerns only admission to MTPs.",
+   "defence": "An MTP's admission criteria must be objective and transparent, and a refusal aimed at a structure the Companies Act expressly allows could be challenged under general law or through HANFA's control of MTP rules; no operator rule actually excluding such companies was checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E14-01",
+  "a": {
+   "id": "E14-2",
+   "bylaw": "2018/65/1329",
+   "title": "Zakon o tržištu kapitala",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 94. st. 6. uvodna rečenica (2026/123/1465; st. 3. replaced by the same act)",
+   "bylaw_quote": "smatra se da su u odnosu na te poticaje ispunjeni uvjeti iz stavaka 3. do 5. ovoga članka ako su kumulativno ispunjeni svi sljedeći uvjeti",
+   "eu_celex": "32024L2811",
+   "law_provision": "Direktiva (EU) 2024/2811 čl. 1. t. 2. (b) (Direktiva 2014/65/EU čl. 24. st. 9.a)",
+   "law_quote": "Pružanje istraživanja od strane trećih strana investicijskom društvu koje klijentima pruža usluge upravljanja portfeljem ili druge investicijske ili pomoćne usluge smatra se ispunjavanjem obveza iz stavka 1. ako",
+   "searched": "",
+   "explanation": "The Directive says that third-party research which meets the listed conditions is regarded as fulfilling the firm's obligations under Article 24(1). The Croatian text instead deems the 'conditions of paragraphs 3 to 5' met: after NN 123/2026 these are account-keeping rules (st. 3), client information on the account (st. 4) and a definition (st. 5). NN 123/2026 also overwrote the old st. 3, which was the rule that research paid from own funds or a research account is not an inducement (renumbered from st. 1 by NN 83/2021). The article therefore no longer says that compliant research, bundled payment included, satisfies the inducement rules or the best-interest duty. This affects legal certainty for investment firms, notably in portfolio management and independent advice, where čl. 93 bans inducements.",
+   "defence": "The words 'in relation to those inducements' and the heading of čl. 94 let a court read st. 6 as a safe harbour from the inducement rules, which gives the same result as the Directive; čl. 91(6)5 also still refers to research not treated as inducement under Agency rules.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

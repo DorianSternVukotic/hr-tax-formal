@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E27-00",
+  "a": {
+   "id": "E27-1",
+   "bylaw": "2021/110/1926",
+   "title": "Zakon o sjemenu, sadnom materijalu i priznavanju sorti poljoprivrednog bilja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 35 st. 2 and čl. 47 st. 1 al. 4 (2021/110/1926)",
+   "bylaw_quote": "prijaviti proizvodnju sadnog materijala za službeni nadzor ako je sorta upisana u Sortnu listu Republike Hrvatske ili u neku od sortnih lista država članica Europske unije",
+   "eu_celex": "32014L0098",
+   "law_provision": "Direktiva 2014/98/EU čl. 5 st. 3; čl. 25 st. 1 (b), (c)",
+   "law_quote": "do registracije sorte dotična matična biljka i materijal dobiven od nje može se upotrebljavati samo za proizvodnju osnovnoga ili certificiranog materijala",
+   "searched": "Zakon čl. 3, 34-53 read; the Pravilnik 2023/73/1199 čl. 17, 27 and 45 allow applications and officially recognised descriptions; nn_index.jsonl shows no amending act by title after 2021/110/1926 (amendments inside other laws not searched). Directive 2008/90/EC čl. 7 st. 2 (cached, read, outside this pack) also admits protected, applied-for and officially-recognised-description varieties.",
+   "explanation": "The Act lets a supplier produce fruit planting material and register it for official supervision only if the variety is already on the Croatian or another Member State's variety list. Directive 2014/98 lets a pre-basic mother plant be accepted on the description filed with a registration or plant-variety-right application (art. 5(2)(b)-(c), 5(3)) and used for basic or certified material before registration, and lets CAC material be checked against such application descriptions (art. 25(1)(b)-(c)). The Pravilnik transposes these rules (čl. 27(7)-(9), 45(1)) but the Act's listing condition blocks them, for fruit genera only as far as the Directive goes. CAC production is notified rather than registered (čl. 42(2)), but čl. 35(2) and, on one reading, čl. 47(1) still require listing.",
+   "defence": "Čl. 35(2) says when a supplier 'may' produce and register, and čl. 47(1) al. 4 can be read as requiring a list only where a variety list is compulsory for the species ('ako se radi o vrstama bilja za koje je sortna lista obvezna ili ...'); čl. 53(6) lets the minister set conditions for marketing material of unlisted species, so a directive-conforming reading through the implementing rulebook is arguable.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E27-01",
+  "a": {
+   "id": "E27-2",
+   "bylaw": "2023/73/1199",
+   "title": "Pravilnik o stavljanju na tržište reprodukcijskog sadnog materijala i sadnica namijenjenih za proizvodnju voća",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 42 st. 2 (2023/73/1199)",
+   "bylaw_quote": "Certificirane sadnice proizvode se u rasadniku iz certificiranog reprodukcijskog sadnog materijala proizvedenog od osnovnih matičnih biljaka",
+   "eu_celex": "32014L0098",
+   "law_provision": "Direktiva 2014/98/EU čl. 20 st. 2",
+   "law_quote": "Certificirana matična biljka ispunjuje jedan od sljedećih zahtjeva: (a) uzgojena je od predosnovnog materijala; (b) uzgojena je od osnovnog materijala.",
+   "searched": "Read čl. 6(1), 41 and 42 and the 2025/101/1399 amendment (it does not touch čl. 42).",
+   "explanation": "Certified fruit plants may be produced only from certified material that came from basic mother plants, and grafts only onto rootstocks of at least the same category or from certified seed. Under Directive 2014/98 art. 20(2) the certified mother plant may be grown from pre-basic or basic material, and fruit plants are obtained from it; čl. 6(1) of the same Pravilnik also says fruit plants are produced directly from pre-basic, basic or certified material. So certified material from mother plants grown directly from pre-basic material, and pre-basic or basic material used directly, are excluded.",
+   "defence": "Čl. 42(2) describes ordinary nursery practice; čl. 6(1) and 41(3) state the general rule and can be read to prevail.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E27-02",
+  "a": {
+   "id": "E27-3",
+   "bylaw": "2023/73/1199",
+   "title": "Pravilnik o stavljanju na tržište reprodukcijskog sadnog materijala i sadnica namijenjenih za proizvodnju voća",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 42 st. 3-4 (2023/73/1199)",
+   "bylaw_quote": "U slučaju pozitivnog nalaza iz stavka 3. ovoga članka proizvodnja sadnica na toj čestici se odbija.",
+   "eu_celex": "32014L0098",
+   "law_provision": "Direktiva 2014/98/EU čl. 22 st. 2 treći podstavak",
+   "law_quote": "Osim ako je drukčije navedeno, uzorkovanje i ispitivanje ne provode se u slučaju certificiranih sadnica.",
+   "searched": "Annex IV of the Directive and of the Pravilnik searched for soil or nematode rules that would 'provide otherwise' for certified fruit plants: none found. Pravilnik čl. 11(3) and 26(6) read.",
+   "explanation": "For certified fruit plants of the Annex III genera the supplier must register the plot for nematode soil sampling, and a positive result bars production on that plot. The Directive says soil sampling and testing are not carried out for certified fruit plants unless otherwise stated, and the Pravilnik itself repeats that rule in čl. 26(6). This adds a duty and a ban, and contradicts čl. 26(6).",
+   "defence": "Čl. 26(6) also says 'unless otherwise stated' and čl. 42(3)-(4) can be that statement; Member States may protect nursery soil on phytosanitary grounds. The finding does not rest on any rule outside the two texts, which were not checked for such a power.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E27-03",
+  "a": {
+   "id": "E27-4",
+   "bylaw": "2023/73/1199",
+   "title": "Pravilnik o stavljanju na tržište reprodukcijskog sadnog materijala i sadnica namijenjenih za proizvodnju voća",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 39 st. 7 and čl. 34 st. 12 (2023/73/1199)",
+   "bylaw_quote": "ili da pokazuje simptome zaraze štetnim organizmima, odmah se odstranjuje iz nasada u kojem se uzgajaju osnovne matične biljke.",
+   "eu_celex": "32014L0098",
+   "law_provision": "Direktiva 2014/98/EU čl. 16 st. 3 (and čl. 10 st. 3, čl. 15 st. 7)",
+   "law_quote": "u skladu s člankom 15. stavkom 7. ili člankom 15. stavkom 8. odnosno poduzima odgovarajuće mjere u skladu s Prilogom IV.",
+   "searched": "Read čl. 25(6), 31(5) and 38(10), which keep the supplier's option of appropriate measures.",
+   "explanation": "A basic mother plant showing symptoms of any harmful organism (čl. 39(7)), and a pre-basic mother plant showing symptoms of organisms in an EPPO certification scheme (čl. 34(12)), must be removed at once. The Directive lets the supplier either remove the plant or take appropriate measures under Annex IV, and Annex IV tolerates stated percentages of some pests in basic material. The Pravilnik states the Directive's option in čl. 25(6) and 38(10), so it contradicts itself.",
+   "defence": "'Immediately removed from the planting' can be read subject to čl. 25(6) and 38(10); Member States may arguably require stricter handling of mother plants.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E27-09",
+  "a": {
+   "id": "E27-10",
+   "bylaw": "2023/152/2226",
+   "title": "Pravilnik o ekološkom heterogenom materijalu",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 6 st. 3 (2023/152/2226)",
+   "bylaw_quote": "podnosi Ministarstvu zahtjev za upis u Bazu poljoprivrednog reprodukcijskog materijala iz članka 25. Pravilnika o kontrolnom sustavu ekološke poljoprivrede",
+   "eu_celex": "32018R0848",
+   "law_provision": "Uredba (EU) 2018/848 čl. 26 st. 2 and st. 4",
+   "law_quote": "omogućuje da dobrovoljno i besplatno, uz svoja imena i podatke za kontakt, objave informacije",
+   "searched": "Read Pravilnik 2022/110/1625 čl. 25-26: čl. 25(6)-(7) obliges a listed supplier to send updated lists before each quarterly deadline, otherwise the entry is deleted. Reg. 2018/848 čl. 26(1)-(5) read.",
+   "explanation": "Every supplier that produces or markets organic heterogeneous material must apply for entry in the national database of organic reproductive material, which then carries quarterly update duties under the control-system rulebook. Reg. 2018/848 obliges the Member State to run the database and lets operators publish availability, expressly including heterogeneous material, voluntarily and free of charge (art. 26(2), (4)).",
+   "defence": "Art. 26(1) requires a regularly updated database of what is available in the territory and art. 26(5) allows existing systems; 'podnosi zahtjev' can be read as describing the route for a supplier who chooses to be listed.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
