@@ -1,0 +1,36 @@
+[
+ {
+  "id": "E155-1",
+  "bylaw": "2007/79/2475",
+  "title": "Zakon o obveznom zdravstvenom nadzoru radnika profesionalno izloženih azbestu",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 3 st. 3 (2007/79/2475)",
+  "bylaw_quote": "skladištile ili odstranjivale azbest, uz uvjet da je povremena izloženost prelazila razinu maksimalno dopustive koncentracije u vrijeme izloženosti azbestu.",
+  "eu_celex": "32009L0148",
+  "law_provision": "Direktiva 2009/148/EZ čl. 18 st. 4",
+  "law_quote": "Liječnik ili tijelo odgovorno za zdravstveni nadzor radnika može navesti da se zdravstveni nadzor nakon prestanka izloženosti mora nastaviti koliko god vremena smatra da je potrebno za zaštitu zdravlja dotične osobe.",
+  "searched": "nn_search 'azbest*', 'prije početka izlaganja azbest*'; read Pravilnik 2025/15/135 čl. 1-4 and 18-20 (pre-exposure examination and post-exposure advice for every worker doing asbestos work, without any concentration threshold; čl. 18 st. 9 sends continued surveillance to 'posebni propisi'); acts list of the law (2010/139/3538, 2018/111/2149, 2026/48/579 leave čl. 2 'Radnik' and čl. 3 unchanged in substance). Pravilnik 2008/134/3793 was not read article by article. Also checked: čl. 4 disease list against Annex I (narrower on digestive organs, but Annex I and čl. 21 list are indicative, so not reported); čl. 5 st. 2 three-year interval, čl. 6 forty years and čl. 9 register (diagnosed cases are covered by Pravilnik 2025/15/135 čl. 20 st. 1): no conflict.",
+  "explanation": "For workers of employers that handled asbestos only occasionally, the Act counts exposure only if it exceeded the maximum permissible concentration; it also defines the covered worker by employment with an entity seated in Croatia (čl. 2). The Directive's health surveillance applies to every worker exposed to asbestos dust, and a doctor may require it to continue after exposure ends, with no concentration threshold. A former occasional-exposure worker below the threshold is outside the Act's 40-year programme, even where a doctor advised continued surveillance. Surveillance before and during employment is not affected, since Pravilnik 2025/15/135 čl. 18 has no such threshold.",
+  "defence": "Art. 18(4) leaves continued post-exposure surveillance to national law and practice; the Act's compulsory 40-year programme goes beyond the Directive, so Croatia may limit who gets it, and Pravilnik 2025/15/135 čl. 18 st. 8-9 lets the doctor prescribe further surveillance under other rules (e.g. general health insurance). The seat condition concerns a national benefit; its compatibility with free movement of workers (TFEU, Regulation 883/2004) was not checked.",
+  "needs": [],
+  "confidence": "pitanje",
+  "severity": "low"
+ },
+ {
+  "id": "E155-2",
+  "bylaw": "2025/15/135",
+  "title": "Pravilnik o zaštiti radnika od rizika zbog izlaganja azbestu (outside the batch's listed acts; found while checking where the law's gaps are filled)",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 18 st. 3 (2025/15/135)",
+  "bylaw_quote": "mora voditi i čuvati zdravstvenu dokumentaciju za svakog radnika u skladu s posebnim propisima još najmanje 40 godina od prvog izlaganja radnika prašini azbesta",
+  "eu_celex": "32009L0148",
+  "law_provision": "Direktiva 2009/148/EZ čl. 19 st. 3",
+  "law_quote": "Evidencija iz stavka 2. i zdravstveni kartoni iz četvrtog podstavka članka 18. stavka 2. čuvaju se najmanje 40 godina od prestanka izlaganja",
+  "searched": "nn_search '40 godina* izlaganja', 'zdravstven* dokumentacij* 40 godina', 'medicinsk* dokumentacij* čuva* godina* izlaganj*', 'rok* čuvanja medicinske dokumentacije medicini rada'. Found: the same Pravilnik čl. 19 st. 5 counts the employer's record correctly from the end of exposure; Pravilnik 2018/91/1774 čl. 17 st. 4 (as amended by 2023/148/2098) keeps personal records of medical examinations for carcinogens 40 years after exposure ends, and its čl. 1 st. 6 applies it to asbestos only where it gives a higher level than Directive 2009/148/EZ; asbestos Pravilnik čl. 1 st. 3 applies the more favourable carcinogen rules.",
+  "explanation": "The medical file of an asbestos worker need only be kept 40 years from the first exposure, while the Directive counts the 40 years from the end of exposure. The difference equals the whole duration of exposure, so for long exposures the file may lawfully be destroyed decades early, within the latency period of mesothelioma. The same Pravilnik uses the correct starting point for the employer's record in čl. 19 st. 5.",
+  "defence": "'Najmanje' is only a floor and the paragraph refers to special rules; asbestos Pravilnik čl. 1 st. 3 brings in the carcinogen rule (2018/91/1774 čl. 17 st. 4: 40 years after exposure ends), so read consistently with the Directive the longer period applies, although čl. 1 st. 6 of 2018/91/1774 limits that route to cases where it is stricter than the Directive.",
+  "needs": [],
+  "confidence": "pitanje",
+  "severity": "low"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E148-00",
+  "a": {
+   "id": "E148-1",
+   "bylaw": "2005/151/2921",
+   "title": "Passenger in an unregistered vehicle without plates gets no compensation from the motor liability insurer",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 23 st. 1 toč. 4 (2013/76/1526)",
+   "bylaw_quote": "4. suputnik koji je dragovoljno ušao u neregistrirano vozilo bez istaknutih registarskih oznaka na vozilu, ako osiguratelj dokaže da je ta okolnost suputniku bila poznata",
+   "eu_celex": "32009L0103",
+   "law_provision": "Direktiva 2009/103/EZ čl. 12 st. 1",
+   "law_quote": "osiguranje iz članka 3. pokriva odgovornost za tjelesne ozljede svih putnika osim vozača, nastale upotrebom vozila.",
+   "searched": "Read art 23 (rebuilt from 2013/76/1526 art 11, 2014/152/2870 art 3, 2023/155/2364 art 14), art 13 and art 10(2) of the Directive. Art 13(1) allows only the stolen-vehicle defence against a passenger; art 10(2) only the knowingly-uninsured defence of the compensation body (that is point 5 of art 23).",
+   "explanation": "An insurer (so the vehicle is insured) may refuse a passenger all compensation because the passenger knew the vehicle was unregistered and carried no plates. The Directive requires cover for personal injury of all passengers other than the driver and knows no exception for registration status; the only passenger-knowledge defences are a stolen vehicle (art 13(1)) and an uninsured vehicle (art 10(2)). The exclusion covers both personal injury and property damage and is a statutory bar, so it cannot be read away; the passenger keeps only a claim against the liable persons themselves. CJEU case law not checked.",
+   "defence": "Art 3 third paragraph lets Member States determine the extent of liability covered and the terms of cover, and a passenger who knowingly boards an unregistered vehicle accepts an unlawful risk that could be treated like an uninsured vehicle.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E148-01",
+  "a": {
+   "id": "E148-2",
+   "bylaw": "2005/151/2921",
+   "title": "Passenger-knowledge exclusion extends from stolen vehicles to any unauthorised driver",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 23 st. 1 toč. 3 (2005/151/2921)",
+   "bylaw_quote": "3. suputnik koji je dragovoljno ušao u vozilo\nkojim je uzrokovana šteta a kojim je upravljao neovlašteni vozač, ako\nosiguratelj dokaže da je ta okolnost suputniku bila poznata",
+   "eu_celex": "32009L0103",
+   "law_provision": "Direktiva 2009/103/EZ čl. 13 st. 1 drugi podstavak",
+   "law_quote": "odredba ili klauzula iz točke (a) prvog podstavka može se upotrijebiti protiv osoba koje su dobrovoljno ušle u vozilo koje je prouzročilo štetu ili ozljedu ako osiguravatelj može dokazati da su znale da je vozilo ukradeno.",
+   "searched": "Art 25(2) of the law (definition of unauthorised driver: used without the owner's consent, not the owner's employee or household member, not handed the vehicle); art 25(1) refers back to art 23(1)(3).",
+   "explanation": "The Directive lets the insurer resist a passenger only if the passenger knew the vehicle was stolen. The Croatian law applies the defence whenever the passenger knew the driver was 'unauthorised', which under art 25(2) includes mere use without the owner's consent, for example by an acquaintance who took the car without asking. Such passengers lose both injury and property compensation.",
+   "defence": "Art 25(2) already removes employees, household members and persons given possession, so 'unauthorised' is close to unlawful taking and can be read in conformity with the Directive as 'stolen or taken by force'.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E148-02",
+  "a": {
+   "id": "E148-3",
+   "bylaw": "2005/151/2921",
+   "title": "Court action against the tortfeasor bars a claim to the compensation body",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 59 st. 1 (2005/151/2921)",
+   "bylaw_quote": "izravno protiv prouzročitelja prometne nezgode ili\nodgovornog osiguratelja pokrenula sudski postupak, odštetni zahtjev ne može\nuputiti Uredu za naknadu.",
+   "eu_celex": "32009L0103",
+   "law_provision": "Direktiva 2009/103/EZ čl. 24 st. 1 treći podstavak",
+   "law_quote": "Oštećene osobe ne mogu međutim podnijeti odštetni zahtjev tijelu za naknadu štete ako su poduzele pravne korake izravno protiv društva za osiguranje.",
+   "searched": "Arts 57-60 of the law; no later amendment of art 59 in 2009/36/797, 2009/75/1793, 2013/76/1526, 2014/152/2870 or 2023/155/2364 (2013 only changes 'nezgoda' terminology).",
+   "explanation": "The Directive excludes the compensation body only where the injured person has taken legal action directly against the insurer. The Croatian law also excludes anyone who has sued the person who caused the accident. A resident injured abroad who sued the driver therefore loses the route to the Ured za naknadu, although art 24(1) forbids conditions other than those in the Directive.",
+   "defence": "The predecessor scheme is subsidiary and a person pursuing the tortfeasor in court has chosen another remedy; the added case is marginal because action against the driver rarely precedes a claim to the insurer.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E148-03",
+  "a": {
+   "id": "E148-4",
+   "bylaw": "2005/151/2921",
+   "title": "Two-month period for unidentified vehicle or insurer runs from the claim, not from the accident",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 57 st. 4 toč. 3 (2005/151/2921)",
+   "bylaw_quote": "3. ako nije bilo moguće u roku od dva mjeseca od\ndana podnošenja odštetnog zahtjeva identificirati vozilo odnosno odgovornog\nosiguratelja.",
+   "eu_celex": "32009L0103",
+   "law_provision": "Direktiva 2009/103/EZ čl. 25 st. 1",
+   "law_quote": "Ako je nemoguće utvrditi vozilo ili ako je u roku od dva mjeseca nakon nezgode nemoguće utvrditi društvo za osiguranje, oštećena osoba može zatražiti naknadu štete od tijela za naknadu štete u državi članici u kojoj boravi.",
+   "searched": "Art 60 of the law repeats the same starting point for the insurer; read art 25 of the Directive and art 30 of the law (unknown vehicle, domestic fund, not this cross-border route).",
+   "explanation": "The Directive allows a claim to the compensation body as soon as the vehicle cannot be identified, and, for the insurer, two months after the accident. Art 57(4)(3) makes the victim wait two months from filing a claim for both cases, and art 60 does so for the insurer. The start of the period is later than the Directive allows and depends on when the claim was filed.",
+   "defence": "Art 60 first sentence lets the victim go to the body immediately where the vehicle cannot be identified, so for unidentified vehicles the law can be read consistently; the insurer delay is only as long as the victim's own delay in filing.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

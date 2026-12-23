@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E136-00",
+  "a": {
+   "id": "E136-1",
+   "bylaw": "2018/66/1330",
+   "title": "Zakon o platnom prometu: grossly negligent payer stays fully liable even where no strong customer authentication was required",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 46 st. 4 in relation to st. 2 toč. 4 (2018/66/1330)",
+   "bylaw_quote": "Platitelj u cijelosti odgovara za izvršene neautorizirane platne transakcije ako su one posljedica prijevarnog postupanja platitelja ili njegova namjernog neispunjenja jedne ili više njegovih obveza iz članka 39. ovoga Zakona ili neispunjenja tih obveza zbog njegove krajnje nepažnje.",
+   "eu_celex": "32015L2366",
+   "law_provision": "Direktiva (EU) 2015/2366 čl. 74 st. 2",
+   "law_quote": "Ako pružatelj platnih usluga platitelja ne zahtijeva pouzdanu autentifikaciju klijenta, platitelj ne snosi financijske gubitke, osim u slučajevima kada je platitelj djelovao s namjerom prijevare.",
+   "searched": "Read čl. 33, 41-46, 69 of the law and čl. 71-74 of the directive; nn_search 'pouzdanu autentifikaciju prijevar* krajnj* nepažnj*' --laws-only (only this law); 2022/114/1685 changes only the amount in čl. 46 st. 1.",
+   "explanation": "Under Art 74(2) a payer whose provider did not require strong customer authentication bears no loss unless he acted fraudulently; gross negligence does not matter. The Croatian exemption in st. 2 is introduced by 'in the case referred to in paragraph 1' (liability capped at EUR 50), while st. 4 imposes full liability for intentional or grossly negligent breach with no carve-out for missing authentication. On the wording, a grossly negligent consumer whose card was used without strong authentication can be made to bear the whole loss. The rule concerns consumers and other payers who have not contracted otherwise.",
+   "defence": "St. 4 can be read as a sub-case of the situations in st. 1, so that st. 2 toč. 4 ('the payer is not liable') still overrides it; a court applying conforming interpretation would reach the directive result.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E136-01",
+  "a": {
+   "id": "E136-2",
+   "bylaw": "2018/66/1330",
+   "title": "Zakon o platnom prometu: rule that a recorded use of the instrument does not by itself prove fraud or gross negligence is missing",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 42 st. 2 i 3 (2018/66/1330)",
+   "bylaw_quote": null,
+   "eu_celex": "32015L2366",
+   "law_provision": "Direktiva (EU) 2015/2366 čl. 72 st. 2",
+   "law_quote": "sama po sebi nije nužno dostatan dokaz da je platitelj autorizirao platnu transakciju niti da je platitelj djelovao s namjerom prijevare ili da je namjerno ili zbog krajnje nepažnje propustio ispuniti jednu ili više obveza iz članka 69.",
+   "searched": "nn_search 'nije nužno dokaz* prijevarn*' --laws-only: only čl. 42 of this law (and the repealed 2009 law 2009/133/3247 čl. 34, which did contain the full rule); read čl. 42-46, 60, 63; Zakon o obveznim odnosima has no specific rule on payment logs (not searched article by article).",
+   "explanation": "Art 72(2) says the provider's record of the use of an instrument is not in itself sufficient evidence of authorisation, nor of fraud, intent or gross negligence by the user. Čl. 42 st. 2 keeps only the authorisation half; the repealed 2009 Act (čl. 34) had both. Čl. 42 st. 3 puts the burden of proving fraud or gross negligence on the provider but does not say that the transaction log alone does not discharge it. The omission affects consumers disputing card or online-banking transactions.",
+   "defence": "Čl. 42 st. 3 already places the burden on the provider, and under the free assessment of evidence a court will not infer gross negligence from a log alone; the law can be applied in conformity with the directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E136-02",
+  "a": {
+   "id": "E136-3",
+   "bylaw": "2018/66/1330",
+   "title": "Zakon o platnom prometu: all payee-initiated transactions are excluded from the execution-time limit",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 54 st. 6 (2018/66/1330)",
+   "bylaw_quote": "Za platne transakcije koje je inicirao primatelj plaćanja ili koje su inicirane preko primatelja plaćanja rokovi izvršenja plaćanja iz ovoga članka ne primjenjuju se.",
+   "eu_celex": "32015L2366",
+   "law_provision": "Direktiva (EU) 2015/2366 čl. 83 st. 1",
+   "law_quote": "Države članice zahtijevaju da pružatelj platnih usluga platitelja osigura da, nakon vremena primitka kako je navedeno u članku 78., iznos platne transakcije bude odobren na računu pružatelja platnih usluga primatelja plaćanja do kraja sljedećeg radnog dana.",
+   "searched": "Read čl. 50, 54, 55, 57, 59 of the law and čl. 78, 82-87 of the directive; 2022/114/1685 changes only čl. 54 st. 1.",
+   "explanation": "Art 83(1) sets a D+1 limit for the payer's provider counted from its receipt of the order and does not exclude orders initiated by or through the payee; Art 83(3) adds, rather than substitutes, a duty on the payee's provider to transmit the order in the agreed time. Čl. 54 st. 6 disapplies every limit in the article to card payments and direct debits, so no statutory deadline binds the payer's provider to fund the payee's provider once it has the order. Čl. 54 st. 7 covers only the transmission by the payee's provider (and, for direct debits, settlement on the due date).",
+   "defence": "Art 83(3) is the special rule for payee-initiated transactions, with timing left to the agreement between payee and provider and, for direct debits, to the due date; card settlement times are governed by scheme rules.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E136-03",
+  "a": {
+   "id": "E136-4",
+   "bylaw": "2018/66/1330",
+   "title": "Zakon o platnom prometu: independent cash-withdrawal exclusion extended from ATMs to POS terminals",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 toč. 15 (2018/66/1330)",
+   "bylaw_quote": "usluge u vezi s podizanjem gotova novca na POS uređajima i na bankomatima trećih osoba koje djeluju u ime jednog ili više izdavatelja platnih kartica",
+   "eu_celex": "32015L2366",
+   "law_provision": "Direktiva (EU) 2015/2366 čl. 3 toč. (o)",
+   "law_quote": "usluge pružatelja usluga za podizanje gotovine na bankomatima djelujući u ime jednog ili više izdavatelja kartica",
+   "searched": "Read čl. 4-6, 15, 16 of the law and čl. 3 and 37 of the directive; čl. 3 toč. (e) (cash back with a purchase) is transposed separately in čl. 5 toč. 5.",
+   "explanation": "The directive exclusion is limited to independent ATM operators. The Croatian law also excludes cash withdrawal on POS devices by third parties acting for card issuers, so a cash-withdrawal service at a POS terminal without a purchase falls outside authorisation, safeguarding and conduct rules (only the fee information of čl. 15 st. 3 remains). In a fully harmonised field (Art 107) a Member State may not widen an exclusion.",
+   "defence": "Withdrawal at a POS terminal is functionally the same as at an ATM, and in practice it is mostly offered with a purchase, which is excluded anyway under Art 3(e).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

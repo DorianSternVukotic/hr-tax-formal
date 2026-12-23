@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E152-00",
+  "a": {
+   "id": "E152-1",
+   "bylaw": "2022/151/2332",
+   "title": "FIU-to-FIU urgent exchange limited to terrorist financing instead of terrorism",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 (2022/151/2332)",
+   "bylaw_quote": "relevantne za obradu ili analizu informacija u vezi s financiranjem terorizma ili organiziranim kriminalom povezanim s financiranjem terorizma",
+   "eu_celex": "32019L1153",
+   "law_provision": "Direktiva (EU) 2019/1153 čl. 9 st. 1",
+   "law_quote": "relevantne za obradu ili analizu informacija u vezi s terorizmom ili organiziranim kriminalom povezanim s terorizmom",
+   "searched": "nn_search: 'financijsk* obavještajn* jedinic* terorizm* razmjen*', 'organiziran* kriminal* povezan* terorizm* \"financijsko-obavještajn\"'; AML Act arts 127-136 read.",
+   "explanation": "Art 9(1) obliges Member States to empower FIUs, in exceptional and urgent cases, to exchange information relevant to terrorism or organised crime associated with terrorism. Art 10 of the Croatian Act replaces 'terrorism' with 'financing of terrorism' in both places. Information on a terrorism case or a terrorism-linked organised crime group with no identified financing element falls outside this power. The AML Act (arts 127-130) also ties FIU exchange to suspicion of money laundering, predicate offences or terrorist financing.",
+   "defence": "Most FIU information on terrorism concerns its financing, and terrorism offences that generate proceeds can be predicate offences under arts 127-130 of the AML Act. 'Relevant to processing information in connection with financing of terrorism' can be read broadly.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E152-01",
+  "a": {
+   "id": "E152-2",
+   "bylaw": "2024/88/1539",
+   "title": "Pravilnik keeps access logs five years from the end of the year, not from creation",
+   "category": "eu_contra",
+   "bylaw_provision": "Pravilnik čl. 7 st. 5 (2024/88/1539)",
+   "bylaw_quote": "Zapis iz stavka 1. ovoga članka čuva se pet godina od isteka godine u kojoj je zapis nastao",
+   "eu_celex": "32019L1153",
+   "law_provision": "Direktiva (EU) 2019/1153 čl. 6 st. 3",
+   "law_quote": "moraju se izbrisati pet godina nakon izrade, osim ako su potrebni za postupke praćenja koji su u tijeku",
+   "searched": "",
+   "explanation": "The Directive requires logs of authorities' register searches to be erased five years after creation, unless needed for ongoing monitoring. The Pravilnik starts the period at the end of the calendar year of creation, so logs can be kept for up to almost six years. It also conflicts with art 7(4) of the parent Act, which counts five years from the date of the search. This affects the personal data of searched persons and of officials.",
+   "defence": "The Act (higher rank) states the correct period and FINA could apply it directly. Art 7(6) of the Pravilnik covers only the monitoring exception.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E152-02",
+  "a": {
+   "id": "E152-3",
+   "bylaw": "2022/151/2332",
+   "title": "Broader and mandatory grounds for the FIU to refuse Europol requests",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 3 (2022/151/2332)",
+   "bylaw_quote": "otkrivanje tih informacija ne bi bilo razmjerno zakonitom interesu fizičke ili pravne osobe",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 32 st. 5, applied by Direktiva (EU) 2019/1153 čl. 12 st. 2",
+   "law_quote": "u iznimnim slučajevima, ako otkrivanje tih informacija očito ne bi bilo razmjerno legitimnim interesima fizičke ili pravne osobe",
+   "searched": "Text of 32015L0849 art 32 (02015L0849-20241230) read from local cache.",
+   "explanation": "Art 12(2) of Directive 2019/1153 applies Art 32(5) of Directive 2015/849 to Europol-FIU exchanges, which allows the proportionality refusal only in exceptional cases and where disclosure would be clearly disproportionate. Art 13(3) of the Act drops both qualifiers and says the FIU 'will not' supply data ('neće dostaviti'). Ordinary disproportionality therefore bars the answer. The investigation, safety and national security grounds have a basis in Art 32(5) or Regulation 2016/794 Art 7(7) and are not challenged here.",
+   "defence": "Art 13(3) is an exception that a court can construe narrowly in line with the Directive, and proportionality already implies a balancing test. Art 8(2) of the same Act keeps 'exceptional cases' only for domestic requests.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E152-03",
+  "a": {
+   "id": "E152-4",
+   "bylaw": "2022/151/2332",
+   "title": "No record of Europol requests to the FIU",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 15 st. 1 (2022/151/2332)",
+   "bylaw_quote": "vodi u elektroničkom obliku evidencije o zahtjevima za informacije iz članaka 8. do 12. ovoga Zakona",
+   "eu_celex": "32019L1153",
+   "law_provision": "Direktiva (EU) 2019/1153 čl. 17",
+   "law_quote": "Države članice osiguravaju da se čuva evidencija koja se odnosi na zahtjeve za informacije na temelju ove Direktive.",
+   "searched": "nn_search: 'evidencij* Europol* zahtjev*', 'Europol* Ured* sprječavanje pranja novca'; AML Act art 147 (our consolidation 2023-01-01) read; hits on passenger-data law rejected.",
+   "explanation": "Art 17 requires records of every information request under the Directive, which includes Europol's requests to the FIU under Art 12. Art 15(1) of the Act limits the records to requests under its arts 8-12 and leaves out art 13, which transposes Art 12. The AML Act's FIU registers (art 147) cover exchanges with foreign FIUs but not Europol. Art 16(2)(4) only requires statistics, not the content listed in Art 17.",
+   "defence": "The FIU's general case management and data protection logging would in practice record Europol requests, and '8. do 12.' may be a drafting slip that the FIU corrects in practice.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E152-04",
+  "a": {
+   "id": "E152-5",
+   "bylaw": "2022/151/2332",
+   "title": "Serious offences list lacks violation of Union restrictive measures",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 3 st. 1 t. 12 i Prilog I (2022/151/2332)",
+   "bylaw_quote": "teška kaznena djela jesu kaznena djela iz Priloga I. Uredbe (EU) 2016/794",
+   "eu_celex": "32016R0794",
+   "law_provision": "Direktiva (EU) 2019/1153 čl. 2 t. 12; Uredba (EU) 2016/794 Prilog I (consolidated 2026-01-11)",
+   "law_quote": "kršenje Unijinih mjera ograničavanja",
+   "searched": "nn_search: 'kršenj* mjera ograničavanja Europol*'; nn_index titles 'Zakon* o olakšavanju uporabe' (no amending act).",
+   "explanation": "The Directive defines serious offences by reference to Annex I of the Europol Regulation. The current Annex I ends with violation of Union restrictive measures. The Act defines them as the list reproduced in its own Prilog I, which has only 30 items and ends with genocide, crimes against humanity and war crimes. Register access, FIU requests and Europol cooperation are therefore not provided for that offence unless another listed category also applies. Which amending act added the item, and from when, was not checked.",
+   "defence": "Art 3(1)(12) refers to Annex I of the Regulation itself and can be read as a dynamic reference, with Prilog I only reproducing it. Conduct may also fall under another listed category.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

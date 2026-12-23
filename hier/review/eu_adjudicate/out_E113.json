@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E113-00",
+  "bylaw": "2025/151/2247",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_penalties",
+  "bylaw_provision": "čl. 12 st. 1 t. 1 i 4, čl. 10 st. 1 i čl. 13 st. 1 t. 3 (2025/151/2247); Zakon o hrani čl. 38 st. 1 t. 6 (2023/18/302)",
+  "bylaw_quote": "ne označi ili na drugi način ne identificira hranu ili hranu za životinje kako bi se omogućila sljedivost",
+  "eu_celex": "32002R0178",
+  "eu_version": "02002R0178-20260101; 02023R0915-20260819",
+  "law_provision": "Uredba (EZ) br. 178/2002 čl. 17 st. 2 treći podstavak i čl. 18 st. 4; Uredba (EU) 2023/915 čl. 5 st. 1 i 2, čl. 6",
+  "law_quote": "Države članice također utvrđuju propise za mjere i sankcije koje se primjenjuju na povrede propisa o hrani i hrani za životinje.",
+  "strongest_defence": "The penalties exist elsewhere and through the same Act. Food Act čl. 38 st. 1 t. 6 fines a company EUR 3,980-9,290 for not labelling or identifying food so that it can be traced under Art 18(4) of Regulation 178/2002, which covers a missing lot mark; the reviewer reported no such fine. Food placed on the market without the required statement of use loses the more lenient treatment: Art 5(1)(c) makes the label a condition for the higher limit, and Art 6(2) applies the ordinary limits, so a lot above them falls under čl. 12 st. 1 t. 1 (EUR 6,630-13,270). For any remaining labelling fault an inspector can order relabelling (čl. 10 st. 1 with Art 138(2)(c) of Regulation 2017/625), and ignoring the order is fined under čl. 13 st. 1 t. 3. This defence holds.",
+  "reason": "Art 17(2) of Regulation 178/2002 asks for a system of measures and penalties that is effective as a whole; it does not require a separate fine for each labelling clause. Croatian law fines the missing lot identification, fines the contaminated lot sold without the label that would have excused it, and backs relabelling orders with a fine. What is left without its own direct fine is a missing statement of intended use on a lot that meets the ordinary limits, or on one an inspector has not yet acted on. It is true that the previous Act (2013/39/721 čl. 10 st. 1 t. 7) had a wider clause and that the new Act does not name Arts 5(2) and 6, but that is a drafting choice within the State's discretion, not a clear breach.",
+  "one_line": "The new Contaminants Act does not name the labelling duties for food meant for sorting or crushing, but missing lot marks, over-limit food sold without the label and ignored relabelling orders can all be fined.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E113-01",
+  "bylaw": "2025/151/2247",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 8 st. 13 i 15 (2025/151/2247)",
+  "bylaw_quote": "Ako se subjekt u poslovanju s hranom ne suprotstavi rezultatima analize sukladno stavku 13. ovoga članka ili se odrekao prava na drugo mišljenje, mjerodavan je rezultat službenog uzorka.",
+  "eu_celex": "32017R0625",
+  "eu_version": "02017R0625-20250105",
+  "law_provision": "Uredba (EU) 2017/625 čl. 35 st. 1 i 3",
+  "law_quote": "Države članice mogu odlučiti da, u slučaju spora između nadležnih tijela i subjekata koji se temelji na drugom stručnom mišljenju iz stavka 1., subjekti mogu zatražiti, o vlastitom trošku, pregled dokumenata prve analize",
+  "strongest_defence": "Art 35(1) is directly applicable and gives the operator the documentary review whether or not the Act repeats it, and Art 35(3) leaves the dispute procedure to the Member State ('mogu odlučiti'), so Croatia may make analysis of the reference sample depend on a counter-analysis. This defence holds.",
+  "reason": "Čl. 8 st. 13-16 regulate when the reference sample is analysed and which laboratory result then counts; they do not forbid the operator to have the sampling and analysis documents reviewed by another qualified expert. The operator receives the sampling record (st. 8) and the results (st. 12), and measures are imposed by a decision in administrative procedure open to appeal or court action (čl. 10 st. 2, 6 and 7), where evidence is freely assessed and expert evidence may be proposed (ZUP čl. 9, 58 and 65). St. 15 can reasonably be read as presupposing a sample taken and analysed according to the EU methods, as čl. 8 st. 1 and čl. 11 st. 1 require, so a review that shows a sampling or laboratory defect can still be used. Whether an authority could treat st. 15 as excluding such a review is a question of practice; the silence of the Act is at most unhelpful drafting.",
+  "one_line": "The Contaminants Act mentions only a second laboratory analysis, but a food business can still rely directly on EU law to have another expert review the sampling and testing documents and use that review in an appeal.",
+  "needs": [],
+  "news": false
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "key": "E153-00",
+  "a": {
+   "id": "E153-1",
+   "bylaw": "2023/39/672",
+   "title": "Zakon o gnojidbenim proizvodima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 25 (2023/39/672)",
+   "bylaw_quote": "Ako se analizom u inspekcijske svrhe utvrdi da HR gnojidbeni proizvodi i EU gnojidbeni proizvodi nisu deklarirani, odnosno prema proizvođačkoj specifikaciji navedene kakvoće, poljoprivredni inspektor donijet će rješenje o zabrani prometa partije navedenog HR i EU gnojidbenog proizvoda.",
+   "eu_celex": "32019R1009",
+   "law_provision": "Uredba (EU) 2019/1009 čl. 38 st. 1 i 4",
+   "law_quote": "Ako relevantni gospodarski subjekt ne poduzme prikladne korektivne mjere u roku navedenom u stavku 1. drugom podstavku, tijela za nadzor nad tržištem poduzimaju sve odgovarajuće privremene mjere",
+   "searched": "Whole Act read: čl. 20(2) refers to art. 38 for EU products presenting a risk, but čl. 25 is not made subject to it; čl. 22 points 5-7 (deadline to remedy, minor labelling faults, ban) read. NN search '2019/1009' finds only this Act. Regulation (EU) 2019/1020 is not among the inputs: not checked.",
+   "explanation": "For EU fertilising products čl. 25 obliges the inspector to ban the batch as soon as an analysis shows it does not have the declared quality. Art 38(1) and (4), to which čl. 20(2) itself refers for products presenting a risk, first require the operator to be asked to bring the product into compliance, withdraw or recall it within a reasonable, proportionate period, and allow provisional bans only if it fails to do so. The mandatory immediate ban leaves no room for that step or for proportionality. The point concerns only EU (CE-marked) products; HR products are not affected. It also creates tension inside the Act between čl. 20(2) and čl. 25.",
+   "defence": "Art 38 governs products presenting a risk, while a false declaration may carry no risk and Art 5 already forbids making a non-compliant product available. 'Declared quality' can be read with the Annex III tolerances, and čl. 25 can be applied after art. 38 in risk cases; market surveillance law may permit immediate measures.",
+   "needs": [
+    "32019R1020"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
