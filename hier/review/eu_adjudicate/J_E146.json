@@ -1,0 +1,202 @@
+[
+ {
+  "key": "E146-00",
+  "a": {
+   "id": "E146-1",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 11 st. 5 (2026/114/1368)",
+   "bylaw_quote": "može obavljati aktivnosti prijavljenog tijela ako Europska komisija i druge države članice ne podnesu prigovor u roku od dva tjedna od prijavljivanja te se takvo tijelo smatra prijavljenim tijelom",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 56 st. 5 i 6",
+   "law_quote": "Predmetno tijelo može obavljati aktivnosti prijavljenog tijela tek nakon što prijava postane valjana.",
+   "searched": "",
+   "explanation": "Under Art 56(6) a notification is valid only the day after the Commission enters the body on the list, and the body may act only then. Čl. 11(5) lets the body act, and deems it notified, once two weeks pass without objection, whether or not it has been listed. Čl. 11(6) treats assignment of an identification number as a separate route, so listing is not a condition of čl. 11(5).",
+   "defence": "Art 56 is directly applicable and prevails; the two-week wording repeats Art 56(5) and the older NLF formula, and in practice a body cannot use a number on the CE mark before the Commission assigns it.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-01",
+  "a": {
+   "id": "E146-2",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 2 (2026/114/1368)",
+   "bylaw_quote": "modul ili module za ocjenjivanje sukladnosti za koje navedeno tijelo tvrdi da je osposobljeno, kao i važeću potvrdu o akreditaciji.",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 55 st. 3",
+   "law_quote": "Ako predmetno tijelo za ocjenjivanje sukladnosti ne može dostaviti potvrdu o akreditaciji, ono tijelu koje provodi prijavljivanje dostavlja svu dokaznu dokumentaciju potrebnu za provjeru",
+   "searched": "",
+   "explanation": "Art 55(2)-(3) lets a conformity assessment body apply without an accreditation certificate by submitting documentary evidence, and Art 56(5) provides a two-month objection period for that route. Čl. 10(2), together with čl. 11(2), makes a valid certificate from the Croatian accreditation body compulsory, so the non-accreditation route is closed.",
+   "defence": "Art 49(2) lets a Member State have assessment and monitoring done by the national accreditation body, and accreditation-only notification is common national practice that a court could accept as organisation of the notification procedure.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-02",
+  "a": {
+   "id": "E146-3",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 20 st. 1 toč. a) (2026/114/1368)",
+   "bylaw_quote": "proizvede i stavi na tržište proizvode dizajnirane i proizvedene protivno zahtjevima za sastav utvrđenima u delegiranim aktima",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 27 st. 1 toč. (a) i čl. 74 st. 1",
+   "law_quote": "da su ti proizvodi dizajnirani i proizvedeni u skladu sa zahtjevima u pogledu svojstava utvrđenima u delegiranim aktima",
+   "searched": "",
+   "explanation": "Art 27(1)(a) covers performance requirements (durability, reparability, energy and resource use and so on), but the manufacturer's offence punishes only breach of composition requirements ('zahtjevima za sastav'). No other item of čl. 20(1) catches a manufacturer breaching performance requirements, although importers (čl. 22(1)(a)) and distributors (čl. 23(1)(a)) are punished for any non-conformity. Penal provisions are construed strictly.",
+   "defence": "The bracketed reference to Art 27(1)(a) shows the intent, so a court may read 'sastav' as a mistranslation; the inspector can still ban or withdraw the product under čl. 15, and čl. 20(1)(d)-(e) catch missing conformity procedures.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-03",
+  "a": {
+   "id": "E146-4",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 20-30 (popis prekršaja); čl. 30 st. 1 (2026/114/1368)",
+   "bylaw_quote": "ako sama uništi ili putem treće osobe ili preda na uništenje neprodane proizvode široke potrošnje, protivno članku 25. Uredbe (EU) 2024/1781.",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 24 st. 1 i 2 i čl. 74 st. 1",
+   "law_quote": "Gospodarski subjekti koji izravno odbacuju neprodane proizvode široke potrošnje ili osiguravaju da se neprodani proizvodi široke potrošnje odbace u njihovo ime objavljuju:",
+   "searched": "nn_search (NN_OFFLINE=1), with and without --laws-only: 'ekološk* dizajn*', 'neprodan* proizvod*', 'ekodizajn*'. Hits read and set aside: Zakon o energetskoj učinkovitosti 2025/155/2318 čl. 56 (energy-related products only, old ecodesign rules), Pravilnik 2015/50/982 (Directive 2009/125/EZ), Zakon o zaštiti potrošača 2026/59/728 (list of EU acts), Zakon o obveznim odnosima 2026/69/833 (list of EU acts), Zakon o državnom inspektoratu (scope). No penalty for Art 24 found; čl. 20-31 of the Act read item by item.",
+   "explanation": "Chapter VI contains two hard duties: the destruction ban (Art 25) and the annual disclosure of discarded unsold consumer products plus supplying proof on request (Art 24). The Act penalises only Art 25. Large enterprises (medium ones from 19 July 2030) that publish nothing or false figures face no sanction, contrary to Art 74(1); the duty already applies.",
+   "defence": "The inspection under čl. 13 covers chapter VI and čl. 15 gives some measures, and large undertakings may report this in the management report, which accounting law polices; čl. 15 has however no measure ordering publication.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-04",
+  "a": {
+   "id": "E146-5",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 20-30 (popis prekršaja); čl. 25 st. 2 toč. b) (2026/114/1368)",
+   "bylaw_quote": "b) je naveo i prikazao druge oznake, obilježja, simbole ili natpise koji bi mogli obmanuti kupce ili potencijalne kupce",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 40 st. 1-5, čl. 17 i čl. 74 st. 1",
+   "law_quote": "Proizvodi obuhvaćeni područjem primjene delegiranog akta donesenog na temelju članka 4. ne stavljaju se na tržište ili se ne stavljaju u uporabu ako su osmišljeni da mijenjaju svoje ponašanje ili svojstva pri ispitivanju",
+   "searched": "nn_search (NN_OFFLINE=1), with and without --laws-only: 'ekološk* dizajn*', 'neprodan* proizvod*', 'ekodizajn*'. Hits read and set aside: Zakon o energetskoj učinkovitosti 2025/155/2318 čl. 56 (energy-related products only, old ecodesign rules), Pravilnik 2015/50/982 (Directive 2009/125/EZ), Zakon o zaštiti potrošača 2026/59/728 (list of EU acts), Zakon o obveznim odnosima 2026/69/833 (list of EU acts), Zakon o državnom inspektoratu (scope). No penalty for Art 40 or Art 17 found in the Act or elsewhere.",
+   "explanation": "No offence covers the anti-circumvention bans of Art 40 (defeat devices, special test instructions, software updates that degrade performance), and chapter VIII is also outside the inspection scope of čl. 13(1). Art 79(2) applies Art 40 already to products under existing Directive 2009/125/EC implementing measures. Art 17 (imitation labels) is only partly covered, by čl. 25(2)(b), where a delegated act requires a label.",
+   "defence": "A defeat device usually means the product does not meet the requirements, so čl. 15 measures and, for importers and distributors, čl. 22(1)(a) and 23(1)(a) apply; a delegated act may not yet exist for new product groups.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-05",
+  "a": {
+   "id": "E146-6",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 13 st. 1 (2026/114/1368)",
+   "bylaw_quote": "u dijelu propisanim poglavljima VI. i VII. Uredbe (EU) 2024/1781, osim članka 37. Uredbe (EU) 2024/1781",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 40 st. 2 (poglavlje VIII.), u vezi s čl. 79 st. 2",
+   "law_quote": "Proizvodi obuhvaćeni područjem primjene delegiranog akta donesenog na temelju članka 4. ne stavljaju se na tržište ili se ne stavljaju u uporabu ako su osmišljeni tako da mijenjaju svoje ponašanje",
+   "searched": "nn_search (NN_OFFLINE=1), with and without --laws-only: 'ekološk* dizajn*', 'neprodan* proizvod*', 'ekodizajn*'. Hits read and set aside: Zakon o energetskoj učinkovitosti 2025/155/2318 čl. 56 (energy-related products only, old ecodesign rules), Pravilnik 2015/50/982 (Directive 2009/125/EZ), Zakon o zaštiti potrošača 2026/59/728 (list of EU acts), Zakon o obveznim odnosima 2026/69/833 (list of EU acts), Zakon o državnom inspektoratu (scope). State Inspectorate Act lists only 'ekodizajn proizvoda povezanih s energijom'.",
+   "explanation": "Čl. 13(1) assigns inspection only for chapters VI and VII. Obligations in other chapters, such as the Art 40 anti-circumvention bans, the Art 17 ban on imitation labels, Art 46 CE-marking rules and Art 71 formal non-compliance, have no designated inspectorate, although Art 79(2) applies Arts 40 and 66-71 to energy products already.",
+   "defence": "Čl. 15(1) speaks of any non-conformity with the Regulation, chapter VII duties refer indirectly to many of these rules, and general market surveillance powers under Regulation 2019/1020 and the State Inspectorate Act can be read to fill the gap.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-06",
+  "a": {
+   "id": "E146-7",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 24 st. 1 toč. c)-e) (2026/114/1368)",
+   "bylaw_quote": "c) u slučaju prodaje na daljinu nije prikazao na vidljiv način kupcima i potencijalnim kupcima oznake",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 31 st. 3",
+   "law_quote": "Trgovci, među ostalim u slučaju prodaje na daljinu:",
+   "searched": "",
+   "explanation": "Art 31(3) binds dealers in all sales, 'including' distance selling: display the label, refer to it in advertising, show no misleading labels. All three offences are limited to distance selling, so a shop that does none of this in store cannot be fined.",
+   "defence": "Čl. 24(1)(a) (access to all relevant information) and čl. 25(2) (advertising and misleading labels, for operators making products available) cover part of the in-store conduct; inspectors can also order compliance.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-07",
+  "a": {
+   "id": "E146-8",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 28 st. 1 toč. d) (2026/114/1368)",
+   "bylaw_quote": "proizvod obuhvaćen delegiranim aktom donesenim na temelju članka 4. Uredbe (EU) 2024/1781 putem prodaje na daljinu ako:",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 36 st. 2",
+   "law_quote": "Gospodarski subjekti tijelima za nadzor tržišta na obrazložen zahtjev dostavljaju:",
+   "searched": "",
+   "explanation": "Art 36(1) is limited to distance sales, but the supply-chain traceability duty in Art 36(2) (who supplied, who was supplied, quantities and models, for ten years) applies to every economic operator. The Act puts the Art 36(2) and (3) offences under an introductory clause limited to distance selling, so other operators who refuse the information are not punishable.",
+   "defence": "Inspectors have general information powers under Art 14(4)(b) of Regulation 2019/1020 and čl. 14(1), and čl. 20(1)(s) and similar items punish some refusals to supply documentation.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-09",
+  "a": {
+   "id": "E146-10",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 23 st. 1 toč. a) (2026/114/1368)",
+   "bylaw_quote": "stavi na raspolaganje na tržištu proizvod koji nije sukladan s delegiranim aktom donesenim na temelju članka 4. Uredbe (EU) 2024/1781",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 30 st. 1-3",
+   "law_quote": "distributeri postupaju s dužnom pažnjom u vezi sa zahtjevima utvrđenima u primjenjivim delegiranim aktima.",
+   "searched": "",
+   "explanation": "Art 30 gives distributors duties of due care and specified checks, and forbids supply only where they consider or have reason to believe the product does not conform. Čl. 23(1)(a) (EUR 5,000-30,000 plus possible procurement exclusion) punishes supplying any non-conforming product, including hidden defects a careful distributor could not detect; items (b)-(e) similarly turn verification duties into results.",
+   "defence": "Misdemeanour liability requires intent or negligence under the Prekršajni zakon, so a court can read the item as punishing only a lack of due care.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E146-10",
+  "a": {
+   "id": "E146-11",
+   "bylaw": "2026/114/1368",
+   "title": "Zakon o provedbi Uredbe (EU) 2024/1781 (ekološki dizajn održivih proizvoda)",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 20 st. 1 toč. s) (2026/114/1368)",
+   "bylaw_quote": "na zahtjev nadležnog tijela ne dostavi sve informacije i dokumentaciju za dokazivanje sukladnosti na jeziku lako razumljivom inspektoru i na način i u rokovima kako to tijelo traži",
+   "eu_celex": "32024R1781",
+   "law_provision": "Uredba (EU) 2024/1781 čl. 27 st. 10",
+   "law_quote": "proizvođači na temelju obrazloženog zahtjeva nadležnog nacionalnog tijela pružaju sve informacije i dokumentaciju",
+   "searched": "",
+   "explanation": "Art 27(10) requires a reasoned request, applies to products covered by a delegated act and gives the manufacturer as long as is necessary up to 15 days. The offence drops the reasoned request and the delegated-act limit and punishes missing whatever deadline and manner the authority chooses, even shorter than the Regulation allows.",
+   "defence": "The bracketed reference to Art 27(10) imports its conditions, and 'as soon as possible' lets the authority fix a short deadline; general administrative law requires proportionate, reasoned acts.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

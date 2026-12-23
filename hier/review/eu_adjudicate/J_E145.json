@@ -1,0 +1,144 @@
+[
+ {
+  "key": "E145-00",
+  "a": {
+   "id": "E145-1",
+   "bylaw": "2021/30/655",
+   "title": "Pravilnik o Službenom registru specijaliziranih subjekata",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 7 st. 1 and čl. 8 st. 1 (2021/30/655)",
+   "bylaw_quote": "Specijalizirani subjekt ovlašćuje se za izdavanje biljnih putovnica ako ima stručnu osobu za biljno zdravstvo",
+   "eu_celex": "32016R2031",
+   "law_provision": "Uredba (EU) 2016/2031 čl. 89 st. 1; Delegirana uredba (EU) 2019/827 čl. 1",
+   "law_quote": "Nadležno tijelo ovlašćuje specijalizirani subjekt za izdavanje biljnih putovnica",
+   "searched": "Read 2019/827 čl. 1-2 in full and 2016/2031 čl. 89-92; nn index for amendments of 2021/30/655 (none found). Annex forms are images and were not read.",
+   "explanation": "Art. 89(1) requires authorisation where the operator has the necessary knowledge and traceability systems, and 2019/827 Art. 1 lets it show knowledge to the authority; neither requires a formally qualified person. The Pravilnik adds that the operator, or an employed or contracted person, must hold at least secondary education and, unless holding 90 hours of plant-protection modules, pass a training body exam (secondary-level candidates must also attend classes) at its own cost (čl. 18). An operator who can demonstrate the knowledge but has only primary education, and engages no qualified person, cannot be authorised.",
+   "defence": "A diploma or exam is a permissible national way of testing the knowledge Art. 89(1)(a) requires; the qualified person can be contracted, and Art. 90(2) itself presupposes trained staff.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E145-01",
+  "a": {
+   "id": "E145-2",
+   "bylaw": "2021/30/655",
+   "title": "Pravilnik o Službenom registru specijaliziranih subjekata",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 7 st. 2 and čl. 8 st. 3 (2021/30/655)",
+   "bylaw_quote": "stečena srednja stručna sprema i pet godina radnog iskustva u drvnoj tehnologiji.",
+   "eu_celex": "32016R2031",
+   "law_provision": "Uredba (EU) 2016/2031 čl. 98 st. 1",
+   "law_quote": "ima potrebno znanje za postupak tretiranja drvenog materijala za pakiranje, drva i drugih predmeta koje se zahtijeva na temelju akata iz članaka 96. i 97.",
+   "searched": "Read čl. 96-98 and čl. 8 st. 3-5 of the Pravilnik; no delegated act under čl. 98(1) is in the inputs (not checked whether one exists).",
+   "explanation": "Art. 98(1) makes authorisation to mark or repair wood packaging depend on two conditions, knowledge and suitable premises with equipment. The Pravilnik also requires a person with a listed wood-technology or forestry qualification or, for anyone else, two to five years of work experience in wood technology, and there is no route by training or exam alone. A firm whose staff have the knowledge (for example after ISPM 15 training) but neither such a diploma nor the years of experience is refused authorisation.",
+   "defence": "Qualifications and experience are the national measure of the \"necessary knowledge\"; the person may be hired under contract.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E145-03",
+  "a": {
+   "id": "E145-4",
+   "bylaw": "2021/30/655",
+   "title": "Pravilnik o Službenom registru specijaliziranih subjekata",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 13 st. 4 and čl. 19 st. 1 (2021/30/655)",
+   "bylaw_quote": "Specijalizirani subjekt osigurava provedbu službene provjere najmanje jednom u dvije kalendarske godine.",
+   "eu_celex": "32016R2031",
+   "law_provision": "Uredba (EU) 2016/2031 čl. 98 st. 3",
+   "law_quote": "Nadležno tijelo barem jednom godišnje nadzire registrirane subjekte ovlaštene na temelju stavaka 1. i 2.",
+   "searched": "Read čl. 98 and čl. 14, 19, 20 st. 3 of the Pravilnik. Regulation (EU) 2017/625 (official controls and fees) is not in the inputs and was not checked.",
+   "explanation": "The Regulation puts supervision of authorised marking operators on the competent authority, at least yearly, and the Pravilnik itself provides that inspection (čl. 20 st. 3). On top of it, čl. 13 st. 4 obliges the operator to arrange, and under čl. 19 pay for, a further \"official check\" by the expert institution every two years.",
+   "defence": "ISPM 15 schemes commonly include periodic audits by an approved body, and 2017/625 may permit delegation of controls and charging for them.",
+   "needs": [
+    "32017R0625"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E145-04",
+  "a": {
+   "id": "E145-5",
+   "bylaw": "2019/127/2552",
+   "title": "Zakon o biljnom zdravstvu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 15 st. 2 alineja 2 (2019/127/2552)",
+   "bylaw_quote": "se utvrdi da specijalizirani subjekt ne udovoljava ili je prestao udovoljavati uvjetima propisanim ovim Zakonom i propisima donesenim na temelju ovoga Zakona.",
+   "eu_celex": "32016R2031",
+   "law_provision": "Uredba (EU) 2016/2031 čl. 66 st. 6",
+   "law_quote": "od tog subjekta zahtijeva da navedene elemente ispravi odmah ili u određenom roku.",
+   "searched": "Read čl. 65-67; searched the law text, 2022/83/1249 and Pravilnik čl. 9 st. 2 and čl. 22 for a prior correction step (none: čl. 9 st. 2 only refers back to čl. 15 st. 2).",
+   "explanation": "Where registration particulars are wrong or the activity has stopped, Art. 66(6) requires the authority first to require correction and only if that fails to amend or revoke, as appropriate. The Act orders deletion as soon as it is established that conditions are not met, with no chance to correct; an operator deleted this way may no longer issue passports or carry on registered activities.",
+   "defence": "ZUP procedure gives a right to be heard, and Art. 66(6) applies directly, so the Ministry can request correction first; the Act's \"conditions\" may go beyond registration particulars.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E145-06",
+  "a": {
+   "id": "E145-7",
+   "bylaw": "2019/127/2552",
+   "title": "Zakon o biljnom zdravstvu",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 24 st. 1 alineja 10 (2022/83/1249)",
+   "bylaw_quote": "podrijetlom iz trećih zemalja ili s područja Republike Hrvatske u određeno zaštićeno područje iz članka 53. stavka 1.",
+   "eu_celex": "32016R2031",
+   "law_provision": "Uredba (EU) 2016/2031 čl. 53 st. 1 and čl. 108",
+   "law_quote": "Određeno bilje, biljne proizvode ili druge predmete podrijetlom iz trećih zemalja ili s područja Unije ne smije se unositi u određena zaštićena područja.",
+   "searched": "Read čl. 24-26 of the Act as amended by 2022/83/1249; nn_search \"2016/2031 kazn*\" (only this Act, plus a poljoprivreda hit unrelated to protected zones).",
+   "explanation": "Art. 53(1) bans introducing the listed items into protected zones from third countries or from anywhere in the Union. The penalty covers only origin in third countries or in Croatia, so bringing banned plants into a protected zone from another Member State is not punishable under this indent, contrary to the duty to penalise infringements.",
+   "defence": "Such a consignment may also breach the special requirements of Art. 54(1) (indent 11) or lack a protected-zone passport (indent for Art. 80(1)), and KZ čl. 206 may apply if a danger of spread follows. Whether Croatia currently has protected zones was not checked.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E145-07",
+  "a": {
+   "id": "E145-8",
+   "bylaw": "2019/127/2552",
+   "title": "Zakon o biljnom zdravstvu",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 25 st. 1 alineja 1 (2022/83/1249)",
+   "bylaw_quote": "karantenske štetne organizme Unije koji se upotrebljavaju u svrhe službenog provođenja testova, znanstvene ili obrazovne svrhe",
+   "eu_celex": "32016R2031",
+   "law_provision": "Uredba (EU) 2016/2031 čl. 5 st. 1 and čl. 108",
+   "law_quote": "Karantenski štetni organizam Unije ne smije se unositi na područje Unije, premještati unutar njega, niti držati, razmnožavati ili puštati unutar područja Unije.",
+   "searched": "Read čl. 24-26 (2022/83/1249); nn_search \"štetn* organiz* bilj* kazn* zatvor*\" and \"karantensk* štetn* organizm* kazni*\" (laws): found KZ čl. 206; older repealed plant-health acts.",
+   "explanation": "The only misdemeanour on quarantine pests themselves concerns those used for tests, science or breeding. Deliberately holding, multiplying, moving or releasing a Union quarantine pest for any other purpose, the core ban of Art. 5(1), has no misdemeanour in this Act.",
+   "defence": "KZ čl. 206 punishes breach of regulations on suppressing spread of plant pests where a danger of spread results, and čl. 24 catches infested consignments through Art. 40, 41 and 43. Holding or multiplying without resulting danger remains uncovered.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E145-08",
+  "a": {
+   "id": "E145-9",
+   "bylaw": "2019/127/2552",
+   "title": "Zakon o biljnom zdravstvu",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 24-26 (2022/83/1249)",
+   "bylaw_quote": "ako ne izvijesti nadležnog inspektora o pojavi štetnog organizma iz članka 14. stavka 1. Uredbe (EU) br. 2016/2031",
+   "eu_celex": "32016R2031",
+   "law_provision": "Uredba (EU) 2016/2031 čl. 108, with čl. 15 st. 1, čl. 95 st. 1 and čl. 97 st. 1",
+   "law_quote": "Države članice utvrđuju pravila o sankcijama koja se primjenjuju na kršenja ove Uredbe",
+   "searched": "Read čl. 24-26 of the Act as amended; nn_search \"2016/2031 kazn*\" and \"biljn* putovnic* kazn*\": no other current penalty found (2021/52/1050 on official controls not read).",
+   "explanation": "No misdemeanour covers a non-professional who fails to report a quarantine pest (Art. 15(1)), an operator who fails to cancel a non-compliant plant passport (Art. 95(1)), or repair of marked wood packaging by an unauthorised person (Art. 97(1)); the same is true of the passport-process duties in Art. 90(1).",
+   "defence": "Inspectors can order measures (čl. 21) and withdraw authorisations; KZ čl. 206 or the official-controls act may cover some cases. Art. 108 leaves the choice of sanctions to the Member State.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

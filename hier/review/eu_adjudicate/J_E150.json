@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E150-00",
+  "a": {
+   "id": "E150-1",
+   "bylaw": "2016/121/2622",
+   "title": "Zakon o alternativnom rješavanju potrošačkih sporova",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 podstavak 9 (2016/121/2622)",
+   "bylaw_quote": "sporove između potrošača i visokih učilišta i javnih znanstvenih instituta",
+   "eu_celex": "32013L0011",
+   "law_provision": "Direktiva 2013/11/EU čl. 2 st. 2 toč. (i)",
+   "law_quote": "javne pružatelje višeg ili visokog obrazovanja",
+   "searched": "Zakon o visokom obrazovanju i znanstvenoj djelatnosti (2022/119/1834) čl. 6-7 and 30: higher education institutions are public or private; ZZP (2022/19/203) čl. 113 sends consumers back to ZARPS.",
+   "explanation": "The Directive excludes only public providers of further or higher education. The Croatian Act excludes disputes with every higher education institution, so consumers in contractual disputes with private universities, faculties or polytechnics (e.g. over tuition) get no ADR entity and procedure under this Act, contrary to Art. 2(1) and 5(1). It also excludes public research institutes, which are not on the Directive's list unless they provide higher education or non-economic services. Courts and ordinary mediation remain available.",
+   "defence": "Private higher education could be called a non-economic service of general interest (Art. 2(2)(c)). That is weak for services paid for under contract, and the Act already excludes such services separately in its third indent.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E150-01",
+  "a": {
+   "id": "E150-2",
+   "bylaw": "2016/121/2622",
+   "title": "Zakon o alternativnom rješavanju potrošačkih sporova",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17 st. 1 podstavak 3 (2016/121/2622)",
+   "bylaw_quote": "postupak alternativnog rješavanja sporova bude besplatan ili dostupan po pristupačnim cijenama za potrošače",
+   "eu_celex": "32013L0011",
+   "law_provision": "Direktiva 2013/11/EU čl. 8 toč. (c)",
+   "law_quote": "postupci ARS besplatni su ili dostupni po simboličnim cijenama za potrošače",
+   "searched": "nn_search for ADR for consumer disputes (laws and all acts): no other provision found that caps consumer fees at a nominal amount.",
+   "explanation": "The Directive allows only no fee or a nominal fee. The Croatian Act allows any 'affordable' price, a higher and vaguer ceiling, so a notified entity may lawfully charge consumers more than a nominal amount. Whether any notified entity actually does so was not checked.",
+   "defence": "'Pristupačne cijene' can be read in conformity with the Directive as meaning nominal fees, and Art. 2(3) and 8(c) are satisfied if every notified entity charges nothing or a token sum.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E150-02",
+  "a": {
+   "id": "E150-3",
+   "bylaw": "2016/121/2622",
+   "title": "Zakon o alternativnom rješavanju potrošačkih sporova",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 1 podstavak 5 (2016/121/2622)",
+   "bylaw_quote": "rješavanje takve vrste spora bi dovelo u pitanje učinkovito djelovanje, cilj ili svrhu postupanja tijela za ARPS",
+   "eu_celex": "32013L0011",
+   "law_provision": "Direktiva 2013/11/EU čl. 5 st. 4 toč. (f)",
+   "law_quote": "rješavanje takve vrste spora bi inače ozbiljno ugrozilo učinkovito djelovanje subjekta za ARS",
+   "searched": "Read čl. 9 as a whole and čl. 15, 26, 27: no seriousness threshold elsewhere.",
+   "explanation": "The Directive's list of refusal grounds is what Member States may allow, and the last one requires that handling the type of dispute would seriously impair effective operation. The Croatian version drops 'seriously' and adds impairment of the 'aim or purpose' of the entity, so an entity may refuse a consumer's complaint on a materially wider ground.",
+   "defence": "Art. 5(4) also forbids rules that significantly impair consumer access, and the Croatian wording can be applied only to serious cases; aim and purpose may be seen as aspects of effective operation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

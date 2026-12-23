@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E131-00",
+  "a": {
+   "id": "E131-1",
+   "bylaw": "2018/25/475",
+   "title": "Temporary provision by EEA legal persons depends in practice on a certificate from the State Geodetic Administration, with a fine for working without it",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 32 st. 4 i čl. 97 st. 4 (2018/25/475)",
+   "bylaw_quote": "strana pravna osoba iz članka 32. stavka 1. ovoga Zakona ako bez potvrde iz članka 32. stavka 4. ovoga Zakona obavlja ili obavi stručni geodetski posao u Republici Hrvatskoj",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 2 točka (b)",
+   "law_quote": "obvezu da pružatelj dobije ovlaštenje od njihovih nadležnih tijela, uključujući unos u registar ili registraciju kod profesionalnog tijela ili udruženja na njihovom državnom području",
+   "searched": "nn_search \"povremen* privremen* geodet*\"; nn_index for amendments of 2018/25/475 (none by title); Zakon o uslugama 2011/80/1702 čl. 2, 3, 14-18 (čl. 15 st. 2 bans registration/special document requirements, but čl. 3 st. 3 gives the sectoral act priority).",
+   "explanation": "Art. 32(1) speaks of a mere declaration, but Art. 32(4) has the State Geodetic Administration issue a certificate and Art. 97(4) fines (25,000-50,000 kn) an EEA legal person that works without it. No deadline or tacit-consent rule exists, so the provider cannot lawfully start until the authority acts: in substance a prior authorisation for a temporary cross-border service. Art. 16(2)(b) of the Services Directive prohibits that, and Art. 16(1) allows only public order, public security, public health or environmental justifications. This concerns only legal persons providing services temporarily; natural persons are covered by Directive 2005/36.",
+   "defence": "Art. 17(6) excludes Title II of Directive 2005/36 and reservation of activities to a profession, so the requirement to employ an authorised engineer may stand. The certificate is expressly not an administrative act and could be read as a mere acknowledgement that the authority must issue at once. Cadastral work might be argued to be connected with official authority (Art. 2(2)(i)).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E131-01",
+  "a": {
+   "id": "E131-2",
+   "bylaw": "2018/25/475",
+   "title": "Declaration for temporary services requires a criminal-record certificate and proof of insurance beyond the closed list of Art. 7",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 26 st. 1 i čl. 97 st. 2 (2018/25/475)",
+   "bylaw_quote": "uvjerenje/dokaz o nekažnjavanju odnosno da mu nije izrečena mjera privremenog ili trajnog oduzimanja prava na obavljanje profesije",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 7 st. 2 točka (e)",
+   "law_quote": "za profesije u sektoru sigurnosti, zdravstvenom sektoru i za profesije povezane s obrazovanjem maloljetnih osoba",
+   "searched": "Zakon o reguliranim profesijama 2015/82/1569 čl. 7 as amended by 2023/123/1698 čl. 6 (criminal record 'isključivo' for security, health and education of minors; only insurance details in the declaration).",
+   "explanation": "Art. 26(1) makes every EEA geodetic engineer attach a clean-record certificate (third indent) and proof of professional insurance (fifth indent). Art. 7(2)(e) allows a criminal-record certificate only for security, health and minor-education professions, and Art. 7(1) allows only details of insurance in the declaration. Art. 97(2) makes failure to attach the Art. 26(1) documents an offence with a minimum fine of 35,000 kn, higher than the 25,000 kn minimum in Art. 95 for domestic operators working without the required consent. The general act on regulated professions states the narrower rule, so the law is also inconsistent with it.",
+   "defence": "'odnosno' can be read as allowing just an attestation that the person is not suspended or banned, which Art. 7(2)(b) permits. Insurance is a substantive condition under Art. 25, and asking for evidence of it is a minor step. Geodesy affects legal certainty of property, which the State might describe as a security matter.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E131-02",
+  "a": {
+   "id": "E131-3",
+   "bylaw": "2018/25/475",
+   "title": "One-year practice requirement for temporary providers ignores the exception for regulated education and training",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 26 st. 3 (2018/25/475)",
+   "bylaw_quote": "dokaz da je podnositelj izjave stručne geodetske poslove u svojstvu odgovorne osobe obavljao u punom ili nepunom radnom vremenu istovjetnog ukupnog trajanja najmanje godinu dana tijekom zadnjih deset godina u državi članici u kojoj ta profesija nije regulirana",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 5 st. 1 točka (b)",
+   "law_quote": "Uvjet godine dana obavljanja profesije ne primjenjuje se ako je obavljanje profesije ili obrazovanje i osposobljavanje za tu profesiju regulirano.",
+   "searched": "2015/82/1569 čl. 6 st. 2 (condition applies only where 'profesija, stručno osposobljavanje i usavršavanje' are not regulated); 2019/70/1452 and 2023/123/1698 amendments to čl. 6 do not change st. 2.",
+   "explanation": "Art. 26(3) requires proof of one year's practice whenever the profession is not regulated in the state the provider comes from. The Directive drops that condition where the education and training leading to the profession are regulated. It affects only providers from states that regulate the training but not the profession. The general act on regulated professions mentions training, so this is at least partly an internal inconsistency.",
+   "defence": "Art. 26(3) only says which proof replaces the authorisation; Art. 25 sends the conditions to the general recognition act, whose Art. 6(2) takes training into account and can be applied by the Chamber.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E134-00",
+  "a": {
+   "id": "E134-1",
+   "bylaw": "2022/151/2329",
+   "title": "Zakon o suzbijanju neprijavljenoga rada",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 18 st. 1 (2022/151/2329)",
+   "bylaw_quote": null,
+   "eu_celex": "32009L0052",
+   "law_provision": "Direktiva 2009/52/EZ čl. 8 st. 1 t. (a)",
+   "law_quote": "države članice osiguravaju da ugovaratelj čiji je poslodavac izravni podugovaratelj mogu, pored ili umjesto poslodavca, odgovarati za plaćanja",
+   "searched": "nn_search: 'ugovaratelj* solidarno podugovaratelj*' --laws-only (hits: this law art 18, posting law 2020/128/2438 art 31, old aliens-act text 2017/69/1605); 'podugovaratelj* nezakonit* boravk*' (none); 'nezakonit* zapošljavanj* podugovaratelj*' (none); 'podizvođač* nezakonit* boravk*', 'glavni izvođač posredničk* podizvođač*' (aliens act 2020/133/2520 art 88 and art 107); 'ugovaratelj* odgovara novčan* kazn* podugovaratelj*' (only posting law art 31). Read consolidated aliens act (2026-06-04) hits for 'podizvođač|izvođač': art 3, art 88(21), art 107(9)-(10). Rejected: posting law art 31 covers only wages of posted workers in construction; art 88(21) only applies employer rules to the subcontractor itself.",
+   "explanation": "Art 8(1)(a) requires that the direct contractor of an employing subcontractor can be liable, in addition to or instead of it, for the Art 5 financial sanctions (which by Art 5(2) include return costs or fines reflecting them). Art 18(1) of the Act, the only general chain-liability rule found, is limited to the worker's due and unpaid wage. No provision making the contractor answer for the subcontractor's fines or return costs was found.",
+   "defence": "The contractor's liability for penalties could be argued to follow from general rules on complicity in offences under the Prekršajni zakon or Kazneni zakon; those, however, require the contractor's own culpable participation, not liability for the employer's sanction.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E134-01",
+  "a": {
+   "id": "E134-2",
+   "bylaw": "2022/151/2329",
+   "title": "Zakon o suzbijanju neprijavljenoga rada",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 18 st. 1 u vezi s čl. 4 st. 1 t. 9 (2022/151/2329)",
+   "bylaw_quote": null,
+   "eu_celex": "32009L0052",
+   "law_provision": "Direktiva 2009/52/EZ čl. 8 st. 2",
+   "law_quote": "države članice osiguravaju da glavni ugovaratelj i svaki međupodugovaratelj, kada su znali da je podugovaratelj zaposlio državljane trećih zemalja s nezakonitim boravkom, mogu odgovarati",
+   "searched": "nn_search: 'ugovaratelj* solidarno podugovaratelj*' --laws-only (hits: this law art 18, posting law 2020/128/2438 art 31, old aliens-act text 2017/69/1605); 'podugovaratelj* nezakonit* boravk*' (none); 'nezakonit* zapošljavanj* podugovaratelj*' (none); 'podizvođač* nezakonit* boravk*', 'glavni izvođač posredničk* podizvođač*' (aliens act 2020/133/2520 art 88 and art 107); 'ugovaratelj* odgovara novčan* kazn* podugovaratelj*' (only posting law art 31). Read consolidated aliens act (2026-06-04) hits for 'podizvođač|izvođač': art 3, art 88(21), art 107(9)-(10). Also 'suradnici mogu neposredno obratiti naručitelju': ZOO 2005/35/707 art 602 gives only a direct claim against the immediate naručitelj up to what it still owes the izvođač.",
+   "explanation": "Art 8(2) requires that the main contractor and every intermediate subcontractor who knew of the illegal employment can be liable. Art 18 reaches only the 'ugovaratelj' who contracted directly with the employing subcontractor. The aliens act (art 107(9)-(10)) provides main and intermediate contractor liability only for seasonal workers, so illegally staying workers in other chains cannot claim from higher tiers.",
+   "defence": "A court might read 'ugovaratelj' in art 18 to apply at each link, or rely on ZOO art 602 or tort liability for a knowing contractor. Art 18(1) speaks only of 'njegov podugovaratelj kao poslodavac', and ZOO art 602 is limited to sums still owed.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E134-02",
+  "a": {
+   "id": "E134-3",
+   "bylaw": "2022/151/2329",
+   "title": "Zakon o suzbijanju neprijavljenoga rada",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 18 st. 3 (2022/151/2329)",
+   "bylaw_quote": "Ugovaratelj odgovara radniku do visine ugovorene plaće za obavljeni rad odnosno pružene usluge radi ispunjenja ugovora sklopljenog između ugovaratelja i njegova podugovaratelja.",
+   "eu_celex": "32009L0052",
+   "law_provision": "Direktiva 2009/52/EZ čl. 6 st. 1 t. (a) u vezi s čl. 8 st. 1 t. (b)",
+   "law_quote": "Pretpostavlja se da dogovorena visina naknade odgovara najmanje visini plaće koja je predviđena mjerodavnim pravom o minimalnim plaćama, kolektivnim ugovorima",
+   "searched": "",
+   "explanation": "The contractor's liability under Art 8(1)(b) must cover the outstanding remuneration of Art 6(1)(a), which is presumed to be at least the minimum, collectively agreed or customary wage. Art 18(3) caps the contractor at the 'agreed wage', without that presumption, although undeclared workers typically have no written or provable agreed wage and art 10(1) of the same Act imposes a median-wage amount on the employer only. A contractor can thus rely on a low or unproven agreed wage against the worker.",
+   "defence": "'Ugovorena plaća' can be read consistently with the directive: an agreed wage below the statutory or collectively agreed minimum is replaced by that minimum by operation of law, and labour law supplies a usual wage where none is agreed (general rules not checked here).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E134-04",
+  "a": {
+   "id": "E134-5",
+   "bylaw": "2022/151/2329",
+   "title": "Zakon o suzbijanju neprijavljenoga rada",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 6 st. 1 (2022/151/2329, izmijenjen 2026/69/835)",
+   "bylaw_quote": null,
+   "eu_celex": "32009L0052",
+   "law_provision": "Direktiva 2009/52/EZ čl. 6 st. 3",
+   "law_quote": "države članice između ostalog osiguravaju da se pretpostavlja da je radni odnos trajao najmanje tri mjeseca, osim ako poslodavac ili posloprimac mogu dokazati drukčije",
+   "searched": "nn_search: 'pretpostavlja* radni odnos trajao najmanje tri mjeseca' (none); 'pretpostav* trajanj* radn* odnos* državljan* treć*' (only unrelated Constitutional Court decisions); 'državljan* trećih zemalj* nezakonit* boravk* tri mjeseca radn* odnos*' (none); 'smatrat će se radnom odnosu najmanje tri mjeseca stran*' (unrelated). Consolidated aliens act (2026-06-04): no duration presumption; art 197 only informs the worker.",
+   "explanation": "The only presumption of duration (six months, art 6(1)) applies 'when the competent inspector in inspection proceedings' finds undeclared work. A worker who sues the employer (or the contractor) for pay without such a finding, for instance after return, gets no presumption of at least three months, which Art 6(3) requires for the purposes of the Art 6(1)(a) and (b) claims.",
+   "defence": "The worker can report to the State Inspectorate, after which the more favourable six-month presumption applies and its record can be used in court; Art 15 allows such more favourable rules. This does not help where no inspection establishes the work.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

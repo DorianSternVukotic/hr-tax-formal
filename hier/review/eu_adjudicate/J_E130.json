@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E130-00",
+  "a": {
+   "id": "E130-1",
+   "bylaw": "2017/130/2982",
+   "title": "Contractual damages cap: cumulative exclusions of Art. 14(4) turned into alternatives",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 45 st. 2 (2017/130/2982)",
+   "bylaw_quote": "za štete koje nisu posljedica tjelesne ozljede ili za štete koje organizator nije prouzročio namjerno ili nepažnjom na iznos koji nije manji od trostruke ukupne cijene paket-aranžmana.",
+   "eu_celex": "32015L2302",
+   "law_provision": "Direktiva (EU) 2015/2302 čl. 14 st. 4",
+   "law_quote": "ako se to ograničenje ne primjenjuje na tjelesne ozljede ili štetu prouzročenu namjerno ili nemarom te ako odšteta ne iznosi manje od trostruke ukupne cijene paket aranžmana.",
+   "searched": "ZOO čl. 345 and 346 (2005/35/707); nn_search 'putovanj* zastar*'; no later amendment of čl. 45 in 2019/25, 2019/98, 2020/42, 2021/70, 2025/126",
+   "explanation": "The Directive allows a contractual cap only if it applies neither to personal injury nor to damage caused intentionally or negligently. The Croatian text validates a cap for damage that is not personal injury OR for damage not caused intentionally or negligently. A clause capping negligently caused non-personal damage (property, extra costs, lost holiday enjoyment) at three times the package price is therefore valid on the wording, as is a cap on personal injury caused without fault. ZOO čl. 345 keeps intent and gross negligence uncapped, so the practical loss concerns mainly ordinary negligence.",
+   "defence": "A court could read 'ili' distributively inside the negation, so that the cap is allowed only for damage that is neither personal injury nor fault-based, in conformity with the Directive; ZOO čl. 345 st. 1 and 4 already protect against caps for intent and gross negligence.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E130-01",
+  "a": {
+   "id": "E130-2",
+   "bylaw": "2017/130/2982",
+   "title": "Off-premises contract definition omits the case where the traveller made the offer off-premises",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 7 točka o ugovoru sklopljenom izvan poslovnih prostorija (2017/130/2982)",
+   "bylaw_quote": "ugovor između trgovca i putnika koji je sklopljen uz istodobnu fizičku prisutnost trgovca i putnika na jednome mjestu koje ne predstavlja poslovne prostorije trgovca, ili koji je sklopljen u poslovnim prostorijama trgovca",
+   "eu_celex": "32011L0083",
+   "law_provision": "Direktiva 2011/83/EU čl. 2 točka 8(b), na koju upućuje Direktiva (EU) 2015/2302 čl. 7 st. 1",
+   "law_quote": "(b) za koji je potrošač dao ponudu u istim okolnostima kao što su okolnosti iz točke (a);",
+   "searched": "full čl. 7 of the Croatian law and čl. 31 st. 6, čl. 37 st. 9; eu_text 32011L0083 art 2",
+   "explanation": "Art. 7(1) second subparagraph of Directive 2015/2302 requires a paper copy (or another durable medium with consent) for off-premises contracts as defined in Art. 2(8) of Directive 2011/83. The Croatian definition reproduces points (a), (c) and (d) but not point (b), where the consumer makes the offer off-premises in the trader's presence. A traveller whose offer is made off-premises and accepted later loses the paper-copy right under čl. 31 st. 6 and the optional 14-day withdrawal under čl. 37 st. 9.",
+   "defence": "Most such situations are caught by the first limb if the contract itself is concluded in joint presence, and the Consumer Protection Act's full definition could be used as an interpretive aid.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E130-02",
+  "a": {
+   "id": "E130-3",
+   "bylaw": "2017/130/2982",
+   "title": "EEA providers providing services cross-border must meet all conditions of the Croatian tourism law",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 5 st. 3 (2017/130/2982)",
+   "bylaw_quote": "mogu u Republici Hrvatskoj pružati usluge u turizmu sukladno propisu kojim se uređuje pravo na poslovni nastan i slobodu pružanja usluga, ako ispunjavaju uvjete za pružanje pojedine usluge u turizmu propisane ovim Zakonom.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 1",
+   "law_quote": "Države članice ne smiju uvjetovati pristup ili izvođenje uslužne djelatnosti na svojem državnom području ispunjavanjem nekog zahtjeva koji ne poštuje sljedeća načela:",
+   "searched": "Zakon o uslugama 2011/80/1702 čl. 2, 3, 14-17 (čl. 3 st. 3 gives the sectoral act priority in case of conflict); čl. 13, 16, 18, 105 of the tourism law",
+   "explanation": "A provider established in another EEA state may serve Croatia only if it meets the conditions 'prescribed by this Act', with no distinction between establishment and temporary provision. Read literally this brings in, for travel agencies, the prior notification to the Ministry (čl. 13) and a full-time employed manager who passed the Croatian exam (čl. 16 and 18), none justified under the public policy, security, health or environment grounds of Art. 16. Zakon o uslugama čl. 3 st. 3 lets the sectoral act prevail over its free-provision rules. Tourist guides are dealt with separately (čl. 70, qualifications regime) and are not covered by this finding.",
+   "defence": "The words 'in accordance with the rules on establishment and freedom to provide services' allow a conforming reading in which only conditions compatible with Art. 16 apply to temporary providers; some conditions also implement Directive 2015/2302.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E130-05",
+  "a": {
+   "id": "E130-6",
+   "bylaw": "2017/130/2982",
+   "title": "Scout, mountaineering and school trips excluded without the 'only occasionally' condition",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 68 (2017/130/2982)",
+   "bylaw_quote": "Odredbe ovoga Zakona ne primjenjuju se na putovanja koja bez svrhe stjecanja dobiti organiziraju:",
+   "eu_celex": "32015L2302",
+   "law_provision": "Direktiva (EU) 2015/2302 čl. 2 st. 2 točka (b)",
+   "law_quote": "(b) paket aranžmane i povezane putne aranžmane koje se omogućuje povremeno i na neprofitnoj osnovi i to samo ograničenoj skupini putnika;",
+   "searched": "čl. 26, 27, 62 of the Croatian law; recitals 19 and 21",
+   "explanation": "The Directive's exclusion requires three cumulative conditions: occasional, non-profit and only for a limited group. Čl. 68 excludes trips of scout associations, the Croatian Mountaineering Association and its members, and certain school trips on a non-profit basis alone. Where such a body organises packages within scope regularly, its members lose the package rules including insolvency protection. Čl. 27 and čl. 62 st. 3 show the legislator elsewhere kept the frequency limit.",
+   "defence": "Such bodies acting for their statutory purposes are not 'traders' under Art. 3(7), and in practice these trips are occasional; scout camps in own facilities are often not a combination of two travel services.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E130-06",
+  "a": {
+   "id": "E130-7",
+   "bylaw": "2017/130/2982",
+   "title": "Mandatory liability insurance for organisers with no recognition of equivalent cover from another Member State",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 53 st. 1 (2017/130/2982)",
+   "bylaw_quote": "Organizator putovanja u paket-aranžmanu dužan je s osiguravateljem sklopiti ugovor o osiguranju od odgovornosti za štetu koju prouzroči putniku neispunjenjem, djelomičnim ispunjenjem ili neurednim ispunjenjem obveza",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 23 st. 2",
+   "law_quote": "države članice ne mogu zahtijevati osiguranje ili jamstvo profesionalne odgovornosti ako je u drugoj državi članici u kojoj već ima poslovni nastan pružatelj već pokriven jamstvom koje je jednakovrijedno",
+   "searched": "čl. 52, 53, 103, 107 of the tourism law; Zakon o uslugama 2011/80/1702 čl. 3 st. 3 and čl. 22",
+   "explanation": "Čl. 53 requires every package organiser to conclude a liability insurance contract and čl. 52 grants mutual recognition only for insolvency protection, not for this insurance. An organiser with an establishment in Croatia that is already covered by equivalent cover taken in another Member State where it is also established must insure again, contrary to Art. 23(2). The requirement also has no basis in Directive 2015/2302, which harmonises organisers' liability but requires no liability insurance.",
+   "defence": "A foreign policy covering the same risks could be accepted as the required contract, since the Act does not require a Croatian insurer; liability insurance as such is outside the Package Travel Directive and allowed by Art. 23(1) for financial-safety risks.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E130-09",
+  "a": {
+   "id": "E130-10",
+   "bylaw": "2017/130/2982",
+   "title": "No penalty for breach of core performance duties (remedy, repatriation, accommodation, transfer costs)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 42 st. 1 (2017/130/2982); čl. 107 st. 1",
+   "bylaw_quote": "organizator je dužan snositi troškove nužnog smještaja najviše do tri noćenja po putniku",
+   "eu_celex": "32015L2302",
+   "law_provision": "Direktiva (EU) 2015/2302 čl. 25",
+   "law_quote": "Države članice utvrđuju pravila o sankcijama koje se primjenjuju na povrede nacionalnih odredaba donesenih na temelju ove Direktive i poduzimaju sve potrebne mjere kako bi osigurale da se one provode.",
+   "searched": "all points of čl. 107-112b and čl. 103-106; nn_search 'repatrijacij* putnik* prekršaj*' (only this Act), 'nesukladnost* putovanj* kazn*' (no hits)",
+   "explanation": "Čl. 107 penalises many duties but none under čl. 40 (remedying non-conformity), čl. 41 st. 6 (repatriation), čl. 42 (necessary accommodation), čl. 34 st. 3-4 (actual transfer costs) or čl. 37 st. 8 (refund after an ordinary termination; point 16 covers only the extraordinary-circumstances case). Čl. 106 allows an inspector's order only for premises, equipment and unreported data changes. For these breaches the traveller has civil remedies but no public sanction was found.",
+   "defence": "Art. 25 leaves the choice of sanctions to Member States; civil remedies (damages, price reduction, termination) can be regarded as effective sanctions, and general consumer protection law on unfair practices and collective redress may apply (not fully checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

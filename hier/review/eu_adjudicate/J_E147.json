@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E147-00",
+  "a": {
+   "id": "E147-1",
+   "bylaw": "2025/136/2009",
+   "title": "National opposition is limited to persons with domicile or seat in Croatia",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 13 st. 1 (2025/136/2009)",
+   "bylaw_quote": "Svaka fizička i pravna osoba koja ima pravni interes i koja ima prebivalište ili sjedište u Republici Hrvatskoj može u roku od dva mjeseca",
+   "eu_celex": "32023R2411",
+   "law_provision": "Uredba (EU) 2023/2411 čl. 15 st. 1",
+   "law_quote": "svaka osoba, koja ima legitiman interes i poslovni nastan ili boravište u državi članici zaduženoj za nacionalnu fazu registracije ili u državama članicama iz kojih dotični proizvod potječe",
+   "searched": "nn_index.jsonl: no later act amending 2025/136/2009; nn_search 'obrtničk* industrijsk* zemljopisn*' returns only this Act and Pravilnik 2026/1/4. Pravilnik 2026/1/4 čl. 8 governs only the content of an opposition and does not widen standing.",
+   "explanation": "The Regulation gives standing to anyone with a legitimate interest who is established or resident in Croatia, or in another Member State from which the product originates. The Act requires domicile (prebivalište) or seat (sjedište) in Croatia. It therefore shuts out residents without domicile, firms established in Croatia through a branch but seated elsewhere, and, for cross-border products, persons from the other states of origin. It also applies to Union-level amendments via čl. 26 st. 5. Art. 25(2) excludes national-level opponents from the Union-level opposition, so some of these persons may have no route to oppose at all.",
+   "defence": "Art. 15(1) is directly applicable and lets Member States set the detailed arrangements; Zavod could read 'prebivalište ili sjedište' broadly as residence or establishment. Persons established only in another Member State can still oppose at Union level under Art. 25. The words domicile and seat are, however, narrower than residence and establishment.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E147-01",
+  "a": {
+   "id": "E147-2",
+   "bylaw": "2025/136/2009",
+   "title": "Only persons domiciled or seated in Croatia may request cancellation",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 27 st. 1 (2025/136/2009)",
+   "bylaw_quote": "Svaka fizička i pravna osoba s pravnim interesom koja ima prebivalište ili sjedište na području Republike Hrvatske može podnijeti Zavodu zahtjev za poništenje",
+   "eu_celex": "32023R2411",
+   "law_provision": "Uredba (EU) 2023/2411 čl. 32 st. 4",
+   "law_quote": "Zahtjev za poništenje na temelju stavaka 1. i 2. može podnijeti nadležno tijelo države članice ili treće zemlje, ili fizička ili pravna osoba s legitimnim interesom.",
+   "searched": "nn_index.jsonl: no later act amending 2025/136/2009; nn_search 'obrtničk* industrijsk* zemljopisn*' returns only this Act and Pravilnik 2026/1/4. Read čl. 27 whole: st. 5 covers grounds or names outside Croatian territorial competence but still presupposes a request under st. 1.",
+   "explanation": "Art. 32(4) lets any natural or legal person with a legitimate interest, and the competent authority of any Member State or third country, request cancellation, with no residence condition. The national phase is run by the state of origin, so for a Croatian indication the request goes through Zavod. The Act admits only persons domiciled or seated in Croatia, so a competitor in another Member State and foreign authorities have no national route. The same restriction applies to opposing a cancellation request (st. 9).",
+   "defence": "Art. 32(6) applies the national-phase steps, including Art. 15, mutatis mutandis, and Art. 15(1) has a residence or establishment link. That link concerns opponents, however, while Art. 32(4) specifically defines who may request cancellation.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E147-02",
+  "a": {
+   "id": "E147-3",
+   "bylaw": "2025/136/2009",
+   "title": "Mandatory third-party conformity control every three years on top of the self-declaration",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 29 st. 8 (2025/136/2009)",
+   "bylaw_quote": "proizvođač je obvezan uz osobnu izjavu koju podnosi Zavodu svake tri godine dostaviti dokaz o izvršenoj kontroli sukladnosti proizvoda sa specifikacijom, koju je provelo tijelo za certificiranje proizvoda ili fizička osoba",
+   "eu_celex": "32023R2411",
+   "law_provision": "Uredba (EU) 2023/2411 čl. 51 st. 2",
+   "law_quote": "Nakon što se proizvod stavi na tržište proizvođači svake tri godine ponovno podnose osobnu izjavu kako bi dokazali kontinuiranu sukladnost proizvoda sa specifikacijom proizvoda.",
+   "searched": "Read čl. 28-29 and Pravilnik 2026/1/4 čl. 12 st. 3, which implements the same requirement; Regulation Arts 51, 52, 55, 65 and recitals 52-55.",
+   "explanation": "Croatia chose the self-declaration system (čl. 28 st. 1), under which the three-yearly proof of continued conformity is the producer's own declaration. Controls are then carried out by the authority or delegated bodies on a risk basis (Art. 51(5)). The Act also obliges every producer to obtain, presumably at its own cost, a control by a certification body or natural person, and makes renewal of the certificate depend on it (st. 5). Recital 52 says third-party checks may supplement but not replace the declaration, and speaks of producers allowing them, not of a compulsory precondition.",
+   "defence": "Art. 52 lets Member States use third-party controls as an alternative, Art. 51(4) does not preclude third-party verification, and Art. 65(2) allows charging for controls. Art. 52 is framed as an alternative to Art. 51, not as an added layer.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E147-03",
+  "a": {
+   "id": "E147-4",
+   "bylaw": "2025/136/2009",
+   "title": "Silence of the applicant leads to automatic upholding of the opposition and refusal",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 16 st. 6 (2025/136/2009)",
+   "bylaw_quote": "Ako se podnositelj zahtjeva za registraciju ne očituje na prigovor u propisanom roku iz stavka 4. ovoga članka, Zavod donosi rješenje o usvajanju prigovora i odbijanju zahtjeva za registraciju",
+   "eu_celex": "32023R2411",
+   "law_provision": "Uredba (EU) 2023/2411 čl. 16 st. 1",
+   "law_quote": "Ako nadležno tijelo nakon ispitivanja zahtjeva i procjene ishoda postupka prigovora, uključujući, ako je to primjenjivo, bilo kakve dogovorene izmjene zahtjeva, utvrdi da su zahtjevi iz ove Uredbe ispunjeni",
+   "searched": "Read čl. 14-16, 26 st. 7 and 27 st. 14, which apply čl. 16 st. 4-7 mutatis mutandis; Regulation Arts 14-17.",
+   "explanation": "Art. 16(1) requires the authority to decide after assessing the application and the outcome of the opposition procedure, and to refuse only if the Regulation's requirements are not met. The Act orders the opposition to be upheld and the application refused merely because the applicant did not comment within 60 days (extendable by 30), without assessing whether the opposition is well founded. The same rule carries over to Union-level amendments (čl. 26 st. 7).",
+   "defence": "Art. 15(1) leaves the detailed opposition arrangements to Member States, which may include procedural deadlines with consequences for default. The applicant gets notice and an extension, and may bring an administrative dispute (čl. 5 st. 3).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E147-04",
+  "a": {
+   "id": "E147-5",
+   "bylaw": "2025/136/2009",
+   "title": "Infringement proceedings must be stayed whenever a cancellation request is pending",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 40 st. 8 (2025/136/2009)",
+   "bylaw_quote": "Sud će odrediti prekid postupka do konačne odluke o zahtjevu za poništenje oznake zemljopisnog podrijetla.",
+   "eu_celex": "32004L0048",
+   "law_provision": "Direktiva 2004/48/EZ čl. 3 st. 1",
+   "law_quote": "Te mjere, postupci i pravna sredstva moraju biti pošteni i pravični, ne smiju biti nepotrebno složeni ili skupi, ili nametati nerazumne vremenske rokove ili neopravdana odlaganja.",
+   "searched": "Read čl. 27 and 40 whole; the Regulation was searched for a rule on staying infringement cases and Arts 32 and 40 contain none.",
+   "explanation": "The court is obliged to stay, with no discretion to assess whether the cancellation request is serious, late or filed only to delay. A final decision needs a national phase and then a decision of EUIPO with appeals, which can take years. This sits uneasily with the Directive's ban on unwarranted delays and its requirement of effective and dissuasive remedies (Art. 3(2)).",
+   "defence": "Validity is a preliminary question and a stay avoids conflicting decisions; Zavod must handle the request urgently (st. 7). Only a person domiciled or seated in Croatia can file (čl. 27 st. 1), and interim measures may arguably still be sought.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E147-05",
+  "a": {
+   "id": "E147-6",
+   "bylaw": "2025/136/2009",
+   "title": "Precautionary seizure of the infringer's property requires threatened irreparable damage",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 37 st. 2 (2025/136/2009)",
+   "bylaw_quote": "te da joj zbog takve povrede prijeti nenadoknadiva šteta, osim privremenih mjera iz stavka 1. ovoga članka sud može odrediti i oduzimanje pokretnina ili nekretnina u vlasništvu protivnika osiguranja",
+   "eu_celex": "32004L0048",
+   "law_provision": "Direktiva 2004/48/EZ čl. 9 st. 2",
+   "law_quote": "države članice osiguravaju da, ako oštećena strana pruži dokaze o okolnostima koje bi mogle ugroziti naknadu štete, sudska tijela mogu iz predostrožnosti naložiti oduzimanje pokretne i nepokretne imovine",
+   "searched": "Read čl. 37 and 40 st. 9, which applies enforcement-security law unless the Act provides otherwise; checked Ovršni zakon 2012/112/2421 čl. 344 and 346.",
+   "explanation": "The Directive makes the measure depend on circumstances likely to endanger recovery of damages in commercial-scale infringements. The Act instead requires a likely threat of irreparable damage, a much higher threshold, since a money claim that may go unpaid is rarely irreparable harm. It affects holders and users of an indication seeking to freeze accounts or property.",
+   "defence": "Through čl. 40 st. 9 the holder can still use Ovršni zakon čl. 344 (danger that collection will be prevented or made considerably harder) to secure the damages claim, so čl. 37 st. 2 may be read as an additional measure. Whether the special rule excludes the general one is a matter of interpretation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

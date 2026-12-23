@@ -1,0 +1,63 @@
+[
+ {
+  "key": "E95-00",
+  "bylaw": "2011/84/1792",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "high",
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 71 st. 1-3 i čl. 73 (2011/84/1792)",
+  "bylaw_quote": "obavijestit će državni odvjetnik, uz navođenje razloga, zavod za socijalnu skrb u županiji i oštećenika s uputom da svoj imovinskopravni zahtjev može ostvarivati u parnici",
+  "eu_celex": "32012L0029",
+  "eu_version": "02012L0029-20260720",
+  "law_provision": "Direktiva 2012/29/EU čl. 11 st. 1 (i st. 3)",
+  "law_quote": "Države članice osiguravaju da žrtve, u skladu sa svojim položajem u odgovarajućim kaznenopravnim sustavima, imaju pravo na preispitivanje odluke o nepoduzimanju kaznenog progona.",
+  "strongest_defence": "ZKP čl. 206.a(2)-(3) (2013/145/3090 čl. 93), applicable through čl. 3 and 48 of the Act, lets a victim who is dissatisfied with the 'actions taken' on the report complain to the higher state attorney, who can order the actions that should have been taken. It fails, though not beyond argument: 206.a concerns information on and performance of actions, opens only two months after the report and carries no notice of a right to review, while the ZKP regulates the review of expediency decisions separately in 206.c(2)-(3), and that complaint is tied to 'rješenje iz stavka 1.', which begins 'Osim kad mu je to dopušteno prema posebnom zakonu'. The argument that the victim has no role in juvenile cases also fails: the same Act gives the injured party a request to the juvenile panel (čl. 70(2), 80(1)) and an appeal (čl. 83(2)).",
+  "reason": "When the state attorney drops a case against a juvenile as not expedient under čl. 71 or 73, although a reasonable suspicion exists, the injured party receives reasons and is told only of the civil claim. No request to the panel and no complaint to the higher state attorney is provided, and čl. 51 bars taking over the prosecution, whereas for adults ZKP 206.c gives a complaint within eight days. The general complaint about a state attorney's office was narrowed by NN 136/2025 (2025/136/2015 čl. 1) to delay and improper conduct. Art 11(5) excepts only decisions resulting in an out-of-court settlement; that may cover the conditional variant in čl. 72, which is left out here. The higher office can take over a case on its own initiative (2018/67/1358 čl. 85), but the victim has no right to demand it. The two latest amendments of the state attorneys' rules of procedure (2026/56/699, 2026/92/1135) are not in the cache and were not checked.",
+  "one_line": "When a prosecutor drops a case against a juvenile as not worthwhile, for offences up to five years or, if a sanction is already running, for others too, the law gives the victim no right to have that decision reviewed, only a civil claim for damages.",
+  "needs": [],
+  "news": true
+ },
+ {
+  "key": "E95-01",
+  "bylaw": "2011/84/1792",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 81 st. 3 (2011/84/1792)",
+  "bylaw_quote": "Ako državni odvjetnik u rokovima iz stavka 1. i 2. ovog članka ne stavi prijedlog za izricanje maloljetničke sankcije smatrat će se da je odustao od vođenja kaznenog postupka.",
+  "eu_celex": "32012L0029",
+  "eu_version": "02012L0029-20260720",
+  "law_provision": "Direktiva 2012/29/EU čl. 11 st. 1 i 3",
+  "law_quote": "Države članice osiguravaju da žrtve, u skladu sa svojim položajem u odgovarajućim kaznenopravnim sustavima, imaju pravo na preispitivanje odluke o nepoduzimanju kaznenog progona.",
+  "strongest_defence": "Art 11 gives a review of a 'decision' not to prosecute, and here no one decides: a statutory time limit protecting the juvenile runs out. Before it does, the victim can ask what has been done and complain to the higher state attorney under ZKP 206.a. Whether the defence stands depends on whether Art 11 also covers an abandonment that the law presumes, which its text does not say. The other route named in the finding, ZKP 206.b, helps little, because it opens only after six months, when the period in čl. 81(1) has normally ended as well.",
+  "reason": "Čl. 81(1) obliges the state attorney to decide within six months (nine with an extension), and čl. 81(3) treats silence as abandonment, with no notice to the victim and no review. In effect this equals a decision not to prosecute, and a reading that lets silence avoid Art 11 would weaken the right. The Directive speaks only of a decision, however, and the texts I could read do not settle whether a presumed one is included. The packet lists three EU court cases on this Directive that are not in the cache; I do not know whether any of them deals with Art 11.",
+  "one_line": "If the prosecutor does nothing for six months (nine with an extension) in a less serious juvenile case, the case lapses without notice to the victim; whether EU law requires a review of such a lapse is open.",
+  "needs": [
+   "62018CJ0038",
+   "62019CJ0603",
+   "62024CJ0239"
+  ],
+  "news": true
+ },
+ {
+  "key": "E95-02",
+  "bylaw": "2011/84/1792",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 2 (2011/84/1792)",
+  "bylaw_quote": null,
+  "eu_celex": "32016L0800",
+  "eu_version": "32016L0800",
+  "law_provision": "Direktiva (EU) 2016/800 čl. 3 drugi stavak",
+  "law_quote": "u slučajevima kada nije jasno ima li osoba 18 godina, pretpostavlja se da je ta osoba dijete.",
+  "strongest_defence": "In dubio pro reo: under ZKP čl. 3 a doubt about facts on which the application of criminal law depends is resolved in favour of the accused, and age is such a fact. It covers only part of the obligation: the rule binds the court when it gives judgment ('sud rješava presudom'), while the Directive's safeguards (counsel, information to parents, medical examination, limits on detention) apply from the first police steps, where no Croatian rule tells the police or the state attorney how to treat a suspect of unclear age.",
+  "reason": "Since NN 126/2019 the Act states that it transposes Directive 2016/800 (2019/126/2528 čl. 1), but čl. 2 defines a juvenile by age at the time of the offence and says nothing about doubt. The legislator wrote the presumption elsewhere: for victims (ZKP čl. 44(3)), for judicial cooperation with EU States (2019/70/1448 čl. 2, now 2026/86/1072 čl. 4) and for third-country nationals in migration matters (Zakon o strancima 2020/133/2520 čl. 217). Searches of the index and a read-through by pattern of the ZKP, the police Act and rulebook and the detention rulebook found no such rule for a domestic suspect or accused. A court or the police may still treat the person as a juvenile by interpreting the law in line with the Directive; I found no case showing the practice.",
+  "one_line": "If it is unclear whether a suspect is under 18, EU law says to presume a child; Croatian law says so for victims and for EU cooperation cases, but not for suspects in ordinary domestic proceedings.",
+  "needs": [],
+  "news": true
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E102-00",
+  "bylaw": "2020/146/2826",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 33 st. 9 (2026/48/581)",
+  "bylaw_quote": "Tražbina iz stavka 8. ovoga članka za koju je između vjerovnika i kreditne institucije ugovoreno da će u postupku prisilne likvidacije kreditne institucije biti nižega isplatnoga reda, u slučaju dvojbe o njezinu redoslijedu naplate, namirivat će se posljednja",
+  "eu_celex": "32014L0059",
+  "eu_version": "02014L0059-20260511",
+  "law_provision": "Direktiva 2014/59/EU čl. 108 st. 3",
+  "law_quote": "Države članice osiguravaju da neosigurane tražbine koje proizlaze iz dužničkih instrumenata koji ispunjavaju uvjete utvrđene u stavku 2. točkama (a), (b) i (c) ovog stavka imaju viši red prvenstva u njihovim nacionalnim propisima",
+  "strongest_defence": "Conforming interpretation, and it stands. Čl. 33 st. 7 excludes from the sixth senior rank the claims named in st. 8-12, and st. 9 is about claims whose lower rank was agreed by contract. Its proviso (only if the claim is not an own-funds item, which st. 11 covers) has little to do unless st. 9 is aimed at contractually subordinated debt outside own funds, i.e. exactly the debt the finding says was forgotten. St. 10 then pays non-preferred senior debt before all lower-ranking claims. Counter-argument: st. 9 literally speaks of 'a claim from st. 8', and st. 8 is a closed list without subordinated debt. That is a drafting defect, not an irreconcilable conflict.",
+  "reason": "The literal gap is real: NN 48/2026 deleted the old st. 7 point 2 and st. 8, which named subordinated debt outside AT1/T2. But three other texts show that contractual subordination still works: transitional čl. 3 st. 2 of NN 48/2026 requires banks to offer annexes so that the rank of lower-ranking and subordinated debt is 'agreed' in line with the Act; Stečajni zakon čl. 139 st. 2 (applied through čl. 7) pays claims with an agreed lower rank after the statutory lower ranks; and čl. 85 st. 1 of the resolution act (2020/146/2827) writes down subordinated debt outside AT1/T2 before non-preferred senior debt. A court can therefore read čl. 33 in line with Art. 108(3), so this is at most a question about poor drafting. No case or official explanatory note on the 2026 wording was available in the cache.",
+  "one_line": "The 2026 ranking rule for failed banks no longer names subordinated loans outside regulatory capital, but it can still be read so that they are paid after non-preferred senior bonds, as EU law requires.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E102-01",
+  "bylaw": "2020/146/2826",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 58 st. 1 (2020/146/2826)",
+  "bylaw_quote": "nad kreditnom institucijom koja ima podružnicu u drugoj državi članici, likvidator će bez odgode o toj odluci obavijestiti i pojedinačno poznate vjerovnike koji svoje prebivalište, boravište ili sjedište imaju u drugim državama članicama.",
+  "eu_celex": "32001L0024",
+  "eu_version": "02001L0024-20140702",
+  "law_provision": "Direktiva 2001/24/EZ čl. 14 st. 1",
+  "law_quote": "Kada je pokrenut postupak likvidacije, upravna ili pravosudna tijela matične države članice ili likvidator bez odgode pojedinačno obavješćuju poznate vjerovnike koji imaju domicil, uobičajeno boravište ili sjedište u nekoj drugoj državi članici",
+  "strongest_defence": "Scope: Art. 1(1) applies the Directive to 'credit institutions and their branches set up in Member States' other than the home state, so it might cover only banks that have such branches. It does not hold on the text: institutions and branches are two separate objects; where the Directive wants a branch condition it says so (Art. 1(2), 'only when'); recital 2 mentions foreign branches as a particular case ('posebno'); Arts. 9(2) and 13 are tied to the host state, while Art. 14(1) is tied to where the creditor lives. Second defence, conforming reading: čl. 59 st. 3 assumes that every creditor from another member state got the čl. 58 notice, and čl. 60 orders regular written information to creditors. It fails because čl. 58 st. 1 states the branch condition expressly and the implementing ordinance (2021/75/1423, čl. 1 st. 2) repeats it; čl. 60 requires neither prompt notice nor the filing deadlines.",
+  "reason": "Art. 14(1) has one exception, for systems where claims need not be filed, and it does not help: čl. 15 st. 3 gives creditors 60 days to file, čl. 29 st. 1 recognises claims filed in time, and Stečajni zakon čl. 257 st. 7 (st. 6 until NN 36/2022; applied through čl. 7) rejects late ones. Searches of all acts found no other notice duty: Stečajni zakon čl. 129-131 provides only for publication and service on listed bodies, its čl. 13.a (NN 36/2022) merely allows electronic notices to creditors in cross-border cases, and Regulation 2015/848, whose Art. 54 has the same duty, excludes credit institutions (Art. 1(2)(b)). The finding is narrower than the reviewer wrote: under čl. 30 the liquidator establishes insured deposits, employee claims and public-law claims himself, so those affected are mainly holders of uninsured deposits, bondholders and trade creditors. Medium, not high: the right to file, online publication and čl. 60 updates remain, and čl. 59 st. 3 itself presupposes the notice.",
+  "one_line": "When a Croatian bank with no branch in another EU country is put into compulsory liquidation, Croatian law does not require the liquidator to notify known creditors in other EU countries individually of the 60-day deadline for filing claims, although the EU directive does; they can still file and can find the notice online.",
+  "needs": [
+   "62012CJ0085",
+   "62014CJ0526"
+  ],
+  "news": true
+ },
+ {
+  "key": "E102-02",
+  "bylaw": "2020/146/2826",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 70 st. 2 (2020/146/2826)",
+  "bylaw_quote": "za ugovore o povratnoj kupnji vrijednosnih papira mjerodavno je pravo koje se primjenjuje na takve ugovore.",
+  "eu_celex": "32001L0024",
+  "eu_version": "02001L0024-20140702",
+  "law_provision": "Direktiva 2001/24/EZ čl. 26 i 27",
+  "law_quote": "Ne dovodeći u pitanje članak 24., transakcije izvršene u kontekstu uređenog tržišta podliježu isključivo ugovornom pravu koji regulira takve transakcije.",
+  "strongest_defence": "The paragraphs have different subjects, and the defence stands. Čl. 70 st. 1 governs the exercise of ownership and other rights in registered instruments (law of the register, account or depository), as in Art. 24; st. 2 and 3 govern repo 'contracts' and regulated-market 'transactions', as in Arts. 26 and 27. For repos the gap is also closed elsewhere: the Financial Collateral Act (2007/76/2396) covers repos (čl. 2 points 7 and 15) and in čl. 12 applies only the law of the register or account to the property effects of collateral in dematerialised securities. The opening words 'Iznimno od stavka 1.' are clumsy, but they do not force a court to decide property rights under the contract law.",
+  "reason": "A conforming reading is natural, and for repos in dematerialised securities a special Croatian rule gives the result required by Art. 24. For collateral given to settlement-system participants, system operators or the central bank, čl. 12 of the Settlement Finality Act (2012/59/1456) does the same. The missing reference to BRRD Arts. 68 and 71 has no effect: the resolution act (2020/146/2827) contains both rules in čl. 104 and 108, and čl. 104 st. 7 makes the first an overriding mandatory rule whatever law governs the contract. For regulated-market trades outside these acts only the conforming reading is available, which makes this a drafting question, not a proven conflict.",
+  "one_line": "The Croatian rule on which law governs a failed bank's repo and stock-exchange deals is worded clumsily, but it can be read in line with the EU directive, and other Croatian laws already apply the law of the securities account to ownership questions in repos.",
+  "needs": [],
+  "news": false
+ }
+]

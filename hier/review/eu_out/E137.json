@@ -1,0 +1,53 @@
+[
+ {
+  "id": "E137-1",
+  "bylaw": "2024/145/2369",
+  "title": "Sankcija za zabranjeni unos kulturnih dobara obuhvaća samo unos izravno iz zemlje nastanka ili otkrića",
+  "category": "eu_penalties",
+  "bylaw_provision": "čl. 122 st. 1 toč. 1 (2024/145/2369)",
+  "bylaw_quote": "unese kulturno dobro u Republiku Hrvatsku iz zemlje koja je izvan carinskog područja Europske unije, a u kojoj je ono stvoreno ili otkriveno, uz kršenje zakona ili drugih propisa te zemlje (članak 3. stavak 1. Uredbe (EU) 2019/880)",
+  "eu_celex": "32019R0880",
+  "law_provision": "Uredba (EU) 2019/880 čl. 3 st. 1 i čl. 11",
+  "law_quote": "Zabranjen je unos kulturnih dobara iz dijela A Priloga koja su s državnog područja zemlje u kojoj su stvorena ili otkrivena iznesena uz kršenje zakonâ i drugih propisa te zemlje.",
+  "searched": "nn_search (laws only and all): '2019/880', 'unos* kulturn* dobar*', 'uvozn* dozvol* kulturn*', 'kulturn* dobr* izvoz* kazn*'. Kazneni zakon čl. 257 and 319 and the customs implementation act čl. 63-64 read; none sanctions a declared entry of such goods arriving from a third country other than the country of origin.",
+  "explanation": "The Regulation bans introducing goods that left their country of creation or discovery unlawfully, whichever third country they arrive from. The Croatian offence applies only when the goods are brought in from that same country of creation or discovery, so the same goods routed through another third country fall outside it. Article 11 requires effective and dissuasive penalties for infringements, and Article 3(1) has applied since 28 December 2020. The gap concerns this offence only; point 2 (import without licence or statement) still applies to Part B and C goods released into an import procedure. Point 1 is also left out of the mandatory forfeiture in čl. 122 st. 5, which lists only points 2 to 4.",
+  "defence": "Smuggling past customs is caught by Kazneni zakon čl. 257, undeclared goods by the customs offences, and licensing under Article 4 stops many Part B goods; the inspector may also seize objects and the Prekršajni zakon čl. 57 allows optional forfeiture. Goods not in Part B or C, or introduced without import (for example transit), still have no specific sanction for the Article 3(1) breach.",
+  "needs": [],
+  "confidence": "sigurno",
+  "severity": "medium"
+ },
+ {
+  "id": "E137-2",
+  "bylaw": "2024/145/2369",
+  "title": "Pogrešno upućivanje pri posredovanju i arbitraži u postupku povrata",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 61 st. 1 toč. 6 (2024/145/2369)",
+  "bylaw_quote": "S tim ciljem Ministarstvo može, ne dovodeći u pitanje članak 60. ovoga Zakona, u prvom redu olakšati provedbu arbitražnog postupka",
+  "eu_celex": "32014L0060",
+  "law_provision": "Direktiva 2014/60/EU čl. 5 prvi stavak toč. 6",
+  "law_quote": "S tim ciljem nadležna tijela države članice od koje se traži povrat mogu, ne dovodeći u pitanje članak 6., u prvom redu olakšati provedbu arbitražnog postupka",
+  "searched": "Read čl. 57-62 of the Act; čl. 58 is the transposition of Directive Article 6 (court proceedings).",
+  "explanation": "The Directive makes arbitration without prejudice to Article 6, the requesting State's right to bring court proceedings for return. The Act instead refers to its čl. 60, which deals with fair compensation; the corresponding provision is čl. 58. The saving of the right to sue is therefore not stated where the Directive states it.",
+  "defence": "Čl. 58 gives the right to sue independently, and arbitration needs the formal approval of both the requesting State and the possessor, so no State loses the court route. The error is one of numbering only.",
+  "needs": [],
+  "confidence": "sigurno",
+  "severity": "low"
+ },
+ {
+  "id": "E137-3",
+  "bylaw": "2025/77/1010",
+  "title": "Izvozna dozvola u carinskom postupku spominje se samo za privremeni izvoz",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 7 st. 4 (2025/77/1010)",
+  "bylaw_quote": "Dozvolu za izvoz izvoznik je dužan prilikom privremenog izvoza kulturnoga dobra priložiti carinskoj deklaraciji.",
+  "eu_celex": "32009R0116",
+  "law_provision": "Uredba (EZ) br. 116/2009 čl. 2 st. 1 i čl. 4",
+  "law_quote": "Izvozna dozvola se podnosi carinarnici nadležnoj za prihvat te deklaracije prilikom obavljanja carinskih formalnosti i potkrepljuje izvoznu deklaraciju.",
+  "searched": "Read the whole Pravilnik, čl. 53-55 of the Act, the Regulation including Annex I; nn_search 'uredb* 116/2009'.",
+  "explanation": "The Regulation requires a licence for every export of Annex I goods, temporary or definitive, and it must support the export declaration. The Pravilnik mentions lodging it only for temporary export, and the Act (čl. 54 st. 7) speaks of a certificate for objects not protected under national law, although an Annex I object need not be nationally protected. The Pravilnik's own definition (čl. 2) does include Annex I goods, so a conforming reading is available.",
+  "defence": "Definitive export of nationally protected goods is banned, so temporary export is the normal case. The Regulation applies directly, čl. 7 st. 1 refers to it for licences, and čl. 2 treats Annex I goods as cultural goods, so they cannot receive a certificate under čl. 4 st. 2.",
+  "needs": ["32026R1144"],
+  "confidence": "pitanje",
+  "severity": "low"
+ }
+]

@@ -1,0 +1,124 @@
+[
+ {
+  "key": "E122-00",
+  "a": {
+   "id": "E122-1",
+   "bylaw": "2012/144/3071",
+   "title": "Zakon o presađivanju ljudskih organa u svrhu liječenja",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 4. toč. 19. (2012/144/3071)",
+   "bylaw_quote": "Nacionalna lista čekanja jest baza podataka osoba – državljana Republike Hrvatske koje čekaju na presađivanje organa",
+   "eu_celex": "32004R0883",
+   "law_provision": "Uredba (EZ) br. 883/2004 čl. 4.",
+   "law_quote": "osobe na koje se ona primjenjuje uživaju ista prava na davanja i podliježu istim obvezama, u skladu sa zakonodavstvom svake države članice kao i njezini državljani.",
+   "searched": "nn_search: 'listu čekanja organ* stran* državljan*', 'presađivanj* organa državljan* države članice', 'transplantacij* osiguran* osob* drug* držav* članic* list* čekanja'. Only hit on access: 2016/92/1964 čl. 2(1) (same nationality condition); index shows no amendment of it.",
+   "explanation": "The statute defines the national waiting list as a list of Croatian citizens, and organs are allocated to recipients on that list (čl. 10(2)). The implementing rule 2016/92/1964 čl. 2(1) repeats it: recipients are patients who are Croatian citizens. An EU national who lives and is health-insured in Croatia is therefore excluded from deceased-donor allocation on the face of the text, which is direct nationality discrimination in a sickness benefit (Reg. 883/2004 art. 4; Art. 18 TFEU, not checked). Directive 2010/53 does not regulate allocation, so the conflict is with the Regulation, not with the Directive.",
+   "defence": "Allocation of scarce organs is a national competence (Art. 168(7) TFEU, not checked) and Directive 2011/24 excludes it from its scope; a court may hold that a waiting-list place is not a 'benefit' or that the limit protects national organ self-sufficiency. In practice insured foreigners may be listed despite the wording (no fact in the texts).",
+   "needs": [
+    "CJEU case law on nationality or residence conditions for organ waiting lists (not checked)"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E122-01",
+  "a": {
+   "id": "E122-2",
+   "bylaw": "2013/54/1110",
+   "title": "Pravilnik o izvješćivanju o ozbiljnim štetnim događajima i reakcijama",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 4. st. 3. i čl. 5. (2013/54/1110)",
+   "bylaw_quote": null,
+   "eu_celex": "32012L0025",
+   "law_provision": "Provedbena direktiva 2012/25/EU čl. 7. toč. (a)",
+   "law_quote": "Kad god nadležno ili ovlašteno tijelo države članice odredišta primi obavijest o ozbiljnom štetnom događaju ili neželjenoj pojavi za koje sumnja da su vezani uz organ koji je primljen od druge države članice, ono odmah obavještava nadležno ili ovlašteno tijelo države članice podrijetla",
+   "searched": "nn_search: 'identifikacijsk* broj* primatelj* država članica* podrijetla', 'presađivanj* ljudskih organa' (all acts since 2012); read 1110 čl. 4-6, 1108 čl. 13, law čl. 27. No duty to notify the origin state found.",
+   "explanation": "1110 covers only Croatia as origin state (čl. 4(3): notify recipient centres and the authorities of the states where they are) and the receipt of reports from abroad (čl. 5: inform the Croatian centre). When Croatia is the destination state and detects a serious adverse event or reaction linked to an imported organ, no provision requires the Croatian authority to send the initial report to the origin state. Law čl. 27(2) only requires health institutions to report to the Ministry and Eurotransplant, so an origin state is not covered, at least outside Eurotransplant.",
+   "defence": "For imports through Eurotransplant, the institutions' report to Eurotransplant (law čl. 27(2), 1110 čl. 4(2)) reaches the origin state through that organisation, acting as delegated body; čl. 6(1) mentions participation in an EU rapid alert system.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E122-02",
+  "a": {
+   "id": "E122-3",
+   "bylaw": "2013/54/1110",
+   "title": "Pravilnik o izvješćivanju o ozbiljnim štetnim događajima i reakcijama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4. st. 2. i 3. (2013/54/1110)",
+   "bylaw_quote": "koji zahtijevaju hitno postupanje radi neposrednog ugrožavanja javnog zdravlja bez odlaganja obavijestiti Nacionalno koordinacijsko tijelo",
+   "eu_celex": "32012L0025",
+   "law_provision": "Provedbena direktiva 2012/25/EU čl. 7. toč. (b); Direktiva 2010/53/EU čl. 11. st. 3.",
+   "law_quote": "kadgod primi obavijest o ozbiljnom štetnom događaju ili neželjenoj pojavi za koje sumnja da su vezani uz darivatelja čiji su organi poslani i u druge države članice.",
+   "searched": "read all of 1110 and law čl. 27; no other provision sends non-urgent serious events to other states.",
+   "explanation": "čl. 4(2) limits the designated person's notification to events and reactions that require urgent action because of an immediate threat to public health, and čl. 4(3) passes to the recipient states only the events 'of paragraph 2'. The Directives require every suspected serious adverse event or reaction to be passed on. Domestically law čl. 27(2) (every event, without delay) still binds institutions, but nothing restores the cross-border duty for non-urgent events.",
+   "defence": "The qualifier 'requiring urgent action' can be read as attaching only to suspicions, or čl. 4(3) can be read with law čl. 27 and the Directive as covering all serious events; čl. 4(4) speaks of any report.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E122-03",
+  "a": {
+   "id": "E122-4",
+   "bylaw": "2013/54/1108",
+   "title": "Pravilnik o medicinskoj dokumentaciji i sljedivosti organa",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 13. (2013/54/1108)",
+   "bylaw_quote": null,
+   "eu_celex": "32012L0025",
+   "law_provision": "Provedbena direktiva 2012/25/EU čl. 6. st. 1. i 2.",
+   "law_quote": "Države članice jamče da nadležno ili ovlašteno tijelo države članice podrijetla obavješćuje nadležno ili ovlašteno tijelo države članice odredišta o:",
+   "searched": "nn_search: 'organ* sljedivost* država članic*', 'identifikacijsk* broj* primatelj* država članica* podrijetla', 'organ* presađivanj* komunikacijsk* operativn* postup*'. Only law čl. 25(3), 28(4) (delegations) and 1108 čl. 13 (generic).",
+   "explanation": "Law čl. 25(3) delegates to the minister the way other EU Member States are informed for traceability, but 1108 only says in čl. 13 that data are exchanged with Eurotransplant and the authorities of Eurotransplant member states. The required items (organ specification, national donor ID, procurement date and centre contacts; in return recipient ID or final destination, transplant date and centre) are not prescribed. Exchanges with non-Eurotransplant Member States are not covered at all.",
+   "defence": "All exchanges run through Eurotransplant (law čl. 10(4)), a delegated body whose own procedures carry these data; the eksplantation report travels with the organ.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E122-05",
+  "a": {
+   "id": "E122-6",
+   "bylaw": "2013/62/1252",
+   "title": "Pravilnik o standardima kvalitete i sigurnosti organa za presađivanje",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 10. st. 8. (2013/62/1252)",
+   "bylaw_quote": null,
+   "eu_celex": "32010L0053",
+   "law_provision": "Direktiva 2010/53/EU čl. 8. st. 1. toč. (b) podtoč. iii.",
+   "law_quote": "izjavu da paket sadrži organ, navodeći tip organa i, tamo gdje je to primjenjivo, indikaciju položaja organa lijevo ili desno",
+   "searched": "nn_search: 'organ* lijev* desn* presađivanj*' (no hits), 'organ* položaj* lijevi desni'; grep for 'lijev|desn' in 2013/62/1252, 2024/64/1138, 2013/62/1253, 2005/152/2955 (transport rules): no label requirement.",
+   "explanation": "The list of mandatory container label data in čl. 10(8) reproduces art. 8(1)(b) but drops the indication of left or right position (relevant for kidneys and lungs). No other act found requires it on the container. The duty is unconditional except for transport within one facility.",
+   "defence": "'Vrstom organa' can be read to include laterality, and the eksplantation report accompanying the organ identifies the side; Eurotransplant labels include it in practice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E122-06",
+  "a": {
+   "id": "E122-7",
+   "bylaw": "2012/144/3071",
+   "title": "Zakon o presađivanju ljudskih organa u svrhu liječenja",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 23. st. 2. (2012/144/3071); 2013/62/1252; 2024/64/1138",
+   "bylaw_quote": null,
+   "eu_celex": "32010L0053",
+   "law_provision": "Direktiva 2010/53/EU čl. 9. st. 3. toč. (b)",
+   "law_quote": "održavaju li se uvjeti očuvanja i prijevoza organa koji se prevoze.",
+   "searched": "nn_search: 'organ* očuvanj* prijevoz* transplantacijsk* centar prije presađivanja provjeriti', 'organ* presađivanj* prije transplantacije provjeriti uvjet*', 'transplantacijsk* centar* prije presađivanja provjeri*' (no hits); read 1252 čl. 8-12, grep 2024/64/1138.",
+   "explanation": "The Directive requires the transplant centre, before transplanting, to verify that preservation and transport conditions of a transported organ were maintained. Croatian acts require operating procedures for preservation and transport and a check of the package before dispatch (1252 čl. 10(7)), but no receiving-side verification by the transplant centre. Point (a), the check of characterisation, is covered by law čl. 23(2).",
+   "defence": "Law čl. 23(1) and (3) require all procedures to follow professional standards and all reasonable measures against risk, and checking the received organ is standard practice that the centre's operating procedures for transport would contain.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

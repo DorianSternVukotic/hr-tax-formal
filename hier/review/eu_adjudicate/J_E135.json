@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E135-00",
+  "a": {
+   "id": "E135-1",
+   "bylaw": "2026/86/1071",
+   "title": "Zakon o potrošačkim kreditima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 46 st. 9 (2026/86/1071)",
+   "bylaw_quote": "potrošač ima pravo u roku u kojem u skladu s ovim člankom ostvaruje pravo na odustanak od ugovora o kreditu, odustati i od ugovora o dodatnoj usluzi te je o tome dužan obavijestiti vjerovnika ili drugog pružatelja dodatne usluge",
+   "eu_celex": "32023L2225",
+   "law_provision": "Direktiva (EU) 2023/2225 čl. 26 st. 6",
+   "law_quote": "potrošača više ne obvezuje taj ugovor o dodatnoj usluzi ako potrošač ostvaruje pravo na odustanak od ugovora o kreditu",
+   "searched": "",
+   "explanation": "Under the Directive the consumer is automatically no longer bound by the ancillary service contract (from the creditor or a third party under an agreement with the creditor) once he withdraws from the credit. The Croatian rule instead gives only a separate right to withdraw from that contract too, within the same period, and imposes a duty to notify. A consumer who withdraws from the credit but sends no second notice stays bound, for example to an insurance premium. For mortgage credit, to which the same paragraph applies, the CCD2 rule does not reach.",
+   "defence": "The paragraph only adds an express right and duty of information; a court could read the lapse of the ancillary contract in line with the Directive as following from the notice of withdrawal from the credit. The wording 'odustati i od' does not support this reading well.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E135-01",
+  "a": {
+   "id": "E135-2",
+   "bylaw": "2026/86/1071",
+   "title": "Zakon o potrošačkim kreditima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 119 (2026/86/1071)",
+   "bylaw_quote": "članka 3. stavka 2. točaka 1. i 2. ovoga Zakona koji stupaju na snagu 1. siječnja 2028.",
+   "eu_celex": "32023L2225",
+   "law_provision": "Direktiva (EU) 2023/2225 čl. 48 st. 1 (uz čl. 2)",
+   "law_quote": "One primjenjuju te mjere od 20. studenoga 2026.",
+   "searched": "",
+   "explanation": "The points that bring card credit (deferred charge or instalments on a payment card) and pay-in-instalments credit for payment service users under the Act start only on 1 January 2028, and čl. 109 st. 6 confirms that such contracts and the creditor's business need to comply only from that date (except čl. 54-57 and 60). CCD2 applies to these contracts from 20 November 2026; the only optional exclusion (art. 2(5)) covers interest-free deferred-debit cards repayable within 40 days, not instalment credit. The old Act is repealed on 20 November 2026 (čl. 118), so contracts concluded in the gap get neither regime (čl. 109 st. 6 aligns them only from 2028).",
+   "defence": "Čl. 11 st. 1 points 21 and 23 call both products a 'ugovor o potrošačkom kreditu', so čl. 3 st. 1 could cover them from 20 November 2026 and the deferred points would be declaratory. That reading leaves čl. 109 st. 6 and the deferral without any effect.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E135-02",
+  "a": {
+   "id": "E135-3",
+   "bylaw": "2026/86/1071",
+   "title": "Zakon o potrošačkim kreditima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 119 (u vezi s čl. 114 st. 1) (2026/86/1071)",
+   "bylaw_quote": "članka 114. stavaka 1. do 6. ovoga Zakona koji stupaju na snagu 1. lipnja 2027.",
+   "eu_celex": "32023L2225",
+   "law_provision": "Direktiva (EU) 2023/2225 čl. 48 st. 1",
+   "law_quote": "One primjenjuju te mjere od 20. studenoga 2026.",
+   "searched": "",
+   "explanation": "Čl. 114 st. 1, which says the Act applies to creditors and intermediaries outside the old Act's scope and to the consumer credit contracts they conclude, enters into force only on 1 June 2027. Čl. 114 st. 7 requires those providers to comply from 20 November 2026 only with čl. 54-57 and 60, which implies that the information, creditworthiness, withdrawal and early repayment rules wait until June 2027. CCD2 gives no such postponement; art. 37 concerns authorisation and does not suspend consumer rights. This concerns only providers and products newly brought into scope.",
+   "defence": "Čl. 3 and čl. 119 put the whole Act, including its scope rules, into force on 20 November 2026, so čl. 114 st. 1-6 may be read as a transitional authorisation regime only. Čl. 114 st. 4 speaks of continuing 'in accordance with this Act', which helps that reading; čl. 114 st. 1 and 7 cut against it.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E135-03",
+  "a": {
+   "id": "E135-4",
+   "bylaw": "2026/86/1071",
+   "title": "Zakon o potrošačkim kreditima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 11 st. 1 t. 55 (2026/86/1071)",
+   "bylaw_quote": "vjerovnik je pravna osoba koja u okviru svoje trgovačke, poslovne ili profesionalne djelatnosti nudi ili odobrava potrošaču kredit na koji se primjenjuju odredbe ovoga Zakona.",
+   "eu_celex": "32023L2225",
+   "law_provision": "Direktiva (EU) 2023/2225 čl. 3 t. 2",
+   "law_quote": "„vjerovnik” znači fizička ili pravna osoba koja odobrava ili obećava da će odobriti kredit",
+   "searched": "",
+   "explanation": "The Directive's creditor includes natural persons acting in their trade or profession, for example a sole trader (obrtnik) selling goods on instalments. The Act limits the creditor to legal persons, and its consumer credit contract (point 45) is one made by a 'vjerovnik', so credit granted by a natural-person trader falls outside the information, withdrawal, early repayment and cost cap rules. Čl. 11 st. 1 t. 17(a) itself assumes a creditor who is a natural person.",
+   "defence": "Only the legal persons listed in čl. 63 may lawfully lend, so a natural person may not be a creditor at all, and contracts by unauthorised persons are void under čl. 90 st. 1. Voidness does not give the consumer the Directive's rights, and čl. 90 refers to a 'ugovor o potrošačkom kreditu', which by definition needs a 'vjerovnik'.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E135-04",
+  "a": {
+   "id": "E135-5",
+   "bylaw": "2026/86/1071",
+   "title": "Zakon o potrošačkim kreditima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 47 st. 2 (2026/86/1071)",
+   "bylaw_quote": "potrošač ima pravo tražiti naknadu štete od vjerovnika, ako je ispunjenje, na koje je ovlašten na temelju zakonskih propisa ili ugovora o kupnji robe ili pružanju usluga, prethodno bez uspjeha zatražio od trgovca.",
+   "eu_celex": "32023L2225",
+   "law_provision": "Direktiva (EU) 2023/2225 čl. 27 st. 2",
+   "law_quote": "potrošač ima pravo ulagati pravne lijekove protiv vjerovnika ako je potrošač uložio pravne lijekove protiv dobavljača odnosno pružatelja, ali nije ostvario prava",
+   "searched": "nn_search 'povezan* ugovor* potrošačk* kredit* dodatn* uslug*' --laws-only: only the 2026 Act and its repealed predecessors; no other provision on creditor liability found.",
+   "explanation": "Where linked goods or services are not supplied or not in conformity, the Directive gives the consumer remedies against the creditor. The Croatian rule gives only a claim for damages, after unsuccessfully asking the trader for performance. It gives no right to withhold instalments, reduce the price or end the credit against the creditor.",
+   "defence": "Art. 27(2) leaves it to Member States to decide to what extent and on what conditions the remedies may be pursued, so limiting them to damages may be within that discretion. General contract law gives defences against the seller but not against the separate creditor.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
