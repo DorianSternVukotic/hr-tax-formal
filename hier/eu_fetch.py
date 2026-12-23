@@ -12,11 +12,14 @@ Output: hier/out/eu_acts.json  {celex: {title, force, end, date, repealed_by, co
         cases, laws, bylaws, transposed_by}}
 Usage:  python -I -X utf8 hier/eu_fetch.py meta         (metadata for every cited act)
         python -I -X utf8 hier/eu_fetch.py text [--max-seconds N] [CELEX ...]
+        python -I -X utf8 hier/eu_fetch.py recitals     (directives read in a consolidated version, which has no
+                                                         recitals: fetch the text as published as well)
 """
 from __future__ import annotations
 
 import gzip
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -133,6 +136,18 @@ def have(celex: str) -> Path | None:
     return None
 
 
+def stub(body: bytes) -> bool:
+    """A repealed act's last consolidated "version" is a page that only names the repealing act (no articles)."""
+    return len(body) < 15_000 and not re.search(r">\s*(?:Članak|Article)\s+(?:1|I|prvi)\b", body.decode("utf-8", "replace"))
+
+
+def drop_stubs(missing: dict) -> None:
+    for f in TEXT.glob("0*.html.gz"):
+        if f.stat().st_size < 8_000 and stub(gzip.decompress(f.read_bytes())):
+            missing[".".join(f.name.split(".")[:2])] = "repeal notice"
+            f.unlink()
+
+
 def fetch_text(a: dict, celex: str, missing: dict) -> str:
     """Latest consolidated Croatian text, else the Croatian text as published, else English in the same order."""
     order = [(c, "hrv") for c in reversed(a["consolidated"][-2:])] + [(celex, "hrv"), (celex, "eng")]
@@ -144,6 +159,9 @@ def fetch_text(a: dict, celex: str, missing: dict) -> str:
             continue
         body = get(c, lang)
         time.sleep(GAP)
+        if body and stub(body):         # a repealed act's last "version" only says what repealed it: take the one before
+            missing[k] = "repeal notice"
+            continue
         if body and len(body) > 1500:
             path(c, lang).write_bytes(gzip.compress(body, 6))
             return f"{k} {len(body) // 1000} kB"
@@ -157,6 +175,7 @@ def text() -> None:
     limit = float(args[args.index("--max-seconds") + 1]) if "--max-seconds" in args else 1e9
     only = [x for x in args if x[:1] == "3"]
     missing = json.loads(MISSING.read_text(encoding="utf-8")) if MISSING.exists() else {}
+    drop_stubs(missing)
     # most used first: transposed acts, then by number of Croatian acts citing them
     todo = only or sorted(acts, key=lambda c: (-len(acts[c]["transposed_by"]), -(len(acts[c]["laws"]) * 3 + len(acts[c]["bylaws"])), c))
     t0, n = time.monotonic(), Counter()
@@ -175,5 +194,32 @@ def text() -> None:
     print("done", dict(n))
 
 
+def recitals() -> None:
+    acts = json.loads((C.OUT / "eu_acts.json").read_text(encoding="utf-8"))
+    missing = json.loads(MISSING.read_text(encoding="utf-8")) if MISSING.exists() else {}
+    todo = [c for c, a in acts.items() if c[5] in "LF" and (a["laws"] or a["bylaws"]) and a["consolidated"]
+            and not path(c, "hrv").exists() and not path(c, "eng").exists()]
+    todo.sort(key=lambda c: -len(acts[c]["transposed_by"]))
+    n = Counter()
+    try:
+        for i, c in enumerate(todo, 1):
+            for lang in ("hrv", "eng"):
+                if f"{c}.{lang}" in missing:
+                    continue
+                body = get(c, lang)
+                time.sleep(GAP)
+                if body and len(body) > 1500:
+                    path(c, lang).write_bytes(gzip.compress(body, 6))
+                    n[lang] += 1
+                    break
+                missing[f"{c}.{lang}"] = "no HTML"
+            if i % 50 == 0:
+                print(i, "/", len(todo), dict(n), flush=True)
+                MISSING.write_text(json.dumps(missing, indent=0), encoding="utf-8")
+    finally:
+        MISSING.write_text(json.dumps(missing, indent=0), encoding="utf-8")
+    print("done", len(todo), dict(n))
+
+
 if __name__ == "__main__":
-    {"meta": meta, "text": text}[sys.argv[1] if len(sys.argv) > 1 else "meta"]()
+    {"meta": meta, "text": text, "recitals": recitals}[sys.argv[1] if len(sys.argv) > 1 else "meta"]()

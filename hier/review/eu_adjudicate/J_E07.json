@@ -1,0 +1,97 @@
+[
+ {
+  "key": "E07-00",
+  "a": {
+   "id": "E07-1",
+   "bylaw": "2023/137/1864",
+   "title": "Pravilnik o ambalaži i otpadnoj ambalaži, plastičnim proizvodima za jednokratnu uporabu i ribolovnom alatu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 2 (2023/137/1864)",
+   "bylaw_quote": "(2) Ambalažer je obvezan osigurati certifikat o sadržaju teških metala u ambalažnom materijalu iz stavka 1. ovoga članka od za to ovlaštene osobe, a koji mora biti na hrvatskom jeziku.",
+   "eu_celex": "32025R0040",
+   "law_provision": "Uredba (EU) 2025/40 čl. 5 st. 6 (i Prilog VII., modul A); čl. 4 st. 2",
+   "law_quote": "Usklađenost sa zahtjevima utvrđenima u stavcima 4. i 5. ovog članka dokazuje se tehničkom dokumentacijom koja se izrađuje u skladu s Prilogom VII.",
+   "searched": "",
+   "explanation": "Since 12 August 2026 the 100 mg/kg heavy-metal limit is governed by the directly applicable PPWR, where conformity is shown by the manufacturer's own technical documentation under Annex VII, module A (internal production control, declared on the manufacturer's sole responsibility). The Croatian rule still requires a certificate from an authorised third party, in Croatian, and paragraph 3 extends this to every packaging material. That adds a condition for placing conforming packaging on the market which the Regulation does not allow. Paragraph 4 permits a declaration of conformity for some imports from the EU, which only partly softens it.",
+   "defence": "Article 13(4) lets goods brought in from the EU rely on a declaration of conformity, and Croatian authorities may read the certificate duty as displaced by the Regulation (primacy), so in practice it may not be enforced.",
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E07-01",
+  "a": {
+   "id": "E07-2",
+   "bylaw": "2023/137/1864",
+   "title": "Pravilnik o ambalaži i otpadnoj ambalaži, plastičnim proizvodima za jednokratnu uporabu i ribolovnom alatu",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 29 st. 3 i čl. 40 st. 4 (2023/137/1864)",
+   "bylaw_quote": "(3) Otpadna ambalaža koja je neopasni otpad i koja je sakupljena na teritoriju Republike Hrvatske, a za koju postoje kapaciteti za oporabu postupkom recikliranja, mora se oporabiti postupkom recikliranja u Republici Hrvatskoj.",
+   "eu_celex": "32008L0098",
+   "law_provision": "Direktiva 2008/98/EZ čl. 16 st. 1 (ograničenja izlaznih pošiljki)",
+   "law_quote": "Države članice također mogu ograničiti i izlazne pošiljke otpada iz razloga utjecaja na okoliš, kako se navodi u Uredbi (EZ) br. 1013/2006.",
+   "searched": "",
+   "explanation": "The provision forbids sending non-hazardous packaging waste collected in Croatia to recycling in another Member State whenever domestic capacity exists. Union waste law allows restrictions on outgoing shipments only on environmental grounds through the waste shipment rules, not as a blanket reservation of recyclable waste for domestic recyclers. Article 40(4) confirms the scheme by letting the organisation send abroad only hazardous packaging waste or treatment residues when domestic capacity is lacking. This is an export ban on goods (TFEU Art. 35, not checked here) aimed at keeping material in the national industry.",
+   "defence": "It could be defended as a proximity/environmental measure under the waste hierarchy and producer-responsibility system, but the text states no environmental condition, and green-listed recyclable waste is normally free to move for recovery (the current Waste Shipment Regulation was not checked).",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E07-02",
+  "a": {
+   "id": "E07-3",
+   "bylaw": "2023/137/1864",
+   "title": "Pravilnik o ambalaži i otpadnoj ambalaži, plastičnim proizvodima za jednokratnu uporabu i ribolovnom alatu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 7 st. 2 (2023/137/1864)",
+   "bylaw_quote": "(2) Spremnici za napitke iz stavka 1. ovog članka moraju biti izrađeni u skladu s usklađenim normama objavljenim u Službenom listu Europske unije.",
+   "eu_celex": "32019L0904",
+   "law_provision": "Direktiva (EU) 2019/904 čl. 6 st. 4",
+   "law_quote": "plastični proizvodi za jednokratnu uporabu iz stavka 1. koji su usklađeni s tim normama ili dijelovima tih normi smatraju se usklađenima sa zahtjevom utvrđenim u stavku 1.",
+   "searched": "",
+   "explanation": "Under the Directive, harmonised standards only give a presumption of conformity with the tethered-cap requirement; a producer may show compliance by other means. The bylaw turns the standard into a mandatory requirement, so a container whose cap stays attached but which was not made to the standard would be unlawful in Croatia. This goes beyond Article 6(4) on a single-market product requirement.",
+   "defence": "In practice nearly all producers follow the standard, and a court could read the paragraph in conformity with the Directive as referring to the presumption.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E07-03",
+  "a": {
+   "id": "E07-4",
+   "bylaw": "2023/137/1864",
+   "title": "Pravilnik o ambalaži i otpadnoj ambalaži, plastičnim proizvodima za jednokratnu uporabu i ribolovnom alatu",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 12 st. 2-4 (2023/137/1864)",
+   "bylaw_quote": "(4) Za ambalažu proizvedenu i stavljenu na tržište sukladno hrvatskim normama iz Priloga III. ovoga Pravilnika, smatra se da udovoljava zahtjevima iz stavka 3. ovog članka.",
+   "eu_celex": "32025R0040",
+   "law_provision": "Uredba (EU) 2025/40 čl. 36 st. 3; čl. 70 st. 1; čl. 71",
+   "law_quote": "Ako je ambalaža sukladna s usklađenim normama ili njihovim dijelovima na koje su upućivanja objavljena u Službenom listu Europske unije, ona se smatra sukladnom sa zahtjevima utvrđenima u člancima od 5. do 12., 24. i 26. ili na temelju njih",
+   "searched": "upiti '2025/40 ambalaž', 'PFAS ambalaž', 'perfluor': nema hrvatskog propisa koji upućuje na Uredbu (EU) 2025/40 za ambalažu",
+   "explanation": "The bylaw still applies the Directive 94/62/EC essential requirements and grants a presumption of conformity from listed Croatian standards. Directive 94/62 was repealed from 12 August 2026 (apart from transitional provisions), and the PPWR gives a presumption only from harmonised standards published in the Official Journal. Operators relying on the Croatian text would get no legal protection and would miss the new substance, recyclability and conformity-assessment duties. No amendment adapting the bylaw to the PPWR was found.",
+   "defence": "Article 70(1) keeps part of Article 9 of Directive 94/62 and Annex II point 1, first indent, until the end of 2029, and the Regulation applies directly whatever the bylaw says.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E07-04",
+  "a": {
+   "id": "E07-5",
+   "bylaw": "2023/137/1864",
+   "title": "Pravilnik o ambalaži i otpadnoj ambalaži, plastičnim proizvodima za jednokratnu uporabu i ribolovnom alatu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 st. 1 (definicija proizvođača plastičnih proizvoda; ista formula kod proizvoda pakiranog u ambalažu) (2023/137/1864)",
+   "bylaw_quote": "stavlja na tržište plastične proizvode za jednokratnu uporabu, napunjene plastične proizvode za jednokratnu uporabu ili ribolovni alat koji sadržava plastiku izravnom prodajom fizičkoj osobi građaninu i isključivo putem ugovora na daljinu",
+   "eu_celex": "32019L0904",
+   "law_provision": "Direktiva (EU) 2019/904 čl. 3 toč. 11 (b); Uredba (EU) 2025/40 čl. 3 st. 1 toč. 15 (c), (d) i čl. 45 st. 3",
+   "law_quote": "putem ugovora na daljinu kako su definirani u članku 2. točki 7. Direktive 2011/83/EU, profesionalno izravno prodaje privatnim kućanstvima ili korisnicima koji nisu privatna kućanstva u drugoj državi članici",
+   "searched": "",
+   "explanation": "Both EU acts make a foreign distance seller a producer when it sells directly to private households and to other end users, and the Act (Article 4(1)(66)) says the same. The bylaw narrows this to sales to private individuals, so foreign direct sales to businesses and institutions fall outside the Croatian producer and representative duties. For plastic products the text also makes appointing a representative compulsory, although Article 8(6) of the Directive speaks of allowing producers established in another Member State to appoint one; the PPWR Article 45(3) does require it for packaging.",
+   "defence": "The Act's wider definition prevails over the bylaw, and the importing business customer is itself usually a producer who carries the duties, so volumes are not necessarily lost.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

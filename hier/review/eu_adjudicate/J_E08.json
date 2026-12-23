@@ -1,0 +1,344 @@
+[
+ {
+  "key": "E08-00",
+  "a": {
+   "id": "E08-1",
+   "bylaw": "2011/80/1702",
+   "title": "Recipient definition leaves out persons with rights derived from EU acts",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 toč. 3 (2011/80/1702)",
+   "bylaw_quote": "»primatelj usluge« je svaka fizička osoba koja je državljanin Republike Hrvatske ili državljanin države ugovornice EGP-a ili svaka pravna osoba sa sjedištem",
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 4 toč. 3",
+   "law_quote": "„primatelj” je svaka fizička osoba koja je državljanin države članice ili koja koristi prava dodijeljena aktima Zajednice",
+   "searched": "Whole Zakon o uslugama read; no other definition or extension clause for third-country nationals found in it.",
+   "explanation": "The Directive's recipient includes natural persons who benefit from rights conferred by Community acts, such as long-term resident third-country nationals and family members of EEA citizens. The Act limits the recipient to Croatian and EEA nationals and legal persons seated there. Those persons therefore fall outside the recipient protections of the Act (čl. 18-19) although the Directive covers them.",
+   "defence": "Equal-treatment rights of such persons arise directly from the other EU acts and their transpositions, so they would not be refused protection in practice.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-01",
+  "a": {
+   "id": "E08-2",
+   "bylaw": "2011/80/1702",
+   "title": "Registration may be imposed on cross-border providers by any special regulation",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 15 st. 2 toč. 2 (2011/80/1702)",
+   "bylaw_quote": "upisa u registar kao uvjeta za obavljanje djelatnosti, osim u slučajevima kada je to određeno ovim Zakonom ili drugim posebnim propisom",
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 16 st. 2 toč. (b)",
+   "law_quote": "osim u slučajevima predviđenim u ovoj Direktivi ili drugim aktima prava Zajednice",
+   "searched": "Read čl. 14-16 and 27-32 of the Act.",
+   "explanation": "Article 16(2)(b) bans authorisation or registration requirements for providers established elsewhere unless the Directive or another Community act provides for them. The Act lets any special national regulation reintroduce registration, and čl. 15 st. 2 does not list authorisation at all. This turns a closed EU-law exception into an open national one.",
+   "defence": "Article 16(3) still allows requirements justified by public policy, security, health or environment, and the clause can be read as covering only such justified special rules.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-02",
+  "a": {
+   "id": "E08-3",
+   "bylaw": "2011/80/1702",
+   "title": "Host-state supervision of incoming providers only on request of the establishment state",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 27 (2011/80/1702)",
+   "bylaw_quote": "sukladno članku 14., 15. i 16. ovoga Zakona, na temelju zahtjeva države sjedišta pružatelja usluga postavljenog putem IMI sustava",
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 31 st. 1 i 4",
+   "law_quote": "država članica u kojoj se pruža usluga odgovorna je za nadzor djelatnosti pružatelja na svojem državnom području",
+   "searched": "Read čl. 27-32 of the Act and Pravilnik 2012/88/2016.",
+   "explanation": "For requirements the host state may lawfully impose under Article 16 or 17, the Directive makes the host state responsible for supervision, and it may also check on its own initiative (Article 31(4)). Čl. 27 ties direct supervision of incoming providers to a request from the state of establishment.",
+   "defence": "Sectoral inspection laws and čl. 32 still allow Croatian inspectorates to act, and čl. 27 can be read as describing only the cooperation channel.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-03",
+  "a": {
+   "id": "E08-4",
+   "bylaw": "2011/80/1702",
+   "title": "Case-by-case safety derogation lacks the mutual-assistance procedure and waiting period",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 17 st. 3 (2011/80/1702)",
+   "bylaw_quote": null,
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 18 st. 2 i čl. 35 st. 2-4",
+   "law_quote": "Mjere predviđene u stavku 1. mogu se poduzeti jedino ako se poštuje postupak uzajamne pomoći iz članka 35.",
+   "searched": "Queried 'petnaest radnih dana Komisij* mjer* sigurnost* usluga*' (only unrelated sector acts); read Pravilnik 2012/88/2016 čl. 13 (the only implementing regulation found by title search, no amendments found): it has notification of the measures, no prior request to the state of establishment and no 15-working-day standstill.",
+   "explanation": "Before taking a measure the host state must ask the state of establishment to act, then notify it and the Commission and wait fifteen working days (Article 35(2)-(4)). Čl. 17 st. 3 refers to a procedure in a Pravilnik, and that Pravilnik only requires information requests and a notification of measures being taken. Čl. 17 st. 2 also points to čl. 30 st. 1 for the definition of overriding reasons, which is in čl. 4.",
+   "defence": "Čl. 17 st. 4 toč. 3 requires that the establishment state took no or insufficient measures, which presupposes contact with it.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-04",
+  "a": {
+   "id": "E08-5",
+   "bylaw": "2011/80/1702",
+   "title": "Information duty must be met both at the place of contract and in information materials",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 21 st. 2 (2011/80/1702)",
+   "bylaw_quote": "2) sadržane u informativnim materijalima koje pružatelj usluge daje primatelju usluge i koji detaljno opisuju ponuđenu uslugu.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 22 st. 2",
+   "law_quote": "Prema odabiru pružatelja usluga države članice osiguravaju da informacije iz stavka 1.",
+   "searched": "Read čl. 21 and čl. 33 of the Act.",
+   "explanation": "The Directive lets the provider choose one of four ways of making the information available, including communicating it on his own initiative. The Act requires accessibility at the place or electronically and, cumulatively, inclusion in information materials, under fine (čl. 33). Under Article 22(5) stricter information requirements may be imposed only on providers established in the state.",
+   "defence": "The two points may be read as alternatives despite the drafting, and for established providers Article 22(5) permits additional requirements.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-05",
+  "a": {
+   "id": "E08-6",
+   "bylaw": "2011/80/1702",
+   "title": "Acknowledgement of receipt required only when filed through the single point of contact",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 (2011/80/1702)",
+   "bylaw_quote": "U slučaju da je zahtjev podnesen jedinstvenoj kontaktnoj točki, ista je dužna, bez odgode, pisanim putem podnositelja zahtjeva obavijestiti o",
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 13 st. 5",
+   "law_quote": "Za sve se zahtjeve u najkraćem roku potvrđuje prijem.",
+   "searched": "Checked ZUP 2009/47/1065 čl. 71 st. 4 and čl. 75 st. 3 (confirmation on request or bare electronic receipt, no period, remedies or tacit approval); query 'potvrd* primitk* zahtjev* odobrenj* smatra* usvojenim' found nothing.",
+   "explanation": "Every authorisation application must be acknowledged, stating the decision period, remedies and, where relevant, tacit approval. The Act grants this only to applications lodged with the single point of contact, although applicants may also apply directly to the competent authority.",
+   "defence": "Most cross-border applicants use the contact point, and general administrative law gives receipt on request.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-06",
+  "a": {
+   "id": "E08-7",
+   "bylaw": "2011/80/1702",
+   "title": "No rule on acceptance of equivalent documents and limits on certified copies and translations",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 6-13 (2011/80/1702)",
+   "bylaw_quote": null,
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 5 st. 3",
+   "law_quote": "one prihvaćaju svaki dokument iz druge države članice koji služi jednakoj svrsi ili iz kojeg je jasno da je dotični zahtjev ispunjen",
+   "searched": "Queried 'ovjeren* prijevod* EGP*', 'ovjeren* preslik* država* članic* ne smije*', 'jednako* svrsi država* članic* isprav*' and unstemmed variants, with and without --laws-only: only sector pravilnici that demand certified copies; ZUP čl. 74 covers only translation in case of doubt; no horizontal rule found.",
+   "explanation": "Member States must accept documents from other states serving an equivalent purpose and may not require originals, certified copies or certified translations except in the cases allowed. Neither the Act nor the general administrative procedure law contains such a rule, and sector regulations in fact require certified copies.",
+   "defence": "Čl. 9 st. 1 forbids duplication of equivalent conditions, which can be read to cover proof of those conditions.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-09",
+  "a": {
+   "id": "E08-10",
+   "bylaw": "2015/82/1569",
+   "title": "Experience requirement restored where training is regulated",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 15 st. 5 (2015/82/1569)",
+   "bylaw_quote": "pri čemu nadležno tijelo može zahtijevati jednogodišnje stručno iskustvo iz stavka 3. ovoga članka.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 13 st. 2 treći podstavak",
+   "law_quote": "jednogodišnje stručno iskustvo navedeno u prvom podstavku ne smije se zahtijevati ako dokaz o formalnoj osposobljenosti koju podnositelj posjeduje potvrđuje regulirano obrazovanje i osposobljavanje.",
+   "searched": "Read čl. 15 and checked the amending acts 2019/70/1452, 2020/47/948, 2023/123/1698, 2025/126/1814 for changes to it: none found.",
+   "explanation": "Where the evidence certifies regulated education and training, the one-year experience condition is prohibited. Čl. 15 st. 3 says so, but st. 5 then allows the authority to require that very year of experience for a certificate of regulated training. The two paragraphs contradict each other and st. 5 can be used to refuse or delay access.",
+   "defence": "St. 3 is the specific prohibition and st. 5 must be read conformingly as referring only to cases outside st. 3.",
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E08-10",
+  "a": {
+   "id": "E08-11",
+   "bylaw": "2015/82/1569",
+   "title": "Application and qualification evidence required as certified copy with certified translation",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17 st. 8 (2015/82/1569; renumbered st. 10 by 2019/70/1452)",
+   "bylaw_quote": "Zahtjev iz stavka 1. ovoga članka i dokazi iz stavka 3. točke b) ovoga članka podnose se u ovjerenoj preslici i ovjerenom prijevodu na hrvatski jezik.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 57.a st. 1",
+   "law_quote": "To ne sprečava nadležna tijela država članica da zatraže ovjerene preslike u kasnijoj fazi u slučaju opravdanih sumnji i kada je to strogo neophodno.",
+   "searched": "Read čl. 17 and later amendments; 2015 st. 9 for glava IV professions likewise requires a certified copy.",
+   "explanation": "Procedures must be capable of being completed remotely and electronically, and certified copies may be asked only later, in justified doubt and where strictly necessary. The Act requires a certified copy (and translation) of the qualification evidence, and of the application, as a condition of filing.",
+   "defence": "Art. 57a governs the electronic route; the paper requirement can coexist with it if electronic filing is accepted with later verification.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E08-11",
+  "a": {
+   "id": "E08-12",
+   "bylaw": "2015/82/1569",
+   "title": "No time limit for decisions when compensation measures apply",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 19 st. 3 (2015/82/1569)",
+   "bylaw_quote": "Iznimno, odredbe stavaka 1. i 2. ovoga članka ne primjenjuju se u slučaju provedbe dopunskih mjera iz članka 18. ovoga Zakona.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 51 st. 2",
+   "law_quote": "u svakom slučaju izdati propisno utemeljenu odluku u roku tri mjeseca od dana kada podnositelj zahtjeva preda potpunu dokumentaciju",
+   "searched": "Read čl. 18 and 19: čl. 18 st. 4 sets 60 days only from the applicant's choice; no deadline found for the earlier conclusion (zaključak).",
+   "explanation": "The three month limit (four with one extension) applies to every recognition decision, including one imposing a compensation measure. The Act removes the limit and the tacit approval of st. 6 in those cases and sets no deadline for the step that asks the applicant to choose.",
+   "defence": "The decision imposing the measure (privremeno rješenje) can be read as the Art. 51 decision, and general ZUP deadlines apply to the first step.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-12",
+  "a": {
+   "id": "E08-13",
+   "bylaw": "2015/82/1569",
+   "title": "Derogation for new pharmacies turned into a test of the applicant's management experience",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 2 (2015/82/1569)",
+   "bylaw_quote": "Nadležno tijelo ne mora nositelju stručne kvalifikacije priznati dokaz o stručnoj kvalifikaciji magistra farmacije u svrhu osnivanja nove ljekarne ako je vodio ljekarnu manje od tri godine.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 21 st. 4",
+   "law_quote": "novim se ljekarnama smatraju i ljekarne koje su otvorene manje od tri godine.",
+   "searched": "Read čl. 34 and the amending acts for changes: none found.",
+   "explanation": "The derogation concerns new public pharmacies (including those open under three years) not subject to territorial restrictions. The Act instead refuses recognition to anyone who has run a pharmacy for less than three years. The counter-exception in st. 3 is also discretionary ('može'), although the Directive says the derogation may not be applied to qualifying pharmacists, and st. 3 refers to recognition by another Member State instead of the host state.",
+   "defence": "Croatia may apply territorial planning rules to pharmacies, and the provision can be read conformingly.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-13",
+  "a": {
+   "id": "E08-14",
+   "bylaw": "2015/82/1569",
+   "title": "Extra three-year experience condition for third-country qualifications recognised elsewhere",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 40 st. 2 (2015/82/1569)",
+   "bylaw_quote": "uz ispunjenje uvjeta stvarnog i zakonitog obavljanja profesionalne djelatnosti u zdravstvu na području iste države članice najmanje tri uzastopne godine unutar posljednjih pet godina.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 3 st. 3",
+   "law_quote": "nositelj stekao tri godine odgovarajućeg stručnog iskustva na njezinom državnom području",
+   "searched": "Read čl. 40 and čl. 3 st. 3 and čl. 2 st. 2 of the Directive.",
+   "explanation": "A third-country qualification recognised by another Member State counts as formal evidence once the holder has three years of experience there. The Act adds that the years be consecutive and within the last five.",
+   "defence": "Art. 2(2) leaves first recognition of third-country qualifications to Member State rules, so the Act may condition recognition of another state's decision more strictly for sectoral professions.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-14",
+  "a": {
+   "id": "E08-15",
+   "bylaw": "2015/82/1569",
+   "title": "Acquired rights for Italian and Spanish university medical training limited to dental diplomas",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 53 st. 1 (2015/82/1569)",
+   "bylaw_quote": "dokaz o stručnoj kvalifikaciji za doktora dentalne medicine koji je izdan u Talijanskoj Republici nositeljima stručne kvalifikacije koji su započeli sveučilišni medicinski studij",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 37 st. 2",
+   "law_quote": "Svaka država članica priznaje dokaz o formalnoj osposobljenosti za liječnika izdan u Italiji osobama koje su počele sveučilišno medicinsko osposobljavanje nakon 28. siječnja 1980.",
+   "searched": "Read čl. 52-53 and checked 2020/47/948, which re-enacted čl. 52 st. 1 with the same words; čl. 52 st. 6 has the same defect.",
+   "explanation": "The acquired right for dental practice attaches to the medical doctor diploma of persons who began medical training in those periods. The Act requires the diploma to be that of a doctor of dental medicine, which these people do not hold, so the acquired right cannot be used.",
+   "defence": "The authority could read 'doktor dentalne medicine' as the professional purpose of the recognition and accept the medical diploma.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-18",
+  "a": {
+   "id": "E08-19",
+   "bylaw": "2026/53/671",
+   "title": "Croatian nationals who qualified in another Member State fall outside the Pravilnik",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3 podstavak 1 (2026/53/671)",
+   "bylaw_quote": "državljane druge države ugovornice Ugovora o Europskom gospodarskom prostoru i Švicarske Konfederacije koji su stekli stručne kvalifikacije",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 2 st. 1",
+   "law_quote": "Ova se Direktiva primjenjuje na sve državljane država članica koji žele obavljati reguliranu profesiju",
+   "searched": "Read čl. 3, 4 and 6-9; Zakon o reguliranim profesijama čl. 3 covers all Member State nationals.",
+   "explanation": "The Directive covers every Member State national, including a host-state national qualified elsewhere. The first category of čl. 3 covers only nationals of other states, and the temporary-services declaration of čl. 4 is tied to that category. A Croatian guide established in another state thus has no route under čl. 4.",
+   "defence": "The Zakon covers own nationals and prevails over the Pravilnik; čl. 6 is worded for nationals of any contracting state.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-19",
+  "a": {
+   "id": "E08-20",
+   "bylaw": "2026/53/671",
+   "title": "Extra declaration of frequency and number of service days",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 4 st. 4 (2026/53/671)",
+   "bylaw_quote": "kandidat je dužan uz izjavu dati izjavu o učestalosti i broju dana pružanja usluge u Republici Hrvatskoj u prethodnoj godini.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 7 st. 1-2",
+   "law_quote": "Takva prijava se mora jedanput godišnje produljiti ako pružatelj usluga u toj godini namjerava privremeno ili povremeno pružati usluge u toj državni članici.",
+   "searched": "Read Art. 5-7 of the Directive and čl. 7 of the Zakon: neither provides for such a statement.",
+   "explanation": "Article 7 lists what a host state may require on renewal: the declaration with insurance details and, on material change, the listed documents. A statement of last year's frequency and days of service is an additional burden on every renewal.",
+   "defence": "Art. 5(2) requires case-by-case assessment of the temporary nature, by duration and frequency, and the statement serves that purpose.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-20",
+  "a": {
+   "id": "E08-21",
+   "bylaw": "2026/53/671",
+   "title": "Temporary guides must display a certificate of entry in a Croatian register",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 5 st. 4 (2026/53/671)",
+   "bylaw_quote": "Kandidat je dužan prilikom pružanja usluga nositi na vidljivom mjestu potvrdu koju izdaje integrirani informacijski sustav turizma da je upisan u evidenciju",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 6 st. 1 toč. (a)",
+   "law_quote": "odobrenje, registraciju ili članstvo u strukovnoj organizaciji ili tijelu",
+   "searched": "Read Art. 5-7 of the Directive; Zakon čl. 7 st. 7 lets registration be only automatic and without effect on the start of service.",
+   "explanation": "Temporary providers must be exempted from authorisation and registration; any automatic registration may not delay or complicate the service. The Pravilnik makes a visibly worn certificate of registration a duty while providing services, so service depends on obtaining the Croatian document.",
+   "defence": "The declaration already gives access (čl. 5 st. 2); the certificate is an automatically generated proof for inspectors, permitted as pro forma registration.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E08-22",
+  "a": {
+   "id": "E08-23",
+   "bylaw": "2026/53/671",
+   "title": "Certified copies and certified translations required at application",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 5 (2026/53/671)",
+   "bylaw_quote": "podnose se u originalima ili ovjerenim preslikama i ovjerenom prijevodu na hrvatski jezik, a ostali dokumenti u običnoj preslici i neovjerenom prijevodu.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Directive 2005/36/EC čl. 57.a st. 1",
+   "law_quote": "To ne sprečava nadležna tijela država članica da zatraže ovjerene preslike u kasnijoj fazi u slučaju opravdanih sumnji i kada je to strogo neophodno.",
+   "searched": "Read čl. 6-9 (same rule in čl. 7 st. 6 and čl. 8 st. 5).",
+   "explanation": "An applicant must file originals or certified copies with certified translations for qualification and experience evidence at the start. The Directive requires electronic completion and allows certified copies only later, in justified doubt and where strictly necessary.",
+   "defence": "Art. 57a governs electronic filing; paper applicants may be asked for certified copies.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E08-23",
+  "a": {
+   "id": "E08-24",
+   "bylaw": "2026/69/829",
+   "title": "Permanent activity reserved to intermediaries seated in Croatia, no branch route",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 5 st. 1 (2026/69/829)",
+   "bylaw_quote": "Posredovanjem u prometu nekretnina mogu se uz naknadu baviti samo posrednici iz članka 4. stavka 1. točke 1. ovoga Zakona koji ispunjavaju uvjete propisane ovim Zakonom, ako imaju sjedište na teritoriju Republike Hrvatske.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Directive 2006/123/EC čl. 14 toč. 3",
+   "law_quote": "ograničenja slobodnog odabira između poslovnog nastana u obliku agencije, podružnice ili društva kćeri",
+   "searched": "Read čl. 3-5, 8 and 14 of the Act; čl. 8 st. 3 mentions only branches of a company outside its own seat; no provision admitting a branch of an EEA firm found.",
+   "explanation": "An EEA firm that wants to operate permanently must meet the Act's conditions (čl. 5 st. 3), which include a seat in Croatia. Article 14(3) bans requiring the main establishment in the state and restricting the choice of agency, branch or subsidiary. Čl. 4 toč. 1 itself admits an EEA seat, which čl. 5 st. 1 then excludes.",
+   "defence": "'Sjedište' may include the registered seat of a Croatian branch of a foreign company under company law (čl. 3), so a branch remains possible.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ }
+]

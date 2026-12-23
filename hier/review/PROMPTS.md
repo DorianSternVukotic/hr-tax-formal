@@ -33,3 +33,26 @@ Završite brojem po vrsti odluke i najjačim potvrđenim nalazima, svaki u jedno
 Arbitru idu samo retci ozbiljnosti `high` ili `medium` sa sigurnošću `sigurno` ili `argument` (bira ih
 `make_group_adjudication.py`). Kad recenzent u izvješću spomene greške pročišćavanja ili izvore prava EU-a, prepišite ih u
 zadatak arbitra: u 5. krugu to je arbitrima uštedjelo ponovno otkrivanje.
+
+## Recenzija prema pravu EU-a (paketi `E<nn>`)
+
+Paketi su u `hier/review/eu_batches.json`, ulaze izrađuje `make_eu_texts.py`, a popis za arbitra i provjeru citata
+`eu_adjudication.py` (`adj`, `check`, `sum`). Opisi podagenata: `EU review <batch>` i `Adjudicate EU <batch>`.
+
+### Recenzent
+
+```
+Vi ste recenzent u istraživačkom projektu o hrvatskom zakonodavstvu. Radna mapa: <korijen repozitorija> (Python kroz `NN_OFFLINE=1 python -I -X utf8 script.py`).
+Pročitajte hier/review/EU_BRIEF.md i točno ga slijedite. Danas je <YYYY-MM-DD>; predmemorija NN-a seže do NN <zadnji broj>/<godina>.
+Oznaka paketa: <batch> (<tema>). Ulazi: hier/review/eu/<batch>/ (najprije README.txt). Izlaz: hier/review/eu_out/<batch>.json. Radna mapa za skripte: hier/review/scratch/<batch>/.
+Stroga pravila: samo lokalna predmemorija, bez zahtjeva prema mreži, ne obraćajte se nikome; ne otvarajte druge recenzije, odluke arbitara, hier/out/report/ ni hier/gold/; ne pokrećite git ni tools/task.py; ne zaustavljajte procese koje niste sami pokrenuli. Na kraju pokrenite `NN_OFFLINE=1 python -I -X utf8 hier/review/eu_adjudication.py check <batch>` i ispravite svaki citat koji ne nađe. Obrazloženja pišite na engleskom, a ključeve i vrijednosti u JSON-u ostavite kakvi jesu.
+```
+
+### Arbitar
+
+```
+Vi ste arbitar u istraživačkom projektu o hrvatskom zakonodavstvu. Radna mapa: <korijen repozitorija> (Python kroz `NN_OFFLINE=1 python -I -X utf8 script.py`).
+Pročitajte hier/review/EU_ADJ_BRIEF.md i točno ga slijedite. Danas je <YYYY-MM-DD>; predmemorija NN-a seže do NN <zadnji broj>/<godina>.
+Oznaka paketa: <batch> (<tema>). Ulaz: hier/review/eu_adjudicate/J_<batch>.json. Izlaz: hier/review/eu_adjudicate/out_<batch>.json. Izvorni tekstovi: hier/review/eu/<batch>/. Radna mapa za skripte: hier/review/scratch/adj_<batch>/.
+Stroga pravila: samo lokalna predmemorija, bez zahtjeva prema mreži, ne obraćajte se nikome; ne otvarajte druge odluke arbitara, hier/out/report/ ni hier/gold/; ne pokrećite git ni tools/task.py; ne zaustavljajte procese koje niste sami pokrenuli. Na kraju pokrenite `NN_OFFLINE=1 python -I -X utf8 hier/review/eu_adjudication.py check <batch>` i ispravite svaki citat koji ne nađe. Obrazloženja pišite na engleskom, a ključeve i vrijednosti u JSON-u ostavite kakvi jesu.
+```

@@ -25,7 +25,8 @@ OUT = ROOT / "hier" / "out"
 BLOCK = {"p", "div", "li", "h1", "h2", "h3", "h4", "h5", "h6", "table", "tr", "br", "hr", "dt", "dd"}
 ART = re.compile(r"^(?:Članak|Article)\s+(\d+\s?[a-z]{0,3}|[IVXL]+)\s*\.?\s*$", re.I)
 ANNEX = re.compile(r"^(?:PRILOG|DODATAK|ANNEX|PRILOZI)\b[\s.:IVXLCDM0-9A-Z–-]{0,20}$")
-LABEL = re.compile(r"^(?:\(?[a-zčćđšž]{1,4}\)|\(?[ivxl]{1,6}\)|\(?\d{1,3}[a-z]?\)|\d{1,3}\.|—|–|-|•)$")
+LABEL = re.compile(r"^(?:\(?[a-zčćđšž]{1,4}\)|\(?[ivxl]{1,6}[.)]|\(?\d{1,3}\.?[a-z]?\)|\d{1,3}\.\s?[a-z]?\.?|—|–|-|•)$")
+MARK = re.compile(r"[►▼][ABCM]\d*|◄|▬+")       # amendment marks of consolidated versions, not part of the text
 END = re.compile(r"^(?:Sastavljeno u|Done at)\b")
 
 
@@ -40,7 +41,7 @@ class Blocks(HTMLParser):
         self.label = ""
 
     def flush(self) -> None:
-        t = re.sub(r"\s+", " ", "".join(self.buf)).strip()
+        t = re.sub(r"\s+", " ", MARK.sub(" ", "".join(self.buf))).strip()
         self.buf = []
         if not t:
             return
@@ -85,6 +86,11 @@ def file_of(celex: str) -> tuple[Path, str, str] | None:
     return None
 
 
+def recitals_of(bl: list[str]) -> list[str]:
+    end = next((i for i, b in enumerate(bl) if ART.match(b)), len(bl))
+    return [b for b in bl[:end] if re.match(r"^\(?\d{1,3}\)\s", b)]
+
+
 def act(celex: str) -> dict | None:
     f = file_of(celex)
     if not f:
@@ -113,6 +119,11 @@ def act(celex: str) -> dict | None:
             else:
                 cur["paras"].append(b)
     rec = [b for b in pre if re.match(r"^\(?\d{1,3}\)\s", b)]
+    if not rec and f[1][0] == "0":        # consolidated versions carry no recitals: take them from the text as published
+        for p in (TEXT / f"{celex}.hrv.html.gz", TEXT / f"{celex}.eng.html.gz"):
+            if p.exists():
+                rec = recitals_of(blocks(gzip.decompress(p.read_bytes()).decode("utf-8", "replace")))
+                break
     acts = json.loads((OUT / "eu_acts.json").read_text(encoding="utf-8")) if (OUT / "eu_acts.json").exists() else {}
     title = (acts.get(celex) or {}).get("title") or " ".join(pre[:6])[:300]
     return {"celex": celex, "version": f[1], "lang": f[2], "title": title, "articles": arts, "recitals": rec,

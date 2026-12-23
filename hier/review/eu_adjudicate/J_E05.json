@@ -1,0 +1,306 @@
+[
+ {
+  "key": "E05-00",
+  "a": {
+   "id": "E05-1",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 192 st. 5 (2020/133/2520), u vezi s čl. 189 st. 1",
+   "bylaw_quote": "Zabrana ulaska i boravka izrečena rješenjem o protjerivanju u slučaju iz članka 189. ovoga Zakona ne može biti kraća od tri mjeseca niti duža od 20 godina.",
+   "eu_celex": "32008L0115",
+   "law_provision": "Direktiva 2008/115/EZ čl. 11 st. 2",
+   "law_quote": "Međutim, može biti duža od pet godina, ako državljanin treće zemlje predstavlja ozbiljnu opasnost za javni poredak, javnu sigurnost ili nacionalnu sigurnost.",
+   "searched": "Checked čl. 189, 191, 192, 194 of the law and čl. 23-24 of Pravilnik 2021/136/2244 for a 'serious threat' condition; none found.",
+   "explanation": "A ban of up to 20 years is available for every ground in čl. 189, which covers any threat to public order or to public health, including repeated minor offences (čl. 189 st. 1). The directive allows more than five years only for a serious threat to public order, public security or national security. Public health is not among those grounds at all.",
+   "defence": "The duration is set case by case and čl. 24 of the Pravilnik reserves the longest bands for heavier convictions; the authority can read 'serious threat' into the range in line with the directive.",
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E05-01",
+  "a": {
+   "id": "E05-2",
+   "bylaw": "2021/136/2244",
+   "title": "Pravilnik o postupanju prema državljanima trećih zemalja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 24 st. 2 (2026/116/1388)",
+   "bylaw_quote": "Ako je u slučajevima iz stavka 1. podstavka 4. došlo do uznemiravanja građana, zabrana ulaska i boravka može se izreći u trajanju do 8 godina.",
+   "eu_celex": "32008L0115",
+   "law_provision": "Direktiva 2008/115/EZ čl. 11 st. 2",
+   "law_quote": "Međutim, može biti duža od pet godina, ako državljanin treće zemlje predstavlja ozbiljnu opasnost za javni poredak, javnu sigurnost ili nacionalnu sigurnost.",
+   "searched": "Read čl. 23-26 of the Pravilnik and čl. 189, 192 of the law.",
+   "explanation": "Podstavak 4 of st. 1 includes any unsuspended prison sentence, any violent or drug offence or misdemeanour and any repeat offence. Adding only 'harassment of citizens' raises the ceiling to eight years without requiring a serious threat to public order or security, which the directive demands for more than five years.",
+   "defence": "Disturbance of citizens can be read as the element that makes the threat serious, and the eight years are a maximum ('može').",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-02",
+  "a": {
+   "id": "E05-3",
+   "bylaw": "2021/136/2244",
+   "title": "Pravilnik o postupanju prema državljanima trećih zemalja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 30.a st. 2 (2026/116/1388)",
+   "bylaw_quote": "umjesto roka za dragovoljni odlazak odrediti prisilno udaljenje",
+   "eu_celex": "32008L0115",
+   "law_provision": "Direktiva 2008/115/EZ čl. 7 st. 4",
+   "law_quote": "Ako postoji opasnost od bijega ili ako je zahtjev za zakonit boravak odbijen kao očigledno neutemeljen ili lažan, ili ako konkretna osoba predstavlja opasnost za javni poredak, javnu sigurnost ili nacionalnu sigurnost, države članice mogu se suzdržati od odobravanja vremena za dobrovoljni odlazak",
+   "searched": "Read čl. 30, 30.a of the Pravilnik and čl. 184, 185, 214 of the law; the law lists no 'non-cooperation' ground for refusing a departure period (čl. 185 st. 1).",
+   "explanation": "A person who did not cooperate in the sense of st. 1 (for example did not sign documents, did not attend a consular interview or did not agree to voluntary return) may be ordered to be forcibly removed instead of getting a departure period. The directive permits withholding the period only for a risk of absconding, a manifestly unfounded or fraudulent application, or a threat to public order or security. Neither the directive nor čl. 185 of the law lists non-cooperation as such.",
+   "defence": "Non-cooperation can be evidence of a risk of absconding (čl. 214 of the law), the measure is discretionary ('može se'), and st. 3 requires vulnerability to be considered.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E05-03",
+  "a": {
+   "id": "E05-4",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 198 st. 3 (2020/133/2520)",
+   "bylaw_quote": "Pravo na pravnu pomoć iz stavka 1. točke 2. ovoga članka ima državljanin treće zemlje ako: – je rođen u Republici Hrvatskoj",
+   "eu_celex": "32008L0115",
+   "law_provision": "Direktiva 2008/115/EZ čl. 13 st. 4",
+   "law_quote": "Države članice osiguravaju da je omogućena potrebna pravna pomoć i/ili zastupanje na zahtjev i bez naknade u skladu s mjerodavnim nacionalnim zakonodavstvom, ili pravilima o pravnoj pomoći",
+   "searched": "Read čl. 198 and Zakon o besplatnoj pravnoj pomoći (2013/143/3064) čl. 5; nn_search 'besplatn* pravn* pomoć* dugotrajn* boravišt*'. Directive 2005/85/EC čl. 15(3)-(6), referred to by čl. 13(4), was not checked (not in cache).",
+   "explanation": "Free representation before the administrative court is given only to a person born in Croatia, resident for at least a year, with a close family member holding long-term or permanent stay or Croatian nationality, or vulnerable. An ordinary newly arrived adult without means therefore gets advice but no representation against a return or expulsion decision, against which no administrative appeal lies. These status criteria are not means or merits tests of the kind the directive contemplates.",
+   "defence": "Čl. 13 st. 4 refers to national legal aid rules and recital 11 lets national law decide when aid is necessary; advice (st. 1 točka 1) is still given to everyone.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E05-04",
+  "a": {
+   "id": "E05-5",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 198 st. 2 (2020/133/2520)",
+   "bylaw_quote": "Pravo na pravnu pomoć ima državljanin treće zemlje koji nezakonito boravi i državljanin treće zemlje na kratkotrajnom boravku",
+   "eu_celex": "32003L0109",
+   "law_provision": "Direktiva 2003/109/EZ čl. 12 st. 5; also Direktiva 2008/115/EZ čl. 13 st. 4",
+   "law_quote": "Osobama s dugotrajnim boravkom i koje nemaju dostatna sredstva pruža se pravna pomoć pod istim uvjetima koji se primjenjuju na državljane države u kojoj borave.",
+   "searched": "Zakon o besplatnoj pravnoj pomoći 2013/143/3064 čl. 5 (amendments 2019/98/1920 do not touch it) covers foreigners on temporary stay (reciprocity), permanent stay, and illegally staying or short-stay foreigners in expulsion/return proceedings; long-term residents ('dugotrajni boravak') are not listed. Čl. 159 of Zakon o strancima gives them no legal aid and equates them with permanent residents only for health insurance and parental benefits.",
+   "explanation": "A long-term resident facing expulsion is neither illegally staying nor on a short stay, so čl. 198 does not apply, and the general legal aid act does not list that status. Nationals without means do get aid. The same wording also leaves out persons whose temporary stay is ended together with the return decision (čl. 186 st. 2), although čl. 13 of the Return Directive applies to that decision; čl. 196 st. 1 restricts translation in the same way.",
+   "defence": "'Stalni boravak' in the 2013 act may be read as covering the EU long-term status (which was called 'stalni boravak' before 2021), and čl. 198 may be read to cover a person from the moment the decision declares the stay illegal.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E05-05",
+  "a": {
+   "id": "E05-6",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 155 st. 1 točka 4 (2020/133/2520)",
+   "bylaw_quote": "to zahtijevaju razlozi zaštite javnog poretka, nacionalne sigurnosti ili javnog zdravlja",
+   "eu_celex": "32003L0109",
+   "law_provision": "Direktiva 2003/109/EZ čl. 9 st. 1 i 3, čl. 12 st. 1",
+   "law_quote": "Države članice mogu odlučiti protjerati osobu s dugotrajnim boravkom samo ako predstavlja stvarnu i dovoljno ozbiljnu prijetnju javnom poretku ili javnoj sigurnosti.",
+   "searched": "Read čl. 9 and 12 of the directive and čl. 155, 189, 191 of the law.",
+   "explanation": "Long-term status must be withdrawn whenever public order, national security or public health 'require' it, without any expulsion and without a seriousness threshold. The directive allows loss on these grounds only through an expulsion under čl. 12 (actual and sufficiently serious threat) or, under čl. 9 st. 3, for a threat arising from the seriousness of offences committed. Public health is not a ground for losing the status at all.",
+   "defence": "The authority may apply the ZUP proportionality principle and read 'require' as demanding a serious threat; čl. 13 allows more favourable national permits but not stricter loss of EU status.",
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E05-06",
+  "a": {
+   "id": "E05-7",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 155 st. 1 točka 1 (2020/133/2520)",
+   "bylaw_quote": "ima zabranu ulaska u Republiku Hrvatsku i boravka u Republici Hrvatskoj ili izdano upozorenje u SIS-u u svrhu zabrane ulaska",
+   "eu_celex": "32003L0109",
+   "law_provision": "Direktiva 2003/109/EZ čl. 9 st. 1",
+   "law_quote": "Osobe s dugotrajnim boravkom nemaju pravo zadržati status osobe s dugotrajnim boravkom u sljedećim slučajevima:",
+   "searched": "Read čl. 9 (all paragraphs) and čl. 12 of the directive; čl. 155 st. 3 excludes only bans imposed by an expulsion decision.",
+   "explanation": "Čl. 155 makes a SIS alert for refusal of entry, or a ban not imposed by a Croatian expulsion decision, a mandatory ground for withdrawing long-term status. Such an alert or ban is not among the grounds for loss listed in čl. 9 and replaces the threat assessment of čl. 12.",
+   "defence": "A person with a valid Croatian long-term permit should not normally be subject to such an alert (consultation between states), so the ground may only catch cases that already meet čl. 12.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-07",
+  "a": {
+   "id": "E05-8",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 189 st. 2 u vezi s čl. 191 st. 2 (2020/133/2520)",
+   "bylaw_quote": "Državljanina treće zemlje protjerat će se ako: – je zbog kaznenog djela počinjenog s namjerom pravomoćno osuđen na bezuvjetnu kaznu zatvora u trajanju duljem od jedne godine",
+   "eu_celex": "32003L0109",
+   "law_provision": "Direktiva 2003/109/EZ čl. 12 st. 1 i 3",
+   "law_quote": "Države članice mogu odlučiti protjerati osobu s dugotrajnim boravkom samo ako predstavlja stvarnu i dovoljno ozbiljnu prijetnju javnom poretku ili javnoj sigurnosti.",
+   "searched": "Read čl. 182, 189, 191 of the law. CJEU case law on automatic expulsion was not checked.",
+   "explanation": "For long-term residents čl. 191 st. 2 refers to čl. 189 st. 2, under which expulsion is mandatory once a conviction of the listed kind exists. No finding of an actual and sufficiently serious threat is required, although the directive makes that the condition of any expulsion.",
+   "defence": "Čl. 191 st. 1 requires length of stay, age, family and ties to be taken into account, and the listed convictions are serious enough to indicate a threat.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-08",
+  "a": {
+   "id": "E05-9",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 153 st. 4 (2020/133/2520)",
+   "bylaw_quote": "sukladno članku 155. stavku 1. točkama 2. i 5. ovoga Zakona može ponovno steći status",
+   "eu_celex": "32003L0109",
+   "law_provision": "Direktiva 2003/109/EZ čl. 9 st. 5 u vezi sa st. 4",
+   "law_quote": "S obzirom na slučajeve iz stavka 1. točke (c) i stavka 4., države članice koje su odobrile status predviđaju pojednostavljeni postupak za ponovno stjecanje statusa",
+   "searched": "Read čl. 153, 155 of the law and searched amending acts 2022-2026 for changes to čl. 153.",
+   "explanation": "The facilitated re-acquisition covers loss under točke 2 (12 months outside the EEA) and 5 (status in another state) of čl. 155 st. 1, but not točka 3 (more than six years away from Croatia). The latter is the six-year case of čl. 9 st. 4 second subparagraph, for which the directive requires a facilitated procedure.",
+   "defence": "Loss after six years' absence from Croatia may coincide with točka 2 or 5 in many cases; the directive leaves the conditions to national law.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-09",
+  "a": {
+   "id": "E05-10",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 159 st. 1 točka 3 (2020/133/2520)",
+   "bylaw_quote": "obrazovanje i studentske stipendije, osim državne stipendije",
+   "eu_celex": "32003L0109",
+   "law_provision": "Direktiva 2003/109/EZ čl. 11 st. 1 točka (b)",
+   "law_quote": "obrazovanje i strukovno osposobljavanje, uključujući studentske stipendije u skladu s nacionalnim pravom;",
+   "searched": "Read čl. 11 st. 2-4 (permitted limits: registered residence, language, core social benefits) and čl. 159, 161 of the law.",
+   "explanation": "Long-term residents, including those from other member states (čl. 161 st. 6), are excluded from state scholarships. The directive requires equal treatment with nationals in student grants, and none of its permitted limitations allows excluding a whole kind of scholarship on the basis of status.",
+   "defence": "'In accordance with national law' may be argued to let the state define which grants are covered, for example treating state scholarships as reserved for nationals.",
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E05-10",
+  "a": {
+   "id": "E05-11",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 151 st. 4 (2026/55/692)",
+   "bylaw_quote": null,
+   "eu_celex": "32003L0109",
+   "law_provision": "Direktiva 2003/109/EZ čl. 4 st. 3.a (transposition date 12 June 2026, čl. 26)",
+   "law_quote": "pri računanju razdoblja iz stavka 1. ne uzima se u obzir razdoblje zakonitog boravka u državi članici koja mu je odobrila međunarodnu zaštitu prije te situacije.",
+   "searched": "Read čl. 150, 151, 200 of the law and 2026/55/692 čl. 45; nn_search 'zatekn* međunarodn* zaštit* dugotrajn*' (no relevant hits); Zakon o međunarodnoj i privremenoj zaštiti current text searched for family/status rules only.",
+   "explanation": "Where Croatia granted protection and the person is later found in another member state without a right to be there, the earlier Croatian stay must not count towards the five years. Čl. 151 st. 4 instead disregards, in Croatia, stay in another state that granted protection, which is a different situation. No rule resets the period in the case the directive describes, so such a person can obtain EU long-term status earlier than allowed.",
+   "defence": "Čl. 150 st. 2 (absences over six or ten months) removes most of these cases, and Croatia may grant national permanent permits on more favourable terms under čl. 13.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-11",
+  "a": {
+   "id": "E05-12",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 89 st. 1 točka 1 (2020/133/2520), u vezi s čl. 97-98",
+   "bylaw_quote": "privremeni boravak u svrhu spajanja obitelji s hrvatskim državljaninom, državljaninom treće zemlje na",
+   "eu_celex": "32003L0086",
+   "law_provision": "Direktiva 2003/86/EZ čl. 14 st. 1 točka (b) i st. 2",
+   "law_quote": "Ovi uvjeti utvrđuju rok koji ni u kojem slučaju nije dulji od 12 mjeseci, tijekom kojega države članice mogu ispitati stanje na tržištu rada prije dopuštanja članovima obitelji obavljanja zaposlenja",
+   "searched": "Read čl. 63, 71, 88-89, 97-101 and 110 of the law; searched the law for 'spajanj* obitelji' with 'rad' or 'test tržišta rada': no exemption for family members of sponsors with temporary stay (work permit holders, students, humanitarian).",
+   "explanation": "Čl. 89 lets family members work without a permit only where the sponsor is a Croatian, long-term or permanent resident, protection holder, Blue Card or intra-corporate transferee, or long-term resident of another state. Family members of ordinary work-permit holders need their own work permit with a labour market test (čl. 97-98), with no 12-month limit. The directive allows a labour market check for family members for at most 12 months.",
+   "defence": "Čl. 14 st. 1 grants access 'in the same way as the sponsor', and the sponsor's own permit is also subject to the labour market test, so parity may justify the same requirement.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E05-12",
+  "a": {
+   "id": "E05-13",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 69 st. 1 (2025/40/545)",
+   "bylaw_quote": "može se odobriti autonomni boravak ako ima odobren privremeni boravak u svrhu spajanja obitelji ili životnog partnerstva u neprekidnom trajanju od tri godine",
+   "eu_celex": "32003L0086",
+   "law_provision": "Direktiva 2003/86/EZ čl. 15 st. 1",
+   "law_quote": "supružnik ili nevjenčani partner i dijete koje je postalo punoljetno imaju po podnošenju zahtjeva, ako se isti traži, pravo na autonomnu boravišnu dozvolu",
+   "searched": "Read čl. 57 st. 5, 69, 133.a, 156 of the law.",
+   "explanation": "After at most five years the directive gives the spouse and the child who has come of age a right to an autonomous permit. The law only says such a permit 'may' be granted, even where all conditions are met, and no later point makes it mandatory.",
+   "defence": "'Može se odobriti' can be read as conferring competence, with refusal limited to unmet conditions under an interpretation consistent with the directive; čl. 15 st. 4 leaves conditions to national law.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-13",
+  "a": {
+   "id": "E05-14",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 69 (autonomni boravak)",
+   "bylaw_quote": null,
+   "eu_celex": "32003L0086",
+   "law_provision": "Direktiva 2003/86/EZ čl. 15 st. 3 druga rečenica",
+   "law_quote": "Države članice utvrđuju odredbe kojima se osigurava odobravanje autonomnih boravišnih dozvola u slučaju posebno teških okolnosti.",
+   "searched": "Read čl. 69, 79, 87, 133.a; grep of the law for 'nasilj', 'teških okolnosti'; nn_search 'autonomn* boravak* nasilj*', 'obiteljsk* nasilj* autonomn* boravak*' (no hits).",
+   "explanation": "An early autonomous permit is provided only on the sponsor's death after three years of family-reunification stay (čl. 69 st. 2). There is no rule for particularly difficult circumstances such as divorce or domestic violence before the three years. The directive requires such rules.",
+   "defence": "A humanitarian permit for 'serious justified humanitarian reasons' (čl. 79 st. 1 točka 5) can be used in such cases, though it is not an autonomous permit under čl. 15 and needs the Ministry's consent.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-14",
+  "a": {
+   "id": "E05-15",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 59, 87 (odbijanje i ukidanje boravka članu obitelji)",
+   "bylaw_quote": null,
+   "eu_celex": "32003L0086",
+   "law_provision": "Direktiva 2003/86/EZ čl. 17",
+   "law_quote": "Države članice uzimaju u obzir prirodu i čvrstoću obiteljskih odnosa osobe, trajanje njezinog boravišta u državi članici i postojanje obiteljskih, kulturnih i socijalnih veza",
+   "searched": "Read čl. 59, 63-64, 68, 87, 182, 191 of the law; nn_search 'čvrstoć* obiteljsk*' and 'obiteljsk* vez* trajanj* boravka državom podrijetla' from 2011 (only the repealed 2011 aliens act čl. 180 and a Constitutional Court ruling).",
+   "explanation": "The individual assessment required by čl. 17 is provided for return and expulsion (čl. 182, 191) but not for refusing, withdrawing or not renewing a family member's permit. Čl. 59 st. 2 and čl. 87 st. 1 are worded as automatic ('odbit će', 'ukinut će'). The directive requires the assessment in all of these cases.",
+   "defence": "Courts and the Ministry can apply Article 8 ECHR and ZUP proportionality directly; čl. 64 st. 3 requires the best interests of the child.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E05-15",
+  "a": {
+   "id": "E05-16",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 87 st. 1 točka 3 (2025/40/545)",
+   "bylaw_quote": "ne prijavi svoje boravište policijskoj upravi odnosno policijskoj postaji: a) u roku od 30 dana od početka valjanosti privremenog boravka",
+   "eu_celex": "32003L0086",
+   "law_provision": "Direktiva 2003/86/EZ čl. 16 st. 1 i 2",
+   "law_quote": "Države članice mogu odbiti zahtjev za ulazak i boravak u svrhu spajanja obitelji ili, ako je to primjereno, povući boravišnu dozvolu člana obitelji",
+   "searched": "Read čl. 16 of the directive (grounds: conditions no longer met, no real family life, another partner, fraud, marriage of convenience, end of sponsor's stay) and čl. 87 of the law.",
+   "explanation": "A family member's permit is withdrawn automatically for late registration of residence (točka 3) and for absences such as more than 30 days at once on a permit of up to one year (točke 5 and 6). Neither is among the grounds on which the directive allows withdrawal of a family member's permit.",
+   "defence": "Registration and actual presence can be treated as conditions of residence under čl. 16 st. 1 (a), and čl. 87 st. 5 excuses some justified absences.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

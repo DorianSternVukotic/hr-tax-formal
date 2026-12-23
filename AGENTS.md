@@ -79,8 +79,8 @@ python -I -X utf8 tools/task.py new fix-zkp-409a --title "..." --body "opseg, ul
   preuzela zadatak. Tako s jednog računala ide malo pushova, i to redom.
 - **Ne mijenjajte zadatke koji nisu vaši**, osim naredbom `note`. Našli ste problem u tuđem rezultatu? Dodajte `note` na
   njegov zadatak ili otvorite zadatak `fix-*`; ne mijenjajte tuđe datoteke.
-- **Oznake zadataka:** `G<nn>` za paket propisa istog zakona (recenzija i odluka arbitra zajedno); inače prefiks i kratko
-  ime: `plan-r<n>`, `integrate-r<n>`, `fix-*`, `infra-*`, `fetch-*`, `data-*`, `docs-*`.
+- **Oznake zadataka:** `G<nn>` za paket propisa istog zakona, `E<nn>` za paket prema pravu EU-a (recenzija i odluka arbitra
+  zajedno); inače prefiks i kratko ime: `plan-r<n>`, `integrate-r<n>`, `fix-*`, `infra-*`, `fetch-*`, `data-*`, `docs-*`.
 - **Bez mreže ili push ne uspijeva?** Ne počinjite posao koji niste preuzeli. Zadatak koji već držite smijete nastaviti.
 
 ## 3. Obrada paketa

@@ -1,0 +1,211 @@
+[
+ {
+  "key": "E03-00",
+  "a": {
+   "id": "E03-1",
+   "bylaw": "2014/93/1872",
+   "title": "Overtime in a regular schedule has no 48-hour average cap",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 65 st. 3 i 4 (2014/93/1872)",
+   "bylaw_quote": "Ako radnik radi prekovremeno, ukupno trajanje rada radnika ne smije biti duže od pedeset sati tjedno.",
+   "eu_celex": "32003L0088",
+   "law_provision": "Direktiva 2003/88/EZ čl. 6 točka (b) i čl. 16 točka (b)",
+   "law_quote": "prosječan broj radnih sati u svakom sedmodnevnom razdoblju, uključujući prekovremene sate, ne prelazi 48.",
+   "searched": "Read čl. 61, 65-68, 88, 89 and 228-229. The 48-hour average appears only for unequal schedules (čl. 66 st. 4) and a 48-hour weekly ceiling for redistribution (čl. 67 st. 4). nn_search 'prekovremeni rad prosječno 48 sati razdoblju od četiri mjeseca' found an average cap for overtime only in the health-care act (2018/100/1929 čl. 193), which covers that sector.",
+   "explanation": "Čl. 65 limits overtime to 50 hours in a week and 180 hours a year (250 by collective agreement), with no average over a reference period. A worker on a regular 40-hour schedule can therefore be ordered to work 50-hour weeks for 17 consecutive weeks (170 overtime hours), an average of about 50 hours over four months. With a collective agreement this can last about 25 weeks. The Directive caps the average at 48 hours over at most four months (longer periods only under the derogations of art. 17-19).",
+   "defence": "Overtime concentrated in this way could be treated as an unequal schedule, which brings in the 48-hour four-month average of čl. 66 st. 4, or čl. 65 could be read in conformity with the Directive. Annual leave and sick leave also reduce real averages.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E03-01",
+  "a": {
+   "id": "E03-2",
+   "bylaw": "2014/93/1872",
+   "title": "Additional-work contracts are exempt from every limit on successive fixed-term contracts",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 18b st. 3 (2022/151/2343)",
+   "bylaw_quote": "Na ugovor o dodatnom radu sklopljenom na određeno vrijeme ne primjenjuju se odredbe članka 12. ovoga Zakona.",
+   "eu_celex": "31999L0070",
+   "law_provision": "Okvirni sporazum uz Direktivu 1999/70/EZ, mjere za sprečavanje zlouporaba (članak 5. stavak 1.) i područje primjene (članak 2.)",
+   "law_quote": "Kako bi spriječile zlouporabe, koje proizlaze iz uzastopnih ugovora o radu ili radnih odnosa na određeno vrijeme, države članice uvode, nakon savjetovanja sa socijalnim partnerima, u skladu s nacionalnim pravom,",
+   "searched": "Read čl. 18a-18c: nothing replaces the objective-reason, maximum-duration or maximum-number rules for additional-work contracts.",
+   "explanation": "An additional-work contract is an employment contract with a second employer and may be fixed-term. Čl. 18b st. 3 disapplies all of čl. 12, so there is no objective reason, no three-year maximum, no limit of three contracts and no conversion into an open-ended contract. Clause 5(1) requires at least one of those three kinds of measure, and clause 2 allows no exclusion for secondary employment.",
+   "defence": "The work is supplementary, capped at 8 hours a week on average, and the worker keeps a main job, so the precarity the Framework Agreement targets is small. General abuse-of-rights principles remain available.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-03",
+  "a": {
+   "id": "E03-4",
+   "bylaw": "2014/93/1872",
+   "title": "Compensatory weekly rest may be postponed with no maximum reference period",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 75 st. 4 (2014/93/1872)",
+   "bylaw_quote": "Ako radnik ne može koristiti odmor u trajanju iz stavaka 1. i 2. ovoga članka, mora mu se za svaki radni tjedan omogućiti korištenje zamjenskog tjednog odmora odmah po okončanju razdoblja koje je proveo na radu",
+   "eu_celex": "32003L0088",
+   "law_provision": "Direktiva 2003/88/EZ čl. 5, čl. 16 točka (a) i čl. 17 st. 2-3",
+   "law_quote": "Države članice poduzimaju potrebne mjere kako bi svaki radnik u razdoblju od sedam dana imao pravo na najmanje 24 sata neprekidnog odmora dodatno uz 11 sati dnevnog odmora iz članka 3.",
+   "searched": "Read čl. 71, 74, 75, 89 and 229: no maximum number of consecutive working days or weeks before the replacement rest was found.",
+   "explanation": "Čl. 75 st. 4 lets any worker who 'cannot' take weekly rest receive it only after the period spent at work, without saying how long that period may be or which reasons justify it. The Directive allows averaging weekly rest over at most 14 days; longer deferral needs a derogation limited to listed activities or a collective agreement, with equivalent rest. The Croatian rule is not limited in either way.",
+   "defence": "'For each working week' and 'cannot use' can be read narrowly as an exception for objective necessity, interpreted in line with the 14-day period of art. 16(a).",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-04",
+  "a": {
+   "id": "E03-5",
+   "bylaw": "2014/93/1872",
+   "title": "Employer may shorten rest and exceed night-work hours without equivalent compensatory rest",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 89 st. 1, 2 i 4 (2014/93/1872)",
+   "bylaw_quote": "poslodavac može za punoljetne radnike urediti iznimke od primjene odredbi o trajanju rada noćnog radnika, dnevnom i tjednom odmoru, pod uvjetom da je radniku osiguran zamjenski odmor",
+   "eu_celex": "32003L0088",
+   "law_provision": "Direktiva 2003/88/EZ čl. 17 st. 2 i 3",
+   "law_quote": "ako radnici dobiju odgovarajuća zamjensko vrijeme za odmor ili, u iznimnim slučajevima u kojima to iz objektivnih razloga nije moguće, da dobiju odgovarajuću zaštitu.",
+   "searched": "Read čl. 69, 89 and the penalty provisions of čl. 229.",
+   "explanation": "Čl. 89 st. 2-4 set reduced minima (10 hours daily, 20 hours weekly rest) and require a replacement rest immediately afterwards, but never say it must equal the rest lost. For the night-work duration derogation there is no compensation rule at all, since st. 2-4 speak only of daily and weekly rest. The Directive makes equivalent compensatory rest (or, exceptionally, appropriate protection) a condition of the derogation.",
+   "defence": "'Replacement rest' (zamjenski odmor) can be read to mean rest equal to what was lost, and the list of activities closely follows art. 17(3).",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-05",
+  "a": {
+   "id": "E03-6",
+   "bylaw": "2014/93/1872",
+   "title": "Annual leave not taken because of sickness lapses on 30 June of the following year",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 84 st. 4 i 5 (2014/93/1872)",
+   "bylaw_quote": "Godišnji odmor, odnosno dio godišnjeg odmora koji je prekinut ili nije korišten u kalendarskoj godini u kojoj je stečen, zbog bolesti te korištenja prava na rodiljni, roditeljski i posvojiteljski dopust",
+   "eu_celex": "32003L0088",
+   "law_provision": "Direktiva 2003/88/EZ čl. 7 st. 1",
+   "law_quote": "Države članice poduzimaju potrebne mjere kako bi svaki radnik imao pravo na plaćeni godišnji odmor u trajanju od najmanje četiri tjedna, ovisno o uvjetima za stjecanje prava i za odobravanje takvog odmora utvrđenim nacionalnim propisima i/ili praksom.",
+   "searched": "Read čl. 76-85. St. 5 extends the deadline only after maternity, parental, adoption or disabled-child leave, not after sickness.",
+   "explanation": "Leave not used because of illness must be taken by 30 June of the next year, and a worker still ill then has no extension and, if the employment continues, no payment. The entitlement to four weeks is thereby lost for a reason beyond the worker's control. The six-month carry-over is shorter than the leave year itself. CJEU case law on sickness and carry-over periods supports this but was not checked (not in the cache).",
+   "defence": "Art. 7(1) leaves conditions for granting leave to national law, so a carry-over deadline is permissible in principle, and courts may read st. 4 as not causing loss while the incapacity continues.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E03-06",
+  "a": {
+   "id": "E03-7",
+   "bylaw": "2014/93/1872",
+   "title": "Agency workers are told of vacancies at the user only once a year",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 50 st. 3 (2014/93/1872)",
+   "bylaw_quote": "Korisnik je dužan najmanje jednom godišnje obavijestiti radničko vijeće o broju i razlozima uzimanja na rad ustupljenih radnika, kao i ustupljene radnike o slobodnim radnim mjestima za koje ispunjavaju uvjete.",
+   "eu_celex": "32008L0104",
+   "law_provision": "Direktiva 2008/104/EZ čl. 6 st. 1",
+   "law_quote": "Radnici zaposleni kod poduzeća za privremeno zapošljavanje moraju biti obaviješteni o svim upražnjenim radnim mjestima u poduzeću korisniku čime im se daje ista prilika kao i ostalim radnicima u tom poduzeću da nađu zaposlenje na neodređeno vrijeme.",
+   "searched": "Read čl. 13 st. 4 (covers the employer's own fixed-term workers only), čl. 46-52 and čl. 226 točka 23.",
+   "explanation": "The only duty of the user to tell assigned workers about vacancies is an annual one. Posts that open and are filled between two notices never reach them, so they do not get the same chance as the user's own staff, which art. 6(1) requires for all vacancies.",
+   "defence": "'At least once a year' is a minimum, and the duty can be read with the Directive as requiring notice of each vacancy while it is open.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-07",
+  "a": {
+   "id": "E03-8",
+   "bylaw": "2014/93/1872",
+   "title": "No access for agency workers to the user's canteen, childcare and transport",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 46 st. 7 (2022/151/2343)",
+   "bylaw_quote": null,
+   "eu_celex": "32008L0104",
+   "law_provision": "Direktiva 2008/104/EZ čl. 6 st. 4",
+   "law_quote": "radnici zaposleni kod poduzeća za privremeno zapošljavanje imaju pristup prednostima ili kolektivnim pogodnostima u poduzeću korisniku, posebno za prehranu, skrb za djecu i usluge prijevoza, uz iste uvjete kao i radnici koje to poduzeće izravno zapošljava",
+   "searched": "nn_search (laws only and all acts): 'ustupljen radnik' (hits are only the agency chapters of the Labour Acts), 'ustupljen radnik menz', 'ustupljen radnik kantin', 'ustupljen radnik prehran', 'ustupljen radnik zajednič prehran prijevoz', 'ustupljeni radnici skrb za djecu prijevoz' (no relevant hits). Read čl. 44-52.",
+   "explanation": "Čl. 46 st. 7 lists the 'other working conditions' that must be equal: working time, rest and leave, holidays, safety, protection of pregnant workers, parents and minors, and non-discrimination. Access to the user's amenities and collective facilities is not in it and appears nowhere else.",
+   "defence": "Non-discrimination rules, or a broad reading of equal working conditions in čl. 46 st. 6, might give access; the list in st. 7 is, however, worded as a definition.",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-08",
+  "a": {
+   "id": "E03-9",
+   "bylaw": "2014/93/1872",
+   "title": "Clauses preventing the user from hiring an assigned worker are not made void",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 45 i 46 (2014/93/1872, 2022/151/2343)",
+   "bylaw_quote": null,
+   "eu_celex": "32008L0104",
+   "law_provision": "Direktiva 2008/104/EZ čl. 6 st. 2",
+   "law_quote": "Države članice poduzimaju sve potrebne mjere kako bi osigurale da odredbe o zabrani ili odredbe s učinkom sprečavanja sklapanja ugovora o zapošljavanju ili radnom odnosu između poduzeća korisnika i radnika zaposlenog kod poduzeća za privremeno zapošljavanje",
+   "searched": "nn_search (laws only and all acts): 'agencij privremen zapošljavanj ništetn korisnik zapošljavanj ustupljen', 'ustupljen radnik ništetn', 'agencija korisnik zabrana zapošljavanja ustupljenog ništetna', 'korisnik agencije ništetna odredba zapošljavanje' (no hits). Read čl. 44-52 and 101-106.",
+   "explanation": "The Act forbids charging the worker a fee (čl. 44 st. 6) but says nothing about clauses, between agency and user or in the worker's contract, that forbid or hinder the user from employing the worker after the assignment. The Directive requires that such clauses be void or capable of being declared void.",
+   "defence": "General rules of the Obligations Act on nullity (not checked), or the limits on contractual non-compete clauses in čl. 102, could be used to strike such a clause down.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-09",
+  "a": {
+   "id": "E03-10",
+   "bylaw": "2014/93/1872",
+   "title": "Breach of equal treatment of agency workers carries no penalty",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 46 st. 6 (2022/151/2343)",
+   "bylaw_quote": "Ugovorena plaća i drugi uvjeti rada ustupljenog radnika ne smiju biti utvrđeni u iznosu manjem odnosno nepovoljnijem od plaće",
+   "eu_celex": "32008L0104",
+   "law_provision": "Direktiva 2008/104/EZ čl. 10 st. 2",
+   "law_quote": "Države članice utvrđuju pravila o kaznama koje se primjenjuju u slučaju kršenja nacionalnih odredaba o provedbi ove Direktive i poduzimaju sve potrebne mjere kako bi osigurale njihovu primjenu.",
+   "searched": "Read čl. 226-229: čl. 226 točka 21 only orders missing contract particulars to be added (čl. 46 st. 3 and 5); no fine in čl. 227-229 refers to čl. 46 st. 6 or 7.",
+   "explanation": "The core duty of the Directive, equal pay and conditions for assigned workers, has no misdemeanour fine or inspection measure in the Labour Act, although lesser agency duties are fined. Penalties for breaches must be effective, proportionate and dissuasive.",
+   "defence": "The worker can sue the agency for the pay difference (čl. 47 st. 5, čl. 133), and art. 10(1) is met by judicial procedures; another act not read here could provide a sanction.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-10",
+  "a": {
+   "id": "E03-11",
+   "bylaw": "2014/93/1872",
+   "title": "Written employment information omits overtime, overtime pay and shift-change arrangements",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 15 st. 1 (2022/151/2343)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L1152",
+   "law_provision": "Direktiva (EU) 2019/1152 čl. 4 st. 2 točka (l)",
+   "law_quote": "trajanje standardnog radnog dana ili tjedna radnika te svako uređenje u vezi s prekovremenim radom i naknadom za prekovremeni rad te, prema potrebi, uređenje za promjenu smjene",
+   "searched": "Read čl. 14, 15, 17a, 18 and 221l. nn_search 'ugovor o radu mora sadržavati prekovremeni' (laws only and all acts) returns only the Labour Act provisions on additional work and penalties.",
+   "explanation": "Čl. 15 st. 1 requires only the length of the working day or week (točka 9) and full or part time. Nothing obliges the employer to state the arrangements for overtime, its pay, or changes of shift. The duty under art. 4(2)(l) is unconditional where the work pattern is predictable.",
+   "defence": "Point 8 (gross pay, supplements and other receipts) can be read to include the overtime supplement, and overtime rules are set by the Act itself (čl. 65, 94), which the employee can consult (čl. 8).",
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E03-12",
+  "a": {
+   "id": "E03-13",
+   "bylaw": "2014/93/1872",
+   "title": "Posted workers are not informed of host-state pay and posting cost arrangements",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 18 st. 2 (2014/93/1872, 2022/151/2343)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L1152",
+   "law_provision": "Direktiva (EU) 2019/1152 čl. 7 st. 2 točke (a) i (b)",
+   "law_quote": "naknadi za rad na koju ima pravo u skladu s primjenjivim zakonom države članice domaćina",
+   "searched": "Read čl. 15 and 18. nn_search 'upućuje inozemstvo smještaj prehrana obavijestiti radnika' and 'naknada za rad države članice domaćina upućuje radnika obavijestiti' (no hits).",
+   "explanation": "Čl. 18 st. 2 lists currency, other cash and in-kind receipts, the host state's website and return conditions, but not the pay the worker is entitled to under host-state law, nor the arrangements for reimbursing travel, board and lodging. Art. 7(2) requires both for workers posted within the meaning of Directive 96/71.",
+   "defence": "The website link in točka 6 leads to host-state pay rules, the contract states gross pay (čl. 15 st. 1 točka 8), and 'other receipts in money and in kind' may cover posting allowances.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

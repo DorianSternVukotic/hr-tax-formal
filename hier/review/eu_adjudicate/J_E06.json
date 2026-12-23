@@ -1,0 +1,116 @@
+[
+ {
+  "key": "E06-00",
+  "a": {
+   "id": "E06-1",
+   "bylaw": "2008/152/4149",
+   "title": "Zakon o kaznenom postupku",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 108.b st. 1 (2017/70/1661)",
+   "bylaw_quote": "državni odvjetnik može naložiti policiji odgodu obavještavanja osoba iz članka 108.a stavka 1. točaka 3. i 5. ovoga Zakona samo dok za to postoje razlozi, a najduže 12 sati od trenutka uhićenja.",
+   "eu_celex": "32013L0048",
+   "law_provision": "Direktiva 2013/48/EU čl. 8 st. 2 (s čl. 3 st. 2, 5 i 6)",
+   "law_quote": "Privremena odstupanja na temelju članka 3. stavaka 5. ili 6. mogu se odobriti isključivo propisno obrazloženom odlukom koja se donosi ovisno o slučaju, a donose je pravosudno tijelo ili drugo nadležno tijelo, pod uvjetom da se odluka može predati na sudsko preispitivanje.",
+   "searched": "Amending acts 2013/145/3090 to 2026/13/114 checked for later changes to čl. 108.a and 108.b (108.b last replaced by 2017/70/1661). Pravilnik 2020/111/2191 čl. 1 confirms that the delay covers notification of defence counsel (odgodu obavještavanja branitelja i obitelji). No provision giving judicial review of the order was found in čl. 108.b; čl. 239.a applies only after the investigation decision or notice.",
+   "explanation": "Point 3 of čl. 108.a st. 1 is the right to defence counsel, so čl. 108.b lets a state attorney delay notifying the arrested person's lawyer for up to 12 hours to avert serious harm or destruction of evidence. Art. 3(2)(c) of the Directive requires access without undue delay after deprivation of liberty; the only derogation from that point is geographical remoteness (art. 3(5)), while the art. 3(6) grounds relate to the rights in art. 3(3). Even treated as an art. 3(6) derogation, the order has no judicial review mechanism, which art. 8(2) requires.",
+   "defence": "The delay is short, needs a reasoned order, and čl. 108.b st. 3 limits any questioning during it to the circumstances that caused the delay, which mirrors the art. 3(6) grounds; a defective arrest or statement could later be reviewed by the court in the criminal proceedings.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E06-01",
+  "a": {
+   "id": "E06-2",
+   "bylaw": "2008/152/4149",
+   "title": "Zakon o kaznenom postupku",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 274 (2008/152/4149)",
+   "bylaw_quote": "Ako u tom roku branitelj ne pristupi na ročište, ispitivanje će se nastaviti bez branitelja i to će se zabilježiti u zapisniku.",
+   "eu_celex": "32013L0048",
+   "law_provision": "Direktiva 2013/48/EU čl. 9 st. 3 (s čl. 3 st. 3 t. (b))",
+   "law_quote": "Države članice osiguravaju da osumnjičenici ili optužene osobe mogu naknadno opozvati odricanje od prava, u bilo kojem trenutku tijekom kaznenog postupka i da budu obaviješteni o toj mogućnosti. Takav opoziv stupa na snagu od trenutka kad je učinjen.",
+   "searched": "Amending acts 2009/76/1836 to 2026/13/114 checked: no later change to čl. 274 found. Čl. 208.a st. 7 applies čl. 272-282 to police questioning of suspects. Čl. 273 st. 3 offers a duty lawyer before the first questioning, čl. 274 does not.",
+   "explanation": "A suspect who first waived counsel and later revokes the waiver is questioned without counsel if the lawyer does not arrive within two hours, although the person has expressly asked for counsel to be present. The Directive gives the revocation immediate effect and allows temporary derogation from the presence of counsel only on the grounds in art. 3(5) and (6), none of which is a lawyer's lateness. No duty-list lawyer is offered in this situation.",
+   "defence": "Art. 3(3)(b) leaves the procedure for counsel's participation to national law; a two-hour wait is a reasonable arrangement, the suspect keeps the right to silence, and čl. 273 st. 3 (duty list) could be applied by analogy so that the provision is read in conformity with the Directive.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E06-02",
+  "a": {
+   "id": "E06-3",
+   "bylaw": "2008/152/4149",
+   "title": "Zakon o kaznenom postupku",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 108 st. 7, čl. 208.a st. 4, čl. 273 st. 2 (waiver of counsel)",
+   "bylaw_quote": null,
+   "eu_celex": "32013L0048",
+   "law_provision": "Direktiva 2013/48/EU čl. 9 st. 3",
+   "law_quote": "mogu naknadno opozvati odricanje od prava, u bilo kojem trenutku tijekom kaznenog postupka i da budu obaviješteni o toj mogućnosti.",
+   "searched": "Grep of the consolidated ZKP for 'opozv|odricanj|odrekao|odreći'; nn_search 'opozv* odrican* branitelj*', 'odrekao* prav* branitelj* opozv*', 'uskratit* uzim* branitelj* opozv*', with and without --laws-only. Hits (ZKP čl. 465 on appeals, Zakon o prekršajima, bar statutes, Constitutional Court rulings) do not impose a duty to tell a suspect that a waiver of counsel can be revoked. Pravilnik 2020/111/2191 (text part) has no such information; its form attachments are not readable in the cache.",
+   "explanation": "When a suspect waives counsel, the law requires an explanation of the meaning of the right and the consequences of waiving it, but no information that the waiver can be revoked at any time. Art. 9(3) requires that the person be informed of that possibility. Čl. 274 recognises revocation during a later questioning but does not require anyone to announce it.",
+   "defence": "The obligatory explanation of the consequences of waiver and the written rights notice may in practice mention revocation, and the printed police form, which could not be read, may contain it.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E06-03",
+  "a": {
+   "id": "E06-4",
+   "bylaw": "2008/152/4149",
+   "title": "Zakon o kaznenom postupku",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 404 st. 5 (2013/145/3090), s čl. 497 st. 3 (2017/70/1661)",
+   "bylaw_quote": "rasprava se može održati bez prisutnosti optuženika koji je bio uredno pozvan, ali nije pristupio ili mu se poziv nije mogao uručiti jer je promijenio adresu, a o tome nije obavijestio sud ili je očito da izbjegava poziv",
+   "eu_celex": "32016L0343",
+   "law_provision": "Direktiva (EU) 2016/343 čl. 8 st. 2 i čl. 9",
+   "law_quote": "Države članice osiguravaju da osumnjičenici ili optuženici koji nisu sudjelovali na raspravi u kaznenom postupku koji se vodio protiv njih i u slučaju da nisu bili ispunjeni uvjeti iz članka 8. stavka 2. imaju pravo na obnovu postupka ili drugo pravno sredstvo",
+   "searched": "ZKP grep for 'odsutnost', čl. 175, 383, 464-505. The reopening rule in čl. 497 st. 3, the rights notice in čl. 175 st. 8 and čl. 108.a st. 3, and čl. 504 st. 2 all cover only trials in absentia under čl. 402 st. 3 and 4, not čl. 404. Čl. 501 requires listed grounds such as new facts or evidence.",
+   "explanation": "For offences punishable by up to five years, the trial may proceed without an accused whose summons could not be served (changed address or evident avoidance). Such a person was not informed of the trial, and no counsel or prior warning is required, so neither condition of art. 8(2) is met. Art. 8(4) would allow this only for a person who cannot be located despite reasonable efforts, and then requires the reopening remedy of art. 9, which the law does not give for čl. 404 cases. The same gap affects čl. 404 st. 3 when the summons cannot be served, although counsel is mandatory there.",
+   "defence": "Recital 38 lets the accused's own lack of diligence be weighed; a person who must report address changes or evades service may be treated as having tacitly waived presence. The accused must have been questioned or have answered the charge, čl. 383 st. 7 warns of the consequences in the summons, and an ordinary appeal is available.",
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E06-04",
+  "a": {
+   "id": "E06-5",
+   "bylaw": "2008/152/4149",
+   "title": "Zakon o kaznenom postupku",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 108.a st. 1 (2013/145/3090), pisana pouka o pravima uhićenika",
+   "bylaw_quote": null,
+   "eu_celex": "32012L0013",
+   "law_provision": "Direktiva 2012/13/EU čl. 4 st. 3",
+   "law_quote": "Obavijest o pravima također sadrži temeljne informacije o svakoj mogućnosti pobijanja zakonitosti uhićenja prema nacionalnom pravu; ostvarivanja preispitivanja zadržavanja; ili podnošenja zahtjeva za privremeno puštanje na slobodu.",
+   "searched": "Čl. 7, 108, 108.a, 111 and 239 ZKP; changes to 108.a in 2017/70/1661 and 2024/36/569. nn_search 'uhićen* pobija* zakonitost*', 'uhićen* preispit* zadržavan*', 'pouk* uhićen* žalb*', 'uhićen* privremen* puštanj* slobod* pouk*' with and without --laws-only: hits are Constitutional Court decisions, repealed or older codes and the European arrest warrant law, none adding this item to the notice for domestic arrests. Pravilnik 2009/88/2171 and amendments 2014/78, 2016/123, 2019/50, 2020/111 checked; the printed forms are attachments not readable in the cache.",
+   "explanation": "The statutory list of what the written letter of rights contains (nine points) has nothing on challenging the lawfulness of arrest, obtaining review of detention or requesting release. Art. 4(3) requires this basic information in the letter.",
+   "defence": "The police form annexed to the Pravilnik, which could not be read, may include this information, and the pritvor decision itself carries an instruction on appeal.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E06-05",
+  "a": {
+   "id": "E06-6",
+   "bylaw": "2008/152/4149",
+   "title": "Zakon o kaznenom postupku",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 202 st. 2 t. 11 (2017/70/1661)",
+   "bylaw_quote": "Žrtvom kaznenog djela smatraju se i bračni i izvanbračni drug, životni partner ili neformalni životni partner te potomak, a ako njih nema, predak, brat i sestra one osobe čija je smrt izravno prouzročena kaznenim djelom",
+   "eu_celex": "32012L0029",
+   "law_provision": "Direktiva 2012/29/EU čl. 2 st. 1 t. (b)",
+   "law_quote": "„članovi obitelji” znači bračni drug, osoba koja živi sa žrtvom u čvrstoj životnoj zajednici, u zajedničkom kućanstvu te na stabilnoj i stalnoj osnovi, srodnici u ravnoj liniji, braća i sestre te osobe ovisne o žrtvi",
+   "searched": "ZKP čl. 43, 48, 55 st. 6 and 202; no other ZKP provision extends victim status to parents or siblings when a partner or descendant exists.",
+   "explanation": "When a person is killed, parents, other ancestors and siblings count as victims only if there is no spouse, partner or descendant. Art. 2(1)(a)(ii) and (b) include all of them among family members who are victims. Art. 2(2) allows limiting their number in light of the circumstances of each case and setting priority in exercising rights, not a general statutory exclusion from victim status.",
+   "defence": "Art. 2(2)(a) and (b) expressly permit procedures that limit the number of family members and set priority among them, and the statutory order can be seen as such a priority rule.",
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

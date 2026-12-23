@@ -35,7 +35,7 @@ odjeljak »Priprema« u `hier/review/BRIEF.md` (`NN_OFFLINE=1`, `nn.html(eli)`, 
   ili potpuno usklađivanje) te uvodne izjave.
 - **Preneseno drugdje**: pretražite sve hrvatske propise prije svakog nalaza `eu_missing`:
   `NN_OFFLINE=1 python -I -X utf8 tools/nn_search.py "<osnove riječi>" --laws-only` i isto bez `--laws-only`. Pročitajte
-  prvih 20 pogodaka. U README.txt pogledajte prijavljene hrvatske mjere. U obrazloženju navedite upite.
+  prvih 20 pogodaka (`nn_search` traži cijele riječi: osnovama dodajte zvjezdicu, npr. `"odmor* bolest*"`). U README.txt pogledajte prijavljene hrvatske mjere. U obrazloženju navedite upite.
 - **Rok**: je li rok za prenošenje prošao i primjenjuje li se odredba već (danas je datum iz zadatka)? Ima li Hrvatska
   prijelazno razdoblje ili odstupanje?
 - **Inačica**: je li pročitani tekst EU-a zadnji? Ako README.txt kaže da je akt zamijenjen, usporedite s novim aktom.
