@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E118-00",
+  "a": {
+   "id": "E118-1",
+   "bylaw": "1996/48/918",
+   "title": "EU emergency travel document: hard 15-day cap on validity, without the exceptional-case exception",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 15.o st. 3 (2024/152/2518)",
+   "bylaw_quote": "Isprava EU-a izdaje se s rokom valjanosti potrebnim za dolazak na odredište uz dodatno vrijeme od dva dana, ali rok valjanosti ne može biti dulji od petnaest kalendarskih dana.",
+   "eu_celex": "32019L0997",
+   "law_provision": "Direktiva (EU) 2019/997 čl. 6",
+   "law_quote": "Osim u iznimnim slučajevima, valjanost PPI-a EU-a ne premašuje 15 kalendarskih dana.",
+   "searched": "Read čl. 15.o-15.v and Prilozi III and IV in 2024/152/2518; no other provision allows a longer validity. No pravilnik under čl. 15.v was found in the NN index.",
+   "explanation": "The Directive requires validity to cover the period needed to complete the journey and permits more than 15 calendar days in exceptional cases. Croatian law turns the ordinary ceiling into an absolute one. An unrepresented EU citizen (or other eligible recipient) whose journey, including overnight stops and the two-day grace period, needs more than 15 days cannot get an adequate document from a Croatian mission. In force since 9 December 2025.",
+   "defence": "Exceptional journeys longer than 15 days are very rare, a new document could be issued, and the general clause of čl. 6 could be applied directly. The wording 'ne može biti dulji' leaves no room for a conforming reading.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E118-01",
+  "a": {
+   "id": "E118-2",
+   "bylaw": "1996/48/918",
+   "title": "EU emergency travel document may be issued without consulting the state of nationality in merely 'urgent' cases and without first exhausting all means of communication",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 15.r st. 4 i 7 (2024/152/2518)",
+   "bylaw_quote": "U hitnim situacijama diplomatska misija ili konzularni ured Republike Hrvatske može izdati ispravu EU-a bez prethodnog savjetovanja s državom članicom državljanstva.",
+   "eu_celex": "32019L0997",
+   "law_provision": "Direktiva (EU) 2019/997 čl. 4 st. 6",
+   "law_quote": "U iznimno hitnim situacijama država članica koja pruža pomoć može izdati PPI EU-a bez prethodnog savjetovanja s državom članicom državljanstva. Država članica koja pruža pomoć prije toga mora iscrpiti sva raspoloživa sredstva komunikacije s državom članicom državljanstva.",
+   "searched": "nn_search 'iscrp* sredstv* komunikacij* državljanstv*' (no hits); read čl. 15.p-15.v and 2024/152/2518; no pravilnik under čl. 15.v found in the NN index.",
+   "explanation": "The Directive allows skipping consultation only in extremely urgent situations and only after all available means of communication have been exhausted. Croatian law asks only for an 'urgent' situation, defined in st. 7 to include a threat to the applicant's well-being, and contains no exhaustion condition. St. 5 also requires notifying only the identity of the holder, not all the data entered in the document as čl. 4(6) requires. The safeguard against issuing documents on unverified identity or nationality is weakened.",
+   "defence": "Earlier and easier issuance favours the applicant and čl. 14 allows more favourable provisions; čl. 15.u/15.r could be applied together with the Directive by the mission. Čl. 14 only allows provisions compatible with the Directive, and removing a verification safeguard that protects the state of nationality is not obviously compatible. Family members (čl. 15.r st. 6) are correctly protected.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E118-02",
+  "a": {
+   "id": "E118-3",
+   "bylaw": "2022/156/2520",
+   "title": "Fee for the EU emergency travel document has no reduction or waiver that Croatian nationals can get for the national emergency travel document (putni list)",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog I. Tar. br. 32 u vezi s Tar. br. 26 Napomena 2 i 4 (2022/156/2520)",
+   "bylaw_quote": "Na zahtjeve za izdavanje privremene putne isprave koje državljanima država članica Europske unije izdaju diplomatske misije i konzularni uredi Republike Hrvatske u inozemstvu – 32,52 eura",
+   "eu_celex": "32019L0997",
+   "law_provision": "Direktiva (EU) 2019/997 čl. 5 st. 1",
+   "law_quote": "Država članica koja pruža pomoć podnositelju zahtjeva naplaćuje iste pristojbe koje naplaćuje svojim državljanima za izdavanje nacionalnih privremenih isprava.",
+   "searched": "Read Tar. br. 26-35 of 2022/156/2520 (no note under br. 32); grep of amendment 2025/130/1893 for 'putn|konzul|96/409' found nothing. The Zakon o upravnim pristojbama was not read for general exemptions; those would normally apply to both groups.",
+   "explanation": "The basic amount is equal (32,52 EUR), but under Tar. br. 26 the head of mission may waive the fee for a putni list because of the applicant's financial circumstances (note 2) and may halve it in states poorer than Croatia (note 4). Those notes apply only to br. 26, so an unrepresented EU citizen applying for the EU document under br. 32 cannot get either. Both the hardship waiver and the 50% reduction are thus reserved for applicants for the Croatian document.",
+   "defence": "The nominal fee is the same and both concessions are discretionary; čl. 5(2) lets a state waive fees in situations it determines, and čl. 5(3) allows deferred payment by undertaking to repay. Čl. 5(2) does not obviously allow waivers that only own nationals can receive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

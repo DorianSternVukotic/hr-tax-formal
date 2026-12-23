@@ -1,0 +1,106 @@
+[
+ {
+  "key": "E104-00",
+  "a": {
+   "id": "E104-1",
+   "bylaw": "2022/83/1248",
+   "title": "Zakon o higijeni hrane i mikrobiološkim kriterijima za hranu",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 16 st. 8, sanctioned by čl. 23 st. 1 t. 6 (2022/83/1248)",
+   "bylaw_quote": "mora zatražiti dopuštenje osobe ovlaštene za provedbu službenih kontrola za korištenje hrane koja ne udovoljava kriterijima sigurnosti hrane iz Priloga I. poglavlja 1. Uredbe (EZ) br. 2073/2005 u druge svrhe ili u svrhu prerade",
+   "eu_celex": "32005R2073",
+   "law_provision": "Uredba (EZ) br. 2073/2005 čl. 7 st. 2",
+   "law_quote": "Međutim, proizvodi stavljeni na tržište koji još nisu u maloprodaji i koji ne zadovoljavaju kriterije sigurnosti hrane, mogu biti podvrgnuti daljnjoj preradi postupcima kojima se uklanja predmetna opasnost.",
+   "searched": "Read Art. 7 of 02005R2073-20260701 in full and Art. 16 and Art. 23 of the law.",
+   "explanation": "Art. 7(2) of the Regulation lets a non-retail operator reprocess a batch that fails a food safety criterion, to eliminate the hazard, without any prior authorisation; authorisation by the competent authority is required only for using the batch for a purpose other than the one originally intended (next subparagraph). The law also requires prior permission, by formal administrative decision, for use 'for processing', adding a condition to a directly applicable Regulation. Not asking for it is punishable for a legal person with EUR 6,630 to 13,270 (čl. 23 st. 1 t. 6).",
+   "defence": "'U svrhu prerade' can be read as processing for a different purpose from the original one, which does need authorisation, and the authority may supervise reprocessing as part of official controls under Regulation (EU) 2017/625.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E104-01",
+  "a": {
+   "id": "E104-2",
+   "bylaw": "2023/76/1228",
+   "title": "Pravilnik o oznakama zdravstvene ispravnosti, identifikacijskim oznakama i posebnim oznakama hrane životinjskog podrijetla",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 8 st. 2 and st. 4 (2023/76/1228)",
+   "bylaw_quote": "Posebna identifikacijska oznaka koja se koristi za pakiranja svježeg mesa iz stavka 2. ovoga članka mora biti oblika kvadrata i sadržavati:",
+   "eu_celex": "32020R0687",
+   "law_provision": "Delegirana uredba (EU) 2020/687 Prilog IX. točka 1. (as replaced, M3 = Delegated Regulation (EU) 2026/322)",
+   "law_quote": "je identifikacijska oznaka iz članka 5. stavka 1. točke (b) Uredbe (EZ) br. 853/2004, s dvije dodatne dijagonalne paralelne linije koje omogućuju da informacije na njoj ostanu jasno čitljive.",
+   "searched": "Read Art. 33, Art. 49 and Annex IX of the consolidated text 02020R0687-20261101; Annex IX carries the M3 marker (2026/322 of 12 February 2026). The amending act itself is not in the cache.",
+   "explanation": "For fresh poultry meat from a protection zone not destined for another Member State, Annex IX point 1 now prescribes the ordinary oval identification mark of Regulation 853/2004 with two extra diagonal parallel lines. The pravilnik still prescribes a square health mark under the wing and a square pack mark with only HR and the approval number. An operator following the Croatian rule marks the meat in a form the Regulation no longer provides for.",
+   "defence": "The square marks matched the earlier Annex IX and 2026/322 may contain a transitional period or allow remaining stocks of marks; the rule bites only during an outbreak and the directly applicable Regulation prevails.",
+   "needs": [
+    "32026R0322"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E104-02",
+  "a": {
+   "id": "E104-3",
+   "bylaw": "2023/76/1228",
+   "title": "Pravilnik o oznakama zdravstvene ispravnosti, identifikacijskim oznakama i posebnim oznakama hrane životinjskog podrijetla",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 9 st. 1 (2023/76/1228)",
+   "bylaw_quote": "koristi se posebna oznaka za svježe meso (isključujući meso peradi) namijenjeno preradi u objektu za preradu.",
+   "eu_celex": "32020R0687",
+   "law_provision": "Delegirana uredba (EU) 2020/687 čl. 33 st. 2 t. (a) i Prilog IX. točka 2.",
+   "law_quote": "svježe meso mora se označiti u skladu s točkom 2. Priloga IX. u klaonici nakon post mortem pregleda i tu oznaku mora nositi do obrade;",
+   "searched": "Read Art. 33, Art. 49 and Annex IX of 02020R0687-20261101; searched čl. 8-10 of the pravilnik for another cross-marked poultry mark (none).",
+   "explanation": "Art. 33(2)(a) requires all fresh meat moved from the protection zone to a processing plant for treatment, poultry included, to carry the crossed mark of Annex IX point 2, and the current point 2 has no poultry exclusion. The pravilnik provides that crossed mark only for fresh meat other than poultry, so for poultry meat sent for treatment it gives no mark (čl. 8 covers only meat staying on the domestic market under Art. 33(1)(b)).",
+   "defence": "The Regulation applies directly, so the slaughterhouse must use the Annex IX point 2 mark for poultry anyway; the exclusion may reflect the earlier wording of Annex IX.",
+   "needs": [
+    "32026R0322"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E104-03",
+  "a": {
+   "id": "E104-4",
+   "bylaw": "2025/65/850",
+   "title": "Pravilnik o mjerama prilagodbe zahtjevima propisa o hrani životinjskog podrijetla",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 8 prva alineja (2025/65/850)",
+   "bylaw_quote": "ako se ne može osigurati kontrola sirovog mlijeka na somatske stanice i ukupni broj mikroorganizama ili mlijeko ne udovoljava zahtjevima iz Priloga III. Odjeljka IX. Poglavlja I. točke 3. Uredbe (EZ) br. 853/2004",
+   "eu_celex": "32004R0853",
+   "law_provision": "Uredba (EZ) br. 853/2004 čl. 10 st. 8 t. (b)",
+   "law_quote": "kojima, uz odobrenje nadležnog tijela, dopušta uporabu sirovog mlijeka koje ne zadovoljava kriterije utvrđene u Prilogu III., odjeljku IX. u pogledu broja mikroorganizama (broja kolonija na podlozi) i broja somatskih stanica",
+   "searched": "Read Art. 10(3)-(8) and Annex III Section IX Chapter I of 02004R0853-20260507 and the whole pravilnik for an authorisation step for čl. 8 (none; čl. 17 refers to a non-existent čl. 8 st. 3).",
+   "explanation": "Art. 10(8)(b) lets Member States allow milk that misses the plate count or somatic cell criteria into cheese ripened at least 60 days only with the competent authority's authorisation. Čl. 8 allows it automatically for every dairy in islands and hill areas, on no visible change and one negative mastitis test, and also where the somatic cell and bacterial controls cannot be carried out at all. No application or authorisation is provided, and the mastitis test says nothing about the bacterial count.",
+   "defence": "Čl. 2 also relies on Art. 10(3), and Art. 10(4)(a)(ii) allows national measures adapting Annex III for areas with special geographical constraints; the dairy's own approval could be treated as the authorisation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E104-04",
+  "a": {
+   "id": "E104-5",
+   "bylaw": "2025/65/850",
+   "title": "Pravilnik o mjerama prilagodbe zahtjevima propisa o hrani životinjskog podrijetla",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 1 (2025/65/850)",
+   "bylaw_quote": "Rasijecanje domaćih svinja starijih od 5 tjedna u klaonici prije isporuke nije obavezno ukoliko:",
+   "eu_celex": "32019R0627",
+   "law_provision": "Provedbena uredba (EU) 2019/627 čl. 15 st. 2 i 3",
+   "law_quote": "Službeni veterinar zahtijeva da se za potrebe post mortem pregleda trupovi domaćih kopitara, goveda starijih od osam mjeseci i domaćih svinja starijih od pet tjedana rasijeku na polovice po uzdužnoj crti kralježnice.",
+   "searched": "Read Art. 12-15 of 02019R0627-20260719; searched Annex III of 853/2004 for a splitting rule that Art. 10(3) could adapt (none).",
+   "explanation": "The Regulation requires the official veterinarian to have pigs over five weeks split for post-mortem inspection; only the official veterinarian may permit unsplit carcasses, to take account of eating habits, technology or special sanitary circumstances. Čl. 13 st. 1 lifts the duty by general rule for all pigs up to four months once ante- and post-mortem results are satisfactory. Art. 10(3) of 853/2004 lets Member States adapt only Annex III of that Regulation, not Art. 15 of 2019/627.",
+   "defence": "The rule concerns splitting 'before delivery', after inspection, and can be read as a standing permission of the kind Art. 15(3) allows for traditional roast young pig.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

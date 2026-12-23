@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E114-00",
+  "a": {
+   "id": "E114-1",
+   "bylaw": "2007/109/3173",
+   "title": "Zakon o preuzimanju dioničkih društava",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 57 st. 1 (2007/109/3173; čl. 55 renumbered by 2013/148/3141 čl. 36)",
+   "bylaw_quote": "Kad je Agencija nadležna za nadzor postupka preuzimanja, u slučajevima iz članka 55. točke 1. i 5. ovoga Zakona, Agencija primjenjuje odredbe ovoga Zakona u cijelosti.",
+   "eu_celex": "32004L0025",
+   "law_provision": "Direktiva 2004/25/EZ čl. 4 st. 2 t. (e)",
+   "law_quote": "posebno na postotak glasačkih prava koji daje kontrolu i bilo koja odstupanja od obveze davanja ponude, kao i na uvjete pod kojima uprava ciljnog trgovačkog društva može poduzeti neku radnju koja može imati za posljedicu onemogućivanje ponude, primjenjuju se pravila države članice",
+   "searched": "",
+   "explanation": "Point 5 of čl. 55 now means a target seated in another Member State, listed in several states including Croatia, where the Agency was chosen. Čl. 57 st. 1 applies Croatian law to it 'in full', including the control threshold, exemptions and board passivity, which čl. 4(2)(e) reserves to the law of the seat state. Čl. 57 st. 3 says the opposite for the same point 5. In 2007 'point 5' meant a Croatian-seated unlisted company; 2013/148/3141 rewrote čl. 55 and did not update st. 1.",
+   "defence": "Čl. 57 st. 3 is the more specific and later-worded rule and also names point 5, so the Agency and courts would apply the seat state's law in conformity with the Directive; the error is a visible drafting slip.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E114-01",
+  "a": {
+   "id": "E114-2",
+   "bylaw": "2007/109/3173",
+   "title": "Zakon o preuzimanju dioničkih društava",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 11 st. 2, čl. 27 st. 3 i 4, čl. 41 st. 2 (2007/109/3173, as amended by 2013/148/3141)",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0025",
+   "law_provision": "Direktiva 2004/25/EZ čl. 6 st. 2 podst. 1",
+   "law_quote": "Kad bude objavljena, uprave ciljnog društva i društva ponuditelja tu ispravu dostavljaju predstavnicima njihovih zaposlenika ili, u slučaju da nema takvih predstavnika, samim zaposlenicima.",
+   "searched": "čl. 27, 41, 59 of the Act; tools/nn_search.py 'preuzimanj* radničk*', 'ponud* preuzimanj* radnik* obavijest*', 'preuzimanj* \"radničko vijeće\"', 'poslodavac radničk* vijeć* \"ponuda za preuzimanje\"' (only this Act and unrelated hits); Zakon o radu 2014/93/1872 čl. 149-150 read: no takeover item, no duty to hand over an offer document.",
+   "explanation": "The Act requires the offer document to go to the target company, the market operator, the depositary and the shareholders, but to nobody's employees: neither board has to pass it to employee representatives or staff. The target's workers get only the initial notice (čl. 11 st. 2) and the draft board opinion (čl. 41 st. 2). The offeror's workers get nothing. The Directive's duty is unconditional.",
+   "defence": "The offer is published in Narodne novine and through the market operator, so it is readily available to employees (čl. 8(2)); Zakon o radu čl. 149-150 give a works council general information rights, and čl. 27 st. 4 could be read with them.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E114-02",
+  "a": {
+   "id": "E114-3",
+   "bylaw": "2007/109/3173",
+   "title": "Zakon o preuzimanju dioničkih društava",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 11 st. 2 (2013/148/3141)",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0025",
+   "law_provision": "Direktiva 2004/25/EZ čl. 6 st. 1",
+   "law_quote": "Čim se ponuda objavi, uprava ciljnog trgovačkog društva i trgovačkog društva ponuditelja obavješćuje predstavnike njihovih zaposlenika ili, u slučaju da nema takvih predstavnika, same zaposlenike.",
+   "searched": "Read čl. 11, 27, 41, 42, 57, 59; tools/nn_search.py 'ponuditelj* radni*', 'preuzimanj* radničk*', 'ponud* preuzimanj* radnik* obavijest*'; Zakon o radu 2014/93/1872 čl. 149-150 (no takeover-specific duty; čl. 149 is periodic, every three months).",
+   "explanation": "Only the target company has to inform its employee representatives or employees about the announced bid (čl. 11 st. 2). No provision puts the same duty on the board of an offeror company towards its own workforce. Čl. 57 st. 2 likewise speaks only of informing the target's workers.",
+   "defence": "A works council of a Croatian offeror could rely on the general duties in Zakon o radu čl. 149 st. 1 t. 9 (other matters important for workers), and the bid is public anyway.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E114-03",
+  "a": {
+   "id": "E114-4",
+   "bylaw": "2007/109/3173",
+   "title": "Zakon o preuzimanju dioničkih društava",
+   "category": "eu_missing",
+   "bylaw_provision": "no provision; partial coverage in Zakon o računovodstvu čl. 25 st. 1 t. 4 (2024/85/1474) and Zakon o trgovačkim društvima čl. 272.p",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0025",
+   "law_provision": "Direktiva 2004/25/EZ čl. 10 st. 1 t. (j)",
+   "law_quote": "bilo kojim bitnim ugovorima u kojima je trgovačko društvo stranka i koji stupaju na snagu, mijenjaju se ili raskidaju nakon promjene kontrole trgovačkog društva nakon ponude za preuzimanje",
+   "searched": "tools/nn_search.py '\"promjene kontrole\"', 'značajn* ugovor* \"promjene kontrole\"', '\"ograničenja prijenosa\" dionica izvješće poslovodstva', 'dionica zaposlenik* \"kontrolna prava\"', '\"ponude za preuzimanje\" otkaz* uprav* naknad*', '\"posebnim pravima kontrole\"'; read Zakon o računovodstvu 2024/85/1474 (čl. 24, 25) and current ZTD čl. 250.a, 272.p (corpus 2026-07-01).",
+   "explanation": "Listed companies must disclose holdings, special control rights, voting restrictions, appointment rules and board powers, but no Croatian provision found requires disclosure of change-of-control agreements (j), compensation agreements with board members or employees triggered by a takeover (k), restrictions on share transfer (b) or the control system of employee share schemes (e). Nor was the board's explanatory report to the annual general meeting on these matters (čl. 10 st. 3) found.",
+   "defence": "Parts may follow from general annual-report, IFRS related-party or market-abuse disclosure duties, or from Agency rules not searched; point (a) capital structure is largely in the financial statement notes.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E114-04",
+  "a": {
+   "id": "E114-5",
+   "bylaw": "2007/109/3173",
+   "title": "Zakon o preuzimanju dioničkih društava",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 42 st. 1 t. 5 (2007/109/3173)",
+   "bylaw_quote": "5. djelovati na način koji bi imao za cilj ometanje ili onemogućavanje ponude za preuzimanje.",
+   "eu_celex": "32004L0025",
+   "law_provision": "Direktiva 2004/25/EZ čl. 9 st. 2",
+   "law_quote": "uprava ciljnog trgovačkog društva pribavljaju prethodno odobrenje glavne skupštine izdano za tu svrhu prije poduzimanja bilo koje radnje, osim traženja alternativnih ponuda, koja može imati za posljedicu onemogućavanje ponude",
+   "searched": "",
+   "explanation": "The Directive requires shareholder approval for any action that may result in frustrating the bid, judged by effect. The Croatian catch-all covers only action whose aim is to obstruct it, so a measure with a frustrating effect but another stated purpose, outside points 1-4, needs no approval. Croatia did not opt out of čl. 9 (čl. 42 applies to every target).",
+   "defence": "Points 1-4 (capital increase, non-ordinary business, acts endangering the company, own shares) catch nearly all defensive measures by effect, and point 5 can be read in conformity with the Directive, inferring the aim from the effect.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

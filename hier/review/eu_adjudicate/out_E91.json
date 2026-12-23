@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E91-00",
+  "bylaw": "2018/94/1817",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 5 st. 1 toč. 1 (2018/94/1817); usp. čl. 6 st. 1 i čl. 14 st. 1 toč. 3",
+  "bylaw_quote": "oznake procesa i računa te vrijeme izdavanja računa (godina, mjesec i dan te sat i minuta)",
+  "eu_celex": "32014L0055",
+  "eu_version": "32014L0055",
+  "law_provision": "Direktiva 2014/55/EU čl. 7 (i čl. 6 toč. (a))",
+  "law_quote": "Države članice osiguravaju da javni naručitelji i naručitelji primaju i obrađuju elektroničke račune koji su u skladu s europskom normom o elektroničkom izdavanju računa",
+  "strongest_defence": "The defence stands. Art. 6(1) of the Act transposes the Directive's duty without any extra condition, and even adds payment: contracting authorities 'su obvezni zaprimati i obrađivati te izvršiti plaćanje elektroničkih računa i pratećih isprava izdanih sukladno europskoj normi'. The suppliers' duty in Art. 7 is likewise tied only to the European standard.",
+  "reason": "Art. 7 of the Directive binds the recipients: they must receive and process invoices that follow the European standard. The Act says exactly that in Art. 6(1), so an invoice that follows the standard but lacks the hour and minute must still be taken, processed and paid. The fine in Art. 14(1)(3) for paying an invoice not in line with the Act expressly refers to Art. 6(1), that is, to compliance with the standard, and no provision tells authorities to reject an invoice for lack of the time of issue. The list in Art. 6 of the Directive is open ('između ostalog'). The extra item in Art. 5 is a clumsy addition without a stated consequence. The standard EN 16931-1 and the national usage specification are not in the cache; a rejection rule in the specification would be a different finding. By-law 2019/32/676 Art. 2, 4 and 6 also follow the standard.",
+  "one_line": "The e-invoicing act lists the hour and minute of issue among the invoice elements, but it still obliges public buyers to accept and pay every invoice that follows the European standard.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E91-01",
+  "bylaw": "2018/94/1817",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 1 st. 1 (2018/94/1817); usp. Zakon o koncesijama čl. 1 st. 2 (2017/69/1603)",
+  "bylaw_quote": "Ovaj se Zakon primjenjuje na elektroničke račune koji su izdani na temelju ugovora o javnoj nabavi ili okvirnih sporazuma sklopljenih sukladno posebnom zakonu kojim se uređuje javna nabava.",
+  "eu_celex": "32014L0055",
+  "eu_version": "32014L0055",
+  "law_provision": "Direktiva 2014/55/EU čl. 1 (i čl. 7)",
+  "law_quote": "Ova se Direktiva primjenjuje na elektroničke račune koji su izdani po izvršenju ugovora na koje se primjenjuju Direktiva 2009/81/EZ, Direktiva 2014/23/EU, Direktiva 2014/24/EU ili Direktiva 2014/25/EU.",
+  "strongest_defence": "The defence stands. The reviewer missed Art. 1(2) of the Concessions Act (2017/69/1603): 'Na pitanja koja nisu uređena ovim Zakonom odgovarajuće se primjenjuju posebni zakoni te propisi kojima se uređuje javna nabava.' E-invoices are a matter the Concessions Act does not regulate, so the act on e-invoicing in public procurement applies to concession contracts by analogy.",
+  "reason": "The scope clause of the e-invoicing act does leave out concession contracts, but the Concessions Act carries public procurement rules and special acts over to matters it does not regulate, and that clause was not changed by the 2020 amendments. Read with this bridge and with the generally worded duty in Art. 6(1) of the e-invoicing act, Croatian law can reasonably be applied in line with Art. 1 and 7 of the Directive. In addition, since 1 January 2026 the Fiscalisation Act (2025/89/1233 Art. 36, 38 and 41) obliges state and local bodies to accept standard-compliant e-invoices for all domestic transactions, whatever the contract. The transposition is untidy, but there is no proven gap; what remains open is only whether a court would apply the bridge clause this way.",
+  "one_line": "The e-invoicing act does not mention concession contracts, but the Concessions Act refers to public procurement rules for everything it does not regulate, so a concession holder can still rely on the e-invoicing rules.",
+  "needs": [],
+  "news": false
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E112-00",
+  "a": {
+   "id": "E112-1",
+   "bylaw": "2023/30/509",
+   "title": "Zakon o vodi za ljudsku potrošnju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 57. st. 1. (2023/30/509)",
+   "bylaw_quote": "Ministarstvo može rješenjem o produženju odobrenja odobriti drugo odstupanje za razdoblje do još tri godine na temelju zahtjeva za produženje odobrenja.",
+   "eu_celex": "32020L2184",
+   "law_provision": "Direktiva (EU) 2020/2184 čl. 15. st. 1. treći podstavak",
+   "law_quote": "U iznimnim okolnostima država članica može odobriti drugo odstupanje u pogledu prvog podstavka točaka (a) i (b).",
+   "searched": "",
+   "explanation": "The Directive allows a second derogation only where the first was for a new catchment area (a) or a new pollution source or newly investigated parameter (b), and only in exceptional circumstances. Art 57(1), read with the four grounds in art 56(2), permits a second three-year derogation on any ground, including point (c), an unforeseen and exceptional situation in an existing catchment, and does not require exceptional circumstances. It also asks only for the decision to be sent to the Commission afterwards (art 57(2)-(3)), while the Directive requires the review report and reasons when the Member State intends to grant it. Consumers can thus be supplied with water above a chemical limit for up to six years where EU law caps it at three.",
+   "defence": "Art 57 may be read in conformity with art 15(1), which the Ministry applies when deciding; the word 'može' leaves discretion to refuse a second derogation for ground (c).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E112-01",
+  "a": {
+   "id": "E112-2",
+   "bylaw": "2023/30/509",
+   "title": "Zakon o vodi za ljudsku potrošnju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 56. st. 1. i 2. (2023/30/509)",
+   "bylaw_quote": "Ministarstvo rješenjem odlučuje o zahtjevu isporučitelja vode iz članka 3. stavka 1. točke 3. podtočaka a) i c) ovoga Zakona za odstupanje kemijskih parametara od MDK vrijednosti",
+   "eu_celex": "32020L2184",
+   "law_provision": "Direktiva (EU) 2020/2184 čl. 15. st. 1. prvi podstavak",
+   "law_quote": "te pod uvjetom da se opskrba vodom namijenjenom za ljudsku potrošnju na dotičnom području ne može održati na neki drugi razuman način.",
+   "searched": "nn_search \"razuman* način* vodoopskrb*\" (only an unrelated Constitutional Court ruling); grep of 2023/30/509 for 'razuman' and 'zamjensk' (only art 56(13)); bylaw 2023/64/1057 has no derogation rules",
+   "explanation": "A derogation from the chemical limits has two cumulative substantive conditions in the Directive: no potential danger to health, and no other reasonable means of maintaining the supply. Art 56(1)-(2) keeps the first condition and the four situations but drops the second for chemical parameters. A supplier can therefore obtain a derogation of up to three years although another source or a treatment step is reasonably available. The same Act states a similar condition only for indicator parameters (art 56(13)), which shows that it is not implied for chemical ones.",
+   "defence": "Art 56(5) requires reasons for allowing the exceedance and a corrective plan, so the Ministry can and should refuse where an alternative supply exists; conforming interpretation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E112-02",
+  "a": {
+   "id": "E112-3",
+   "bylaw": "2023/30/509",
+   "title": "Zakon o vodi za ljudsku potrošnju",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 33. st. 2. (2023/30/509)",
+   "bylaw_quote": "na opravdan zahtjev potrošaču omogućiti pristup povijesnim podacima za informacije iz stavka 1. točke f) podtočaka 3. i 4. ovoga članka za posljednjih deset godina",
+   "eu_celex": "32020L2184",
+   "law_provision": "Direktiva (EU) 2020/2184 čl. 17. st. 1. i Prilog IV. točka 8.",
+   "law_quote": "na opravdan zahtjev potrošačima se omogućuje pristup povijesnim podacima za informacije iz točaka 2. i 3. za zadnjih 10 godina, ako su dostupne, ali ne prije 13. siječnja 2023.",
+   "searched": "nn_search \"povijesn* podat* vod* potroša*\", \"povijesnim podacima\" (only 2023/30/509 art 33 concerns water); read arts 33, 44, 59 of the Act",
+   "explanation": "Annex IV point 8 gives every consumer, on justified request, access to up to ten years of monitoring results and hardness and mineral data. Only the large-supplier items in point 7 are limited to suppliers of at least 10 000 m3 a day or 50 000 people. Art 33(2) has placed the history right inside the list that binds only those large suppliers. Consumers of all other suppliers have no such right under the water Act.",
+   "defence": "Public water suppliers are bodies subject to the general right of access to information (Zakon o pravu na pristup informacijama), under which existing monitoring data can be requested; that law was not re-read for this finding.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E112-03",
+  "a": {
+   "id": "E112-4",
+   "bylaw": "2023/30/509",
+   "title": "Zakon o vodi za ljudsku potrošnju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 33. st. 4. (2023/30/509)",
+   "bylaw_quote": "Isporučitelji vode iz članka 3. stavka 1. točke 3. podtočaka b) i c) ovoga Zakona nisu obvezni dostaviti informacije potrošačima u skladu s odredbama ovoga članka",
+   "eu_celex": "32020L2184",
+   "law_provision": "Direktiva (EU) 2020/2184 čl. 17. st. 2. (i čl. 3. st. 2. i 6.)",
+   "law_quote": "Države članice osiguravaju da sve osobe kojima se isporučuje voda namijenjena za ljudsku potrošnju redovito, a najmanje jedanput godišnje u najprikladnijem i lako dostupnom obliku",
+   "searched": "read arts 3, 32(7), 33 of the Act; no other provision gives category (b) consumers the annual information",
+   "explanation": "The Directive lets only two groups skip the annual consumer information: seagoing vessels that desalinate water and carry passengers (art 3(2)) and suppliers below 10 m3 a day or 50 persons (art 3(6)). Art 33(4) also exempts the whole of category (b) in art 3(1)(3): water-tanker vessels and any 'other entities acting as water suppliers'. Persons supplied by them receive the yearly quality, price and consumption information only if the water is unsafe.",
+   "defence": "Category (b) is in practice mostly ships and tankers, where an individual billing relationship may not exist; the catch-all can be read narrowly, and large non-utility suppliers fall in category (a).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E112-04",
+  "a": {
+   "id": "E112-5",
+   "bylaw": "2023/30/509",
+   "title": "Zakon o vodi za ljudsku potrošnju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 66. st. 2. (2023/30/509)",
+   "bylaw_quote": "U slučaju utvrđivanja nesukladnosti parametra olova kao posljedice neprikladne kućne vodoopskrbne mreže mjere sanacije će se donositi samo u prioritetnim objektima.",
+   "eu_celex": "32020L2184",
+   "law_provision": "Direktiva (EU) 2020/2184 čl. 10. st. 2.",
+   "law_quote": "države članice osiguravaju poduzimanje odgovarajućih mjera kako bi se eliminirali ili smanjili rizici nepoštovanja vrijednosti parametara utvrđenih u dijelu D Priloga I.",
+   "searched": "",
+   "explanation": "Where the lead value in Annex I Part D is not met, appropriate measures must be taken in any domestic distribution system; only for Legionella may the measures be focused on priority premises, and for lead the premises limit is allowed for monitoring only (art 10(1)). Art 66(2) forbids the inspector from ordering remediation for lead outside priority premises, for example in a single-owner house that is let or in non-priority business premises. Multi-owner buildings still have the duties in art 55(3)-(4), and art 29(3)(5)(d) requires lead works even in priority premises only if the expert committee decides they must be done regardless of economic or technical impact.",
+   "defence": "Art 10(3)(f) requires replacement of lead components only where economically and technically feasible, and arts 55(1), (3), (7) and 66(1) (removal of the non-compliant parameter, information) still leave some measures outside priority premises.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E112-06",
+  "a": {
+   "id": "E112-7",
+   "bylaw": "2023/30/509",
+   "title": "Zakon o vodi za ljudsku potrošnju",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 38. st. 7. (2023/30/509)",
+   "bylaw_quote": "kada lokalna kvaliteta sirove vode odstupa od odredbi ovoga Zakona i provedbenih propisa, ministar može odlukom donijeti mjeru za uporabu konačnih materijala koji odstupaju od odredbi ovoga Zakona",
+   "eu_celex": "32020L2184",
+   "law_provision": "Direktiva (EU) 2020/2184 čl. 11. st. 7. treći podstavak",
+   "law_quote": "To ne sprečava države članice, posebice kada to nalaže posebna lokalna kvaliteta sirove vode, da donesu strože zaštitne mjere za uporabu konačnih materijala",
+   "searched": "",
+   "explanation": "The Directive allows only stricter protective measures on the use of final materials. Art 38(7) lets the minister authorise materials that depart from the Act's requirements when local raw-water quality departs from the rules, with no requirement that the departure be stricter. Art 38(8) then calls the same decision a 'stricter protective measure', so the Act contradicts itself and the wrong wording is in the empowering paragraph. Read literally it opens a route to materials that do not meet the minimum hygiene requirements.",
+   "defence": "Art 38(8) shows that 'odstupaju' means departing upwards (stricter), and a court would read art 38(7) that way, together with the minimum requirements of art 38(3).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

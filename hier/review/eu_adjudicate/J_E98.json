@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E98-00",
+  "a": {
+   "id": "E98-1",
+   "bylaw": "2013/73/1451",
+   "title": "Zakon o porezu na dodanu vrijednost: no exemption for resale of goods whose input VAT was blocked (Art. 136(b))",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 40 st. 2 (2016/115/2526, applicable from 1 January 2018)",
+   "bylaw_quote": null,
+   "eu_celex": "32006L0112",
+   "law_provision": "Direktiva 2006/112/EZ čl. 136 toč. (b)",
+   "law_quote": "(b) isporuku robe na čije stjecanje ili primjenu nije bilo moguće koristiti pravo odbitka PDV-a na temelju članka 176.",
+   "searched": "Read čl. 7, 40, 61, 65 of the law. nn_search (with and without --laws-only): 'isporuk* dobara nije bio moguć odbitak pretporeza oslobođen*', 'oslobođen* isporuk* dobar* nije dopušten odbitak pretporez*', 'isporuk* odbitak* pretporez* oslobođen* automobil*', 'oslobođen* isporuk* dobar* reprezentacij* odbitak*'. Regex search of the VAT Pravilnik 2013/79/1633 and its amendments. Rejected hits: Pravilnik čl. 74 covers only goods used exclusively for exempt supplies under čl. 39 and 40; 2016/115/2526 čl. 27 is transitional (vehicles, vessels and aircraft acquired up to 31 December 2017); 2012 rules implemented the repealed law.",
+   "explanation": "Croatia blocks deduction for representation purchases (čl. 61 st. 1) and 50% for passenger cars (st. 2), relying on national exclusions of the kind Art. 176 covers. The 2013 text of čl. 40 st. 2 exempted the later supply of such goods (those blocked under čl. 61 st. 1), but 2016/115/2526 čl. 8 removed that limb from 1 January 2018; only exclusive use for exempt activities (Art. 136(a)) remains. A taxable person who sells goods on which deduction was wholly blocked must therefore charge VAT on a supply the Directive requires to be exempt, so the tax is borne twice. For the 50% car restriction the application of Art. 136(b) is less certain (case law not checked), and vehicles acquired before 2018 are covered by the transitional rule.",
+   "defence": "Goods bought for representation are rarely resold, and the old full block on cars was replaced by a partial one, to which Art. 136(b) may not apply; transitional čl. 27 of 2016/115/2526 protects the pre-2018 stock of vehicles, vessels and aircraft.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E98-01",
+  "a": {
+   "id": "E98-2",
+   "bylaw": "2013/73/1451",
+   "title": "EUR 10 000 threshold for distance sales and TBE services: condition of establishment in only one Member State is missing",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 26.a st. 1 toč. a) (2020/138/2626)",
+   "bylaw_quote": "a) isporučitelj ima sjedište, prebivalište ili uobičajeno boravište u Republici Hrvatskoj,",
+   "eu_celex": "32006L0112",
+   "law_provision": "Direktiva 2006/112/EZ čl. 59.c st. 1 toč. (a)",
+   "law_quote": "(a) dobavljač ima poslovni nastan ili, u nedostatku poslovnog nastana, stalnu adresu ili uobičajeno boravište samo u jednoj državi članici;",
+   "searched": "Read čl. 26.a, 125a and 125b; checked 2022/113/1660, 2023/114/1614, 2024/152/2508 and the unmerged 2026/142/1787 (it changes st. 1 toč. b) and st. 3, not toč. a)). Regex search of the VAT Pravilnik and its amendments for 'članka 26.a', 'samo u jednoj državi članici': no such condition.",
+   "explanation": "Art. 59c disapplies destination taxation only where the supplier is established in one Member State only. Čl. 26.a requires a seat or residence in Croatia but does not exclude a supplier who also has a fixed establishment in another Member State. Such a supplier with cross-border B2C sales of goods or TBE services up to EUR 10 000 could, on the Croatian text, charge Croatian VAT although the Directive taxes these supplies in the customer's Member State.",
+   "defence": "'Ima sjedište u Republici Hrvatskoj' can be read as implying that the supplier is established only in Croatia, and the other Member State applies its own transposition of Art. 59c.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E98-02",
+  "a": {
+   "id": "E98-3",
+   "bylaw": "2013/73/1451",
+   "title": "13% rate extended to holders of phonogram rights, who are outside Annex III point 9",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 38 st. 3 toč. k) (2022/39/478; the words were introduced by 2019/121/2381)",
+   "bylaw_quote": "k) usluge i povezana autorska prava pisaca, skladatelja i umjetnika izvođača te nositelja fonogramskih prava koji su članovi odgovarajućih organizacija za kolektivno ostvarivanje prava",
+   "eu_celex": "32006L0112",
+   "law_provision": "Direktiva 2006/112/EZ Prilog III točka 9 (uz čl. 98 st. 1)",
+   "law_quote": "9. isporuka usluga ili autorski honorar pisaca, skladatelja i izvođača umjetnika;",
+   "searched": "Checked the other points of Annex III for phonogram producers (points 6, 7, 8 do not cover rights of record producers); traced the wording through the amending acts; read Art. 105a(3) on grandfathered rates of at least 12%.",
+   "explanation": "Reduced rates may be applied only to supplies listed in Annex III. Point 9 lists writers, composers and performing artists, not holders of phonogram rights (in copyright law, producers of phonograms). The words were added with effect from 2020, when Annex III did not cover them either, so the rate was not applied in accordance with Union law on 1 January 2021 and Art. 105a(3) does not preserve it. The effect favours the taxpayer: 13% instead of 25%.",
+   "defence": "The rights are administered jointly with performers' rights through collecting societies and could be treated as royalties connected with performers; a national option under Art. 105a(3) might be argued.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E98-03",
+  "a": {
+   "id": "E98-4",
+   "bylaw": "2013/73/1451",
+   "title": "Simplified invoice must state the place of supply (sales point or business premises number), a particular the Directive does not allow",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 79 st. 12 toč. 2 (2013/73/1451)",
+   "bylaw_quote": "te naznaku mjesta gdje je isporuka dobara ili usluga obavljena (broj prodajnog mjesta, poslovnog prostora, prodavaonice i slično)",
+   "eu_celex": "32006L0112",
+   "law_provision": "Direktiva 2006/112/EZ čl. 226.b drugi podstavak (i čl. 273 drugi podstavak)",
+   "law_quote": "Države članice ne smiju zahtijevati druge podatke na računima osim onih koji su navedeni u člancima 226., 227. i 230.",
+   "searched": "Read čl. 78-80 of the law and Art. 220a, 226, 226b, 238, 273 of the Directive; checked later amendments of čl. 79 st. 12 (2022/39/478, 2022/113/1660, 2024/152/2508): the words remain. No search of the fiscalisation legislation.",
+   "explanation": "For simplified invoices Member States may require only particulars found in Art. 226, 227 and 230. None of them is the place where the supply was made or a sales point or premises number. Art. 273 expressly bars using anti-fraud powers to add invoicing obligations.",
+   "defence": "Under Croatian fiscalisation rules (not checked here) the premises code forms part of the sequential invoice number, which Art. 226(2) allows, or the requirement can be justified as part of identifying the supplier under Art. 226b(b).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
