@@ -1,0 +1,263 @@
+[
+ {
+  "key": "E151-00",
+  "a": {
+   "id": "E151-1",
+   "bylaw": "2017/108/2488",
+   "title": "Beneficial ownership register: anyone may obtain data, no legitimate interest required",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 4 i čl. 35 (2019/39/800)",
+   "bylaw_quote": "Domaće ili strane fizičke i pravne osobe mogu sukladno članku 35. ovoga Zakona, na način propisan pravilnikom iz članka 32. stavka 8. ovoga Zakona, pristupiti podatcima o stvarnome vlasniku",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 30 st. 5 t. (c), kako je izmijenjen čl. 74 Direktive (EU) 2024/1640",
+   "law_quote": "svim osobama ili organizacijama koje mogu dokazati legitimni interes.",
+   "searched": "nn_search '\"Registr* stvarnih vlasnika\" legitimn* interes*' (no hits), '\"2024/1640\"' (no hits); Pravilnik o Registru stvarnih vlasnika 2019/53/1016 čl. 33 deals only with the fee; nn_search over 2023+ titles found no later amendment of the Act. 32024L1640 čl. 78 st. 1 (read via eu_text): čl. 74 to be transposed by 10 July 2025.",
+   "explanation": "Croatian law still lets any domestic or foreign natural or legal person obtain the name, month and year of birth, country of residence, nationality and nature and extent of ownership for any registered legal entity. Since the 2024 amendment (deadline 10 July 2025) the Directive provides access to such persons only if they demonstrate a legitimate interest. The wider access exposes beneficial owners' personal data in a way the EU rule no longer provides for. CJEU C-37/20 on public access is relevant but was not checked (not in the cache).",
+   "defence": "The Directive is minimum harmonisation (čl. 5) and čl. 30 st. 5 lists who must have access rather than expressly forbidding wider access; čl. 31 st. 4 still allows wider access for trusts.",
+   "needs": [
+    "62020CJ0037"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E151-01",
+  "a": {
+   "id": "E151-2",
+   "bylaw": "2017/108/2488",
+   "title": "Beneficial owners of foundations: founders, board equivalents, protectors and beneficiaries are not required",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 28 st. 4 (2019/39/800); čl. 31 applies only to trusts",
+   "bylaw_quote": "Ako nije moguće identificirati fizičku osobu (osobe) iz stavka 1. ovoga članka, stvarnim vlasnikom domaćih i stranih udruga i njihovih saveza, zaklada, fundacija",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 3 t. 6 podt. (c), u vezi s podt. (b)",
+   "law_quote": "u slučaju pravnih osoba poput zaklada i pravnih aranžmana sličnih trustovima, fizičku osobu ili više njih koje obavljaju istovrijedne ili slične funkcije onima iz točke (b);",
+   "searched": "Act čl. 28, 31 (scope is trusts and equivalent foreign-law arrangements only), 33; Pravilnik 2019/53/1016 čl. 6 and amendment 2020/1/11 (same fallback to representatives); nn_search '\"stvarni vlasnik\" zaklad* osnivač*' found no other rule.",
+   "explanation": "For a foundation the Directive requires the persons in positions equivalent to settlor, trustee, protector, beneficiaries and any other controlling person. The Act applies the company ownership/control test of st. 1 and, failing that, says any person authorised to represent the foundation may be treated as beneficial owner. Founders and beneficiaries therefore need not be identified or registered.",
+   "defence": "Čl. 28 st. 1 t. 3 ('control of the management of assets by other means') can be read to reach a founder or board members who actually control the foundation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-02",
+  "a": {
+   "id": "E151-3",
+   "bylaw": "2017/108/2488",
+   "title": "Cooperatives and several other legal entities are left out of the beneficial ownership register",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 32 st. 1 t. a (2019/39/800)",
+   "bylaw_quote": "pravnih subjekata osnovanih na području Republike Hrvatske, a kojima Republika Hrvatska ili jedinica lokalne i područne (regionalne) samouprave nije jedini osnivač:",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 30 st. 1 i 3",
+   "law_quote": "Države članice osiguravaju da se od korporativnih i drugih pravnih subjekata osnovanih na njihovu državnom području zahtijeva da pribave i čuvaju odgovarajuće, točne i ažurirane informacije o svojem stvarnom vlasništvu",
+   "searched": "nn_search 'zadrug* \"stvarn* vlasni*\"' (no hits), 'zadrug*' in 2019/53/1016 (no hits), 'sindikat* zadrug*' in 2020/1/11 (no hits); Pravilnik čl. 2 t. 9 repeats the closed list (companies, branches, associations, foundations, institutions).",
+   "explanation": "The register and the duties in čl. 33 cover only companies, branches of foreign companies, associations, foundations and institutions. Cooperatives (including credit unions), and also trade unions, employers' associations, chambers, political parties, religious communities and artistic organisations, are legal persons with no duty to hold or register beneficial ownership data. Čl. 28 st. 4 of the same Act assumes these entities have beneficial owners.",
+   "defence": "Members or representatives of these entities appear in other public registers, and most carry little money-laundering risk; the Directive's register duty may be read as aimed at entities with ownership structures.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-03",
+  "a": {
+   "id": "E151-4",
+   "bylaw": "2017/108/2488",
+   "title": "National virtual-asset registration or notification still required of crypto-asset service providers authorised under MiCA",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 9.b st. 1 i 2 (2022/151/2335); sankcija čl. 150 st. 1 t. 1",
+   "bylaw_quote": "Osim pravnih osoba i obrtnika koji su upisani u registar iz članka 9.a ovoga Zakona, nitko ne smije u Republici Hrvatskoj obavljati djelatnosti iz članka 9. stavka 2. točke 19. ovoga Zakona.",
+   "eu_celex": "32023R1114",
+   "law_provision": "Uredba (EU) 2023/1114 čl. 59 st. 7 i čl. 65",
+   "law_quote": "Pružateljima usluga povezanih s kriptoimovinom dopušteno je da usluge povezane s kriptoimovinom pružaju u cijeloj Uniji, na temelju prava poslovnog nastana, uključujući podružnicu, ili na temelju slobode pružanja usluga.",
+   "searched": "Zakon 2024/85/1473 čl. 2 (AML law applies correspondingly to CASPs) and čl. 65 (registered VASPs need MiCA authorisation by 1 July 2026); it does not repeal AML čl. 9.a-9.c. No AML amendment found by nn_search after 2022 (only a Financial Inspectorate Act amendment renaming references). Also read MiCA čl. 143 st. 3.",
+   "explanation": "The Act's virtual-asset activities overlap with MiCA crypto-asset services, and since the transitional period ended on 1 July 2026 MiCA alone governs who may provide them. The text still bans anyone not in the HANFA register and requires providers authorised in another Member State to notify HANFA with documents before starting, with fines. MiCA čl. 65 passports them through the home authority with no host-state registration or provider filing.",
+   "defence": "MiCA prevails directly and the register can be read as covering only activities outside MiCA; 2024/85 applies the AML law only 'correspondingly', so HANFA need not enforce čl. 9.b against MiCA-authorised firms.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E151-04",
+  "a": {
+   "id": "E151-5",
+   "bylaw": "2017/108/2488",
+   "title": "No sanctions or named supervisor for Regulation (EU) 2023/1113 crypto-asset transfer (travel rule) duties",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 82 st. 8 (2019/39/800); čl. 152 (2022/151/2335)",
+   "bylaw_quote": "Nadzor provedbe Uredbe (EU) 2015/847 i Delegirane uredbe Komisije (EU) 2018/1108 obavljaju u okviru svoje nadležnosti Hrvatska narodna banka i Financijski inspektorat Republike Hrvatske.",
+   "eu_celex": "32023R1113",
+   "law_provision": "Uredba (EU) 2023/1113 čl. 28 st. 1 i čl. 29",
+   "law_quote": "države članice utvrđuju pravila o administrativnim sankcijama i mjerama koje se primjenjuju na kršenje odredaba ove Uredbe",
+   "searched": "nn_search '\"2023/1113\"' over all years from 2019 (no hits in any NN act), 'kriptoimovin* prijenos* informacij*' (MiCA, tax, insurance and AML risk-rule hits, none implementing 2023/1113), 2024/85/1473 čl. 58 (penalises MiCA breaches only).",
+   "explanation": "Regulation 2023/1113 has applied since 30 December 2024 and requires national penalties and measures for breaches, including by crypto-asset service providers (čl. 14-22, 26). No Croatian act mentions it. The only transfer-information penalties (čl. 152) concern payment service providers under the repealed Regulation 2015/847, so originator/beneficiary duties for crypto transfers carry no sanction, and HANFA is not named for them.",
+   "defence": "General AML penalties in čl. 150 cover related due-diligence failures, and MiCA supervisory powers under 2024/85 may let HANFA act against a provider.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-05",
+  "a": {
+   "id": "E151-6",
+   "bylaw": "2017/108/2488",
+   "title": "Act and payment-provider penalties still built on repealed Regulation 2015/847",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 152 st. 1 (2022/151/2335)",
+   "bylaw_quote": "kaznit će se za prekršaj platiteljev pružatelj platnih usluga i zastupnik platiteljeva pružatelja platnih usluga:",
+   "eu_celex": "32023R1113",
+   "law_provision": "Uredba (EU) 2023/1113 čl. 39",
+   "law_quote": "Uredba (EU) 2015/847 stavlja se izvan snage s učinkom od datuma početka primjene ove Uredbe.",
+   "searched": "nn_search '\"2015/847\"' and '\"2023/1113\"': no act updates the references.",
+   "explanation": "Čl. 152 punishes breaches by reference to article numbers of Regulation 2015/847, repealed from 30 December 2024, and čl. 2, 4(35), 16, 20, 79, 83, 93 and 97 also cite it. New or changed duties of Regulation 2023/1113 are not caught, and fining under repealed article numbers invites a legality objection.",
+   "defence": "Čl. 39 of the new Regulation says references to the repealed one are read as references to it according to the correlation table, so most PSP offences can still be applied.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-06",
+  "a": {
+   "id": "E151-7",
+   "bylaw": "2017/108/2488",
+   "title": "No required risk assessment or mitigating measures for transfers to or from self-hosted addresses",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (Zakon 2017/108/2488)",
+   "bylaw_quote": null,
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 19.a st. 1 (prijenos do 30. prosinca 2024., čl. 67 st. 3)",
+   "law_quote": "Države članice od pružatelja usluga povezanih s kriptoimovinom zahtijevaju da utvrde i procijene rizik od pranja novca i financiranja terorizma povezan s prijenosima kriptoimovine koji su usmjereni na adresu s vlastitim hostingom ili potječu s nje.",
+   "searched": "nn_search '\"vlastitim hostingom\"', 'samostalno pohranjen*', 'samohostiran*', 'nepohranjen* novčan*', 'adres* kriptoimovin*', 'anonimn* novčanik*' (no relevant hits); regex over Pravilnik 2024/109/1865 for hosting/self-hosted wallet terms (none).",
+   "explanation": "Since 30 December 2024 crypto-asset service providers must be required to assess and mitigate the risk of transfers to or from self-hosted addresses, with at least one of the listed measures. Neither the Act nor the risk pravilnik mentions such addresses, and the Directive's definition (čl. 3 t. 20) is not transposed.",
+   "defence": "The general risk-assessment duties (čl. 12-14, anonymity risk factor in čl. 14 st. 9) apply to virtual-asset providers and could cover such transfers; Regulation 2023/1113 adds direct duties above 1000 EUR.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-07",
+  "a": {
+   "id": "E151-8",
+   "bylaw": "2017/108/2488",
+   "title": "Crypto-asset service providers are not 'financial institutions', so the higher sanction maxima and FI rules do not reach them",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 t. 7 (2017/108/2488); čl. 150 st. 7",
+   "bylaw_quote": "financijska institucija pojam je koji se koristi za obveznike iz članka 9. stavka 2. točaka 2., 3., 5., 6., 7., 8., 9., 10., 11., 12., 13., 14., 15. i 17. a), b), c), d) i e) ovoga Zakona",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 3 t. 2 podt. (g), čl. 59 st. 3",
+   "law_quote": "pružatelji usluga povezanih s kriptoimovinom;",
+   "searched": "Act čl. 4 t. 7, 9 st. 2 t. 19, 150 st. 7; Zakon 2024/85/1473 čl. 2 (corresponding application of the AML law, no reclassification).",
+   "explanation": "Since 30 December 2024 crypto-asset service providers are financial institutions under the Directive. The Act's closed definition omits point 19, so for them the EUR 5 million / 10 % maximum (čl. 150 st. 7) is unavailable, and provisions limited to credit and financial institutions (group disclosure čl. 75, management-system duties) do not reach them.",
+   "defence": "Credit institutions and investment firms offering crypto services are financial institutions anyway, and the corresponding-application clause in 2024/85 could be read to treat other providers alike, though not for penalties.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-08",
+  "a": {
+   "id": "E151-9",
+   "bylaw": "2017/108/2488",
+   "title": "Breaches of group-policy and training duties are capped at 106,170 EUR",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 151 st. 1 (2022/151/2335), t. 9-14 i 19-20",
+   "bylaw_quote": "Novčanom kaznom u iznosu od 3310,00 do 106.170,00 eura kaznit će se za prekršaj pravna osoba:",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 59 st. 1 t. (d), st. 2 t. (e) i st. 3",
+   "law_quote": "maksimalne administrativne novčane kazne koje su barem dvostruko veće od iznosa koristi koja je proizašla iz kršenja ako se ta korist može utvrditi ili u iznosu od najmanje 1 000 000 EUR.",
+   "searched": "Read čl. 150-153a: čl. 150, 152, 153a have a raised tier; čl. 151 (three paragraphs) has none.",
+   "explanation": "For serious, repeated or systematic breaches of čl. 45 and 46 of the Directive (group policies, third-country branches, training) the maximum must be at least EUR 1 million, and for credit and financial institutions at least EUR 5 million or 10 % of turnover. These breaches are listed in čl. 151, whose maximum for a legal person is EUR 106,170 with no aggravated tier.",
+   "defence": "Supervisors also have non-monetary measures (bans, licence withdrawal), and the most important internal-control failure (policies and controls, čl. 13) falls under čl. 150.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-09",
+  "a": {
+   "id": "E151-10",
+   "bylaw": "2017/108/2488",
+   "title": "Raised 1 million / 5 million maxima only with benefit, damage, repetition or total non-compliance",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 150 st. 6-7 (2022/151/2335)",
+   "bylaw_quote": "Za najteže prekršaje iz stavka 1. ovoga članka, ako je prekršajem ostvarena imovinska korist ili je nastala šteta, kada je prekršaj počinjen u povratu ili počinitelj uopće ne primjenjuje propisane mjere",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 59 st. 1-3",
+   "law_quote": "Države članice osiguravaju primjenu ovog članka barem na kršenja obveznika koja su ozbiljna, opetovana, sustavna ili kombinacija navedenog",
+   "searched": "Read čl. 150-153a; čl. 152 st. 5 and 153a st. 5 use the same condition.",
+   "explanation": "The Directive requires the higher maxima for serious, repeated or systematic breaches. The Act adds further conditions, so a first serious or systematic breach with no provable benefit or damage, by an entity that applies some measures, is capped at EUR 132,720, including for banks.",
+   "defence": "The condition can be read as a list of alternatives (benefit or damage, recidivism, or total non-application) that captures most serious cases.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-10",
+  "a": {
+   "id": "E151-11",
+   "bylaw": "2017/108/2488",
+   "title": "Responsible managers can be fined at most 9,950 EUR",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 150 st. 2 (2022/151/2335); čl. 151 st. 2, 152 st. 4",
+   "bylaw_quote": "Novčanom kaznom u iznosu od 790,00 do 9950,00 eura kaznit će se za prekršaj iz stavka 1. ovoga članka i član uprave ili druga odgovorna osoba u pravnoj osobi.",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 58 st. 3 i čl. 59 st. 3 t. (b)",
+   "law_quote": "u slučaju fizičke osobe, maksimalne administrativne novčane kazne u iznosu od najmanje 5 000 000 EUR",
+   "searched": "Read čl. 150-153a: no raised tier for members of the management body or responsible persons of legal entities.",
+   "explanation": "Sanctions must be applicable to management members and other responsible natural persons, and for credit and financial institutions the maximum for a natural person must be at least EUR 5 million (otherwise at least EUR 1 million). The Act caps the responsible person at EUR 9,950 (6,630 under čl. 151, 46,450 under čl. 152).",
+   "defence": "Čl. 59 st. 3 t. (b) may be read as covering only a natural person who is himself the obliged entity, for whom čl. 150 st. 6 and 9 provide higher fines.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-11",
+  "a": {
+   "id": "E151-12",
+   "bylaw": "2017/108/2488",
+   "title": "Cross-border cash data kept ten years instead of five (plus at most three)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 122 st. 2 i čl. 145 st. 1 (2017/108/2488)",
+   "bylaw_quote": "Carinska uprava čuva podatke iz stavka 1. ovoga članka deset godina od dana prikupljanja",
+   "eu_celex": "32018R1672",
+   "law_provision": "Uredba (EU) 2018/1672 čl. 13 st. 4 i 5",
+   "law_quote": "Nadležna tijela i FOJ pohranjuju osobne podatke prikupljene u skladu s člancima 3. i 4., člankom 5. stavkom 3. i člankom 6. na razdoblje od pet godina od datuma prikupljanja podataka.",
+   "searched": "Zakon o deviznom poslovanju 2026/27/306 čl. 32 st. 5-6 gives 5+3 years for Customs records; it does not amend AML čl. 122 or 145. Čl. 147 t. 1 includes the cash data of čl. 121 in the FIU records.",
+   "explanation": "The AML Act orders Customs (čl. 122) and the FIU (čl. 145 st. 1 with čl. 147 t. 1) to keep personal data on cross-border cash movements for ten years. The Regulation requires deletion after five years, extendable once by up to three after a case-specific assessment. The later foreign-exchange Act fixes this only for Customs; the FIU rule stands.",
+   "defence": "The Regulation and, for Customs, the 2026 Act prevail; čl. 122 also covers declarations recorded only under national rules.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E151-12",
+  "a": {
+   "id": "E151-13",
+   "bylaw": "2017/108/2488",
+   "title": "Post-execution reporting allowed merely because prior reporting would hamper the obliged entity's own analysis",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 56 st. 3 (2017/108/2488)",
+   "bylaw_quote": "ako je vjerojatno da će se dostavljanjem Uredu obavijesti o sumnjivoj transakciji prije obavljanja transakcije otežati analiza transakcije od strane obveznika",
+   "eu_celex": "32015L0849",
+   "law_provision": "Direktiva (EU) 2015/849 čl. 35 st. 1-2",
+   "law_quote": "Ako je neprovođenje transakcija iz stavka 1. nemoguće ili je vjerojatno da će se time omesti napori u gonjenju korisnikâ sumnjive operacije",
+   "explanation": "The Directive lets a suspicious transaction go ahead before reporting only if refraining is impossible or likely to frustrate efforts to pursue the beneficiaries. The Act substitutes difficulty for the obliged entity's own analysis and adds 'other justified reasons', which widens the exception to the duty to refrain.",
+   "defence": "The provision can be read in conformity with the Directive, and the report must still follow by the next working day with reasons (st. 3-4).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

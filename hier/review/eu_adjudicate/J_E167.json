@@ -1,0 +1,106 @@
+[
+ {
+  "key": "E167-00",
+  "a": {
+   "id": "E167-1",
+   "bylaw": "2009/75/1784",
+   "title": "Use of material moved from other Member States requires a case-by-case provenance approval",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 18 st. 4 (2013/56/1150)",
+   "bylaw_quote": "U slučaju premještanja šumskog reprodukcijskog materijala iz stavka 2. ovoga članka, Službeno tijelo odobrava provenijenciju u kojoj se taj materijal smije koristiti.",
+   "eu_celex": "31999L0105",
+   "law_provision": "Direktiva 1999/105/EZ čl. 17 st. 1",
+   "law_quote": "Države članice osiguravaju da za reprodukcijski materijal koji se stavlja na tržište u skladu s odredbama ove Direktive ne vrijede nikakva ograničenja",
+   "searched": "Read čl. 17 st. 2-4 (ban only with Commission authorisation, or for known-origin material where art. 8 is used), art. 7 and recitals 10, 17, 28; čl. 18 st. 1-6 and čl. 64(1)(2) of the law.",
+   "explanation": "For economically significant and rare species in the categories known origin and selected, material moved from another Member State may be used in forestry only if the Official body finds that the ecology of its provenance matches that of the place of use (čl. 18(2)-(4)), and use against čl. 18(1) is an offence (čl. 64(1)(2), 35,000-100,000 kn). The Directive forbids restrictions on compliant material other than those it contains; a Member State may stop such material reaching end users for planting only with Commission authorisation (art. 17(2)), and without it only for known-origin material (art. 17(4)). Selected material from other Member States is therefore subject to a national prior check that the Directive does not provide.",
+   "defence": "Čl. 18 regulates use in forest management, not marketing; domestic material is also bound by provenance rules (čl. 18(1)); forest policy and environmental protection (art. 36 TFEU, recitals 3 and 12) may justify matching provenance to site.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E167-01",
+  "a": {
+   "id": "E167-2",
+   "bylaw": "2009/75/1784",
+   "title": "Germination testing by the Institute, at the supplier's cost, with no exemption for small quantities of seed",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 st. 1 Pravilnika o načinu utvrđivanja kvalitete sjemena (2011/147/2988); čl. 16 st. 1-2 Zakona (2009/75/1784)",
+   "bylaw_quote": "Kvaliteta sjemena mora se utvrditi za svaku partiju sjemena najkasnije u roku 30 dana od dana izdavanja glavne svjedodžbe",
+   "eu_celex": "31999L0105",
+   "law_provision": "Direktiva 1999/105/EZ čl. 14 st. 4",
+   "law_quote": "Za manje količine sjemena, zahtjevi utvrđeni u gore navedenom stavku 2. točkama (b) i (d) ne primjenjuju se.",
+   "searched": "nn_search: mal* količin* sjemen*; šumsk* sjeme* klijavost*. Read 2011/147/2988 (čl. 5(3) exempts small quantities only from the post-import test under st. 2), 2013/68/1359 čl. 2(3) (only lots for testing, research, selection or conservation), čl. 16 of the law.",
+   "explanation": "Every seed lot, whatever its size, must have its quality including germination or viability determined by the Croatian Forest Research Institute, and the supplier pays (čl. 16(2) of the law, čl. 16 of the 2011 Pravilnik). The Directive says the germination percentage and the count of germinable or viable seeds per kg are not required for small quantities. The only small-quantity relief is for imported consignments (čl. 5(3)) and for lots intended for testing or research (2013/68/1359 čl. 2(3)).",
+   "defence": "Small quantities are defined by a Commission implementing act (believed to be Regulation (EC) No 2301/2002, not checked), which is directly applicable and overrides the national rule; čl. 5(3) refers to small quantities set by a special rule and čl. 5 could be read in that light; art. 7 allows stricter requirements for domestic production.",
+   "needs": [
+    "32002R2301"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E167-02",
+  "a": {
+   "id": "E167-3",
+   "bylaw": "2009/75/1784",
+   "title": "Vegetatively propagated 'selected' material: wrong condition (generatively established stand instead of bulk propagation from seed)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 3 (2009/75/1784)",
+   "bylaw_quote": "Vegetativno razmnožen šumski reprodukcijski materijal u kategoriji »selekcioniran« može se staviti na tržište samo ako potječe od sjemenske sastojine dobivene generativnim načinom razmnožavanja.",
+   "eu_celex": "31999L0105",
+   "law_provision": "Direktiva 1999/105/EZ čl. 6 st. 1 točka (c)",
+   "law_quote": "Reprodukcijski materijal iz kategorije „selekcioniran” može se staviti na tržište samo ako je masovno dobiven iz sjemena",
+   "searched": "Checked čl. 9, 11(2), 13(8) of the law and 2013/68/1359; no rule requiring bulk propagation from seed found in them.",
+   "explanation": "The Directive's condition concerns the propagated material: selected material that is vegetatively propagated must have been bulk propagated from seed. Croatian law instead requires only that the seed stand was itself established generatively. It therefore allows direct cloning from trees in a seed-origin stand, which the Directive bars, and bars material bulk propagated from seed collected in a vegetatively established selected stand, which the Directive allows.",
+   "defence": "The sentence is a loose translation that can be read as requiring the propagated material to derive from generative (seed) reproduction in a seed stand; the practical set of affected lots (mainly poplar and willow-type material) is small.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E167-03",
+  "a": {
+   "id": "E167-4",
+   "bylaw": "2009/75/1784",
+   "title": "Marketing requires a Croatian master certificate; certificates of other Member States are not recognised",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 8 st. 2 (2009/75/1784)",
+   "bylaw_quote": "je za njega izdana glavna svjedodžba u skladu sa člankom 13. ovoga Zakona",
+   "eu_celex": "31999L0105",
+   "law_provision": "Direktiva 1999/105/EZ čl. 17 st. 1 (and čl. 12 st. 1)",
+   "law_quote": "Države članice osiguravaju da za reprodukcijski materijal koji se stavlja na tržište u skladu s odredbama ove Direktive ne vrijede nikakva ograničenja",
+   "searched": "nn_search: glavn* svjedodžb* držav* članic*. 2009/91/2298 (mentioned EU material) is repealed by 2013/60/1229, which covers only third countries and derogations; 2011/4/72 covers only domestic collection and mixing; čl. 14(4), 38 of the law cover only imports.",
+   "explanation": "Material may be marketed only with a master certificate under čl. 13, and čl. 13(3) says the Official body (the Croatian institute, čl. 35) issues it; a supplier's declaration may be issued only on that basis (čl. 15(1)). Neither the law nor the current bylaws say that a certificate issued by another Member State's official body counts. Read literally, lawfully certified material from another Member State cannot be marketed in Croatia, on pain of the fine in čl. 64(1)(3).",
+   "defence": "The law defines movement between Member States (čl. 4(1) t. 34) and presupposes it (čl. 18); čl. 13 is about collection in Croatia and can be read in conformity with the Directive as accepting other Member States' certificates.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E167-04",
+  "a": {
+   "id": "E167-5",
+   "bylaw": "2009/75/1784",
+   "title": "Ban under art. 17(2) is left to the Commission; no national power to impose it, and the offence refers to the non-existent Commission ban",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 20 st. 2 (2013/56/1150)",
+   "bylaw_quote": "Europska komisija donosi zabranu stavljanja na tržište određenog šumskog reprodukcijskog materijala.",
+   "eu_celex": "31999L0105",
+   "law_provision": "Direktiva 1999/105/EZ čl. 17 st. 2",
+   "law_quote": "Nakon podnošenja zahtjeva, država članica može se ovlastiti, sukladno postupku iz članka 26. stavka 3. da krajnjem korisniku zabrani stavljanje na tržište",
+   "searched": "Read čl. 20, 56 t. 6, 64(1)(8) of the law and 2013/60/1228 (implements Regulation 1602/2002, 'authorisation to a Member State to prohibit'; designates the Ministry only to file the request).",
+   "explanation": "Under the Directive the Commission authorises the Member State, and the Member State prohibits marketing to the end user. The law says the Commission adopts the ban, so no Croatian body is given the power to impose an authorised ban, and the fine in čl. 64(1)(8) is tied to use of material banned under čl. 20(2), a ban that will not be adopted by the Commission. The Croatian text also describes a general marketing ban, not one limited to supply to the end user.",
+   "defence": "The Commission authorisation decision can be treated as the 'ban'; čl. 20(1) says marketing 'will be banned' and čl. 56 t. 6 lets the forestry inspector ban non-compliant material.",
+   "needs": [
+    "32002R1602"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

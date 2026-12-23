@@ -1,0 +1,142 @@
+[
+ {
+  "key": "E176-00",
+  "a": {
+   "id": "E176-1",
+   "bylaw": "2003/173/2504",
+   "title": "Zakon o elektroničkoj trgovini",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 12. st. 1. (2003/173/2504)",
+   "bylaw_quote": null,
+   "eu_celex": "32000L0031",
+   "law_provision": "Direktiva 2000/31/EZ čl. 10. st. 1. točka (b)",
+   "law_quote": "hoće li davatelj usluga arhivirati sklopljeni ugovor i hoće li on biti dostupan;",
+   "searched": "nn_search: 'ugovor* arhivira*'; 'arhivira* sklopljen* ugovor*'; 'pohran* sklopljen* ugovor*'; 'hoće li ugovor pohranjen'; 'trgovac* ugovor* pohranjen* pristup*'; 'ugovor* pohranj*' and 'arhivira*' restricted to Zakon o zaštiti potrošača (all versions, incl. 2022/19/203 and 2026/59/728). No provision imposing this pre-contract information duty on information society service providers was found; hits were durable-medium definitions, archiving by public bodies and unrelated contracts.",
+   "explanation": "The Directive requires the provider, before the order, to state whether the concluded contract will be filed and whether it will be accessible. The list in čl. 12(1) covers technical steps, contract terms, general terms, languages and codes of conduct, but not filing or accessibility. Čl. 13 only requires the terms to be storable and reproducible, which does not tell the user whether the provider keeps the concluded contract. The duty applies except where non-consumers agree otherwise and except for contracts concluded by e-mail.",
+   "defence": "Čl. 13 secures the user's own ability to save the terms, and čl. 12(1) items on contract terms could be read broadly; consumer law gives confirmation of the contract on a durable medium.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E176-01",
+  "a": {
+   "id": "E176-2",
+   "bylaw": "2003/173/2504",
+   "title": "Zakon o elektroničkoj trgovini",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 23. st. 1. podst. 2. (2003/173/2504)",
+   "bylaw_quote": "ako prekrši obvezu informiranja u komercijalnom priopćenju (članak 8.),",
+   "eu_celex": "32000L0031",
+   "law_provision": "Direktiva 2000/31/EZ čl. 20.",
+   "law_quote": "Države članice utvrđuju primjenjive sankcije za kršenje nacionalnih odredaba koje su donesene u skladu s ovom Direktivom",
+   "searched": "nn_search: 'komercijaln* priopćenj* kaznit*' --laws-only (only ZET čl. 23 and the Zakon o elektroničkim medijima, which concerns audiovisual commercial communications).",
+   "explanation": "The information duties for commercial communications are in čl. 7; čl. 8 is the prior-consent rule for unsolicited e-mail and contains no information duty. The offence therefore points to the wrong article, and under strict construction of penal provisions breaches of čl. 7 (the transposition of Art. 6) cannot be fined under this Act. Čl. 23 also has no offence for failing to acknowledge receipt of an order (čl. 14, Art. 11(1)).",
+   "defence": "The words 'duty to inform in commercial communications' identify čl. 7 despite the wrong number; consumer-protection rules on unfair commercial practices sanction misleading or hidden advertising towards consumers, and the Directive leaves the choice of sanctions to the Member State.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E176-02",
+  "a": {
+   "id": "E176-3",
+   "bylaw": "2003/173/2504",
+   "title": "Zakon o elektroničkoj trgovini",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 2. točka 2. (2003/173/2504)",
+   "bylaw_quote": "usluga informacijskog društva – usluga koja se uz naknadu pruža elektroničkim putem na individualni zahtjev korisnika",
+   "eu_celex": "32015L1535",
+   "law_provision": "Direktiva (EU) 2015/1535 čl. 1. st. 1. točka (b), na koju upućuje Direktiva 2000/31/EZ čl. 2. točka (a) (preko Direktive 98/34/EZ)",
+   "law_quote": "svaka usluga koja se obično pruža uz naknadu, na daljinu, elektroničkim sredstvima te na osobni zahtjev primatelja usluga.",
+   "searched": "",
+   "explanation": "The EU definition covers services normally provided for remuneration; the Croatian one covers only services provided for remuneration and drops 'normally' (and 'at a distance'). Read literally, services free to the user, for example advertising-funded ones, fall outside the Act, including the information duties, the freedom from prior authorisation and the country-of-origin protection. The Directive 2015/1535 text is outside the batch inputs but in the local cache.",
+   "defence": "'Uz naknadu' can be read in conformity with EU law to include indirect remuneration, and the Act's own examples include search engines and online data offers that are typically free.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E176-03",
+  "a": {
+   "id": "E176-4",
+   "bylaw": "2003/173/2504",
+   "title": "Zakon o elektroničkoj trgovini",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5.a st. 1. (2008/67/2228)",
+   "bylaw_quote": "davateljima usluga sa sjedištem u zemljama članicama Europske unije, koji nanose ili prijete nanošenjem štete",
+   "eu_celex": "32000L0031",
+   "law_provision": "Direktiva 2000/31/EZ čl. 3. st. 4. točka (a) podtočka ii.",
+   "law_quote": "poduzete protiv određene usluge informacijskog društva koja dovodi u pitanje ciljeve navedene u točki i. ili koja predstavlja ozbiljan i veliki rizik za ostvarenje tih ciljeva;",
+   "searched": "",
+   "explanation": "A derogation from the freedom to provide services is allowed only against a service that prejudices the listed objectives or presents a serious and grave risk to them, and the measure must be necessary. Čl. 5.a(1) allows restrictions whenever a provider causes or threatens to cause damage, without the seriousness threshold or a necessity test. It therefore permits restrictions of EU providers on a lower threshold; proportionality and the listed grounds are retained.",
+   "defence": "The measure must still be proportionate and pursue one of the four listed grounds, on application of an injured person, so it can be read in conformity with Art. 3(4).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E176-06",
+  "a": {
+   "id": "E176-7",
+   "bylaw": "2005/54/1033",
+   "title": "Zakon o zastupanju u području prava industrijskog vlasništva",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 16.a st. 1. (2025/17/162)",
+   "bylaw_quote": "uz uvjet da je stekla stručnu kvalifikaciju potrebnu za obavljanje djelatnosti ovlaštenog zastupnika u državi ugovornici EGP-a",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 5. st. 1. točka (b)",
+   "law_quote": "kada se pružatelj usluga seli, ako je u jednoj ili više država članica tu profesiju obavljao najmanje godinu dana u razdoblju od deset godina prije pružanja usluga, u slučaju da profesija u državi članici poslovnog nastana nije regulirana.",
+   "searched": "nn_search in Zakon o reguliranim profesijama: no separate route was relied on, since čl. 16.a(5) applies the general rules to procedural questions only.",
+   "explanation": "Temporary and occasional provision is open only to persons holding the qualification required to practise in an EEA state, with a certificate issued by its competent authority (čl. 16.a(2) points 3 and 4). A provider established in a Member State that does not regulate the profession, with one year of practice in the last ten, has the right under Art. 5(1)(b) but cannot meet these conditions. The provision also speaks only of a 'foreign' natural person, leaving out Croatian nationals established in another Member State.",
+   "defence": "The general Act on regulated professions and the direct effect of the Directive can be used to admit such providers, and 'required qualification' could be read as any qualification needed in practice there.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E176-07",
+  "a": {
+   "id": "E176-8",
+   "bylaw": "2005/54/1033",
+   "title": "Zakon o zastupanju u području prava industrijskog vlasništva",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 16.a st. 2. točka 2. (2025/17/162)",
+   "bylaw_quote": "2. dokaz o prebivalištu u državi ugovornici EGP-a,",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 7. st. 2.",
+   "law_quote": "države članice mogu zahtijevati da se prijavi prilože sljedeći dokumenti:",
+   "searched": "",
+   "explanation": "Art. 7(2) lists the documents a host state may require with the prior declaration: nationality, lawful establishment without a ban, qualifications, experience, and certain sector-specific certificates. Proof of residence is not among them, and the right in Art. 5 depends on establishment, not residence. A Member State national lawfully established in the EEA but residing outside it cannot file a complete declaration.",
+   "defence": "The list is read with Art. 5 as allowing proof of where the provider is based, and residence in the EEA is the normal evidence of establishment for a natural person.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E176-08",
+  "a": {
+   "id": "E176-9",
+   "bylaw": "2005/54/1033",
+   "title": "Zakon o zastupanju u području prava industrijskog vlasništva",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 5. st. 3. (2025/17/162)",
+   "bylaw_quote": "Osobe iz stavaka 1. i 2. ovoga članka koje nemaju prebivalište ili sjedište u Republici Hrvatskoj obvezne su imenovati opunomoćenika za primanje pismena u Republici Hrvatskoj.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 14. točka 1.",
+   "law_quote": "diskriminirajućih zahtjeva koji se izravno ili neizravno temelje na državljanstvu ili, u slučaju poduzeća, mjestu registriranog sjedišta",
+   "searched": "",
+   "explanation": "Registered representatives residing or seated in another EEA or OECD state must appoint an agent for service in Croatia, which domestic representatives need not do. The 2025 amendment also makes lapse of that agency, unreplaced within seven days, a ground for removal from the register (čl. 13(1) point 8). The requirement turns on seat or residence and adds cost for cross-border providers.",
+   "defence": "It serves reliable service of documents in administrative proceedings, is a light burden, and industrial property matters are partly excluded from the free-provision chapter (Art. 17(6) and (11)).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

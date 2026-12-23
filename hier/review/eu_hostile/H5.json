@@ -1,0 +1,110 @@
+[
+ {
+  "key": "E05-06",
+  "bylaw": "2020/133/2520",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 155 st. 1 točka 1 (2020/133/2520)",
+  "bylaw_quote": "ima zabranu ulaska u Republiku Hrvatsku i boravka u Republici Hrvatskoj ili izdano upozorenje u SIS-u u svrhu zabrane ulaska",
+  "eu_celex": "32003L0109",
+  "law_provision": "Direktiva 2003/109/EZ čl. 9 st. 1 (u vezi s čl. 22 st. 2)",
+  "law_quote": "Osobe s dugotrajnim boravkom nemaju pravo zadržati status osobe s dugotrajnim boravkom u sljedećim slučajevima:",
+  "one_line": "A long-term resident must lose the status in Croatia if any Schengen state has entered an entry-ban alert, although EU law does not list this as a ground.",
+  "severity": "high"
+ },
+ {
+  "key": "E05-09",
+  "bylaw": "2020/133/2520",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 159 st. 1 točka 3 (2020/133/2520)",
+  "bylaw_quote": "obrazovanje i studentske stipendije, osim državne stipendije",
+  "eu_celex": "32003L0109",
+  "law_provision": "Direktiva 2003/109/EZ čl. 11 st. 1 točka (b)",
+  "law_quote": "obrazovanje i strukovno osposobljavanje, uključujući studentske stipendije u skladu s nacionalnim pravom;",
+  "one_line": "Foreigners with long-term resident status are shut out of Croatian state scholarships, although EU law gives them equal treatment in study grants.",
+  "severity": "high"
+ },
+ {
+  "key": "E05-11",
+  "bylaw": "2020/133/2520",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 89 st. 1 točka 1 (2020/133/2520), u vezi s čl. 71, 97 i 98",
+  "bylaw_quote": "privremeni boravak u svrhu spajanja obitelji s hrvatskim državljaninom, državljaninom treće zemlje na dugotrajnom boravištu, stalnom boravku, odobrenom azilu ili supsidijarnoj zaštiti",
+  "eu_celex": "32003L0086",
+  "law_provision": "Direktiva 2003/86/EZ čl. 14 st. 1 točka (b) i st. 2",
+  "law_quote": "Ovi uvjeti utvrđuju rok koji ni u kojem slučaju nije dulji od 12 mjeseci, tijekom kojega države članice mogu ispitati stanje na tržištu rada prije dopuštanja članovima obitelji obavljanja zaposlenja",
+  "one_line": "Spouses of ordinary foreign workers need their own work permit, with a labour market test, for up to three years, while EU law caps such a restriction at 12 months.",
+  "severity": "high"
+ },
+ {
+  "key": "E07-00",
+  "bylaw": "2023/137/1864",
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 13 st. 2 i 3 (2023/137/1864)",
+  "bylaw_quote": "(2) Ambalažer je obvezan osigurati certifikat o sadržaju teških metala u ambalažnom materijalu iz stavka 1. ovoga članka od za to ovlaštene osobe, a koji mora biti na hrvatskom jeziku.",
+  "eu_celex": "32025R0040",
+  "law_provision": "Uredba (EU) 2025/40 Prilog VII. modul A toč. 1, uz čl. 5 st. 4 i 6, čl. 38 i čl. 4 st. 2 i 3 (primjena od 12. kolovoza 2026., čl. 71)",
+  "law_quote": "Interni nadzor proizvodnje postupak je ocjenjivanja sukladnosti u kojem izrađivač ispunjava obveze iz točaka 2., 3. i 4. te osigurava i na svoju isključivu odgovornost izjavljuje da ambalaža ispunjava zahtjeve iz članaka od 5. do 12. ove Uredbe koji se na nju odnose.",
+  "one_line": "Croatia still requires an outside certificate, in Croatian, that packaging is free of excess heavy metals, although since August 2026 EU law lets the manufacturer prove this with its own documentation.",
+  "severity": "high"
+ },
+ {
+  "key": "E12-00",
+  "bylaw": "2018/65/1329",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 262 st. 2 t. 11, 12 i 14 (2018/65/1329)",
+  "bylaw_quote": "osobe odgovorne za reviziju financijskih izvještaja Člana Fonda te osobe odgovorne za pripremu i pohranu računovodstvene dokumentacije Člana Fonda i izradu financijskih izvještaja",
+  "eu_celex": "31997L0009",
+  "law_provision": "Direktiva 97/9/EZ čl. 4 st. 2 i Prilog I t. 1, 4 i 5",
+  "law_quote": "Država članica može odrediti da se neki investitori isključuju iz pokrića u sustavu ili da im se odobrava niža razina pokrića. Ova se isključenja navode u popisu u Prilogu I.",
+  "one_line": "Tied agents and accounting staff of a failed investment firm, and their close relatives, are shut out of the investor compensation fund (up to EUR 20,000) although the EU list of permitted exclusions does not name them; they keep their claim in the bankruptcy.",
+  "severity": "high"
+ },
+ {
+  "key": "E12-01",
+  "bylaw": "2018/65/1329",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 258 st. 2 (2018/65/1329)",
+  "bylaw_quote": "U slučaju osnove sumnje da tražbina klijenta Člana Fonda proizlazi iz transakcije povezane s pranjem novca ili financiranjem terorizma, isplata tražbine klijenta neće se izvršiti do pravomoćnosti sudske odluke",
+  "eu_celex": "31997L0009",
+  "law_provision": "Direktiva 97/9/EZ čl. 9 st. 2 i 3 (i čl. 3)",
+  "law_quote": "ako je investitor ili neka druga osoba koja ima pravo na investicijski posao ili udio u njemu optužen za kazneno djelo koje proizlazi iz pranja novca",
+  "one_line": "A client of a failed investment firm can have compensation withheld on mere suspicion that the claim is linked to money laundering, until a final court ruling, although the EU rule allows this only once the client or another person entitled to the investment has been charged; the right itself is not lost.",
+  "severity": "high"
+ },
+ {
+  "key": "E16-01",
+  "bylaw": "2026/86/1072",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 150 st. 1 toč. 5 (2026/86/1072)",
+  "bylaw_quote": "je kazna izrečena djetetu mlađem od 16 godina",
+  "eu_celex": "32008F0909",
+  "law_provision": "Okvirna odluka 2008/909/PUP čl. 9 st. 1 toč. (g); čl. 8 st. 1 i 3",
+  "law_quote": "(g) kazna je izrečena osobi koja, na temelju prava države članice izvršiteljice naloga, zbog svoje dobi ne bi mogla biti kazneno odgovorna za djela za koja joj je kazna izrečena;",
+  "one_line": "Since 15 August 2026 a Croatian court may refuse to take over a custodial sentence imposed in another member state on a 14 or 15 year old, although EU law allows refusal on account of age only below the age of criminal liability, which is 14 in Croatia; the court is not obliged to refuse.",
+  "severity": "medium"
+ },
+ {
+  "key": "E20-00",
+  "bylaw": "2021/111/1941",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 148 st. 4 (2021/111/1941)",
+  "bylaw_quote": "Ako umjetnik izvođač i proizvođač fonograma ne postignu sporazum u vezi s pravičnom izmjenom ugovora sukladno stavku 3. ovoga članka, prava proizvođača fonograma na tom fonogramu prestaju istekom 50 godina",
+  "eu_celex": "32006L0116",
+  "law_provision": "Direktiva 2006/116/EZ (kako je izmijenjena Direktivom 2011/77/EU) čl. 3 st. 2, čl. 3 st. 2.a zadnja rečenica i čl. 10.a st. 2",
+  "law_quote": "Međutim, ako je fonogram bio zakonito izdan u tom razdoblju, navedena prava prestaju istekom 70 godina od prvog zakonitog izdanja.",
+  "one_line": "For recordings covered by a performer's contract signed before 1 November 2013, Croatian law ends the record producer's own right after 50 years instead of 70 if the two sides cannot agree on amending the contract, although the EU directive allows only the contract to be changed; the performer's own right still runs to year 70.",
+  "severity": "high"
+ },
+ {
+  "key": "E20-03",
+  "bylaw": "2021/111/1941",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 12 st. 1 (2021/111/1941)",
+  "bylaw_quote": "Za strance – autore, koji su zaštićeni po ovom Zakonu, vrijede rokovi trajanja autorskog prava iz ovoga Zakona, s tim da istječu najkasnije na dan kada istječe zaštita u državi čiji su državljani",
+  "eu_celex": "32006L0116",
+  "law_provision": "Direktiva 2006/116/EZ čl. 7 st. 1 u vezi s čl. 1 st. 1",
+  "law_quote": "Kad je zemlja podrijetla nekog djela u smislu Bernske konvencije treća zemlja i kad autor djela nije građanin Zajednice, rok trajanja zaštite priznate u državama članicama istječe na datum isteka zaštite priznate u državi podrijetla djela",
+  "one_line": "If an author who is not an EU national first publishes a work in an EU country, Croatian law cuts the copyright to the shorter term of the author's home country, while the directive keeps the full 70 years after death; it matters only where the home term is shorter than 70 years.",
+  "severity": "high"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "key": "E174-00",
+  "a": {
+   "id": "E174-1",
+   "bylaw": "2025/17/160",
+   "title": "Zakon o razmjeni podataka između tijela za provedbu zakona država članica Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 1 t. 3, with čl. 10 st. 3 (2025/17/160)",
+   "bylaw_quote": "su zahtjevom zatraženi podaci za čije je pribavljanje u Republici Hrvatskoj potreban nalog pravosudnog tijela",
+   "eu_celex": "32023L0977",
+   "law_provision": "Direktiva (EU) 2023/977 čl. 6 st. 1 t. (c), čl. 9 st. 2, čl. 5 st. 2",
+   "law_quote": "odbijeno je izdavanje pravosudnog odobrenja koje je potrebno na temelju nacionalnog prava države članice kojoj je podnesen zahtjev za informacije u skladu s člankom 9.;",
+   "searched": "All 21 articles of 2025/17/160 read: no step for seeking a judicial order on a foreign request (čl. 11 concerns use as evidence only). No amending act of 2025/17/160 by title in data/nn_index.jsonl.",
+   "explanation": "The Directive allows refusal only where judicial authorisation has been refused, and obliges the contact point or competent authority to take all necessary steps at once to obtain it (art. 9(2)), with the deadlines of art. 5 relaxed for that time. The Croatian law refuses the request as soon as a judicial order would be needed, without applying for one. Art. 10(3) likewise removes the duty to share serious-crime information on the authority's own initiative whenever art. 9(1)(3) applies. Refusal grounds in art. 6(1) of the Directive are exhaustive.",
+   "defence": "Art. 1(3)(a) of the Directive imposes no duty to obtain information by coercive measures and art. 2(7) excludes coercive measures from indirectly available information; data needing a court order in Croatia is normally obtained coercively and can be sought by a European Investigation Order. This does not cover directly available data for which Croatian law requires only an authorisation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E174-04",
+  "a": {
+   "id": "E174-5",
+   "bylaw": "2017/69/1603",
+   "title": "Zakon o koncesijama",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 10 st. 2, excluding čl. 54 and čl. 96 (2017/69/1603)",
+   "bylaw_quote": "Ovaj se Zakon ne primjenjuje na koncesije za društvene i druge posebne usluge iz Priloga III. ovoga Zakona procijenjene vrijednosti jednake ili veće od praga iz članka 4. ovoga Zakona, osim članaka 43., 44., 51. i 53. ovoga Zakona.",
+   "eu_celex": "32014L0023",
+   "law_provision": "Direktiva 2014/23/EU čl. 19 (with čl. 46: Directive 89/665/EEC art. 1 and 2a)",
+   "law_quote": "Koncesije za društvene i druge posebne usluge navedene u Prilogu IV. koje spadaju u područje primjene ove Direktive podliježu samo obvezama iz članka 31. stavka 3. i članaka 32., 46. i 47.",
+   "searched": "nn_search \"koncesij* društven* posebn* uslug*\" and \"razdoblj* mirovanj* koncesij*\" (laws only and all): only this law supplies rules; 2013/18/293 čl. 3 gives the State Commission general competence for appeals in concession procedures. Public procurement act 2016/120/2607 does not set concession standstill.",
+   "explanation": "Social and other special service concessions above the threshold are subject to the remedies regime of arts 46-47. The law disapplies everything but four articles, including the standstill period (čl. 54) and the appeal procedure rules (čl. 96(3)). Directive 89/665, as amended, requires a standstill of at least 10 or 15 days before such a contract is concluded (text read with hier/eu_text.py 31989L0665). Čl. 51 still requires a legal-remedy instruction in the award decision, so some remedy exists, but its procedure and suspensive effect are not laid down.",
+   "defence": "The State Commission Act gives that body jurisdiction over all concession award procedures, the award decision must state the remedy, and an administrative dispute is available; a court could read the procurement remedy rules in by analogy.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E174-05",
+  "a": {
+   "id": "E174-6",
+   "bylaw": "2017/69/1603",
+   "title": "Zakon o koncesijama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 62 st. 1 (2017/69/1603, as renumbered by 2020/107/2006)",
+   "bylaw_quote": "u drugim slučajevima određenima posebnim zakonom.",
+   "eu_celex": "32014L0023",
+   "law_provision": "Direktiva 2014/23/EU čl. 43 st. 5",
+   "law_quote": "Novi postupak dodjele koncesije zahtijeva se u skladu s ovom Direktivom za druge izmjene odredaba koncesije za vrijeme njezina trajanja, osim onih navedenih u stavcima 1. i 2.",
+   "searched": "Special laws using this power were not surveyed one by one.",
+   "explanation": "The Directive lists exhaustively when a concession may be changed without a new award. Čl. 62(1) adds two free-standing grounds: a decision of Parliament that security, environment or health are threatened, and any other case a special law chooses, with no value cap or condition. Čl. 62(1) applies also to works and services concessions above the threshold.",
+   "defence": "The grounds can be confined to cases that also meet art. 43(1)(c) (unforeseeable circumstances) or art. 346 TFEU, and special laws may apply them to concessions outside the Directive; čl. 63(1) still requires a new procedure for substantial changes.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E174-06",
+  "a": {
+   "id": "E174-7",
+   "bylaw": "2017/69/1603",
+   "title": "Zakon o koncesijama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 62 st. 4 (2017/69/1603; 'devet' replaced by '12' by 2020/107/2006)",
+   "bylaw_quote": "postojeći ugovor o koncesiji za uslugu može se produljiti na rok ne dulji od šest mjeseci",
+   "eu_celex": "32014L0023",
+   "law_provision": "Direktiva 2014/23/EU čl. 43 st. 5",
+   "law_quote": "Novi postupak dodjele koncesije zahtijeva se u skladu s ovom Direktivom za druge izmjene odredaba koncesije za vrijeme njezina trajanja, osim onih navedenih u stavcima 1. i 2.",
+   "searched": "",
+   "explanation": "A service concession may be extended by up to six months when a timely new procedure has failed for justified reasons and continuity matters to users. The Directive has no such ground: an extension is allowed only if it fits art. 43(1) or (2), for instance below both the threshold and 10 % of the value. The national conditions do not require either.",
+   "defence": "A short continuity extension may be non-substantial or caused by unforeseeable circumstances (art. 43(1)(c), (e)), and čl. 62 can be applied only where it is; many such concessions are below the threshold.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E174-07",
+  "a": {
+   "id": "E174-8",
+   "bylaw": "2017/69/1603",
+   "title": "Zakon o koncesijama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 63 st. 2 t. 1 i 3 (2017/69/1603)",
+   "bylaw_quote": "izmjena uvodi uvjete koji bi, da su bili dio postupka davanja koncesije, učinili mogućim odabir nekog drugog ponuditelja umjesto onog koji je odabran kao najpovoljniji",
+   "eu_celex": "32014L0023",
+   "law_provision": "Direktiva 2014/23/EU čl. 43 st. 4 t. (a) i (c)",
+   "law_quote": "dopustili prihvaćanje podnositelja zahtjeva osim onih koji su prvotno odabrani ili prihvaćanje ponude različite od ponude koja je izvorno prihvaćena ili bi privukli dodatne sudionike u postupak dodjele koncesije;",
+   "searched": "Čl. 62, 63 and 65 read in full, including the 2020 amendment (2020/107/2006 čl. 9-10).",
+   "explanation": "The Croatian list of substantial changes omits changes that would have attracted additional participants or admitted other applicants. It also narrows the scope-extension test to extensions adding goods, works or services not in the contract, while the Directive covers any considerable extension. Changes of these kinds can be treated as non-substantial and agreed without a new award.",
+   "defence": "The list is introduced by 'a osobito' and follows the general test of a materially different concession, so a consistent interpretation can cover the missing cases.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E174-08",
+  "a": {
+   "id": "E174-9",
+   "bylaw": "2017/69/1603",
+   "title": "Zakon o koncesijama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 24 st. 1 t. 1 i st. 2 (2017/69/1603)",
+   "bylaw_quote": "ako je gospodarski subjekt koji ima poslovni nastan u Republici Hrvatskoj ili osoba koja je član upravnog, upravljačkog ili nadzornog tijela ili ima ovlasti zastupanja, donošenja odluka ili nadzora toga gospodarskog subjekta i koja je državljanin Republike Hrvatske",
+   "eu_celex": "32014L0023",
+   "law_provision": "Direktiva 2014/23/EU čl. 38 st. 4",
+   "law_quote": "dužni su isključiti gospodarski subjekt iz sudjelovanja u postupku dodjele koncesije ako uvide da je gospodarski subjekt bio osuđen pravomoćnom presudom zbog nekog od sljedećih razloga:",
+   "searched": "Čl. 24 and 25 read in full; čl. 25(1)(3) (optional) can reach foreign convictions for professional offences only if the grantor chose to use it.",
+   "explanation": "For operators established in Croatia and Croatian nationals, mandatory exclusion is tied to convictions under the listed articles of the Croatian Criminal Codes. Convictions under another state's law are covered only for operators not established in Croatia or persons who are not Croatian nationals. A Croatian company or national convicted of corruption or fraud by a court of another Member State is therefore not mandatorily excluded, although the Directive makes no such distinction.",
+   "defence": "Čl. 24(2) says 'ili', so it can be read to reach a Croatian-established operator through its non-national officers, and consistent interpretation could treat corresponding foreign convictions as covered; the public procurement act uses the same structure.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E174-09",
+  "a": {
+   "id": "E174-10",
+   "bylaw": "2017/69/1603",
+   "title": "Zakon o koncesijama",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 25 st. 1 t. 3 (2017/69/1603)",
+   "bylaw_quote": "ako je gospodarski subjekt pravomoćno osuđen za kazneno djelo ili prekršaj u vezi s obavljanjem profesionalne djelatnosti",
+   "eu_celex": "32014L0023",
+   "law_provision": "Direktiva 2014/23/EU čl. 38 st. 7 t. (c)",
+   "law_quote": "ako javni naručitelj može dokazati bilo kojim prihvatljivim sredstvima da je gospodarski subjekt kriv zbog grubog nehaja u profesionalnoj djelatnosti koji dovodi u pitanje njegov integritet;",
+   "searched": "",
+   "explanation": "The law adds an exclusion ground for any final conviction for a crime or minor offence related to professional activity, with no gravity or integrity test. The Directive's list in art. 38(7) has no such ground; the nearest one requires grave misconduct that calls integrity into question, which the law already provides separately (čl. 25(1)(4)). Whether the list is exhaustive is taken from its wording; case law not checked.",
+   "defence": "The ground is optional, must be announced with the specific offences in the tender documents (čl. 25(3)), allows self-cleaning, and can be seen as a way of proving grave professional misconduct.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

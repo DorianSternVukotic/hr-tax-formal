@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E171-00",
+  "a": {
+   "id": "E171-1",
+   "bylaw": "2022/46/573",
+   "title": "Pesticide distributors must have their seat in Croatia (čl. 33(1), 52(2))",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 33 st. 1 and čl. 52 st. 2 (2022/46/573)",
+   "bylaw_quote": "– imaju sjedište u Republici Hrvatskoj",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 14 t. 3 (also t. 1; čl. 16 st. 2 t. (a))",
+   "law_quote": "ograničenja slobodnog odabira između poslovnog nastana u obliku agencije, podružnice ili društva kćeri",
+   "searched": "nn_search 'sjedišt* pesticid*' (hits: 2022/46/573 čl. 33 and 52; the older 2014/14/269 čl. 9; 2021/141/2390 čl. 16 repeats it). No amending act found by title or search.",
+   "explanation": "Only legal persons and craftspeople with a seat in Croatia may distribute or sell pesticides, and the Ministry enters them in the FIS register only if the seat is in Croatia. A company established in another Member State therefore cannot run a pesticide shop or wholesale office in Croatia through a branch and must set up a Croatian company. Art. 14 of the Services Directive, which covers distributive trade, prohibits this kind of establishment requirement outright, with no justification available. Directive 2009/128/EC asks for certified staff and premises, not for a Croatian seat. The Services Directive is not listed in the batch README but its cached text was used.",
+   "defence": "Pesticide distribution is a sensitive activity needing effective inspection and FIS reporting, and 'sjedište' might be read to include a registered branch. The Zakon o uslugama could be argued to override (not checked). Art. 14 admits no public-health justification, and the text says 'sjedište', not 'poslovni nastan'.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E171-01",
+  "a": {
+   "id": "E171-2",
+   "bylaw": "2022/46/573",
+   "title": "Spraying service providers must have seat and address in Croatia (čl. 81(3))",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 81 st. 3 (2022/46/573)",
+   "bylaw_quote": "– ima sjedište i adresu u Republici Hrvatskoj",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 2 t. (a); čl. 14 t. 3",
+   "law_quote": "obvezu da pružatelj ima poslovni nastan na njihovom državnom području",
+   "searched": "nn_search 'sjedišt* pesticid*'; read čl. 79-82 for any route for providers from other Member States (none found).",
+   "explanation": "Treatment services for payment may be provided only by providers entered in the register, and entry requires a seat and address in Croatia. A contractor established in another Member State, for example across the border in Slovenia or Hungary, cannot offer even temporary spraying services. Art. 16(2)(a) of the Services Directive expressly forbids requiring establishment in the host state, and a branch without a Croatian seat is also excluded. The public-health and environment aims can be met by the certification, staff and equipment conditions that the same law already imposes.",
+   "defence": "Art. 16(1) and (3) allow requirements justified by public health or environmental protection, and supervision of spraying is easier for an established provider. The list in art. 16(2) is, however, stated as a prohibition, and art. 14 applies to establishment without any justification.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E171-02",
+  "a": {
+   "id": "E171-3",
+   "bylaw": "2022/46/573",
+   "title": "'Professional user' limited to users of professional-use pesticides",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 st. 1 t. 1 (2022/46/573)",
+   "bylaw_quote": "profesionalni korisnik je osoba koja koristi pesticide namijenjene profesionalnim korisnicima u okviru obavljanja svojih profesionalnih aktivnosti",
+   "eu_celex": "32009L0128",
+   "law_provision": "Direktiva 2009/128/EZ čl. 3 t. 1",
+   "law_quote": "znači osoba koja koristi pesticide u okviru obavljanja svojih profesionalnih djelatnosti",
+   "searched": "Read čl. 4, 10, 45, 73, 77, 92 for any rule extending professional-user duties to professional use of amateur products.",
+   "explanation": "The Directive defines a professional user by the activity in which the pesticide is used. The Croatian definition adds that the pesticide must be one intended for professional users. A person who applies amateur-class products in the course of business (for example a gardening or maintenance firm, or a small farmer) therefore falls outside the definition, and so outside the training duty of čl. 10(1) and other duties addressed to professional users. Some duties are worded for all 'users' or for public green areas, so the gap is not total.",
+   "defence": "Amateur products are chosen for low hazard (čl. 45), and čl. 73, 75 and 77(1) bind users or apply generally. A court could read 'intended for professional users' as describing the typical case, although the words are a clear condition.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E171-03",
+  "a": {
+   "id": "E171-4",
+   "bylaw": "2022/46/573",
+   "title": "Recognition of sprayer inspections from other Member States requires the same inspection frequency",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 55 st. 8 (2022/46/573)",
+   "bylaw_quote": "te istog razdoblja učestalosti pregleda istovjetan pregledu koji se obavlja u Republici Hrvatskoj",
+   "eu_celex": "32009L0128",
+   "law_provision": "Direktiva 2009/128/EZ čl. 8 st. 6",
+   "law_quote": "ako je vremenski rok od posljednjeg pregleda izvršenog u drugoj državi članici jednak ili kraći od razdoblja učestalosti pregleda",
+   "searched": "Compared with Pravilnik 2021/141/2389 (kept in force by čl. 93 st. 3), which states the Directive's rule on recognition.",
+   "explanation": "The Directive makes recognition depend on the time elapsed since the last inspection being no longer than the host state's interval. The law requires the foreign inspection to be equivalent also in having the same frequency period. An owner whose sprayer was inspected recently in a state with a different cycle could be refused and made to pay for a new inspection. The older Pravilnik states the rule correctly, so the law and the bylaw do not match.",
+   "defence": "The phrase can be read in conformity with the Directive as meaning 'within the same interval', and the Pravilnik that is actually applied uses the Directive's test.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E171-04",
+  "a": {
+   "id": "E171-5",
+   "bylaw": "2022/46/573",
+   "title": "No fine for natural persons for drift and storage breaches (čl. 92(4) stops at point 32)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 92 st. 1 t. 34-35 and st. 4 (2022/46/573)",
+   "bylaw_quote": "za prekršaje iz stavka 1. točaka 17. do 32. ovoga članka kaznit će se fizička osoba",
+   "eu_celex": "32009L0128",
+   "law_provision": "Direktiva 2009/128/EZ čl. 17 (with čl. 13 st. 1 and 3)",
+   "law_quote": "Države članice utvrđuju kazne koje se primjenjuju za kršenje nacionalnih propisa donesenih u skladu s ovom Direktivom",
+   "searched": "Read all of čl. 91 and 92 and čl. 89 st. 2; points 24 and 27 cover only parts of the same conduct (water protection; čl. 75 st. 1-2).",
+   "explanation": "Points 34 (preventing drift onto neighbouring crops) and 35 (storage conditions of čl. 75) are offences only for legal persons and their responsible persons, because the fine for natural persons covers points 17-32. Most farmers are natural persons. For them there is no fine for drift onto crops or for breaches of čl. 75(3)-(11), such as child-proof access, floors without drains or flood-prone stores. Craftspeople (obrt) are likewise absent from st. 3 for these points.",
+   "defence": "The inspector can forbid use of pesticides for breaches of čl. 73-75 (čl. 89 st. 2), point 27 fines the main storage duties, and water pollution is penalised elsewhere. Art. 17 leaves the choice of penalties to the state.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E171-05",
+  "a": {
+   "id": "E171-6",
+   "bylaw": "2022/46/573",
+   "title": "Unauthorised aerial spraying is fined only for legal persons",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 91 st. 1 t. 19 and st. 2-4 (2022/46/573)",
+   "bylaw_quote": "provodi primjenu pesticida iz zraka bez odobrenja Ministarstva u skladu s člankom 65. stavkom 3. ovoga Zakona",
+   "eu_celex": "32009L0128",
+   "law_provision": "Direktiva 2009/128/EZ čl. 17 (with čl. 9 st. 1)",
+   "law_quote": "Predviđene kazne moraju biti učinkovite, primjerene i odvraćajuće.",
+   "searched": "Read čl. 91 st. 2-4, čl. 92 and čl. 89 st. 2 (no aerial measure); nn_search 'primjen* iz zraka'.",
+   "explanation": "Aerial spraying is banned except with authorisation, but the offence is defined for legal persons. St. 3 (craftspeople) covers only points 14 and 15, and st. 4 (natural persons) only points 20 and 21. A farmer or craftsperson who sprays from a drone or aircraft without authorisation therefore faces no fine under this law.",
+   "defence": "Only authorised legal persons can lawfully perform aerial application (čl. 66), and use of a product not approved for aerial application may be punishable under the law implementing Regulation 1107/2009 (not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

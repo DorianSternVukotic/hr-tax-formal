@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E169-00",
+  "a": {
+   "id": "E169-1",
+   "bylaw": "2015/82/1567",
+   "title": "Zakon o sustavu civilne zaštite",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17 st. 5 (2021/20/444); repeated in Pravilnik 2021/66/1281 čl. 36 st. 2",
+   "bylaw_quote": "svim osobama koje bi mogle imati značajne materijalne i zdravstvene posljedice zbog nastanka velike nesreće u području postrojenja ili grupi područja postrojenja",
+   "eu_celex": "32012L0018",
+   "law_provision": "Direktiva 2012/18/EU čl. 14 st. 2 t. (a)",
+   "law_quote": "da sve osobe koje bi mogle biti pogođene velikom nesrećom primaju redovito i u najprimjerenijem obliku, a da za to ne trebaju podnositi zahtjeve",
+   "searched": "Uredba 2014/44/813 (as amended by 2017/31/694) čl. 26: st. 2 actively informs only neighbouring establishments and public buildings; st. 1 only makes information available. nn_search 'nesreć* \"mogle biti pogođene\"' --laws-only returned only offshore-safety acts.",
+   "explanation": "The Directive gives active, unprompted safety information to every person likely to be affected by a major accident at an upper-tier establishment. The Croatian duty of the county executive covers only persons who could suffer 'significant material and health consequences', which adds a seriousness threshold and, read literally, requires both property and health effects. A resident exposed only to a health risk, or to a less than 'significant' effect, is outside the wording. Such a person can still consult the operator's published information (Uredba čl. 26 st. 1), but is not owed active delivery.",
+   "defence": "The phrase can be read purposively as simply describing persons likely to be affected ('i' as 'and/or'), and in practice the information is distributed by leaflets and electronic media to the whole area of the external plan.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E169-01",
+  "a": {
+   "id": "E169-2",
+   "bylaw": "2015/82/1567",
+   "title": "Zakon o sustavu civilne zaštite",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 17 st. 5 (2021/20/444); Pravilnik 2021/66/1281 čl. 36 st. 2",
+   "bylaw_quote": null,
+   "eu_celex": "32012L0018",
+   "law_provision": "Direktiva 2012/18/EU čl. 14 st. 2 drugi podstavak i Prilog V",
+   "law_quote": "Informacije koje treba dostaviti u skladu s točkom (a) prvog podstavka ovog stavka uključuju najmanje informacije iz Priloga V.",
+   "searched": "Read Zakon čl. 17, bylaw čl. 36-37 and its Prilog, Uredba 2014/44/813 čl. 26 and Prilog VI, 2017/31/694. Uredba čl. 26 st. 1 makes Prilog VI information available (passive); čl. 26 st. 2 actively sends only safety and mandatory measures, and only to neighbouring establishments and public buildings. nn_search '\"pet godina\" nesre* informacij* javnost*', '\"svakih pet godina\" opasn* tvar*', 'nesreć* \"mogle biti pogođene\"' found nothing further.",
+   "explanation": "For upper-tier establishments the information actively delivered to potentially affected persons must contain at least all of Annex V, including the nature of the hazards, health and environmental effects, main accident scenarios, the last site visit and transboundary potential. The Croatian active duty toward residents is limited to safety measures and required behaviour. The rest is only published by the operator and must be looked up by the person.",
+   "defence": "Uredba čl. 26 st. 1 requires the operator to publish the Annex content electronically, and 'information on safety measures' issued by the county can be read, in conformity with the Directive, to include Annex V.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "key": "E53-00",
+  "bylaw": "2024/85/1474",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 5 st. 1 i čl. 6 st. 1 (2024/85/1474)",
+  "bylaw_quote": "Poduzetnik u smislu ovoga Zakona razvrstava se na mikro, malog, srednjeg i velikog ovisno o pokazateljima utvrđenim na zadnji dan poslovne godine koja prethodi poslovnoj godini za koju se sastavljaju godišnji financijski izvještaji.",
+  "eu_celex": "32013L0034",
+  "law_provision": "Direktiva 2013/34/EU čl. 3 st. 10 (uz čl. 3 st. 2 i 5, čl. 4 st. 1 i čl. 23 st. 1)",
+  "law_quote": "navedena činjenica utječe na primjenu odstupanja predviđenih ovom Direktivom samo ako se to dogodi u dvije uzastopne financijske godine.",
+  "one_line": "In Croatia a small company or small group whose figures exceed the size limits in just one year must meet larger-business reporting duties the next year (for a group, consolidated accounts), although the EU directive gives a crossing effect only when it happens in two consecutive years; if the excess lasts two years, both rules give the same result.",
+  "severity": "high"
+ },
+ {
+  "key": "E53-01",
+  "bylaw": "2024/85/1474",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 6 st. 6 (2024/85/1474)",
+  "bylaw_quote": "s time da se u tom slučaju pokazatelji ukupne aktive i netoprihoda iz stavaka 4. i 5. ovoga članka uvećavaju za 20 %.",
+  "eu_celex": "32013L0034",
+  "law_provision": "Direktiva 2013/34/EU čl. 3 st. 8 (uz st. 5 i čl. 23 st. 1)",
+  "law_quote": "U takvim slučajevima granične vrijednosti kriterija za ukupnu bilancu i neto prihod povećavaju se za 20 %.",
+  "one_line": "A small group of companies that checks its size on simple added-up figures is measured in Croatia against EUR 5 million in assets and EUR 10 million in turnover instead of the EUR 6 and 12 million the EU directive requires, so groups between those limits can lose the exemption from consolidated accounts unless they prove on fully consolidated figures that they are small.",
+  "severity": "high"
+ },
+ {
+  "key": "E53-02",
+  "bylaw": "2024/85/1474",
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 47 st. 10 t. 2 (2025/151/2254 čl. 3)",
+  "bylaw_quote": "godišnje financijske izvještaje i revizorski izvještaj, ako njegovi godišnji financijski izvještaji podliježu zakonskoj reviziji u skladu s člankom 20. ovoga Zakona, osim ako drugim propisima nije određeno drukčije.",
+  "eu_celex": "32017L1132",
+  "law_provision": "Direktiva (EU) 2017/1132 čl. 31 st. 1 (uz čl. 30 st. 1 i 2, čl. 38 st. 1 i čl. 42)",
+  "law_quote": "Obvezno objavljivanje predviđeno člankom 30. stavkom 1. točkom (g) ograničava se na računovodstvene dokumente trgovačkog društva, koji su izrađeni, na kojima je obavljena revizija i koji su objavljeni u skladu s pravom države članice kojim je trgovačko društvo uređeno",
+  "one_line": "Since the 2024 Accounting Act, a branch in Croatia of an ordinary limited-liability company from another EU state must publish not only the parent company's accounts but also the branch's own annual accounts, under threat of a fine, although the EU directive limits compulsory publication to the company's accounts; branches of banks and other financial firms are not covered by this finding.",
+  "severity": "high"
+ },
+ {
+  "key": "E55-00",
+  "bylaw": "2013/80/1667",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 30 st. 3, with čl. 3, čl. 30 st. 4 and čl. 36 (2013/80/1667)",
+  "bylaw_quote": "obvezni su u slučaju iz stavka 1. ovoga članka od stranca zahtijevati prethodnu uplatu novčanog iznosa u visini očekivanih troškova tražene zdravstvene usluge.",
+  "eu_celex": "32011L0024",
+  "law_provision": "Direktiva 2011/24/EU čl. 4 st. 3",
+  "law_quote": "Načelo zabrane diskriminacije s obzirom na nacionalnost primjenjuje se na pacijente iz drugih država članica.",
+  "one_line": "Since July 2013 public hospitals must make patients who are not Croatian citizens, including those from other EU countries, pay the full expected cost in advance for non-emergency care not covered by insurance or by the Act, with no such statutory duty found for Croatian self-payers; emergency care and the equal-price rule are unaffected.",
+  "severity": "medium"
+ },
+ {
+  "key": "E57-01",
+  "bylaw": "2016/120/2607",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 403a st. 1 and 2 (2026/48/584 čl. 63), with čl. 406, 407, 409 (15 days) and čl. 425 st. 1 t. 2 (dismissal)",
+  "bylaw_quote": "obvezan upozoriti naručitelja na konkretnu nezakonitost putem EOJN RH najkasnije tijekom desetog dana od dana",
+  "eu_celex": "31989L0665",
+  "law_provision": "Direktiva 89/665/EEZ čl. 1 st. 4 (same: 92/13/EEZ čl. 1 st. 4; 2009/81/EZ čl. 55 st. 5)",
+  "law_quote": "pod uvjetom da to ne utječe na rok mirovanja u skladu s člankom 2.a stavkom 2. ili bilo kojim drugim rokovima za podnošenje zahtjeva za pravnu zaštitu u skladu s člankom 2.c.",
+  "one_line": "In procedures started since 16 May 2026 a company that wants to challenge a contract notice or procurement documents must first warn the authority by the tenth day after publication, so one that spots the problem on days 11 to 15 loses a complaint the Act otherwise allows for 15 days, while EU law (for contracts it covers) permits a warning duty only if it does not affect the time for seeking review; complaints against award decisions are not affected.",
+  "severity": "medium"
+ },
+ {
+  "key": "E57-02",
+  "bylaw": "2016/120/2607",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 411 (2016/120/2607); čl. 408 st. 5 and čl. 413 st. 2 refer to it",
+  "bylaw_quote": "Rok za žalbu u slučajevima sklapanja ugovora bez prethodno provedenog postupka javne nabave iznosi 60 dana od dana saznanja za takav ugovor, a može se izjaviti unutar roka od šest mjeseci od dana sklapanja ugovora.",
+  "eu_celex": "31989L0665",
+  "law_provision": "Direktiva 89/665/EEZ čl. 2.f st. 1 with čl. 2.d st. 1 t. (a) (same: 2009/81/EZ čl. 62 st. 1)",
+  "law_quote": "(b) i u svakom slučaju prije isteka roka od najmanje šest mjeseci računajući od dana poslije dana sklapanja ugovora.",
+  "one_line": "A company that learns by any route that a contract was signed without a public procurement procedure has only 60 days to seek its annulment, although for contracts covered by the EU remedies directives the period may be shorter than six months from signature only after a reasoned published notice or a reasoned communication from the authority; the company keeps those 60 days and a damages claim in court.",
+  "severity": "high"
+ },
+ {
+  "key": "E58-00",
+  "bylaw": "2022/18/181",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 261 st. 1 t. 1 (2022/18/181); st. 1 not touched by 2023/71/1177 čl. 49 or 2025/61/800 čl. 40",
+  "bylaw_quote": "koja je pravomoćno osuđena za neko od kaznenih djela … kaznenih djela spolnog zlostavljanja i iskorištavanja djeteta (glava XVII.) … iz Kaznenog zakona (»Narodne novine, br. 125/11., 144/12., 56/15., 61/15.",
+  "eu_celex": "32011L0093",
+  "law_provision": "Direktiva 2011/93/EU čl. 10 st. 1 (uz st. 3)",
+  "law_quote": "fizička osoba, koja je bila osuđena zbog počinjenja bilo kojeg kaznenog djela iz članaka od 3. do 7. privremeno ili trajno bude spriječena u obavljanju barem onih profesionalnih djelatnosti koje uključuju izravan i redovit doticaj s djecom.",
+  "one_line": "Croatia's social care law bars people convicted of child sexual abuse from working in social care only if the conviction was under the Croatian Criminal Code, so someone convicted of the same crime by a court in another EU country is not clearly barred, although the criminal-record check that employers must make before hiring for work with children can reveal such a conviction and let them refuse.",
+  "severity": "medium"
+ },
+ {
+  "key": "E59-00",
+  "bylaw": "2025/67/855",
+  "category": "eu_goldplating",
+  "bylaw_provision": "Dodatak I. točka 30. podtočka (b) u vezi s čl. 59. st. 2., čl. 74. st. 3. i čl. 77. st. 2. (2025/67/855)",
+  "bylaw_quote": "od 1. siječnja 2025. odobalni brodovi brutotonaže od 5000 tona i veći u pogledu emisija stakleničkih plinova ispuštenih tijekom njihovih putovanja",
+  "eu_celex": "32003L0087; 32015R0757",
+  "law_provision": "Direktiva 2003/87/EZ, Prilog I. (Pomorski promet), čl. 9. i čl. 24. st. 1.; Uredba (EU) 2015/757, čl. 2. st. 1.b",
+  "law_quote": "uz iznimku djelatnosti pomorskog prometa obuhvaćenih člankom 2. stavkom 1.a te, do 31. prosinca 2026., člankom 2. stavkom 1.b te uredbe",
+  "one_line": "Croatian law makes shipping companies under Croatian administration surrender emission allowances for offshore ships of 5,000 GT and above for 2025 and 2026, although the EU directive keeps those ships out of allowance trading until the end of 2026; from 2027 the EU itself requires it, reporting is required already, and a company can still rely on the directive.",
+  "severity": "high"
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E140-00",
+  "bylaw": "2013/83/1738",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 43 toč. 9 (2022/151/2348); also čl. 43 toč. 8 and čl. 45 st. 1 toč. 7-8 (2022/151/2348), čl. 19 (2022/151/2348)",
+  "bylaw_quote": "se kao zapovjednik ili voditelj ribarskog plovila u slučajevima obalnog ribarenja ne vrati u roku od 36 sati u matičnu luku ili neku drugu luku na teritoriju države potpisnice odnosno ako uplovi u luku koja nije država potpisnica",
+  "eu_celex": "32016R0399",
+  "eu_version": "02016R0399-20251012",
+  "law_provision": "Uredba (EU) 2016/399 čl. 5 st. 3; čl. 2 toč. 19; Prilog VI. toč. 3.2.7",
+  "law_quote": "države članice, u skladu sa svojim nacionalnim pravom, uvode sankcije za neovlašteno prelaženje vanjskih granica na mjestima izvan graničnih prijelaza ili izvan utvrđenog radnog vremena",
+  "strongest_defence": "Art. 5(3) of the Code requires Member States to penalise crossing the external border away from crossing points, and Annex VI point 3.2.7 lifts that rule for coastal fishing crews only if they are back within 36 hours without calling at a third-country port. The Croatian offence applies only 'u slučajevima obalnog ribarenja', i.e. to a skipper who used the relief from checks and then broke its conditions, so it can be read as the penalty the Code asks for. The defence stands.",
+  "reason": "The Code contains no rule forbidding a penalty for breaking the conditions of the relief; arts. 5(3) and 2(19) and Annex VI point 3.2.7 together point the other way. A skipper who plans a longer trip is not doing 'coastal fishing' as defined in art. 2(19) and can ask for an ordinary check, also outside a crossing point (čl. 6 of the Pravilnik, 2014/30/531 as amended by 2023/1/6). For research vessels the Code has no relief at all: čl. 19 is a national concession, and sea borders with other Member States are external borders except at ports for regular internal ferry lines (art. 2(1)-(2)), so a penalty for calling abroad unchecked is also covered by art. 5(3). What remains is that the literal wording could catch a boat that stays out over 36 hours without crossing any border, which is a question of interpretation, and that the Act cites point 3.2.8 instead of 3.2.7, a wrong number without consequence.",
+  "one_line": "Fining the skipper of a coastal fishing boat that used the exemption from border checks and then stayed out over 36 hours or called at a non-Schengen port can be read as the penalty EU law itself requires for unchecked border crossings.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E140-01",
+  "bylaw": "2013/83/1738",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 21 st. 1 (2022/151/2348)",
+  "bylaw_quote": "Član posade stranog plovila, državljanin treće zemlje, koji svoj status može dokazati valjanom pomorskom knjižicom ili ugovorom o radu uz uvjet da je upisan u popis posade, može izaći na kopno",
+  "eu_celex": "32016R0399",
+  "eu_version": "02016R0399-20251012",
+  "law_provision": "Uredba (EU) 2016/399 Prilog VII. toč. 3 (with čl. 20 st. 1 toč. (c), čl. 5 and 8)",
+  "law_quote": "države članice mogu pomorcima koji imaju pomorsku identifikacijsku ispravu, izdanu u skladu s Konvencijom o osobnim ispravama pomoraca br. 108 (iz 1958.) ili br. 185 (iz 2003.) Međunarodne organizacije rada (ILO)",
+  "strongest_defence": "Čl. 21 only says how crew status is proved; it does not say that crew may skip the border check, čl. 26 st. 1 still obliges everyone to show the prescribed documents, and the directly applicable Code would add the identity-document condition. This does not hold: čl. 21 st. 1 itself grants the right to go ashore on either document, st. 2 allows refusal only for public health, public security, public order or national security, and st. 6 requires the general entry conditions only from seafarers who go beyond the port town and its neighbours.",
+  "reason": "Annex VII point 3 lets Member States relax arts. 5 and 8 only for seafarers who hold a seafarer's identity document under ILO Convention 108 or 185, the FAL Convention and national law. The Croatian text uses the same territorial scope (port town and neighbouring places) and the same crew-list condition, so it is the implementation of that derogation, but it accepts an employment contract as an alternative; a contract is not an identity document under any of the instruments named. The 2013 wording shows what the rule is for: it gave a permit to a crew member 'koji nema potrebnu vizu' on the same two documents, and the 2022 amendment dropped the permit but kept the contract. No other Croatian rule supplies the missing condition: the visa decree (2021/92/1661) exempts aircrew but not ship crew, and Reg. 2018/1806 art. 6(1)(c) ties its own option for ship crew coming ashore to the same identity documents. The offence in čl. 43 toč. 13 and čl. 45 st. 1 toč. 12, which punishes a master who does not make a refused crew member LEAVE the ship, is a drafting error against čl. 21 st. 5, not an EU-law point.",
+  "one_line": "Since the 2022 amendment the Border Act lets a non-EU crew member of a foreign ship go ashore in the port town with just an employment contract and an entry on the crew list, while the Schengen Borders Code allows this relaxed shore leave only to holders of a seafarer's identity document; the border police can still refuse it on health and security grounds.",
+  "needs": [],
+  "news": false
+ }
+]

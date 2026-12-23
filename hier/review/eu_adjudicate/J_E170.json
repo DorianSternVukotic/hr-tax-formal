@@ -1,0 +1,182 @@
+[
+ {
+  "key": "E170-00",
+  "a": {
+   "id": "E170-1",
+   "bylaw": "2020/146/2825",
+   "title": "Deposits of group companies, bank board members, 5% shareholders and the bank's auditor are excluded from cover",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 3 t. 13-15 (2020/146/2825)",
+   "bylaw_quote": "14. depoziti članova uprave i članova nadzornog odbora koji su te funkcije obavljali na dan nastupa osiguranog slučaja ili u razdoblju 12 mjeseci prije nastupa osiguranog slučaja te depoziti dioničara koji zajedno s članovima uže obitelji sudjeluju s najmanje 5 % u temeljnom kapitalu",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 2 st. 1 t. 4 i čl. 5 st. 1",
+   "law_quote": "4. „prihvatljivi depoziti” znači depoziti koji nisu isključeni od zaštite na temelju članka 5.;",
+   "searched": "Read the whole of art. 5 and art. 19 of the Directive (no option or transitional rule for these groups).",
+   "explanation": "Art. 5(1)(a)-(k) lists the exclusions from repayment, and the only national options are in art. 5(2) and (3); eligible deposits are all those not excluded under art. 5. Point 13 (companies in a group with the failed bank), point 14 (management and supervisory board members of the last 12 months and shareholders with at least 5% held together with close family) and point 15 (the bank's auditor) appear nowhere in that list. These depositors receive nothing, not even up to EUR 100,000. The exclusions resemble options that the repealed Directive 94/19/EC allowed (not checked).",
+   "defence": "A Member State might argue these are insiders whose protection the Directive does not intend and that recital 31 names excluded depositors only by way of example. Art. 5 is nevertheless worded as the list of exclusions and art. 6(1) requires cover for each depositor.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E170-01",
+  "a": {
+   "id": "E170-2",
+   "bylaw": "2020/146/2825",
+   "title": "Exclusion of 'public authorities' extends to every legal person holding public powers",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 3 t. 9 u vezi s čl. 4 st. 1 t. 5 (2020/146/2825)",
+   "bylaw_quote": "5. javnopravno tijelo je javnopravno tijelo kako je definirano zakonom kojim se uređuje opći upravni postupak",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 5 st. 1 t. (j)",
+   "law_quote": "(j) depoziti tijela javne vlasti;",
+   "searched": "ZUP 2009/47/1065 čl. 1 (defines javnopravna tijela to include 'pravne osobe koje imaju javne ovlasti'); recital 31 of the Directive; bylaws 2021/75/1420 and 1422 (no narrower definition found).",
+   "explanation": "Through the reference to the General Administrative Procedure Act, čl. 1 of which includes 'pravne osobe koje imaju javne ovlasti', every legal person entrusted with a public power is excluded. This can reach bodies that are not public authorities in the ordinary sense, such as private entities or professional chambers exercising a delegated power. Those depositors lose all cover, whereas art. 5(1)(j) excludes only public authorities and recital 31 says non-financial undertakings should in principle be covered.",
+   "defence": "The Directive does not define 'public authority', and an entity exercising public powers can be regarded as one in that capacity. The provision can also be read, in conformity with the Directive, as covering only bodies that are public authorities by nature; which private entities Croatian practice actually excludes was not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E170-02",
+  "a": {
+   "id": "E170-3",
+   "bylaw": "2020/146/2825",
+   "title": "Temporary high balance for property transactions covers only the sale of the depositor's own residence",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 8 st. 2 t. 1 (2020/146/2825)",
+   "bylaw_quote": "1. od prodaje nekretnine u kojoj je deponent imao prebivalište ili boravište",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 6 st. 2 t. (a)",
+   "law_quote": "(a) depoziti od transakcija koje uključuju nekretnine koje su povezane s privatnom imovinom namijenjenom za stanovanje;",
+   "searched": "Read čl. 8 and Prilog I as replaced by 2022/119/1839, which repeats the same wording; recital 26.",
+   "explanation": "The Directive requires extra protection for deposits resulting from real estate transactions relating to private residential property, without any national-law qualifier (unlike points (b) and (c)). Croatia protects only proceeds of a sale, and only of property in which the depositor had domicile or residence. Money from selling another residential property (for example an inherited flat) or money held for a home purchase gets no temporary cover above EUR 100,000.",
+   "defence": "Recital 26 lets Member States decide the temporary maximum level, and the wording of point (a) is open enough for a State to say which residential transactions qualify.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E170-03",
+  "a": {
+   "id": "E170-4",
+   "bylaw": "2020/146/2825",
+   "title": "Accounts of heirs' and co-ownership communities are aggregated as one depositor",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 7 st. 2 (2020/146/2825)",
+   "bylaw_quote": "(2) Svi računi društava bez pravne osobnosti, nasljedničkih i suvlasničkih zajednica smatraju se za potrebe ovoga Zakona depozitom jednog vjerovnika kreditne institucije.",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 7 st. 2",
+   "law_quote": "Države članice mogu odrediti da se depoziti na računu na koji pravo imaju dvije ili više osoba, kao članovi poslovnog partnerstva, udruženja ili grupacije slične prirode bez statusa pravne osobe, mogu zbrojiti i tretirati kao sredstva jednog deponenta",
+   "searched": "Zakon o upravljanju i održavanju zgrada 2024/152/2502 čl. 7-8 (a registered zajednica suvlasnika is itself a legal person); Prilog I of the law; bylaw 2021/75/1422.",
+   "explanation": "The default rule is that each person entitled to a shared account counts separately. The option to treat them as one depositor covers members of a business partnership, association or grouping of a similar nature. An heirs' community (and an unregistered co-ownership) is not of that nature, yet all its members together get at most one EUR 100,000 limit. Registered building co-owner communities are legal persons under 2024/152/2502 and are not affected.",
+   "defence": "An heirs' or co-ownership community holds joint assets without legal personality and can be regarded as a 'grouping of similar nature'.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E170-04",
+  "a": {
+   "id": "E170-5",
+   "bylaw": "2020/146/2825",
+   "title": "Cover for the beneficial owner requires an express fiduciary contract and a share established before the event",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 7 st. 3 (2022/119/1839)",
+   "bylaw_quote": "pod uvjetom da je kreditna institucija utvrdila identitet stvarnog vlasnika ili ga je moguće utvrditi prije dana nastupa osiguranog slučaja te da je utvrđen pripadajući iznos stvarnog vlasnika prije dana nastupa osiguranog slučaja.",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 7 st. 3",
+   "law_quote": "Ako deponent nema apsolutno pravo na iznose s računa, jamstvom je obuhvaćena osoba koja ima to apsolutno pravo, pod uvjetom da je ta osoba identificirana ili ju je moguće identificirati prije datuma",
+   "searched": "Read čl. 6 st. 6, čl. 7 st. 3-4 and st. 7; bylaw 2021/75/1422 čl. 1-3 (unidentified owner or share: the funds are treated as one account of an entity without legal personality).",
+   "explanation": "The Directive's only condition is that the person absolutely entitled is identified or identifiable before the reference date; shares then follow the arrangements under which the sums are managed. Croatia additionally requires the share to have been established before that date, and applies the look-through only where it was expressly agreed that the account is held for another. If either is missing, čl. 7(4) and bylaw 1422 treat the whole pooled account as one depositor, so beneficiaries can lose cover above a single EUR 100,000.",
+   "defence": "Art. 7(3) refers to the arrangements under which the sums are managed, so a State may require the shares to be fixed by those arrangements in advance; 'expressly agreed' accounts cover the usual cases where funds are held for others.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E170-05",
+  "a": {
+   "id": "E170-6",
+   "bylaw": "2020/146/2825",
+   "title": "All matured claims of the bank are deducted, without the condition that set-off be legally possible",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 1 (2020/146/2825)",
+   "bylaw_quote": "umanjenim za sva potraživanja kreditne institucije prema njemu dospjela na dan nastupa osiguranog slučaja",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 7 st. 5",
+   "law_quote": "u mjeri u kojoj je prijeboj moguć prema zakonskim i ugovornim odredbama kojima je uređen ugovor između kreditne institucije i deponenta.",
+   "searched": "Read čl. 9; bylaw 2021/75/1420 čl. 3 st. 1 t. 4 and its amendment 2024/8/143 (deducts 'dospjele neplaćene obveze', no set-off condition); nn_search not able to show a special rule. Zakon o obveznim odnosima set-off rules not checked.",
+   "explanation": "The option to deduct the depositor's liabilities is limited to the extent that set-off is possible under the law and contract governing the relationship. Croatia deducts every claim of the bank that has fallen due, without that limit. A claim that could not be set off (contractually excluded, or barred by statute) would still reduce the repayment.",
+   "defence": "'Potraživanja dospjela' can be read together with the general rules on set-off in the Zakon o obveznim odnosima, so that only claims capable of set-off are deducted.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E170-07",
+  "a": {
+   "id": "E170-8",
+   "bylaw": "2020/146/2825",
+   "title": "Payout is withheld on the Agency's own criminal complaint, although nobody has been charged",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21 st. 5 (2020/146/2825)",
+   "bylaw_quote": "ili je Agencija podnijela prijavu za to kazneno djelo, Agencija će deponentu uskratiti pravo na obeštećenje do završetka kaznenoga postupka",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 8 st. 8",
+   "law_quote": "optužena za kažnjivu radnju koja proizlazi iz pranja novca u smislu članka 1. stavka 2. Direktive 2005/60/EZ ili je s time povezana, SOD može do donošenja sudske presude suspendirati svako plaćanje",
+   "searched": "Read čl. 19 st. 12, čl. 21 and čl. 6 st. 7; art. 8(5) of the Directive; bylaw 2021/75/1420.",
+   "explanation": "Art. 8(8) allows suspension where the depositor or a person with an interest in the account has been charged with an offence connected with money laundering. Croatia also withholds where the Agency has merely reported the offence, and makes withholding mandatory ('će') rather than optional. A depositor who has not been charged can be left without repayment for an indefinite period.",
+   "defence": "Art. 8(5)(a) allows deferral where it is uncertain whether a person is entitled or the deposit is disputed, and a pending report may create such uncertainty. 'Kaznenoga postupka' may be read as requiring proceedings actually to be opened.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E170-08",
+  "a": {
+   "id": "E170-9",
+   "bylaw": "2020/146/2825",
+   "title": "Payout is withheld for insider-dealing, creditor-preference and abuse-of-office complaints, grounds the Directive does not list",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21 st. 6 (2020/146/2825)",
+   "bylaw_quote": "a zbog čega je Agencija podnijela prijavu zbog počinjenja kaznenog djela zlouporabe povlaštene informacije, pogodovanja vjerovnika ili zlouporabe položaja i ovlasti, Agencija će deponentu uskratiti pravo na obeštećenje do završetka kaznenoga postupka",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 8 st. 5 i 8",
+   "law_quote": "(a) nije sigurno ima li određena osoba pravo na primanje isplate ili ako je depozit predmet pravnog spora;",
+   "searched": "Read čl. 19 st. 12 and čl. 21; art. 8(5) and (8) of the Directive.",
+   "explanation": "The Directive permits deferral only on the grounds in art. 8(5) and suspension only on a money-laundering charge (art. 8(8)). This provision covers deposits created in the three months before the event by splitting, or altered to obtain compensation, where the Agency has reported insider dealing, creditor preference or abuse of office. It then makes withholding mandatory until the criminal proceedings end.",
+   "defence": "These cases concern deposits whose creation is suspect, so entitlement is uncertain or disputed within art. 8(5)(a).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E170-10",
+  "a": {
+   "id": "E170-11",
+   "bylaw": "2020/146/2825",
+   "title": "The Agency, not the resolution authority, is said to determine the deposit fund's contribution to resolution",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 23 st. 1 (2020/146/2825)",
+   "bylaw_quote": "Agencija određuje iznos koji će se koristiti za financiranje sanacije kreditne institucije.",
+   "eu_celex": "32014L0049",
+   "law_provision": "Direktiva 2014/49/EU čl. 11 st. 2",
+   "law_quote": "Tijelo nadležno za sanaciju, nakon savjetovanja sa SOD-om, određuje iznos za koji SOD odgovara.",
+   "searched": "Zakon o sanaciji kreditnih institucija 2020/146/2827 čl. 139 (st. 5: amount determined by applying čl. 49 or 50, which are acts of the resolution authority and the valuation); amendments 2024/27/400, 2024/145/2371, 2026/48/582 do not change this.",
+   "explanation": "The Directive gives the decision on the amount to the resolution authority after consulting the deposit guarantee scheme. The deposit law gives it to the Agency, which manages the scheme, and does not mention the resolution authority. The Resolution Act points instead to the resolution authority's process, so the two Croatian provisions are at least inconsistent.",
+   "defence": "Čl. 23(1) applies 'in accordance with' the Resolution Act, whose čl. 139(5) as lex specialis leaves the amount to the resolution process; the Agency only formalises it.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

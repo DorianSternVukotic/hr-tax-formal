@@ -1,0 +1,344 @@
+[
+ {
+  "key": "E30-01",
+  "batch": "E30",
+  "a": {
+   "id": "E30-2",
+   "bylaw": "2020/133/2520",
+   "title": "No bar on enforcing removal against a trafficking victim during the reflection period",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 191 st. 3 (2020/133/2520) bars only the adoption of an expulsion decision",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0081",
+   "law_provision": "Direktiva 2004/81/EZ čl. 6 st. 2",
+   "law_quote": "prema državljanima trećih zemalja na koje se to odnosi postupa se u skladu s odredbama članka 7. i protiv njih nije moguće izvršenje nikakvih naloga o protjerivanju.",
+   "searched": "nn_search (laws and all): 'razdobl* razmišljanj* žrtv*', 'rok* za razmišljanje', 'žrtv* trgovan* ljudima udalj*', 'žrtv* trgovan* protjeriv*', 'žrtv* trgovan* povrat* rješenj*'; only čl. 182 and 191 of this Act are relevant. Read čl. 81, 182-187, 191, 203, 224 and grepped Pravilnik 2021/136/2244 and 2026/116/1388.",
+   "explanation": "An identified victim has 60 days (minors 90) to decide whether to join the assistance programme (čl. 81). During that time čl. 191 st. 3 only prevents a new expulsion decision (rješenje o protjerivanju). It does not stop a return decision under čl. 184, or the forced removal under čl. 203 st. 2 of a victim who is staying illegally, including enforcement of an order issued before identification. Mandatory postponement in čl. 224 st. 1 covers only non-refoulement and court suspension.",
+   "defence": "čl. 224 st. 2 allows postponement for 'other reasons' and čl. 182 requires the vulnerability of trafficking victims to be taken into account, so authorities can and in conformity with the Directive must postpone removal for the reflection period. That is a discretion, not the prohibition the Directive requires.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E30-01",
+   "bylaw": "2020/133/2520",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 191 st. 3 (2020/133/2520); see also čl. 184 st. 1, čl. 203 st. 2, čl. 224 st. 1-2",
+   "bylaw_quote": "Rješenje o protjerivanju ne može se donijeti tijekom odlučivanja o sudjelovanju u programu pomoći i zaštite iz članka 81. stavaka 1. i 2. ovoga Zakona.",
+   "eu_celex": "32004L0081",
+   "eu_version": "02004L0081-20040806",
+   "law_provision": "Direktiva 2004/81/EZ čl. 6 st. 2 (i čl. 2 toč. (d))",
+   "law_quote": "protiv njih nije moguće izvršenje nikakvih naloga o protjerivanju.",
+   "strongest_defence": "May stand, on a text I could not read. The Council of Europe Convention on Action against Trafficking is published in NN - Međunarodni ugovori 7/2007 and in force in Croatia since 1 February 2008 (confirmed in 2025/13/127, which quotes its Art. 10(2): no removal until identification is completed). Under the Constitution (2010/85/2422 čl. 141) ratified treaties are part of the internal legal order and rank above statutes. From memory, not checked, its Art. 13 also bars enforcing any expulsion order during the reflection period; if so, the rule exists in Croatian law. The second defence, reading čl. 224 st. 2 ('drugi razlozi zbog kojih državljanina treće zemlje nije moguće prisilno udaljiti') with čl. 182 in line with the Directive, is possible but weaker: it is a 'može' clause, while the same Act writes an express bar on enforcement for asylum seekers (čl. 187, čl. 194 st. 6).",
+   "reason": "The gap in the Act is real. An identified victim has 60 days to decide (90 days for the guardian of a minor, čl. 81), but čl. 191 st. 3 only stops a new expulsion decision. Nothing expressly stops a return decision (čl. 184 st. 1) or enforcement of an order issued earlier (čl. 203 st. 2), and mandatory postponement (čl. 224 st. 1) covers only non-refoulement and court suspension. My own searches of all acts and the two ordinances with their amendments found no other rule. Whether the obligation is missing from Croatian law as a whole turns on Art. 13 of the Convention, which is not in the cache.",
+   "one_line": "The Aliens Act bars a new expulsion decision while an identified trafficking victim is deciding whether to join the protection programme, but does not expressly bar carrying out an earlier removal order; a ratified treaty may fill that gap.",
+   "needs": [
+    "Konvencija Vijeća Europe o suzbijanju trgovanja ljudima, čl. 13 (NN - Međunarodni ugovori 7/2007)",
+    "62021CJ0066"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62021CJ0066"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E31-02",
+  "batch": "E31",
+  "a": {
+   "id": "E31-3",
+   "bylaw": "2020/133/2520",
+   "title": "Zakon o strancima",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 56 st. 1 toč. 4 (2020/133/2520)",
+   "bylaw_quote": "ne podmiri dospjele financijske obveze prema Republici Hrvatskoj",
+   "eu_celex": "32016R0399",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1",
+   "law_quote": "Za planirani boravak na državnom području država članica u trajanju od ne više od 90 dana u bilo kojem razdoblju od 180 dana",
+   "searched": "",
+   "explanation": "A short stay, which čl. 55(1) defines by čl. 6 of the Schengen Borders Code, is cancelled mandatorily for any unpaid due financial obligation to Croatia, and čl. 56(2) adds an entry ban of one to three months. Čl. 6(1) makes no solvency-to-the-state condition of a short stay. The provision covers only short-stay third-country nationals.",
+   "defence": "The Borders Code governs entry conditions, while cancellation of an ongoing stay is left partly to national law and the Schengen Implementing Convention, neither of which is in this package (not checked).",
+   "needs": [
+    "42000A0922(02)",
+    "32008L0115"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E31-02",
+   "bylaw": "2020/133/2520",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 56 st. 1 toč. 4 i st. 2 (2020/133/2520)",
+   "bylaw_quote": "ne podmiri dospjele financijske obveze prema Republici Hrvatskoj",
+   "eu_celex": "32016R0399",
+   "eu_version": "02016R0399-20251012",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1",
+   "law_quote": "Za planirani boravak na državnom području država članica u trajanju od ne više od 90 dana u bilo kojem razdoblju od 180 dana",
+   "strongest_defence": "The Borders Code governs crossing the external border (Art. 1) and sets entry conditions; nothing in the text read regulates when a state may end a short stay that has already begun. Directive 2008/115 Art. 3(2), which was read, defines illegal stay as failing the Code's entry conditions 'or other conditions for entry, stay or residence in that Member State', so it presupposes that national conditions of stay may exist. On the texts available this defence is serious and cannot be ruled out.",
+   "reason": "The Croatian rule is in force and mandatory: the short stay is cancelled for any unpaid due obligation and a one to three month entry ban for Croatia follows. Whether EU law forbids this depends on the right of short-stay visitors to move freely for 90 days under Arts. 19 to 23 of the Convention implementing the Schengen Agreement, and on the Court's judgment C-380/18. Neither text is in the cache, so what they say was not checked. The Code alone, which the finding cites, does not prove a conflict.",
+   "one_line": "Croatia must cancel a visitor's short stay and ban re-entry for one to three months over an unpaid debt to the state; whether EU law allows this cannot be decided without the Schengen Convention and a Court judgment that we have not read.",
+   "needs": [
+    "42000A0922(02)",
+    "62018CJ0380"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62018CJ0380"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E31-04",
+  "batch": "E31",
+  "a": {
+   "id": "E31-5",
+   "bylaw": "2021/136/2244",
+   "title": "Pravilnik o postupanju prema državljanima trećih zemalja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 1 toč. 2 (2021/136/2244)",
+   "bylaw_quote": "je prekršio propis, ili iz njegove izjave ili ponašanja proizlazi, ili postoje saznanja da bi mogao prekršiti propis",
+   "eu_celex": "32016R0399",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1 toč. (e)",
+   "law_quote": "da ne predstavljaju prijetnju za javni poredak, unutarnju sigurnost, javno zdravlje ili međunarodne odnose bilo koje od država članica",
+   "searched": "",
+   "explanation": "Breach, or mere possibility of breach, of any regulation whatever is deemed a danger to public order. A public-policy refusal under the Code requires a threat, which a minor or hypothetical infringement is not. Residence permit holders are excepted (čl. 10(2)).",
+   "defence": "Member States have a wide margin in assessing public-policy threats at entry, and the refusing officer can apply the clause narrowly in line with the Code.",
+   "needs": [
+    "62012CJ0084",
+    "62019CJ0193"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E31-04",
+   "bylaw": "2021/136/2244",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 1 toč. 2 (2021/136/2244)",
+   "bylaw_quote": "je prekršio propis, ili iz njegove izjave ili ponašanja proizlazi, ili postoje saznanja da bi mogao prekršiti propis",
+   "eu_celex": "32016R0399",
+   "eu_version": "02016R0399-20251012",
+   "law_provision": "Uredba (EU) 2016/399 čl. 6 st. 1 toč. (e), čl. 4, Prilog V. dio B razlog (I)",
+   "law_quote": "da ne predstavljaju prijetnju za javni poredak, unutarnju sigurnost, javno zdravlje ili međunarodne odnose bilo koje od država članica",
+   "strongest_defence": "The Code does not define a threat to public policy, and the standard refusal form (Annex V, Part B, reason I) tells each state to cite its national law on such cases, so a national list is expected. For visas the Court recognises a wide margin of assessment (C-84/12, point 60, read). Decisions must be individual (Art. 4 of the Code), and an officer can apply the clause to serious breaches only. How serious a breach must be is not stated in the text of the Code.",
+   "reason": "The wording is very broad: breach of any regulation, or information that the person might breach one, counts as a danger to public order, without any threshold. That is probably too wide, but the threshold comes from case law, not from the Code's text. The judgment that appears to decide it (C-380/18, content not checked) is not in the cache, and C-193/19, which is, does not deal with this. Residence permit holders are exempt (Art. 10(2)). A finding that rests on an unread judgment cannot be confirmed.",
+   "one_line": "Croatian border rules treat any breach of any regulation, even a possible future one, as a danger to public order that bars entry; whether EU law requires something more serious depends on a Court judgment that we have not read.",
+   "needs": [
+    "62018CJ0380"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62018CJ0380"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E33-00",
+  "batch": "E33",
+  "a": {
+   "id": "E33-1",
+   "bylaw": "2014/93/1872",
+   "title": "No severance for a dismissed worker who is 65 and has 15 years of pension service",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 126 st. 2 (2022/151/2343)",
+   "bylaw_quote": "Iznimno od stavka 1. ovoga članka, otpremninu ne ostvaruje radnik kojem se ugovor o radu otkazuje zbog razloga uvjetovanih ponašanjem te radnik koji u trenutku otkazivanja ugovora o radu ima najmanje navršenih 65 godina života i 15 godina mirovinskog staža.",
+   "eu_celex": "32000L0078",
+   "law_provision": "Direktiva 2000/78/EZ čl. 2 st. 2 toč. (a), čl. 3 st. 1 toč. (c), čl. 6 st. 1",
+   "law_quote": "države članice mogu predvidjeti da različito postupanje na temelju dobi ne predstavlja diskriminaciju ako su u kontekstu nacionalnog prava te razlike objektivno i razumno opravdane legitimnim ciljem",
+   "searched": "nn_search 'otpremnin* 65 godina života mirovinskog staža' --laws-only; grep of the whole Zakon o radu for age thresholds (čl. 112, 122, 126, 151). No other provision restores severance to this group.",
+   "explanation": "A worker who has kept working after reaching 65 years of age and 15 years of pension service (čl. 112 st. 1 toč. 6 allows this by agreement) and is then dismissed for reasons other than conduct gets no statutory severance, although a younger colleague with the same service and reason does. The exclusion is automatic and does not depend on whether the person draws a pension or how small it is. Under Art. 6(1) such a difference must be objectively justified, appropriate and necessary. The CJEU case law on excluding pension-eligible workers from severance (e.g. C-499/08) is listed for the directive but its text is not cached (not checked).",
+   "defence": "Severance under čl. 126 st. 1 secures income after dismissal, which a person entitled to an old-age pension already has; the contract would otherwise have ended by law at 65, so the extension is a voluntary arrangement, and Art. 6(1) gives Member States broad discretion in social policy.",
+   "needs": [
+    "62008CJ0499"
+   ],
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E33-00",
+   "bylaw": "2014/93/1872",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "high",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 126 st. 2 (2022/151/2343 čl. 45, in force since 1 January 2023)",
+   "bylaw_quote": "Iznimno od stavka 1. ovoga članka, otpremninu ne ostvaruje radnik kojem se ugovor o radu otkazuje zbog razloga uvjetovanih ponašanjem te radnik koji u trenutku otkazivanja ugovora o radu ima najmanje navršenih 65 godina života i 15 godina mirovinskog staža.",
+   "eu_celex": "32000L0078",
+   "eu_version": "02000L0078-20001202",
+   "law_provision": "Direktiva 2000/78/EZ čl. 2 st. 2 toč. (a), čl. 3 st. 1 toč. (c), čl. 6 st. 1",
+   "law_quote": "države članice mogu predvidjeti da različito postupanje na temelju dobi ne predstavlja diskriminaciju ako su u kontekstu nacionalnog prava te razlike objektivno i razumno opravdane legitimnim ciljem",
+   "strongest_defence": "Art. 6(1) lets the State justify the difference. The Act itself defines severance as a means of securing income and softening the effects of dismissal (čl. 126 st. 1), and '65 years and 15 years of pension service' is word for word the condition for the State old-age pension (čl. 38 Zakona o mirovinskom osiguranju, NN 96/2025). The exclusion therefore reaches only people who can draw that pension, and without the agreement in čl. 112 st. 1 toč. 6 their contract would have ended by law with no severance at all. This defence is strong, but whether it is enough is a proportionality question that the directive's text does not settle.",
+   "reason": "The difference in treatment is real, concerns dismissal conditions (Art. 3(1)(c)) and rests on age combined with pension service, so it needs justification under Art. 6(1). No other Croatian rule restores statutory severance; Zakon o suzbijanju diskriminacije čl. 9 st. 2 toč. 8 only repeats the Art. 6(1) test. The outcome depends on Court of Justice judgments on excluding pension-eligible workers from severance. The reviewer named only C-499/08; C-515/13 is also listed in the cached metadata for this directive and appears to concern the same question. Neither text is cached, so neither was checked. The Government's reasons for the 2022 amendment are not in the cache either.",
+   "one_line": "Since 1 January 2023 a dismissed worker who is at least 65 and has 15 years of pension service gets no statutory severance pay; whether EU age-discrimination law allows this depends on court judgments we have not read. The worker can still draw the State pension, and a contract or collective agreement may grant severance.",
+   "needs": [
+    "62013CJ0515",
+    "62008CJ0499"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62013CJ0515",
+   "62008CJ0499"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E33-01",
+  "batch": "E33",
+  "a": {
+   "id": "E33-2",
+   "bylaw": "2014/93/1872",
+   "title": "No notice period at all for a dismissed worker who is 65 and has 15 years of pension service",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 122 st. 8 (2022/151/2343)",
+   "bylaw_quote": "Iznimno od stavka 1. ovoga članka, radnik koji u trenutku otkazivanja ugovora o radu ima navršenih 65 godina života i 15 godina mirovinskog staža ne ostvaruje pravo na otkazni rok.",
+   "eu_celex": "32000L0078",
+   "law_provision": "Direktiva 2000/78/EZ čl. 3 st. 1 toč. (c), čl. 6 st. 1",
+   "law_quote": "zapošljavanje i uvjete rada, uključujući otkaze i plaće;",
+   "searched": "grep of the whole Zakon o radu for '65 godina', 'otkazni rok', 'dobi' (čl. 112, 121, 122, 126, 151). No other provision gives this group a notice period.",
+   "explanation": "A worker who continues in employment past 65 (with 15 years of pension service) loses the whole statutory notice period on ordinary dismissal, whatever the length of service, while all other workers keep it. Notice protects against sudden loss of work and is harder to justify by pension entitlement than severance is. The difference is directly based on age (combined with pension service) and in dismissal conditions, so it needs justification under Art. 6(1).",
+   "defence": "Such employment exists only by agreement after the statutory end of the contract at 65, the person has pension income, and removing notice makes employers more willing to keep older workers on, which is a legitimate employment-policy aim under Art. 6(1); collective agreements or the contract may still grant notice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E33-01",
+   "bylaw": "2014/93/1872",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "high",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 122 st. 8 (2022/151/2343 čl. 44, in force since 1 January 2023)",
+   "bylaw_quote": "Iznimno od stavka 1. ovoga članka, radnik koji u trenutku otkazivanja ugovora o radu ima navršenih 65 godina života i 15 godina mirovinskog staža ne ostvaruje pravo na otkazni rok.",
+   "eu_celex": "32000L0078",
+   "eu_version": "02000L0078-20001202",
+   "law_provision": "Direktiva 2000/78/EZ čl. 2 st. 2 toč. (a), čl. 3 st. 1 toč. (c), čl. 6 st. 1",
+   "law_quote": "države članice mogu predvidjeti da različito postupanje na temelju dobi ne predstavlja diskriminaciju ako su u kontekstu nacionalnog prava te razlike objektivno i razumno opravdane legitimnim ciljem",
+   "strongest_defence": "The State may justify the rule under Art. 6(1): the contract would have ended by law at 65 with 15 years of service, with no notice, unless both sides agreed to continue (čl. 112 st. 1 toč. 6); these workers qualify for the State pension; and easier termination may encourage employers to keep them on. This is weaker than for severance, because notice protects against sudden loss of work (čl. 122 st. 5 gives paid time to look for a new job), and nothing in the Act states the aim. It still cannot be excluded on the text alone.",
+   "reason": "The rule removes the whole statutory notice period on ordinary dismissal, whatever the length of service, from a group defined by age and pension service, so it falls under Art. 3(1)(c) and must pass the Art. 6(1) test. No other Croatian provision gives this group statutory notice; čl. 9 only allows better terms to be agreed. Whether the measure is appropriate and necessary depends on its aim (the reasons for the 2022 bill are not cached) and on Court of Justice case law on work beyond pension age, which is listed in the cached metadata but not available as text. The directive's text alone does not prove a conflict.",
+   "one_line": "Since 1 January 2023 a worker who is 65 or older and has 15 years of pension service has no statutory notice period when dismissed; EU law allows this only if it is a justified and proportionate age difference, which the texts we have do not settle. A contract or collective agreement may still grant notice.",
+   "needs": [
+    "62017CJ0046",
+    "62005CJ0411",
+    "62013CJ0515"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62017CJ0046",
+   "62005CJ0411",
+   "62013CJ0515"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E40-02",
+  "batch": "E40",
+  "a": {
+   "id": "E40-3",
+   "bylaw": "2018/106/2058",
+   "title": "Zakon o trošarinama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 26 st. 2 t. 1 (2018/106/2058)",
+   "bylaw_quote": "i ima sjedište odnosno prebivalište u Republici Hrvatskoj",
+   "eu_celex": "31992L0083",
+   "law_provision": "Direktiva 92/83/EEZ čl. 27 st. 1; Direktiva 2003/96/EZ čl. 14 st. 1 (i sloboda poslovnog nastana iz UFEU, not checked)",
+   "law_quote": "Države članice oslobađaju proizvode koji su obuhvaćeni ovom Direktivom od plaćanja usklađenih trošarina pod uvjetima koje predvide s ciljem osiguranja pravilne i dosljedne primjene takvih oslobađanja",
+   "searched": "Zakon čl. 9, 17, 22, 26, 27, 39; Pravilnik grep for 'oslobođenog korisnika' with foreign persons.",
+   "explanation": "The mandatory end-use exemptions (industrial alcohol, fuel under čl. 105) are reached through authorisation as an exempt user (čl. 68 st. 2), which requires a seat or residence in Croatia. A company of another Member State operating in Croatia through a branch cannot qualify, although čl. 17 and čl. 22 accept a branch for warehouse keepers and registered consignees. The condition is not needed to ensure correct application of the exemption.",
+   "defence": "Member States set the conditions of the exemption, and 'sjedište' might be read to include a branch; some users (airlines, shipping) can obtain a refund under separate rulebooks instead.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E40-02",
+   "bylaw": "2018/106/2058",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 26 st. 2 t. 1 (2018/106/2058; 2021/144/2463 čl. 18 changed only the cross-reference)",
+   "bylaw_quote": "i ima sjedište odnosno prebivalište u Republici Hrvatskoj",
+   "eu_celex": "31992L0083, 32003L0096",
+   "eu_version": "31992L0083 (as published), 02003L0096-20230110",
+   "law_provision": "Direktiva 92/83/EEZ čl. 27 st. 1; Direktiva 2003/96/EZ čl. 14 st. 1; freedom of establishment in the TFEU (text not in the cache, not checked)",
+   "law_quote": "Države članice oslobađaju proizvode koji su obuhvaćeni ovom Direktivom od plaćanja usklađenih trošarina pod uvjetima koje predvide s ciljem osiguranja pravilne i dosljedne primjene takvih oslobađanja",
+   "strongest_defence": "Both directives let Member States set the conditions of the exemption, and 'sjedište' may be read to include the seat of a branch: čl. 31 st. 1 sends every excise operator to the customs office of its 'sjedište odnosno prebivalište', although čl. 17, 22 and 24 accept operators that have only a branch, and the Companies Act puts foreign companies on an equal footing with domestic ones, under conditions set by law (čl. 612 st. 1, 2011/152/3144). The defence is serious but not conclusive, because čl. 17, 22, 24 and 25 name the branch next to the seat and čl. 26 does not.",
+   "reason": "Read literally, čl. 26 keeps a company from another Member State that works in Croatia through a branch from becoming an exempt user, and the refund in čl. 39 st. 1 t. 3 is also open only to exempt users. The directives do not themselves forbid a seat condition; the finding rests on the Treaty freedom of establishment, whose text is not in the cache. It also depends on whether the customs offices accept the seat of a branch under čl. 26, which no cached text shows. For those two reasons it can be neither confirmed nor rejected.",
+   "one_line": "The Excise Act lets only users with a seat or residence in Croatia buy alcohol or fuel tax-free for exempt uses and does not mention branches of companies from other EU countries; whether branches are refused in practice is not known.",
+   "needs": [
+    "12016E049",
+    "12016E054"
+   ],
+   "news": false
+  },
+  "cached": [
+   "12016E049",
+   "12016E054"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E40-03",
+  "batch": "E40",
+  "a": {
+   "id": "E40-4",
+   "bylaw": "2018/106/2058",
+   "title": "Zakon o trošarinama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 68 st. 1 t. 10 (2018/106/2058)",
+   "bylaw_quote": "za konzerviranje preparata i pulpiranje voća",
+   "eu_celex": "31992L0083",
+   "law_provision": "Direktiva 92/83/EEZ čl. 27 st. 1 t. (f) i st. 2",
+   "law_quote": "pod uvjetom da je u svakom slučaju sadržaj alkohola najviše 8,5 litara čistoga alkohola na 100 kg proizvoda za čokoladu, te 5 litara čistoga alkohola na 100 kg proizvoda za druge proizvode",
+   "searched": "",
+   "explanation": "Excise on alcohol is harmonised and Art. 27 lists the exemptions a Member State must or may grant. Croatia exempts alcohol used to preserve preparations and to pulp fruit as a separate head with no alcohol-content limit. No head of Art. 27 as published covers it, and for food it would bypass the 8.5 and 5 litre ceilings of point (f), which čl. 68 st. 1 t. 7 reproduces.",
+   "defence": "It can be read as a form of use in a production process whose final product contains no alcohol (Art. 27(2)(d)), or within point (f) if read with t. 7. Directive (EU) 2020/1151 amended Art. 27 and its text is not in the cache (not checked).",
+   "needs": [
+    "32020L1151"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E40-03",
+   "bylaw": "2018/106/2058",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 68 st. 1 t. 10 (2018/106/2058)",
+   "bylaw_quote": "za konzerviranje preparata i pulpiranje voća",
+   "eu_celex": "31992L0083",
+   "eu_version": "31992L0083 (as published; the amendments of Directive (EU) 2020/1151 are not in the cache)",
+   "law_provision": "Direktiva 92/83/EEZ čl. 27 st. 1 t. (f) i st. 2",
+   "law_quote": "pod uvjetom da je u svakom slučaju sadržaj alkohola najviše 8,5 litara čistoga alkohola na 100 kg proizvoda za čokoladu, te 5 litara čistoga alkohola na 100 kg proizvoda za druge proizvode",
+   "strongest_defence": "Point 10 can be placed under heads that Art. 27 allows: preserving specimens under scientific or medical use (st. 2 t. (a) to (c)), fruit pulp under semi-finished food products (st. 1 t. (f)) or under processes whose final product contains no alcohol (st. 2 t. (d)). Customs also approves each exempt user, purpose and quantity in advance (čl. 26 and 27). The defence is not conclusive: point 7 repeats the 8,5 and 5 litre limits and point 9 the 'no alcohol' condition, while point 10 stands beside them with neither.",
+   "reason": "The wording is older than Croatia's EU membership (it is already in the 1994 alcohol tax act, 1994/51/903 čl. 10) and was carried over without the limits of Art. 27. The EU text read is the 1992 version; the Act itself says it transposes the Directive as amended by Directive (EU) 2020/1151 (2021/144/2463 čl. 1), and that text is not in the cache, so Art. 27 as it stands today could not be read. Whether the list in Art. 27 is closed is a further question on which no judgment is in the cache. Under the brief a finding that depends on an unread provision cannot be confirmed.",
+   "one_line": "Croatia exempts alcohol used to preserve specimens and to pulp fruit without stating the alcohol limits the EU Directive sets for food; whether the current Directive allows this could not be checked.",
+   "needs": [
+    "32020L1151"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32020L1151"
+  ],
+  "missing": []
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "key": "E95-01",
+  "batch": "E95",
+  "a": {
+   "id": "E95-2",
+   "bylaw": "2011/84/1792",
+   "title": "Prosecution deemed abandoned by lapse of time without notice or review (čl. 81 st. 3)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 81 st. 3 (2011/84/1792)",
+   "bylaw_quote": "Ako državni odvjetnik u rokovima iz stavka 1. i 2. ovog članka ne stavi prijedlog za izricanje maloljetničke sankcije smatrat će se da je odustao od vođenja kaznenog postupka.",
+   "eu_celex": "32012L0029",
+   "law_provision": "Direktiva 2012/29/EU čl. 11 st. 1 i 3",
+   "law_quote": "Države članice osiguravaju da žrtve, u skladu sa svojim položajem u odgovarajućim kaznenopravnim sustavima, imaju pravo na preispitivanje odluke o nepoduzimanju kaznenog progona.",
+   "searched": "ZSM čl. 51, 70, 80, 81; ZKP čl. 43, 55, 206.a, 206.b.",
+   "explanation": "For offences without a preparatory proceeding, silence for six months (extendable by three) ends the prosecution by operation of law. No decision is issued, the victim is not notified and cannot ask anyone to review the outcome, while čl. 51 bars a subsidiary prosecution. Art 11 (and the Art 6 right to information on a decision not to proceed, not quoted here) presupposes that the victim learns of the abandonment and can have it reviewed.",
+   "defence": "A statutory deadline protects the child's right to speedy proceedings (Directive 2016/800 Art 13) and is not a 'decision' of the prosecutor. Before it expires the victim can complain of delay to the higher state attorney under ZKP 206.b and ask for information under 206.a.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E95-01",
+   "bylaw": "2011/84/1792",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 81 st. 3 (2011/84/1792)",
+   "bylaw_quote": "Ako državni odvjetnik u rokovima iz stavka 1. i 2. ovog članka ne stavi prijedlog za izricanje maloljetničke sankcije smatrat će se da je odustao od vođenja kaznenog postupka.",
+   "eu_celex": "32012L0029",
+   "eu_version": "02012L0029-20260720",
+   "law_provision": "Direktiva 2012/29/EU čl. 11 st. 1 i 3",
+   "law_quote": "Države članice osiguravaju da žrtve, u skladu sa svojim položajem u odgovarajućim kaznenopravnim sustavima, imaju pravo na preispitivanje odluke o nepoduzimanju kaznenog progona.",
+   "strongest_defence": "Art 11 gives a review of a 'decision' not to prosecute, and here no one decides: a statutory time limit protecting the juvenile runs out. Before it does, the victim can ask what has been done and complain to the higher state attorney under ZKP 206.a. Whether the defence stands depends on whether Art 11 also covers an abandonment that the law presumes, which its text does not say. The other route named in the finding, ZKP 206.b, helps little, because it opens only after six months, when the period in čl. 81(1) has normally ended as well.",
+   "reason": "Čl. 81(1) obliges the state attorney to decide within six months (nine with an extension), and čl. 81(3) treats silence as abandonment, with no notice to the victim and no review. In effect this equals a decision not to prosecute, and a reading that lets silence avoid Art 11 would weaken the right. The Directive speaks only of a decision, however, and the texts I could read do not settle whether a presumed one is included. The packet lists three EU court cases on this Directive that are not in the cache; I do not know whether any of them deals with Art 11.",
+   "one_line": "If the prosecutor does nothing for six months (nine with an extension) in a less serious juvenile case, the case lapses without notice to the victim; whether EU law requires a review of such a lapse is open.",
+   "needs": [
+    "62018CJ0038",
+    "62019CJ0603",
+    "62024CJ0239"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62018CJ0038",
+   "62019CJ0603",
+   "62024CJ0239"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E97-02",
+  "batch": "E97",
+  "a": {
+   "id": "E97-3",
+   "bylaw": "2013/80/1689",
+   "title": "Storage abroad, including in EU banks, requires a Croatian certificate after a full re-authorisation procedure",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 51 st. 2 (2013/80/1689)",
+   "bylaw_quote": "Banka tkiva može sklopiti ugovor iz stavka 1. ovoga članka samo s onom inozemnom bankom tkiva koja ima odobrenje nacionalnog i/ili regionalnog nadležnog tijela za tkiva i stanice te kojoj je nadležno tijelo za tkiva i stanice Republike Hrvatske dalo potvrdu sukladnosti.",
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 4 st. 2 (i uvodna izjava 4.)",
+   "law_quote": "Ova Direktiva ne sprečava države članice da zadrže ili uvedu strože zaštitne mjere, pod uvjetom da su usklađene s odredbama Ugovora.",
+   "searched": "Checked the amending bylaw 2023/138/1883: čl. 51 unchanged. nn_search: 'inozemn* bank* tkiv* potvrd* sukladnosti'.",
+   "explanation": "For export for personal storage (e.g. cord blood), a Croatian bank may contract only with a foreign bank that, besides its own national authorisation, holds a Croatian certificate issued after a procedure matching Croatian authorisation (st. 3). This applies to banks already authorised in another Member State under the same Directive, giving no weight to that authorisation. It restricts cross-border services and the exchange the Directive is meant to facilitate (recital 4); the Treaty articles and CJEU case law were not checked.",
+   "defence": "Art. 4(2) allows stricter protective measures and Art. 168(4)(a) TFEU minimum harmonisation (not checked); Croatia may want to verify quality before citizens' cells leave the country.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E97-02",
+   "bylaw": "2013/80/1689",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "high",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 51 st. 2 (2013/80/1689)",
+   "bylaw_quote": "Banka tkiva može sklopiti ugovor iz stavka 1. ovoga članka samo s onom inozemnom bankom tkiva koja ima odobrenje nacionalnog i/ili regionalnog nadležnog tijela za tkiva i stanice te kojoj je nadležno tijelo za tkiva i stanice Republike Hrvatske dalo potvrdu sukladnosti.",
+   "eu_celex": "32004L0023",
+   "eu_version": "02004L0023-20090807",
+   "law_provision": "Direktiva 2004/23/EZ čl. 4 st. 2 (i uvodna izjava 4.)",
+   "law_quote": "Ova Direktiva ne sprečava države članice da zadrže ili uvedu strože zaštitne mjere, pod uvjetom da su usklađene s odredbama Ugovora.",
+   "strongest_defence": "Art. 4(2) of the Directive expressly allows stricter protective measures, Art. 6(2) has the authority examine a bank's agreements with third parties, and Art. 24(2) requires those parties to be able to meet the standards; nothing in the Directive orders recognition of another Member State's authorisation. So the text read is not breached by itself. The defence is not complete, because Art. 4(2) requires compatibility with the Treaty, and a second full authorisation procedure (st. 3) for a bank already authorised under the same Directive may be disproportionate.",
+   "reason": "The finding rests entirely on the Treaty (free movement of goods or services, public health exception, proportionality) and on case law, none of which is in the cache, so it cannot be confirmed. The scope is also open: čl. 51 speaks of 'izvoz', while čl. 40 st. 4 of the Act calls sending tissue to EU Member States 'raspodjela', so čl. 51 may be meant only for third countries; on the other hand 'inozemna banka' and 'nacionalnog i/ili regionalnog nadležnog tijela' fit EU banks. Whether the Ministry demands the certificate from banks authorised in another Member State, and whether it takes account of their home authorisation, is a fact not in the texts. Severity 'high' applies only if the finding is made out. The Treaty and the case listed under needs are named from memory and were not checked.",
+   "one_line": "Open question: a Croatian tissue bank may send cells abroad for a person's private storage only to a foreign bank that also holds a Croatian certificate issued after a full approval procedure; whether this unlawfully burdens banks already authorised in another EU country depends on the EU Treaty and on how the Ministry applies the rule.",
+   "needs": [
+    "12016E/TXT",
+    "62009CJ0421"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62009CJ0421"
+  ],
+  "missing": [
+   "12016E/TXT"
+  ]
+ }
+]

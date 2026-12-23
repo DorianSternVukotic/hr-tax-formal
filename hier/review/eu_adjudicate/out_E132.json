@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E132-00",
+  "bylaw": "2018/30/605",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "Zakon o obveznim odnosima čl. 231 st. 1 (2005/35/707), koji se primjenjuje preko čl. 4 st. 2 i čl. 14 st. 1 Zakona o zaštiti neobjavljenih informacija (2018/30/605), uz Kazneni zakon čl. 262 i čl. 81 st. 1 (2011/125/2498)",
+  "bylaw_quote": "Kad je šteta prouzročena kaznenim djelom, a za kazneni progon je predviđen dulji rok zastare, zahtjev za naknadu štete prema odgovornoj osobi zastarijeva kad istekne vrijeme određeno za zastaru kaznenog progona.",
+  "eu_celex": "32016L0943",
+  "eu_version": "32016L0943",
+  "law_provision": "Direktiva (EU) 2016/943 čl. 8 st. 2, uz čl. 1 st. 1 drugi podstavak",
+  "law_quote": "Rok zastare iznosi najviše šest godina.",
+  "strongest_defence": "Čl. 4 st. 2 of the Act applies the Obligations Act only 'na odgovarajući način', so a court could leave out ZOO čl. 231 and use only čl. 230 (three years from knowledge, five years from the damage), which complies with the Directive. This is a serious argument and the reason why the confidence is not 'sigurno', but it does not remove the conflict. ZOO čl. 231 fits a trade-secret offence without any adaptation, čl. 14 st. 1 of the Act sends damages claims to the general rules on damages without that qualification, and nothing in the Act tells the parties that čl. 231 is excluded or that six years is the limit. More extensive protection of the holder is no defence either, because Article 1(1) allows it only if Article 8 is respected.",
+  "reason": "The Act has no limitation rule of its own; the whole text was read. Under ZOO čl. 231 st. 1 a claim for damage caused by a criminal offence lapses only with the longer prosecution period. Unauthorised disclosure of a business secret, or acquiring it in order to pass it to an unauthorised person, carries up to three years in prison, and up to five years in the aggravated form (KZ čl. 262), so the prosecution period is 10 or 15 years (KZ čl. 81 st. 1). None of the later amendments of ZOO (to 2026/69/833) or KZ (to 2025/136/2018) found in the index changes these rules in substance. The Directive caps the period for such claims at six years, and Article 1(1) makes that cap binding even where a state gives stronger protection. No Croatian court decision on ZOO čl. 231 in trade-secret cases was available, and the README lists no EU Court case on this Directive.",
+  "one_line": "When leaking a trade secret, or obtaining it in order to pass it on, is also a criminal offence, Croatian law on its wording lets the owner claim damages for 10 or 15 years, while the EU trade secrets directive caps the period at six years; the ordinary Croatian periods of three and five years comply, and a court could still try to read the law in line with the directive.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E132-01",
+  "bylaw": "2018/30/605",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 4 st. 2 i 3, čl. 19 st. 1 toč. 6 (2018/30/605); Ovršni zakon čl. 21 st. 2, čl. 349 i 354 (2012/112/2421); Zakon o obveznim odnosima čl. 1045 (2005/35/707)",
+  "bylaw_quote": "Na materijalnopravne pretpostavke i posljedice provedbe ovršnoga postupka i postupka osiguranja na odgovarajući se način primjenjuju odredbe zakona kojima se uređuju stvarna prava, odnosno obvezni odnosi.",
+  "eu_celex": "32016L0943",
+  "eu_version": "32016L0943",
+  "law_provision": "Direktiva (EU) 2016/943 čl. 11 st. 4 i 5",
+  "law_quote": "naknade za bilo koju štetu koju je pretrpjela protustranka i, prema potrebi, bilo koja druga osoba na koju su mjere utjecale.",
+  "strongest_defence": "The general law fills the gap. Ovršni zakon čl. 21 st. 2 applies the law of obligations to the substantive consequences of security proceedings, and ZOO čl. 1045 st. 1 and 2 obliges anyone who causes damage to another to compensate it, with fault presumed. A third party harmed by an unfounded measure can therefore sue the applicant, and Article 11(5) expressly allows the claim to be left to separate proceedings. This defence stands for compensation. For security in advance, the Directive covers other persons only 'prema potrebi', čl. 4 st. 3 of the Act applies Ovršni zakon čl. 349 only 'na odgovarajući način', and čl. 19 st. 1 toč. 6 makes the court weigh the legitimate interests of third persons, so the court's discretionary power can be read to cover them.",
+  "reason": "The finding says that Croatian law gives third parties neither compensation nor security. The first half is wrong, because general tort liability is available and the reviewer's doubt about unlawfulness has no basis in the wording of ZOO čl. 1045. The second half is a real difference in wording: Ovršni zakon čl. 349 mentions only damage to the opponent of security. The Directive, however, qualifies that duty by 'where appropriate', and the Croatian provision is a discretionary power applied with the necessary adaptations, so a compliant reading needs no departure from the text. Whether courts require more than presumed negligence from an applicant sued by a third party was not checked, as no case-law was available. At most this is an open question about security, not a missing right.",
+  "one_line": "Croatian law does not expressly mention security for third parties harmed by provisional measures in trade secret cases, but they can sue the applicant under the general rules on damages, and the court can take their interests into account when ordering the measure.",
+  "needs": [],
+  "news": false
+ }
+]

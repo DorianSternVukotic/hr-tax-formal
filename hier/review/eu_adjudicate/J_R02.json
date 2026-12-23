@@ -1,0 +1,292 @@
+[
+ {
+  "key": "E100-01",
+  "batch": "E100",
+  "a": {
+   "id": "E100-2",
+   "bylaw": "2018/118/2333",
+   "title": "EEA providers must notify the ministry before temporary cross-border employment services, under threat of fine",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 4 st. 3 (2018/118/2333); čl. 95 st. 1 t. 1 (2024/152/2516)",
+   "bylaw_quote": "može u Republici Hrvatskoj privremeno ili povremeno obavljati one poslove koje je prema propisima države u kojoj ima sjedište ovlaštena obavljati, nakon što o tome obavijesti ministarstvo nadležno za rad u pisanom ili elektroničkom obliku.",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 1",
+   "law_quote": "nužnosti: zahtjevi moraju biti opravdani razlozima javnog reda, javne sigurnosti, javnog zdravlja ili zaštite okoliša;",
+   "searched": "Zakon o uslugama 2011/80/1702 čl. 14-17 (same four grounds; čl. 3 st. 3 gives the sector law priority); art. 17 of the Directive checked, no derogation for employment services.",
+   "explanation": "A provider established in another EEA state may serve temporarily in Croatia only after notifying the ministry, and omitting the notice costs a legal person EUR 5,300 to 13,270. A prior-declaration duty is a requirement on the exercise of a cross-border service, so under art. 16(1) and (3) it must be justified by public policy, public security, public health or the environment. Protection of jobseekers or workers, the apparent aim, is not one of those grounds. The duty applies only to temporary or occasional providers from another EEA state.",
+   "defence": "A simple notification is not an authorisation or registration banned by art. 16(2)(b), it enables supervision, and it can be defended as a public-policy measure protecting jobseekers against abusive recruitment.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E100-01",
+   "bylaw": "2018/118/2333",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 4 st. 3 (2018/118/2333); čl. 95 st. 1 t. 1 (2024/152/2516)",
+   "bylaw_quote": "može u Republici Hrvatskoj privremeno ili povremeno obavljati one poslove koje je prema propisima države u kojoj ima sjedište ovlaštena obavljati, nakon što o tome obavijesti ministarstvo nadležno za rad u pisanom ili elektroničkom obliku.",
+   "eu_celex": "32006L0123",
+   "eu_version": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 1 toč. (b); with čl. 16 st. 3",
+   "law_quote": "nužnosti: zahtjevi moraju biti opravdani razlozima javnog reda, javne sigurnosti, javnog zdravlja ili zaštite okoliša;",
+   "strongest_defence": "Croatia recognises the home-state right to provide the service and asks only for a notice, not for a permit or entry in a register, which is what art. 16(2)(b) bans. Art. 16(3) allows requirements justified by public policy, public security, public health or the environment, art. 31(1) makes the host state responsible for supervision, and art. 39(5) provides a procedure for reporting such requirements with reasons. This may succeed or fail: the Act states no reason for the notice, and protection of jobseekers or workers is not in the closed list of art. 16.",
+   "reason": "The duty to notify first, backed by a fine of EUR 5,300 to 13,270 for a legal person, is a 'requirement' under art. 4(7), and no derogation in art. 17 covers placement services. The texts are still not irreconcilable, because art. 16 permits requirements that meet its conditions, and a one-off notice is the mildest form of control. The result depends on two things outside the cache: case law on whether prior declarations by service providers can be justified and are proportionate (listed in needs, not checked), and whether and with what reasons Croatia reported this requirement to the Commission. It concerns only providers established in another EEA state that work in Croatia temporarily or occasionally.",
+   "one_line": "A placement firm from another EEA country may work in Croatia temporarily only after notifying the ministry, or it risks a fine; whether EU law allows even this simple notice depends on court rulings and on reasons Croatia may have given that we have not seen.",
+   "needs": [
+    "62010CJ0577",
+    "62008CJ0515",
+    "62014CJ0179"
+   ],
+   "news": false
+  },
+  "cached": [
+   "62010CJ0577",
+   "62008CJ0515",
+   "62014CJ0179"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E103-02",
+  "batch": "E103",
+  "a": {
+   "id": "E103-3",
+   "bylaw": "2022/152/2372",
+   "title": "Zakon o rodiljnim i roditeljskim potporama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 54 st. 1 (2022/152/2372)",
+   "bylaw_quote": "da je hrvatski državljanin s prebivalištem ili stranac sa stalnim boravkom odnosno dugotrajnim boravištem u Republici Hrvatskoj u neprekidnom trajanju od najmanje 12 mjeseci",
+   "eu_celex": "32011R0492",
+   "law_provision": "Uredba (EU) br. 492/2011 čl. 7 st. 2",
+   "law_quote": "Takav radnik uživa jednake socijalne i porezne povlastice kao domaći radnici.",
+   "searched": "Checked Annex I to Regulation 883/2004 (hier/eu_text.py 32004R0883 --grep): Croatia's one-off newborn grant under NN 85/08 is listed, so it is outside 883/2004 family benefits; 492/2011 art. 7(2) is a separate basis. Read Zakon o državljanima država članica EGP-a čl. 3; nn_search for an equal-treatment rule on this grant (no hits).",
+   "explanation": "A national of another Member State who works in Croatia but has only temporary residence cannot get the one-off newborn grant (140 % of the budget base). A Croatian worker needs only domicile, while the foreign worker needs permanent or long-term residence, held for 12 months, which an EEA national ordinarily gets only after years of residence. That is unequal access to a social advantage for migrant workers.",
+   "defence": "Zakon o državljanima država članica EGP-a čl. 3(1) equates EEA nationals who have a right of residence with Croatian citizens within the scope of the TFEU, and 492/2011 applies directly, so HZZO could read čl. 54 that way. The act's express wording still names only permanent residence for foreigners; HZZO practice is not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E103-02",
+   "bylaw": "2022/152/2372",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 54 st. 1 podst. 1 (2022/152/2372)",
+   "bylaw_quote": "da je hrvatski državljanin s prebivalištem ili stranac sa stalnim boravkom odnosno dugotrajnim boravištem u Republici Hrvatskoj u neprekidnom trajanju od najmanje 12 mjeseci",
+   "eu_celex": "32011R0492",
+   "eu_version": "02011R0492-20210801",
+   "law_provision": "Uredba (EU) br. 492/2011 čl. 7 st. 2",
+   "law_quote": "Takav radnik uživa jednake socijalne i porezne povlastice kao domaći radnici.",
+   "strongest_defence": "Zakon o državljanima država članica EGP-a (2019/66/1288) čl. 6(1) (not čl. 3, as the finding says) puts EEA nationals with a right of residence on an equal footing in rights with Croatian citizens within the scope of the TFEU, and Regulation 492/2011 applies directly. This answers the main allegation, that EU workers without permanent residence are excluded: they can be treated as citizens. It does not answer the 12-month residence period, which would then still apply to them.",
+   "reason": "On its face čl. 54(1) lets a non-citizen claim the newborn grant only with permanent or long-term residence, which an EU national normally gets after five years (2019/66/1288 čl. 27). The general equality clause in čl. 6(1) of the EEA nationals act allows a reading in line with EU law, although a later benefit act (2023/156/2383 čl. 8) names EEA nationals with temporary residence expressly and this one does not. The 12 months of continuous residence appear to apply to citizens too, contrary to the finding. Whether such a residence period for a birth grant breaches art. 7(2) as indirect discrimination depends on EU case law that is not in the cache (as I recall, 61991CJ0111 concerns a Luxembourg childbirth allowance; not checked). How the Health Insurance Fund treats EU workers in practice is also unknown.",
+   "one_line": "The text of the act offers the one-off newborn grant to non-citizens only if they have permanent or long-term residence; another Croatian law gives EU citizens equal rights, so it is open whether EU workers are really refused and whether the 12-month residence period may be applied to them.",
+   "needs": [
+    "61991CJ0111"
+   ],
+   "news": false
+  },
+  "cached": [
+   "61991CJ0111"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E103-04",
+  "batch": "E103",
+  "a": {
+   "id": "E103-5",
+   "bylaw": "2022/152/2372",
+   "title": "Zakon o rodiljnim i roditeljskim potporama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21 st. 1 (2022/152/2372)",
+   "bylaw_quote": "Ako zaposlena ili samozaposlena majka rodi mrtvo dijete prije nego što je započela koristiti rodiljni dopust",
+   "eu_celex": "31992L0085",
+   "law_provision": "Direktiva 92/85/EEZ čl. 8 st. 1",
+   "law_quote": "pravo na neprekidan rodiljni dopust od najmanje 14 tjedana raspoređenih prije i/ili nakon poroda",
+   "searched": "Read čl. 7(1) points 6 and 11, čl. 15 and čl. 21.",
+   "explanation": "A mother whose child is stillborn before she has started maternity leave gets leave for only three months from the day after the birth. čl. 7(1) point 6 makes a month 30 days, so this is 90 days, short of the 14 weeks (98 days) in art. 8(1). The same applies where a premature child dies before the mother had any leave before the birth.",
+   "defence": "Art. 2(b) leaves the definition of a worker who has recently given birth to national law, and čl. 7(1) point 11 ties it to a child under one year, so a stillbirth could fall outside it; sick leave may also cover the gap. Case law on stillbirth is not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E103-04",
+   "bylaw": "2022/152/2372",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21 st. 1 (2022/152/2372; 2025/34/384 čl. 5 only added an outer limit), with čl. 7 st. 1 t. 6 and 11",
+   "bylaw_quote": "ima pravo na rodiljni dopust odnosno ima pravo nastaviti koristiti pravo na rodiljni odnosno roditeljski dopust još tri mjeseca računajući od idućeg dana od dana rođenja mrtvog djeteta odnosno od dana smrti djeteta",
+   "eu_celex": "31992L0085",
+   "eu_version": "01992L0085-20190726",
+   "law_provision": "Direktiva 92/85/EEZ čl. 8 st. 1 (and čl. 2)",
+   "law_quote": "pravo na neprekidan rodiljni dopust od najmanje 14 tjedana raspoređenih prije i/ili nakon poroda",
+   "strongest_defence": "Art. 2(b) leaves it to national law to define a worker who has recently given birth, and čl. 7(1) t. 11 defines her as the mother of a child under one year, which does not fit a stillbirth. This is a serious defence but not a conclusive one: the woman was a pregnant worker under art. 2(a), art. 8(1) has no exception for stillbirth, and čl. 21 itself says she 'gives birth' and calls the leave maternity leave. Sick leave for complications of childbirth (2023/33/583 čl. 17) covers only women who are medically unfit for work.",
+   "reason": "The arithmetic is right: a month is 30 days (čl. 7(1) t. 6), so three months are 90 days, eight fewer than 14 weeks. It affects employed women whose child is stillborn before maternity leave has begun, normally more than 28 days before the due date. No other Croatian rule adding the missing days was found. The case turns on whether the directive's 14 weeks cover a stillbirth despite the reference to national law in art. 2(b); the directive does not say, and the rulings on who is entitled to maternity leave are not in the cache. The finding's second example (a premature child who dies in the first days) is weaker, because čl. 15(2) can be read as guaranteeing 98 continuous days of compulsory leave after a live birth.",
+   "one_line": "An employed woman whose child is stillborn before her maternity leave has started gets three months (90 days) of paid leave, eight days less than the EU minimum of 14 weeks for maternity leave; whether that minimum covers stillbirths is not settled by the texts we have.",
+   "needs": [
+    "62012CJ0167",
+    "62012CJ0005"
+   ],
+   "news": true
+  },
+  "cached": [
+   "62012CJ0167",
+   "62012CJ0005"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E109-03",
+  "batch": "E109",
+  "a": {
+   "id": "E109-4",
+   "bylaw": "2020/16/328",
+   "title": "Holder of a utility model has no standing to seek protection of the right",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 138 st. 3 (2020/16/328)",
+   "bylaw_quote": "Zaštitu prava iz stavka 1. ovoga članka ne može zahtijevati nositelj uporabnog modela.",
+   "eu_celex": "32004L0048",
+   "law_provision": "Direktiva 2004/48/EZ čl. 4 t. (a), with čl. 1",
+   "law_quote": "nositelje prava intelektualnog vlasništva, u skladu s odredbama mjerodavnog prava;",
+   "searched": "nn_search 'uporabn* model* povred*' (no other provision granting utility-model enforcement); read čl. 1(2), 71-78, 93, 138, 141-156. Čl. 77 allows full examination and conversion into a patent only on request filed by the end of the seventh year (čl. 87(2): term ten years).",
+   "explanation": "A registered utility model is an industrial property right with a ten-year term, but čl. 138(3) denies its holder the right to claim protection, so none of the measures of Directive 2004/48 (injunctions, provisional measures, evidence, damages) is available. The only route is to obtain a patent after paid full examination (čl. 77), which can be requested only until the end of year seven, so a model not converted by then cannot be enforced at all in years eight to ten.",
+   "defence": "Art 4(a) refers to 'applicable law' and Art 2(1) to infringements as provided by national law: Croatia may make the unexamined right enforceable only after substantive examination. That the Commission lists utility models among rights covered by the Directive (statement 2005/295/EC) was not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E109-03",
+   "bylaw": "2020/16/328",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 138 st. 3, u vezi s čl. 1 st. 2, čl. 64, 77, 87 st. 2 i 93 (2020/16/328)",
+   "bylaw_quote": "Zaštitu prava iz stavka 1. ovoga članka ne može zahtijevati nositelj uporabnog modela.",
+   "eu_celex": "32004L0048",
+   "eu_version": "32004L0048",
+   "law_provision": "Direktiva 2004/48/EZ čl. 4 t. (a), u vezi s čl. 1 i čl. 2 st. 1",
+   "law_quote": "nositelje prava intelektualnog vlasništva, u skladu s odredbama mjerodavnog prava;",
+   "strongest_defence": "Utility models are not harmonised; Art 2(1) covers infringements 'as provided' by national law and Art 4(a) recognises holders 'in accordance with the provisions of the applicable law', so Croatia may give an unexamined right no enforceable content until full examination, which the holder can request until the end of year seven (čl. 77) and have expedited (čl. 64). Whether this holds cannot be decided from the texts read: Art 1 includes industrial property rights, recital 13 wants the widest scope, and čl. 138(3) is worded as a bar on standing, not as a limit on the content of the right, although čl. 1(2) otherwise applies the patent rules to utility models.",
+   "reason": "The Act registers a utility model for ten years, charges maintenance fees and lets it be transferred and licensed, but čl. 138(3) denies its holder any claim for protection; a model for which full examination was not requested by the end of year seven can no longer be enforced. That fits badly with Art 4(a) if a Croatian utility model is an intellectual property right within the Directive. It is compatible if 'applicable law' lets a Member State decide that such a right cannot be infringed before examination. The answer depends on the Commission's statement on the scope of Art 2 (2005/295/EC) and on Court of Justice case law on Art 4, neither of which is in the cache; the CELEX numbers in 'needs' are from memory for the statement and from README for the judgments.",
+   "one_line": "The holder of a Croatian utility model cannot sue over copying until the model has been fully examined and turned into a patent, which can be requested only in the first seven of its ten years; whether EU enforcement law allows that is open.",
+   "needs": [
+    "32005C0295",
+    "62017CJ0521",
+    "62019CJ0597"
+   ],
+   "news": true
+  },
+  "cached": [
+   "32005C0295",
+   "62017CJ0521",
+   "62019CJ0597"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E11-02",
+  "batch": "E11",
+  "a": {
+   "id": "E11-3",
+   "bylaw": "2018/65/1329",
+   "title": "Prospectus offences: legal persons capped at 3 % of revenue with no 5 million euro alternative",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 705 st. 1 (2026/123/1465)",
+   "bylaw_quote": "koja ne može biti manja od 20.000,00 eura ni veća od 3 % ukupnog prihoda koji je ostvarila u godini kada je počinjen prekršaj",
+   "eu_celex": "32017R1129",
+   "law_provision": "Regulation (EU) 2017/1129 čl. 38 st. 2 toč. (d)",
+   "law_quote": "najviših administrativnih novčanih sankcija od najmanje 5 000 000 EUR",
+   "searched": "Read čl. 706, 706a, 707, 708, 709 in full; grep of the penalty part (čl. 694-726a) for 10.000.000 / 5.000.000 eura found no transparency or prospectus provision reaching the EU maxima; 706(4)/707(4) add only the twice-the-benefit alternative.",
+   "explanation": "The Regulation requires maximum fines for legal persons of at least EUR 5 million or 3 % of total annual turnover, so that either route can be reached. Čl. 705(1) offers only the 3 % route (plus twice the benefit in st. 4). For every company with revenue below about EUR 167 million, including a new or shell offeror with little revenue, the maximum is below EUR 5 million.",
+   "defence": "The text of čl. 38(2)(d) says '5 000 000 EUR or 3 %', which could be read as letting the State pick one of the two ceilings.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E11-02",
+   "bylaw": "2018/65/1329",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 705 st. 1 (2026/123/1465, čl. 99)",
+   "bylaw_quote": "koja ne može biti manja od 20.000,00 eura ni veća od 3 % ukupnog prihoda koji je ostvarila u godini kada je počinjen prekršaj",
+   "eu_celex": "32017R1129",
+   "eu_version": "02017R1129-20260605",
+   "law_provision": "Uredba (EU) 2017/1129 čl. 38 st. 2 toč. (d)",
+   "law_quote": "u slučaju pravne osobe, najviših administrativnih novčanih sankcija od najmanje 5 000 000 EUR ili, u državama članicama čija valuta nije euro, odgovarajuće vrijednosti u nacionalnoj valuti 20. srpnja 2017., ili 3 % ukupnog godišnjeg prometa te pravne osobe",
+   "strongest_defence": "The Regulation asks for a maximum of at least EUR 5 million 'or' 3 % of turnover and, unlike čl. 28b of Directive 2004/109 or čl. 42 of the Benchmarks Regulation 2016/1011 ('ovisno o tome koji je iznos veći'), does not say that the higher amount governs. Croatia took over one of the two ceilings word for word, plus twice the gain (st. 4). On the text alone this defence may well stand.",
+   "reason": "The case turns on whether 'or' in čl. 38(2)(d) lets the State pick one ceiling. Against a free choice: a small company would then face a lower maximum than an individual (EUR 700,000 under point (e)). For it: the legislature writes 'whichever is higher' elsewhere and did not do so here. The recitals are not in the cached consolidated text, and neither are the recitals of the 2024 amending regulation, which reworked the relation between turnover-based and fixed fines in the Market Abuse Regulation (seen in its čl. 30). What stands on any reading is a domestic flaw: since the 2026 act deleted the old fallback fine (EUR 66,360-132,720), below about EUR 667,000 of revenue the 3 % ceiling is lower than the EUR 20,000 minimum, and a new company without accounts has no basis for the fine; whether that alone breaches the general duty of dissuasive sanctions (čl. 38(1)) is open, because bans, public statements, twice the gain and fines on the responsible person remain.",
+   "one_line": "For serious prospectus breaches the maximum fine on a company is 3 % of its revenue or twice the gain, with no EUR 5 million alternative; whether the Prospectus Regulation's 'EUR 5 million or 3 %' allows that choice is unclear.",
+   "needs": [
+    "32017R1129",
+    "32024R2809"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32017R1129",
+   "32024R2809"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E115-08",
+  "batch": "E115",
+  "a": {
+   "id": "E115-9",
+   "bylaw": "2008/147/4044",
+   "title": "Zakon o financijskim konglomeratima",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 19 st. 1 (2008/147/4044)",
+   "bylaw_quote": null,
+   "eu_celex": "32002L0087",
+   "law_provision": "Direktiva 2002/87/EZ Prilog II.",
+   "law_quote": "koordinator će nakon savjetovanja s drugim odgovarajućim nadležnim tijelima i sa samim konglomeratom definirati odgovarajuće pragove na temelju regulatornih vlastitih sredstava i/ili tehničkih pričuva.",
+   "searched": "Arts 16(4), 19, 20, 24 and 34 of the Act; data/nn_index.jsonl for 'konglomerat' (only the capital adequacy by-law); nn_search 'koncentracij* rizik* mješovit* financijsk* holding*' and 'financijsk* konglomerat*' (no rule on types or thresholds).",
+   "explanation": "The coordinator must determine which types of risks and intra-group transactions are to be reported and, after consulting the other authorities and the conglomerate, set thresholds. The Act requires reports on 'significant' risk concentration but gives no definition, threshold or coordinator duty to set one, and no power to determine the types of exposures or transactions to report. Only intra-group transactions have a default 5 % threshold with a coordinator override (art. 20(2)).",
+   "defence": "Art. 16(4) lets the authorities prescribe the method and reporting in more detail, art. 19(2) allows limits and measures case by case, and HNB and HANFA can set thresholds in coordination agreements under art. 24(2).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E115-08",
+   "bylaw": "2008/147/4044",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 19 st. 1 i 2, čl. 16 st. 4 (2008/147/4044)",
+   "bylaw_quote": null,
+   "eu_celex": "32002L0087",
+   "eu_version": "02002L0087-20240109",
+   "law_provision": "Direktiva 2002/87/EZ Prilog II. st. 1.",
+   "law_quote": "koordinator će nakon savjetovanja s drugim odgovarajućim nadležnim tijelima i sa samim konglomeratom definirati odgovarajuće pragove na temelju regulatornih vlastitih sredstava i/ili tehničkih pričuva.",
+   "strongest_defence": "The gap may be filled by directly applicable EU rules: art. 21a(1a) and (2) of the Directive empower the Commission to adopt technical standards on the definitions, on arts 7 and 8 and on Annex II, and art. 30a(4) of the Act binds the authorities to such standards. From memory (not checked) these are Delegated Regulation (EU) 2015/2303 and Implementing Regulation (EU) 2022/2454; neither is in the cache, so it cannot be said whether the defence holds. Domestic powers also come close: art. 16(4) (rules on reporting), art. 19(2) (limits and measures for each conglomerate) and art. 20(2) (own threshold for intra-group transactions).",
+   "reason": "No Croatian provision was found that requires, or expressly empowers, the coordinator to determine the types of risk to be reported or a threshold for significant risk concentration in a conglomerate; the matching rule in 2015/30/611 čl. 326 st. 3 and 4 covers insurance groups only. For intra-group transactions the Act does have a 5 % default that the coordinator can change, so the possible gap is limited to risk concentration and to the types of transactions. The lead entity must still report significant concentration (art. 19(1), defined in art. 2 item 29 by the danger to solvency), and failure to report is punishable (art. 37(1) item 3). Whether the obligation is missing altogether depends on the two regulations. My queries: 'koncentracij* rizik* prag* koordinator*', 'tipov* rizik* prag* izvješć* grup*', 'koordinator* konglomerat*'.",
+   "one_line": "The act makes conglomerates report significant risk concentration but does not tell the supervisor to set the threshold or the types of risk, as the directive requires; directly applicable EU regulations that we have not read may already do so.",
+   "needs": [
+    "32015R2303",
+    "32022R2454"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32015R2303",
+   "32022R2454"
+  ],
+  "missing": []
+ }
+]

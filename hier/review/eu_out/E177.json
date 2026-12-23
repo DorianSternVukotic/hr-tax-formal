@@ -1,0 +1,53 @@
+[
+ {
+  "id": "E177-1",
+  "bylaw": "2007/107/3125",
+  "title": "Misdemeanour arrestees: no complete written Letter of Rights",
+  "category": "eu_missing",
+  "bylaw_provision": "Prekršajni zakon čl. 134 st. 2, čl. 109.a st. 1; Pravilnik o prijamu i postupanju s uhićenikom čl. 10 (2020/111/2191)",
+  "bylaw_quote": null,
+  "eu_celex": "32012L0013",
+  "law_provision": "Direktiva 2012/13/EU čl. 4 st. 1-3",
+  "law_quote": "Države članice osiguravaju da osumnjičenici ili okrivljenici koji su uhićeni ili zadržani žurno dobiju pisanu obavijest o pravima.",
+  "searched": "Queries: 'pouk* pravima uhićen*', 'pisan* obavijest* o pravima uhićen*', 'uhićen* prekršaj* pouk*', 'policij* uhićen* prekršaj* pisan* pouk*', 'pritvorenikom uhićenikom izmjen* 2023'. Read PZ čl. 82, 86, 91, 109.a, 128, 134-136, 171-172; Pravilnik 2009/88/2171 and amendments 2014/78/1464, 2019/50/964, 2020/111/2191; ZKP čl. 7 and 108.a (as amended by 2013/145/3090); PZ amendment 2026/86/1073 (no change to arrest rules). Not relevant: ZKP čl. 108/108.a (criminal offences; reaches PZ only through čl. 82 st. 3); the EAW pouka in the judicial-cooperation act (EAW only). The printed Pouka form annexed to the Pravilnik is not readable in the cached HTML and was not checked.",
+  "explanation": "A person arrested by the police for a misdemeanour is, under PZ čl. 134 st. 2, only told the reasons for the arrest; čl. 109.a expressly excludes such arrestees from the written notice of rights that other defendants receive. The police Pravilnik does provide a signed Pouka, but its čl. 10 ties its content to ZKP čl. 7 st. 2 points 1-4 (reasons, silence, lawyer, informing family). It does not prescribe access to the file, consular notification, urgent medical assistance, the maximum length of detention or how to challenge the arrest, which Art. 4(2)-(3) require in writing. The court is involved (arrest with accusatory motion before a judge), so Art. 2(2) does not take the arrest stage out of scope; PZ čl. 1a itself declares transposition of the directive.",
+  "defence": "PZ čl. 82 st. 3 applies the ZKP where the PZ is silent, so ZKP čl. 108.a (a full written pouka) can be applied to misdemeanour arrestees, and the annexed police form may list more rights than čl. 10 names. Arrest lasts at most 12 to 24 hours and the judge then informs the person orally. It may also be disputed that every Croatian misdemeanour is a 'criminal offence' for the directive.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "medium"
+ },
+ {
+  "id": "E177-2",
+  "bylaw": "2007/58/1863",
+  "title": "Volunteering Act against Directive 2011/93/EU: no conflict found",
+  "category": "none",
+  "bylaw_provision": "čl. 10, čl. 27 (2021/84/1558)",
+  "bylaw_quote": null,
+  "eu_celex": "32011L0093",
+  "law_provision": "Direktiva 2011/93/EU čl. 10 st. 2",
+  "law_quote": "imaju pravo, u skladu s nacionalnim pravom i na odgovarajući način, primjerice pristupom na zahtjev ili od dotične osobe, tražiti informacije",
+  "searched": "Read čl. 3, 5, 6, 9-11, 14, 15, 27, 31, 32 of the Act; amendments 2013/22/361 and 2021/84/1558; Zakon o pravnim posljedicama osude (2012/143/3030) čl. 13-14 and amendment 2022/53/682; query 'posebn* uvjerenj* volontiranj* djec* kaznen* evidencij*'.",
+  "explanation": "Art. 10(1) covers professional activities only. For voluntary work with children the Act bars convicted persons (čl. 10 st. 3), requires a written statement from the volunteer (čl. 27 st. 2-3) and, for long-term volunteering, a special criminal-record certificate (čl. 27 st. 3), which satisfies the right in Art. 10(2) to seek the information, including from the person concerned. Outside the EU question: čl. 27 st. 2-3 still refer to 'članak 10. stavak 2.' although since 2021 the exclusion grounds are in stavak 3, a drafting error that a reader can resolve. Cross-border transmission under Art. 10(3) was not examined in detail.",
+  "defence": "Not applicable.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "low"
+ },
+ {
+  "id": "E177-3",
+  "bylaw": "2007/107/3132",
+  "title": "NEK decommissioning Fund Act against Directive 2011/70/Euratom: no conflict found",
+  "category": "none",
+  "bylaw_provision": "čl. 3, 4, 9, 10, 18, 19",
+  "bylaw_quote": null,
+  "eu_celex": "32011L0070",
+  "law_provision": "Direktiva 2011/70/Euratom čl. 9 i čl. 4 st. 3 točka (e)",
+  "law_quote": "troškove gospodarenja istrošenim gorivom i radioaktivnim otpadom snose oni kod kojih su ti materijali nastali;",
+  "searched": "Read the whole consolidated Act and Directive Art. 4, 5, 7, 9, 10, 12. The SHAKY instruction concerns čl. 7 (deletion of the word 'središnjeg'), which has no bearing on the Directive.",
+  "explanation": "The Act provides funding from HEP's quarterly payments, disposal fees from waste producers and a state fallback with recourse (čl. 10), with a state guarantee (čl. 3 st. 3), consistent with Art. 9. The state budget pays for the waste stored at two public research institutes (čl. 10 st. 4); that is read as the state bearing costs for its own institutions' waste, not as a clear breach of Art. 4(3)(e). Implementing decrees, the national programme and the radiological safety act were not reviewed.",
+  "defence": "Not applicable.",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "low"
+ }
+]

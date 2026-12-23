@@ -1,0 +1,104 @@
+[
+ {
+  "key": "E180-00",
+  "a": {
+   "id": "E180-1",
+   "bylaw": "2013/72/1436",
+   "title": "Manufacturing-sector reporting regime (and fines) kept after Directive 2006/111 dropped it",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 6 st. 2 i st. 5, čl. 7 st. 2-3, čl. 9 st. 2 (2013/72/1436; čl. 9 as amended by 2014/47/876)",
+   "bylaw_quote": "Javni poduzetnici koji djeluju u proizvodnom sektoru čiji je poslovni prihod za posljednju poslovnu godinu iznosio više od 250 milijuna eura u kunskoj protuvrijednosti",
+   "eu_celex": "32006L0111",
+   "law_provision": "Direktiva 2006/111/EZ čl. 6 st. 3 (consolidated 10.8.2025, after Directive (EU) 2025/1442; former čl. 8-9 deleted)",
+   "law_quote": "Države članice moraju Komisiji, ako ona smatra da je to potrebno zahtijevati, dostavljati podatke iz stavka 1. i 2. ovog članka",
+   "searched": "nn_search 'transparentnost* tokova javnih sredstava', 'tokov* javnih sredstava podlist* poduzetnik* proizvodn*', '2025/1442' (no later amending act); data/nn_index.jsonl titles (only 2014/47/876).",
+   "explanation": "The consolidated text in force since August 2025 (M1 = Directive (EU) 2025/1442) no longer contains Article 2(c), 8 or 9, i.e. the annual reporting system for public manufacturing undertakings above EUR 250 million. Croatian law still obliges those undertakings to file annual reports and extra data within statutory deadlines, obliges the Ministry to forward them and a sub-list to the Commission, and fines late delivery under čl. 9 st. 2 (cited deadlines čl. 6 st. 1 and 5). No amendment of the Act after 2014 was found in the NN index. The duty covers only public manufacturing undertakings above the threshold; the separate-accounts duties are unaffected.",
+   "defence": "A Member State may keep a national reporting duty owed to its own Finance Ministry; nothing read here forbids it. The text of Directive (EU) 2025/1442, including any application date, is not in the cache.",
+   "needs": [
+    "32025L1442"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E180-02",
+  "a": {
+   "id": "E180-3",
+   "bylaw": "2013/143/3064",
+   "title": "Cross-border legal aid: lack of ability to represent oneself added as a condition",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 1 točka b) u vezi s čl. 27 st. 1 (2013/143/3064)",
+   "bylaw_quote": "b) ako se podnositelj zahtjeva nema sposobnosti sam zastupati",
+   "eu_celex": "32003L0008",
+   "law_provision": "Direktiva 2003/8/EZ čl. 3 st. 3",
+   "law_quote": "Države članice ne moraju osigurati pravnu pomoć ili zastupanje pred sudovima u postupcima posebno predviđenima kako bi se strankama u parnici omogućilo osobno zastupanje pred sudom",
+   "searched": "",
+   "explanation": "Art. 27(1) applies the Act's ordinary conditions to cross-border applicants, so secondary aid (advice, drafting, representation) also requires that the applicant be unable to represent himself. The Directive lets ability to act in person count only in procedures specifically designed for self-representation; otherwise the conditions are means (Art. 5) and merits (Art. 6). A financially eligible natural person in a cross-border civil case can therefore be refused on a ground the Directive does not provide. It does not affect court-fee or cost exemptions under čl. 13 st. 3-4, and applies from accession (1 July 2013).",
+   "defence": "'Ability to represent oneself' can be read as part of the test of effective access to justice, so that a foreign-resident litigant would practically always meet it.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E180-03",
+  "a": {
+   "id": "E180-4",
+   "bylaw": "2013/143/3064",
+   "title": "Cross-border legal aid for other civil and commercial disputes only 'exceptionally'",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 2 točka f) u vezi s čl. 27 st. 1 (2013/143/3064)",
+   "bylaw_quote": "f) iznimno, u svim ostalim upravnim i građanskim sudskim postupcima kada takva potreba proizlazi iz konkretnih životnih okolnosti podnositelja zahtjeva i članova kućanstva",
+   "eu_celex": "32003L0008",
+   "law_provision": "Direktiva 2003/8/EZ čl. 1 st. 2 i čl. 3 st. 1",
+   "law_quote": "Fizičke osobe koje sudjeluju u sporu na koji se odnose odredbe ove Direktive imaju pravo na odgovarajuću pravnu pomoć s ciljem osiguravanja njihova djelotvornoga pristupa pravosuđu",
+   "searched": "",
+   "explanation": "Secondary aid under čl. 12 st. 1 is available as of course only for property, employment, family, related enforcement and settlement matters; every other civil or commercial dispute (e.g. contract, tort, succession) qualifies only exceptionally, when the applicant's life circumstances call for it. The Directive gives the right in all civil and commercial cross-border disputes, subject to means and merits only. The restriction does not touch court-fee exemption (čl. 13 st. 4).",
+   "defence": "Čl. 26 st. 2 says aid in cross-border disputes is granted in civil and commercial matters, which could be read as displacing the list in čl. 13 st. 2; point f) also leaves room to grant aid. Against this, čl. 27 st. 1 expressly requires the Act's conditions, among which čl. 13 st. 2 stands.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E180-04",
+  "a": {
+   "id": "E180-5",
+   "bylaw": "2013/143/3064",
+   "title": "Cross-border legal aid barred for six months after an earlier false-data refusal",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 1 točka e) u vezi s čl. 27 st. 1 (2013/143/3064)",
+   "bylaw_quote": "e) ako u posljednjih šest mjeseci od dana podnošenja zahtjeva nije odbijen zahtjev podnositelja zbog namjernog davanja netočnih podataka",
+   "eu_celex": "32003L0008",
+   "law_provision": "Direktiva 2003/8/EZ čl. 5 st. 1",
+   "law_quote": "Osobama iz članka 3. stavka 1. koje su zbog svoje financijske situacije djelomično ili u potpunosti nesposobne za podmirivanje troškova postupka iz članka 3. stavka 2., države članice odobravaju pravnu pomoć",
+   "searched": "",
+   "explanation": "A person who meets the means and merits tests is refused secondary aid in any new cross-border case for six months if an earlier application was rejected for deliberately false data. The Directive provides for repayment of aid obtained on false information (Art. 3(5)) but no time bar on a later, truthful application.",
+   "defence": "A short, proportionate anti-abuse bar can be justified by the general principle against abuse of rights and protects public funds.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E180-05",
+  "a": {
+   "id": "E180-6",
+   "bylaw": "2013/143/3064",
+   "title": "Croatian sending authority may refuse an outgoing application for lack of entitlement",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 31 st. 4 (2013/143/3064)",
+   "bylaw_quote": "ako podnositelj zahtjeva nema pravo na pravnu pomoć u prekograničnom sporu, Ministarstvo će rješenjem odbiti zahtjev",
+   "eu_celex": "32003L0008",
+   "law_provision": "Direktiva 2003/8/EZ čl. 13 st. 3 (i čl. 12)",
+   "law_quote": "Nadležno tijelo za slanje može donijeti odluku o nedozvoljenosti slanja zahtjeva, ako je on očito",
+   "searched": "",
+   "explanation": "For applicants resident in Croatia who seek aid before another Member State's court, the Ministry may reject the application because there is 'no right to cross-border legal aid'. The sending authority may only refuse to transmit an application that is manifestly unfounded or manifestly outside the Directive's scope; entitlement is decided by the authority of the court's state (Art. 12). The applicant keeps an administrative-court action and the direct route under čl. 31 st. 6.",
+   "defence": "'No right to aid in a cross-border dispute' can be read as meaning only that the matter is outside the scope (for example tax or administrative matters, or a legal person).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

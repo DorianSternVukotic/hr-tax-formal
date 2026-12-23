@@ -1,0 +1,271 @@
+[
+ {
+  "key": "E141-00",
+  "a": {
+   "id": "E141-1",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 111. st. 1.-4. (2018/18/372)",
+   "bylaw_quote": "Novčanom kaznom u iznosu od 100.000,00 do 500.000,00 kuna kaznit će se za prekršaj energetski subjekt pravna osoba ako iz nehaja:",
+   "eu_celex": "32011R1227",
+   "law_provision": "Uredba (EU) br. 1227/2011 (kako je izmijenjena Uredbom (EU) 2024/1106) čl. 18. st. 4. i 5.",
+   "law_quote": "(a) najmanje 15 % ukupnog godišnjeg prometa u prethodnoj poslovnoj godini za kršenja članaka 3. i 5.;",
+   "searched": "text search of cached NN acts 2018-2026 for '1227/2011' (gas law, Pravila o organizaciji tržišta plina, capital-market and electricity acts, ZRED 2018/68/1397); 2026/114/1369 cites Reg. 2024/1106 only for electricity; nn_search 'veleprodajn* tržišt* energij* povlašten* informacij*', 'Kazneni zakon veleprodajn* energij* manipul*' (no hit)",
+   "explanation": "For insider dealing and market manipulation on gas wholesale markets a legal person faces at most HRK 500,000 (about EUR 66,000), the responsible person HRK 50,000 and a natural-person energy undertaking HRK 30,000. Art. 18 now requires maximum fines of at least 15 % of annual turnover (legal persons) and EUR 5 million (natural persons) for breaches of Arts 3 and 5, with 2 %/1 % tiers for Arts 4, 15 and 8, 9. There is also no offence for Art. 15 (suspicious-transaction reporting) in this Act, and Art. 111 covers only 'energy undertakings'.",
+   "defence": "Another act (criminal law or a general sanctions provision) could supply higher penalties; the REMIT II update may be planned in separate legislation. The cached laws show no gas-market sanction of that size: Zakon o tržištu električne energije penalties apply to electricity undertakings.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E141-01",
+  "a": {
+   "id": "E141-2",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 81. st. 2. toč. 2. i 3. i čl. 83. (2018/18/372)",
+   "bylaw_quote": "2. kada bi ga pristup sustavu onemogućio u izvršavanju obveze javne usluge",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 38. st. 1.",
+   "law_quote": "Operatori transportnih sustava, operatori distribucijskih sustava i operatori mreža za vodik mogu odbiti pristup ili priključenje sustavu za prirodni plin ili vodik na temelju nedostatka kapaciteta ili nedostatka povezanosti.",
+   "searched": "",
+   "explanation": "Croatian TSOs and DSOs may still refuse third-party access because it would hinder a public-service obligation or because of take-or-pay contracts (Art. 83 adds an exemption procedure). The recast keeps only lack of capacity or connectivity (plus the renewable-gas and decommissioning cases in Art. 38(3)-(4)); the two Directive 2009/73 grounds were dropped. Transposition was due on 5 August 2026. (Storage and LNG operators are not covered by this finding.)",
+   "defence": "Art. 6 allows public-service obligations and a court could read Art. 38(1) as not exhaustive; any refusal is still subject to a reasoned decision and complaint to HERA.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E141-02",
+  "a": {
+   "id": "E141-3",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 67. st. 11. (2018/18/372)",
+   "bylaw_quote": "Ugovor o opskrbi plinom krajnjeg kupca, osim ugovora o opskrbi plinom u obvezi javne usluge i zajamčene opskrbe, može sadržavati posebne uvjete prodaje, uključujući pravo na naknadu u slučaju prijevremenog raskida ugovora",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 12. st. 3.",
+   "law_quote": "Države članice osiguravaju da se barem kupcima iz kategorije kućanstvo, mikropoduzećima i malim poduzećima ne naplaćuju nikakve naknade za promjenu opskrbljivača prirodnim plinom i vodikom",
+   "searched": "",
+   "explanation": "Any market supply contract, including a household's open-ended or variable-price one, may carry an early-termination fee. The Directive allows such fees for households, micro and small enterprises only for fixed-term, fixed-price contracts ended voluntarily, clearly disclosed beforehand, proportionate and capped at the supplier's direct economic loss, which the supplier must prove. None of these limits is in the Act.",
+   "defence": "Art. 57(2) makes the switching procedure free and Art. 67(10) bars terms that hinder termination; consumer-protection law on unfair terms also applies. The General Conditions (not cached) could limit the fee.",
+   "needs": [
+    "HR: Opći uvjeti opskrbe plinom (NN 2018/50/1003 and amendments)"
+   ],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E141-03",
+  "a": {
+   "id": "E141-4",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 57. st. 5. (2018/18/372)",
+   "bylaw_quote": "Postojeći opskrbljivač može uskratiti suglasnost na promjenu opskrbljivača u slučaju da na dan pokretanja postupka promjene opskrbljivača postoje dospjele novčane obveze temeljem ugovora o opskrbi krajnjeg kupca koji je predmet raskida.",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 12. st. 1. i 2.",
+   "law_quote": "Države članice osiguravaju da kupac koji želi promijeniti opskrbljivače ili sudionike na tržištu to može učiniti u najkraćem mogućem roku, a u svakom slučaju u roku od tri tjedna od datuma zahtjeva kupca, istodobno poštujući ugovorne uvjete.",
+   "searched": "",
+   "explanation": "The old supplier may veto a switch while any amount due under the contract is unpaid, so a household in arrears, or disputing a bill that has fallen due, can be held indefinitely. The Directive gives an unconditional time limit of three weeks and protects switching from discriminatory obstacles; debts can be recovered by ordinary means.",
+   "defence": "'Respecting contractual conditions' may let a Member State make a switch depend on settling due debts, a practice several states follow; the veto applies only to debts due on the day the switch starts.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E141-04",
+  "a": {
+   "id": "E141-5",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 57. st. 3. (2018/18/372)",
+   "bylaw_quote": "Postupak promjene opskrbljivača plinom mora se provesti unutar razdoblja od 15 radnih dana sukladno aktu iz članka 95. ovoga Zakona",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 12. st. 1.",
+   "law_quote": "Do 1. siječnja 2026. tehnički postupak promjene opskrbljivača ili sudionika na tržištu ne traje dulje od 24 sata i moguće je provesti ga bilo kojeg radnog dana.",
+   "searched": "grep of the Act for the switching period; the General Conditions are not in the cache",
+   "explanation": "The Act has no 24-hour limit for the technical switch on any working day, and its limit of 15 working days can exceed three calendar weeks when holidays fall in the period. The date in Art. 12(1) has passed and the transposition deadline was 5 August 2026.",
+   "defence": "The General Conditions of gas supply (not cached) may set a shorter technical step; 15 working days normally equals three weeks.",
+   "needs": [
+    "HR: Opći uvjeti opskrbe plinom (NN 2018/50/1003, 2019/88/1767, 2020/39/838, 2021/100/1815, 2022/103/1517, 2023/68/1122)"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-05",
+  "a": {
+   "id": "E141-6",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 59. st. 1. i čl. 70. st. 2. (2018/18/372)",
+   "bylaw_quote": "Opskrbljivač u obvezi javne usluge opskrbljuje plinom kupca iz kategorije kućanstvo po reguliranim uvjetima radi osiguravanja sigurnosti, redovitosti, kvalitete i cijene opskrbe kućanstava.",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 4. st. 3., 4., 6. i 7.",
+   "law_quote": "države članice u prijelaznom razdoblju smiju provoditi javne intervencije u određivanju cijena opskrbe prirodnim plinom kupaca iz kategorije kućanstvo koji nemaju koristi od javnih intervencija na temelju stavka 3. te mikropoduzećâ.",
+   "searched": "grep of the Act for price regulation; tariff methodologies and government price decisions not reviewed for Art. 4(7)",
+   "explanation": "Every household, not only the energy-poor or vulnerable, is permanently entitled to supply at a regulated tariff. Art. 4 allows this for other households only as a transitional measure of limited duration with accompanying competition measures, a price above cost and notice to customers at least every three months of competitive offers and savings (Art. 4(7)(a), (c), (e)). The Act has no end date and none of these safeguards.",
+   "defence": "Art. 4(6) expressly permits transitional regulation of household prices and the duration of the transition is not fixed; some safeguards may sit in the tariff methodology or in government decisions.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-07",
+  "a": {
+   "id": "E141-8",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 85. st. 1., 3. toč. 3. i 4. (2018/18/372)",
+   "bylaw_quote": "kao i distribucijski sustav kojim se distribuira miješani ukapljeni naftni plin, ispareni ukapljeni naftni plin, gradski plin, bioplin ili plin iz biomase može se odrediti kao zatvoreni distribucijski sustav.",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 48. st. 1.",
+   "law_quote": "Države članice mogu predvidjeti da regulatorna tijela ili druga nadležna tijela klasificiraju sustav koji distribuira prirodni plin unutar zemljopisno ograničene industrijske ili trgovačke lokacije ili lokacije sa zajedničkim uslugama i koji, ne dovodeći u pitanje stavak 4., ne opskrbljuje kupce iz kategorije kućanstvo",
+   "searched": "",
+   "explanation": "Any biogas or biomass-gas distribution system may be classed as closed merely because it does not blend into the natural-gas stream, with no geographic confinement and no household exclusion (Art. 85(4) limits households only for points 1 and 2). Closed status lets the organiser apply a self-set network fee. Art. 48 allows closed status only on a confined industrial, commercial or shared-services site.",
+   "defence": "Unblended biogas networks may fall outside the Directive's natural-gas system, and LPG and town gas certainly do; Art. 85(6) lets HERA set the fee on a user's justified request.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-08",
+  "a": {
+   "id": "E141-9",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 84. st. 11. (2020/23/560)",
+   "bylaw_quote": "U slučaju iz stavka 10. ovoga članka Agencija će, u skladu s mišljenjem Agencije za suradnju energetskih regulatora, donijeti odluku o izuzeću",
+   "eu_celex": "32024R1789",
+   "law_provision": "Uredba (EU) 2024/1789 čl. 78. st. 1., 4. i 10.",
+   "law_quote": "ako sva dotična regulatorna tijela nisu uspjela postići dogovor u roku od šest mjeseci od dana na koji je posljednje od tih regulatornih tijela zaprimilo zahtjev za izuzeće",
+   "searched": "",
+   "explanation": "Since 5 February 2025 exemptions for new infrastructure are governed directly by Art. 78. When regulators do not agree within six months, ACER takes the decision, whereas the Act has HERA decide on ACER's opinion. The Act also omits the new conditions (contribution to decarbonisation, energy efficiency first, no EU works funding) and gives the Commission two months instead of 50 working days.",
+   "defence": "The Regulation prevails by direct effect and the Act can be read subject to it; no exemption may be pending.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-09",
+  "a": {
+   "id": "E141-10",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 25. st. 3. (2018/18/372)",
+   "bylaw_quote": "Ako Europska komisija ne dostavi svoje mišljenje u roku od dva mjeseca",
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 72. st. 6.",
+   "law_quote": "U roku od 50 radnih dana od dana primitka zahtjeva, Komisija dostavlja svoje mišljenje regulatornom tijelu",
+   "searched": "",
+   "explanation": "In third-country certification the Act treats the Commission as having no objection after two months (extendable by at most two). Art. 72(6) gives it 50 working days, about ten weeks, extendable by another 50, so deemed consent can arise while the Commission's period is still running. Art. 25 also keeps the old sequence instead of the 100 and 50 working-day periods of Art. 72(3) and (8).",
+   "defence": "HERA can apply the Directive's periods by consistent interpretation where the extension covers the difference; such certifications are rare.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-10",
+  "a": {
+   "id": "E141-11",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2018/18/372)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 35. st. 1. (i čl. 68. o razdvajanju)",
+   "law_quote": "Države članice osiguravaju provedbu sustava reguliranog pristupa trećih strana mrežama za vodik na temelju objavljenih tarifa",
+   "searched": "nn_search 'vodik*' --laws-only; text search of NN acts 2018-2026 for 'operator(a) mreža za vodik' (only 2026/114/1369, electricity network planning); no 2024/1788 reference in any cached act",
+   "explanation": "No Croatian act provides regulated third-party access to hydrogen networks, their unbundling, certification or regulatory supervision (Arts 35-37, 46, 68-71), although transposition was due on 5 August 2026.",
+   "defence": "Croatia has no hydrogen network yet, and Art. 35(4) allows negotiated access until the end of 2032; the omission has little present effect.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-11",
+  "a": {
+   "id": "E141-12",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2018/18/372)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 15. st. 1. i 2.",
+   "law_quote": "imaju pravo da upotrebom sustava prirodnog plina prodaju prirodni plin iz obnovljivih izvora koji su sami proizveli",
+   "searched": "nn_search 'aktivn* kupac* plin*' (no relevant hit; electricity law covers electricity only); text search 'aktivn* kup*... plin' in NN acts 2018-2026",
+   "explanation": "Final customers have no right to act as active customers in the gas market: to sell self-produced renewable gas through the system, join demand-response schemes or delegate operation without disproportionate conditions.",
+   "defence": "A biomethane producer can enter the market by obtaining the ordinary producer or supplier status; renewable-energy legislation may cover self-consumption.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-12",
+  "a": {
+   "id": "E141-13",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2018/18/372)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 14. st. 1.",
+   "law_quote": "imaju besplatan pristup barem jednom alatu za usporedbu ponuda opskrbljivača, uključujući ponude u paketu",
+   "searched": "nn_search 'alat* usporedb* ponud* plin*' (no hit), 'usporedb* ponud* opskrbljivač*' --laws-only (only 2021/111/1940 čl. 24, electricity)",
+   "explanation": "No provision guarantees households and small businesses a free, independent gas-offer comparison tool covering the market, nor obliges suppliers to feed it. Zakon o tržištu električne energije has such an article for electricity only.",
+   "defence": "HERA or a private site may run a tool in practice, and the General Conditions (not cached) may require one.",
+   "needs": [
+    "HR: Opći uvjeti opskrbe plinom (NN 2018/50/1003 and amendments)"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E141-13",
+  "a": {
+   "id": "E141-14",
+   "bylaw": "2018/18/372",
+   "title": "Zakon o tržištu plina",
+   "category": "eu_missing",
+   "bylaw_provision": "nema odredbe (2018/18/372)",
+   "bylaw_quote": null,
+   "eu_celex": "32024L1788",
+   "law_provision": "Direktiva (EU) 2024/1788 čl. 20. st. 1. i 2.",
+   "law_quote": "države članice osiguravaju da kupci, na zahtjev, uz podmirivanje povezanih troškova, imaju pravo na ugradnju ili, ako je to primjenjivo, nadogradnju pametnog brojila",
+   "searched": "nn_search 'pametn* brojil* plin*' (only energy-efficiency definitions)",
+   "explanation": "Gas customers have no right to have a smart meter installed on request, at their cost, within four months where no systematic roll-out exists.",
+   "defence": "The right is conditional on a negative cost-benefit assessment under Art. 17(2); the General Conditions or distribution network rules (not fully cached) may offer it.",
+   "needs": [
+    "HR: Opći uvjeti opskrbe plinom",
+    "HR: Mrežna pravila plinskog distribucijskog sustava"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

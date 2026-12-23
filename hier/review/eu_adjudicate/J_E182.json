@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E182-00",
+  "a": {
+   "id": "E182-1",
+   "bylaw": "2015/100/1936",
+   "title": "Entrepreneurs in consumer bankruptcy: the discharge period starts only when the proceedings are finally closed, not when they are opened",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 69 st. 3 (2015/100/1936); maximum of three years set by 2022/36/432 čl. 9",
+   "bylaw_quote": "Razdoblje provjere ponašanja počinje teći od pravomoćnosti rješenja o zaključenju postupka stečaja potrošača.",
+   "eu_celex": "32019L1023",
+   "law_provision": "Direktiva (EU) 2019/1023 čl. 21 st. 1 t. (b)",
+   "law_quote": "u slučaju svakog drugog postupka, od datuma odluke pravosudnog ili upravnog tijela o pokretanju postupka ili datuma uspostave nesolvencijske mase poduzetnika.",
+   "searched": "Read čl. 1a, 4, 5, 69-79 of the consolidated text and the amending acts 2018/67/1364, 2022/36/432, 2026/69/834 for a different start date or for crediting the duration of the proceedings; none found. 2022/36/432 čl. 9 only lowered the maximum from five to three years.",
+   "explanation": "The Act says it transposes Directive 2019/1023 (čl. 1a) and applies to some entrepreneurs: persons taxed on self-employment income or profit tax with at most 20 creditors and business debts up to EUR 13,270 and no employment debts (čl. 4 st. 3), and former such persons with business debts (čl. 4 st. 5). In the court procedure the verification period of up to three years (čl. 69 st. 1) begins only when the closing decision becomes final (st. 3). The time to discharge is therefore the whole length of the bankruptcy proceedings plus up to three years, while the Directive caps it at three years from the opening of proceedings or the establishment of the estate. The conflict affects these entrepreneurs only; consumers who never ran a business are outside the mandatory scope (art. 1(2)(h), 1(4)), and the simplified procedure without a verification period is not affected.",
+   "defence": "Art. 23(3) allows longer periods where the main residence is protected or not realised, and the Act lets a debtor ask for the home not to be sold; but čl. 69 st. 3 applies to every debtor, not only in those cases. Art. 21(3) lets realisation of the estate continue after discharge, which does not permit postponing the discharge itself.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E182-01",
+  "a": {
+   "id": "E182-2",
+   "bylaw": "2026/142/1782",
+   "title": "100 m minimum distance for kiosks, vehicles, tents and stalls from an existing hospitality establishment, waived for the operator of that establishment (in force 1 January 2027)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 14 st. 3 (2026/142/1782)",
+   "bylaw_quote": "Prostori iz stavaka 1. i 2. ovoga članka ne mogu biti na udaljenosti manjoj od 100 m od postojećega ugostiteljskog objekta u građevini, zasebnom dijelu građevine ili poslovnom prostoru u kojem se obavlja ugostiteljska djelatnost",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 15 st. 2 t. (a) i st. 3 (i st. 6)",
+   "law_quote": "kvantitativnih ili teritorijalnih ograničenja, a posebno u obliku granica koje se utvrđuju s obzirom na populaciju ili minimalnu geografsku udaljenost između pružatelja usluga;",
+   "searched": "Compared with 2015/85/1648 čl. 14 st. 2, which had the 100 m rule without the exception for the incumbent; nn_search 'udaljenost* 100 ugostiteljsk* objekt*' found no other rule or stated justification in statute. Art. 14(5) of the new Act (hotels and camps) and the event exception were read.",
+   "explanation": "A minimum distance between providers is a territorial restriction that art. 15 allows only if it is justified by an overriding reason in the public interest and is proportionate; new ones are barred unless they meet those conditions (art. 15(6)). The 2026 Act keeps the rule and adds that it does not apply where the operator of the existing establishment (or its affiliates) runs the new outlet. A rule that keeps out only competitors of the incumbent serves an economic aim, which is hard to reconcile with necessity and consistency. It concerns outlets in kiosks, vehicles, tents, benches, carts and similar devices on public or private outdoor space, outside fairs and events.",
+   "defence": "The State could rely on protection of the urban environment, public order or traffic (art. 4(8)), and hotels and camps have their own exemption in st. 5. That does not readily explain why the same kiosk is acceptable within 100 m only when the incumbent runs it. The draft was notified under Directive 2015/1535, which under art. 15(7) also serves as notification but not as approval.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

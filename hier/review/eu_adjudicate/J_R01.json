@@ -1,0 +1,271 @@
+[
+ {
+  "key": "E01-11",
+  "batch": "E01",
+  "a": {
+   "id": "E01-12",
+   "bylaw": "2022/19/203",
+   "title": "Zakon o zaštiti potrošača",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 91. st. 1. (2026/59/728)",
+   "bylaw_quote": "Ako trgovac primjenjuje potpuno automatizirane mrežne alate",
+   "eu_celex": "32011L0083",
+   "law_provision": "Direktiva 2011/83/EU čl. 16.d st. 3.",
+   "law_quote": "Ako trgovac upotrebljava internetske alate, države članice osiguravaju da potrošač ima pravo zatražiti i dobiti ljudsku intervenciju",
+   "searched": "",
+   "explanation": "The Directive gives the right to human intervention whenever the trader uses online tools. The Act gives it only for fully automated tools. It also ties it to the pre-contract information of art. 88(1) rather than to the adequate explanations of art. 90.",
+   "defence": "Where a tool is not fully automated a human is arguably already involved, and the Directive's recitals mention automated tools such as chatbots. Recitals were not checked.",
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E01-11",
+   "bylaw": "2022/19/203",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 91. st. 1. Zakona, izmijenjen čl. 35. (2026/59/728), na snazi od 19. lipnja 2026.",
+   "bylaw_quote": "Ako trgovac primjenjuje potpuno automatizirane mrežne alate za informiranje potrošača o obavijestima iz članka 88. stavka 1. ovoga Zakona, kao što su chatbotovi, robotizirano savjetovanje ili slična sredstva, potrošač ima pravo zahtijevati i dobiti mogućnost komuniciranja s osobom",
+   "eu_celex": "32011L0083",
+   "eu_version": "02011L0083-20260927",
+   "law_provision": "Direktiva 2011/83/EU čl. 16.d st. 3.",
+   "law_quote": "Ako trgovac upotrebljava internetske alate, države članice osiguravaju da potrošač ima pravo zatražiti i dobiti ljudsku intervenciju u predugovornoj fazi",
+   "strongest_defence": "A right to a human makes sense only where no human is involved, so 'online tools' can be understood as automated ones. The link to art. 88(1) is harmless, because under art. 90(3) the explanations include that information. The defence is serious, but the operative text of the Directive has no word 'fully automated', and a partly automated tool would fall outside the Croatian rule.",
+   "reason": "The Croatian text is literally narrower than art. 16d(3). Whether that is a conflict depends on what the EU legislator meant by 'online tools', which the recitals of the amending Directive (EU) 2023/2673 may explain. Those recitals are not in the cache, and the consolidated text does not reproduce them. They should be read before this is reported.",
+   "one_line": "Croatian law gives the right to talk to a human only when the online tool is fully automated; EU law speaks of online tools in general, and it is unclear whether that is a real difference.",
+   "news": false
+  },
+  "cached": [
+   "32023L2673"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E03-05",
+  "batch": "E03",
+  "a": {
+   "id": "E03-6",
+   "bylaw": "2014/93/1872",
+   "title": "Annual leave not taken because of sickness lapses on 30 June of the following year",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 84 st. 4 i 5 (2014/93/1872)",
+   "bylaw_quote": "Godišnji odmor, odnosno dio godišnjeg odmora koji je prekinut ili nije korišten u kalendarskoj godini u kojoj je stečen, zbog bolesti te korištenja prava na rodiljni, roditeljski i posvojiteljski dopust",
+   "eu_celex": "32003L0088",
+   "law_provision": "Direktiva 2003/88/EZ čl. 7 st. 1",
+   "law_quote": "Države članice poduzimaju potrebne mjere kako bi svaki radnik imao pravo na plaćeni godišnji odmor u trajanju od najmanje četiri tjedna, ovisno o uvjetima za stjecanje prava i za odobravanje takvog odmora utvrđenim nacionalnim propisima i/ili praksom.",
+   "searched": "Read čl. 76-85. St. 5 extends the deadline only after maternity, parental, adoption or disabled-child leave, not after sickness.",
+   "explanation": "Leave not used because of illness must be taken by 30 June of the next year, and a worker still ill then has no extension and, if the employment continues, no payment. The entitlement to four weeks is thereby lost for a reason beyond the worker's control. The six-month carry-over is shorter than the leave year itself. CJEU case law on sickness and carry-over periods supports this but was not checked (not in the cache).",
+   "defence": "Art. 7(1) leaves conditions for granting leave to national law, so a carry-over deadline is permissible in principle, and courts may read st. 4 as not causing loss while the incapacity continues.",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E03-05",
+   "bylaw": "2014/93/1872",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "high",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 84 st. 4 i 5 (2014/93/1872)",
+   "bylaw_quote": "radnik ima pravo iskoristiti po povratku na rad, a najkasnije do 30. lipnja sljedeće kalendarske godine.",
+   "eu_celex": "32003L0088",
+   "eu_version": "32003L0088",
+   "law_provision": "Direktiva 2003/88/EZ čl. 7 st. 1",
+   "law_quote": "Države članice poduzimaju potrebne mjere kako bi svaki radnik imao pravo na plaćeni godišnji odmor u trajanju od najmanje četiri tjedna, ovisno o uvjetima za stjecanje prava i za odobravanje takvog odmora utvrđenim nacionalnim propisima i/ili praksom.",
+   "strongest_defence": "Strongest defence: art. 7(1) itself leaves the 'conditions for entitlement to, and granting of' leave to national law, and says nothing about carry-over or sickness. On the Directive's text alone a 30 June deadline is therefore not excluded. Whether it is excluded for a worker who was ill throughout depends on Court of Justice case law that is not in the cache.",
+   "reason": "The reading of čl. 84 is correct and current: leave missed through illness lapses on 30 June of the next year, and st. 5 extends the deadline only after maternity, parental, adoption and disabled-child leave. The article has not been amended since 2014. But the conflict rests on judgments, not on the wording of art. 7. To decide it one must read C-350/06, C-214/10 and C-337/10 (listed in README.txt as 62006CJ0350, 62010CJ0214 and 62010CJ0337; as I recall, not checked, they concern loss of leave during long illness and the minimum length of the carry-over period). If they say what I recall, this would be a high-severity finding; it should be the first one to re-check once the texts are available.",
+   "one_line": "Holiday missed because of illness is lost on 30 June of the next year even if the worker is still ill; whether EU law forbids this depends on court rulings we have not read.",
+   "news": true
+  },
+  "cached": [
+   "62006CJ0350",
+   "62010CJ0214",
+   "62010CJ0337"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E07-01",
+  "batch": "E07",
+  "a": {
+   "id": "E07-2",
+   "bylaw": "2023/137/1864",
+   "title": "Pravilnik o ambalaži i otpadnoj ambalaži, plastičnim proizvodima za jednokratnu uporabu i ribolovnom alatu",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 29 st. 3 i čl. 40 st. 4 (2023/137/1864)",
+   "bylaw_quote": "(3) Otpadna ambalaža koja je neopasni otpad i koja je sakupljena na teritoriju Republike Hrvatske, a za koju postoje kapaciteti za oporabu postupkom recikliranja, mora se oporabiti postupkom recikliranja u Republici Hrvatskoj.",
+   "eu_celex": "32008L0098",
+   "law_provision": "Direktiva 2008/98/EZ čl. 16 st. 1 (ograničenja izlaznih pošiljki)",
+   "law_quote": "Države članice također mogu ograničiti i izlazne pošiljke otpada iz razloga utjecaja na okoliš, kako se navodi u Uredbi (EZ) br. 1013/2006.",
+   "searched": "",
+   "explanation": "The provision forbids sending non-hazardous packaging waste collected in Croatia to recycling in another Member State whenever domestic capacity exists. Union waste law allows restrictions on outgoing shipments only on environmental grounds through the waste shipment rules, not as a blanket reservation of recyclable waste for domestic recyclers. Article 40(4) confirms the scheme by letting the organisation send abroad only hazardous packaging waste or treatment residues when domestic capacity is lacking. This is an export ban on goods (TFEU Art. 35, not checked here) aimed at keeping material in the national industry.",
+   "defence": "It could be defended as a proximity/environmental measure under the waste hierarchy and producer-responsibility system, but the text states no environmental condition, and green-listed recyclable waste is normally free to move for recovery (the current Waste Shipment Regulation was not checked).",
+   "confidence": "argument",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E07-01",
+   "bylaw": "2023/137/1864",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "high",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 29 st. 3 (2023/137/1864)",
+   "bylaw_quote": "(3) Otpadna ambalaža koja je neopasni otpad i koja je sakupljena na teritoriju Republike Hrvatske, a za koju postoje kapaciteti za oporabu postupkom recikliranja, mora se oporabiti postupkom recikliranja u Republici Hrvatskoj.",
+   "eu_celex": "32008L0098",
+   "eu_version": "02008L0098-20251016",
+   "law_provision": "Direktiva 2008/98/EZ čl. 16 st. 1 podst. 2",
+   "law_quote": "Države članice također mogu ograničiti i izlazne pošiljke otpada iz razloga utjecaja na okoliš, kako se navodi u Uredbi (EZ) br. 1013/2006.",
+   "strongest_defence": "The rule may be only an instruction to the Fund's own producer-responsibility scheme (Article 25(2) lets the Fund dispose of the packaging waste), and the bylaw elsewhere accepts recycling in other Member States (Articles 4(1)(23)(d) and 10(8)). This does not clearly succeed, because Article 29(3) is worded as a general duty with no environmental condition, but it cannot be dismissed without the texts named in the reason.",
+   "reason": "On its face the bylaw reserves recyclable non-hazardous packaging waste for Croatian recyclers whenever they have capacity. The quoted sentence of the Directive only permits restrictions on environmental grounds and refers to the shipment regulation; it does not itself prohibit other restrictions. In the cached text of Regulation 1013/2006, listed waste for recovery needs only accompanying information (Articles 3(2) and 18), and objections under Article 12 belong to the notification procedure, which supports the finding. But our metadata show that regulation replaced by Regulation (EU) 2024/1157, with 21 May 2026 as an end date, and the new text is not in the cache. The decision depends on Regulation 2024/1157, Articles 35 and 36 TFEU and the judgment in case 62012CJ0292 (listed in the README as interpreting this Directive); none of them was checked. Article 40(4) concerns hazardous packaging waste, a different regime, and does not prove the point.",
+   "one_line": "A Croatian rule says packaging waste collected in Croatia must be recycled in Croatia if there is capacity; whether EU law allows that depends on the new waste shipment regulation, which we could not read.",
+   "news": true
+  },
+  "cached": [
+   "32024R1157",
+   "62012CJ0292"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E10-00",
+  "batch": "E10",
+  "a": {
+   "id": "E10-1",
+   "bylaw": "2026/22/254",
+   "title": "Zakon o kreditnim institucijama",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 20 st. 1 and 4-7, read with čl. 12 st. 1 t. 18 and čl. 348 st. 1 t. 1 (2026/22/254)",
+   "bylaw_quote": "Zahtjev za izdavanje odobrenja za pružanje financijske usluge iz članka 12. stavka 1. točke 18. ovoga Zakona, zajedno s informacijama i dokumentacijom iz članka 60. stavka 7. Uredbe (EU) 2023/1114",
+   "eu_celex": "32023R1114",
+   "law_provision": "Uredba (EU) 2023/1114 čl. 60 st. 1 and 8",
+   "law_quote": "Kreditna institucija može pružati usluge povezane s kriptoimovinom ako najmanje 40 radnih dana prije prvog pružanja tih usluga nadležnom tijelu svoje matične države članice dostavi informacije iz stavka 7.",
+   "searched": "grep of the 2026 law for 2023/1114, 'članka 20.' and 'bez odobrenja za pružanje'; 2024/85/1473 grep for 'kreditna institucija' and 'članak 60' (čl. 58 t. 4 penalises only breach of MiCA art. 60(1), no approval procedure there); čl. 386 transitional provisions.",
+   "explanation": "A Croatian credit institution that wants to provide crypto-asset services must obtain a prior HNB approval (čl. 20 st. 1: every financial service, before court registration), with a HANFA opinion, refusal grounds (čl. 21) and a six-month decision period that does not run while HANFA prepares its opinion. MiCA art. 60 replaces authorisation with a notification: the institution may start 40 working days after a complete notification, and the authority only checks completeness within 20 working days. The national law turns a directly applicable right into a licensing procedure that can take several times longer and can end in refusal. It applies only to credit institutions with a registered office in Croatia.",
+   "defence": "CRD Annex I point 17 lists crypto-asset services as an activity of credit institutions and Member States define the scope of a bank's authorisation; the HNB approval could be read as the CRD-side scope extension, with MiCA notification contained in it. That reading is hard to reconcile with art. 60(1), which leaves no room for a second approval, and with the 2024 implementing act, which sanctions only breach of art. 60(1).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  },
+  "first": {
+   "key": "E10-00",
+   "bylaw": "2026/22/254",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "high",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 20 st. 1 and 4-7, čl. 12 st. 1 t. 18, čl. 21, čl. 348 st. 1 t. 1 and st. 2 (2026/22/254)",
+   "bylaw_quote": "Kreditna institucija sa sjedištem u Republici Hrvatskoj dužna je, prije upisa u sudski registar financijske usluge koju namjerava pružati, dobiti odobrenje za pružanje te financijske usluge u skladu s ovim Zakonom.",
+   "eu_celex": "32023R1114",
+   "eu_version": "02023R1114-20240109",
+   "law_provision": "Uredba (EU) 2023/1114 čl. 60 st. 1, 8 and 10",
+   "law_quote": "Kreditna institucija može pružati usluge povezane s kriptoimovinom ako najmanje 40 radnih dana prije prvog pružanja tih usluga nadležnom tijelu svoje matične države članice dostavi informacije iz stavka 7.",
+   "strongest_defence": "The HNB approval is not a MiCA authorisation but the national scope of the banking licence, which EU law leaves to Member States. Read texts support this: MiCA art. 146 itself added crypto-asset services to CRD Annex I (now point 17); CRD art. 8(1) lets Member States set the requirements for the licence and art. 33 speaks of Annex I activities 'covered by the authorisation'; Regulation 468/2014 art. 78(5) expressly foresees additional national authorisation requirements for activities other than deposits and credit; MiCA art. 60(10) disapplies only MiCA's own arts. 62-64, 67, 83 and 84. This defence is strong enough to block confirmation. It would be decisive if the MiCA recitals say that the notification leaves national CRD licensing procedures untouched; I recall a recital to that effect, but it is not checked, because the cached MiCA text has no recitals.",
+   "reason": "The Croatian text was read correctly: a Croatian bank needs an HNB approval, given within six months of a complete application (clock stopped while HANFA prepares its opinion, at most 12 months from filing) and refusable under art. 21, while MiCA art. 60(1) lets it start 40 working days after a complete notification. The strongest point for the finding is art. 20(4)-(6): HANFA is asked whether the bank will meet MiCA Title V, which looks like the prior assessment that art. 60 replaced. But nothing in the MiCA articles disapplies national bank-licensing rules, and MiCA art. 146 with CRD arts. 8 and 33 points the other way. The answer depends on the MiCA recitals, which exist only in the text as published (32023R1114); if they preserve national procedures for Annex I services, this row is REJECTED.",
+   "one_line": "Since 13 March 2026 a Croatian bank needs a central-bank approval, which can take six months or more, before offering crypto services, although the EU crypto regulation speaks only of a notice 40 working days ahead; whether EU law still allows such a national licensing step is not settled by the texts we have.",
+   "needs": [
+    "32023R1114"
+   ],
+   "news": true
+  },
+  "cached": [
+   "32023R1114"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E10-01",
+  "batch": "E10",
+  "a": {
+   "id": "E10-2",
+   "bylaw": "2026/22/254",
+   "title": "Zakon o kreditnim institucijama",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 20 st. 1, read with čl. 12 st. 1 t. 16 and 17 (2026/22/254)",
+   "bylaw_quote": "Kreditna institucija sa sjedištem u Republici Hrvatskoj dužna je, prije upisa u sudski registar financijske usluge koju namjerava pružati, dobiti odobrenje za pružanje te financijske usluge u skladu s ovim Zakonom.",
+   "eu_celex": "32023R1114",
+   "law_provision": "Uredba (EU) 2023/1114 čl. 17 st. 1 and 4; čl. 48 st. 1 and 6",
+   "law_quote": "Kreditna institucija koja izdaje tokene vezane uz imovinu, uključujući značajne tokene vezane uz imovinu, ne podliježe člancima 16., 18., 20., 21., 24., 35., 41. i 42.",
+   "searched": "grep of the 2026 law for 'članka 20.' and ART/EMT definitions; no carve-out for t. 16 or 17 found in čl. 14, 20, 21 or 386; 2024/85/1473 čl. 63 t. 2 sanctions breach of MiCA art. 17.",
+   "explanation": "Issuing asset-referenced tokens and e-money tokens are listed as financial services, so a Croatian bank needs a separate HNB service approval before doing either. MiCA art. 17 requires from a bank only approval of each white paper and a 90-working-day notification, and expressly disapplies the authorisation articles (16, 18, 20, 21); art. 48 requires the existing bank licence, a white paper and a 40-working-day notification. The extra approval, with its own refusal grounds in čl. 21, is not provided for.",
+   "defence": "For e-money tokens, issuing electronic money is an Annex I CRD activity that a Member State may make part of the scope of the bank licence, which art. 48(1)(a) refers to. For asset-referenced tokens the white-paper approval already gives the HNB a veto, so the practical extra burden may be small.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E10-01",
+   "bylaw": "2026/22/254",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 20 st. 1, čl. 12 st. 1 t. 16 and 17, čl. 21 (2026/22/254)",
+   "bylaw_quote": "Kreditna institucija sa sjedištem u Republici Hrvatskoj dužna je, prije upisa u sudski registar financijske usluge koju namjerava pružati, dobiti odobrenje za pružanje te financijske usluge u skladu s ovim Zakonom.",
+   "eu_celex": "32023R1114",
+   "eu_version": "02023R1114-20240109",
+   "law_provision": "Uredba (EU) 2023/1114 čl. 17 st. 1 and 4; čl. 48 st. 1 and 6",
+   "law_quote": "Kreditna institucija koja izdaje tokene vezane uz imovinu, uključujući značajne tokene vezane uz imovinu, ne podliježe člancima 16., 18., 20., 21., 24., 35., 41. i 42.",
+   "strongest_defence": "Same as E10-00: art. 17(4) disapplies MiCA's own authorisation articles, not national bank-licensing law; MiCA art. 146 put both activities into CRD Annex I (points 15 and 16), CRD art. 33 links Annex I activities to what the licence covers, and Regulation 468/2014 art. 78(5) accepts additional national authorisations. For e-money tokens the defence is even stronger: art. 48(1)(a) presupposes a licence as a credit institution, and art. 48(2) treats the tokens as electronic money. I recall a MiCA recital saying that national CRD procedures continue to apply to banks issuing asset-referenced tokens, complemented by the notification; it is not checked (no recitals in the cached text).",
+   "reason": "Art. 20(1) with art. 12(1) t. 16-17 does require an HNB approval for the service on top of what MiCA arts. 17 and 48 prescribe (white-paper approval and 90 working days' notice for asset-referenced tokens, white paper and 40 working days' notice for e-money tokens). No article of MiCA says that this national scope-of-licence step is excluded, and MiCA art. 146 suggests the legislator expected these activities to sit inside the banking licence. The point turns on the MiCA recitals, available only in the text as published. For asset-referenced tokens the HNB already has a veto through the white paper, so even if the finding held, the added burden would be limited.",
+   "one_line": "A Croatian bank needs a separate central-bank approval before issuing asset-referenced or e-money tokens, on top of the white paper and notice the EU crypto regulation requires; the texts we have do not settle whether that extra national step is allowed.",
+   "needs": [
+    "32023R1114"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32023R1114"
+  ],
+  "missing": []
+ },
+ {
+  "key": "E10-03",
+  "batch": "E10",
+  "a": {
+   "id": "E10-4",
+   "bylaw": "2026/22/254",
+   "title": "Zakon o kreditnim institucijama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 7 (2026/22/254)",
+   "bylaw_quote": "Hrvatska narodna banka poništava potvrdu kojom je utvrđeno da je zahtjev uredan te u skladu sa stavkom 3. ovoga članka poziva podnositelja zahtjeva da zahtjev nadopuni u primjerenom roku.",
+   "eu_celex": "32013L0036",
+   "law_provision": "Direktiva 2013/36/EU čl. 22 st. 2 and 3",
+   "law_quote": "Taj prekid ne smije biti dulji od 20 radnih dana. Nadležna tijela mogu prema svojem nahođenju postaviti daljnje zahtjeve za dopunu ili pojašnjenje informacija, ali se razdoblje procjene zbog toga ne prekida.",
+   "searched": "Read čl. 34, 35 and 36 of the law for any limit on the annulment; none found.",
+   "explanation": "When new facts arise on the applicant's side during the assessment, the HNB annuls the completeness confirmation, asks for a supplement and, after a new confirmation, a fresh 60-working-day period starts (st. 4 and 6). There is no time limit for the supplement and no limit on repetition. Under CRD art. 22 the period runs from the written acknowledgement and may only be interrupted once, for a capped time.",
+   "defence": "A material change in the facts can be treated as a new notification (a different proposed acquisition), to which a new period applies; the directive does not expressly address changes made by the acquirer itself.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  },
+  "first": {
+   "key": "E10-03",
+   "bylaw": "2026/22/254",
+   "verdict": "UNSURE",
+   "confidence": "pitanje",
+   "severity": "medium",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 7, read with st. 3, 4 and 6 (2026/22/254)",
+   "bylaw_quote": "Ako se tijekom postupka odlučivanja o zahtjevu za stjecanje kvalificiranog udjela na strani podnositelja zahtjeva pojave nove činjenice i okolnosti koje utječu na postupak, Hrvatska narodna banka poništava potvrdu kojom je utvrđeno da je zahtjev uredan",
+   "eu_celex": "32013L0036",
+   "eu_version": "02013L0036-20260711",
+   "law_provision": "Direktiva 2013/36/EU čl. 22 st. 2 and 3",
+   "law_quote": "Nadležna tijela mogu prema svojem nahođenju postaviti daljnje zahtjeve za dopunu ili pojašnjenje informacija, ali se razdoblje procjene zbog toga ne prekida.",
+   "strongest_defence": "The directive's clock runs from a complete notification of a given proposed acquisition (art. 22(1)-(2), art. 23(4)). If the facts change on the acquirer's side, the file no longer describes the acquisition that was notified, and a materially changed proposal can be treated as a new notification with a new period; the directive says nothing on this. Read that way, 'new facts affecting the procedure' can be limited to material changes and applied in conformity with the directive. This defence stands for a changed transaction, but not for every new fact about an unchanged one.",
+   "reason": "The Croatian wording is wider than the defence: any new fact on the applicant's side that affects the procedure obliges the HNB to annul the completeness confirmation, with no cap on the supplement or on repetition, and a new 60-working-day period follows a new confirmation. For an unchanged acquisition that would empty the caps of art. 22(2)-(3). But the directive does not regulate changes made by the acquirer, and a conforming reading is available, so the texts do not prove a conflict. What would decide it is not in the cache: the HNB decision on qualifying holdings (NN 115/2026, no. 1377), the recitals of Directives 2007/44/EC and 2013/36/EU, and the ESAs' joint guidelines on acquisitions (none checked). The rule has existed since NN 151/2022 (art. 12).",
+   "one_line": "If new facts arise on the buyer's side during review of a major bank stake, the Croatian central bank must cancel its completeness confirmation and the 60-working-day review starts again; the EU directive does not say whether that is allowed.",
+   "needs": [
+    "32007L0044",
+    "32013L0036"
+   ],
+   "news": false
+  },
+  "cached": [
+   "32007L0044",
+   "32013L0036"
+  ],
+  "missing": []
+ }
+]

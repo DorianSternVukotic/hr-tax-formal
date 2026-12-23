@@ -1,0 +1,24 @@
+[
+ {
+  "key": "E183-00",
+  "a": {
+   "id": "E183-1",
+   "bylaw": "2017/70/1658",
+   "title": "Zakon o osiguranju radničkih tražbina",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 26. st. 4. (2017/70/1658)",
+   "bylaw_quote": "prava propisana u slučaju otvaranja stečajnog postupka nad poslodavcem po ovom Zakonu ne mogu ostvariti članovi uprave trgovačkog društva, član upravnog odbora, izvršni direktor i upravitelj zadruge, bez obzira na vrijeme kada su te poslove obavljali.",
+   "eu_celex": "32008L0094",
+   "law_provision": "Direktiva 2008/94/EZ čl. 12. točka (c) (uz čl. 1. st. 2. i čl. 12. točku (a))",
+   "law_quote": "u slučajevima gdje je zaposlenik, sam ili zajedno sa svojim bliskim rođacima, bio imatelj značajnog dijela poslodavčevog poduzeća ili pogona i izvršavao značajan utjecaj na njegovo poslovanje.",
+   "searched": "Checked 2023/18/304 (does not amend čl. 26); nn_search 'članovi uprave izvršni direktor radnici stečaj* tražbin* isplat*' --laws-only: no hits restoring the right elsewhere.",
+   "explanation": "A person who has ever been a management or administrative board member, executive director or cooperative manager is barred from every guarantee payment in the employer's bankruptcy, whenever the office was held. The bar applies without any test of ownership, influence, collusion or abuse, so it also reaches someone who left the office years earlier and was later an ordinary unpaid employee. The Directive allows refusal for a personal stake only where the employee held an essential part of the undertaking and had considerable influence on it, and excluding whole categories under Article 1(2) requires equivalent protection, which Croatia does not provide in this Act.",
+   "defence": "Article 2(2) leaves the definition of 'employee' to national law and Article 12(a) permits measures against abuse; board members may be treated as not being employees or as responsible for the insolvency. That hardly covers a bar applying regardless of when the office was held. CJEU case law listed in README.txt (e.g. 62021CJ0101) not checked.",
+   "needs": [
+    "62021CJ0101"
+   ],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ }
+]

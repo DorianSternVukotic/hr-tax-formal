@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E128-00",
+  "bylaw": "2015/78/1489",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 62 st. 2, uz st. 3 (2019/110/2215 čl. 22)",
+  "bylaw_quote": "obavljaju bez posebnog ovlaštenja ili ako obrazovanje i stručno osposobljavanje koji dovode do te profesije nisu regulirani, umjesto dokaza iz stavka 1. podstavka 4. ovoga članka uz izjavu se prilaže dokaz da je podnositelj izjave profesionalne poslove obavljao",
+  "eu_celex": "32005L0036",
+  "eu_version": "02005L0036-20251029",
+  "law_provision": "Direktiva 2005/36/EZ čl. 5 st. 1 toč. (b) druga rečenica, uz čl. 7 st. 2 toč. (d)",
+  "law_quote": "Uvjet godine dana obavljanja profesije ne primjenjuje se ako je obavljanje profesije ili obrazovanje i osposobljavanje za tu profesiju regulirano.",
+  "strongest_defence": "The general recognition law has the correct rule (Zakon o reguliranim profesijama čl. 6 st. 2, 2015/82/1569, and čl. 7 st. 3 toč. d), 2023/123/1698: profession and training both unregulated), čl. 65 st. 1 of this Act sends the chamber to that law for the check of qualifications, and čl. 62 st. 2 could be read as offering an easier alternative proof. It does not succeed: čl. 62 st. 2 says 'ako ... ili ako ...', which cannot be read as 'and' without rewriting it; it replaces the proof of qualifications ('umjesto ... se prilaže') instead of adding an option; and under st. 3 the provider may start only with complete documentation. The reference in čl. 65 concerns the check of the qualification, not the list of documents. The correct general rule therefore coexists with a contrary special rule, which caps the severity at medium.",
+  "reason": "Article 5(1)(b) of the Directive excludes the one-year condition as soon as either the profession or the training for it is regulated in the state of establishment, and Article 7(2)(d) lets the host state ask for that proof only in Article 5(1)(b) cases. The Act turns the exception around: the proof is demanded as soon as either element is missing. This wording was introduced by 2019/110/2215 čl. 22, no later act amending this law was found in the index up to NN 146/2026, and čl. 62 is not among the articles flagged as shaky. A provider whose training is regulated but whose profession is not must therefore prove a year of practice that the Directive excludes. A profession regulated without a 'special authorisation' (for example only by title protection) is caught as well. The chambers' own general acts on temporary services are not in the cache and were not checked.",
+  "one_line": "Since November 2019 the Croatian act on planning and building professions, read literally, asks architects, planners and engineers from other EEA states who come to work temporarily to prove one year of practice in the last ten if either their profession needs no special authorisation or their training is not regulated at home, while the EU directive allows this only when neither the profession nor the training is regulated; the general Croatian law on recognition of qualifications states the rule correctly, and people who have that year of practice lose nothing but the extra paperwork.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E128-01",
+  "bylaw": "2015/78/1489",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 62 st. 1 podst. 2 (2019/110/2215 čl. 22)",
+  "bylaw_quote": "potvrdu da njezin nositelj ima poslovni nastan u državi ugovornici EGP-a u svrhu obavljanja poslova prostornog uređenja, projektiranja i/ili stručnog nadzora građenja, odnosno poslova kontrole projekata u svojstvu ovlaštene osobe",
+  "eu_celex": "32005L0036",
+  "eu_version": "02005L0036-20251029",
+  "law_provision": "Direktiva 2005/36/EZ čl. 7 st. 2 toč. (b)",
+  "law_quote": "potvrda da njezin nositelj ima poslovni nastan u državi članici u svrhu obavljanja djelatnosti o kojima je riječ i da u trenutku izdavanja potvrde nema čak ni privremenu zabranu obavljanja tih djelatnosti",
+  "strongest_defence": "The Act itself shows that 'ovlaštena osoba' does not mean the holder of a formal authorisation. In the next paragraph (čl. 62 st. 2) it calls 'strana ovlaštena osoba' precisely the person who comes from a state where the work is done 'bez posebnog ovlaštenja'. In the second indent the phrase can therefore be read as a person lawfully entitled to do the work in the state of establishment, which matches the lawful establishment required by Article 5(1)(a) of the Directive. This defence stands.",
+  "reason": "The finding depends on reading 'u svojstvu ovlaštene osobe' as a requirement of formal authorisation at home. That reading would leave čl. 62 st. 2 without effect, because nobody from a non-regulating state could ever file complete documents, although that paragraph was written for such persons. The reading that keeps both paragraphs working agrees with the Directive and with čl. 7 st. 3 toč. b) of the general recognition law (2023/123/1698), which asks only for establishment for the profession or activities concerned. What remains is imprecise drafting.",
+  "one_line": "The Croatian act asks temporary providers from other EEA states for a certificate that they are established 'as an authorised person', but the next paragraph uses the same term for people from states that require no authorisation, so it can be read in line with the directive.",
+  "needs": [],
+  "news": false
+ }
+]

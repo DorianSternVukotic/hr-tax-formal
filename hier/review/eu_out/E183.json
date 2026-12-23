@@ -1,0 +1,55 @@
+[
+ {
+  "id": "E183-1",
+  "bylaw": "2017/70/1658",
+  "title": "Zakon o osiguranju radničkih tražbina",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 26. st. 4. (2017/70/1658)",
+  "bylaw_quote": "prava propisana u slučaju otvaranja stečajnog postupka nad poslodavcem po ovom Zakonu ne mogu ostvariti članovi uprave trgovačkog društva, član upravnog odbora, izvršni direktor i upravitelj zadruge, bez obzira na vrijeme kada su te poslove obavljali.",
+  "eu_celex": "32008L0094",
+  "law_provision": "Direktiva 2008/94/EZ čl. 12. točka (c) (uz čl. 1. st. 2. i čl. 12. točku (a))",
+  "law_quote": "u slučajevima gdje je zaposlenik, sam ili zajedno sa svojim bliskim rođacima, bio imatelj značajnog dijela poslodavčevog poduzeća ili pogona i izvršavao značajan utjecaj na njegovo poslovanje.",
+  "searched": "Checked 2023/18/304 (does not amend čl. 26); nn_search 'članovi uprave izvršni direktor radnici stečaj* tražbin* isplat*' --laws-only: no hits restoring the right elsewhere.",
+  "explanation": "A person who has ever been a management or administrative board member, executive director or cooperative manager is barred from every guarantee payment in the employer's bankruptcy, whenever the office was held. The bar applies without any test of ownership, influence, collusion or abuse, so it also reaches someone who left the office years earlier and was later an ordinary unpaid employee. The Directive allows refusal for a personal stake only where the employee held an essential part of the undertaking and had considerable influence on it, and excluding whole categories under Article 1(2) requires equivalent protection, which Croatia does not provide in this Act.",
+  "defence": "Article 2(2) leaves the definition of 'employee' to national law and Article 12(a) permits measures against abuse; board members may be treated as not being employees or as responsible for the insolvency. That hardly covers a bar applying regardless of when the office was held. CJEU case law listed in README.txt (e.g. 62021CJ0101) not checked.",
+  "needs": [
+   "62021CJ0101"
+  ],
+  "confidence": "sigurno",
+  "severity": "high"
+ },
+ {
+  "id": "E183-2",
+  "bylaw": "2017/70/1660",
+  "title": "Zakon o zaštiti od nasilja u obitelji",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 8. st. 8. (2017/70/1660)",
+  "bylaw_quote": "Osoba od povjerenja je zakonski zastupnik ili druga punoljetna osoba po izboru žrtve nasilja u obitelji, osim ako je predložena ili pozvana u svojstvu svjedoka.",
+  "eu_celex": "32012L0029",
+  "law_provision": "Direktiva 2012/29/EU čl. 20. točka (c)",
+  "law_quote": "da žrtve prate njihovi zakonski zastupnici i osoba koju odaberu, osim ako je donesena drukčija obrazložena odluka",
+  "searched": "nn_search 'osoba od povjerenja svjedok*' --laws-only: the criminal procedure amendment 2013/145/3090 has the same definition; Zakon o sudovima za mladež čl. 115 concerns only child witnesses. Other points of ZZNO čl. 6 were compared with Directive čl. 4, 6, 8, 18-24; rights not listed there (individual assessment and the like) are reachable through čl. 3 and čl. 6 st. 1 točka 16.",
+  "explanation": "The definition automatically removes the legal representative or chosen companion whenever that person is proposed or summoned as a witness, which in domestic violence cases is often the closest relative. The Directive lets the accompaniment be refused only by a reasoned decision in the individual case.",
+  "defence": "The Directive protects victims of criminal offences, while this Act governs misdemeanour proceedings (although čl. 2 says it transposes the Directive). Keeping witnesses out of another witness's examination is an ordinary rule of evidence that a court could apply by reasoned decision, and the victim may still choose another person and have a representative (čl. 6 st. 1 točka 8).",
+  "needs": [],
+  "confidence": "pitanje",
+  "severity": "low"
+ },
+ {
+  "id": "E183-3",
+  "bylaw": "2015/103/1992",
+  "title": "Obiteljski zakon",
+  "category": "none",
+  "bylaw_provision": "čl. 224, 225, 240, 247, 248 (2015/103/1992)",
+  "bylaw_quote": null,
+  "eu_celex": "32024R1347",
+  "law_provision": "Uredba (EU) 2024/1347 čl. 33.; Direktiva 2012/29/EU čl. 24.",
+  "law_quote": null,
+  "searched": "Keyword search of our consolidated OZ for guardianship, unaccompanied or foreign children, conflict of interest and violence; nn_search 'maloljetn* pratnje skrbni*'; read ZMPZ amendment 2026/59/732 (new čl. 17).",
+  "explanation": "No conflict found. Guardianship of unaccompanied minors is covered by OZ čl. 224-225 and 240(1) točka 7 together with ZMPZ čl. 17 as amended in 2026 (vetting, training, caseload limit, complaints). Child victims with conflicting parental interests can get a special guardian under čl. 240(1) točka 8 and ZZNO čl. 6(5). Directive 2008/94 does not concern this Act. Not assessed: the foreign-adopter restriction in čl. 186(2)-(3), because no EU act in the batch governs adoption and the TFEU text is not among the inputs.",
+  "defence": "",
+  "needs": [],
+  "confidence": "argument",
+  "severity": "low"
+ }
+]

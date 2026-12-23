@@ -1,0 +1,246 @@
+[
+ {
+  "key": "E156-00",
+  "a": {
+   "id": "E156-1",
+   "bylaw": "2009/65/1454",
+   "title": "Zakon o biogorivima za prijevoz",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 8 st. 4 t. 6 (2021/52/1055)",
+   "bylaw_quote": "mora iznositi najmanje 0,2 % u 2022. godine, 1 % u 2025. godini te 3,5 % u 2030. godini",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 25 st. 1 (kako je izmijenjena Direktivom (EU) 2023/2413)",
+   "law_quote": "od najmanje 1 % 2025., odnosno 5,5 % 2030., od čega je 2030. udio od najmanje 1 postotnog boda iz obnovljivih goriva nebiološkog podrijetla.",
+   "searched": "data/nn_index.jsonl titles 2022-2026 (no later amendment of the law); nn_search: '2023/2413', 'napredn* biogoriv*', 'intenzitet* stakleničk*', 'intenzitet* stakleničk* plinov* 14,5'; hits in the 2025 climate, energy-efficiency and market laws set no transport supply obligation.",
+   "explanation": "Since RED III (transposition deadline 21 May 2025) the supplier obligation must reach 29 % renewable energy in transport or a 14.5 % GHG-intensity cut by 2030, and a combined 5.5 % of advanced biofuels and RFNBOs in 2030 with at least 1 point RFNBO. The law still fixes the RED II value of 3.5 % advanced biofuels for 2030, has no RFNBO sub-target and leaves the overall share to the national plan. It also keeps the RED II basis of the obligation (only petrol and diesel distributors, road and rail denominator).",
+   "defence": "The overall share is set in the integrated national energy and climate plan, which may already carry higher values, and the 2030 figures are not yet due; 3.5 % is only a statutory minimum.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-01",
+  "a": {
+   "id": "E156-2",
+   "bylaw": "2009/65/1454",
+   "title": "Zakon o biogorivima za prijevoz",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 8 st. 4 t. 3 (2021/52/1055)",
+   "bylaw_quote": "dok se, uz iznimku goriva proizvedenih iz kultura za proizvodnju hrane i hrane za životinje, energija goriva iz obnovljivih izvora isporučenih u sektoru zrakoplovstva i pomorstva uračunava u 1,2 puta većoj vrijednosti od stvarno potrošene energije",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 27 st. 2 toč. (e)",
+   "law_quote": "smatra se da je udio naprednih biogoriva i bioplina proizvedenih iz sirovina navedenih u dijelu A Priloga IX. isporučenih zračnom načinu prijevoza i pomorskom načinu prijevoza 1,2 puta veći od njihova energetskog sadržaja te da je udio obnovljivih goriva nebiološkog podrijetla isporučenih zračnom načinu prijevoza i pomorskom načinu prijevoza 1,5 puta veći",
+   "searched": "nn_search '2023/2413', 'obnovljiv* nebiološk* podrijetl*'; no later provision changes the multipliers. 2026/77/900 (maritime fuels regulation) has no such rule (grep).",
+   "explanation": "RED III narrowed the 1.2 multiplier in aviation and maritime to advanced biofuels (Annex IX part A) and raised it to 1.5 for RFNBOs. The law still gives 1.2 to every non-food renewable fuel and gives RFNBOs only 1.2. Obliged parties can over-count other fuels and under-count RFNBOs when meeting their share.",
+   "defence": "The wording was correct under RED II, and the 1.5 multiplier belongs to the RED III target system that Croatia has not yet built; little aviation or maritime fuel is in the obligation.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-02",
+  "a": {
+   "id": "E156-3",
+   "bylaw": "2009/65/1454",
+   "title": "Zakon o biogorivima za prijevoz",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 23 (obveza stavljanja na tržište; 2021/52/1055)",
+   "bylaw_quote": null,
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 25 st. 4",
+   "law_quote": "Države članice uspostavljaju mehanizam kojim se opskrbljivačima gorivom na njihovu državnom području omogućuje razmjena jedinica za opskrbu sektora prometa obnovljivom energijom.",
+   "searched": "nn_search 'punionic* obnovljiv* jedinic*', 'punionic* biogoriv*', 'opskrbljivač* gorivom punionic*', 'jedinic* opskrbu sektor* prometa obnovljiv*' (no hit), 'razmjen* jedinic* obnovljiv* energij* prijevoz*'; grep of 2022/63/909, 2021/138/2272, 2026/77/900. Read law art. 23 and 28 and bylaw 2021/88/1624 art. 11, 13, 16: electricity counts only from the obliged party's own public chargers; an obligation can be handed to a third party by written contract.",
+   "explanation": "Directive requires a credit mechanism and says operators supplying renewable electricity to vehicles through public charging points receive credits whether or not they are obliged, and may sell them. Croatian law has no credits: electricity counts only when the obliged fuel distributor uses its own public chargers. An independent charge-point operator therefore gets nothing to sell. The deadline passed on 21 May 2025.",
+   "defence": "Art. 23(4) lets an obliged party transfer its obligation by contract to a third person, which could include a charge-point operator and give it a paid role; that is only bilateral and Art. 23(3) still speaks of the obliged party's own chargers.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E156-03",
+  "a": {
+   "id": "E156-4",
+   "bylaw": "2009/65/1454",
+   "title": "Zakon o biogorivima za prijevoz",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 25 st. 3 (2021/52/1055); Pravilnik 2021/88/1624 čl. 12 st. 2",
+   "bylaw_quote": null,
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 31.a st. 2",
+   "law_quote": "Države članice od relevantnih gospodarskih subjekata zahtijevaju da u bazu podataka Unije pravodobno unose točne informacije o izvršenim transakcijama i svojstvima održivosti goriva koja su predmetom tih transakcija",
+   "searched": "nn_search 'baz* podataka unije goriv*', 'Unijin* baz* podataka', 'baz* podataka biogoriv*'; grep 'baz[auie] podataka' in 2025/78/1017, 2023/28/471, 2021/138/2272, 2021/88/1625: no hit outside law art. 25(3) and bylaw 1624 art. 12(2).",
+   "explanation": "Member States must require all relevant economic operators to enter transactions and sustainability data in the Union database, from production to placing on the market. Croatian rules impose this only on obliged parties (fuel distributors), and only for checking their share. Producers and traders of biofuels and feedstock intermediaries have no national duty. A similar duty already existed in RED II art. 28(2).",
+   "defence": "Voluntary schemes recognised by the Commission and Regulation (EU) 2022/996 require certified operators to register transactions in the database, so the gap has little practical effect.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-04",
+  "a": {
+   "id": "E156-5",
+   "bylaw": "2021/88/1625",
+   "title": "Pravilnik o načinu i uvjetima primjene zahtjeva održivosti u proizvodnji i korištenju biogoriva",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 8 st. 8 toč. (a) (2021/88/1625)",
+   "bylaw_quote": "i. stranka je Pariškog sporazuma,",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 29 st. 7 toč. (a)",
+   "law_quote": "zemlja ili regionalna organizacija za gospodarske integracije iz koje potječe šumska biomasa je stranka Pariškog sporazuma i:",
+   "searched": "nn_search 'bioraznolik* šum* biogoriv*'; the same alternative list appears in Zakon o obnovljivim izvorima (2025/78/1017, art. 28.a(13)), which does not cure it.",
+   "explanation": "The directive requires that the country of origin is a Party to the Paris Agreement AND either has an NDC covering land use or has laws under art. 5 of the Agreement with LULUCF emissions not above removals. The bylaw lists these as three alternatives (i, ii 'ili' iii), so forest biomass from any Party qualifies with neither. The bylaw copies the Croatian text before corrigendum C1 (OJ L 311, 25.9.2020), which predates the bylaw.",
+   "defence": "A list joined only by 'ili' before the last item can be read as 'i and (ii or iii)', and courts must read it in line with the corrected directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-05",
+  "a": {
+   "id": "E156-6",
+   "bylaw": "2021/88/1625",
+   "title": "Pravilnik o načinu i uvjetima primjene zahtjeva održivosti u proizvodnji i korištenju biogoriva",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 6 st. 2 (2021/88/1625)",
+   "bylaw_quote": "osim goriva iz recikliranog ugljika od 1. siječnja 2021. moraju biti najmanje 70%.",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 29.a st. 2",
+   "law_quote": "Energija iz goriva iz recikliranog ugljika može se uračunati u ciljeve iz članka 25. stavka 1. prvog podstavka točke (a) samo ako uštede emisija stakleničkih plinova ostvarene uporabom tih goriva iznose najmanje 70 %.",
+   "searched": "nn_search 'recikliran* ugljik*'; grep of 2025/78/1017 and 2023/28/471 for a 70 % threshold for recycled carbon fuels: none. Read law art. 8(1), 23(2), 27 and bylaw 1624 Annex I: recycled carbon fuels count towards the obligation.",
+   "explanation": "RED III (deadline 21 May 2025) lets recycled carbon fuels count only if they save at least 70 % of GHG emissions. The bylaw expressly excludes them from the 70 % rule and no other provision sets any threshold, while the law and bylaw 1624 count them towards the supply obligation.",
+   "defence": "RED II left the threshold to a delegated act, and Delegated Regulation (EU) 2023/1185 (not read) on the methodology is directly applicable; few such fuels are on the market.",
+   "needs": [
+    "32023R1185"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-06",
+  "a": {
+   "id": "E156-7",
+   "bylaw": "2021/88/1625",
+   "title": "Pravilnik o načinu i uvjetima primjene zahtjeva održivosti u proizvodnji i korištenju biogoriva",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 7 i 8 (2021/88/1625)",
+   "bylaw_quote": "Poljoprivredne sirovine za biogoriva u Republici Hrvatskoj nije dopušteno koristiti sa zemljišta čiji je status vrlo značajan za očuvanje biološke raznolikosti.",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 29 st. 3 toč. (a) i (e) i st. 6 (kako su izmijenjeni Direktivom (EU) 2023/2413)",
+   "law_quote": "i šume starog rasta kako su definirane u zemlji u kojoj se šuma nalazi;",
+   "searched": "nn_search 'starog rasta šum*', 'vrištin* biomas*'; grep 'starog rasta|vrištin' in 2025/78/1017, 2023/28/471, 2021/138/2272, 2021/88/1625: no hit. Highly biodiverse forest (art. 29(3)(b)), also absent from bylaw art. 7(1)/8(1), IS in 2025/78/1017 art. 28.a(8), so it is not claimed as missing.",
+   "explanation": "Since 21 May 2025 agricultural biomass may not come from old-growth forest or heathland, and forest biomass must meet further conditions (no stumps and roots, protection of primary and old-growth forests, large clear-cut limits, no-go land categories and a statement of assurance). Neither the bylaw nor the 2025 renewable energy law contains them. Biofuels failing the directive's criteria can still be counted and certified under Croatian law.",
+   "defence": "Certification under Commission-recognised voluntary schemes applies the current directive criteria in practice, and the bylaw's broad category of ecologically significant areas may catch some of these sites.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-07",
+  "a": {
+   "id": "E156-8",
+   "bylaw": "2021/88/1625",
+   "title": "Pravilnik o načinu i uvjetima primjene zahtjeva održivosti u proizvodnji i korištenju biogoriva",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 7 st. 1 i 3 (2021/88/1625)",
+   "bylaw_quote": "Sirovine za biogoriva u Republici Hrvatskoj nije dopušteno koristiti sa zemljišta koje je u siječnju 2008. godine imalo status tresetišta ili cretnih staništa.",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 29 st. 5 i st. 12; st. 3 toč. (c)",
+   "law_quote": "države članice ne smiju ne uzeti u obzir biogoriva i tekuća biogoriva dobivena u skladu s ovim člankom, iz drugih razloga povezanih s održivošću.",
+   "searched": "Compared bylaw art. 7 (Croatian land) with art. 8(4) (foreign land) and with 2025/78/1017 art. 28.a(8) and (11), which do carry the 'unless evidence' exceptions.",
+   "explanation": "For Croatian raw material the bylaw bans peatland and protected areas outright, without the directive's exceptions (no drainage of previously undrained soil; no interference with nature protection purposes). Foreign raw material gets these exceptions in art. 8(4). Art. 29(12) forbids refusing compliant biofuels on other sustainability grounds, so domestic producers are put under a stricter condition.",
+   "defence": "The later and higher-ranking renewable energy law (2025) grants the exceptions and prevails, and nature protection law may independently forbid such cultivation in Croatia.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-08",
+  "a": {
+   "id": "E156-9",
+   "bylaw": "2021/88/1625",
+   "title": "Pravilnik o načinu i uvjetima primjene zahtjeva održivosti u proizvodnji i korištenju biogoriva",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 15 st. 3 (2021/88/1625)",
+   "bylaw_quote": "neovisni revizor koji verificira kriterije održivosti u Republici Hrvatskoj mora ishoditi potvrdu od ministarstva nadležnog za okoliš o prihvaćanju obavijesti o namjeri zaključivanja ugovora s naručiteljem iz Republike Hrvatske",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 30 st. 9",
+   "law_quote": "Ako gospodarski subjekt pruži dokaze ili podatke dobivene u skladu s programom za koji je bila donesena odluka na temelju stavka 4. ili 6., država članica od gospodarskog subjekta ne smije zahtijevati da pruži daljnje dokaze",
+   "searched": "Read bylaw art. 11, 13, 15; 2025/78/1017 art. 28.b(10)-(11); Implementing Regulation (EU) 2022/996 art. 11 (certification bodies are accredited by a national accreditation body under Regulation 765/2008).",
+   "explanation": "For Croatian raw material or biofuel, an auditor working under a Commission-recognised scheme must first get a Croatian ministry's confirmation accepting notice of the intended contract, with evidence under the national rules on environmental-consultancy approvals. Accredited certification bodies from other Member States thus face a national gate that Regulation 2022/996 does not provide for, which restricts their services and operators' choice.",
+   "defence": "It is a notification for supervisory purposes, which art. 30(9) second subparagraph allows, not an authorisation, and it applies to domestic and foreign auditors alike.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-10",
+  "a": {
+   "id": "E156-11",
+   "bylaw": "2021/88/1623",
+   "title": "Pravilnik o utvrđivanju prosječnih energetskih vrijednosti goriva",
+   "category": "eu_stale",
+   "bylaw_provision": "Prilog, ETBE (2021/88/1623)",
+   "bylaw_quote": "ETBE (etil-tercijarni-butil-eter proizveden na temelju etanola) 36 (od toga 37% iz obnovljivih izvora) 27 (od toga 37% iz obnovljivih izvora)",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 Prilog III. (kako je izmijenjen Direktivom (EU) 2023/2413)",
+   "law_quote": "36 (od toga 33 % iz obnovljivih izvora)",
+   "searched": "Compared all numbers of the bylaw's annex with consolidated Annex III: the only differing values are the ETBE shares; Annex III also has jet fuel and non-renewable hydrogen rows that the bylaw lacks.",
+   "explanation": "Current Annex III counts 33 % of ETBE's energy as renewable; the bylaw still says 37 %, the value of the text before amendment. Every litre of ETBE is credited with about 12 % more renewable energy than the directive allows, towards both the national share and the obligation.",
+   "defence": "The value matched RED II as published, and ETBE volumes in Croatia are probably very small.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-11",
+  "a": {
+   "id": "E156-12",
+   "bylaw": "2021/88/1624",
+   "title": "Pravilnik o mjerama za poticanje korištenja biogoriva u prijevozu",
+   "category": "eu_stale",
+   "bylaw_provision": "Prilog I. točka 3., pravilo 4 (2021/88/1624)",
+   "bylaw_quote": "energija goriva iz obnovljivih izvora isporučenih u sektoru zrakoplovstva i pomorstva uračunava u 1,2 puta većoj vrijednosti od stvarno potrošene energije",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 čl. 27 st. 2 toč. (e)",
+   "law_quote": "1,2 puta veći od njihova energetskog sadržaja te da je udio obnovljivih goriva nebiološkog podrijetla isporučenih zračnom načinu prijevoza i pomorskom načinu prijevoza 1,5 puta veći",
+   "searched": "Read bylaw art. 5-7, 16 and Annex I.",
+   "explanation": "The calculation methodology repeats the law's RED II multipliers (1.2 for all non-food renewable fuels in aviation and maritime, none of 1.5 for RFNBOs) and the RED II road-and-rail basis, so obliged parties' compliance is computed differently from art. 27 as amended. Same defect as E156-2, here in the formula actually applied.",
+   "defence": "The bylaw cannot depart from the law; the fault lies in the law's art. 8(4).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E156-12",
+  "a": {
+   "id": "E156-13",
+   "bylaw": "2009/65/1454",
+   "title": "Zakon o biogorivima za prijevoz",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 4 st. 2 i 3 (2021/52/1055)",
+   "bylaw_quote": "2. životinjske masti iz kategorija 1. i 2. u skladu s Uredbom (EZ) br. 1069/2009.",
+   "eu_celex": "32018L2001",
+   "law_provision": "Direktiva (EU) 2018/2001 Prilog IX. (kako je dopunjen Delegiranom direktivom (EU) 2024/1405)",
+   "law_quote": "(s) sirovi metanol iz proizvodnje sulfatne celuloze povezane s proizvodnjom drvne celuloze;",
+   "searched": "nn_search 'cijanobakterije', 'patočna ulja', 'degradiranom zemljištu biogoriv*', 'međukulture biogoriv*': no hit anywhere. Text of 32024L1405 is not cached, so its transposition deadline is not checked.",
+   "explanation": "Annex IX now also lists fusel oils, raw methanol from kraft pulping, intermediate crops, crops from severely degraded land and cyanobacteria (part A) and damaged crops, municipal waste water and others (part B). The law's closed lists omit them all, so suppliers cannot double-count fuels from these feedstocks.",
+   "defence": "The deadline or the form of transposition may still be open (not checked), and the Commission database may treat the fuels as eligible.",
+   "needs": [
+    "32024L1405"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

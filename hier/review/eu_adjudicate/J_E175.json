@@ -1,0 +1,22 @@
+[
+ {
+  "key": "E175-00",
+  "a": {
+   "id": "E175-1",
+   "bylaw": "2000/127/2354",
+   "title": "Temporary cross-border tax advisers from the EEA must request prior entry in the Chamber's register after a check, although another paragraph lets them work without any registration",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9.d st. 2 (2016/115/2533)",
+   "bylaw_quote": "radi provjere osposobljenosti za obavljanje porezno-savjetničke djelatnosti u državi ugovornici Europskog gospodarskog prostora, te elektronički zatražiti prethodni upis u registar povremenih i privremenih pružatelja usluga poreznog savjetništva koji vodi Komora.",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 6. prvi stavak točka (a) i čl. 7. st. 4; Direktiva 2006/123/EZ čl. 16. st. 2. točka (b) i čl. 17. točka 6.",
+   "law_quote": "izuzeti pružatelje usluga koji imaju poslovni nastan u drugoj državi članici od zahtjeva koje postavlja stručnjacima koji imaju poslovni nastan na njezinu državnom području koji se odnose na:",
+   "searched": "nn_search \"porezn* savjetni* upis* registar povremen*\", \"porezn* savjetni* prethodn* provjer* kvalifikacij*\", \"porezn* savjetni*\" --laws-only; read Zakon o reguliranim profesijama i priznavanju inozemnih stručnih kvalifikacija 2015/82/1569 čl. 7 and 10 (declaration gives immediate access; prior check only for health and safety professions) and Zakon o uslugama 2011/80/1702 čl. 35. Neither removes the express requirement in the later special provision (čl. 9.d as rewritten in 2016).",
+   "explanation": "A tax adviser established elsewhere in the EEA who wants to serve clients temporarily must notify the Chamber for a check and request prior entry in its register (čl. 9.d st. 2-3), and st. 4 provides for refusal of entry, after which the activity may not be performed. Directive 2005/36 (which governs this regulated profession; Directive 2006/123 art. 17(6) defers to it) exempts temporary providers from authorisation or registration, allowing only an automatic pro forma registration that does not delay the service, and a prior qualification check only for professions affecting public health or safety. Čl. 9.a st. 5-6 of the same law says such advisers may work without registration after a notification, so the law contradicts itself. The point applies only to temporary and occasional provision, not to establishment.",
+   "defence": "Čl. 9.a st. 5 expressly allows temporary services without entry in a register, and the general law on regulated professions (2015/82/1569 čl. 7) makes a declaration sufficient, so čl. 9.d can be read as a notification with a verification of lawful establishment followed by a formal entry. The words 'prethodni upis' and the refusal mechanism in st. 4 make that reading strained. Whether the Chamber applies čl. 9.d as a condition of access in practice is not known.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

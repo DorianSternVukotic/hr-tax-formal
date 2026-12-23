@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E158-00",
+  "bylaw": "2012/144/3069",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 37 st. 3 (2012/144/3069)",
+  "bylaw_quote": "Davatelj univerzalne usluge, u skladu s pravilnikom iz članka 15. stavka 6. ovoga Zakona, određuje područje na kojem ne obavlja uručenje paketa na adresi primatelja.",
+  "eu_celex": "31997L0067",
+  "eu_version": "01997L0067-20080227",
+  "law_provision": "Direktiva 97/67/EZ čl. 3 st. 3",
+  "law_quote": "jednu dostavu na kućnu adresu ili u prostore svake fizičke ili pravne osobe, ili iznimno, pod uvjetima, koje je odredilo nacionalno regulatorno tijelo, jedna dostava na određeno mjesto.",
+  "strongest_defence": "The Act can be read in line with the Directive, and this defence holds. Čl. 15 st. 4 orders one delivery of every postal item, parcels included, to each home or business; st. 5 allows departures only in special geographical or other circumstances, and st. 6 leaves their criteria to the regulator's bylaw. Čl. 37 st. 3 lets the provider name the areas only 'in accordance with' that same bylaw.",
+  "reason": "Art. 3(3) leaves the conditions of the exception to the national regulator. HAKOM's bylaw (2013/41/781) sets some: a notice in the mailbox, collection within a reasonable time at an accessible point (čl. 34 st. 2 and 3), a reasoned list of all departures and 15 days' prior notice of changes (čl. 35 st. 4 and 5). The reviewer is right that čl. 34 st. 2 al. 4 gives no criteria for choosing the places without parcel delivery, and the 10 % cap in čl. 35 st. 2 concerns delivery frequency. But the Directive prescribes no such criteria or cap, and whether the exception stays exceptional depends on the provider's list and HAKOM's supervision, which are not in the cache.",
+  "one_line": "The postal provider may name areas where parcels are not brought to the door, but only under the regulator's bylaw, which the EU directive allows as an exception; the texts alone do not prove a breach.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E158-01",
+  "bylaw": "2012/144/3069",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "medium",
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 47 st. 7 i 8 (2012/144/3069)",
+  "bylaw_quote": "Agencija mora po službenoj dužnosti pokrenuti postupak provjere vjerodostojnosti obavljenih računovodstvenih poslova, što obuhvaća i provedbu revizije putem neovisnog tijela, ako postoji osnovana sumnja u postupanje protivno odredbama ovoga članka.",
+  "eu_celex": "31997L0067",
+  "eu_version": "01997L0067-20080227",
+  "law_provision": "Direktiva 97/67/EZ čl. 14 st. 5",
+  "law_quote": "Nacionalna regulatorna tijela osiguravaju da usklađenost s jednim od sustava praćenja troškova opisanih u stavcima 3. ili 4. potvrdi mjerodavno tijelo neovisno o pružatelju univerzalnih usluga. Države članice osiguravaju da se periodički objavljuje izjava o usklađenosti.",
+  "strongest_defence": "The rule may stand in HAKOM's decision on accounting separation (čl. 47 st. 7), which binds the universal service provider and is not in the cache. The 2024 bylaw amendment (2024/94/1736 čl. 2) refers to 'the last audited regulatory financial report', so some audit of the regulatory accounts seems to exist, and čl. 49 st. 2 requires an audit report with every claim for net-cost compensation. The defence cannot be confirmed or refuted from the cached texts.",
+  "reason": "Nothing in the Act or the bylaws requires regular confirmation of the cost accounting by an independent body, or periodic publication of a compliance statement: čl. 47 st. 8 orders an audit only on reasonable suspicion, and čl. 49 st. 2 only when compensation is claimed. Own searches in all acts found no such duty either. Art. 14(5) puts the first duty on the regulator, though, so an individual HAKOM decision could satisfy it, and possibly the publication duty too. The row turns on that decision, and also on whether HAKOM ever disapplied Art. 14 under its paragraph 8.",
+  "one_line": "Croatian postal law orders an independent audit of the universal provider's cost accounts only on suspicion or when it claims compensation, and says nothing about publishing a compliance statement; whether the regulator's own decision fills this gap could not be checked.",
+  "needs": [
+   "HAKOM decision on accounting separation under čl. 47 st. 7 (not published in Narodne novine, not in the cache; no CELEX)"
+  ],
+  "news": false
+ }
+]
