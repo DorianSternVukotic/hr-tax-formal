@@ -4,11 +4,12 @@ A second look (out_R) replaces the first adjudicator's UNSURE. A finding the hos
 narrower wording, and one he knocked down is dropped from the final list. hier/review/eu_final.json may set by hand, per key:
     {"severity": "...", "same_as": "<key>", "drop": "<why>"}
 
-Output: hier/out/report/final_eu_findings.json, eu_stats.json, appendix_F_eu.md
+Output: hier/out/report/final_eu_findings.json, eu_findings.csv, eu_stats.json, appendix_F_eu.md
 Usage:  python -I -X utf8 hier/report_eu.py     (run before hier/report_main.py)
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import sys
@@ -68,9 +69,17 @@ def main() -> None:
              "adjudicated": len(dec), "verdicts": dict(Counter(r["verdict"] for r in dec.values())),
              "tested": dict(Counter(t["result"] for t in test.values())), "dropped_after_test": dropped, "same_defect": same,
              "final": len(final), "severity": {s: sum(f["severity"] == s for f in final) for s in SEV},
-             "category": dict(Counter(f["category"] for f in final).most_common()), "acts_with_findings": len({f["bylaw"] for f in final})}
+             "category": dict(Counter(f["category"] for f in final).most_common()), "acts_with_findings": len({f["bylaw"] for f in final}),
+             "high_not_tested": [f["key"] for f in final if f["severity"] == "high" and not f["tested"]]}
     OUT.joinpath("final_eu_findings.json").write_text(json.dumps(final, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     OUT.joinpath("eu_stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+
+    with OUT.joinpath("eu_findings.csv").open("w", encoding="utf-8-sig", newline="") as fh:
+        c = csv.writer(fh, lineterminator="\n")
+        c.writerow(["key", "severity", "confidence", "tested", "nn", "title", "provision", "eu_celex", "eu_provision", "kind", "finding", "link"])
+        for f in final:
+            c.writerow([f["key"], f["severity"], f["confidence"], f["tested"] or "", f["bylaw"], f["title"], f["bylaw_provision"], f["eu_celex"],
+                        f["law_provision"], KINDS.get(f["category"], f["category"]), f["one_line"], NN + f["bylaw"]])
 
     L = ["# Appendix F. Croatian acts checked against EU law\n",
          f"{len(final)} confirmed findings in {stats['acts_with_findings']} acts. Read with the limits in REPORT.md: the reviewers and adjudicators are "
