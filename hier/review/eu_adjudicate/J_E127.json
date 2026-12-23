@@ -1,0 +1,302 @@
+[
+ {
+  "key": "E127-00",
+  "a": {
+   "id": "E127-1",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13. st. 4. (2014/93/1876)",
+   "bylaw_quote": "pregovarački odbor može se ponovno sazvati na pisani zahtjev najmanje dvadeset posto radnika europskog društva ili njihovih predstavnika",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ čl. 3. st. 6.",
+   "law_quote": "ponovno se saziva na pisani zahtjev najmanje 10 % radnika SE-a, njegovih društava kćeri i njihovih pogona",
+   "searched": "Read čl. 13, 17 and 20 of the Act; no other provision sets a lower threshold.",
+   "explanation": "After the special negotiating body has decided not to open or to end negotiations, the Act requires 20 % of employees to have it reconvened; both directives fix 10 %. The base is also narrower: only employees of the SE, not those of its subsidiaries and establishments. Through čl. 33 the same rule applies to the SCE (Directive 2003/72/EC Art. 3(6) also says 10 %).",
+   "defence": "None apparent: the directive leaves no option on the threshold, and 'at least 20 %' cannot be read as 10 %. The parties may agree to reopen earlier, but that needs management's consent.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E127-01",
+  "a": {
+   "id": "E127-2",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 33. (2014/93/1876)",
+   "bylaw_quote": "Na sudjelovanje radnika u odlučivanju u europskoj zadruzi na odgovarajući se način primjenjuju odredbe glave II. ovoga Zakona, i to odredbe članaka 7., 8., 9., 10., 11., 12., 13., 15., 17.",
+   "eu_celex": "32003L0072",
+   "law_provision": "Direktiva 2003/72/EZ čl. 4. st. 4.",
+   "law_quote": "u slučaju da je SCE osnovan preustrojem, sporazum mora osigurati najmanje istu razinu svih elemenata sudjelovanja zaposlenika",
+   "searched": "Read čl. 30-35 of the Act; grep of Zakon o uvođenju SCE (2008/63/2124) for radnik|preoblikov|sudjelovanj showed no floor; nn_search 'europsk* zadrug*'.",
+   "explanation": "The list in čl. 33 leaves out čl. 16, the only provision guaranteeing that an agreement on conversion keeps at least the existing level of employee involvement. For an SCE formed by conversion nothing therefore forbids an agreement that cuts it. The two-thirds majority does not protect either: čl. 12(5), which čl. 33 does import, disapplies it where the converting entity has co-determination. The omission concerns only SCEs formed by conversion; for the SE čl. 16(1) is correct.",
+   "defence": "čl. 13(2) stops the negotiating body from refusing to negotiate, and čl. 24(1)-(2) keeps co-determination under the statutory rules; but those rules do not bind an agreement (čl. 16(2) logic), so the floor is still missing. A court might apply čl. 16 by analogy.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E127-02",
+  "a": {
+   "id": "E127-3",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 29. (2014/93/1876)",
+   "bylaw_quote": "a koji su zaposleni u društvu sudioniku, ovisnom društvu ili podružnici u Republici Hrvatskoj, glede prava i zaštite na odgovarajući se način primjenjuju odredbe općeg propisa o radu kojim se propisuju uvjeti za rad radničkog vijeća i zabrana nejednakog postupanja prema članovima radničkog vijeća",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ čl. 10.",
+   "law_quote": "uživaju pri obavljanju svojih dužnosti istu zaštitu i jamstva predviđenu za predstavnike radnika nacionalnim zakonodavstvom",
+   "searched": "Zakon o radu 2014/93/1872 čl. 151, 156, 157 and grep for 'pregovaračk'; 2017/127/2877; nn_search 'pregovaračk* odbor* suglasnost* otkaz*' (only the repealed 2009 ZR penalty provision). The repealed ZR 2009 čl. 201 had the same limited reference.",
+   "explanation": "Čl. 29 imports only the works-council rules on working conditions and on unequal treatment (ZR čl. 156-157). The main protection of Croatian employee representatives, prior works-council consent to their dismissal (ZR čl. 151(1)(1)), is not imported, so SNB and SE/SCE works-council members lack it. Čl. 29 also names only employees of participating companies, subsidiaries and branches, not employees of the SE or SCE itself. Board-level representatives keep the separate protection of ZR čl. 151(1)(5) where it applies.",
+   "defence": "The words 'glede prava i zaštite na odgovarajući se način' could be read to reach all protection of works-council members, including čl. 151; the SE as employer could be treated as covered by 'društvo sudionik' by analogy.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E127-03",
+  "a": {
+   "id": "E127-4",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 19. st. 2. (2014/93/1876)",
+   "bylaw_quote": "tako da se u vijeće radnika europskog društva za svakih započetih deset posto od ukupnog broja radnika zaposlenih u tim društvima određuje po jedan predstavnik",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ Prilog, dio 1. točka (e)",
+   "law_quote": "dodjeljujući jedno mjesto prema udjelu radnika zaposlenih u toj državi članici, a koje odgovara 10 % ili njegovom dijelu",
+   "searched": "Compared with čl. 8(1) of the Act (which does allocate per Member State); read čl. 19-20 and 33.",
+   "explanation": "Under the standard rules seats go to each Member State, one per started 10 % of the total employed there, so every state with employees gets at least one seat. Čl. 19(2) drops the per-state allocation and gives one seat per started 10 % of the whole workforce, which guarantees about ten seats but none to a small national contingent. It applies to the statutory representative body of an SE, and via čl. 33 of an SCE, seated in Croatia.",
+   "defence": "Read with čl. 8(1) and the directive, 'po jedan predstavnik' could be computed per Member State; čl. 25 shows the Act assumes representation by state.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-04",
+  "a": {
+   "id": "E127-5",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 34. st. 3. (2014/93/1876)",
+   "bylaw_quote": "sudjelovanje radnika u odlučivanju uređuje se odgovarajućom primjenom odredbi glave III. ovoga Zakona",
+   "eu_celex": "32003L0072",
+   "law_provision": "Direktiva 2003/72/EZ čl. 8. st. 2.",
+   "law_quote": "u samom SCE-u primjenjuju se odredbe države članice registriranog ureda SCE-a, koje su mjerodavne i za druge pravne osobe iste vrste",
+   "searched": "Checked the chapter headings of 2014/93/1876 (III = SCE); read čl. 34(1)-(6).",
+   "explanation": "For SCEs founded by natural persons (or one legal entity and natural persons) with fewer than 50 employees, or 50 or more in one state only, the directive applies the ordinary national rules for cooperatives, and in subsidiaries and establishments the host state's rules. Čl. 34(3), and čl. 34(4) for branches in Croatia of such SCEs seated abroad, instead impose the SCE negotiation regime of chapter III. That puts on small SCEs duties the directive reserves for the 50-employee / two-state case (Art. 8(1) and (3)).",
+   "defence": "The directive is a minimum for employees and applying the fuller regime favours them; Art. 8(2) could be read as not forbidding it.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-05",
+  "a": {
+   "id": "E127-6",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 35. st. 3. (2014/93/1876)",
+   "bylaw_quote": "Pravo iz stavka 2. ovoga članka radnici ostvaruju ako:",
+   "eu_celex": "32003L0072",
+   "law_provision": "Direktiva 2003/72/EZ čl. 9.",
+   "law_quote": "kad se zadruga uređena takvim sustavom preustroji u SCE",
+   "searched": "Read čl. 35 in full.",
+   "explanation": "The directive gives participation and voting in the general or sectional meeting unconditionally where a cooperative that already had it converts into an SCE (Art. 9, second case). Čl. 35(2)(1) lists conversion, but čl. 35(3) subjects every case of para 2 to two cumulative conditions meant for other forms of establishment: no agreement (or agreed continuation) and the participating employer having the highest share. Where a conversion agreement is silent on the general meeting, the right is lost.",
+   "defence": "Para 3 could be read as meant only for para 2(2), since its condition on a 'participating employer' with the highest share presupposes several participants.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-06",
+  "a": {
+   "id": "E127-7",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 22. st. 5. (2014/93/1876)",
+   "bylaw_quote": "Prije održavanja sastanka iz stavaka 1. i 3. ovoga članka vijeće radnika europskog društva, odnosno odbor iz stavka 4. ovoga članka ima pravo održati pripremni sastanak",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ Prilog, dio 2. točka (d)",
+   "law_quote": "Prije bilo kojeg sastanka s nadležnim organom SE-a predstavničko tijelo ili posebni odbor",
+   "searched": "Read čl. 20-23 (čl. 23 imports only čl. 10, 11 and 29); no preparatory meeting elsewhere.",
+   "explanation": "The representative body may meet without management before any meeting with the competent organ. The Act grants this only before the meetings on special circumstances (čl. 22(1) and (3)), not before the annual information and consultation meeting of čl. 21(1). Applies to the statutory rules for SE and, via čl. 33, SCE.",
+   "defence": "Nothing forbids the works council to meet on its own before the annual meeting, and čl. 11/23 oblige the company to provide premises and means.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-07",
+  "a": {
+   "id": "E127-8",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 24. st. 3. (2014/93/1876)",
+   "bylaw_quote": "s tim da njihov udio ne može biti manji od udjela predstavnika radnika u organima društava sudionika",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ Prilog, dio 3. točka (b)",
+   "law_quote": "broja članova upravnog ili nadzornog organa SE-a jednakog najvećem udjelu na snazi u dotičnim trgovačkim društvima sudionicima prije registracije SE-a",
+   "searched": "Read čl. 12(4), 15(4), 24, 25, 35 for 'najveći udio'; it appears only in the definition of a reduction (čl. 12(4)) and for the SCE general meeting (čl. 35(3)).",
+   "explanation": "The standard rules entitle employees to the highest proportion of board seats found in any participating company. The Act states a floor only where several co-determination systems existed (čl. 24(3)), and does not say 'highest'; where only one participating company had co-determination it states no number of seats at all. Management of an SE formed by merger or holding could argue for the lower or weighted share.",
+   "defence": "'Not less than the share in the organs of the participating companies' can be read as not less than any of them, i.e. the highest; čl. 12(4) uses the highest share as the benchmark.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-08",
+  "a": {
+   "id": "E127-9",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21. st. 3. (2014/93/1876)",
+   "bylaw_quote": "Izvješće o poslovanju i planovima razvoja iz stavka 1. ovoga članka odnosi se na:",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ Prilog, dio 2. točka (b)",
+   "law_quote": "ulaganja te znatne promjene u pogledu organizacije, uvođenja novih radnih metoda ili postupaka proizvodnje, prijenosa proizvodnje, pripajanja ili spajanja, smanjenja ili zatvaranja poduzeća",
+   "searched": "Read čl. 21(1)-(3) and 22(2).",
+   "explanation": "The list of what the annual report and meeting cover omits the financial structure and situation as such, probable development of production and sales, investments, new working or production methods, and cut-backs or closures of undertakings or establishments. Organisational changes, transfers, redundancies and new technology are covered, so the gap is partial. Via čl. 33 it applies to the SCE, whose directive lists the same items.",
+   "defence": "Čl. 21(1) speaks generally of business and development plans, and 'state and results of operations' plus 'development plans' can absorb investments and closures.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-09",
+  "a": {
+   "id": "E127-10",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21. st. 4. (2014/93/1876)",
+   "bylaw_quote": "dužan je o sadržaju i ishodu postupaka sudjelovanja u odlučivanju u europskom društvu obavijestiti predstavnike radnika zaposlene u europskom društvu",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ Prilog, dio 2. točka (e)",
+   "law_quote": "članovi predstavničkog tijela obavješćuju predstavnike radnika SE-a te njegovih društava kćeri i pogona o sadržaju i ishodu postupaka obavješćivanja i savjetovanja",
+   "searched": "Read čl. 21, 22, 23 and 28; no other duty to report back to subsidiaries' employees.",
+   "explanation": "Feedback from the representative body is owed only to representatives (or employees) of the SE itself; those of its subsidiaries and establishments are left out. In a holding or subsidiary SE that can be most of the workforce represented.",
+   "defence": "'Radnici zaposleni u europskom društvu' may be read broadly, as in čl. 4 and 19(1), to include the group.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-10",
+  "a": {
+   "id": "E127-11",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 28. (no appeal procedure anywhere in the Act) (2014/93/1876)",
+   "bylaw_quote": null,
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ čl. 8. st. 4.",
+   "law_quote": "države članice predviđaju upravne ili sudske postupke opoziva koje predstavnici radnika mogu pokrenuti kada nadzorni ili upravni organ SE-a ili trgovačkog društva sudionika zahtijeva povjerljivost ili ne daje informacije",
+   "searched": "Act čl. 21, 27, 28, 36-38; Zakon o radu grep 'nije dužan.*(podat|informacij)|uskratiti' and čl. 155, 159; Zakon o europskim radničkim vijećima grep 'povjerljiv|tajn|uskratiti|sud'; nn_search 'europsk* društv* povjerljiv*' and 'predstavnik* radnika povjerljiv* sud* uskrat* informacij*' (no relevant hit).",
+   "explanation": "The Act binds representatives to secrecy (čl. 28) but gives them no administrative or judicial procedure to challenge a confidentiality demand or a refusal of information, which Art. 8(4) (2003/72 Art. 10(4)) requires. Inspection and the fine in čl. 38(1)(4) cover only failure to supply reports and documents, not an unjustified confidentiality label.",
+   "defence": "Inspectors (čl. 37) supervise the Act, the works council may sue within its statutory powers, and a member could raise unlawfulness of the confidentiality label as a defence; the Act also grants companies no right to withhold.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-11",
+  "a": {
+   "id": "E127-12",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_missing",
+   "bylaw_provision": "no provision (čl. 13. st. 3. mentions the EWC regime only for a decision not to negotiate) (2014/93/1876)",
+   "bylaw_quote": null,
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ čl. 13. st. 1.",
+   "law_quote": "odredbe tih Direktiva i odredbe kojima se one prenose u nacionalno zakonodavstvo ne primjenjuju se na njih ili na njihova društva kćeri",
+   "searched": "Zakon o europskim radničkim vijećima 2014/93/1874 čl. 1, 2 and grep 'europsk. (društv|zadrug)|2001/86' (nothing); 2017/127/2878; nn_search 'europsk* radničk* vijeć* europsk* društv*'; this Act čl. 2, 13, 16.",
+   "explanation": "A Community-scale SE (or SCE, 2003/72 Art. 15(1)) and its subsidiaries must be excluded from the European works council rules unless the negotiating body decided not to negotiate. Neither Act says so, so on its face such an SE can be required to set up a European works council alongside the SE arrangements.",
+   "defence": "This Act is lex specialis for SEs, and čl. 13(3) implies that the EWC law applies only after a decision not to negotiate.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-12",
+  "a": {
+   "id": "E127-13",
+   "bylaw": "2015/89/1743",
+   "title": "Pravilnik o postupku izbora predstavnika radnika iz Republike Hrvatske u pregovarački odbor i u vijeće radnika europskog društva i europske zadruge",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 2. st. 1. (2015/89/1743)",
+   "bylaw_quote": "biraju radnici svih poslodavaca sa sjedištem u Republici Hrvatskoj na slobodnim i neposrednim izborima",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ čl. 3. st. 2. točka (b)",
+   "law_quote": "države članice osiguravaju da radnici u poduzećima ili pogonima u kojima, neovisno o njihovoj volji, nema predstavnika radnika, imaju pravo biranja ili imenovanja članova posebnog pregovaračkog tijela",
+   "searched": "Read Pravilnik čl. 1-6, 14, 17 and 2017/52/1193 (amends only čl. 10); Act čl. 9(1) sets no seat requirement.",
+   "explanation": "Only employees of employers seated in Croatia vote. A Croatian branch of a foreign participating company is not an employer seated in Croatia, so its employees, counted for seats under čl. 8(1) of the Act, get no vote for the Croatian members. The limitation is not in čl. 9(1) of the Act.",
+   "defence": "'Poslodavac sa sjedištem u RH' may be read to include a registered branch; the Act prevails over the Pravilnik and names all participating, dependent and concerned employers.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-13",
+  "a": {
+   "id": "E127-14",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 9. (no rule in the Act or the Pravilnik) (2014/93/1876)",
+   "bylaw_quote": null,
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ čl. 3. st. 2. točka (b)",
+   "law_quote": "takvi članovi uključuju barem jednog člana koji zastupa svako trgovačko društvo sudionika koje ima radnike u dotičnoj državi članici",
+   "searched": "Act čl. 8, 9; Pravilnik 2015/89/1743 (grep all articles, čl. 4, 5, 14) and 2017/52/1193; nn_search 'svako društvo sudionik* najmanje jedan član* pregovaračk*' (no relevant hit).",
+   "explanation": "Member States must take measures to ensure, as far as possible and without increasing the total, that each participating company with employees in the state is represented among its SNB members. Croatia's election rules fill the seats by votes alone (Pravilnik čl. 14(1)) with no such measure.",
+   "defence": "The duty is only 'in so far as possible'; a joint election across all employers gives each company's employees a vote, and čl. 8(2) adds members in mergers.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E127-14",
+  "a": {
+   "id": "E127-15",
+   "bylaw": "2014/93/1876",
+   "title": "Zakon o sudjelovanju radnika u odlučivanju u europskom društvu (SE) i u europskoj zadruzi (SCE)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13. st. 2. (2014/93/1876)",
+   "bylaw_quote": "pregovarački odbor ne može odlučiti na propisan način ako u društvu koje se preoblikuje u europsko društvo postoji postupak sudjelovanja radnika u odlučivanju",
+   "eu_celex": "32001L0086",
+   "law_provision": "Direktiva 2001/86/EZ čl. 3. st. 6.",
+   "law_quote": "U slučaju SE-a osnovanog preoblikovanjem, ovaj se stavak ne primjenjuje ako postoji suodlučivanje u trgovačkom društvu",
+   "searched": "Read čl. 6(1) (definition of 'sudjelovanje') and čl. 12(5).",
+   "explanation": "In a conversion the directive removes the option not to negotiate only where there is participation (board-level co-determination). The Act uses 'sudjelovanje u odlučivanju', which čl. 6(1) defines to include mere information and consultation, so any works council blocks the option. This is stricter for the negotiating body and companies, not for employees' information rights.",
+   "defence": "The provision can be read conformingly as meaning co-determination, since the Croatian directive text itself uses 'suodlučivanje' for both involvement and participation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

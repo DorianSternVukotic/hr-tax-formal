@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E128-00",
+  "a": {
+   "id": "E128-1",
+   "bylaw": "2015/78/1489",
+   "title": "Temporary service providers: the one-year experience condition is triggered if either the profession or the training is unregulated",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 62 st. 2 (2019/110/2215)",
+   "bylaw_quote": "obavljaju bez posebnog ovlaštenja ili ako obrazovanje i stručno osposobljavanje koji dovode do te profesije nisu regulirani, umjesto dokaza iz stavka 1. podstavka 4. ovoga članka uz izjavu se prilaže dokaz da je podnositelj izjave profesionalne poslove obavljao",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 5 st. 1 toč. (b)",
+   "law_quote": "Uvjet godine dana obavljanja profesije ne primjenjuje se ako je obavljanje profesije ili obrazovanje i osposobljavanje za tu profesiju regulirano.",
+   "searched": "nn_search 'godinu dana regulirana obrazovanje osposobljavanje privremen*' within Zakon o reguliranim profesijama: čl. 7 st. 3 toč. d) (2023/123/1698) asks for the proof only where the profession and the training are not regulated, which follows the Directive; it does not remove the wording of this sector law.",
+   "explanation": "Under the Directive, one year of practice in the last ten may be required only when neither the profession nor the education and training leading to it is regulated in the state of establishment. Art. 62(2) requires it when the profession is exercised without special authorisation OR when the training is not regulated. An EEA natural person providing temporary spatial planning, design, supervision or project-control services, whose state regulates only one of the two, must therefore prove a year of practice that EU law excludes. The general recognition law states the rule conjunctively, so the sector law is also inconsistent with it.",
+   "defence": "Art. 65(1) refers to the general recognition law, and Art. 62(2) can be read in the light of its čl. 7 st. 3 toč. d) and the Directive, so that 'ili' only describes the situations in which experience evidence replaces qualification evidence. The provision also waives the proof of qualifications in exchange, which favours some applicants.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E128-01",
+  "a": {
+   "id": "E128-2",
+   "bylaw": "2015/78/1489",
+   "title": "Attestation of establishment 'as an authorised person' stays mandatory for providers from states where the activity is not regulated",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 62 st. 1 podst. 2 (2019/110/2215)",
+   "bylaw_quote": "potvrdu da njezin nositelj ima poslovni nastan u državi ugovornici EGP-a u svrhu obavljanja poslova prostornog uređenja, projektiranja i/ili stručnog nadzora građenja, odnosno poslova kontrole projekata u svojstvu ovlaštene osobe",
+   "eu_celex": "32005L0036",
+   "law_provision": "Direktiva 2005/36/EZ čl. 7 st. 2 toč. (b)",
+   "law_quote": "potvrda da njezin nositelj ima poslovni nastan u državi članici u svrhu obavljanja djelatnosti o kojima je riječ i da u trenutku izdavanja potvrde nema čak ni privremenu zabranu obavljanja tih djelatnosti",
+   "searched": "Art. 61, 62 and 65 of the same law; Zakon o reguliranim profesijama čl. 7 st. 3 toč. b) (2023/123/1698) asks for establishment for the purpose of the profession or activities concerned, without 'authorised person'.",
+   "explanation": "The Directive asks only for an attestation of lawful establishment for the activities concerned. Art. 62(1) adds that the establishment must be 'in the capacity of an authorised person'. Art. 62(2), which covers states without special authorisation, replaces only the fourth indent (qualifications), so this second indent remains. An EEA provider established in a state where the activity needs no authorisation cannot obtain such an attestation, although Art. 5(1)(b) of the Directive gives that provider the right to provide services after one year of practice.",
+   "defence": "'Ovlaštene osobe' can be read as any person lawfully entitled to perform the work in the state of establishment, and Art. 62(2) shows that the legislator meant to admit providers from non-regulating states. The general recognition law gives the correct wording.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

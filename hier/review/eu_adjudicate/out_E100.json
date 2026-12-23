@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E100-00",
+  "bylaw": "2018/118/2333",
+  "verdict": "CONFIRMED",
+  "confidence": "sigurno",
+  "severity": "high",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 4 st. 4 (2018/118/2333); sanctions: čl. 95 st. 1 t. 2 and čl. 92 st. 4 (2024/152/2516)",
+  "bylaw_quote": "Pravne i fizičke osobe koje obavljaju djelatnosti u svezi sa zapošljavanjem uz iste mogu obavljati djelatnosti istraživanja tržišta i ispitivanja javnog mnijenja, djelatnosti savjetovanja u vezi s upravljanjem te djelatnost ustupanja radnika korisnicima",
+  "eu_celex": "32006L0123",
+  "eu_version": "32006L0123",
+  "law_provision": "Direktiva 2006/123/EZ čl. 25 st. 1",
+  "law_quote": "Države članice osiguravaju da pružatelji ne podliježu zahtjevima koji ih obvezuju da obavljaju isključivo određenu, specifičnu djelatnost ili koji ograničavaju zajedničko ili partnersko izvođenje različitih djelatnosti.",
+  "strongest_defence": "The strongest defence is the protection of jobseekers and the impartiality of placement. It fails on the text: art. 25(1) has no general public-interest exception, only two closed groups, regulated professions and certification, accreditation, technical monitoring and testing. Placement is neither: the Act (čl. 4) and the 2025 rulebook (2025/104/1464) ask only for registration and entry in a record, not for a professional qualification. The sector is not excluded: art. 2(2)(e) excludes only temporary work agencies, recital 33 names recruitment ('zapošljavanje') among covered services, and art. 1(6) protects rules on employment conditions, not on a provider's other business. The general rule in Zakon o uslugama (2011/80/1702) čl. 24 st. 1 repeats the EU ban but does not help, because its čl. 3 st. 3 gives priority to the special act.",
+  "reason": "A closed list of three permitted side activities is a requirement that restricts carrying on different activities together. 'Mogu obavljati' cannot be read as permissive only, because čl. 95 st. 1 t. 2 fines any provider that carries on other activities and čl. 92 st. 4 orders the inspector to ban its employment services until the breach ends, with no suspensive effect of an appeal (čl. 92 st. 7). The Act itself states that it transposes this Directive (čl. 2). Čl. 4 st. 4 was not changed by 2020/32/695, 2022/18/188, 2023/156/2383 or 2024/152/2516, and the last of these re-enacted the fine. The restriction applies to private placement, career-guidance and employability-training providers, not to the public Employment Service or to a firm that only leases workers.",
+  "one_line": "A private job-placement firm in Croatia may add only market and opinion research, management consulting and worker leasing to its business; for any other activity a company faces a fine of EUR 5,300 to 13,270 and a temporary ban on its placement services, although the EU Services Directive forbids such limits for this kind of provider.",
+  "needs": [],
+  "news": true
+ },
+ {
+  "key": "E100-01",
+  "bylaw": "2018/118/2333",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "medium",
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 4 st. 3 (2018/118/2333); čl. 95 st. 1 t. 1 (2024/152/2516)",
+  "bylaw_quote": "može u Republici Hrvatskoj privremeno ili povremeno obavljati one poslove koje je prema propisima države u kojoj ima sjedište ovlaštena obavljati, nakon što o tome obavijesti ministarstvo nadležno za rad u pisanom ili elektroničkom obliku.",
+  "eu_celex": "32006L0123",
+  "eu_version": "32006L0123",
+  "law_provision": "Direktiva 2006/123/EZ čl. 16 st. 1 toč. (b); with čl. 16 st. 3",
+  "law_quote": "nužnosti: zahtjevi moraju biti opravdani razlozima javnog reda, javne sigurnosti, javnog zdravlja ili zaštite okoliša;",
+  "strongest_defence": "Croatia recognises the home-state right to provide the service and asks only for a notice, not for a permit or entry in a register, which is what art. 16(2)(b) bans. Art. 16(3) allows requirements justified by public policy, public security, public health or the environment, art. 31(1) makes the host state responsible for supervision, and art. 39(5) provides a procedure for reporting such requirements with reasons. This may succeed or fail: the Act states no reason for the notice, and protection of jobseekers or workers is not in the closed list of art. 16.",
+  "reason": "The duty to notify first, backed by a fine of EUR 5,300 to 13,270 for a legal person, is a 'requirement' under art. 4(7), and no derogation in art. 17 covers placement services. The texts are still not irreconcilable, because art. 16 permits requirements that meet its conditions, and a one-off notice is the mildest form of control. The result depends on two things outside the cache: case law on whether prior declarations by service providers can be justified and are proportionate (listed in needs, not checked), and whether and with what reasons Croatia reported this requirement to the Commission. It concerns only providers established in another EEA state that work in Croatia temporarily or occasionally.",
+  "one_line": "A placement firm from another EEA country may work in Croatia temporarily only after notifying the ministry, or it risks a fine; whether EU law allows even this simple notice depends on court rulings and on reasons Croatia may have given that we have not seen.",
+  "needs": ["62010CJ0577", "62008CJ0515", "62014CJ0179"],
+  "news": false
+ }
+]

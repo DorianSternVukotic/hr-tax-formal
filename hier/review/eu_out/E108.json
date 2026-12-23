@@ -106,8 +106,8 @@
   "bylaw": "2013/75/1505",
   "title": "Zakon o radnom vremenu, obveznim odmorima mobilnih radnika i uređajima za bilježenje u cestovnom prijevozu",
   "category": "eu_stale",
-  "bylaw_provision": "čl. 35. st. 2. (2013/75/1505)",
-  "bylaw_quote": "U svrhu ocjene rizika koristit će se kategorizacija prekršaja, sukladno njihovoj težini iz Priloga Direktive Komisije 2009/5/EZ kojim se mijenja Prilog III. Direktive 2006/22/EZ.",
+  "bylaw_provision": "čl. 35. st. 2. (2015/36/737; uvodni dio stavka iz 2013/75/1505)",
+  "bylaw_quote": "Priloga Direktive Komisije 2009/5/EZ kojim se mijenja Prilog III. Direktive 2006/22/EZ",
   "eu_celex": "32016R0403",
   "law_provision": "Uredba (EU) 2016/403 čl. 2.; Direktiva 2006/22/EZ čl. 9. st. 3.",
   "law_quote": "Prilog III. Direktivi 2006/22/EZ mijenja se u skladu s Prilogom III. ovoj Uredbi.",
@@ -218,9 +218,7 @@
   "searched": "Compared with čl. 46.a and 47.a, which carry the condition 'ako skraćeno tjedno razdoblje odmora nije dopušteno'.",
   "explanation": "The very serious offence 'weekly rest shorter than 36 hours' lacks the condition that a reduced rest was not permitted. Read literally it punishes a lawful reduced rest of 24 to 36 hours.",
   "defence": "The separate indent on reduced weekly rest under 20 hours shows that this one concerns regular weekly rest, and a penal court must apply the Regulation.",
-  "needs": [
-   "32002L0015"
-  ],
+  "needs": [],
   "confidence": "pitanje",
   "severity": "low"
  }

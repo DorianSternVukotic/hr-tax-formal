@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E80-00",
+  "bylaw": "2018/100/1929",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 178 st. 3 (2018/100/1929)",
+  "bylaw_quote": "U potvrdi iz stavka 2. ovoga članka utvrđuje se da je dokaz o stručnoj kvalifikaciji izdan na temelju uspješnog završetka obrazovanja sukladno zakonu kojim se uređuju regulirane profesije i priznavanje inozemnih stručnih kvalifikacija.",
+  "eu_celex": "32005L0036",
+  "eu_version": "02005L0036-20251029",
+  "law_provision": "Direktiva 2005/36/EZ čl. 23 st. 6",
+  "law_quote": "a država članica koja ga je izdala smatra ga jednakim kvalifikacijama čiji su nazivi navedeni u točkama",
+  "strongest_defence": "The rule exists in the very act to which čl. 178 st. 2 and 3 refer. Zakon o reguliranim profesijama i priznavanju inozemnih stručnih kvalifikacija (2015/82/1569) čl. 46 st. 14 orders the competent body to issue the certificate for Croatian diplomas whose title does not match Annex V; st. 15 says the certificate confirms that the holder has in Croatia 'ista profesionalna prava kao i na temelju kvalifikacije čiji je profesionalni naziv upisan za Republiku Hrvatsku'; st. 16 adds 'a država članica koja ga je izdala postupa s njim jednako kao s kvalifikacijama čiji su profesionalni nazivi navedeni u točkama' of Annex V. The defence stands.",
+  "reason": "Art. 23(6) requires two statements in the certificate: completed training that meets the Directive, and equal treatment by the issuing state. Čl. 178(3) of the Health Care Act spells out only the first, but it does so by reference to the regulated-professions act, whose čl. 46 st. 14-16 govern the same certificate for the same professions (doctors, specialists, dentists, general care nurses, pharmacists, midwives) and contain the second statement almost word for word. The two acts can be applied together, and nothing in čl. 178 excludes the content required by čl. 46. The four later amendments of the regulated-professions act in the cache (2019/70/1452, 2020/47/948, 2023/123/1698, 2025/126/1814) contain no change to čl. 46. The reviewer's searches did not reach that article.",
+  "one_line": "The statement said to be missing from certificates for older or differently named Croatian health diplomas is prescribed in the Regulated Professions Act, Art. 46(14)-(16), to which the Health Care Act refers.",
+  "needs": [],
+  "news": false
+ },
+ {
+  "key": "E80-01",
+  "bylaw": "2018/100/1929",
+  "verdict": "REJECTED",
+  "confidence": "argument",
+  "severity": null,
+  "category": "eu_missing",
+  "bylaw_provision": "čl. 193 st. 9 i 10, čl. 213 st. 1 t. 7 (2018/100/1929)",
+  "bylaw_quote": "zabraniti rad protivno odredbi članka 193. stavaka 8. i 9. ovoga Zakona ako takav rad štetno utječe na zdravlje i radnu sposobnost radnika",
+  "eu_celex": "32003L0088",
+  "eu_version": "32003L0088",
+  "law_provision": "Direktiva 2003/88/EZ čl. 22 st. 1 točka (d)",
+  "law_quote": "te se liste dostavljaju nadležnim tijelima koja zbog sigurnosti i/ili zaštite zdravlja radnika mogu zabraniti ili ograničiti mogućnost prekoračenja najvećeg broja radnih sati tjedno",
+  "strongest_defence": "The same Act gives the power: čl. 213 st. 1 t. 7 entitles and obliges the health inspector of the Ministry to ban work under čl. 193 st. 8 and 9 if it harms the worker's health and working ability, and the same Ministry receives the records of consenting workers on request (čl. 193 st. 10). The counter-argument is textual: the item speaks of work 'protivno' (contrary to) st. 8 and 9, so read literally it reaches only work above 48 hours without consent. That reading leaves the health condition with little purpose, because work without consent is unlawful whether or not it harms health and can already be stopped under čl. 213 st. 1 t. 1. Reading the item as covering all work above the 48-hour limit in st. 8, including consented work that harms health, is reasonable and matches Art. 22(1)(d), which this Act expressly transposes (čl. 2). The defence stands.",
+  "reason": "The finding says no authority may prohibit or restrict consented work above an average of 48 hours a week in health institutions, and that a keyword search of čl. 209-213 gave nothing. Čl. 213(1)(7) of the same Act names čl. 193(8) and (9) and lets the health inspector ban such work when it harms the worker's health and working ability. The item is in the original 2018 text, no later amendment in the cache changes čl. 213, and the 2023 amendment (2023/33/582) refers to measures under item 7 in its list of offences. The wording 'contrary to' is badly chosen and an employer could argue that consented work falls outside it, but it can reasonably be read in line with the Directive, so the claimed absence of any power is not proved. No court decision or inspection practice on this item was available in the cache.",
+  "one_line": "The Health Care Act does give an authority the power said to be missing: under Art. 213(1)(7) a health inspector can ban work above the 48-hour weekly average if it harms the worker's health, although the wording leaves some doubt about work the employee agreed to.",
+  "needs": [],
+  "news": false
+ }
+]

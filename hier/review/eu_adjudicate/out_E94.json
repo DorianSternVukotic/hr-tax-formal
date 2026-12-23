@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E94-00",
+  "bylaw": "2008/152/4149",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 327.a st. 3 (2013/145/3090)",
+  "bylaw_quote": "pravomoćno oslobođen optužbe, ili je postupak obustavljen ili je optužba odbijena, te podaci prikupljeni molekularno-genetskom analizom uzoraka uzetih od osoba iz članka 327. stavka 2. točke 3. ovog Zakona čuvaju se deset godina od završetka postupka.",
+  "eu_celex": "32016L0680",
+  "eu_version": "02016L0680-20160504",
+  "law_provision": "Direktiva (EU) 2016/680 čl. 4 st. 1 toč. (e); with čl. 5 and čl. 10",
+  "law_quote": "čuvani u obliku koji omogućuje identifikaciju ispitanikâ samo onoliko dugo koliko je potrebno u svrhe radi kojih se osobni podaci obrađuju;",
+  "strongest_defence": "Art. 5 lets the Member State choose between a time limit for erasure and a periodic review, and Croatia chose the first: a fixed ten-year limit with erasure ex officio (čl. 327.a st. 3 and 4 ZKP; Pravilnik 2014/120/2292 čl. 7 st. 4). ZZOPKIP (2018/68/1391) čl. 6 st. 7 and čl. 17 st. 3 repeat the storage-limitation rule and oblige the controller to erase data kept in breach of it, with a complaint to the supervisory authority. This defence meets the wording of art. 5, but it does not settle whether a flat ten years for acquitted persons and victims is an 'appropriate' limit and 'necessary' under art. 4(1)(e) and art. 10.",
+  "reason": "The provision is in force unchanged (no later amendment up to 2026/13/114 touches čl. 327.a). The Directive contains no maximum period and no rule on acquitted persons or victims, only the open standards 'as long as necessary', 'appropriate time limits' and 'only where necessary' for genetic data, so the two texts are not irreconcilable on their face. There is a serious proportionality argument: the period ignores the offence, age and reason for the outcome, and since 2017 the same Act destroys the fingerprints of an acquitted defendant immediately after the proceedings (čl. 307 st. 6, 2017/70/1661). Whether that makes ten years unlawful is decided by EU case law that is not in the cache (listed in needs, not checked). For victims the point is weaker than the finding says: the regulated DNA collection lists only suspects and unattributed traces (Pravilnik 2020/147/2853 čl. 4).",
+  "one_line": "Croatian law keeps the DNA profile of a defendant who was acquitted or whose case was dropped, and of a victim, for ten years after the proceedings and then deletes it; whether that is longer than EU law allows depends on court rulings we have not read.",
+  "needs": ["62023CJ0057", "62022CJ0118", "62021CJ0205"],
+  "news": true
+ },
+ {
+  "key": "E94-01",
+  "bylaw": "2008/152/4149",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 327.a st. 5 (2013/145/3090); with čl. 188 st. 3 (2013/145/3090)",
+  "bylaw_quote": "Podaci prikupljeni molekularno-genetskom analizom uzoraka pronađenih na mjestu događaja te drugih uzoraka koji nisu pridruženi određenoj osobi čuvaju se trajno.",
+  "eu_celex": "32016L0680",
+  "eu_version": "02016L0680-20160504",
+  "law_provision": "Direktiva (EU) 2016/680 čl. 5",
+  "law_quote": "Države članice osiguravaju da se za brisanje osobnih podataka ili za periodično preispitivanje potrebe za pohranom osobnih podataka predvide odgovarajući rokovi.",
+  "strongest_defence": "The best defence is that a profile not linked to a named person is not personal data. It is weak: art. 3(1) covers a person who can be identified by genetic factors, recital 21 looks at the means the controller is likely to use, these profiles are stored precisely to be matched with a person (čl. 327 st. 1 ZKP), and Croatian law itself lists the DNA profile among personal data (Zakon o obradi biometrijskih podataka 2019/127/2551 čl. 3 st. 1 t. 1). The second defence, that a review duty exists elsewhere, also fails: ZZOPKIP čl. 7 and the biometric act čl. 20 only refer on to 'special rules'; the police act (2009/76/1835) čl. 27 yields where a law provides otherwise; the DNA rulebooks 2014/120/2292 and 2020/147/2853 contain no review for these traces; and the five-year check in čl. 187 st. 1 ZKP concerns accuracy and is excluded for DNA data by čl. 188 st. 3.",
+  "reason": "Art. 5 requires one of two things: a time limit for erasure or time limits for a periodic review of the need for storage. Čl. 327.a st. 5 prescribes permanent storage, and searches of the laws and rulebooks found neither mechanism for these profiles. An unpublished internal review could not cure this, because the statute leaves no power to erase a profile that is no longer needed. The Directive has applied since 6 May 2018 and no amendment up to 2026/13/114 changed the paragraph. It stays 'argument' because a court could still hold that some unattributed profiles are not personal data; case law on permanent storage was not checked.",
+  "one_line": "DNA profiles from crime scenes and other samples that are not linked to a known person are kept permanently, and we found no Croatian rule that sets a date for deleting them or for checking whether they are still needed, although EU law has required one or the other since May 2018; the permanent rule covers a profile only while it is unattributed.",
+  "needs": ["62022CJ0118"],
+  "news": true
+ }
+]

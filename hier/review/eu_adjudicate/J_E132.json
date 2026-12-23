@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E132-00",
+  "a": {
+   "id": "E132-1",
+   "bylaw": "2018/30/605",
+   "title": "Damages claims can outlive the Directive's six-year maximum limitation period where the infringement is also a criminal offence",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 4 st. 2 (2018/30/605)",
+   "bylaw_quote": "Na naknadu štete prouzročenu nezakonitim pribavljanjem, korištenjem ili otkrivanjem poslovne tajne na odgovarajući se način primjenjuju odredbe općeg propisa kojim se uređuju obvezni odnosi, osim ako ovim Zakonom nije drukčije određeno.",
+   "eu_celex": "32016L0943",
+   "law_provision": "Direktiva (EU) 2016/943 čl. 8 st. 2 (a čl. 1 st. 1 drugi podstavak)",
+   "law_quote": "Rok zastare iznosi najviše šest godina.",
+   "searched": "Whole text of 2018/30/605: it has no limitation rule. ZOO 2005/35/707 čl. 214, 225, 230, 231; KZ čl. 81 and 262 (current consolidated text); nn_search 'zastar* poslovn* tajn*' (hits concern company-law secrecy duties, no special limitation rule for trade-secret claims).",
+   "explanation": "The Act sets no limitation period of its own and sends damages claims to the Obligations Act. Under ZOO čl. 231(1) (2005/35/707), where the damage was caused by a criminal offence with a longer prosecution limitation, the civil claim lapses only when that period expires. Unauthorised disclosure or acquisition of a business secret is an offence (KZ čl. 262, up to 3 years, up to 5 years in the aggravated form), and under KZ čl. 81(1) the prosecution period is then 10 or 15 years. In those cases a defendant stays exposed well beyond the six-year ceiling of Article 8(2), which Article 1(1) does not allow Member States to exceed; the ordinary ZOO čl. 230 periods (3 and 5 years) are compliant.",
+   "defence": "Article 8 can be read as governing only the ordinary civil periods, leaving the general rule on damage caused by crime (a different cause of action tied to criminal liability) untouched; the Act could also be read as not intending čl. 231 to apply 'na odgovarajući način'. The extension benefits the holder of the secret.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E132-01",
+  "a": {
+   "id": "E132-2",
+   "bylaw": "2018/30/605",
+   "title": "No security for, or compensation to, third parties harmed by provisional measures",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 4 st. 3, čl. 18-19 (2018/30/605); Ovršni zakon čl. 349 i 354 (2012/112/2421)",
+   "bylaw_quote": null,
+   "eu_celex": "32016L0943",
+   "law_provision": "Direktiva (EU) 2016/943 čl. 11 st. 4 i 5",
+   "law_quote": "naknade za bilo koju štetu koju je pretrpjela protustranka i, prema potrebi, bilo koja druga osoba na koju su mjere utjecale.",
+   "searched": "Whole text of 2018/30/605 (no rule on security or compensation); Ovršni zakon grep 'jamstv|jamčevin|neopravdan|odgovara.*štet|naknad.*štet', čl. 15, 333, 345-354; nn_search 'štet* privremen* mjer* treć* osob* neopravdan*' --laws-only (only unrelated hits in Zakon o elektroničkim komunikacijama). ZOO general tort liability considered.",
+   "explanation": "The Act has no own rule and relies on the Enforcement Act for provisional measures. OZ čl. 349 allows security only for damage to the opponent of security, and čl. 354(1) gives a damages claim for an unfounded or unjustified measure only to that opponent. Article 11(4) and (5) require courts also to be able to secure and award compensation for other persons affected by the measure, such as a customer or supplier whose goods or business are blocked. Article 11 is among the provisions that Article 1(1) makes mandatory. The defendant's own rights are covered; the gap concerns third parties only.",
+   "defence": "A harmed third party can sue the applicant in tort under the Obligations Act, and Article 11(4) covers third parties only 'prema potrebi' (where appropriate). A court might also read OZ čl. 354 purposively; tort liability would however not give security in advance and a court-ordered measure is not obviously an unlawful act of the applicant.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

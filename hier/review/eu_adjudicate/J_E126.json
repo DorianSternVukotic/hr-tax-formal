@@ -1,0 +1,65 @@
+[
+ {
+  "key": "E126-00",
+  "a": {
+   "id": "E126-1",
+   "bylaw": "2013/80/1658",
+   "title": "Zakon o zaštiti prirode",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 37 st. 3 (2013/80/1658)",
+   "bylaw_quote": "prevladavajući javni interes može se odnositi samo na zaštitu zdravlja ljudi, sigurnost ljudi i imovine ili na uspostavljanje bitno povoljnijih uvjeta od primarne važnosti za okoliš.",
+   "eu_celex": "31992L0043",
+   "law_provision": "Direktiva 92/43/EEZ čl. 6 st. 4, drugi podstavak",
+   "law_quote": "mogu se razmatrati samo ona pitanja koja se odnose na zdravlje ljudi ili javnu sigurnost, na korisne posljedice od primarnog značaja za okoliš",
+   "searched": "Read čl. 33-38 and 40 of the law; 2018/15/316 and 2019/14/276 change only stavak 1 of čl. 37.",
+   "explanation": "Where a Natura 2000 site hosts a priority habitat or species, a project with a negative assessment may be justified without a Commission opinion only by human health, public safety or primary environmental benefits. The Croatian list adds safety of property ('sigurnost ... imovine') to safety of people. A project justified purely by protecting property could therefore be approved by the Government under st. 2 without the Commission opinion that st. 4 and the Directive require for other imperative reasons.",
+   "defence": "'Sigurnost ljudi i imovine' can be read as a fixed expression for public safety, so that property counts only where the public is endangered (for example flood defence).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E126-01",
+  "a": {
+   "id": "E126-2",
+   "bylaw": "2013/80/1658",
+   "title": "Zakon o zaštiti prirode",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 155 st. 1 alineja 3 (2013/80/1658; stavak renumbered by 2018/15/316)",
+   "bylaw_quote": "u interesu javnog zdravlja, sigurnost ljudi i imovine ili zbog ostalih razloga prevladavajućeg javnog interesa",
+   "eu_celex": "31992L0043",
+   "law_provision": "Direktiva 92/43/EEZ čl. 16 st. 1 točka (c)",
+   "law_quote": "u interesu javnog zdravlja i javne sigurnosti ili zbog ostalih imperativnih razloga prevladavajućeg javnog interesa",
+   "searched": "Read čl. 153-158 and 66; checked 2018/15/316 changes to čl. 155 and 157.",
+   "explanation": "For strictly protected species other than birds, the law allows derogation for the safety of property as a self-standing ground and drops the requirement that other overriding reasons be 'imperative'. Art. 16(1)(c) speaks of public safety and imperative reasons; damage to property is covered only by point (b), which requires serious damage. The added ground lets a permit be issued to protect property where no serious damage is shown. čl. 157 st. 5 repeats 'safety of people and property' for oral permits. Birds are not affected by this ground because st. 2 excludes it for them.",
+   "defence": "Art. 16(1)(b) already permits derogation to prevent serious damage to property, and the law still requires no other suitable solution and no harm to favourable conservation status, so the ground can be applied narrowly.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E126-02",
+  "a": {
+   "id": "E126-3",
+   "bylaw": "2013/80/1658",
+   "title": "Zakon o zaštiti prirode",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 33 st. 2 (2013/80/1658)",
+   "bylaw_quote": "planirani zahvat nema značajan negativan utjecaj na ciljeve očuvanja i cjelovitost područja ekološke mreže, donosi rješenje o prihvatljivosti zahvata",
+   "eu_celex": "31992L0043",
+   "law_provision": "Direktiva 92/43/EEZ čl. 6 st. 3",
+   "law_quote": "nadležna tijela državne vlasti odobravaju plan ili projekt tek nakon što se uvjere da on neće negativno utjecati na cjelovitost dotičnog područja",
+   "searched": "Read čl. 9, 24, 28-33, 46-50; nn_search 'značajan negativan utjecaj cjelovitost područja ekološke mreže'; Pravilnik o ocjeni prihvatljivosti 2014/146/2738 has no definition of 'značajan' that ties it to integrity. The same test is in čl. 33 st. 1 and čl. 50 st. 1-2.",
+   "explanation": "At the appropriate-assessment stage the Directive allows consent only once it is certain that the plan or project will not adversely affect the integrity of the site. Significance is the screening test of the first sentence only. The Croatian law keeps the significance threshold at the main assessment, so a project found to affect integrity adversely but not 'significantly' must be approved without alternatives, overriding interest or compensation.",
+   "defence": "Any adverse effect on the integrity of a site is by definition significant, so authorities and courts can apply čl. 33 in line with the Directive; the precautionary principle in čl. 28 st. 1 supports that reading (CJEU case law not checked).",
+   "needs": [
+    "62017CJ0323",
+    "62002CJ0127"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
