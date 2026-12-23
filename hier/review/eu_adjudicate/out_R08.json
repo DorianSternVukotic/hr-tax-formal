@@ -1,0 +1,52 @@
+[
+ {
+  "key": "E95-01",
+  "bylaw": "2011/84/1792",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": null,
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 81 st. 3 (2011/84/1792)",
+  "bylaw_quote": "Ako državni odvjetnik u rokovima iz stavka 1. i 2. ovog članka ne stavi prijedlog za izricanje maloljetničke sankcije smatrat će se da je odustao od vođenja kaznenog postupka.",
+  "eu_celex": "32012L0029",
+  "eu_version": "02012L0029-20260720",
+  "law_provision": "Direktiva 2012/29/EU čl. 11 st. 1 i 3",
+  "law_quote": "Države članice osiguravaju da žrtve, u skladu sa svojim položajem u odgovarajućim kaznenopravnim sustavima, imaju pravo na preispitivanje odluke o nepoduzimanju kaznenog progona.",
+  "strongest_defence": "The Act does not stand alone: under čl. 48 st. 1 the ZKP applies to juvenile cases where it is not contrary to the Act. ZKP čl. 43 st. 1 toč. 8 (2024/36/569) gives the victim a right to be told that the state attorney has abandoned prosecution, and ZKP čl. 230 st. 2 (2017/70/1661), on the same kind of lapse for adults, requires a written decision within eight days, served on the victim. Once told, the victim can ask the juvenile panel to decide on opening the case (čl. 70 st. 2 of the Act).",
+  "reason": "The finding says the victim is not told of the lapse and can ask no one to review it, but čl. 81 st. 3 itself calls the lapse an abandonment, and the ZKP rules on notice of abandonment apply through čl. 48 st. 1. Read together with čl. 70 st. 2, which already gives a panel review when the state attorney rejects a report, the law can reasonably be applied as Art. 11(1) and (3) and recitals 43 and 44 of the Directive require. Whether Art. 11 covers a lapse that the law presumes, and not only a 'decision', stays open: the three judgments now cached deal with Art. 16 and 18 (C-38/18), Art. 2(1) and legal persons (C-603/19) and jurisdiction over crimes abroad (C-239/24), not with Art. 11. The weakness that remains is one of drafting: čl. 81 does not repeat the express duty of ZKP čl. 230 st. 2, and no practice on it was found in the cache.",
+  "one_line": "If the prosecutor does nothing for six months (nine with an extension) in a juvenile case without a preparatory proceeding, the case counts as abandoned; the juvenile act does not say that the victim must be told, but the general criminal procedure rules on notice and the act's own panel review can be applied, so a breach of EU law was not shown.",
+  "needs": [],
+  "news": false,
+  "read": [
+   "62018CJ0038: headnote and operative part",
+   "62019CJ0603: operative part 1 and 2",
+   "62024CJ0239: points 1, 2, 147 and operative part",
+   "32012L0029: Art. 1, 2, 6, 11, 27, recitals 9, 11, 20, 26, 43-45"
+  ]
+ },
+ {
+  "key": "E97-02",
+  "bylaw": "2013/80/1689",
+  "verdict": "UNSURE",
+  "confidence": "pitanje",
+  "severity": "medium",
+  "category": "eu_free_movement",
+  "bylaw_provision": "čl. 51 st. 2 (2013/80/1689)",
+  "bylaw_quote": "Banka tkiva može sklopiti ugovor iz stavka 1. ovoga članka samo s onom inozemnom bankom tkiva koja ima odobrenje nacionalnog i/ili regionalnog nadležnog tijela za tkiva i stanice te kojoj je nadležno tijelo za tkiva i stanice Republike Hrvatske dalo potvrdu sukladnosti.",
+  "eu_celex": "32004L0023",
+  "eu_version": "02004L0023-20090807",
+  "law_provision": "Direktiva 2004/23/EZ čl. 4 st. 2 (i uvodna izjava 4.)",
+  "law_quote": "Ova Direktiva ne sprečava države članice da zadrže ili uvedu strože zaštitne mjere, pod uvjetom da su usklađene s odredbama Ugovora.",
+  "strongest_defence": "Čl. 51 governs only 'izvoz' (export). Čl. 40 st. 3 and 4 of the Act (2012/144/3070) separate export from 'raspodjela' to EU Member States, and Art. 9(2) of Directive 2004/23 uses export only for third countries, where the state must itself ensure that the standards are met. On that reading the Croatian certificate is not required of banks in other Member States at all.",
+  "reason": "The EU test is now clear: stricter protective measures must respect the Treaty, the state must show that they are necessary (C-421/09 points 32-34, 38-40 and 42-45), and a check that repeats one already made in another Member State is not necessary (C-390/99 points 36-38). If čl. 51 st. 2-3 made a bank authorised in another Member State under the same Directive go through the full Croatian procedure with no account of its home authorisation, it would probably fail that test. The texts do not settle whether it does: the Act's wording points to third countries only, while 'inozemna banka' and 'nacionalnog i/ili regionalnog nadležnog tijela' fit EU banks as well, and st. 3 does not say whether home documents are accepted. Missing are facts and not a judgment: the ministry's decisions on, or list of, foreign tissue banks holding a 'potvrda sukladnosti', showing whether EU banks need one and what they must submit; a search of the cache found none. Articles 34-36 and 168 TFEU are not cached either and were read only as described in the judgments, but they would not decide the row.",
+  "one_line": "Open question: a Croatian tissue bank may export cells for a person's private storage only to a foreign bank that also holds a Croatian certificate; if the ministry demands this, after a full approval procedure, from banks already authorised in another EU country, it would probably break EU free-movement rules, but the texts do not show whether it does.",
+  "needs": [],
+  "news": true,
+  "read": [
+   "62009CJ0421: points 24-46 and operative part",
+   "61999CJ0390: points 28, 29, 33-43",
+   "32004L0023: Art. 1, 2, 4, 6, 9, 24, recitals 4, 15, 21, 22",
+   "12016E056"
+  ]
+ }
+]
