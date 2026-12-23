@@ -71,6 +71,47 @@ USTAV_HIGHLIGHTS = [
 ]
 
 
+# Hand-picked from the EU findings that an adjudicator acting as counsel for the state could not knock down.
+EU_MAIN: list[str] = ["E03-05", "E183-00", "E32-00", "E163-00", "E148-00", "E69-12", "E184-02", "E178-02",
+                      "E94-01", "E178-00", "E05-09", "E103-02", "E170-00", "E21-01", "E28-00", "E76-00",
+                      "E171-01", "E144-00", "E179-00"]
+
+
+def eu_section(w) -> None:
+    e = load(OUT / "eu_stats.json")
+    if not e:
+        return
+    F = {f["key"]: f for f in load(OUT / "final_eu_findings.json", [])}
+    v, t, sv = e["verdicts"], e["tested"], e["severity"]
+    w("## Laws that carry over EU directives, checked against EU law\n")
+    w(f"{n(e['laws'])} laws in force that say they transpose EU directives, with {n(e['bylaws'])} bylaws adopted under them that cite EU law, "
+      f"were read against {n(e['eu_acts'])} EU acts (Croatian texts of the Publications Office, consolidated where available) in "
+      f"{n(e['batches'])} batches. One reviewer on a lighter model reported {n(e['raw_findings'])} possible conflicts; an adjudicator on "
+      f"the strongest model, told to refute them, decided the {n(e['adjudicated'])} rated medium or high and certain or arguable: "
+      f"{n(v.get('CONFIRMED', 0))} confirmed, {n(v.get('REJECTED', 0))} rejected, {n(v.get('UNSURE', 0))} left open because a text or a "
+      f"fact was missing. The same defect found twice is counted once: **{n(e['final'])} findings in {n(e['acts_with_findings'])} acts** "
+      f"({n(sv['high'])} high, {n(sv['medium'])} medium, {n(sv['low'])} low).\n")
+    w(f"{n(sum(t.values()))} findings (every one rated high, and some medium ones) then went to an adjudicator acting as "
+      f"counsel for the state: {n(t.get('SURVIVES', 0))} stood as written, {n(t.get('WEAKENED', 0))} stood in a narrower form (that wording "
+      f"is the one printed) and {n(t.get('FALLS', 0))} fell. The rest had one adjudicator only.\n")
+    w("| Kind | Findings |")
+    w("|---|---|")
+    from report_eu import KINDS
+    for k, c in e["category"].items():
+        w(f"| {KINDS.get(k, k)} | {n(c)} |")
+    w("")
+    if EU_MAIN:
+        w("The main ones that passed that test:\n")
+        for k in EU_MAIN:
+            f = F[k]
+            assert f["tested"] in ("SURVIVES", "WEAKENED"), k
+            w(f"- **{f['title']}** (NN {f['bylaw']}, {k}): {f['one_line'].strip()}")
+        w("")
+    w("Not covered: laws and bylaws that only implement EU regulations, and bylaws citing EU law under other laws. A \"missing\" EU rule "
+      "means that it was not found in our cache; it may sit in an act we did not find. Case law was read only where a finding names it. "
+      "All findings with quotes and the strongest defence: Appendix F.\n")
+
+
 def pct(x: float | None) -> str:
     return "–" if x is None else f"{x:.0%}"
 
@@ -304,6 +345,7 @@ def main() -> None:
             prov = (r.get("bylaw_provision") or "").split(" (")[0].split(";")[0]
             w(f"- **{r.get('title')}** (NN {r['bylaw']}, {prov}): {(r.get('one_line') or r.get('reason') or '').strip()}")
         w("")
+    eu_section(w)
     draft = OUT / "REPORT_draft_law_sections.md"
     if draft.exists():
         w(draft.read_text(encoding="utf-8").strip() + "\n")
@@ -336,8 +378,8 @@ def main() -> None:
       "the amending acts themselves.")
     w("- Reviewers and adjudicators are language models working from the NN text only: no legislative history, no "
       "ministry practice, no unpublished acts. A confirmed finding is a well-founded legal argument with exact "
-      "quotes, not a court ruling. EU law was checked from the cited CELEX texts where cached, otherwise from memory "
-      "and rated lower.")
+      "quotes, not a court ruling. In the bylaw reviews EU law was checked from the cited CELEX texts "
+      "where cached, otherwise from memory and rated lower; the EU review (Appendix F) used only cached texts.")
     w("- Projections assume the verified samples are representative of their pools; samples took the strongest "
       "candidates first, so the projections lean high. The bylaw projections rest on two random samples of about 30 "
       "bylaws each, hence the wide intervals.")
@@ -378,7 +420,8 @@ def main() -> None:
     w("B. Laws in force: verified defects  ")
     w("C. Constitutional Court decisions and retroactive laws  ")
     w("D. Our data: corrections and limits  ")
-    w("E. Mechanical checks of bylaws: verified samples")
+    w("E. Mechanical checks of bylaws: verified samples  ")
+    w("F. Laws and bylaws checked against EU directives (all confirmed findings, with quotes)")
     (OUT / "REPORT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L[:60]))
 

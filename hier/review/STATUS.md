@@ -1092,3 +1092,12 @@ User asked: implement the cheaper pipeline, run another batch, report back.
 - Limits: EU court judgments were not read; a "missing" rule means it was not found in the local cache.
 - Plan for the rest (`select_eu.py`): 188 batches of laws with directives, 101 of other bylaws, 165 of laws that only implement regulations.
 - Cost: 73.5M subagent tokens for the pilot (9.2M a batch, 1.5M per confirmed finding) and 13.7M for the hostile test.
+
+## plan-eu2: laws that transpose directives, E09-E189, and the EU report (2026-12-23; dorian/claude-code)
+- Part 1 of the plan is complete: with the pilot, 193 laws and 140 bylaws against 484 EU acts in 189 batches. 1,879 raw findings, 1,036 adjudicated: 565 CONFIRMED, 429 REJECTED, 42 UNSURE. 11 confirmed ones repeat another finding, so 554 stand in 193 acts (118 high, 413 medium, 23 low).
+- Second look (R01-R10): UNSURE rows went to a fresh adjudicator once the missing texts (judgments, recitals, English versions) had been fetched.
+- Hostile test (H1-H22, Opus 5.6 as counsel for the state): every high finding and some medium ones, 180 in all: 134 SURVIVES, 46 WEAKENED, 0 FALLS. The report prints the narrower `fix` wording. The rest had one adjudicator only.
+- `hier/report_eu.py` builds `final_eu_findings.json`, `eu_findings.csv`, `eu_stats.json` and `appendix_F_eu.md`; hand decisions (duplicates, severity) are in `hier/review/eu_final.json`. `hier/report_main.py` adds the EU section to REPORT.md.
+- Translation trap: the Croatian version of an EU act can itself be wrong (Directive 2010/75 prints the cement-kiln dioxin limit in mg instead of ng; an error in Directive 2014/41 led to a rejected finding). Compare the English text before calling a wrong word or number a Croatian mistake.
+- Not done: 101 batches of other bylaws citing EU law and 158 batches of laws that only implement regulations. A missing Croatian rule means it was not found in the cache up to NN 146/2026.
+- Cost so far of the EU work, pilot included: review 765M, adjudication 413M, second look 42M, hostile test 151M tokens.

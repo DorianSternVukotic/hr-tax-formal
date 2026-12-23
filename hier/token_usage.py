@@ -12,6 +12,7 @@ import json
 import re
 import sys
 from collections import defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -19,16 +20,21 @@ SESSION = "10d897a7-2e61-4089-bfc8-1eb5739ef4ec"
 TDIR = Path.home() / ".claude" / "projects" / "C--Devstuff-politics"
 START = "2026-12-04T13:36:25Z"          # "Okay but thats a specific case ..." (UTC)
 OUT = Path(__file__).resolve().parent / "out" / "token_usage.json"
+PUBLIC = re.compile(r"(EU review|Adjudicate|Hostile test|Second look|Law-group|Scale|Pilot|Verify|Blind|Triage|Classify findings|Re-sort|"
+                    r"Backwards|Sceptic|Resolve items|Read court decisions|FTS5|NN fetcher|Quote-check|Check (clusters|bylaws|findings|the high|"
+                    r"seafarers|single items))", re.I)
 FIELDS = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
 
 
 def requests(path: Path, start: str):
     seen = set()
-    with path.open(encoding="utf-8") as f:
+    with path.open("rb") as f:
         for line in f:
+            if b'"usage"' not in line or b'"assistant"' not in line:      # most of the 2.5 GB is tool output
+                continue
             try:
                 r = json.loads(line)
-            except json.JSONDecodeError:
+            except ValueError:
                 continue
             u = (r.get("message") or {}).get("usage") if r.get("type") == "assistant" else None
             if not u or (r.get("timestamp") or "") < start:
@@ -63,15 +69,17 @@ def add(a: dict, b: dict) -> None:
 def main(start: str) -> None:
     main_t = tally(TDIR / f"{SESSION}.jsonl", start)
     agents, groups = [], defaultdict(dict)
-    for p in sorted((TDIR / SESSION / "subagents").glob("agent-*.jsonl")):
-        t = tally(p, start)
+    files = sorted((TDIR / SESSION / "subagents").glob("agent-*.jsonl"))
+    with ProcessPoolExecutor(6) as pool:
+        tallies = list(pool.map(tally, files, [start] * len(files), chunksize=20))
+    for p, t in zip(files, tallies):
         if not t["requests"]:
             continue
         meta = p.with_name(p.stem + ".meta.json")
         m = json.loads(meta.read_text(encoding="utf-8")) if meta.exists() else {}
         desc = m.get("description") or p.stem
-        # this file is published: work outside the repository (private notes, other projects) gets a neutral label
-        if re.search(r"\bdoc\b|news|mediation|wiki|shortlist|attorney|park pilot", desc, re.I):
+        # this file is published: only labels of review work are kept, everything else gets a neutral one
+        if not PUBLIC.match(desc) or re.search(r"\bdoc\b|news|mediation|wiki|shortlist|attorney|park pilot", desc, re.I):
             desc = "Maintainer's private work (not in this repository)"
         t |= {"agent": p.stem, "description": desc, "model_requested": m.get("model")}
         agents.append(t)

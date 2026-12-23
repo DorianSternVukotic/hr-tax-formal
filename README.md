@@ -3,7 +3,8 @@
 Ministarstva, Vlada i javna tijela na temelju zakona donose tisuće podzakonskih propisa: pravilnika, uredbi, odluka i
 naredbi. Takav propis smije samo razraditi ono što zakon dopušta. Ovaj projekt pročitao je 2.738 podzakonskih propisa
 objavljenih u Narodnim novinama, usporedio ih sa zakonima na kojima počivaju, s Ustavom i s pravom Europske unije te
-popisao mjesta na kojima propis ide dalje od zakona, proturječi mu ili je zaostao kad se zakon promijenio.
+popisao mjesta na kojima propis ide dalje od zakona, proturječi mu ili je zaostao kad se zakon promijenio. U drugom dijelu
+usporedio je 193 zakona koji prenose direktive EU-a s tekstovima tih direktiva.
 
 *In English: [below](#in-english).*
 
@@ -28,6 +29,27 @@ propisima koje su pročitali.
 **Visoka ozbiljnost** znači da propis bez zakonske osnove ograničava pravo, nameće obvezu, naknadu ili sankciju, ukida
 pravni lijek ili djeluje unatrag na nečiju štetu.
 
+## Zakoni prema direktivama EU-a
+
+Pročitana su 193 zakona na snazi koji sami navode da prenose direktive, s 140 podzakonskih propisa donesenih na
+temelju njih, i uspoređeni s 484 akta EU-a.
+
+| | |
+|---|---|
+| Potvrđeni nalazi | 554, u 193 propisa |
+| od toga visoke ozbiljnosti | 118 |
+| Hrvatsko pravilo proturječi pravilu EU-a | 353 |
+| Pravilo EU-a nije pronađeno u hrvatskom pravu | 88 |
+| Kazna nedostaje ili je niža od propisane | 38 |
+| Dodatni uvjet koji akt EU-a ne dopušta | 30 |
+| Uvjet sjedišta, prebivališta ili državljanstva | 31 |
+| Pravilo ili upućivanje koje je novije pravo EU-a pregazilo | 14 |
+
+Sve nalaze visoke ozbiljnosti i dio srednjih, ukupno 180, pokušao je pobiti model u ulozi zastupnika države: 134 je
+ostalo kako je napisano, 46 je suženo (objavljen je uži tekst), a nijedan nije pao. Ostale je provjerio samo jedan
+arbitar. »Nije pronađeno« znači da pravila nema u tekstovima koje imamo; možda je u aktu koji nismo našli. Zakoni koji samo
+provode uredbe EU-a nisu pregledani.
+
 ## Gdje što pronaći
 
 - [`hier/out/report/high_findings.md`](hier/out/report/high_findings.md): svi nalazi visoke ozbiljnosti, svaki u jednom
@@ -35,6 +57,9 @@ pravni lijek ili djeluje unatrag na nečiju štetu.
 - [`hier/out/report/all_findings.csv`](hier/out/report/all_findings.csv): svih 2.588 nalaza u jednoj tablici.
 - [`hier/out/report/appendix_A_bylaws.md`](hier/out/report/appendix_A_bylaws.md): svaki nalaz u cijelosti: odredba,
   točne riječi propisa i zakona te obrazloženje.
+- [`hier/out/report/eu_findings.csv`](hier/out/report/eu_findings.csv) i
+  [`hier/out/report/appendix_F_eu.md`](hier/out/report/appendix_F_eu.md): nalazi prema pravu EU-a, u tablici i u cijelosti
+  (s najjačom obranom države).
 - [`hier/out/report/REPORT.md`](hier/out/report/REPORT.md): izvješće: što je provjereno, glavni rezultati, predmeti
   Ustavnog suda, metoda, ograničenja i trošak.
 
@@ -124,6 +149,10 @@ order of risk, out of about 6,700 apparently in force, and 1,439 of them have at
 findings, 1,126 of high severity. A separate model tried to refute each finding (except some lower-severity findings of
 the first pilot, which two models reported independently), and a script checked every quote. This is
 research, not legal advice, and some findings will be wrong. The shares must not be read as shares of all bylaws.
+
+A second part compares 193 laws that transpose EU directives with 484 EU acts: 554 findings, 118 of high severity
+([`appendix_F_eu.md`](hier/out/report/appendix_F_eu.md)). A model acting for the state also tried to knock down 180 of them, every high one
+included: none fell, 46 were narrowed.
 
 The [report](hier/out/report/REPORT.md) and the reasoning of every finding
 ([`appendix_A_bylaws.md`](hier/out/report/appendix_A_bylaws.md)) are in English; the instructions are in Croatian. Error

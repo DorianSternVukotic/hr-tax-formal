@@ -1,0 +1,47 @@
+{
+ "batches": 189,
+ "laws": 193,
+ "bylaws": 140,
+ "eu_acts": 484,
+ "raw_findings": 1879,
+ "adjudicated": 1036,
+ "verdicts": {
+  "CONFIRMED": 565,
+  "REJECTED": 429,
+  "UNSURE": 42
+ },
+ "tested": {
+  "SURVIVES": 134,
+  "WEAKENED": 46
+ },
+ "dropped_after_test": [],
+ "same_defect": [
+  "E01-01",
+  "E21-08",
+  "E26-00",
+  "E31-05",
+  "E42-00",
+  "E43-00",
+  "E46-06",
+  "E50-01",
+  "E115-01",
+  "E156-11",
+  "E174-00"
+ ],
+ "final": 554,
+ "severity": {
+  "high": 118,
+  "medium": 413,
+  "low": 23
+ },
+ "category": {
+  "eu_contra": 353,
+  "eu_missing": 88,
+  "eu_penalties": 38,
+  "eu_free_movement": 31,
+  "eu_goldplating": 30,
+  "eu_stale": 14
+ },
+ "acts_with_findings": 193,
+ "high_not_tested": []
+}

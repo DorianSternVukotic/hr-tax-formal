@@ -1,12 +1,12 @@
 id: plan-eu2
 title: Recenzija zakona koji prenose direktive EU-a (E09 i dalje)
-status: claimed
+status: done
 owner: dorian/claude-code
 claimed: 2026-12-23T00:29Z
-heartbeat: 2026-12-23T12:58Z
-expires: 2026-12-24T00:58Z
+heartbeat: 2026-12-23T13:03Z
+expires: 
 depends: 
-tokens: 
+tokens: 1284M
 ---
 188 zakona i s njima povezani propisi prema 465 akata EU-a; paketi su u hier/review/eu_batches.json, postupak u hier/review/PROMPTS.md. Vodi jedna sesija.
 
@@ -47,3 +47,4 @@ tokens:
 - 2026-12-23T12:54Z dorian/claude-code: beat: recenzirano 181 od 181 paketa, presudeno 175
 - 2026-12-23T12:57Z dorian/claude-code: beat: recenzirano 181 od 181 paketa, presudeno 175
 - 2026-12-23T12:58Z dorian/claude-code: beat: recenzirano 181 od 181 paketa, presudeno 175
+- 2026-12-23T13:03Z dorian/claude-code: done: gotovo: 181 paket recenziran i presuđen, 180 nalaza dodatno provjereno (134 stoji, 46 suženo, 0 palo); s pilotom 554 nalaza u 193 propisa (118 high); izvješće, dodatak F, eu_findings.csv
