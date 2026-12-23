@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E52-00",
+  "a": {
+   "id": "E52-1",
+   "bylaw": "2016/44/1135",
+   "title": "Notices of LMT activation and voluntary suspensions are passed on only when the manager is from another Member State",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 177 st. 5 (2026/13/119)",
+   "bylaw_quote": "Ako UCITS fondom osnovanim u Republici Hrvatskoj upravlja društvo za upravljanje iz druge države članice",
+   "eu_celex": "32009L0065",
+   "law_provision": "Direktiva 2009/65/EZ čl. 84 st. 3 treći podstavak (kako je izmijenjena Direktivom (EU) 2024/927)",
+   "law_quote": "Nadležna tijela matične države članice UCITS-a bez odgode obavješćuju nadležna tijela matične države članice društva za upravljanje, nadležna tijela države članice domaćina UCITS-a",
+   "searched": "tools/nn_search.py 'obustav* otkup* udjel* ESMA* domaćin*' (laws and regulations): hits are čl. 177 and 371a of this Law and the parallel AIF provisions. Čl. 177(7) and 391(3) cover only suspensions or measures ordered by Hanfa; čl. 387 is general cooperation; the former čl. 178 was repealed by 2026/13/119.",
+   "explanation": "The Directive requires the UCITS home authority to forward every notification it receives under Article 84(3) to the manager's home authority, the host authorities of the UCITS, ESMA and, where relevant, the ESRB. Article 177(5) imposes that duty on Hanfa only where a Croatian UCITS is managed by a company from another Member State. For the ordinary case of a Croatian manager whose Croatian UCITS is marketed in other Member States, a voluntary suspension or LMT activation notified under paragraphs 3 and 4 need not reach the host authorities, ESMA or the ESRB. The gap concerns the authorities' information, not rights of investors.",
+   "defence": "The general cooperation duty in Article 387 lets Hanfa pass on information relevant to other authorities, and Hanfa could apply the Directive directly as a matter of practice. Neither is a specific, immediate duty covering all such notifications.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E52-01",
+  "a": {
+   "id": "E52-2",
+   "bylaw": "2016/44/1135",
+   "title": "Portfolio management may be delegated to an entity with conflicting interests if its functions are separated",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 71 st. 4 t. 2 (2016/44/1135)",
+   "bylaw_quote": "bilo koji drugi subjekt čiji bi interesi mogli bili u sukobu s interesima društva za upravljanje, UCITS fonda ili njegovih ulagatelja, osim ako je taj subjekt funkcionalno i hijerarhijski razdvojio poslove",
+   "eu_celex": "32009L0065",
+   "law_provision": "Direktiva 2009/65/EZ čl. 13 st. 1 t. (e)",
+   "law_quote": "ovlaštenje za osnovnu djelatnost upravljanja ulaganjem ne smije se izdati depozitaru ili bilo kojem drugom društvu čiji interesi mogu biti u sukobu s interesima društva za upravljanje ili imatelja udjela",
+   "searched": "",
+   "explanation": "The UCITS Directive forbids delegating the core investment management function to the depositary or to any other undertaking whose interests may conflict with those of the management company or unit-holders, with no exception. The Law keeps the ban but lifts it for a conflicted entity that has functionally and hierarchically separated the tasks and manages and discloses the conflicts. That escape clause follows the AIFM Directive, not the UCITS Directive. It affects Croatian management companies delegating asset management and the investors in their UCITS.",
+   "defence": "Article 70(1)(g) of the same Law already forbids conflicted delegates, and Article 1(7) issues of harmonisation do not arise if the two provisions are read together so that the exception is never used. The wording of Article 71(4) point 2 nevertheless expressly permits what Article 13(1)(e) excludes.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E52-02",
+  "a": {
+   "id": "E52-3",
+   "bylaw": "2016/44/1135",
+   "title": "Securitisation servicing added to the activities of UCITS management companies",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 1 t. 4 (2026/13/119)",
+   "bylaw_quote": "4. obavljanje poslova servisera u skladu s Uredbom (EU) 2017/2402.",
+   "eu_celex": "32009L0065",
+   "law_provision": "Direktiva 2009/65/EZ čl. 6 st. 2 i 3",
+   "law_quote": "Niti jedno društvo za upravljanje ne smije se baviti drugim djelatnostima osim upravljanja UCITS-om",
+   "searched": "",
+   "explanation": "Article 6 allows a UCITS management company only collective portfolio management and the exhaustively listed additional services (individual portfolio management, investment advice, safekeeping of fund units, reception and transmission of orders, administration of benchmarks). Acting as a securitisation servicer is not on that list. Directive (EU) 2024/927 added loan origination and servicing of securitisation special purpose entities to the activities of AIF managers, and no such addition appears in Article 6 of the UCITS Directive as cached. The Law nevertheless lets Croatian UCITS management companies provide it.",
+   "defence": "A company that is also authorised as AIFM may perform AIF-related activities, and the provision may be intended for that case. The text of Article 13(1) does not limit the service to AIF management. The Croatian version of the last sentence of Article 6(3) reads oddly and was not compared with other language versions.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E52-03",
+  "a": {
+   "id": "E52-4",
+   "bylaw": "2016/44/1135",
+   "title": "One member of the management board must reside in Croatia",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 35 st. 3 (2026/13/119)",
+   "bylaw_quote": "Jedan član uprave društva za upravljanje mora imati prebivalište ili stalni boravak u Republici Hrvatskoj i dužan je voditi poslove društva za upravljanje s područja Republike Hrvatske",
+   "eu_celex": "32009L0065",
+   "law_provision": "Direktiva 2009/65/EZ čl. 7 st. 1 t. (b)",
+   "law_quote": "i koje imaju boravište u Uniji",
+   "searched": "",
+   "explanation": "Article 7(1)(b), as amended by Directive (EU) 2024/927, requires at least two persons who conduct the business and are resident in the Union. The Law additionally requires one board member to be resident in Croatia and to run the business from Croatia. This restricts the choice of managers from other Member States, a requirement based on place of residence that is in principle open to challenge under Articles 45 and 49 TFEU. It applies to every Croatian management company.",
+   "defence": "Member States may impose stricter rules on management companies they authorise (Article 1(7)), and a locally resident manager helps supervision and the Article 7(1)(d) requirement of a head office in the same State. CJEU case law on residence requirements was not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

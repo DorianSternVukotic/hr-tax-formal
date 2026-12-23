@@ -1,0 +1,62 @@
+[
+ {
+  "key": "E54-00",
+  "a": {
+   "id": "E54-1",
+   "bylaw": "2008/82/2663",
+   "title": "Zakon o ravnopravnosti spolova",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 5 (2008/82/2663)",
+   "bylaw_quote": "Poticanje druge osobe na diskriminaciju smatra se diskriminacijom u smislu ovoga Zakona, ako je učinjeno s namjerom.",
+   "eu_celex": "32004L0113",
+   "law_provision": "Direktiva 2004/113/EZ čl. 4 st. 4 (isto 2000/78/EZ čl. 2 st. 4, 2006/54/EZ čl. 2 st. 2 toč. (b))",
+   "law_quote": "Poticanje na izravnu ili neizravnu diskriminaciju na temelju spola se, u smislu ove Direktive, smatra se diskriminacijom.",
+   "searched": "ZSD 2008/85/2728 čl. 4 and amendment 2012/112/2430 čl. 4; 2017/69/1606 does not touch čl. 6 st. 5.",
+   "explanation": "ZRS counts incitement to sex or sexual-orientation discrimination as discrimination only if done with intent; none of the three Directives has an intent requirement. The general anti-discrimination act dropped the same requirement in 2012 (2012/112/2430 čl. 4), but the 2017 amendment of ZRS left it in. The narrowing concerns only incitement/instructions, in work and in goods and services.",
+   "defence": "The Zakon o suzbijanju diskriminacije čl. 4 st. 1, which also covers sex, now treats incitement as discrimination without intent, so a claimant can rely on it; the inconsistency is then internal only.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E54-01",
+  "a": {
+   "id": "E54-2",
+   "bylaw": "2008/82/2663",
+   "title": "Zakon o ravnopravnosti spolova",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 7 st. 2 (2008/82/2663)",
+   "bylaw_quote": "Neizravna diskriminacija postoji kada neutralna pravna norma, kriteriji ili praksa stavljaju osobe jednoga spola u nepovoljniji položaj u odnosu na osobe suprotnog spola",
+   "eu_celex": "32006L0054",
+   "law_provision": "Direktiva 2006/54/EZ čl. 2 st. 1 toč. (b) (isto 2004/113/EZ čl. 2 toč. (b))",
+   "law_quote": "„neizravna diskriminacija” postoji ako prividno neutralna odredba, kriterij ili postupak može na određeni način staviti u nepovoljniji položaj osobe jednog spola u odnosu na osobe drugog spola",
+   "searched": "nn_search 'neizravn* diskriminacij* mogla' --laws-only: ZSD 2008/85/2728 čl. 2 as amended by 2012/112/2430 čl. 2; ZRS čl. 7.",
+   "explanation": "ZRS defines indirect sex discrimination only as a provision or practice that actually puts one sex at a disadvantage, while the Directives also cover one that may do so. ZRS itself includes the hypothetical case for direct discrimination (čl. 7 st. 1) but not for indirect, which invites an a contrario reading. The general act (čl. 2 st. 2, as amended in 2012) has the correct formula.",
+   "defence": "The present tense can be read in conformity with the Directives, and the Zakon o suzbijanju diskriminacije čl. 2 st. 2 ('stavlja ili bi mogla staviti') applies to sex as well.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E54-02",
+  "a": {
+   "id": "E54-3",
+   "bylaw": "2008/82/2663",
+   "title": "Zakon o ravnopravnosti spolova",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 8 (2008/82/2663)",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0113",
+   "law_provision": "Direktiva 2004/113/EZ čl. 4 st. 3 (usp. 2006/54/EZ čl. 2 st. 2 toč. (a))",
+   "law_quote": "Ako osoba odbije ili podlegne takvom ponašanju, to se ne smije upotrijebiti kao osnova za odluku koja utječe na tu osobu.",
+   "searched": "nn_search (with and without --laws-only) 'uznemirav* odbijanj*', 'uznemirav* odbija* podlije*', 'uznemirav* trpljenj*', 'uznemirav* podlije*', 'uznemirav* odbio', 'uznemirav* odbil*', 'spolnog uznemirav* nepovoljnij*': no rule for goods and services. Read ZRS čl. 2, 8; ZSD 2008/85/2728 čl. 3, 7 and 2012/112/2430; Zakon o radu 2014/93/1872 čl. 134 (st. 10, renumbered st. 12 by 2022/151/2343 čl. 49, protects only opposition by employees).",
+   "explanation": "No provision found forbids using a person's rejection of, or submission to, harassment or sexual harassment as the basis for a decision affecting them in access to goods and services. For employment, Zakon o radu čl. 134 st. 12 (formerly st. 10; 2022/151/2343 čl. 49) covers an employee's opposition, but not submission (2006/54 čl. 2 st. 2 toč. (a)). The victimisation clauses (ZRS čl. 2, ZSD čl. 7) list reporting, witnessing, refusing an order to discriminate and taking part in proceedings, not rejecting or submitting to harassment.",
+   "defence": "A court can treat a decision based on rejecting or tolerating harassment as part of the harassment or as direct sex discrimination (ZRS čl. 7 st. 1, ZSD čl. 1 st. 2 and čl. 3 st. 3), so the Directive result is reachable by interpretation.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

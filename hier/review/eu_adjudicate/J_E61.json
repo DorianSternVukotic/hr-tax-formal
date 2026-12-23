@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E61-00",
+  "a": {
+   "id": "E61-1",
+   "bylaw": "2021/144/2459",
+   "title": "Pre-existing third-country qualification certificates recognised with no 2032 end date and on domestic ships anywhere",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 77 st. 4 (2021/144/2459)",
+   "bylaw_quote": "priznate do stupanja na snagu ovoga Zakona, a koje još nisu priznate u skladu sa stavkom 2. ovoga članka, priznaju se na svim plovnim putovima Republike Hrvatske i domaćim brodovima.",
+   "eu_celex": "32017L2397",
+   "law_provision": "Direktiva (EU) 2017/2397 čl. 38 st. 7",
+   "law_quote": "Do 17. siječnja 2032. države članice mogu, na temelju svojih nacionalnih zahtjeva ili međunarodnih ugovora primjenjivih prije 16. siječnja 2018., nastaviti priznavati svjedodžbe o stručnoj osposobljenosti",
+   "searched": "nn_search 'plovidbi i lukama unutarnjih voda izmjen*' (no amendment of the 2021 law by title); Pravilnik 2022/116/1787 čl. 41 st. 3 read",
+   "explanation": "The Directive allows recognition of third-country certificates not recognised under the Union route only until 17 January 2032 and only on waterways in the Member State's own territory. The Act recognises certificates and service record books that Croatia had recognised before its entry into force without any end date, and also 'on domestic ships', which is not limited to Croatian territory. Pravilnik 2022/116/1787 čl. 41 st. 3 does set the 17 January 2032 limit, so the higher-ranking Act is wider than both the Directive and its own implementing rule. Art. 10 st. 2 (Rhine) and Commission-recognised third-country documents are unaffected.",
+   "defence": "Until 2032 the derogation covers recognition within Croatia, and after that the Act can be disapplied or read together with čl. 41 st. 3 of the Pravilnik; the certificates concerned will mostly have expired or been replaced by then.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E61-01",
+  "a": {
+   "id": "E61-2",
+   "bylaw": "2021/144/2459",
+   "title": "Ships sailing only in zone 4 get a national certificate instead of the Union inland navigation certificate",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 39 st. 2 (2021/144/2459)",
+   "bylaw_quote": "za brodove koji plove isključivo područjem plovidbe 4 potvrđuje se svjedodžbom o sposobnosti broda za plovidbu.",
+   "eu_celex": "32016L1629",
+   "law_provision": "Direktiva (EU) 2016/1629 čl. 7 toč. (b) i čl. 4 st. 1",
+   "law_quote": "kada plove drugim plovnim putovima, svjedodžbe Unije za unutarnju plovidbu ili svjedodžbe izdane na temelju članka 22. Revidirane konvencije o plovidbi Rajnom",
+   "searched": "nn_search 'područj* plovidbe zon* 4', 'svjedodžb* Unije za unutarnju plovidbu', 'zoni plovidbe unutarnj*'; Pravilnik 2018/84/1673 čl. 3-4 read; Annex I of 2016/1629 lists Croatian zone 3 stretches of the Danube, Drava, Sava, Kupa and Una; Tehnička pravila 2018/84/1674 (which define the zones, čl. 39 st. 4) are not cached",
+   "explanation": "Art. 4 st. 1(a)(iii) makes zone 4 all other inland waterways navigable by craft in scope, and art. 5 and 7 require a Union (or Rhine) certificate there too. The Act gives ships in scope that sail exclusively in zone 4 only a national certificate; a Union certificate is issued only on the owner's request (st. 3). The blanket rule is not limited to the derogations of art. 24 (non-connected waterways, old small craft, limited local or port-area journeys), and art. 23 st. 4 allows lighter technical rules but records them in the Union certificate. It concerns only zone-4-only ships; their national certificate is not one other Member States must accept.",
+   "defence": "Croatia's Technical Rules may define zone 4 as waters not linked to another Member State's network or as local or port areas, where art. 24 allows derogation after notification to the Commission.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E61-02",
+  "a": {
+   "id": "E61-3",
+   "bylaw": "2021/144/2459",
+   "title": "Foreign (including EU) seaworthiness documents for small craft recognised only on reciprocity",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 68 st. 2 (2021/144/2459)",
+   "bylaw_quote": "Isprava o sposobnosti za plovidbu čamca koju izdaje strana država priznaje se uz uvjet uzajamnosti.",
+   "eu_celex": "32009L0100",
+   "law_provision": "Direktiva 2009/100/EZ čl. 3 st. 1 (područje primjene čl. 1)",
+   "law_quote": "svaka država članica za plovidbu svojim nacionalnim vodnim putovima priznaje svjedodžbe o sposobnosti za plovidbu koje je izdala druga država članica",
+   "searched": "čl. 5 toč. 3 and 10, čl. 56 and 63-69 of the Act; Pravilnik o čamcima 2015/72/1387 čl. 3 (foreign craft must be seaworthy under flag-state law, no express recognition of EU certificates); nn_search 'priznaj* svjedodžb* o sposobnosti čam*', 'plovil* 20 tona unutarnj*'",
+   "explanation": "Cargo vessels of 20 t deadweight or more that are shorter than 20 m and below 100 m3 fall under Directive 2009/100 and, under čl. 5, are 'čamci' rather than ships. For them the Act makes recognition of any foreign state's seaworthiness document conditional on reciprocity, although Member States must recognise each other's certificates unconditionally (subject to art. 3 st. 2-6). The EU-recognition rule of čl. 56 st. 1 covers documents of a 'brod' only. The class of affected craft is narrow.",
+   "defence": "'Strana država' can be read as a third country, or reciprocity is always met between Member States bound by the Directive; čl. 3 st. 2 of the Pravilnik already lets a foreign craft sail if seaworthy under its flag state's law.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E61-03",
+  "a": {
+   "id": "E61-4",
+   "bylaw": "2021/144/2459",
+   "title": "Boatmaster's certificate and ship's certificate automatically taken away whenever departure is refused",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 217 st. 3 (2021/144/2459)",
+   "bylaw_quote": "Kada je zabranjeno isplovljenje plovila, inspektor sigurnosti plovidbe privremeno će oduzeti ispravu o sposobnosti za plovidbu te svjedodžbu zapovjednika.",
+   "eu_celex": "32017L2397",
+   "law_provision": "Direktiva (EU) 2017/2397 čl. 14 st. 2",
+   "law_quote": "Svaka država članica može privremeno suspendirati svjedodžbu Unije o stručnoj osposobljenosti ako smatra da je takva suspenzija potrebna zbog sigurnosti ili javnog reda.",
+   "searched": "čl. 215-217, 248, 249, 255, 261, 262 of the Act; Pravilnik 2022/116/1787 čl. 36",
+   "explanation": "A Member State other than the issuer may suspend a Union qualification certificate only where it considers this necessary for safety or public order. Čl. 217 st. 2-3 make removal of the boatmaster's certificate mandatory and automatic whenever any condition for the departure permit is unmet, with no safety or public-order test, and also applies to certificates issued in other Member States. The same sentence removes the vessel's certificate, whereas Directive 2016/1629 art. 22 provides for stopping the craft and art. 15 st. 2 leaves withdrawal to the issuing authority.",
+   "defence": "It is a temporary physical retention to enforce the departure ban, not a suspension of validity, and the conditions for departure are largely safety-related.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "key": "E44-00",
+  "a": {
+   "id": "E44-1",
+   "bylaw": "2017/70/1657",
+   "title": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 1 (2017/70/1657)",
+   "bylaw_quote": "Eksplozivne tvari smiju se staviti na tržište kada Ministarstvo izda odobrenje za stavljanje u promet i uporabu eksplozivnih tvari.",
+   "eu_celex": "32014L0028",
+   "law_provision": "Direktiva 2014/28/EU čl. 3 (isto: Direktiva 2013/29/EU čl. 4 st. 1)",
+   "law_quote": "Države članice ne smiju zabraniti, ograničiti niti spriječiti stavljanje na raspolaganje na tržištu eksploziva koji udovoljavaju zahtjevima ove Direktive.",
+   "searched": "",
+   "explanation": "Every explosive substance, including CE-marked explosives and pyrotechnic articles lawfully placed on the market in another Member State, needs a prior product approval of the Ministry (on application by producer or supplier, with conformity document, instructions, marking data and a fee, art. 9(2)-(3)) before it may be placed on the Croatian market. Both directives harmonise the conditions for placing these products on the market and forbid restricting compliant ones. The 2020 amendment changed art. 9 st. 9 and added a paragraph but left st. 1 in place.",
+   "defence": "Member States may keep public-security controls (licensing of operators under art. 16 of Directive 2014/28, transfer approvals, justified limits on sale of some pyrotechnics to the public under art. 4(2) of Directive 2013/29), and the approval could be presented as such a security check. It also covers products outside the two directives (ammunition), for which it is not precluded.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E44-01",
+  "a": {
+   "id": "E44-2",
+   "bylaw": "2017/70/1657",
+   "title": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 82 st. 2 (2017/70/1657); Pravilnik o upisniku o eksplozivnim tvarima, Obrazac 2 (2009/110/2811, kept by čl. 95)",
+   "bylaw_quote": null,
+   "eu_celex": "32008L0043",
+   "law_provision": "Direktiva 2008/43/EZ čl. 14 točka (a) (i čl. 13 st. 1; Direktiva 2014/28/EU čl. 15 st. 2)",
+   "law_quote": "čuvati zapise o identifikacijskim oznakama eksploziva, zajedno s informacijama o vrsti eksploziva kao i o tvrtki ili osobi kojoj je eksploziv isporučen",
+   "searched": "nn_search: '\"izvan radnog vremena\" eksploziv*', '\"identifikacijsk* oznak*\" eksploziv* upisnik*', '\"prestanu poslovati\" eksploziv*'; read 2009/110/2811, 2009/157/3935, 2015/47/928, 2015/130/2463, law čl. 81-82; hits on off-hours storage of weapons are unrelated. No newer register rulebook in nn_index.",
+   "explanation": "Undertakings have had to record the unique identification marks of explosives since 5 April 2015 so that each item can be traced to its holder. The law asks only for registers of type and quantity, and the register forms still in force (NN 110/2009, amended 47/2015 and 130/2015) record an internal product code and the outer-package serial number, not the unique identification. The 2021 marking rulebook requires the mark to be applied but no one to record it; no provision found on the off-hours contact person (art. 14(g)) or keeping the database after the undertaking ceases trading (art. 13(3)).",
+   "defence": "The Ministry's electronic register, the outer-package number, the plant and product codes and the duty to keep delivery notes (2009 rulebook art. 8) may allow tracing in practice; the MUP application may capture the marks although the printed form does not show a field for them.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E44-02",
+  "a": {
+   "id": "E44-3",
+   "bylaw": "2017/70/1657",
+   "title": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 8 st. 3 alineja 3 (2017/70/1657)",
+   "bylaw_quote": "da je hrvatski državljanin i ima prebivalište na području Republike Hrvatske ili je stranac koji u Republici Hrvatskoj boravi na temelju odobrenja ili prijave za privremeni ili stalni boravak te zna hrvatski jezik i latinično pismo",
+   "eu_celex": "32006L0123",
+   "law_provision": "Direktiva 2006/123/EZ čl. 14 točka 1 podtočke (a) i (b)",
+   "law_quote": "zahtjev da pružatelj usluge, njegovo osoblje, imatelji poslovnog udjela ili članovi uprave ili nadzornih tijela imaju boravište na njihovom državnom području",
+   "searched": "",
+   "explanation": "A firm may get approval to test explosives only if its responsible person is a Croatian national resident in Croatia or a foreigner with Croatian temporary or permanent residence who knows Croatian; the same formula recurs for staff (st. 4) and for stamping firearms (čl. 16). The Services Directive forbids residence requirements for a provider's staff and management outright. An EU citizen living in another Member State cannot fill these posts. The Services Directive is not one of the batch acts; it was read from the local cache.",
+   "defence": "The activities concern explosives and weapons, so public security may justify personal conditions; some of them may fall under official authority (art. 2(2)(i)), and residence is needed for vetting. Registering temporary residence is easy for EU citizens.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E44-03",
+  "a": {
+   "id": "E44-4",
+   "bylaw": "2017/70/1657",
+   "title": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 14 st. 3 (2017/70/1657)",
+   "bylaw_quote": "Ministarstvo će zabraniti promet i uporabu eksplozivnih tvari iz stavka 2. ovoga članka ako uzeti uzorak ne odgovara propisanim tehničkim zahtjevima, a proizvođač ili dobavljač ih je dužan uništiti u roku od 30 dana od dana obavijesti odnosno vratiti proizvođaču o vlastitom trošku.",
+   "eu_celex": "32014L0028",
+   "law_provision": "Direktiva 2014/28/EU čl. 42 st. 1 drugi podstavak (isto: 2013/29/EU čl. 39 st. 1)",
+   "law_quote": "bez odgode zahtijevaju da određeni gospodarski subjekt provede sve odgovarajuće korektivne radnje kako bi eksploziv uskladio s tim zahtjevima, povukao eksploziv s tržišta ili ga opozvao u razumnom roku",
+   "searched": "",
+   "explanation": "For a non-conforming product the directives require the authority first to ask the operator for corrective action, including bringing it into conformity, within a reasonable period suited to the risk, with restrictive measures if it fails. The law imposes a ban plus mandatory destruction or return at the operator's cost within a fixed 30 days whatever the defect. Ban notifications to the Commission are expressly tied in st. 7 only to cases from st. 5-6, though čl. 85 has a general reporting duty.",
+   "defence": "Explosives failing technical requirements are inherently risky, so immediate removal is proportionate; return to the producer leaves room to correct the defect; general product-inspection law and ZUP give a hearing.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E44-04",
+  "a": {
+   "id": "E44-5",
+   "bylaw": "2017/70/1657",
+   "title": "Zakon o eksplozivnim tvarima te proizvodnji i prometu oružja",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 62 st. 8 i čl. 56 st. 6 (2020/141/2726, 2017/70/1657)",
+   "bylaw_quote": "Građanin može posjedovati najviše dva kg netomase pirotehničke smjese pirotehničkih sredstava kategorije F1 i/ili F2 i/ili kategorije F3",
+   "eu_celex": "32013L0029",
+   "law_provision": "Direktiva 2013/29/EU čl. 4 st. 2",
+   "law_quote": "zabranila ili ograničila posjedovanje, uporabu i/ili prodaju široj javnosti pirotehničkih sredstava za vatromete razreda F2 i F3, pirotehničkih sredstava za primjenu u kazalištima i ostalih pirotehničkih sredstava",
+   "searched": "",
+   "explanation": "Art. 4(2) allows justified limits on possession, use and public sale for F2, F3, theatrical and other articles, but not for F1. The law counts F1 within the 2 kg possession cap and, for private imports (čl. 56 st. 6, fined under čl. 90), limits them to 15 December - 1 January, 2 kg and a police declaration although F1 may be bought and used in Croatia all year. The limits on F2/F3 themselves are within art. 4(2).",
+   "defence": "Art. 4 concerns making available on the market, not private possession or carriage; quantity limits for storage safety are justified under art. 36 TFEU; čl. 56 st. 6 can be read as covering only the seasonal F2/F3 goods.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E44-06",
+  "a": {
+   "id": "E44-7",
+   "bylaw": "2021/139/2343",
+   "title": "Pravilnik o načinu označavanja eksplozivnih tvari",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 10 st. 2 i 3 (2021/139/2343)",
+   "bylaw_quote": "Ovisno o namjeni eksploziva redni brojevi se ispisuju odgovarajućom bojom",
+   "eu_celex": "32014L0028",
+   "law_provision": "Direktiva 2014/28/EU čl. 3",
+   "law_quote": "Države članice ne smiju zabraniti, ograničiti niti spriječiti stavljanje na raspolaganje na tržištu eksploziva koji udovoljavaju zahtjevima ove Direktive.",
+   "searched": "",
+   "explanation": "Every cartridge or bag must carry a serial number in black, red or green according to surface, underground or methane-risk use, and packaging must state cartridge dimensions (st. 3). Neither the harmonised marking rules of 2014/28 nor the 2008/43 identification system provides for this, so compliant explosives from other Member States must be specially re-marked.",
+   "defence": "The colour code is a safety-of-use instruction that Member States may require for work in mines; the directives do not regulate use. Notification under Directive 2015/1535 may have been made (not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E44-11",
+  "a": {
+   "id": "E44-12",
+   "bylaw": "2021/121/2086",
+   "title": "Pravilnik o dokumentu za transfer eksplozivnih tvari unutar Europske unije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 7 (2021/121/2086)",
+   "bylaw_quote": "Dokument o transferu, koji je Ministarstvo izdalo pošiljatelju eksploziva ili streljiva iz Republike Hrvatske, za vrijeme prijevoza mora se nalaziti u prijevoznom sredstvu",
+   "eu_celex": "32014L0028",
+   "law_provision": "Direktiva 2014/28/EU čl. 11 st. 4",
+   "law_quote": "Taj se dokument uvijek nalazi uz pošiljku eksploziva sve do dolaska na navedenu odredišnu točku.",
+   "searched": "law: 'u prijevoznom sredstvu|uz pošiljk|tijekom prijevoza' (no hits); nn_search '\"dokument* o transferu\" eksploziv*' (only this rulebook and law čl. 54 st. 8).",
+   "explanation": "Under art. 11(4) the document of the recipient's authority accompanies the consignment all the way. The rulebook imposes this only on the document issued to a sender from Croatia, so consignments coming into Croatia (where the Ministry is the issuing authority) or transiting it are not required by this rulebook to carry it. The duty of the recipient to keep a copy is covered by čl. 9.",
+   "defence": "The annexed form and ADR transport rules require papers to travel with dangerous goods, and the obligation follows from the Ministry's approval conditions; čl. 7 can be read as not excluding the other cases.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E44-12",
+  "a": {
+   "id": "E44-13",
+   "bylaw": "2021/121/2086",
+   "title": "Pravilnik o dokumentu za transfer eksplozivnih tvari unutar Europske unije",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 4 st. 2 (2021/121/2086)",
+   "bylaw_quote": "ispunjavaju rubrike od 1. do 5. dokumenta o transferu iz Priloga 1. ili Priloga 2. ovog Pravilnika i valjano popunjeni obrazac dokumenta dostavljaju Ministarstvu na odobrenje",
+   "eu_celex": "32014L0028",
+   "law_provision": "Direktiva 2014/28/EU čl. 11 st. 2",
+   "law_quote": "Odobrenje za prijevoz eksploziva mora ishoditi primatelj od nadležnog tijela u svojoj državi članici.",
+   "searched": "",
+   "explanation": "For explosives the directive provides approval by the recipient's state (and prior approval by transit states). A sender in Croatia shipping to another Member State must nevertheless obtain the Ministry's approval of the transfer document, in addition to the recipient state's approval which čl. 5 st. 2 makes it attach. For ammunition (second form) approval by the departure state is what art. 12 requires, so the finding is limited to explosives.",
+   "defence": "Art. 11(7) preserves the departure state's checks, art. 16 allows licensing of transport, and law čl. 54 st. 1 requires a national transport approval for security reasons.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

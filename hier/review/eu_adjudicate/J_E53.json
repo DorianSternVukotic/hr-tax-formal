@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E53-00",
+  "a": {
+   "id": "E53-1",
+   "bylaw": "2024/85/1474",
+   "title": "Zakon o računovodstvu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 st. 1 and čl. 6 st. 1 (2024/85/1474)",
+   "bylaw_quote": "Poduzetnik u smislu ovoga Zakona razvrstava se na mikro, malog, srednjeg i velikog ovisno o pokazateljima utvrđenim na zadnji dan poslovne godine koja prethodi poslovnoj godini za koju se sastavljaju godišnji financijski izvještaji.",
+   "eu_celex": "32013L0034",
+   "law_provision": "Direktiva 2013/34/EU čl. 3 st. 10",
+   "law_quote": "navedena činjenica utječe na primjenu odstupanja predviđenih ovom Direktivom samo ako se to dogodi u dvije uzastopne financijske godine.",
+   "searched": "Searched the Act for 'uzastopn' (only the country-by-country reporting chapter, čl. 41); nn_search 'uzastopn* razvrst*' --laws-only, 'dvije uzastopne poslovne godine poduzetnik* mikro', 'uzastopn* grupa* poduzetnik* konsolid*' (no accounting hit). HSFI text (2015/86/1709) is not cached, but a standard could not override the statute's classification.",
+   "explanation": "The Directive requires that crossing or ceasing to cross two of the three size criteria has effect only if it happens in two consecutive financial years. The Act classifies undertakings (čl. 5(1)) and groups (čl. 6(1)) on the indicators of the single preceding year, and čl. 6a deals only with changes of the thresholds themselves. A small or micro undertaking or small group that exceeds the limits once therefore immediately loses the simplifications (two-statement accounts, no management report, no consolidation) and a medium one may at once have to apply IFRS. The same rule also lets an entity gain exemptions after one year only.",
+   "defence": "The rule in art. 3(10) speaks of derogations under the Directive, and some consequences in Croatia (IFRS instead of national standards) are national choices; a court could not, however, read 'the preceding year' as 'two consecutive years'.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E53-01",
+  "a": {
+   "id": "E53-2",
+   "bylaw": "2024/85/1474",
+   "title": "Zakon o računovodstvu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 6 st. 6 (2024/85/1474)",
+   "bylaw_quote": "s time da se u tom slučaju pokazatelji ukupne aktive i netoprihoda iz stavaka 4. i 5. ovoga članka uvećavaju za 20 %.",
+   "eu_celex": "32013L0034",
+   "law_provision": "Direktiva 2013/34/EU čl. 3 st. 8 (i st. 5 do 7)",
+   "law_quote": "U takvim slučajevima granične vrijednosti kriterija za ukupnu bilancu i neto prihod povećavaju se za 20 %.",
+   "searched": "",
+   "explanation": "When a group is measured on aggregated figures before eliminations, art. 3(8) raises the limits in paragraphs 5 to 7 by 20 %, which includes the small-group limits of EUR 5 and 10 million. The Act raises only the figures of čl. 6(4) and (5) (medium and large) and leaves out čl. 6(3), the small group. A group with aggregated assets between EUR 5 and 6 million or turnover between EUR 10 and 12 million is tested against the lower limits and can lose the mandatory small-group exemption from consolidation (art. 23(1)).",
+   "defence": "Čl. 6(4) defines a medium group by reference to not being small, so one might argue the uplift carries over to the small-group test; the text of čl. 6(6) names only paragraphs 4 and 5, and paragraph 3 has its own separate figures.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E53-02",
+  "a": {
+   "id": "E53-3",
+   "bylaw": "2024/85/1474",
+   "title": "Zakon o računovodstvu",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 47 st. 10 t. 2 (2025/151/2254)",
+   "bylaw_quote": "godišnje financijske izvještaje i revizorski izvještaj, ako njegovi godišnji financijski izvještaji podliježu zakonskoj reviziji u skladu s člankom 20. ovoga Zakona, osim ako drugim propisima nije određeno drukčije.",
+   "eu_celex": "32017L1132",
+   "law_provision": "Direktiva (EU) 2017/1132 čl. 31",
+   "law_quote": "Obvezno objavljivanje predviđeno člankom 30. stavkom 1. točkom (g) ograničava se na računovodstvene dokumente trgovačkog društva",
+   "searched": "",
+   "explanation": "For a branch of a company from another Member State, art. 30(1) and 31 limit compulsory disclosure to the accounting documents of the company itself, drawn up, audited and published under its home law. Čl. 47(10) point 1 says exactly that, but point 2 adds annual financial statements and an audit report that can only be the branch's own (the company's documents are already point 1). Čl. 4(2)(2) and 18 also make the branch prepare such statements, and čl. 60(1)(38)-(39) penalise non-filing. EU companies operating through a branch thus carry a disclosure duty the Directive excludes.",
+   "defence": "Point 2 may be read as referring to the founder's statements again (a redundant repetition), or as applying only where 'other rules' require branch accounts; the closing words 'unless other regulations provide otherwise' leave room. No court decision was checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E53-03",
+  "a": {
+   "id": "E53-4",
+   "bylaw": "2024/85/1474",
+   "title": "Zakon o računovodstvu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 46 (2024/85/1474)",
+   "bylaw_quote": "Samostalni revizor ili revizorsko društvo dužno je u revizorskom izvještaju navesti je li za poslovnu godinu koja prethodi poslovnoj godini za koju su pripremljeni godišnji financijski izvještaji koji su predmet zakonske revizije objavljen izvještaj o informacijama o porezu na dobit",
+   "eu_celex": "32013L0034",
+   "law_provision": "Direktiva 2013/34/EU čl. 48.f",
+   "law_quote": "bilo dužno u skladu s člankom 48.b objaviti izvješće o informacijama o porezu na dobit i, ako jest, je li to izvješće objavljeno u skladu s člankom 48.d.",
+   "searched": "Grepped Zakon o reviziji 2017/127 and amendments 2024/27, 2024/85, 2024/145, 2025/151 for 'porezu na dobit' (no hit); nn_search 'izvještaj* informacij* porez* dobit* revizor*' --laws-only (only čl. 46 and its predecessor 2023/82/1290 čl. 12).",
+   "explanation": "Art. 48f requires the audit report to state whether the undertaking was required to publish an income tax information report and, if so, whether it was published. The Act asks only whether a report was published, so an auditor need not say that an obliged undertaking was obliged, and a silent 'not published' says nothing about a breach.",
+   "defence": "An auditor reading čl. 46 with art. 48f would add the statement on the obligation; the Auditing Act may be applied in conformity with the Directive (no provision on it was found there).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ }
+]

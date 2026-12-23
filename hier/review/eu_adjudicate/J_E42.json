@@ -1,0 +1,146 @@
+[
+ {
+  "key": "E42-00",
+  "a": {
+   "id": "E42-1",
+   "bylaw": "2011/84/1790",
+   "title": "Zakon o cestama",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 10.-14.b repealed by čl. 66 st. 1 (2025/156/2346); replacements čl. 26.-37. apply from 1.3.2027 under čl. 67 (2025/156/2346)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0520",
+   "law_provision": "Direktiva (EU) 2019/520 čl. 11 st. 1; čl. 4, 6, 10, 12; čl. 32 st. 1",
+   "law_quote": "Svaka država članica s najmanje jednim područjem EENC-a imenuje ili uspostavlja tijelo za mirenje za lakše posredovanje",
+   "searched": "nn_search 'EENC' (all acts and laws): old čl. 10-13 of 2011/84/1790, new čl. 29-36 of 2025/156/2346, registration bylaws 2022/28/361 and 2026/109/1306; nn_index titles on Europska elektronička naplata: Pravilnik 2016/58/1490 (technical conditions, implements the repealed Directive 2004/52) and 2026/109/1306-1307; no title amending 2025/156/2346 or restoring the repealed articles.",
+   "explanation": "Zakon o naplati cestarine (NN 156/2025, published 24.12.2025, in force on the eighth day) repealed, from its entry into force, Zakon o cestama čl. 10-14.b (EETS provider registration and duties, toll chargers' duty to accept providers, remuneration, user's right to choose any provider, conciliation committee, test environment). Its own replacements (čl. 26-37, incl. čl. 28 st. 1-15 and čl. 35) only enter into force on 1 March 2027. From 1 January 2026 to 28 February 2027 no Croatian statute contains these obligations, although Directive 2019/520 had to be applied from 19 October 2021. The bylaws of September 2026 (2026/109/1306, 1307) are made under the new Act but presuppose articles not yet in force.",
+   "defence": "The gap is temporary and tied to the launch of the new electronic tolling system on 1 March 2027; no EETS provider may in practice be operating on a Croatian domain, the 2016 technical bylaw and the older Naputak on mediation have not been expressly repealed, and a court might treat the repealed rules as continuing until replaced (art. 58 covers only pending proceedings).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E42-01",
+  "a": {
+   "id": "E42-2",
+   "bylaw": "2011/84/1790",
+   "title": "Zakon o cestama",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 15 repealed by čl. 66 st. 1 (2025/156/2346); čl. 39 st. 1-6, čl. 40 and čl. 42 st. 1-6 apply from 1.3.2027 under čl. 67 (2025/156/2346)",
+   "bylaw_quote": null,
+   "eu_celex": "32019L0520",
+   "law_provision": "Direktiva (EU) 2019/520 čl. 23 st. 1; čl. 24, 25, 27",
+   "law_quote": "svaka država članica odobrava isključivo nacionalnim kontaktnim točkama drugih država članica pristup sljedećim nacionalnim podacima iz registra vozila",
+   "searched": "nn_search 'automatiziran* pretraživanj* cestarin*' and 'cestarin* obavijest* neplaćanj*': only repealed čl. 15, new čl. 39-42, bylaws 2022/28/363-364 and 2026/109/1305.",
+   "explanation": "The statutory grant of access to the vehicle register for other Member States' national contact points, the toll charger's right to request data, the purpose limitation and deletion rules for those data and the duty to notify the suspected non-payer were repealed with effect from 1 January 2026; the replacing provisions start on 1 March 2027. Bylaw 2026/109/1305 lists the data to be exchanged 'under čl. 39 st. 1', a provision not yet in force. The toll duty and fines (čl. 9 st. 19-21, čl. 115) continue meanwhile.",
+   "defence": "Bylaw 2022/28/363 on the written notice survives until its successor is adopted (čl. 64 st. 7), the Eucaris connection may keep working in practice and GDPR covers deletion and purpose limitation in general terms.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E42-02",
+  "a": {
+   "id": "E42-3",
+   "bylaw": "2013/130/2833",
+   "title": "Pravilnik o cestarini",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 10 st. 5, added by čl. 1 st. 2 (2025/110/1580)",
+   "bylaw_quote": "U svrhu stimuliranja elektroničke naplate, cestarina koja ne uključuje pristojbe iz članka 3. stavka 1. ovoga Pravilnika može se za sva vozila umanjiti za 21,74%",
+   "eu_celex": "31999L0062",
+   "law_provision": "Direktiva 1999/62/EZ čl. 7.i st. 2 toč. (b)-(c); čl. 7.j st. 2",
+   "law_quote": "sniženja ne prelaze 13 % iznosa infrastrukturne pristojbe koju plaćaju jednakovrijedna vozila koja ne ostvaruju pravo na popust ili sniženje",
+   "searched": "",
+   "explanation": "The bylaw allows a 21,74 % reduction for using electronic payment, plus further off-season and Euro-class reductions for some vehicles. Directive 1999/62 caps discounts on the infrastructure charge at 13 %, requires them to reflect real administrative savings from frequent users and forbids putting occasional users at an unjustified disadvantage; the bylaw's own čl. 3 st. 7 repeats the 13 % cap. Foreign occasional users without the device pay the full price.",
+   "defence": "The wording speaks of a toll that 'does not include the charges' of čl. 3 st. 1, so it may address legacy tolls preserved by čl. 12.c st. 2 that are not yet split into Directive charges; an electronic-payment rebate could be justified by cost savings and is open to all who obtain the device.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E42-03",
+  "a": {
+   "id": "E42-4",
+   "bylaw": "2013/130/2833",
+   "title": "Pravilnik o cestarini",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 12.c st. 1 i 2, added by čl. 12 (2024/88/1544)",
+   "bylaw_quote": "Važeći režimi naplate cestarina ili naknada uspostavljeni prije stupanja na snagu ovog Pravilnika primjenjuju se i ostaju na snazi do bitne, odnosno drugačije izmjene.",
+   "eu_celex": "31999L0062",
+   "law_provision": "Direktiva 1999/62/EZ čl. 7 st. 7",
+   "law_quote": "države članice mogu odlučiti ne primjenjivati članak 7.ca stavak 3., članak 7.g stavke 1. i 2., članak 7.ga i članak 7.gb",
+   "searched": "",
+   "explanation": "St. 2 keeps every toll regime that existed before September 2024 outside the new rules until it is substantially changed, and st. 1 exempts pre-24.3.2022 concession tolls from the whole Pravilnik. The Directive only lets Member States leave concession contracts outside art. 7ca(3), 7g(1)-(2), 7ga and 7gb; the ban on external-cost discounts, the discount cap and non-discrimination still apply, and there is no general grandfathering of non-concession tolls.",
+   "defence": "Art. 7e(3) preserves older toll arrangements from the cost methodology, and the new obligations bite when a regime is 'new or substantially changed' for notification purposes; from 2026 Zakon o naplati cestarine čl. 60 states a narrower concession exemption and prevails over the bylaw.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E42-10",
+  "a": {
+   "id": "E42-11",
+   "bylaw": "2022/55/739",
+   "title": "Pravilnik o aktivnostima i postupcima za poboljšanje sigurnosti cestovne infrastrukture i reviziji cestovne sigurnosti",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 34 st. 1 (2022/55/739)",
+   "bylaw_quote": "u postupku pripreme prostorno planske dokumentacije na razini države ili županija prethodno provedena javna rasprava za određena varijantna rješenja, ocjena utjecaja na sigurnost u cestovnom prometu ne mora se izvoditi",
+   "eu_celex": "32008L0096",
+   "law_provision": "Direktiva 2008/96/EZ čl. 3 st. 1-2",
+   "law_quote": "Procjena učinka na sigurnost na cestama provodi se u početnoj fazi planiranja, prije nego što se infrastrukturni projekt odobri.",
+   "searched": "Zakon o cestama čl. 68-71.f: no equivalent transitional exemption and no independent duty that would override it.",
+   "explanation": "A road project whose variants had a public hearing before 13 May 2022 is excused from the road safety impact assessment even if it has not yet been approved. The Directive requires the assessment for all infrastructure projects before approval and has no such transitional exemption; a public hearing is not a safety assessment.",
+   "defence": "It is a one-off transitional rule that avoids reopening advanced spatial planning; for the newly covered primary roads the 2019/1936 amendment may be read as not reaching procedures already past the initial stage, and audits (čl. 6) still apply.",
+   "needs": [
+    "32019L1936"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E42-11",
+  "a": {
+   "id": "E42-12",
+   "bylaw": "2022/55/739",
+   "title": "Pravilnik o aktivnostima i postupcima za poboljšanje sigurnosti cestovne infrastrukture i reviziji cestovne sigurnosti",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 16 st. 4-5 i čl. 17 st. 3 (2022/55/739)",
+   "bylaw_quote": null,
+   "eu_celex": "32008L0096",
+   "law_provision": "Direktiva 2008/96/EZ čl. 9 st. 1.a",
+   "law_quote": "države članice osiguravaju da kurikulumi za osposobljavanje revizora sigurnosti na cestama uključuju aspekte povezane s nezaštićenim sudionicima u cestovnom prometu i infrastrukturom za takve sudionike",
+   "searched": "Read čl. 16, 17 and 23-24; amendment 2023/47/814 changes only the seal; nn_search 'nezaštićen* sudionik* osposobljavanj*' and 'revizor* cestovn* sigurnost* projektiranj*': no curriculum rule; Zakon o cestama čl. 70.a st. 6 delegates the curriculum to this bylaw.",
+   "explanation": "For auditors trained since 17 December 2024 the curriculum must include vulnerable road users and the infrastructure for them. Neither the list of theoretical and practical contents of initial training nor that of periodic training mentions them.",
+   "defence": "čl. 16 st. 2 requires the programme to follow the current guidelines, and audits must consider vulnerable users (čl. 5 st. 4, čl. 15 st. 9), so approved programmes may cover the topic in practice. The guidelines and approved programmes were not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E42-13",
+  "a": {
+   "id": "E42-14",
+   "bylaw": "2011/84/1790",
+   "title": "Zakon o cestama",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 72.-72.d (2011/84/1790, as amended 2013/54/1083 and 2021/144/2462)",
+   "bylaw_quote": null,
+   "eu_celex": "32010L0040",
+   "law_provision": "Direktiva 2010/40/EU čl. 6.a st. 1-2; Prilog III. i IV.",
+   "law_quote": "Države članice osiguravaju dostupnost tih podataka putem nacionalnih pristupnih točaka do istog datuma.",
+   "searched": "nn_search '2023/2661' (no hit), 'nacional* pristupn* točk* cestovn*', 'nacional* točk* pristup* podac*', 'sigurn* zaštićen* parkiral*', 'inteligentn* transportn* sustav*'; read hits: Zakon o pružanju informacija o multimodalnim putovanjima (2020/62/1232, static multimodal travel data only) and the alternative-fuels register bylaws 2022/134/2025, 2026/122/1459.",
+   "explanation": "Since the 2023 amendment, existing road data of the Annex III types (access restrictions, speed limits and others) must be made accessible through national access points from dates starting 31 December 2025, and Annex IV services deployed by set dates. The Croatian ITS articles still leave deployment to the Ministry's discretion and contain no data-availability or access-point duty.",
+   "defence": "The duties may be met administratively under the Commission's delegated specifications, which apply directly (not checked), and the transposition period of the amending Directive 2023/2661 was not checked (its text is not cached).",
+   "needs": [
+    "32023L2661"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

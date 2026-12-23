@@ -1,0 +1,145 @@
+[
+ {
+  "key": "E50-00",
+  "a": {
+   "id": "E50-1",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 158 st. 4 (2013/80/1659)",
+   "bylaw_quote": "ne može odbiti zahtjev za informacijama iz stavka 3. podstavaka 1., 4., 5., 6. i 7. ovoga članka, ako se taj zahtjev odnosi na ispuštanja ili druge emisije u okoliš",
+   "eu_celex": "32003L0004",
+   "law_provision": "Direktiva 2003/4/EZ čl. 4 st. 2 drugi podstavak",
+   "law_quote": "Države članice ne smiju, na temelju stavka 2. točke (a), (d), (f), (g) i (h), propisati odbijanje zahtjeva, ako se on odnosi na podatke o emisijama u okoliš.",
+   "searched": "nn_search over Zakon o pravu na pristup informacijama for 'emisij* okoliš*' (no hits) and čl. 15-16 (no emissions override); amendments 2015/78/1498, 2018/12/264, 2018/118/2345 do not change čl. 158.",
+   "explanation": "Paragraph 3 lists eight grounds; indents 1, 4, 5, 7 and 8 correspond to Directive points (a), (d), (f), (g) and (h). Paragraph 4 protects emissions requests only against indents 1, 4, 5, 6 and 7: it swaps indent 8 (protection of the environment, point (h)) for indent 6 (intellectual property). So a request for information on emissions may still be refused on environment-protection grounds, which the Directive forbids.",
+   "defence": "The public-interest balancing in čl. 158 st. 5 still applies, and an emissions disclosure would rarely harm habitats, so authorities can read the rule in line with the Directive. The list in st. 4 is nevertheless express.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E50-01",
+  "a": {
+   "id": "E50-2",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 69 (2013/80/1659)",
+   "bylaw_quote": "neće se provoditi strateška procjena za strategiju, plan ili program na nižoj razini, za čije polazne osnove je strateška procjena provedena strateškom procjenom strategije, plana ili programa na višoj razini",
+   "eu_celex": "32001L0042",
+   "law_provision": "Direktiva 2001/42/EZ čl. 4 st. 3",
+   "law_quote": "Radi, inter alia, izbjegavanja udvostručivanja procjene države članice primjenjuju članak 5. stavke 2. i 3.",
+   "searched": "Uredba 2017/3/117 (no narrowing condition); čl. 69 unchanged by 2015/78/1498, 2018/12/264, 2018/118/2345.",
+   "explanation": "The Directive deals with hierarchies of plans by adjusting the content of the environmental report (art. 5(2) and (3)) and by allowing information from other levels to be reused. It does not allow a lower-level plan that falls under art. 3 to skip assessment altogether. Čl. 69 removes the whole SEA, including the report and the consultation on the lower-level draft, when its 'starting bases' were assessed higher up and the levels must be consistent.",
+   "defence": "If the higher-level assessment truly covered the lower plan's content, a new one adds nothing, and 'polazne osnove' could be read narrowly to mean full coverage. The text has no condition that there be no new or more detailed significant effects.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E50-02",
+  "a": {
+   "id": "E50-3",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 64 st. 2 (2013/80/1659, as supplemented by 2018/118/2345)",
+   "bylaw_quote": "Postupak ocjene provodi se za sve strategije, planove i programe koji daju okvir za zahvate koji podliježu procjeni utjecaja na okoliš",
+   "eu_celex": "32001L0042",
+   "law_provision": "Direktiva 2001/42/EZ čl. 3 st. 4",
+   "law_quote": "Države članice utvrđuju da li bi planovi i programi, osim onih iz stavka 2., kojima se određuje okvir za buduće odobravanje provedbe projekata, mogli imati značajne učinke na okoliš.",
+   "searched": "Zakon čl. 63-67 and Uredba 2017/3/117 čl. 29-31 (screening there covers only small-area plans and minor changes of čl. 63 plans).",
+   "explanation": "Art. 3(4) covers plans that set the framework for development consent of any project. Croatian screening reaches only plans framing projects that are subject to EIA or EIA screening, so a plan framing other projects with possibly significant effects is neither assessed nor screened unless the ecological-network indent of čl. 63 applies.",
+   "defence": "Projects outside the EIA lists can be presumed not to have significant effects. Prilog II point B.2 of the Uredba also asks about other projects, but that form is used only in a screening that has already been triggered.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E50-03",
+  "a": {
+   "id": "E50-4",
+   "bylaw": "2017/3/117",
+   "title": "Uredba o strateškoj procjeni utjecaja strategije, plana i programa na okoliš",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog I, peta alineja (2017/3/117)",
+   "bylaw_quote": "ciljeve zaštite okoliša uspostavljene po zaključivanju međunarodnih ugovora i sporazuma, koji se odnose na strategiju, plan odnosno program",
+   "eu_celex": "32001L0042",
+   "law_provision": "Direktiva 2001/42/EZ Prilog I točka (e)",
+   "law_quote": "ciljevi zaštite okoliša uspostavljeni na međunarodnoj razini, razini Zajednice ili razini države članice, koji su važni za plan ili program",
+   "searched": "The other indents of Prilog I; no later amendment of 2017/3/117 found in nn_index.",
+   "explanation": "The mandatory content of the strategic study keeps only objectives set by international treaties. EU-level and national environmental protection objectives, and how they were taken into account, are dropped. The indent on effects (point (f)) also omits fauna and flora, which 'bioraznolikost' may largely cover.",
+   "defence": "The list says 'osobito', the authority can add content in the scoping decision, and EU objectives often mirror treaties. National objectives are not covered by any of these readings by necessity.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E50-04",
+  "a": {
+   "id": "E50-5",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 180 st. 1 treća i četvrta alineja (2018/12/264 čl. 23)",
+   "bylaw_quote": "nije odgovoran za štetu u okolišu i prijeteću opasnost od štete ako dokaže da je šteta ili prijeteća opasnost od štete nastala:",
+   "eu_celex": "32004L0035",
+   "law_provision": "Direktiva 2004/35/EZ čl. 8 st. 3",
+   "law_quote": "Operatera nije dužan snositi trošak mjera sprečavanja ili otklanjanja poduzetih prema ovoj Direktivi ako može dokazati da je štetu u okolišu ili prijeteću opasnost od štete:",
+   "searched": "čl. 180-186 of the law and Uredba 2017/31/692.",
+   "explanation": "For damage caused by a third party despite safety measures, or by compliance with an official order, the Directive relieves the operator only of the cost; the duties to prevent and remedy under arts. 5 and 6 remain. Čl. 180 makes these cases exemptions from liability itself, alongside war and natural phenomena. Čl. 185 st. 1 then only lets authorities ('mogu') take preventive measures where čl. 180 applies.",
+   "defence": "Čl. 180 st. 2 gives the operator a right to recover 'the costs of actions to prevent or remove' the damage in exactly these two cases, which implies that it still has to act. On that reading the exemption is only from cost.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E50-05",
+  "a": {
+   "id": "E50-6",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 181 st. 2 (2013/80/1659)",
+   "bylaw_quote": "ili da je šteta nastala zbog nekih drugih okolnosti, isključuje se odgovornost operatera.",
+   "eu_celex": "32004L0035",
+   "law_provision": "Direktiva 2004/35/EZ čl. 4 st. 1 točka (b)",
+   "law_quote": "izvanredna, neizbježna i neotklonjiva prirodna pojava.",
+   "searched": "čl. 177-181; 2018/12/264 čl. 24 changes only one word of st. 1.",
+   "explanation": "St. 1 presumes that damage caused by the operator under 'accidental and unforeseeable circumstances' was caused by those circumstances, and st. 2 ends with an open-ended ground excluding liability: 'some other circumstances'. The Directive's exclusions and cost defences (arts. 4 and 8(3)-(4)) are closed and narrow, and Annex III liability is strict.",
+   "defence": "The provision is about causation: 'other circumstances' must be ones showing that the operator's activity did not cause the damage, which the Directive permits. St. 1's presumption is hard to reconcile with that reading.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E50-06",
+  "a": {
+   "id": "E50-7",
+   "bylaw": "2017/31/692",
+   "title": "Uredba o odgovornosti za štete u okolišu",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 3 st. 1 točka 23 (2017/31/692)",
+   "bylaw_quote": "b) prirodna staništa utvrđena prema posebnom propisu o ugroženim i rijetkim stanišnim tipovima.",
+   "eu_celex": "32004L0035",
+   "law_provision": "Direktiva 2004/35/EZ čl. 2 točka 3 (b)",
+   "law_quote": "te područja razmnožavanja ili odmaranja vrsta navedenih u Prilogu IV. Direktivi 92/43/EEZ",
+   "searched": "nn_search 'staništ* vrst* štet* okoliš*' (laws): no wider definition. Which species the nature-protection rules list as strictly protected was not checked.",
+   "explanation": "The Directive protects the listed bird and Habitats Directive species, the habitats of those species, the Annex I habitat types, and the breeding and resting places of Annex IV species. The Uredba's definition covers only strictly protected species and habitats defined as threatened and rare habitat types. Species habitats and breeding or resting places that are not such a habitat type fall outside environmental damage.",
+   "defence": "Strict protection of a species under nature law includes protection of its breeding and resting sites, so damage to them is damage to the species. That does not cover habitats of Annex II or bird species that are not strictly protected.",
+   "needs": [
+    "31992L0043",
+    "32009L0147"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

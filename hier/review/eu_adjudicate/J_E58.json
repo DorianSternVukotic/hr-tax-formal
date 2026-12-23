@@ -1,0 +1,44 @@
+[
+ {
+  "key": "E58-00",
+  "a": {
+   "id": "E58-1",
+   "bylaw": "2022/18/181",
+   "title": "Zakon o socijalnoj skrbi: employment bar is worded only by reference to convictions under the Croatian Criminal Codes",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 261 st. 1 (2022/18/181)",
+   "bylaw_quote": "kaznenih djela protiv javnog reda (glava XXX.) odnosno kaznenih djela protiv Republike Hrvatske (glava XXXII.) iz Kaznenog zakona (»Narodne novine, br. 125/11., 144/12., 56/15., 61/15. – ispravak, 101/17., 118/18., 126/19. i 84/21.)",
+   "eu_celex": "32011L0093",
+   "law_provision": "Direktiva 2011/93/EU čl. 10 st. 1 i 3",
+   "law_quote": "kako bi osigurale da fizička osoba, koja je bila osuđena zbog počinjenja bilo kojeg kaznenog djela iz članaka od 3. do 7. privremeno ili trajno bude spriječena u obavljanju barem onih profesionalnih djelatnosti koje uključuju izravan i redovit doticaj s djecom.",
+   "searched": "Read čl. 261, 262 and 308 of the Act; amendments 2023/71/1177 čl. 49 and 2025/61/800 (st. 1 unchanged); Zakon o pravnim posljedicama osude 2012/143/3030 čl. 4, 13, 14, 26-31 and its amendments searched for foreign convictions; nn_search 'osuđen* državi članici zaprek* zapošljavanje djec*' (no hits).",
+   "explanation": "The bar on working in social welfare, including regular work with children, covers persons finally convicted of offences from specified chapters of the Croatian Criminal Codes, identified by their NN numbers. A conviction by a court of another Member State for child sexual abuse is not literally a conviction for an offence 'iz Kaznenog zakona', and no equivalence clause was found in čl. 261. This matters because ZPPOKE 2012/143/3030 čl. 29 st. 2 does have the Ministry request the home state's record when a special certificate concerns an EU national, so the information can arrive without the text giving it effect. The point concerns only foreign convictions; convictions under Croatian law are covered.",
+   "defence": "Art. 10(1) does not expressly mention convictions handed down in other Member States. The clause can be read as covering acts that correspond to the listed Croatian offences, ZPPOKE čl. 4 st. 2 records foreign convictions of Croatian nationals in the Croatian register, and Art. 10(3) on transmission is met by ZPPOKE.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E58-01",
+  "a": {
+   "id": "E58-2",
+   "bylaw": "2022/18/181",
+   "title": "Zakon o socijalnoj skrbi: third-country researchers and students with temporary residence cannot receive the long-term care cash benefit",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 19 st. 1 t. 2 (2022/18/181)",
+   "bylaw_quote": "2. strancu sa stalnim boravkom i dugotrajnim boravištem u Republici Hrvatskoj",
+   "eu_celex": "32016L0801",
+   "law_provision": "Direktiva (EU) 2016/801 čl. 22 st. 1 i 3 (uz Direktivu 2011/98/EU čl. 12 st. 1 t. (e) i Uredbu (EZ) br. 883/2004 čl. 3)",
+   "law_quote": "Istraživači imaju pravo na jednako postupanje kao i državljani dotične države članice kako je predviđeno člankom 12. stavkom 1. i člankom 12. stavkom 4. Direktive 2011/98/EU.",
+   "searched": "Act čl. 19, 55-59, 61; Zakon o strancima 2020/133/2520 čl. 75 (st. 1 t. 5 gives researchers equal rights in Reg. 883/2004 branches, st. 5 refers to sectoral rules); 32011L0098 čl. 12; 02004R0883-20261101 čl. 1 (vb), 3 and annex entries for HRVATSKA (no listing of doplatak za pomoć i njegu found).",
+   "explanation": "Art. 22 gives researchers, and students and employed trainees subject to the permitted limits, equal treatment in the social security branches of Reg. 883/2004, which in the text read (01.11.2026) expressly include long-term care benefits in Art. 3(1)(a). Doplatak za pomoć i njegu (čl. 55, 58) is a cash benefit for persons needing another's help with basic daily activities, and in the full amount (third degree) it has no income test, which fits the definition in Art. 1(vb). Čl. 19 st. 1 nevertheless admits a third-country national only with permanent or long-term residence, and st. 2 and 3 do not cover researchers or students for this benefit. The finding concerns this long-term care type of benefit only, not social assistance such as the guaranteed minimum benefit.",
+   "defence": "The benefit is part of the social welfare system and is social assistance excluded by Art. 3(5)(a) of Reg. 883/2004, partly income-tested and dependent on an individual assessment. Zakon o strancima čl. 75 st. 1 t. 5 already grants researchers equality and can prevail as the special rule. The benefit's classification under EU law has not been decided in any text read.",
+   "needs": [
+    "32024L1233"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

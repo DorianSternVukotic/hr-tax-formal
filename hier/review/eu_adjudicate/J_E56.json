@@ -1,0 +1,82 @@
+[
+ {
+  "key": "E56-00",
+  "a": {
+   "id": "E56-1",
+   "bylaw": "2014/71/1334",
+   "title": "No duty to prepare the safety and health file for later works (Directive 92/57 Art. 5(c))",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 77 st. 1 (2014/71/1334); Pravilnik 2018/48/917 (no corresponding provision)",
+   "bylaw_quote": null,
+   "eu_celex": "31992L0057",
+   "law_provision": "Direktiva 92/57/EEZ čl. 5 toč. (c)",
+   "law_quote": "pripremaju dokumentaciju koja odgovara značajkama projekta i koja sadrži potrebne podatke o zaštiti sigurnosti i zdravlja, koje treba uzeti u obzir tijekom bilo kakvih daljnjih radova.",
+   "searched": "nn_search: 'koordinator* zaštit* na radu dokumentacij*'; 'zaštit* na radu kasnij* radov* održavanj* građevin* dokumentacij*' (no hits); '\"elaborat zaštite na radu\"' (2014-); '\"upute za uporabu i održavanje\" građevin* sigurnost* zdravlj* radnik*' (no hits). Read ZZNR čl. 73-78 and the whole 2018 Pravilnik with annexes I-V. Rejected: ZZNR čl. 73 st. 3 elaborat covers only buildings intended for work and their use; čl. 77 st. 2 t. 3 only mentions adjusting 'dokumentacija' that nothing requires to be drawn up. The repealed Pravilnik 2008/51/1713 čl. 10 t. 3 contained exactly this duty.",
+   "explanation": "The Directive requires the design-stage coordinator to prepare a file with the safety and health information needed for any later works on the structure. ZZNR čl. 77 st. 1 gives that coordinator only two duties (coordinating prevention and producing the construction plan), and the 2018 Pravilnik adds none. The duty existed in the 2008 Pravilnik (čl. 10 t. 3) and was lost when it was replaced. It concerns construction sites with a coordinator, i.e. two or more contractors.",
+   "defence": "ZZNR čl. 77 st. 2 t. 3 refers to adjusting 'plan izvođenja radova i dokumentacije', and construction legislation requires maintenance conditions in the main design; for workplace buildings the elaborat zaštite na radu partly serves the same purpose.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E56-01",
+  "a": {
+   "id": "E56-2",
+   "bylaw": "2018/48/917",
+   "title": "Special-risk list: chemical and biological agents made cumulative ('and' instead of 'or')",
+   "category": "eu_contra",
+   "bylaw_provision": "Dodatak II. toč. 2 (2018/48/917)",
+   "bylaw_quote": "Radovi s opasnim kemikalijama i biološkim agensima koji posebno ugrožavaju sigurnost i zdravlje radnika i za koje je propisan poseban zdravstveni nadzor",
+   "eu_celex": "31992L0057",
+   "law_provision": "Direktiva 92/57/EEZ Prilog II. toč. 2",
+   "law_quote": "koje predstavljaju posebnu opasnost po sigurnost i zdravlje radnika ili u vezi kojih je zakonom propisan zdravstveni nadzor.",
+   "searched": "Read Dodatak II and čl. 4-5 of the Pravilnik and ZZNR čl. 77; no other provision extends the list.",
+   "explanation": "The Directive treats work as specially risky if the substances present a particular danger OR health monitoring is legally required. The Pravilnik requires both, and narrows 'health monitoring' to 'special' monitoring. Work falling under only one limb escapes notification regardless of duration (čl. 4 st. 1 t. 1) and the specific measures the plan must contain for Annex II work (čl. 5).",
+   "defence": "Both lists are expressly non-exhaustive, so a court could still treat work meeting only one limb as specially dangerous under Dodatak II, and most particularly dangerous agents also carry mandatory health surveillance.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E56-02",
+  "a": {
+   "id": "E56-3",
+   "bylaw": "2018/48/917",
+   "title": "Absolute ban on exposure to a high-risk confined atmosphere made conditional",
+   "category": "eu_contra",
+   "bylaw_provision": "Dodatak V. dio A toč. 6.3 (2018/48/917)",
+   "bylaw_quote": "6.3. Radnik ne smije biti izložen navedenoj atmosferi u zatvorenom prostoru, ako nisu poduzete mjere iz točke 6.2.",
+   "eu_celex": "31992L0057",
+   "law_provision": "Direktiva 92/57/EEZ Prilog IV. dio A toč. 6.3",
+   "law_quote": "Radnik ni u kojem slučaju ne smije biti izložen atmosferi u zatvorenom prostoru, u kojem postoji visok stupanj rizika.",
+   "searched": "Compared Dodatak V toč. 6.1-6.3 with Annex IV toč. 6.1-6.3.",
+   "explanation": "The Directive forbids in all circumstances exposure to a high-risk confined atmosphere; the monitoring and precautions of point 6.2 apply to atmospheres that may contain harmful substances. The Pravilnik permits exposure once the 6.2 measures have been taken. The duty to watch the worker from outside is retained.",
+   "defence": "The second sentence of the Directive's point 6.3 (watching from outside) presupposes some exposure, and 'adequate measures' under 6.2 would have to remove the high risk, so the two texts can be read alike.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E56-03",
+  "a": {
+   "id": "E56-4",
+   "bylaw": "2014/71/1334",
+   "title": "Untrained worker may work under supervision for up to 60 days",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 28 st. 2 (2014/71/1334)",
+   "bylaw_quote": "Radniku koji nije osposobljen za rad na siguran način poslodavac je obvezan osigurati rad pod neposrednim nadzorom radnika osposobljenog za rad na siguran način, ali ne dulje od 60 dana.",
+   "eu_celex": "31989L0391",
+   "law_provision": "Direktiva 89/391/EEZ čl. 12 st. 1 (i Direktiva 91/383/EEZ čl. 4)",
+   "law_quote": "Poslodavac osigurava da svaki radnik dobije primjerenu obuku iz područja sigurnosti i zdravlja, posebno u smislu podataka i uputa specifičnih za radno mjesto ili posao koji obavlja: — prilikom zapošljavanja",
+   "searched": "Read ZZNR čl. 27-30, 32, 44 st. 2, 55. čl. 27 st. 1 t. 1 requires training before the start of work; čl. 28 st. 2 is the exception. The Pravilnik on OSH training was not checked.",
+   "explanation": "The Directive requires adequate training on recruitment. ZZNR lets a worker who has not been trained work for up to 60 days under a trained worker's direct supervision, which can cover a whole short fixed-term or agency assignment (Directive 91/383 Art. 4). The worker still receives information and written instructions (čl. 32), and may not work alone (čl. 28 st. 1). The text also sits uneasily with čl. 27 st. 1 t. 1.",
+   "defence": "The Directive says 'on recruitment', not 'before the first task', and direct supervision by a trained worker is a form of on-the-job instruction completed within a set period.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

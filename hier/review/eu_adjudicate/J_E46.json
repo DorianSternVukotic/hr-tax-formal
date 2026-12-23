@@ -1,0 +1,122 @@
+[
+ {
+  "key": "E46-00",
+  "a": {
+   "id": "E46-1",
+   "bylaw": "2023/4/68",
+   "title": "Pravilnik o odlagalištima otpada",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 8 st. 1 (2023/4/68)",
+   "bylaw_quote": "Prethodnu obradu otpada prije odlaganja definiranu člankom 4. stavkom 1. točkom 62. Zakona i uz poštivanje uvjeta iz članka 39. stavka 3. Zakona nije potrebno provesti za miješani komunalni otpad ako su ispunjeni uvjeti:",
+   "eu_celex": "31999L0031",
+   "law_provision": "Direktiva 1999/31/EZ čl. 6 toč. (a)",
+   "law_quote": "Ova se odredba ne primjenjuje ni na inertni otpad za koji obrada tehnički nije izvediva, ni na bilo koji drugi otpad za koji takva obrada ne doprinosi ostvarivanju ciljeva ove Direktive",
+   "searched": "Read Zakon čl. 4 st. 1 toč. 62 and čl. 39 st. 2-3; no amendment of 2023/4/68 found in nn_index.",
+   "explanation": "The directive allows untreated non-inert waste to be landfilled only where treatment would not reduce the quantity of waste or the risks. The Pravilnik declares pre-treatment of mixed municipal waste unnecessary once separate collection exists and biowaste is separately collected 'and/or' stabilisation is ensured, without any finding that treating the residual waste would be useless. Separate collection at source is not treatment of the residual mixed waste, so untreated mixed municipal waste may be landfilled.",
+   "defence": "The sentence keeps the conditions of Zakon čl. 39 st. 3 ('uz poštivanje uvjeta'), which repeat the directive's test, and čl. 8 st. 2 requires approval in the waste management elaborate; it can be read as adding conditions rather than replacing the statutory ones.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E46-01",
+  "a": {
+   "id": "E46-2",
+   "bylaw": "2021/84/1554",
+   "title": "Zakon o gospodarenju otpadom",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 36 st. 1 (2021/84/1554)",
+   "bylaw_quote": "Pravna i fizička osoba – obrtnik dužna je raspolagati financijskim jamstvom, za cijelo razdoblje obavljanja i godinu dana nakon prestanka obavljanja:",
+   "eu_celex": "31999L0031",
+   "law_provision": "Direktiva 1999/31/EZ čl. 8 toč. (a) podtoč. iv",
+   "law_quote": "Ova financijska ili jednakovrijedna jamstva moraju biti dostatna za sve obveze do radova koji spadaju u naknadno održavanje odlagališta prema članku 13. stavku (d).",
+   "searched": "Read Zakon čl. 36 st. 1-8 and Pravilnik 2022/106/1552 čl. 28-30 (as amended by 2024/138/2277).",
+   "explanation": "For landfill operators the guarantee need only exist for the period of operation plus one year, although čl. 36 st. 7 says it must finance closure and at least 30 years of after-care. A bank guarantee or policy issued for that statutory period lapses long before after-care ends. Pravilnik 2022/106/1552 čl. 30 st. 2 also provides for calling the guarantee only on an inspectorate request tied to removal of waste by a third party, not to closure or after-care.",
+   "defence": "Čl. 36 st. 7 and čl. 18 of the landfill Pravilnik (price must cover 30 years of after-care) can be read as requiring the instrument to secure the whole after-care period; where the guarantee is a decision of the Fund or a local unit (Pravilnik čl. 29) it does cover 30 years.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E46-02",
+  "a": {
+   "id": "E46-3",
+   "bylaw": "2023/56/962",
+   "title": "Pravilnik o gospodarenju otpadom iz rudarske industrije",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 st. 8 (2023/56/962)",
+   "bylaw_quote": "operater mora osigurati da se koncentracija lako topivih cijanida u akumulaciji smanji na najnižu moguću mjeru korištenjem najboljih raspoloživih tehnika ne prelazeći koncentraciju od 10 mg/L",
+   "eu_celex": "32006L0021",
+   "law_provision": "Direktiva 2006/21/EZ čl. 13 st. 6",
+   "law_quote": "koncentracija lako topivih cijanida na ispustu iz postrojenja za obradu u akumulaciju ne prelazi 50 ppm od 1. svibnja 2008.",
+   "searched": "Read Pravilnik čl. 3 st. 3-4 and čl. 9; Zakon čl. 48-53 contain no cyanide limit.",
+   "explanation": "The directive's binding ceiling (10 ppm for new permits and, since 2018, for existing facilities) applies at the point of discharge from the processing plant into the pond. The Pravilnik applies 10 mg/L to the concentration in the pond, where dilution and degradation make it much easier to meet, and sets no limit at the discharge point. It also mentions only category A ponds.",
+   "defence": "The first limb ('lowest possible level using best available techniques') is kept; the permit could require measurement at the inflow. Restriction to category A may be covered by the relaxation options in art. 2(3), and Zakon čl. 48 st. 3 puts facilities with hazardous waste in category A. No cyanide pond is known to exist in Croatia (fact not checked).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E46-04",
+  "a": {
+   "id": "E46-5",
+   "bylaw": "2021/84/1554",
+   "title": "Zakon o gospodarenju otpadom",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 53 st. 1 (2021/84/1554); penalty articles čl. 164-167 contain no offence for it",
+   "bylaw_quote": "Pravna i fizička osoba – obrtnik koja je ishodila dozvolu za gospodarenje otpadom iz rudarske industrije dužna je prije početka i za svo vrijeme obavljanja postupaka odobrenih dozvolom za gospodarenje otpadom iz rudarske industrije raspolagati financijskim jamstvom",
+   "eu_celex": "32006L0021",
+   "law_provision": "Direktiva 2006/21/EZ čl. 19",
+   "law_quote": "Države članice utvrđuju pravila o sankcijama za kršenje odredbi nacionalnog prava usvojenih u skladu s ovom Direktivom te poduzimaju sve potrebne mjere kako bi osigurale njihovu provedbu.",
+   "searched": "Searched all penalty articles of Zakon for čl. 48-53; nn_search 'rudarsk* otpad* financijsk* jamstv* prekršaj*', 'otpad* rudarsk* industrij* kazn*' (--laws-only): only offences for čl. 48, 49, 50 and 52; the guarantee offences (čl. 165) refer to the čl. 36 guarantee for waste management permits.",
+   "explanation": "No fine attaches to operating without or letting lapse the mining-waste financial guarantee (čl. 53), or to breaching the 48-hour notification of stability or environmental incidents (Pravilnik čl. 8 st. 3). The directive requires effective, proportionate and dissuasive penalties for infringements of the transposing rules.",
+   "defence": "The mining inspector can order remedy (čl. 155) with coercive fines, a permit cannot be issued without proof of the guarantee, čl. 50 st. 7 offence for not managing waste under čl. 5-6 and the Criminal Code's environmental offences cover serious cases.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E46-05",
+  "a": {
+   "id": "E46-6",
+   "bylaw": "2023/124/1717",
+   "title": "Pravilnik o gospodarenju posebnim kategorijama otpada u sustavu Fonda",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 48-52 (2023/124/1717): no rule that delivery is free of charge to the last holder",
+   "bylaw_quote": null,
+   "eu_celex": "32000L0053",
+   "law_provision": "Direktiva 2000/53/EZ čl. 5 st. 4",
+   "law_quote": "Države članice poduzimaju potrebne mjere kako bi osigurale da se otprema vozila u ovlašteno postrojenje za obradu u skladu sa stavkom 3. izvršava bez troškova po posljednjeg posjednika i/ili vlasnika",
+   "searched": "nn_search (with and without --laws-only): 'otpadn* vozil* bez naknade', 'otpadn* vozil* bez troškova', 'otpadn* vozil* besplatn*', 'posjednik* otpadnog vozila troškov*', 'posjednik* otpadn* vozil* bez nakn*'; grep of Zakon and the Fond Pravilnik for 'bez naknade', 'besplatn', 'troškov' with 'vozil'. Hits are repealed vehicle pravilnici or unrelated.",
+   "explanation": "The holder must hand the vehicle to a contracted collector, either at the collector's yard or by calling him out, and the collector must take it (čl. 51 st. 4, 6), but no provision forbids charging the holder for collection or transport. Čl. 49 st. 5 gives the holder a payment whose amount the Fund decides.",
+   "defence": "The collector and processor are paid by the Fund (čl. 52), including ferry and toll costs, and the holder receives a payment, so take-back is free in practice and no lawful title for charging exists.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E46-06",
+  "a": {
+   "id": "E46-7",
+   "bylaw": "2023/124/1717",
+   "title": "Pravilnik o gospodarenju posebnim kategorijama otpada u sustavu Fonda",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 53 st. 2 (2023/124/1717)",
+   "bylaw_quote": "Otpadna vozila koja su sakupljena na području RH, a za koja postoje kapaciteti za oporabu i recikliranje, moraju se oporabiti i reciklirati u RH.",
+   "eu_celex": "32024R1157",
+   "law_provision": "Uredba (EU) 2024/1157 čl. 12 st. 1",
+   "law_quote": "nadležna tijela odredišta i polazišta mogu u roku od 30 dana iz članka 9. stavka 1. uložiti obrazložene prigovore na temelju jednog ili više sljedećih razloga:",
+   "searched": "Checked amendment 2026/60/739 čl. 26 (keeps st. 2, adds st. 3 allowing export only where no domestic capacity exists); Zakon grep for a domestic-recovery requirement: čl. on proximity says not all final recovery facilities need be in Croatia.",
+   "explanation": "A blanket rule that end-of-life vehicles must be recovered and recycled in Croatia whenever capacity exists forbids shipments to other Member States. The shipment regulation lets the authority of dispatch object only case by case on listed grounds, none of which is the mere existence of domestic capacity; Directive 2000/53/EZ does not require domestic treatment.",
+   "defence": "Art. 12(1)(d) permits objections based on national recovery legislation, and proximity/self-sufficiency may justify some restrictions; the rule may be read as concerning only the Fund-contracted system.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

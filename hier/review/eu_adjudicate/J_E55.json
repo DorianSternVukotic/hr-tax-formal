@@ -1,0 +1,42 @@
+[
+ {
+  "key": "E55-00",
+  "a": {
+   "id": "E55-1",
+   "bylaw": "2013/80/1667",
+   "title": "Zakon o obveznom zdravstvenom osiguranju i zdravstvenoj zaštiti stranaca u Republici Hrvatskoj",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 30 st. 3 (2013/80/1667)",
+   "bylaw_quote": "(3) Zdravstvene ustanove čiji je osnivač Republika Hrvatska, odnosno jedinica lokalne i područne (regionalne) samouprave obvezni su u slučaju iz stavka 1. ovoga članka od stranca zahtijevati prethodnu uplatu novčanog iznosa u visini očekivanih troškova tražene zdravstvene usluge.",
+   "eu_celex": "32011L0024",
+   "law_provision": "Direktiva 2011/24/EU čl. 4 st. 3",
+   "law_quote": "Načelo zabrane diskriminacije s obzirom na nacionalnost primjenjuje se na pacijente iz drugih država članica.",
+   "searched": "nn_search 'prethodn* uplat* zdravstven* uslug*', 'predujam* zdravstven* uslug*'; regex over zdravstvenoj-zastiti-2018 and obveznom-zdravstvenom-osiguranju-2013 for 'predujam|prethodnu uplatu|unaprijed': no prepayment duty for Croatian self-paying patients found.",
+   "explanation": "For non-emergency services outside the covered package, public providers must demand the full expected price in advance from every 'stranac', defined in čl. 3 as anyone without Croatian citizenship, and under st. 4 may refuse the service otherwise. This includes patients from other Member States. No comparable duty was found for Croatian nationals paying themselves, so the difference turns directly on nationality, against Art. 4(3) of the directive. Emergency care and care covered by insurance or by the law are not affected.",
+   "defence": "The duty secures recovery of debts that are harder to collect abroad, and Art. 4(3) second subparagraph allows necessary and proportionate measures for overriding reasons; but that exception concerns access to treatment for planning or cost-control purposes, and a nationality criterion also catches foreigners living in Croatia. Public providers may in practice require deposits from nationals too under internal price lists (not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E55-01",
+  "a": {
+   "id": "E55-2",
+   "bylaw": "2013/80/1667",
+   "title": "Zakon o obveznom zdravstvenom osiguranju i zdravstvenoj zaštiti stranaca u Republici Hrvatskoj",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 16 st. 2 (2013/80/1667)",
+   "bylaw_quote": "(2) Prije korištenja zdravstvene zaštite u zdravstvenoj ustanovi, odnosno kod zdravstvenog radnika privatne prakse ili drugih provoditelja zdravstvene zaštite, stranac dokazuje svoj status dokumentom izdanim od strane policijske uprave, odnosno policijske postaje.",
+   "eu_celex": "32004L0038",
+   "law_provision": "Direktiva 2004/38/EZ čl. 6 st. 1 (vidi i čl. 25 st. 1)",
+   "law_quote": "Građani Unije imaju pravo na boravak na državnom području druge države članice u razdoblju do tri mjeseca bez bilo kakvih uvjeta ili formalnosti, osim zahtjeva da imaju važeću osobnu iskaznicu ili putovnicu.",
+   "searched": "nn_search 'stranac* dokazuje status zdravstven* dokument* policijsk*' (only this law); 2026/50/634 (cross-border health care rulebook) searched for 'iskaznic|identitet|policij': no rule replacing the police document.",
+   "explanation": "Čl. 16 applies to every foreigner not obliged to insure, including EU citizens on short stays and patients travelling for care under Directive 2011/24. It requires them to prove status, before any care, with a document issued by the Croatian police. Citizens staying up to three months receive no such document and may not be subjected to formalities beyond holding an ID card or passport; Art. 25(1) also forbids making residence documents a precondition for exercising rights.",
+   "defence": "The provision can be read as aimed at persons who hold a police-issued status document, and emergency care is given in any event (čl. 25); in practice providers are likely to accept a passport or a European Health Insurance Card (Regulation 883/2004, not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

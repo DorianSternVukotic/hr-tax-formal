@@ -1,0 +1,53 @@
+[
+  {
+    "id": "E60-1",
+    "bylaw": "2012/59/1456",
+    "title": "Information on a participant's systems is owed only to persons with a 'legal interest' (pravni interes), not a 'legitimate interest'",
+    "category": "eu_contra",
+    "bylaw_provision": "čl. 5 st. 4 (2012/59/1456)",
+    "bylaw_quote": "Institucija je dužna na zahtjev svake osobe s pravnim interesom dati informaciju o svim sustavima u kojima ta institucija sudjeluje, kao i o osnovnim odredbama pravila rada koja uređuju poslovanje tih sustava.",
+    "eu_celex": "31998L0026",
+    "law_provision": "Direktiva 98/26/EZ čl. 10 st. 1 četvrti podstavak",
+    "law_quote": "Sve osobe s opravdanim interesom na njihov zahtjev institucija izvještava o sustavima u kojima sudjeluje te daje informacije o glavnim pravilima kojima se uređuje rad tog sustava.",
+    "searched": "nn_search \"sustav* sudjeluje opravdan* interes*\" --laws-only; \"opravdan* interes* sustav* namiru\": no other provision giving a person with a legitimate interest a right to this information (hits are unrelated: Maritime Code, electronic communications, consumer credit, a Constitutional Court ruling).",
+    "explanation": "The Directive gives the information right to anyone with a legitimate interest; the Act limits it to persons with a legal interest (pravni interes). In Croatian legal usage a legal interest is a narrower notion, a legally protected position, than a legitimate interest, which can also be factual or economic (for example a prospective counterparty assessing settlement risk). The difference affects only requests from persons who cannot show a legal interest, and only the information on systems and their main rules.",
+    "defence": "'Pravni interes' can be read in conformity with the Directive to include any legitimate interest, the two terms are used loosely in Croatian translations, and no other consequence turns on the wording.",
+    "needs": [],
+    "confidence": "pitanje",
+    "severity": "low"
+  },
+  {
+    "id": "E60-2",
+    "bylaw": "2012/59/1456",
+    "title": "Definition of institution refers to points 3 to 24 of Article 2(5) of Directive 2013/36/EU, which now ends at point 23",
+    "category": "eu_stale",
+    "bylaw_provision": "čl. 3 t. 2 podt. a) 1. (2024/136/2245)",
+    "bylaw_quote": "uključujući institucije država članica iz članka 2. stavka 5. točaka 3. do 24. važeće Direktive 2013/36/EU",
+    "eu_celex": "32013L0036",
+    "law_provision": "Direktiva 2013/36/EU čl. 2 st. 6",
+    "law_quote": "Subjekti iz stavka 5. točaka od 3. do 23. ovog članka tretiraju se kao financijske institucije za potrebe članka 34. i glave VII. Poglavlja 3.",
+    "searched": "Read Article 2(5) and 2(6) of the consolidated text (02013L0036-20260711): the list runs from point 2 to point 23, with inserted points 4.a and 20.a; there is no point 24.",
+    "explanation": "The Act, amended in November 2024, refers to a point 24 of Article 2(5) that does not exist in the current text of Directive 2013/36/EU, although it says it refers to the Directive as in force. The range 3 to 23 is fully covered, including point 11 (Croatian credit unions and HBOR), so no entity is lost or added. It is a wrong reference without practical effect.",
+    "defence": "The range is merely wider than needed; every existing point is included and a reader resolves the reference without difficulty.",
+    "needs": [],
+    "confidence": "sigurno",
+    "severity": "low"
+  },
+  {
+    "id": "E60-3",
+    "bylaw": "2012/59/1456",
+    "title": "The European Central Bank is not listed among institutions that can participate in a system",
+    "category": "eu_contra",
+    "bylaw_provision": "čl. 3 t. 2 podt. a) 4. (2024/136/2245)",
+    "bylaw_quote": "4. Hrvatska narodna banka te središnja banka druge države članice,",
+    "eu_celex": "31998L0026",
+    "law_provision": "Direktiva 98/26/EZ čl. 2 t. (b) prva alineja",
+    "law_quote": "uključujući subjekte navedene u članku 2. stavku 5. Direktive 2013/36/EU,",
+    "searched": "Read čl. 1, 3, 11 and 12 of the Act (2012 base and 2016, 2020, 2024 amendments); nn_search \"konačnost* namire Europska središnja banka sudionik*\" --laws-only: only the repealed 2008 Act (čl. 10, collateral rights) names the ECB in this context.",
+    "explanation": "The Directive's notion of institution takes in the entities of Article 2(5) of Directive 2013/36/EU, whose point 2 is central banks. The Act names only HNB and central banks of other member states, and its cross-reference to Article 2(5) starts at point 3, so the ECB appears as an institution nowhere, although čl. 1, 11(2) and 12(2) name it separately as a collateral taker. This would matter only if the ECB itself took part, as an institution, in a system governed by Croatian law; its collateral rights are protected regardless.",
+    "defence": "The ECB's collateral rights are expressly protected by čl. 11(2) and 12(2), it can act as settlement agent or system operator under other points of the definition of participant, and 'central bank of a member state' can be read to include the Eurosystem. Article 1(c) of the Directive itself treats the ECB separately from participants.",
+    "needs": [],
+    "confidence": "pitanje",
+    "severity": "low"
+  }
+]

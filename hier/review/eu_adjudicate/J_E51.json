@@ -1,0 +1,168 @@
+[
+ {
+  "key": "E51-00",
+  "a": {
+   "id": "E51-1",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 168 st. 1 (2013/80/1659)",
+   "bylaw_quote": "koje su u svojstvu zainteresirane javnosti sudjelovale u postupcima uređenim ovim Zakonom imaju pravo osporavati",
+   "eu_celex": "32011L0092",
+   "law_provision": "Direktiva 2011/92/EU čl. 11 st. 1",
+   "law_quote": "omogući pristup postupku preispitivanja pred sudom ili nekim drugim nezavisnim i nepristranim tijelom",
+   "searched": "Read ZZO čl. 167-172 (consolidated text) and checked the 2015/2018 amending acts for changes to čl. 168.",
+   "explanation": "For natural and legal persons of čl. 167(1), the appeal and lawsuit against an administrative act under čl. 168(1) is open only to those who already took part in the procedure. Art. 11(1) makes sufficient interest or impairment of a right the condition and does not require prior participation. The limit concerns čl. 168(1); čl. 168(2) for NGOs has no such wording, and čl. 169(1) gives persons of čl. 167(1) a court challenge without it.",
+   "defence": "Čl. 169(1) gives the same persons a separate court remedy without prior participation, so access to review is not lost and čl. 168(1) can be read as only confirming the rights of participants. Art. 11(2) lets the Member State decide at what stage decisions may be challenged.",
+   "needs": [
+    "62008CJ0263"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E51-01",
+  "a": {
+   "id": "E51-2",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 167 st. 2 podst. 2 (2013/80/1659)",
+   "bylaw_quote": "te ako dokaže da je u tom razdoblju aktivno sudjelovala u aktivnostima vezanim za zaštitu okoliša na području grada ili općine gdje ima registrirano sjedište",
+   "eu_celex": "32011L0092",
+   "law_provision": "Direktiva 2011/92/EU čl. 11 st. 3 u vezi s čl. 1 st. 2 toč. (e)",
+   "law_quote": "interes bilo koje nevladine organizacije koja ispunjava uvjete iz članka 1. stavka 2. smatra se dovoljnim",
+   "searched": "Read ZZO čl. 167-169.",
+   "explanation": "An environmental NGO is deemed to have standing only if it is registered under the associations legislation for two years and proves activity in the town or municipality of its own registered seat. That local-activity test excludes national or foreign organisations whose work is carried out elsewhere, including an NGO from a neighbouring state in a transboundary case. It goes beyond ordinary requirements of national law and narrows the access Art. 11(3) requires to be wide.",
+   "defence": "Art. 1(2)(e) expressly allows 'requirements under national law', and the test is tied to the seat, not to the project site, so any NGO that works where it is based passes it; NGOs may also try to prove impairment of a right.",
+   "needs": [
+    "62008CJ0263"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E51-02",
+  "a": {
+   "id": "E51-3",
+   "bylaw": "2013/80/1659",
+   "title": "Zakon o zaštiti okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 93 st. 2 (2018/118/2345)",
+   "bylaw_quote": "Značajnost izmjena zahvata u odnosu na značaj utjecaja te izmjene na okoliš utvrđuje nadležno tijelo mišljenjem, odnosno u postupku ocjene o potrebi procjene utjecaja na okoliš.",
+   "eu_celex": "32011L0092",
+   "law_provision": "Direktiva 2011/92/EU čl. 4 st. 5",
+   "law_quote": "Odluka se stavlja na raspolaganje javnosti",
+   "searched": "Read ZZO čl. 90-93; Uredba 61/14 as amended (Prilog II point 13, Prilog III points 5-6); Uredba o informiranju 2008/64/2177 searched for 'mišljenj' (no publication rule for such opinions); nn_search 'značajnost* izmjen* zahvata mišljenj*', 'mišljenj* o potrebi procjene utjecaja zahvata objavljuj* internet*' (no hits).",
+   "explanation": "Whether a change to a project (and, under Prilog III point 6, a sub-threshold project) needs assessment can be settled by an 'opinion' (mišljenje) instead of a screening decision. A negative opinion ends the matter without the duties of Art. 4(4)-(6): Annex II.A information, reasons by reference to Annex III, publication and a 90-day limit. Annex II point 13(a) changes that may have significant adverse effects are subject to screening.",
+   "defence": "The opinion only filters out changes that obviously cannot have significant effects and so fall outside Annex II point 13(a); it must be reasoned under general administrative law and is available under access-to-information rules.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E51-04",
+  "a": {
+   "id": "E51-5",
+   "bylaw": "2014/61/1138",
+   "title": "Uredba o procjeni utjecaja zahvata na okoliš",
+   "category": "eu_contra",
+   "bylaw_provision": "Prilog I. točka 19. (2026/48/589)",
+   "bylaw_quote": "Morske luke otvorene za javni promet osobitoga (međunarodnoga) gospodarskog interesa za Republiku Hrvatsku i morske luke veće od 5 ha",
+   "eu_celex": "32011L0092",
+   "law_provision": "Direktiva 2011/92/EU Prilog I točka 8 (b)",
+   "law_quote": "Trgovačke luke, pristaništa za utovar i istovar koji su povezani s kopnom i vanjskim lukama (osim trajektnih pristaništa) i koji mogu prihvatiti brodove iznad 1 350 tona.",
+   "searched": "Read Prilog I, II and III as replaced by 2026/48/589 (ports: I.19, II.9.9, III.2.3).",
+   "explanation": "The Directive makes assessment mandatory for trading ports and loading piers that take vessels over 1350 t, whatever their area. The Croatian list replaces that test with port status or an area over 5 ha. A smaller private or special-purpose loading terminal or pier for such vessels gets only screening (II.9.9 for 2-5 ha, III.2.3 for structures of 100 m or more), or none below those limits outside protected areas.",
+   "defence": "Ports of that capacity will in practice be larger than 5 ha or of special international interest, and larger piers are at least screened under III.2.3.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E51-06",
+  "a": {
+   "id": "E51-7",
+   "bylaw": "2014/61/1138",
+   "title": "Uredba o procjeni utjecaja zahvata na okoliš",
+   "category": "eu_missing",
+   "bylaw_provision": "Prilozi I.-III. (2026/48/589)",
+   "bylaw_quote": null,
+   "eu_celex": "32011L0092",
+   "law_provision": "Direktiva 2011/92/EU čl. 4 st. 2 i Prilog II točka 3 (g)",
+   "law_quote": "Postrojenja za preradu i skladištenje radioaktivnog otpada (osim onih uključenih u Prilog I.)",
+   "searched": "Searched the current annexes for 'radioaktiv' (only Prilog I point 8: spent fuel or high-level waste treatment, final disposal, storage over 10 years off site). nn_search 'radioaktivn* otpad* procjen* utjecaja okoliš*', 'skladišt* radioaktivn* otpad* studij* utjecaja', 'obrad* radioaktivn* otpad* ocjen* potrebi procjene', 'nuklearn* radiološk* postrojenj* procjen* utjecaja okoliš*' --laws-only. Read 2025/156/2347 čl. 5-6 (EIA required for one named centre only), 2022/88/1368 (EIA only for a liquid-effluent case) and 2016/36/990: no general screening duty.",
+   "explanation": "Facilities that process low- or intermediate-level radioactive waste, or store radioactive waste for less than ten years or at the place where it arises, are on neither the mandatory nor the screening lists. The catch-all in Prilog III point 6 reaches only projects already listed in Prilog II and III. Art. 4(2) requires such projects to be screened.",
+   "defence": "Such facilities need nuclear and radiological safety approval, the only planned centre gets a full EIA under its own Act, and Prilog I point 46 or other listed items may catch some installations.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E51-09",
+  "a": {
+   "id": "E51-10",
+   "bylaw": "2016/116/2569",
+   "title": "Pravilnik o znaku zaštite okoliša Europske unije – EU Ecolabel",
+   "category": "eu_goldplating",
+   "bylaw_provision": "čl. 9 st. 5 (2016/116/2569)",
+   "bylaw_quote": "Elaborat izrađuje ovlaštenik, nakon provedene verifikacije, u skladu sa sadržajem iz Priloga II. ovog Pravilnika.",
+   "eu_celex": "32010R0066",
+   "law_provision": "Uredba (EZ) br. 66/2010 čl. 9 st. 3",
+   "law_quote": "Zahtjevi sadrže svu relevantnu dokumentaciju kako je navedena u relevantnoj mjeri Komisije za razvijanje mjerila za dodjelu znaka za okoliš EU-a za predmetnu skupinu proizvoda.",
+   "searched": "Read Pravilnik čl. 9-10 (as amended by 2022/28/359), Prilog II, ZZO čl. 40-42 (the report is a licensed expert activity, group 8) and Regulation Art. 9(3), (5), (7).",
+   "explanation": "Every applicant must add a conformity report (elaborat) prepared, after verification, by an expert firm holding a licence of the Croatian Ministry, at the applicant's cost. The Regulation sets the application documents through the product-group criteria and relies on accredited testing and verification; it provides no second, nationally licensed assessor. This raises cost and entry barriers, particularly for operators from other states who already have the verification.",
+   "defence": "Art. 9(3) also lets the competent body ask for any other information and Art. 4(4) leaves verification procedures to competent bodies, so the report can be seen as the national way of organising verification.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E51-10",
+  "a": {
+   "id": "E51-11",
+   "bylaw": "2020/131/2488",
+   "title": "Uredba o sustavu za ekološko upravljanje i neovisno ocjenjivanje (EMAS)",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 1 podst. 2 (2020/131/2488)",
+   "bylaw_quote": "izvješće o postupanju upućuje na brisanje registracije",
+   "eu_celex": "32009R1221",
+   "law_provision": "Uredba (EZ) br. 1221/2009 čl. 15 st. 1",
+   "law_quote": "organizaciji daje priliku da dostavi svoje stajalište o tom pitanju",
+   "searched": "Read Uredba 2020/131/2488 čl. 9-13 and Regulation Art. 15.",
+   "explanation": "The Ministry 'shall delete' an organisation when the inspection report points to deletion; no prior opportunity to comment, consultation of interested parties or weighing of the factors in Art. 15(5) is provided. Art. 15(4) allows suspension or deletion only as appropriate, and Art. 15(5)-(6) require those factors and views to be considered.",
+   "defence": "The Regulation applies directly, so Art. 15 guarantees apply alongside the Uredba, and general administrative procedure gives a right to be heard; the inspection report may itself be the result of an adversarial inspection.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E51-14",
+  "a": {
+   "id": "E51-15",
+   "bylaw": "2022/3/31",
+   "title": "Pravilnik o registru onečišćavanja okoliša",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 9 (2022/3/31)",
+   "bylaw_quote": "ne dostavljaju se za ispuštanje i/ili prijenos onečišćujućih tvari u otpadnim vodama za koje nije potrebna vodopravna dozvola za ispuštanje otpadnih voda ili okolišna dozvola prema propisima",
+   "eu_celex": "32006R0166",
+   "law_provision": "Regulation (EC) No 166/2006 Art. 5(1)(a), (c)",
+   "law_quote": "off-site transfers of any pollutant specified in Annex II in waste water destined for waste-water treatment for which the threshold value specified in Annex II, column 1b is exceeded",
+   "searched": "Read Pravilnik čl. 8-10 and Regulation Art. 5 (only the original English text is in the inputs).",
+   "explanation": "Releases and transfers of pollutants in waste water are exempted from reporting whenever no water or environmental permit is needed for them. The Regulation ties reporting to the Annex I activity and the Annex II thresholds alone and has no permit-based exemption.",
+   "defence": "Waste water of Annex I facilities that exceeds those thresholds will in practice need a water or environmental permit, so the exemption reaches only water that would not be reportable anyway (such as sanitary or rain water).",
+   "needs": [
+    "02006R0166"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

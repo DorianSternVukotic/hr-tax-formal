@@ -1,0 +1,142 @@
+[
+ {
+  "key": "E47-00",
+  "a": {
+   "id": "E47-1",
+   "bylaw": "2023/124/1717",
+   "title": "WEEE collected in Croatia must be recovered and recycled in Croatia whenever domestic capacity exists",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 30 st. 5 (2023/124/1717, originally st. 6, renumbered by 2026/60/739)",
+   "bylaw_quote": "EE otpad koji je sakupljen na području RH, a za koji postoje kapaciteti za oporabu i recikliranje, mora se oporabiti i reciklirati u RH.",
+   "eu_celex": "32012L0019",
+   "law_provision": "Direktiva 2012/19/EU čl. 10 st. 1",
+   "law_quote": "Operacije obrade mogu se provoditi izvan države članice odnosno izvan Unije, pod uvjetom da otprema OEEO-a bude u skladu s Uredbom (EZ) br. 1013/2006",
+   "searched": "",
+   "explanation": "The bylaw forbids sending separately collected WEEE abroad for recovery or recycling as long as some domestic capacity exists. The Directive expressly allows treatment in another Member State, and the shipment regulations (1013/2006, now 2024/1157) provide only reasoned, case-by-case objections to recovery shipments, not a standing national ban. The 2026 amendment kept the rule and only added an exception for waste with no domestic capacity (new st. 6). It binds the collectors and treatment operators contracted by the Fund; the self-sufficiency principle of EU waste law covers disposal and mixed municipal waste, not WEEE recovery (Directive 2008/98 art. 16 not checked here, nor TFEU art. 35 case law).",
+   "defence": "Croatia could argue that the rule only governs waste which the Fund itself manages and pays for, so it is a contractual allocation condition of a public EPR scheme justified by environmental and proximity considerations.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E47-01",
+  "a": {
+   "id": "E47-2",
+   "bylaw": "2023/124/1717",
+   "title": "Same domestic-recovery requirement for end-of-life vehicles, waste tyres and waste oils",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 53 st. 2 (2023/124/1717); also the parallel paragraphs for waste tyres (čl. 90) and waste oils (čl. 102), as renumbered by 2026/60/739",
+   "bylaw_quote": "Otpadna vozila koja su sakupljena na području RH, a za koja postoje kapaciteti za oporabu i recikliranje, moraju se oporabiti i reciklirati u RH.",
+   "eu_celex": "32024R1157",
+   "law_provision": "Uredba (EU) 2024/1157 čl. 12 st. 1",
+   "law_quote": "nadležna tijela odredišta i polazišta mogu u roku od 30 dana iz članka 9. stavka 1. uložiti obrazložene prigovore",
+   "searched": "",
+   "explanation": "A blanket rule that these waste streams must be recovered in Croatia is a general export prohibition that the shipment regulation does not provide for: for recovery it allows only reasoned objections to a particular notified shipment on listed grounds, and green-listed waste needs no consent at all. The same was true under Regulation 1013/2006 art. 12. The exception for waste lacking domestic capacity does not remove the restriction.",
+   "defence": "The rule concerns only waste inside the Fund-run scheme, and art. 12(1)(c)-(e) lets a state of dispatch protect national standards and its own network; CJEU case law on proximity was not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E47-02",
+  "a": {
+   "id": "E47-3",
+   "bylaw": "2023/124/1717",
+   "title": "WEEE producers cannot fulfil their obligations individually or through their own system; only the Fund-run system exists",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 28 st. 4 (2023/124/1717), with čl. 20 st. 1 and čl. 27 st. 2; Zakon čl. 96 st. 1 (2021/84/1554)",
+   "bylaw_quote": "Sustav sakupljanja i obrade EE otpada kojim upravlja Fond obuhvaća sve kategorije EE opreme iz Dodatka 1. i Dodatka 3. ovog Pravilnika.",
+   "eu_celex": "32012L0019",
+   "law_provision": "Direktiva 2012/19/EU čl. 12 st. 3 (see also čl. 5 st. 2 (d) and čl. 8 st. 3)",
+   "law_quote": "Proizvođač može ovu obvezu prema izboru ispuniti pojedinačno ili u okviru zajedničkog sustava.",
+   "searched": "Grep of the law and bylaw for 'Organizacij', 'zamjensk', 'oslobo', 'individualn', 'vlastiti sustav'; nn_search 'zamjensk* obvez* oslobađanj* naknad* gospodarenja' --year-from 2021 (no hits). Law čl. 95 (Organizacija, refusable if it would not improve the system) and čl. 106 (substitute obligation) were read; the bylaw implements neither for WEEE.",
+   "explanation": "Croatian producers must pay a fee to the Fund, which alone meets their targets; no individual compliance route exists, and the bylaw contains no collective route for WEEE either. The Directive gives each producer the choice to meet the financing obligation individually or collectively, and to set up and operate take-back and recovery systems.",
+   "defence": "Law čl. 95-96 allows a legal person to obtain 'Organizacija' status acting for producers, and čl. 106 allows exemption from the fee against a substitute obligation; art. 5(4) and 16 also leave states room to organise collection.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E47-03",
+  "a": {
+   "id": "E47-4",
+   "bylaw": "2021/84/1554",
+   "title": "Ministry must refuse a recovery shipment for any earlier conviction of notifier or consignee, without time limit",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 122 st. 1 toč. 1 (2021/84/1554)",
+   "bylaw_quote": "Ministarstvo će izjaviti prigovor podnositelju obavijesti i neće odobriti isporuku otpada u sljedećim slučajevima sukladno članku 12. Uredbe (EZ) br. 1013/2006:",
+   "eu_celex": "32024R1157",
+   "law_provision": "Uredba (EU) 2024/1157 čl. 12 st. 1 (f)",
+   "law_quote": "u razdoblju od pet godina prije podnošenja obavijesti",
+   "searched": "",
+   "explanation": "Item 1 covers any previous conviction for an illegal shipment or other unlawful act in waste management or environmental protection, and the Ministry 'will' object. Since 21 May 2026 the new regulation allows this ground only for convictions within five years before the notification, and leaves the objection discretionary. Even under Regulation 1013/2006 art. 12(1)(d) the authority only 'may' refuse. It affects notifiers and consignees of recovery shipments into Croatia whose conviction is older than five years; shipments notified and consented before 21 May 2026 stay under the old regulation.",
+   "defence": "The words 'in accordance with art. 12' can be read as importing the current EU limits (art. 85(8) redirects references to the new regulation), and statutory rehabilitation removes old convictions.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E47-04",
+  "a": {
+   "id": "E47-5",
+   "bylaw": "2021/84/1554",
+   "title": "Notification for waste shipments still requires sets of copies and original annexes instead of electronic submission",
+   "category": "eu_stale",
+   "bylaw_provision": "čl. 120 st. 1-2 (2021/84/1554)",
+   "bylaw_quote": "Komplet dokumenata za Republiku Hrvatsku iz stavka 1. ovoga članka mora sadržavati izvornike priloga iz članka 119. stavka 1.",
+   "eu_celex": "32024R1157",
+   "law_provision": "Uredba (EU) 2024/1157 čl. 27 st. 1",
+   "law_quote": "Sljedeće informacije i dokumenti dostavljaju se i razmjenjuju elektroničkim putem",
+   "searched": "",
+   "explanation": "The law prescribes a paper-type file: copies for the states of dispatch, transit and destination and originals for Croatia. From 21 May 2026 notifications and their documents are submitted once, electronically, through the central or an interoperable system. A notifier following the Croatian text would carry a duty the regulation replaced.",
+   "defence": "'Originals' and 'copies' can be electronic files, and the directly applicable regulation simply displaces the national provision in practice.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E47-06",
+  "a": {
+   "id": "E47-7",
+   "bylaw": "2021/84/1554",
+   "title": "WEEE recovery and reuse/recycling targets stated as alternatives ('or') instead of cumulative",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 59 st. 2 toč. 1-3 (2021/84/1554)",
+   "bylaw_quote": "godišnje se mora obraditi postupkom oporabe najmanje 85% ili postupkom pripreme za ponovnu uporabu i postupkom recikliranja najmanje 80% mase sakupljene opreme za izmjenu topline",
+   "eu_celex": "32012L0019",
+   "law_provision": "Direktiva 2012/19/EU Prilog V. dio 3. (a)",
+   "law_quote": "85 % se oporabljuje, i — 80 % se priprema za ponovnu uporabu i reciklira",
+   "searched": "",
+   "explanation": "The Directive requires both the recovery rate and the preparing-for-reuse-and-recycling rate. The law lets either one suffice for three of the four category groups. Bylaw Dodatak 5 lists both rates correctly, so the two Croatian acts are also inconsistent with each other.",
+   "defence": "Dodatak 5 states the targets cumulatively and čl. 59 can be read in conformity with it and with the Directive.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E47-07",
+  "a": {
+   "id": "E47-8",
+   "bylaw": "2023/124/1717",
+   "title": "No option for a producer established in another Member State to appoint an authorised representative in Croatia (except distance sellers and platforms)",
+   "category": "eu_missing",
+   "bylaw_provision": "čl. 13 (definition 35) (2023/124/1717)",
+   "bylaw_quote": null,
+   "eu_celex": "32012L0019",
+   "law_provision": "Direktiva 2012/19/EU čl. 17 st. 1",
+   "law_quote": "Svaka država članica osigurava da proizvođač, kako je definiran u članku 3. stavku 1. točki (f) podtočkama od i. do iii., koji ima sjedište u drugoj državi članici, može",
+   "searched": "Grep of law and bylaw for 'ovlašten* predstavni*' (only bylaw definition 35 (f), (g), (i) and references to 'proizvođač ili njegov ovlašteni predstavnik'); nn_search 'ovlašten* predstavni* elektroničk* oprem* proizvođač*' --year-from 2021: no relevant hit.",
+   "explanation": "The bylaw provides representatives only for distance sellers and online platforms. Producer definitions (a)-(c) require a seat in Croatia, so a manufacturer or reseller established elsewhere in the EU cannot take over the obligations of its Croatian importer through a representative. The Directive requires states to make this possible.",
+   "defence": "The references to 'producer or its authorised representative' in čl. 20 st. 4 and 7 can be read as allowing any producer to appoint one.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]
