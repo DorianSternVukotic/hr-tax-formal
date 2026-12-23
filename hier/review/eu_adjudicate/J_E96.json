@@ -1,0 +1,126 @@
+[
+ {
+  "key": "E96-00",
+  "a": {
+   "id": "E96-1",
+   "bylaw": "2012/86/1962",
+   "title": "No rules on import and export of gametes and embryos to or from third countries",
+   "category": "eu_missing",
+   "bylaw_provision": "none; cf. čl. 38 st. 1 (2012/86/1962), čl. 1 st. 4 of 2012/144/3070",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 9 st. 1 i 2",
+   "law_quote": "Države članice poduzimaju sve potrebne mjere kako bi osigurale da se uvozom tkiva i stanica iz trećih zemalja bave u tu svrhu akreditirane, imenovane, odobrene ili licencirane banke tkiva",
+   "searched": "grep 'uvoz|izvoz|trećih zemalja' in 2012/86/1962 and in pravilnici 2013/70/1390, 1391, 1393-1399: no hit. nn_search 'uvoz* spoln*', 'uvoz* zamet*', 'uvoz* stanic*', 'izvoz* spoln* stanic*': veterinary acts rejected; 2009/88/2150 čl. 31 (ban on import and export of gametes) was repealed by čl. 63 of 2012/86/1962; 2012/144/3070 čl. 40-41 regulates import and export of tissues but čl. 1 st. 4 excludes reproductive cells and embryos.",
+   "explanation": "The only Croatian rules on import and export of tissues and cells (2012/144/3070) expressly exclude reproductive cells and embryos, and the MAR law and its bylaws contain none. The 2009 ban on importing and exporting gametes was repealed in 2012 without replacement. Nothing requires imports to go through an authorised bank, to be traceable or to meet equivalent quality and safety standards, or regulates exports.",
+   "defence": "Only authorised institutions may carry out MAR procedures (čl. 38), trade in gametes and embryos is banned (čl. 30) and donors must be assessed and tested before use (čl. 24), so foreign material could in practice not be used lawfully; art. 4(3) allows a Member State to prohibit, though no provision in force states such a prohibition. Directive 2015/566 was not checked.",
+   "needs": [
+    "32015L0566"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E96-01",
+  "a": {
+   "id": "E96-2",
+   "bylaw": "2012/86/1962",
+   "title": "Single European Code not provided for donated gametes and embryos in the MAR rules",
+   "category": "eu_missing",
+   "bylaw_provision": "none; cf. čl. 52 st. 3 (2012/86/1962) and čl. 6 (2013/70/1390)",
+   "bylaw_quote": null,
+   "eu_celex": "32006L0086",
+   "law_provision": "Direktiva 2006/86/EZ čl. 10 st. 1, čl. 10.a, čl. 10.b",
+   "law_quote": "Jedinstveni europski sustav označivanja primjenjuje se na sva tkiva i stanice distribuirane za primjenu kod ljudi.",
+   "searched": "grep 'europsk* sustav* označ', 'SEC' in 2012/86/1962 and pravilnici 2013/70/1390, 1391, 1393-1399: no hit. nn_search 'jedinstven* europsk* sustav* označivanj*': no MAR act. 2017/12/306 čl. 18 (SEC, made under 2012/144/3070) rejected as not applicable: 2012/144/3070 čl. 1 st. 4 excludes reproductive and embryonic tissues and cells.",
+   "explanation": "Under the 2015 amendment (application date not checked against the amending act) donated (non-homologous) gametes and embryos distributed for human application must carry the Single European Code; only reproductive cells in homologous MAR are excluded by art. 10(2)(a). The MAR law and bylaws provide only a national identification number and no donation identification sequence, tissue establishment code or product code. This concerns heterologous procedures only.",
+   "defence": "2017/12/306 čl. 18 st. 3 exempts only gametes in homologous MAR from SEC, which implies that it was meant to reach donated gametes; a court might apply it to MAR banks despite the scope exclusion in the parent law.",
+   "needs": [
+    "32015L0565"
+   ],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E96-02",
+  "a": {
+   "id": "E96-3",
+   "bylaw": "2012/86/1962",
+   "title": "No arrangements for transferring stored gametes and embryos when a bank or institution ceases its activity",
+   "category": "eu_missing",
+   "bylaw_provision": "none; cf. čl. 39 st. 5 and čl. 42 (2012/86/1962), čl. 13 st. 2 (2013/70/1396), čl. 8 st. 2 (2013/70/1398)",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 21 st. 5",
+   "law_quote": "Države članice osiguravaju da banke tkiva imaju uvedene sporazume i postupke kojima se osigurava",
+   "searched": "grep 'prestan* rada/djelatnosti', 'preki*', 'sporazum' in 2012/86/1962 and pravilnici 2013/70/1390-1399: no transfer rule. nn_search 'prijenos* pohranjen* tkiv* prestan*': only clinical trials rules. 2018/100 (health care law) čl. 80 on cessation of an institution says nothing about stored material (read by script).",
+   "explanation": "An authorisation can be revoked (čl. 42), lapses after five years or ceases for non-compliance (2013/70/1396 čl. 13 st. 2, 2013/70/1398 čl. 8 st. 2), but nothing requires agreements or procedures to move stored gametes and embryos and their traceability data to another authorised establishment. Transfer under čl. 35 takes place only at the request of the persons concerned, with National Commission approval.",
+   "defence": "čl. 39 st. 5 requires a contract with another institution for substitute treatment in special and unforeseeable circumstances and 2013/70/1396 čl. 6 st. 5 requires written procedures for reorganising services in an emergency, which can be read to include stored material.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E96-04",
+  "a": {
+   "id": "E96-5",
+   "bylaw": "2012/86/1962",
+   "title": "No penalty for failing to report serious adverse events and reactions or to run a recall system",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 49 st. 2 i čl. 56-57 (2012/86/1962)",
+   "bylaw_quote": "O svakom ozbiljnom štetnom događaju i ozbiljnoj štetnoj reakciji ovlaštene zdravstvene ustanove obvezne su pisanim putem bez odgađanja izvijestiti ministarstvo.",
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 27 u vezi s čl. 11",
+   "law_quote": "Države članice utvrđuju pravila o kaznama koje se primjenjuju na kršenje nacionalnih odredbi usvojenih u skladu s ovom Direktivom",
+   "searched": "Read čl. 56 st. 1 toč. 1-24 and čl. 57 st. 1: čl. 49 (and čl. 40 st. 2, čl. 35) are not listed. Checked 2011/125/2498 (čl. 107 ff. covers trade and consent, not reporting) and the inspection powers in the health care law 2018/100 čl. 213.",
+   "explanation": "The misdemeanour lists in the MAR law cover consent, testing, traceability, records, the register and annual reporting, but not the duty to have a vigilance and recall system (čl. 49 st. 1) or to report serious adverse events and reactions (čl. 49 st. 2). Those are the core obligations implementing art. 11 of the Directive. No fine can be imposed for their breach.",
+   "defence": "čl. 42 st. 1 toč. 2 allows the authorisation to be revoked for any breach of the law and health inspectors may order remedies or ban activity; these can count as effective and dissuasive penalties, and a misdemeanour for failing to comply with an inspector's order may exist in the inspection legislation (not checked).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E96-05",
+  "a": {
+   "id": "E96-6",
+   "bylaw": "2012/86/1962",
+   "title": "No duty to conclude written agreements with third parties that affect quality and safety",
+   "category": "eu_missing",
+   "bylaw_provision": "none; cf. čl. 22 (2012/86/1962) and čl. 5 st. 3 (2013/70/1398)",
+   "bylaw_quote": null,
+   "eu_celex": "32004L0023",
+   "law_provision": "Direktiva 2004/23/EZ čl. 24; Direktiva 2006/17/EZ čl. 2 st. 3 i 4",
+   "law_quote": "Banke tkiva sklapaju pisane sporazume s trećim stranama prilikom svake vanjske djelatnosti koja utječe na kvalitetu i sigurnost tkiva i stanica",
+   "searched": "grep 'treć* stran', 'sporazum' in 2012/86/1962 and pravilnici 2013/70/1390-1399: only the ban on donor agreements (čl. 21) and a passing mention of third parties in 2013/70/1398 čl. 5 st. 3. nn_search 'banka tkiva treć* stran* sporazum*': no relevant hit.",
+   "explanation": "Nothing requires a gamete and embryo bank that outsources testing, processing, transport or supplies to conclude a written agreement defining responsibilities and procedures, to keep it, or to produce it to the authority. Agreements with external donor-selection and procurement staff under Directive 2006/17/EC are also missing.",
+   "defence": "Banks may be set up only inside clinical hospital centres, which do most work in-house; the quality system and critical-material requirements in 2013/70/1396 čl. 9 and 12 can be read to require control of outside suppliers.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E96-09",
+  "a": {
+   "id": "E96-10",
+   "bylaw": "2013/70/1396",
+   "title": "Air quality class C accepted as the minimum for processing gametes and embryos exposed to the environment",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 5 st. 3 (2013/70/1396)",
+   "bylaw_quote": "zahtijeva se najmanje kvaliteta zraka u kojoj broj čestica i broj mikrobnih kolonija odgovara najmanje klasi C",
+   "eu_celex": "32006L0086",
+   "law_provision": "Direktiva 2006/86/EZ Prilog I dio D toč. 3-5",
+   "law_quote": "zahtijeva se takva kvaliteta zraka u kojoj broj čestica i broj mikrobnih kolonija odgovara razredu A kako je definiran u Prilogu 1.",
+   "searched": "grep 'klasi A', 'klasi C', 'klasi D' in 2013/70/1396 and 1398: only čl. 5 st. 3 of 1396.",
+   "explanation": "Where tissues or cells are exposed during processing without later microbial inactivation, the Directive requires grade A with at least a grade D background, and allows less only if one of four stated grounds applies and the chosen environment is demonstrated and documented. The Croatian rule sets grade C as the general floor for work in the laminar chamber, with no ground, demonstration or documentation.",
+   "defence": "Point D.4(b) to (d) permit a lower grade for gametes and embryos (risk of harm to the cells, lower transmission risk, technical impossibility of working in grade A), 'at least' C does not forbid A, and 2013/70/1396 čl. 5 st. 2 requires the measures to be validated and monitored.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

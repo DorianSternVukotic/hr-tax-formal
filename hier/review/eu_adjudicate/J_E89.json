@@ -1,0 +1,184 @@
+[
+ {
+  "key": "E89-00",
+  "a": {
+   "id": "E89-1",
+   "bylaw": "2021/111/1940",
+   "title": "Zakon o tržištu električne energije: flexible connection removes all redispatch compensation",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 13 st. 18 (2026/114/1369)",
+   "bylaw_quote": "Korisnik sustava koji se priključuje putem fleksibilnog priključka na mrežu nema pravo na obračun i naplatu redispečiranja za korisnike mreže.",
+   "eu_celex": "32019R0943",
+   "law_provision": "Uredba (EU) 2019/943 čl. 13 st. 7",
+   "law_quote": "operator sustava koji zahtijeva redispečiranje podliježe plaćanju financijske naknade [...] osim u slučaju proizvođača koji su prihvatili ugovor o priključenju prema kojem nema jamstva pouzdane isporuke energije.",
+   "searched": "grep of the law for 'redispeč'; čl. 3 t. 27 and čl. 13 st. 3-5 (flexible contract carries a firm capacity plus a flexible one); čl. 88 st. 4. Congestion rules under čl. 52 are secondary acts and cannot widen a statutory exclusion.",
+   "explanation": "The only exception in Art. 13(7) covers producers who accepted a connection agreement with no guarantee of firm delivery. The Croatian rule excludes every user connected through a flexible connection, including storage and demand-response facilities, and does not distinguish the firm capacity that such a contract must state (čl. 13 st. 5 a) from the flexible part. Redispatch of the firm part, or of a non-producer, would therefore go uncompensated although the Regulation requires payment for non-market-based redispatch. In force since 15 October 2026.",
+   "defence": "The sentence can be read as applying only to curtailment within the flexible, non-guaranteed capacity, which Art. 13(7) allows for producers and which is a contractual limitation rather than redispatch.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E89-01",
+  "a": {
+   "id": "E89-2",
+   "bylaw": "2021/111/1940",
+   "title": "REMIT fines for breaches of Arts 4, 8 and 9 far below the required maximum levels",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 128 st. 1 (2021/111/1940)",
+   "bylaw_quote": "Novčanom kaznom u iznosu od 20.000,00 do 500.000,00 kuna kaznit će se pravna osoba odnosno pravna osoba koja je elektroenergetski subjekt ako:",
+   "eu_celex": "32011R1227",
+   "law_provision": "Uredba (EU) br. 1227/2011 čl. 18 st. 5 (kako je izmijenjena Uredbom (EU) 2024/1106)",
+   "law_quote": "najmanje 2 % ukupnog godišnjeg prometa u prethodnoj poslovnoj godini za kršenja članaka 4. i 15.;",
+   "searched": "nn_search '1227/2011 veleprodajn*', 'povlašten* informacij* veleprodajn*'; 2026/114/1369 adds Regulation 2024/1106 to čl. 2 but does not amend čl. 126-129. No other act found that raises the amounts for electricity.",
+   "explanation": "Art. 18(4)-(5) requires the maximum fine for a legal person to be at least 2 % of annual turnover for breaches of Art. 4 and at least 1 % for Arts 8 and 9, and for natural persons at least EUR 1,000,000 and EUR 500,000. Čl. 128 caps legal persons at HRK 500,000 (about EUR 66,000), responsible persons and natural persons at HRK 50,000. The 2026 amendment listed Regulation 2024/1106 as implemented but left these amounts unchanged.",
+   "defence": "Art. 18(1) leaves the form of sanctions to national law and Art. 18(2) allows court-imposed fines; a transition period for the 2024 amendments may apply (not checked: the text of Regulation 2024/1106 was not among the inputs).",
+   "needs": [
+    "32024R1106"
+   ],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E89-02",
+  "a": {
+   "id": "E89-3",
+   "bylaw": "2021/111/1940",
+   "title": "No penalty in the electricity law for insider trading or market manipulation (REMIT Arts 3 and 5)",
+   "category": "eu_penalties",
+   "bylaw_provision": "čl. 128 (2021/111/1940)",
+   "bylaw_quote": null,
+   "eu_celex": "32011R1227",
+   "law_provision": "Uredba (EU) br. 1227/2011 čl. 18 st. 5",
+   "law_quote": "najmanje 15 % ukupnog godišnjeg prometa u prethodnoj poslovnoj godini za kršenja članaka 3. i 5.;",
+   "searched": "nn_search 'manipulacij* tržišt* energij*' --laws-only and 'povlašten* informacij* veleprodajn*': only čl. 111 of Zakon o tržištu plina (2018/18/372) penalises Arts 3 and 5 (HRK 100,000-500,000, negligence wording), in a gas-market act. Kazneni zakon not separately read.",
+   "explanation": "Čl. 126-128 of the electricity law penalise only inside-information publication, transaction reporting and registration (Arts 4, 8, 9) from REMIT. No electricity provision found sanctions trading on inside information (Art. 3) or manipulating the wholesale electricity market (Art. 5), for which Art. 18 requires fines of up to at least 15 % of turnover or EUR 5,000,000.",
+   "defence": "Čl. 111 of the gas-market act speaks of wholesale energy products generally and an 'energy entity', so a court might apply it to electricity; criminal-law provisions on market manipulation may also cover part of the conduct.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E89-03",
+  "a": {
+   "id": "E89-4",
+   "bylaw": "2021/111/1940",
+   "title": "Network information for new connections only every six months",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 70 t. 7 (2026/114/1369)",
+   "bylaw_quote": "davati jasne, precizne i redovito ažurirane informacije korisnicima distribucijske mreže najmanje jednom u šest mjeseci koje su im potrebne za učinkovit pristup mreži i korištenje distribucijske mreže",
+   "eu_celex": "32019L0944",
+   "law_provision": "Direktiva (EU) 2019/944 čl. 31 st. 3",
+   "law_quote": "Operatori distribucijskih sustava redovito ažuriraju te informacije, a najmanje jednom u tri mjeseca.",
+   "searched": "čl. 68-77 of the law; čl. 70 t. 8 (quarterly, but only on the status of a user's own request).",
+   "explanation": "Art. 31(3) requires the information on available capacity for new connections to be updated at least quarterly. The wording introduced in 2026 expressly includes that capacity information but allows updates every six months. The optional exemption for undertakings with fewer than 100,000 customers does not cover the national DSO.",
+   "defence": "The words 'at least once every six months' could be read to refer only to the general user information, with Regulation 2019/943 Art. 50(4a) applying directly to capacity publication.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E89-04",
+  "a": {
+   "id": "E89-5",
+   "bylaw": "2021/111/1940",
+   "title": "Out-of-court dispute settlement limited to consumers",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 39 st. 1 (2021/111/1940)",
+   "bylaw_quote": "Krajnji kupci, koji su potrošači sukladno zakonu kojim se uređuje alternativno rješavanje potrošačkih sporova, imaju pristup jednostavnim, pravednim, transparentnim, neovisnim, djelotvornim i učinkovitim izvansudskim načinima za rješavanje sporova",
+   "eu_celex": "32019L0944",
+   "law_provision": "Direktiva (EU) 2019/944 čl. 26 st. 1",
+   "law_quote": "Države članice osiguravaju da krajnji kupci imaju pristup jednostavnim, pravednim, transparentnim, neovisnim, djelotvornim i učinkovitim izvansudskim mehanizmima za rješavanje sporova",
+   "searched": "nn_search 'alternativn* rješavanj* spor* energetsk* kupac*' --laws-only and 'Agencija rješava sporov* krajnj* kupac*'; Zakon o regulaciji energetskih djelatnosti (2012/120/2584) complaint to HERA covers network and other operators, not supply contracts; čl. 61 st. 8 (switching), čl. 65 (universal/guaranteed supplier), čl. 23 st. 11 (aggregator against market participants).",
+   "explanation": "Art. 26(1) gives all final customers access to an independent out-of-court mechanism; only the added quality standard of Directive 2013/11 is limited to consumers. Croatia grants the access only to consumers, so businesses and public bodies, including SMEs, have no such mechanism for supply-contract or energy-sharing disputes (čl. 25a st. 6 e refers to čl. 39). They keep court proceedings and the specific complaints listed above.",
+   "defence": "HERA complaint procedures and supplier complaint handling (čl. 20 st. 13, čl. 58 st. 8) give non-consumers a sufficient non-judicial route.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E89-05",
+  "a": {
+   "id": "E89-6",
+   "bylaw": "2021/111/1940",
+   "title": "Comparison tool must leave out offers that depend on wholesale prices or consumption profiles",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 24 st. 15 (2021/111/1940)",
+   "bylaw_quote": "ovise o budućem kretanju veleprodajnih cijena na tržištima električne energije ili ovise o profilima potrošnje, operator tržišta ili subjekt iz stavka 4. ovoga članka neće taj model opskrbe ili ponudu izravno uključiti u alat za usporedbu.",
+   "eu_celex": "32019L0944",
+   "law_provision": "Direktiva (EU) 2019/944 čl. 14 st. 1",
+   "law_quote": "alatu za usporedbu ponuda opskrbljivača, uključujući ponude za ugovore s dinamičnim određivanjem cijene električne energije.",
+   "searched": "čl. 24 st. 1-15 of the law.",
+   "explanation": "Dynamic price offers by definition depend on future wholesale prices (čl. 3 t. 113), and time-of-use offers depend on consumption profiles. Art. 14 requires the tool to include dynamic offers and, for at least one tool, to cover the whole market. Čl. 24 st. 15 bars their direct inclusion, contradicting čl. 24 st. 1 and st. 2 t. 1.",
+   "defence": "'Not directly' (ne izravno) permits indirect inclusion, for instance through assumptions or a separate list, which would satisfy the Directive.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E89-06",
+  "a": {
+   "id": "E89-7",
+   "bylaw": "2021/111/1940",
+   "title": "Jointly acting active customers capped at 80 % export capacity, individuals not",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 25 st. 5 (2021/111/1940)",
+   "bylaw_quote": "na obračunskim mjernim mjestima skupine krajnjih kupaca koji zajednički nastupaju iz stavka 1. ovoga članka ne smije biti veća od 80% ukupne priključne snage u smjeru preuzimanja električne energije iz mreže",
+   "eu_celex": "32019L0944",
+   "law_provision": "Direktiva (EU) 2019/944 čl. 15 st. 3",
+   "law_quote": "Svaka razlika u postupanju prema aktivnim kupcima koji djeluju zajedno mora biti razmjerno i propisno opravdano.",
+   "searched": "čl. 25 st. 1-12, čl. 25a of the law; čl. 25 st. 3 allows individual active customers 100 %.",
+   "explanation": "A group of jointly acting active customers (same multi-unit building, čl. 25 st. 4) may connect for export only up to 80 % of its import capacity, whereas an individual active customer may go up to 100 %. Art. 15(3) allows different treatment of jointly acting customers only if proportionate and duly justified, and neither the law nor the inputs state a justification. Art. 15(1) also bars disproportionate technical requirements.",
+   "defence": "The lower ceiling reflects local network constraints in multi-unit buildings and simultaneous feed-in, a proportionate technical justification.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E89-07",
+  "a": {
+   "id": "E89-8",
+   "bylaw": "2021/111/1940",
+   "title": "Right to request a dynamic price contract has no obliged supplier",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21 st. 1 (2026/114/1369)",
+   "bylaw_quote": "Krajnji kupac koji ima ugrađeno pametno brojilo može zatražiti sklapanje ugovora s dinamičnim određivanjem cijene električne energije.",
+   "eu_celex": "32019L0944",
+   "law_provision": "Direktiva (EU) 2019/944 čl. 11 st. 1",
+   "law_quote": "s najmanje jednim opskrbljivačem i sa svakim opskrbljivačem koji ima više od 200 000 krajnjih kupaca.",
+   "searched": "grep 'dinamič' over the law; general conditions (2022/100/1473, čl. with st. 8: a supply contract 'may' contain dynamic pricing); čl. 56-58 supplier duties.",
+   "explanation": "The Directive's sentence ties the request for a dynamic contract, like the request for a fixed one, to at least one supplier and every supplier with more than 200,000 final customers. Croatia split the sentence and attached that addressee only to fixed-price contracts, and no other provision found obliges any supplier to offer or conclude a dynamic contract.",
+   "defence": "Read in conformity with the Directive, the second sentence's addressee applies to both sentences; Art. 11(1) is also directly reflected in the general duty to inform about dynamic contracts (čl. 21 st. 2-3).",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E89-09",
+  "a": {
+   "id": "E89-10",
+   "bylaw": "2021/111/1940",
+   "title": "Operationally limited connections bear the TSO's costs; the Art. 42(2) protection is missing",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 88 st. 4 (2021/111/1940)",
+   "bylaw_quote": "samostalno snose troškove koje operator prijenosnog sustava ima vezano za provođenje tih operativnih ograničenja.",
+   "eu_celex": "32019L0944",
+   "law_provision": "Direktiva (EU) 2019/944 čl. 42 st. 2",
+   "law_quote": "Ako proizvodno postrojenje ili postrojenje za skladištenje energije snosi troškove povezane s osiguravanjem neograničenog priključivanja, ne primjenjuju se nikakva ograničenja.",
+   "searched": "grep 'operativn' and čl. 13, 72 st. 14-18, 88 of the law.",
+   "explanation": "Art. 42(2) allows limited or flexible connections and provides that no limitation applies where the facility bears the cost of ensuring unlimited connection. Čl. 88 omits that guarantee and makes new generation or storage subject to operational limits pay the TSO's costs of carrying those limits out, a charge the Directive does not provide for.",
+   "defence": "The Directive does not say who bears the costs of operating the limitation, and a user that pays for full connection would in practice receive an unlimited one under the connection rules.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

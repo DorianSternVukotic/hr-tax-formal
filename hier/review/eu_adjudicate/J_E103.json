@@ -1,0 +1,102 @@
+[
+ {
+  "key": "E103-00",
+  "a": {
+   "id": "E103-1",
+   "bylaw": "2022/152/2372",
+   "title": "Zakon o rodiljnim i roditeljskim potporama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 17 st. 4 (2022/152/2372)",
+   "bylaw_quote": "Iznimno od stavka 3. ovoga članka, zaposleni ili samozaposleni otac ima pravo na roditeljski dopust ako majka djeteta nije zaposlena ili nije samozaposlena osoba u trenutku rođenja djeteta pod uvjetom da nije koristila pravo odnosno nije ispunjavala uvjete za korištenje prava",
+   "eu_celex": "32019L1158",
+   "law_provision": "Direktiva (EU) 2019/1158 čl. 5 st. 1",
+   "law_quote": "Države članice poduzimaju potrebne mjere kako bi osigurale da svaki radnik ima pojedinačno pravo na roditeljski dopust u trajanju od četiri mjeseca",
+   "searched": "Read čl. 9-11, 17, 18, 22, 33, 39, 41, 42, 46; čl. 39(3) passes the unused pošteda to the father only if the mother interrupts it to take up work, and čl. 22 only if she is prevented. 2025/34/384 did not amend čl. 17.",
+   "explanation": "An employed or self-employed father whose child's mother was not employed or self-employed at the birth gets no parental leave if she used, or merely qualified for, the maternity and parental exemption from work (čl. 39) or care of the newborn (čl. 42). čl. 17(3)-(4) thus makes the father's right depend on the other parent's status and benefits, whereas art. 5(1) gives every worker an individual right. There is no corresponding condition for an employed mother whose partner does not work. It matters most where the mother is unemployed, a farmer, has only 'other income' or is outside the labour system.",
+   "defence": "Art. 20(6) lets a Member State take account of national family leave that goes beyond the minimum, and the family as a whole receives the mother's benefit. But that benefit is not leave taken by the father-worker, and art. 20(6) requires the minimum requirements (an individual right) to be met.",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E103-01",
+  "a": {
+   "id": "E103-2",
+   "bylaw": "2022/152/2372",
+   "title": "Zakon o rodiljnim i roditeljskim potporama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 59 st. 4 (2022/152/2372)",
+   "bylaw_quote": "Ako poslodavac ne postupi u skladu sa stavkom 3. ovoga članka, Zavod će zaposlenom roditelju donijeti rješenje kojim mu priznaje pravo s odgodom početka korištenja od 30 dana",
+   "eu_celex": "32019L1158",
+   "law_provision": "Direktiva (EU) 2019/1158 čl. 5 st. 5",
+   "law_quote": "na temelju toga što bi se korištenjem roditeljskog dopusta u traženom vremenu ozbiljno narušilo poslovanje poslodavca. Poslodavci takvo odgađanje roditeljskog dopusta moraju obrazložiti u pisanom obliku.",
+   "searched": "Read čl. 56-62 and 71; searched the consolidated Zakon o radu 2014 for a postponement rule on parental leave (none found).",
+   "explanation": "Where parental leave does not follow maternity leave directly (or the way of using it changes), the employee gives 30 days' notice and the employer must issue written consent within 8 days. If the employer simply does not, the start is put back by 30 days. Art. 5(5) allows postponement only where leave at the requested time would seriously disrupt the employer's business, after consultation and with written reasons. Here silence or refusal delays the leave with no ground and no reasons.",
+   "defence": "The delay is limited to 30 days, the right is not lost, and art. 5(3) and art. 20(5) leave notice and procedure to national law. But a delay triggered by the employer's inaction is a postponement, not a notice period, since the 30 days' notice already exists in čl. 59(1).",
+   "needs": [],
+   "confidence": "sigurno",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E103-02",
+  "a": {
+   "id": "E103-3",
+   "bylaw": "2022/152/2372",
+   "title": "Zakon o rodiljnim i roditeljskim potporama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 54 st. 1 (2022/152/2372)",
+   "bylaw_quote": "da je hrvatski državljanin s prebivalištem ili stranac sa stalnim boravkom odnosno dugotrajnim boravištem u Republici Hrvatskoj u neprekidnom trajanju od najmanje 12 mjeseci",
+   "eu_celex": "32011R0492",
+   "law_provision": "Uredba (EU) br. 492/2011 čl. 7 st. 2",
+   "law_quote": "Takav radnik uživa jednake socijalne i porezne povlastice kao domaći radnici.",
+   "searched": "Checked Annex I to Regulation 883/2004 (hier/eu_text.py 32004R0883 --grep): Croatia's one-off newborn grant under NN 85/08 is listed, so it is outside 883/2004 family benefits; 492/2011 art. 7(2) is a separate basis. Read Zakon o državljanima država članica EGP-a čl. 3; nn_search for an equal-treatment rule on this grant (no hits).",
+   "explanation": "A national of another Member State who works in Croatia but has only temporary residence cannot get the one-off newborn grant (140 % of the budget base). A Croatian worker needs only domicile, while the foreign worker needs permanent or long-term residence, held for 12 months, which an EEA national ordinarily gets only after years of residence. That is unequal access to a social advantage for migrant workers.",
+   "defence": "Zakon o državljanima država članica EGP-a čl. 3(1) equates EEA nationals who have a right of residence with Croatian citizens within the scope of the TFEU, and 492/2011 applies directly, so HZZO could read čl. 54 that way. The act's express wording still names only permanent residence for foreigners; HZZO practice is not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "high"
+  }
+ },
+ {
+  "key": "E103-03",
+  "a": {
+   "id": "E103-4",
+   "bylaw": "2022/152/2372",
+   "title": "Zakon o rodiljnim i roditeljskim potporama",
+   "category": "eu_free_movement",
+   "bylaw_provision": "čl. 38 st. 2 t. 1 (2022/152/2372)",
+   "bylaw_quote": "da je hrvatski državljanin ili stranac s odobrenim stalnim boravkom odnosno dugotrajnim boravištem u Republici Hrvatskoj",
+   "eu_celex": "32004R0883",
+   "law_provision": "Uredba (EZ) br. 883/2004 čl. 4",
+   "law_quote": "osobe na koje se ona primjenjuje uživaju ista prava na davanja i podliježu istim obvezama, u skladu sa zakonodavstvom svake države članice kao i njezini državljani.",
+   "searched": "Read čl. 38-43 and Zakon o državljanima država članica EGP-a čl. 3. That the unemployed parent's benefit is a maternity benefit within 883/2004 is my classification, not checked against case law.",
+   "explanation": "An unemployed parent who is a national of another Member State, registered with the Croatian employment service and health-insured in Croatia, gets no maternity or parental exemption from work and no allowance without permanent residence. A Croatian citizen needs only the three years of residence in point 2, not permanent status. That is a direct nationality condition on a benefit that appears to fall within Regulation 883/2004.",
+   "defence": "čl. 3(1) of the EEA nationals act and the direct effect of art. 4 allow EU citizens to be treated as Croatians; point 2 (three years of residence) would in practice bring many close to permanent residence (five years), and aggregation and classification questions remain open.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ },
+ {
+  "key": "E103-04",
+  "a": {
+   "id": "E103-5",
+   "bylaw": "2022/152/2372",
+   "title": "Zakon o rodiljnim i roditeljskim potporama",
+   "category": "eu_contra",
+   "bylaw_provision": "čl. 21 st. 1 (2022/152/2372)",
+   "bylaw_quote": "Ako zaposlena ili samozaposlena majka rodi mrtvo dijete prije nego što je započela koristiti rodiljni dopust",
+   "eu_celex": "31992L0085",
+   "law_provision": "Direktiva 92/85/EEZ čl. 8 st. 1",
+   "law_quote": "pravo na neprekidan rodiljni dopust od najmanje 14 tjedana raspoređenih prije i/ili nakon poroda",
+   "searched": "Read čl. 7(1) points 6 and 11, čl. 15 and čl. 21.",
+   "explanation": "A mother whose child is stillborn before she has started maternity leave gets leave for only three months from the day after the birth. čl. 7(1) point 6 makes a month 30 days, so this is 90 days, short of the 14 weeks (98 days) in art. 8(1). The same applies where a premature child dies before the mother had any leave before the birth.",
+   "defence": "Art. 2(b) leaves the definition of a worker who has recently given birth to national law, and čl. 7(1) point 11 ties it to a child under one year, so a stillbirth could fall outside it; sick leave may also cover the gap. Case law on stillbirth is not checked.",
+   "needs": [],
+   "confidence": "argument",
+   "severity": "medium"
+  }
+ }
+]

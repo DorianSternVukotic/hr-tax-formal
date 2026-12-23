@@ -1,0 +1,40 @@
+[
+ {
+  "key": "E72-00",
+  "bylaw": "2013/18/294",
+  "verdict": "CONFIRMED",
+  "confidence": "argument",
+  "severity": "medium",
+  "category": "eu_goldplating",
+  "bylaw_provision": "čl. 23 st. 1 (2020/37/780)",
+  "bylaw_quote": "Zabranjeno je stavljanje u prodaju na malo kemikalija razvrstanih sukladno Uredbi (EZ) br. 1272/2008 kao kancerogenih 1.A i 1.B kategorija, mutagenih 1.A i 1.B kategorija i reprotoksičnih 1.A i 1.B kategorija te svih ostalih kemikalija navedenih u prilogu XVII. Uredbe (EZ) br. 1907/2006.",
+  "eu_celex": "32006R1907",
+  "eu_version": "02006R1907-20260622",
+  "law_provision": "Uredba (EZ) br. 1907/2006 čl. 128 st. 1 (uz čl. 67 st. 1 i 3 te Prilog XVII. unose 28-30 st. 2 i unos 48)",
+  "law_quote": "države članice neće zabraniti, ograničiti niti ometati proizvodnju, uvoz, stavljanje na tržište ili uporabu tvari pojedinačno, u smjesi ili proizvodu koja potpada pod područje primjene ove Uredbe ako ta tvar ispunjava zahtjeve ove Uredbe",
+  "strongest_defence": "Read as a whole the Act already defers to REACH: čl. 8 st. 7 says chemicals whose marketing is banned or restricted are governed by Regulation 1907/2006, čl. 23 st. 2-3 presuppose lawful retail sale of acutely toxic chemicals (liquids of that kind are themselves listed in entry 3 of Annex XVII), čl. 28 attaches no fine to čl. 23 st. 1, and petrol and LPG retail is a recognised activity under the Zakon o tržištu nafte i naftnih derivata (2014/19/360 čl. 4), so čl. 23 st. 1 could be read as only recalling the Annex XVII restrictions. It does not fully hold: čl. 8 st. 7 has stood since 2013 and Parliament still re-enacted čl. 23 st. 1 in 2020 as a separate, unconditional retail ban ('Zabranjeno je'), with no words such as 'contrary to the conditions of the restriction' (which the REACH implementing act, 2008/53/1782 čl. 8, does use). It lowers the severity, because the correct rule stands elsewhere in the same Act. REACH čl. 128 st. 2 (national rules where REACH does not harmonise) does not help for substances that Annex XVII itself regulates: čl. 67 st. 3 let Member States keep stricter restrictions only until 1 June 2013, before this Act took effect, and only if notified.",
+  "reason": "Annex XVII restricts particular uses, concentrations or articles; it does not ban its listed substances from shops. Entry 48, for example, bans toluene only in adhesives and spray paints for the general public, and entries 28-30 para 2 exempt artists' paints, motor fuels, fuels in closed systems and Appendix 11 uses even when they are CMR 1A/1B. Čl. 23 st. 1 bans retail sale of all CMR 1A/1B chemicals and of 'all other chemicals listed in Annex XVII' with none of these limits, and čl. 4 of the Act excludes neither fuels nor artists' paints. The petrol example is weak in practice (separate fuel law), and CMR chemicals that are self-classified and not listed in the REACH appendices may fall under čl. 128 st. 2, so the finding is limited to substances and uses that Annex XVII regulates and leaves free. Severity is medium, not high: čl. 8 st. 7 points to the right rule and no fine attaches to čl. 23 st. 1 (the 2013 fine for breaching čl. 23 now covers only st. 3). No notification under čl. 129 was found in the cache; EU court judgments on čl. 128 were not checked.",
+  "one_line": "As worded since April 2020, the Chemicals Act bans shops from selling every chemical named in Annex XVII of the EU's REACH regulation and every category 1A or 1B carcinogen, mutagen or reproductive toxin, although REACH bans only certain uses of many of them (toluene only in adhesives and spray paints) and expressly exempts artists' paints; the ban carries no fine, and another article of the same Act says REACH governs restricted chemicals.",
+  "needs": [],
+  "news": true
+ },
+ {
+  "key": "E72-01",
+  "bylaw": "2013/18/294",
+  "verdict": "REJECTED",
+  "confidence": "pitanje",
+  "severity": "low",
+  "category": "eu_contra",
+  "bylaw_provision": "čl. 8 st. 5 (2013/18/294); sankcija čl. 28 st. 1 t. 6 (2020/37/780)",
+  "bylaw_quote": "U postupcima ispitivanja kemikalije moraju se koristiti ispitne metode propisane Uredbom (EZ) br. 1907/2006 te načela dobre laboratorijske prakse.",
+  "eu_celex": "32006R1907",
+  "eu_version": "02006R1907-20260622",
+  "law_provision": "Uredba (EZ) br. 1907/2006 čl. 13 st. 3 i 4",
+  "law_quote": "Informacije o unutarnjim svojstvima tvari mogu se dobiti drugim ispitnim metodama, ako su ispunjeni uvjeti iz Priloga XI.",
+  "strongest_defence": "The provision refers to the test methods 'prescribed by Regulation 1907/2006', and REACH čl. 13 st. 3 itself admits the Commission's test-method regulation, other international methods recognised by the Commission or the Agency, and any other method under Annex XI. The reference therefore carries the alternatives with it. This holds, and it covers the only fined limb: čl. 28 st. 1 t. 6 punishes not using those methods and does not mention good laboratory practice (GLP).",
+  "reason": "The two texts can reasonably be read together. The methods limb is a reference to REACH, not a narrower list. The GLP limb is general, but the Act transposes Directive 2004/10/EC, whose čl. 1 requires GLP where EU law prescribes it for safety testing of chemicals, and čl. 9 of the Act sends classification to Regulation 1272/2008 as a whole, including its čl. 8 st. 3 and 5 on validated methods and recognised quality systems. Nothing in the Act forbids a standard recognised as equivalent under REACH čl. 13 st. 4, and no fine attaches to the GLP limb. What remains is loose drafting: read literally, GLP would also cover physical-hazard tests.",
+  "one_line": "Not a conflict: the Chemicals Act requires the test methods 'prescribed by REACH', and REACH itself allows recognised alternative methods, while the general mention of good laboratory practice carries no fine and can be read as applying where EU law requires it.",
+  "needs": [],
+  "news": false
+ }
+]
