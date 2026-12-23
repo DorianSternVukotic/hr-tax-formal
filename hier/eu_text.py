@@ -100,6 +100,8 @@ def act(celex: str) -> dict | None:
     cur, where = None, "pre"
     for i, b in enumerate(bl):
         m = ART.match(b)
+        if m and m.group(1) == "1" and len(arts) > 3 and max(sum(map(len, x["paras"])) for x in arts) < 400:
+            arts, annexes, where = [], [], "pre"      # everything so far was a contents page; the act starts here
         if m and where != "annex":
             cur = {"num": re.sub(r"\s+", "", m.group(1)).lower(), "heading": "", "paras": []}
             arts.append(cur)
