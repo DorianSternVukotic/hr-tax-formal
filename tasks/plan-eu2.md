@@ -4,7 +4,7 @@ status: claimed
 owner: dorian/claude-code
 claimed: 2026-12-23T00:29Z
 heartbeat: 2026-12-23T02:27Z
-expires: 2026-12-23T14:27Z
+expires: 2026-12-26T02:27Z
 depends: 
 tokens: 
 ---
@@ -37,3 +37,4 @@ tokens:
 - 2026-12-23T02:22Z dorian/claude-code: beat: recenzirano 181 od 181 paketa, presudeno 171
 - 2026-12-23T02:25Z dorian/claude-code: beat: recenzirano 181 od 181 paketa, presudeno 175
 - 2026-12-23T02:27Z dorian/claude-code: beat: recenzirano 181 od 181 paketa, presudeno 175
+- 2026-12-23T02:27Z dorian/claude-code: beat: restart racunala: sve presude gotove; preostaju stroge provjere H5 H6 H12 H13 H16-H20 i drugi pogled R09 R10, zatim objedinjavanje
